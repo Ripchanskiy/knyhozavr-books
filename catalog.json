@@ -1,7 +1,42 @@
 {
  "format": 1,
- "generated_at": "2026-11-29T06:57:28+00:00",
+ "generated_at": "2026-11-29T06:57:56+00:00",
  "books": [
+  {
+   "id": "benito-perez-galdos-trafalgar-clara-bell",
+   "version": 1,
+   "tag": "benito-perez-galdos-trafalgar-clara-bell-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/benito-perez-galdos-trafalgar-clara-bell-v1",
+   "date": "2026-11-29T06:57:54Z",
+   "title": "Трафальгар",
+   "author": "Беніто Перес Ґальдос",
+   "original": "Benito Pérez Galdós. Trafalgar",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/benito-perez-galdos/trafalgar/clara-bell",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/benito-perez-galdos-trafalgar-clara-bell-v1/benito-perez-galdos-trafalgar-clara-bell.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "benito-perez-galdos-trafalgar-clara-bell.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/benito-perez-galdos-trafalgar-clara-bell-v1/benito-perez-galdos-trafalgar-clara-bell.uk.epub",
+     "size": 801029
+    },
+    {
+     "ext": "md",
+     "name": "benito-perez-galdos-trafalgar-clara-bell.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/benito-perez-galdos-trafalgar-clara-bell-v1/benito-perez-galdos-trafalgar-clara-bell.uk.md",
+     "size": 525259
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "w-e-b-du-bois-darkwater",
    "version": 1,
