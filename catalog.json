@@ -1,7 +1,42 @@
 {
  "format": 1,
- "generated_at": "2026-11-29T15:39:00+00:00",
+ "generated_at": "2026-11-29T17:25:38+00:00",
  "books": [
+  {
+   "id": "agatha-christie-the-murder-on-the-links",
+   "version": 1,
+   "tag": "agatha-christie-the-murder-on-the-links-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/agatha-christie-the-murder-on-the-links-v1",
+   "date": "2026-11-29T17:25:34Z",
+   "title": "Вбивство на полі для гольфу",
+   "author": "Аґата Крісті",
+   "original": "Agatha Christie. The Murder on the Links",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/agatha-christie/the-murder-on-the-links",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-murder-on-the-links-v1/agatha-christie-the-murder-on-the-links.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "agatha-christie-the-murder-on-the-links.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-murder-on-the-links-v1/agatha-christie-the-murder-on-the-links.uk.epub",
+     "size": 607364
+    },
+    {
+     "ext": "md",
+     "name": "agatha-christie-the-murder-on-the-links.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-murder-on-the-links-v1/agatha-christie-the-murder-on-the-links.uk.md",
+     "size": 611039
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "agatha-christie-the-murder-of-roger-ackroyd",
    "version": 1,
