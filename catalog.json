@@ -1,7 +1,42 @@
 {
  "format": 1,
- "generated_at": "2026-11-29T12:23:16+00:00",
+ "generated_at": "2026-11-29T15:39:00+00:00",
  "books": [
+  {
+   "id": "agatha-christie-the-murder-of-roger-ackroyd",
+   "version": 1,
+   "tag": "agatha-christie-the-murder-of-roger-ackroyd-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/agatha-christie-the-murder-of-roger-ackroyd-v1",
+   "date": "2026-11-29T15:38:57Z",
+   "title": "Вбивство Роджера Екройда",
+   "author": "Аґата Крісті",
+   "original": "Agatha Christie. The Murder of Roger Ackroyd",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/agatha-christie/the-murder-of-roger-ackroyd",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-murder-of-roger-ackroyd-v1/agatha-christie-the-murder-of-roger-ackroyd.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "agatha-christie-the-murder-of-roger-ackroyd.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-murder-of-roger-ackroyd-v1/agatha-christie-the-murder-of-roger-ackroyd.uk.epub",
+     "size": 956717
+    },
+    {
+     "ext": "md",
+     "name": "agatha-christie-the-murder-of-roger-ackroyd.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-murder-of-roger-ackroyd-v1/agatha-christie-the-murder-of-roger-ackroyd.uk.md",
+     "size": 672240
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "agatha-christie-the-man-in-the-brown-suit",
    "version": 1,
