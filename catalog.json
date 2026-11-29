@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-11-29T11:36:23+00:00",
+ "generated_at": "2026-11-29T12:23:16+00:00",
  "books": [
+  {
+   "id": "agatha-christie-the-man-in-the-brown-suit",
+   "version": 1,
+   "tag": "agatha-christie-the-man-in-the-brown-suit-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/agatha-christie-the-man-in-the-brown-suit-v1",
+   "date": "2026-11-29T12:23:14Z",
+   "title": "Чоловік у коричневому костюмі",
+   "author": "Аґата Крісті",
+   "original": "Agatha Christie. The Man in the Brown Suit",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "categories": [
+    "Детектив",
+    "Пригоди"
+   ],
+   "source": "https://standardebooks.org/ebooks/agatha-christie/the-man-in-the-brown-suit",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-man-in-the-brown-suit-v1/agatha-christie-the-man-in-the-brown-suit.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "agatha-christie-the-man-in-the-brown-suit.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-man-in-the-brown-suit-v1/agatha-christie-the-man-in-the-brown-suit.uk.epub",
+     "size": 721478
+    },
+    {
+     "ext": "md",
+     "name": "agatha-christie-the-man-in-the-brown-suit.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-man-in-the-brown-suit-v1/agatha-christie-the-man-in-the-brown-suit.uk.md",
+     "size": 714144
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "agatha-christie-the-big-four",
    "version": 1,
