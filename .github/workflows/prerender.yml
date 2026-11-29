@@ -1,0 +1,36 @@
+# catalog.json changed (the app rewrites it with every release) -> put the book list into index.html as plain
+# HTML and refresh sitemap.xml / robots.txt, so search engines and AI readers that do not run JavaScript see the
+# books. The commit is made with the workflow's own token: it does not start this workflow again.
+name: Prerender
+
+on:
+  push:
+    branches: [master]
+    paths: [catalog.json, index.html, .github/scripts/prerender.py]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: prerender
+  cancel-in-progress: false
+
+jobs:
+  prerender:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python .github/scripts/prerender.py
+      - name: Commit if changed
+        run: |
+          git add index.html sitemap.xml robots.txt
+          if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898828+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Prerender the book list (catalog.json changed)"
+          git pull --rebase --quiet  # the app may have pushed a newer catalog.json meanwhile: that push runs us again
+          git push
