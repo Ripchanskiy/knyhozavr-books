@@ -1,7 +1,42 @@
 {
  "format": 1,
- "generated_at": "2026-11-29T06:57:56+00:00",
+ "generated_at": "2026-11-29T06:58:17+00:00",
  "books": [
+  {
+   "id": "wallace-thurman-the-blacker-the-berry",
+   "version": 1,
+   "tag": "wallace-thurman-the-blacker-the-berry-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/wallace-thurman-the-blacker-the-berry-v1",
+   "date": "2026-11-29T06:58:16Z",
+   "title": "Чим чорніша ягода",
+   "author": "Воллес Термен",
+   "original": "Wallace Thurman. The Blacker the Berry",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/wallace-thurman/the-blacker-the-berry",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/wallace-thurman-the-blacker-the-berry-v1/wallace-thurman-the-blacker-the-berry.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "wallace-thurman-the-blacker-the-berry.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/wallace-thurman-the-blacker-the-berry-v1/wallace-thurman-the-blacker-the-berry.uk.epub",
+     "size": 384801
+    },
+    {
+     "ext": "md",
+     "name": "wallace-thurman-the-blacker-the-berry.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/wallace-thurman-the-blacker-the-berry-v1/wallace-thurman-the-blacker-the-berry.uk.md",
+     "size": 536924
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "benito-perez-galdos-trafalgar-clara-bell",
    "version": 1,
