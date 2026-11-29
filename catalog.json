@@ -1,7 +1,42 @@
 {
  "format": 1,
- "generated_at": "2026-11-29T06:57:03+00:00",
+ "generated_at": "2026-11-29T06:57:28+00:00",
  "books": [
+  {
+   "id": "w-e-b-du-bois-darkwater",
+   "version": 1,
+   "tag": "w-e-b-du-bois-darkwater-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/w-e-b-du-bois-darkwater-v1",
+   "date": "2026-11-29T06:57:27Z",
+   "title": "Темні води",
+   "author": "В. Е. Б. Дюбуа",
+   "original": "W. E. B. Du Bois. Darkwater",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/w-e-b-du-bois/darkwater",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/w-e-b-du-bois-darkwater-v1/w-e-b-du-bois-darkwater.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "w-e-b-du-bois-darkwater.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/w-e-b-du-bois-darkwater-v1/w-e-b-du-bois-darkwater.uk.epub",
+     "size": 780085
+    },
+    {
+     "ext": "md",
+     "name": "w-e-b-du-bois-darkwater.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/w-e-b-du-bois-darkwater-v1/w-e-b-du-bois-darkwater.uk.md",
+     "size": 696933
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "agatha-christie-partners-in-crime",
    "version": 1,
