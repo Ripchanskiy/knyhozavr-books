@@ -1,7 +1,42 @@
 {
  "format": 1,
- "generated_at": "2026-11-29T06:55:00+00:00",
+ "generated_at": "2026-11-29T06:55:28+00:00",
  "books": [
+  {
+   "id": "walter-white-the-fire-in-the-flint",
+   "version": 1,
+   "tag": "walter-white-the-fire-in-the-flint-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/walter-white-the-fire-in-the-flint-v1",
+   "date": "2026-11-29T06:55:26Z",
+   "title": "Вогонь у кремені",
+   "author": "Волтер Вайт",
+   "original": "Walter White. The Fire in the Flint",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/walter-white/the-fire-in-the-flint",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/walter-white-the-fire-in-the-flint-v1/walter-white-the-fire-in-the-flint.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "walter-white-the-fire-in-the-flint.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/walter-white-the-fire-in-the-flint-v1/walter-white-the-fire-in-the-flint.uk.epub",
+     "size": 830276
+    },
+    {
+     "ext": "md",
+     "name": "walter-white-the-fire-in-the-flint.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/walter-white-the-fire-in-the-flint-v1/walter-white-the-fire-in-the-flint.uk.md",
+     "size": 705043
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "agatha-christie-the-murder-at-the-vicarage",
    "version": 1,
