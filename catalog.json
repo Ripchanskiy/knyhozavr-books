@@ -1,7 +1,42 @@
 {
  "format": 1,
- "generated_at": "2026-11-28T19:32:40+00:00",
+ "generated_at": "2026-11-29T06:54:32+00:00",
  "books": [
+  {
+   "id": "benjamin-franklin-the-autobiography-of-benjamin",
+   "version": 1,
+   "tag": "benjamin-franklin-the-autobiography-of-benjamin-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/benjamin-franklin-the-autobiography-of-benjamin-v1",
+   "date": "2026-11-29T06:54:29Z",
+   "title": "Автобіографія Бенджаміна Франкліна",
+   "author": "Бенджамін Франклін",
+   "original": "Benjamin Franklin. The Autobiography of Benjamin Franklin",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "categories": [
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/benjamin-franklin/the-autobiography-of-benjamin-franklin",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/benjamin-franklin-the-autobiography-of-benjamin-v1/benjamin-franklin-the-autobiography-of-benjamin.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "benjamin-franklin-the-autobiography-of-benjamin.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/benjamin-franklin-the-autobiography-of-benjamin-v1/benjamin-franklin-the-autobiography-of-benjamin.uk.epub",
+     "size": 650268
+    },
+    {
+     "ext": "md",
+     "name": "benjamin-franklin-the-autobiography-of-benjamin.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/benjamin-franklin-the-autobiography-of-benjamin-v1/benjamin-franklin-the-autobiography-of-benjamin.uk.md",
+     "size": 673865
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "benito-perez-galdos-saragossa-minna-caroline-smi",
    "version": 1,
