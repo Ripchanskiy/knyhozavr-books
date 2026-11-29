@@ -6,6 +6,11 @@ Usage: python telegram_post.py <tag>   (e.g. arthur-conan-doyle-sir-nigel-v1)
 Env:   TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID (@channel or -100…), GITHUB_REPOSITORY, GITHUB_TOKEN (optional),
        SITE (default https://knyhozavr.org/)
 The book's data comes from the release itself: the app writes it as JSON into a comment in the release body.
+One bot, a channel per language: the release names its channel (`telegram`, set per translation language in
+the app's «Налаштування»). Without one, a book in Ukrainian goes to TELEGRAM_CHAT_ID (the Ukrainian channel);
+a book in another language is not posted at all: the Ukrainian channel never gets English books.
+The bot must be an admin of every channel.
+Books translated into English get an English caption.
 """
 
 from __future__ import annotations
@@ -45,8 +50,24 @@ def meta_and_notes(body: str) -> tuple[dict, str]:
     return meta, notes
 
 
+# what the caption says, per translation language ("uk" for releases made before the language was stored)
+TEXTS = {
+    "uk": {"new": "🆕 Нова версія {v}: зі схваленими правками.", "complete": "✅ Повністю вичитано",
+           "machine": "Машинний переклад ({m}), вичитка триває.", "model": "мовна модель",
+           "site": "📖 На сайті", "epub": "EPUB"},
+    "en": {"new": "🆕 Version {v}: with approved corrections.", "complete": "✅ Fully proofread",
+           "machine": "Machine translation ({m}), proofreading in progress.", "model": "a language model",
+           "site": "📖 On the site", "epub": "EPUB"},
+}
+
+
+def texts(meta: dict) -> dict:
+    return TEXTS.get(meta.get("lang") or "uk", TEXTS["uk"])
+
+
 def caption(meta: dict, notes: str, tag: str) -> str:
     e = html.escape
+    t = texts(meta)
     version = int(meta.get("version") or re.search(r"-v(\d+)$", tag).group(1))
     lines = [f"<b>{e(meta.get('title') or tag)}</b>"]
     if meta.get("author"):
@@ -55,13 +76,12 @@ def caption(meta: dict, notes: str, tag: str) -> str:
         lines.append(f"<i>{e(meta['original'])}</i>")
     lines.append("")
     if version > 1:
-        lines.append(f"🆕 Нова версія {version}: зі схваленими правками.")
+        lines.append(t["new"].format(v=version))
     if meta.get("complete"):
         who = ", ".join(meta.get("reviewers") or [])
-        lines.append("✅ Повністю вичитано" + (f": {e(who)}" if who else "") + ".")
+        lines.append(t["complete"] + (f": {e(who)}" if who else "") + ".")
     else:
-        model = meta.get("models") or "мовна модель"
-        lines.append(f"Машинний переклад ({e(model)}), вичитка триває.")
+        lines.append(t["machine"].format(m=e(meta.get("models") or t["model"])))
     tags = " ".join("#" + re.sub(r"\W+", "_", c).strip("_") for c in meta.get("categories") or [])
     head = "\n".join(lines)
     tail = f"\n\n{tags}" if tags else ""
@@ -119,9 +139,17 @@ def ok(r: dict) -> dict:
     return r
 
 
-def post(rel: dict, bot: str, chat: str, site: str) -> None:
+def post(rel: dict, bot: str, default_chat: str, site: str) -> None:
     tag = rel["tag_name"]
     meta, notes = meta_and_notes(rel.get("body") or "")
+    lang = meta.get("lang") or "uk"  # releases made before the language was stored are Ukrainian
+    # the channel of the book's language, set in the app; the default channel is the Ukrainian one only
+    chat = meta.get("telegram") or (default_chat if lang == "uk" else "")
+    if not chat:
+        print(f"{tag}: no Telegram channel for '{lang}' (set it in the app's «Налаштування»): not posted",
+              flush=True)
+        return
+    t = texts(meta)
     book = meta.get("book") or re.sub(r"-v\d+$", "", tag)
     assets = {a["name"]: a["browser_download_url"] for a in rel.get("assets", [])}
     epub = next((n for n in assets if n.endswith(".epub")), None)
@@ -130,7 +158,7 @@ def post(rel: dict, bot: str, chat: str, site: str) -> None:
     cover = next((n for n in assets if re.search(r"\.cover\.(jpe?g|png|webp)$", n)), None)
 
     link = f"{site}?book={urllib.parse.quote(book)}"
-    buttons = json.dumps({"inline_keyboard": [[{"text": "📖 На сайті", "url": link}]]},
+    buttons = json.dumps({"inline_keyboard": [[{"text": t["site"], "url": link}]]},
                          ensure_ascii=False)
     text = caption(meta, notes, tag)
     cover_bytes = get(assets[cover]) if cover else None
@@ -147,7 +175,7 @@ def post(rel: dict, bot: str, chat: str, site: str) -> None:
                         {"photo": (cover, cover_bytes, "image/jpeg")}))
         reply = json.dumps({"message_id": photo["result"]["message_id"]})
         ok(send(bot, "sendDocument", {"chat_id": chat, "reply_parameters": reply,
-                                      "caption": f"EPUB · {html.escape(meta.get('title') or tag)}",
+                                      "caption": f"{t['epub']} · {html.escape(meta.get('title') or tag)}",
                                       "parse_mode": "HTML"}, document))
     else:  # no cover: one message, the file with the caption
         ok(send(bot, "sendDocument", {"chat_id": chat, "caption": text, "parse_mode": "HTML",
@@ -165,7 +193,7 @@ def site_books(repo: str, token: str) -> list[dict]:
 
 def main() -> None:
     arg = sys.argv[1].strip()
-    bot, chat = os.environ["TELEGRAM_BOT_TOKEN"], os.environ["TELEGRAM_CHAT_ID"]
+    bot, chat = os.environ["TELEGRAM_BOT_TOKEN"], os.environ.get("TELEGRAM_CHAT_ID", "")
     repo, gh = os.environ["GITHUB_REPOSITORY"], os.environ.get("GITHUB_TOKEN", "")
     site = os.environ.get("SITE") or "https://knyhozavr.org/"
     if arg == "all":

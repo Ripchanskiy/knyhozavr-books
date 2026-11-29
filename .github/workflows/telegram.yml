@@ -37,8 +37,9 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           TAG: ${{ github.event.release.tag_name || inputs.tag }}
         run: |
-          if [ -z "$TELEGRAM_BOT_TOKEN" ] || [ -z "$TELEGRAM_CHAT_ID" ]; then
-            echo "::warning::Telegram is not set up (TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID): nothing posted"
+          # the channel comes from the release (set per language in the app) or TELEGRAM_CHAT_ID
+          if [ -z "$TELEGRAM_BOT_TOKEN" ]; then
+            echo "::warning::Telegram is not set up (TELEGRAM_BOT_TOKEN): nothing posted"
             exit 0
           fi
           python .github/scripts/telegram_post.py "$TAG"
