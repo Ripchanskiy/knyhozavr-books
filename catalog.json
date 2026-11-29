@@ -1,7 +1,42 @@
 {
  "format": 1,
- "generated_at": "2026-11-29T08:37:13+00:00",
+ "generated_at": "2026-11-29T11:36:23+00:00",
  "books": [
+  {
+   "id": "agatha-christie-the-big-four",
+   "version": 1,
+   "tag": "agatha-christie-the-big-four-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/agatha-christie-the-big-four-v1",
+   "date": "2026-11-29T11:36:18Z",
+   "title": "Велика четвірка",
+   "author": "Аґата Крісті",
+   "original": "Agatha Christie. The Big Four",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/agatha-christie/the-big-four",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-big-four-v1/agatha-christie-the-big-four.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "agatha-christie-the-big-four.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-big-four-v1/agatha-christie-the-big-four.uk.epub",
+     "size": 608685
+    },
+    {
+     "ext": "md",
+     "name": "agatha-christie-the-big-four.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-big-four-v1/agatha-christie-the-big-four.uk.md",
+     "size": 530308
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "agatha-christie-poirot-investigates",
    "version": 1,
