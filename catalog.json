@@ -1,7 +1,42 @@
 {
  "format": 1,
- "generated_at": "2026-11-29T17:25:38+00:00",
+ "generated_at": "2026-11-29T20:18:07+00:00",
  "books": [
+  {
+   "id": "agatha-christie-the-mysterious-affair-at-styles",
+   "version": 1,
+   "tag": "agatha-christie-the-mysterious-affair-at-styles-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/agatha-christie-the-mysterious-affair-at-styles-v1",
+   "date": "2026-11-29T20:18:02Z",
+   "title": "Таємнича справа в Стайлзі",
+   "author": "Аґата Крісті",
+   "original": "Agatha Christie. The Mysterious Affair at Styles",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/agatha-christie/the-mysterious-affair-at-styles",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-mysterious-affair-at-styles-v1/agatha-christie-the-mysterious-affair-at-styles.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "agatha-christie-the-mysterious-affair-at-styles.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-mysterious-affair-at-styles-v1/agatha-christie-the-mysterious-affair-at-styles.uk.epub",
+     "size": 804295
+    },
+    {
+     "ext": "md",
+     "name": "agatha-christie-the-mysterious-affair-at-styles.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-mysterious-affair-at-styles-v1/agatha-christie-the-mysterious-affair-at-styles.uk.md",
+     "size": 549446
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "agatha-christie-the-murder-on-the-links",
    "version": 1,
