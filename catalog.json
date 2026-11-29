@@ -1,7 +1,42 @@
 {
  "format": 1,
- "generated_at": "2026-11-29T06:55:28+00:00",
+ "generated_at": "2026-11-29T06:55:53+00:00",
  "books": [
+  {
+   "id": "voltairine-de-cleyre-short-fiction",
+   "version": 1,
+   "tag": "voltairine-de-cleyre-short-fiction-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/voltairine-de-cleyre-short-fiction-v1",
+   "date": "2026-11-29T06:55:52Z",
+   "title": "Коротка проза",
+   "author": "Волтарін де Клер",
+   "original": "Voltairine de Cleyre. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/voltairine-de-cleyre/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/voltairine-de-cleyre-short-fiction-v1/voltairine-de-cleyre-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "voltairine-de-cleyre-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/voltairine-de-cleyre-short-fiction-v1/voltairine-de-cleyre-short-fiction.uk.epub",
+     "size": 521380
+    },
+    {
+     "ext": "md",
+     "name": "voltairine-de-cleyre-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/voltairine-de-cleyre-short-fiction-v1/voltairine-de-cleyre-short-fiction.uk.md",
+     "size": 253442
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "walter-white-the-fire-in-the-flint",
    "version": 1,
