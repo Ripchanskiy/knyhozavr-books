@@ -1,7 +1,42 @@
 {
  "format": 1,
- "generated_at": "2026-11-29T06:56:35+00:00",
+ "generated_at": "2026-11-29T06:57:03+00:00",
  "books": [
+  {
+   "id": "agatha-christie-partners-in-crime",
+   "version": 1,
+   "tag": "agatha-christie-partners-in-crime-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/agatha-christie-partners-in-crime-v1",
+   "date": "2026-11-29T06:57:02Z",
+   "title": "Партнери у злочині",
+   "author": "Аґата Крісті",
+   "original": "Agatha Christie. Partners in Crime",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/agatha-christie/partners-in-crime",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-partners-in-crime-v1/agatha-christie-partners-in-crime.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "agatha-christie-partners-in-crime.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-partners-in-crime-v1/agatha-christie-partners-in-crime.uk.epub",
+     "size": 577264
+    },
+    {
+     "ext": "md",
+     "name": "agatha-christie-partners-in-crime.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-partners-in-crime-v1/agatha-christie-partners-in-crime.uk.md",
+     "size": 670192
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "captain-charles-johnson-a-general-history-of-the",
    "version": 1,
