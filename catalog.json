@@ -1,7 +1,42 @@
 {
  "format": 1,
- "generated_at": "2026-11-29T06:55:53+00:00",
+ "generated_at": "2026-11-29T06:56:35+00:00",
  "books": [
+  {
+   "id": "captain-charles-johnson-a-general-history-of-the",
+   "version": 1,
+   "tag": "captain-charles-johnson-a-general-history-of-the-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/captain-charles-johnson-a-general-history-of-the-v1",
+   "date": "2026-11-29T06:56:34Z",
+   "title": "Загальна історія піратів",
+   "author": "Капітан Чарльз Джонсон",
+   "original": "Captain Charles Johnson. A General History of the Pirates",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "categories": [
+    "Пригоди"
+   ],
+   "source": "https://standardebooks.org/ebooks/captain-charles-johnson/a-general-history-of-the-pirates",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/captain-charles-johnson-a-general-history-of-the-v1/captain-charles-johnson-a-general-history-of-the.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "captain-charles-johnson-a-general-history-of-the.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/captain-charles-johnson-a-general-history-of-the-v1/captain-charles-johnson-a-general-history-of-the.uk.epub",
+     "size": 1127642
+    },
+    {
+     "ext": "md",
+     "name": "captain-charles-johnson-a-general-history-of-the.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/captain-charles-johnson-a-general-history-of-the-v1/captain-charles-johnson-a-general-history-of-the.uk.md",
+     "size": 1215643
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "voltairine-de-cleyre-short-fiction",
    "version": 1,
