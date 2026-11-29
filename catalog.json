@@ -1,7 +1,42 @@
 {
  "format": 1,
- "generated_at": "2026-11-29T06:54:32+00:00",
+ "generated_at": "2026-11-29T06:55:00+00:00",
  "books": [
+  {
+   "id": "agatha-christie-the-murder-at-the-vicarage",
+   "version": 1,
+   "tag": "agatha-christie-the-murder-at-the-vicarage-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/agatha-christie-the-murder-at-the-vicarage-v1",
+   "date": "2026-11-29T06:54:57Z",
+   "title": "Вбивство у вікаріатстві",
+   "author": "Аґата Крісті",
+   "original": "Agatha Christie. The Murder at the Vicarage",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/agatha-christie/the-murder-at-the-vicarage",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-murder-at-the-vicarage-v1/agatha-christie-the-murder-at-the-vicarage.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "agatha-christie-the-murder-at-the-vicarage.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-murder-at-the-vicarage-v1/agatha-christie-the-murder-at-the-vicarage.uk.epub",
+     "size": 972230
+    },
+    {
+     "ext": "md",
+     "name": "agatha-christie-the-murder-at-the-vicarage.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-murder-at-the-vicarage-v1/agatha-christie-the-murder-at-the-vicarage.uk.md",
+     "size": 673007
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "benjamin-franklin-the-autobiography-of-benjamin",
    "version": 1,
