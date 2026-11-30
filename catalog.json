@@ -1,7 +1,42 @@
 {
  "format": 1,
- "generated_at": "2026-11-30T07:14:01+00:00",
+ "generated_at": "2026-11-30T07:14:32+00:00",
  "books": [
+  {
+   "id": "agatha-christie-the-seven-dials-mystery",
+   "version": 1,
+   "tag": "agatha-christie-the-seven-dials-mystery-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/agatha-christie-the-seven-dials-mystery-v1",
+   "date": "2026-11-30T07:14:30Z",
+   "title": "Таємниця Семи Циферблатів",
+   "author": "Аґата Крісті",
+   "original": "Agatha Christie. The Seven Dials Mystery",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/agatha-christie/the-seven-dials-mystery",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-seven-dials-mystery-v1/agatha-christie-the-seven-dials-mystery.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "agatha-christie-the-seven-dials-mystery.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-seven-dials-mystery-v1/agatha-christie-the-seven-dials-mystery.uk.epub",
+     "size": 820338
+    },
+    {
+     "ext": "md",
+     "name": "agatha-christie-the-seven-dials-mystery.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-seven-dials-mystery-v1/agatha-christie-the-seven-dials-mystery.uk.md",
+     "size": 651345
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "agatha-christie-the-secret-adversary",
    "version": 1,
