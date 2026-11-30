@@ -1,42 +1,7 @@
 {
  "format": 1,
- "generated_at": "2026-11-30T10:55:26+00:00",
+ "generated_at": "2026-11-30T11:19:40+00:00",
  "books": [
-  {
-   "id": "agatha-christie-the-big-four-2",
-   "version": 1,
-   "tag": "agatha-christie-the-big-four-2-v1",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/agatha-christie-the-big-four-2-v1",
-   "date": "2026-11-30T10:55:21Z",
-   "title": "Велика четвірка",
-   "author": "Аґата Крісті",
-   "original": "Agatha Christie. The Big Four",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "categories": [
-    "Детектив"
-   ],
-   "source": "https://standardebooks.org/ebooks/agatha-christie/the-big-four",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-big-four-2-v1/agatha-christie-the-big-four-2.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "agatha-christie-the-big-four-2.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-big-four-2-v1/agatha-christie-the-big-four-2.uk.epub",
-     "size": 608858
-    },
-    {
-     "ext": "md",
-     "name": "agatha-christie-the-big-four-2.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-big-four-2-v1/agatha-christie-the-big-four-2.uk.md",
-     "size": 531319
-    }
-   ],
-   "versions": 1
-  },
   {
    "id": "agatha-christie-the-man-in-the-brown-suit-2",
    "version": 1,
