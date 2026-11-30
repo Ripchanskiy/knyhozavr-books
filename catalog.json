@@ -1,43 +1,7 @@
 {
  "format": 1,
- "generated_at": "2026-11-30T11:19:40+00:00",
+ "generated_at": "2026-11-30T11:23:07+00:00",
  "books": [
-  {
-   "id": "agatha-christie-the-man-in-the-brown-suit-2",
-   "version": 1,
-   "tag": "agatha-christie-the-man-in-the-brown-suit-2-v1",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/agatha-christie-the-man-in-the-brown-suit-2-v1",
-   "date": "2026-11-30T08:32:31Z",
-   "title": "Чоловік у коричневому костюмі",
-   "author": "Аґата Крісті",
-   "original": "Agatha Christie. The Man in the Brown Suit",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "categories": [
-    "Детектив",
-    "Пригоди"
-   ],
-   "source": "https://standardebooks.org/ebooks/agatha-christie/the-man-in-the-brown-suit",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-man-in-the-brown-suit-2-v1/agatha-christie-the-man-in-the-brown-suit-2.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "agatha-christie-the-man-in-the-brown-suit-2.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-man-in-the-brown-suit-2-v1/agatha-christie-the-man-in-the-brown-suit-2.uk.epub",
-     "size": 721539
-    },
-    {
-     "ext": "md",
-     "name": "agatha-christie-the-man-in-the-brown-suit-2.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-man-in-the-brown-suit-2-v1/agatha-christie-the-man-in-the-brown-suit-2.uk.md",
-     "size": 714404
-    }
-   ],
-   "versions": 1
-  },
   {
    "id": "agatha-christie-the-secret-of-chimneys",
    "version": 1,
