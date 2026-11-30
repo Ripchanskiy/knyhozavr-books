@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-11-29T20:18:07+00:00",
+ "generated_at": "2026-11-30T07:11:14+00:00",
  "books": [
+  {
+   "id": "agatha-christie-the-mystery-of-the-blue-train",
+   "version": 1,
+   "tag": "agatha-christie-the-mystery-of-the-blue-train-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/agatha-christie-the-mystery-of-the-blue-train-v1",
+   "date": "2026-11-30T07:11:10Z",
+   "title": "Загадка «Блакитного експреса»",
+   "author": "Аґата Крісті",
+   "original": "Agatha Christie. The Mystery of the Blue Train",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "categories": [
+    "Детектив",
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/agatha-christie/the-mystery-of-the-blue-train",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-mystery-of-the-blue-train-v1/agatha-christie-the-mystery-of-the-blue-train.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "agatha-christie-the-mystery-of-the-blue-train.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-mystery-of-the-blue-train-v1/agatha-christie-the-mystery-of-the-blue-train.uk.epub",
+     "size": 978864
+    },
+    {
+     "ext": "md",
+     "name": "agatha-christie-the-mystery-of-the-blue-train.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-mystery-of-the-blue-train-v1/agatha-christie-the-mystery-of-the-blue-train.uk.md",
+     "size": 673665
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "agatha-christie-the-mysterious-affair-at-styles",
    "version": 1,
