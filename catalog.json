@@ -1,7 +1,42 @@
 {
  "format": 1,
- "generated_at": "2026-11-30T07:14:32+00:00",
+ "generated_at": "2026-11-30T07:15:05+00:00",
  "books": [
+  {
+   "id": "agatha-christie-the-secret-of-chimneys",
+   "version": 1,
+   "tag": "agatha-christie-the-secret-of-chimneys-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/agatha-christie-the-secret-of-chimneys-v1",
+   "date": "2026-11-30T07:15:00Z",
+   "title": "Таємниця Чимніз",
+   "author": "Аґата Крісті",
+   "original": "Agatha Christie. The Secret of Chimneys",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/agatha-christie/the-secret-of-chimneys",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-secret-of-chimneys-v1/agatha-christie-the-secret-of-chimneys.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "agatha-christie-the-secret-of-chimneys.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-secret-of-chimneys-v1/agatha-christie-the-secret-of-chimneys.uk.epub",
+     "size": 689928
+    },
+    {
+     "ext": "md",
+     "name": "agatha-christie-the-secret-of-chimneys.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-secret-of-chimneys-v1/agatha-christie-the-secret-of-chimneys.uk.md",
+     "size": 731307
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "agatha-christie-the-seven-dials-mystery",
    "version": 1,
