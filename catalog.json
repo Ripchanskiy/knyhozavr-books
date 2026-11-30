@@ -1,7 +1,42 @@
 {
  "format": 1,
- "generated_at": "2026-11-30T11:23:07+00:00",
+ "generated_at": "2026-11-30T15:08:00+00:00",
  "books": [
+  {
+   "id": "benjamin-disraeli-sybil",
+   "version": 1,
+   "tag": "benjamin-disraeli-sybil-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/benjamin-disraeli-sybil-v1",
+   "date": "2026-11-30T15:07:56Z",
+   "title": "Сибіл",
+   "author": "Бенджамін Дізраелі",
+   "original": "Benjamin Disraeli. Sybil",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "categories": [
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/benjamin-disraeli/sybil",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/benjamin-disraeli-sybil-v1/benjamin-disraeli-sybil.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "benjamin-disraeli-sybil.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/benjamin-disraeli-sybil-v1/benjamin-disraeli-sybil.uk.epub",
+     "size": 1116801
+    },
+    {
+     "ext": "md",
+     "name": "benjamin-disraeli-sybil.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/benjamin-disraeli-sybil-v1/benjamin-disraeli-sybil.uk.md",
+     "size": 1544059
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "agatha-christie-the-secret-of-chimneys",
    "version": 1,
