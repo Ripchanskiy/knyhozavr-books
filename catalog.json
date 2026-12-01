@@ -1,7 +1,42 @@
 {
  "format": 1,
- "generated_at": "2026-12-01T09:04:37+00:00",
+ "generated_at": "2026-12-01T09:05:34+00:00",
  "books": [
+  {
+   "id": "anonymous-the-nibelungenlied-alice-horton",
+   "version": 1,
+   "tag": "anonymous-the-nibelungenlied-alice-horton-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anonymous-the-nibelungenlied-alice-horton-v1",
+   "date": "2026-12-01T09:05:32Z",
+   "title": "Пісня про Нібелунгів",
+   "author": "Анонімний",
+   "original": "Anonymous. The Nibelungenlied",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "categories": [
+    "Поезія"
+   ],
+   "source": "https://standardebooks.org/ebooks/anonymous/the-nibelungenlied/alice-horton",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anonymous-the-nibelungenlied-alice-horton-v1/anonymous-the-nibelungenlied-alice-horton.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "anonymous-the-nibelungenlied-alice-horton.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anonymous-the-nibelungenlied-alice-horton-v1/anonymous-the-nibelungenlied-alice-horton.uk.epub",
+     "size": 687071
+    },
+    {
+     "ext": "md",
+     "name": "anonymous-the-nibelungenlied-alice-horton.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anonymous-the-nibelungenlied-alice-horton-v1/anonymous-the-nibelungenlied-alice-horton.uk.md",
+     "size": 931868
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "ambrose-bierce-the-devils-dictionary",
    "version": 1,
