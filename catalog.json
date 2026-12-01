@@ -1,7 +1,42 @@
 {
  "format": 1,
- "generated_at": "2026-12-01T08:48:01+00:00",
+ "generated_at": "2026-12-01T09:04:37+00:00",
  "books": [
+  {
+   "id": "ambrose-bierce-the-devils-dictionary",
+   "version": 1,
+   "tag": "ambrose-bierce-the-devils-dictionary-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ambrose-bierce-the-devils-dictionary-v1",
+   "date": "2026-12-01T09:04:33Z",
+   "title": "Словник Диявола",
+   "author": "Емброз Бірс",
+   "original": "Ambrose Bierce. The Devil’s Dictionary",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "categories": [
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/ambrose-bierce/the-devils-dictionary",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ambrose-bierce-the-devils-dictionary-v1/ambrose-bierce-the-devils-dictionary.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "ambrose-bierce-the-devils-dictionary.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ambrose-bierce-the-devils-dictionary-v1/ambrose-bierce-the-devils-dictionary.uk.epub",
+     "size": 663903
+    },
+    {
+     "ext": "md",
+     "name": "ambrose-bierce-the-devils-dictionary.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ambrose-bierce-the-devils-dictionary-v1/ambrose-bierce-the-devils-dictionary.uk.md",
+     "size": 624922
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "anthony-trollope-barchester-towers",
    "version": 1,
