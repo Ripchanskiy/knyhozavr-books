@@ -1,7 +1,42 @@
 {
  "format": 1,
- "generated_at": "2026-12-01T12:33:56+00:00",
+ "generated_at": "2026-12-01T15:32:01+00:00",
  "books": [
+  {
+   "id": "alain-rene-lesage-gil-blas-tobias-smollett",
+   "version": 1,
+   "tag": "alain-rene-lesage-gil-blas-tobias-smollett-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/alain-rene-lesage-gil-blas-tobias-smollett-v1",
+   "date": "2026-12-01T15:31:56Z",
+   "title": "Хитромудрий Хіль Блас",
+   "author": "Ален-Рене Лесаж",
+   "original": "Alain-René Lesage. Gil Blas",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "categories": [
+    "Пригоди"
+   ],
+   "source": "https://standardebooks.org/ebooks/alain-rene-lesage/gil-blas/tobias-smollett",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alain-rene-lesage-gil-blas-tobias-smollett-v1/alain-rene-lesage-gil-blas-tobias-smollett.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "alain-rene-lesage-gil-blas-tobias-smollett.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alain-rene-lesage-gil-blas-tobias-smollett-v1/alain-rene-lesage-gil-blas-tobias-smollett.uk.epub",
+     "size": 1493998
+    },
+    {
+     "ext": "md",
+     "name": "alain-rene-lesage-gil-blas-tobias-smollett.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alain-rene-lesage-gil-blas-tobias-smollett-v1/alain-rene-lesage-gil-blas-tobias-smollett.uk.md",
+     "size": 2904554
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "anthony-trollope-the-warden",
    "version": 1,
