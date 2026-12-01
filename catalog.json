@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-01T15:32:01+00:00",
+ "generated_at": "2026-12-01T16:22:55+00:00",
  "books": [
+  {
+   "id": "walter-pater-marius-the-epicurean",
+   "version": 1,
+   "tag": "walter-pater-marius-the-epicurean-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/walter-pater-marius-the-epicurean-v1",
+   "date": "2026-12-01T16:22:50Z",
+   "title": "Марій-епікуреєць",
+   "author": "Волтер Пейтер",
+   "original": "Walter Pater. Marius the Epicurean",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "categories": [
+    "Історичний роман",
+    "Релігія"
+   ],
+   "source": "https://standardebooks.org/ebooks/walter-pater/marius-the-epicurean",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/walter-pater-marius-the-epicurean-v1/walter-pater-marius-the-epicurean.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "walter-pater-marius-the-epicurean.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/walter-pater-marius-the-epicurean-v1/walter-pater-marius-the-epicurean.uk.epub",
+     "size": 780619
+    },
+    {
+     "ext": "md",
+     "name": "walter-pater-marius-the-epicurean.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/walter-pater-marius-the-epicurean-v1/walter-pater-marius-the-epicurean.uk.md",
+     "size": 1056123
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "alain-rene-lesage-gil-blas-tobias-smollett",
    "version": 1,
