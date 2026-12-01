@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-11-30T16:33:11+00:00",
+ "generated_at": "2026-12-01T00:33:52+00:00",
  "books": [
+  {
+   "id": "william-james-the-varieties-of-religious-experie",
+   "version": 1,
+   "tag": "william-james-the-varieties-of-religious-experie-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/william-james-the-varieties-of-religious-experie-v1",
+   "date": "2026-12-01T00:33:49Z",
+   "title": "Різновиди релігійного досвіду",
+   "author": "Вільям Джеймс",
+   "original": "William James. The Varieties of Religious Experience",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "categories": [
+    "Філософія",
+    "Релігія"
+   ],
+   "source": "https://standardebooks.org/ebooks/william-james/the-varieties-of-religious-experience",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-james-the-varieties-of-religious-experie-v1/william-james-the-varieties-of-religious-experie.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "william-james-the-varieties-of-religious-experie.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-james-the-varieties-of-religious-experie-v1/william-james-the-varieties-of-religious-experie.uk.epub",
+     "size": 1056663
+    },
+    {
+     "ext": "md",
+     "name": "william-james-the-varieties-of-religious-experie.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-james-the-varieties-of-religious-experie-v1/william-james-the-varieties-of-religious-experie.uk.md",
+     "size": 1820447
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "ben-jonson-the-alchemist",
    "version": 1,
