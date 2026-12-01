@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-01T00:33:52+00:00",
+ "generated_at": "2026-12-01T05:57:59+00:00",
  "books": [
+  {
+   "id": "anthony-trollope-the-way-we-live-now",
+   "version": 1,
+   "tag": "anthony-trollope-the-way-we-live-now-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-the-way-we-live-now-v1",
+   "date": "2026-12-01T05:57:55Z",
+   "title": "Як ми живемо тепер",
+   "author": "Ентоні Троллоп",
+   "original": "Anthony Trollope. The Way We Live Now",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "categories": [
+    "Детектив",
+    "Сатира"
+   ],
+   "source": "https://standardebooks.org/ebooks/anthony-trollope/the-way-we-live-now",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-way-we-live-now-v1/anthony-trollope-the-way-we-live-now.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "anthony-trollope-the-way-we-live-now.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-way-we-live-now-v1/anthony-trollope-the-way-we-live-now.uk.epub",
+     "size": 1331112
+    },
+    {
+     "ext": "md",
+     "name": "anthony-trollope-the-way-we-live-now.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-way-we-live-now-v1/anthony-trollope-the-way-we-live-now.uk.md",
+     "size": 3167214
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "william-james-the-varieties-of-religious-experie",
    "version": 1,
