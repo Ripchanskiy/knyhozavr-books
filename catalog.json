@@ -1,7 +1,42 @@
 {
  "format": 1,
- "generated_at": "2026-12-01T18:22:36+00:00",
+ "generated_at": "2026-12-01T20:07:38+00:00",
  "books": [
+  {
+   "id": "alan-sullivan-the-jade-god",
+   "version": 1,
+   "tag": "alan-sullivan-the-jade-god-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/alan-sullivan-the-jade-god-v1",
+   "date": "2026-12-01T20:07:33Z",
+   "title": "Нефритовий бог",
+   "author": "Алан Салліван",
+   "original": "Alan Sullivan. The Jade God",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/alan-sullivan/the-jade-god",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alan-sullivan-the-jade-god-v1/alan-sullivan-the-jade-god.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "alan-sullivan-the-jade-god.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alan-sullivan-the-jade-god-v1/alan-sullivan-the-jade-god.uk.epub",
+     "size": 591562
+    },
+    {
+     "ext": "md",
+     "name": "alan-sullivan-the-jade-god.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alan-sullivan-the-jade-god-v1/alan-sullivan-the-jade-god.uk.md",
+     "size": 701520
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "william-hope-hodgson-the-night-land",
    "version": 1,
