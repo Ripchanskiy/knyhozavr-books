@@ -1,7 +1,42 @@
 {
  "format": 1,
- "generated_at": "2026-12-01T16:22:55+00:00",
+ "generated_at": "2026-12-01T18:22:36+00:00",
  "books": [
+  {
+   "id": "william-hope-hodgson-the-night-land",
+   "version": 1,
+   "tag": "william-hope-hodgson-the-night-land-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/william-hope-hodgson-the-night-land-v1",
+   "date": "2026-12-01T18:22:32Z",
+   "title": "Нічна Земля",
+   "author": "Вільям Гоуп Годжсон",
+   "original": "William Hope Hodgson. The Night Land",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/william-hope-hodgson/the-night-land",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-hope-hodgson-the-night-land-v1/william-hope-hodgson-the-night-land.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "william-hope-hodgson-the-night-land.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-hope-hodgson-the-night-land-v1/william-hope-hodgson-the-night-land.uk.epub",
+     "size": 726240
+    },
+    {
+     "ext": "md",
+     "name": "william-hope-hodgson-the-night-land.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-hope-hodgson-the-night-land-v1/william-hope-hodgson-the-night-land.uk.md",
+     "size": 1563139
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "walter-pater-marius-the-epicurean",
    "version": 1,
