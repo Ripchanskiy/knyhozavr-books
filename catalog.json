@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-01T20:07:38+00:00",
+ "generated_at": "2026-12-01T21:51:06+00:00",
  "books": [
+  {
+   "id": "aldous-huxley-antic-hay",
+   "version": 1,
+   "tag": "aldous-huxley-antic-hay-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/aldous-huxley-antic-hay-v1",
+   "date": "2026-12-01T21:51:02Z",
+   "title": "Шалений танок",
+   "author": "Олдос Гакслі",
+   "original": "Aldous Huxley. Antic Hay",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "categories": [
+    "Гумор",
+    "Сатира"
+   ],
+   "source": "https://standardebooks.org/ebooks/aldous-huxley/antic-hay",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aldous-huxley-antic-hay-v1/aldous-huxley-antic-hay.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "aldous-huxley-antic-hay.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aldous-huxley-antic-hay-v1/aldous-huxley-antic-hay.uk.epub",
+     "size": 727644
+    },
+    {
+     "ext": "md",
+     "name": "aldous-huxley-antic-hay.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aldous-huxley-antic-hay-v1/aldous-huxley-antic-hay.uk.md",
+     "size": 875925
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "alan-sullivan-the-jade-god",
    "version": 1,
