@@ -1,7 +1,42 @@
 {
  "format": 1,
- "generated_at": "2026-12-01T09:05:34+00:00",
+ "generated_at": "2026-12-01T11:35:17+00:00",
  "books": [
+  {
+   "id": "henry-adams-the-education-of-henry-adams",
+   "version": 1,
+   "tag": "henry-adams-the-education-of-henry-adams-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/henry-adams-the-education-of-henry-adams-v1",
+   "date": "2026-12-01T11:35:12Z",
+   "title": "Освіта Генрі Адамса",
+   "author": "Генрі Адамс",
+   "original": "Henry Adams. The Education of Henry Adams",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "categories": [
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/henry-adams/the-education-of-henry-adams",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-adams-the-education-of-henry-adams-v1/henry-adams-the-education-of-henry-adams.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "henry-adams-the-education-of-henry-adams.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-adams-the-education-of-henry-adams-v1/henry-adams-the-education-of-henry-adams.uk.epub",
+     "size": 1052488
+    },
+    {
+     "ext": "md",
+     "name": "henry-adams-the-education-of-henry-adams.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-adams-the-education-of-henry-adams-v1/henry-adams-the-education-of-henry-adams.uk.md",
+     "size": 1835736
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "anonymous-the-nibelungenlied-alice-horton",
    "version": 1,
