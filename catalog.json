@@ -1,7 +1,42 @@
 {
  "format": 1,
- "generated_at": "2026-12-01T05:57:59+00:00",
+ "generated_at": "2026-12-01T08:48:01+00:00",
  "books": [
+  {
+   "id": "anthony-trollope-barchester-towers",
+   "version": 1,
+   "tag": "anthony-trollope-barchester-towers-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-barchester-towers-v1",
+   "date": "2026-12-01T08:47:57Z",
+   "title": "Вежі Барчестера",
+   "author": "Ентоні Троллоп",
+   "original": "Anthony Trollope. Barchester Towers",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/anthony-trollope/barchester-towers",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-barchester-towers-v1/anthony-trollope-barchester-towers.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "anthony-trollope-barchester-towers.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-barchester-towers-v1/anthony-trollope-barchester-towers.uk.epub",
+     "size": 1017063
+    },
+    {
+     "ext": "md",
+     "name": "anthony-trollope-barchester-towers.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-barchester-towers-v1/anthony-trollope-barchester-towers.uk.md",
+     "size": 1850825
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "anthony-trollope-the-way-we-live-now",
    "version": 1,
