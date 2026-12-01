@@ -1,7 +1,42 @@
 {
  "format": 1,
- "generated_at": "2026-12-01T11:35:17+00:00",
+ "generated_at": "2026-12-01T12:33:56+00:00",
  "books": [
+  {
+   "id": "anthony-trollope-the-warden",
+   "version": 1,
+   "tag": "anthony-trollope-the-warden-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-the-warden-v1",
+   "date": "2026-12-01T12:33:52Z",
+   "title": "Вартовий",
+   "author": "Ентоні Троллоп",
+   "original": "Anthony Trollope. The Warden",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "categories": [
+    "Сатира"
+   ],
+   "source": "https://standardebooks.org/ebooks/anthony-trollope/the-warden",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-warden-v1/anthony-trollope-the-warden.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "anthony-trollope-the-warden.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-warden-v1/anthony-trollope-the-warden.uk.epub",
+     "size": 943746
+    },
+    {
+     "ext": "md",
+     "name": "anthony-trollope-the-warden.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-warden-v1/anthony-trollope-the-warden.uk.md",
+     "size": 691105
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "henry-adams-the-education-of-henry-adams",
    "version": 1,
