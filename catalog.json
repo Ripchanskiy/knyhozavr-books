@@ -1,7 +1,79 @@
 {
  "format": 1,
- "generated_at": "2026-12-02T19:15:47+00:00",
+ "generated_at": "2026-12-02T20:55:32+00:00",
  "books": [
+  {
+   "id": "andre-norton-ralestone-luck",
+   "version": 1,
+   "tag": "andre-norton-ralestone-luck-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/andre-norton-ralestone-luck-v1",
+   "date": "2026-12-02T20:55:28Z",
+   "title": "Ралестонська Доля",
+   "author": "Андре Нортон",
+   "original": "Andre Norton. Ralestone Luck",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/andre-norton/ralestone-luck",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-ralestone-luck-v1/andre-norton-ralestone-luck.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "andre-norton-ralestone-luck.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-ralestone-luck-v1/andre-norton-ralestone-luck.uk.epub",
+     "size": 674371
+    },
+    {
+     "ext": "md",
+     "name": "andre-norton-ralestone-luck.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-ralestone-luck-v1/andre-norton-ralestone-luck.uk.md",
+     "size": 573162
+    }
+   ],
+   "versions": 1
+  },
+  {
+   "id": "andre-norton-plague-ship",
+   "version": 1,
+   "tag": "andre-norton-plague-ship-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/andre-norton-plague-ship-v1",
+   "date": "2026-12-02T19:15:41Z",
+   "title": "Корабель-моровиця",
+   "author": "Андре Нортон",
+   "original": "Andre Norton. Plague Ship",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/andre-norton/plague-ship",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-plague-ship-v1/andre-norton-plague-ship.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "andre-norton-plague-ship.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-plague-ship-v1/andre-norton-plague-ship.uk.epub",
+     "size": 618593
+    },
+    {
+     "ext": "md",
+     "name": "andre-norton-plague-ship.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-plague-ship-v1/andre-norton-plague-ship.uk.md",
+     "size": 603247
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "andre-norton-key-out-of-time",
    "version": 1,
