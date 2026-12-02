@@ -1,7 +1,42 @@
 {
  "format": 1,
- "generated_at": "2026-12-02T02:35:17+00:00",
+ "generated_at": "2026-12-02T04:05:43+00:00",
  "books": [
+  {
+   "id": "alexander-berkman-the-bolshevik-myth",
+   "version": 1,
+   "tag": "alexander-berkman-the-bolshevik-myth-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/alexander-berkman-the-bolshevik-myth-v1",
+   "date": "2026-12-02T04:05:39Z",
+   "title": "Більшовицький міф",
+   "author": "Олександр Беркман",
+   "original": "Alexander Berkman. The Bolshevik Myth",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "categories": [
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/alexander-berkman/the-bolshevik-myth",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexander-berkman-the-bolshevik-myth-v1/alexander-berkman-the-bolshevik-myth.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "alexander-berkman-the-bolshevik-myth.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexander-berkman-the-bolshevik-myth-v1/alexander-berkman-the-bolshevik-myth.uk.epub",
+     "size": 651741
+    },
+    {
+     "ext": "md",
+     "name": "alexander-berkman-the-bolshevik-myth.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexander-berkman-the-bolshevik-myth-v1/alexander-berkman-the-bolshevik-myth.uk.md",
+     "size": 946617
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "aldous-huxley-those-barren-leaves",
    "version": 1,
