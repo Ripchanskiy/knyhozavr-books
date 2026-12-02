@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-02T14:21:13+00:00",
+ "generated_at": "2026-12-02T15:47:21+00:00",
  "books": [
+  {
+   "id": "anatole-france-penguin-island-a-w-evans",
+   "version": 1,
+   "tag": "anatole-france-penguin-island-a-w-evans-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anatole-france-penguin-island-a-w-evans-v1",
+   "date": "2026-12-02T15:47:18Z",
+   "title": "Острів Пінгвінів",
+   "author": "Анатоль Франс",
+   "original": "Anatole France. Penguin Island",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Сатира"
+   ],
+   "source": "https://standardebooks.org/ebooks/anatole-france/penguin-island/a-w-evans",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anatole-france-penguin-island-a-w-evans-v1/anatole-france-penguin-island-a-w-evans.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "anatole-france-penguin-island-a-w-evans.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anatole-france-penguin-island-a-w-evans-v1/anatole-france-penguin-island-a-w-evans.uk.epub",
+     "size": 780581
+    },
+    {
+     "ext": "md",
+     "name": "anatole-france-penguin-island-a-w-evans.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anatole-france-penguin-island-a-w-evans-v1/anatole-france-penguin-island-a-w-evans.uk.md",
+     "size": 807541
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "ameen-rihani-the-book-of-khalid",
    "version": 1,
