@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-02T08:31:18+00:00",
+ "generated_at": "2026-12-02T09:39:48+00:00",
  "books": [
+  {
+   "id": "ambrose-bierce-can-such-things-be",
+   "version": 1,
+   "tag": "ambrose-bierce-can-such-things-be-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ambrose-bierce-can-such-things-be-v1",
+   "date": "2026-12-02T09:39:42Z",
+   "title": "Чи може таке бути?",
+   "author": "Емброз Бірс",
+   "original": "Ambrose Bierce. Can Such Things Be?",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Оповідання"
+   ],
+   "source": "https://standardebooks.org/ebooks/ambrose-bierce/can-such-things-be",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ambrose-bierce-can-such-things-be-v1/ambrose-bierce-can-such-things-be.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "ambrose-bierce-can-such-things-be.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ambrose-bierce-can-such-things-be-v1/ambrose-bierce-can-such-things-be.uk.epub",
+     "size": 647173
+    },
+    {
+     "ext": "md",
+     "name": "ambrose-bierce-can-such-things-be.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ambrose-bierce-can-such-things-be-v1/ambrose-bierce-can-such-things-be.uk.md",
+     "size": 774968
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "algis-budrys-short-fiction",
    "version": 1,
