@@ -1,7 +1,42 @@
 {
  "format": 1,
- "generated_at": "2026-12-01T21:51:06+00:00",
+ "generated_at": "2026-12-02T00:49:19+00:00",
  "books": [
+  {
+   "id": "aldous-huxley-point-counter-point",
+   "version": 1,
+   "tag": "aldous-huxley-point-counter-point-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/aldous-huxley-point-counter-point-v1",
+   "date": "2026-12-02T00:49:14Z",
+   "title": "Точка — протиточка",
+   "author": "Олдос Гакслі",
+   "original": "Aldous Huxley. Point Counter Point",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/aldous-huxley/point-counter-point",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aldous-huxley-point-counter-point-v1/aldous-huxley-point-counter-point.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "aldous-huxley-point-counter-point.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aldous-huxley-point-counter-point-v1/aldous-huxley-point-counter-point.uk.epub",
+     "size": 1136772
+    },
+    {
+     "ext": "md",
+     "name": "aldous-huxley-point-counter-point.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aldous-huxley-point-counter-point-v1/aldous-huxley-point-counter-point.uk.md",
+     "size": 1728021
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "aldous-huxley-antic-hay",
    "version": 1,
