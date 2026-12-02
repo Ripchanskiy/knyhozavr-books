@@ -1,7 +1,44 @@
 {
  "format": 1,
- "generated_at": "2026-12-02T20:55:32+00:00",
+ "generated_at": "2026-12-02T21:31:34+00:00",
  "books": [
+  {
+   "id": "andre-norton-short-fiction",
+   "version": 1,
+   "tag": "andre-norton-short-fiction-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/andre-norton-short-fiction-v1",
+   "date": "2026-12-02T21:31:29Z",
+   "title": "Коротка проза",
+   "author": "Андре Нортон",
+   "original": "Andre Norton. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика",
+    "Оповідання"
+   ],
+   "source": "https://standardebooks.org/ebooks/andre-norton/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-short-fiction-v1/andre-norton-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "andre-norton-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-short-fiction-v1/andre-norton-short-fiction.uk.epub",
+     "size": 646100
+    },
+    {
+     "ext": "md",
+     "name": "andre-norton-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-short-fiction-v1/andre-norton-short-fiction.uk.md",
+     "size": 234112
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "andre-norton-ralestone-luck",
    "version": 1,
