@@ -1,7 +1,44 @@
 {
  "format": 1,
- "generated_at": "2026-12-02T18:05:11+00:00",
+ "generated_at": "2026-12-02T19:15:47+00:00",
  "books": [
+  {
+   "id": "andre-norton-key-out-of-time",
+   "version": 1,
+   "tag": "andre-norton-key-out-of-time-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/andre-norton-key-out-of-time-v1",
+   "date": "2026-12-02T18:05:07Z",
+   "title": "Ключ поза часом",
+   "author": "Андре Нортон",
+   "original": "Andre Norton. Key Out of Time",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика",
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/andre-norton/key-out-of-time",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-key-out-of-time-v1/andre-norton-key-out-of-time.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "andre-norton-key-out-of-time.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-key-out-of-time-v1/andre-norton-key-out-of-time.uk.epub",
+     "size": 669889
+    },
+    {
+     "ext": "md",
+     "name": "andre-norton-key-out-of-time.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-key-out-of-time-v1/andre-norton-key-out-of-time.uk.md",
+     "size": 557662
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "anatole-france-penguin-island-a-w-evans",
    "version": 1,
