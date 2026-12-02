@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-02T13:02:06+00:00",
+ "generated_at": "2026-12-02T13:29:10+00:00",
  "books": [
+  {
+   "id": "ameen-rihani-poetry",
+   "version": 1,
+   "tag": "ameen-rihani-poetry-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ameen-rihani-poetry-v1",
+   "date": "2026-12-02T13:29:06Z",
+   "title": "Поезія",
+   "author": "Амін Ріхані",
+   "original": "Ameen Rihani. Poetry",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Поезія"
+   ],
+   "source": "https://standardebooks.org/ebooks/ameen-rihani/poetry",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ameen-rihani-poetry-v1/ameen-rihani-poetry.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "ameen-rihani-poetry.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ameen-rihani-poetry-v1/ameen-rihani-poetry.uk.epub",
+     "size": 603535
+    },
+    {
+     "ext": "md",
+     "name": "ameen-rihani-poetry.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ameen-rihani-poetry-v1/ameen-rihani-poetry.uk.md",
+     "size": 183546
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "ambrose-bierce-poetry",
    "version": 1,
