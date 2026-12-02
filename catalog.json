@@ -1,7 +1,44 @@
 {
  "format": 1,
- "generated_at": "2026-12-02T06:45:14+00:00",
+ "generated_at": "2026-12-02T08:31:18+00:00",
  "books": [
+  {
+   "id": "algis-budrys-short-fiction",
+   "version": 1,
+   "tag": "algis-budrys-short-fiction-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/algis-budrys-short-fiction-v1",
+   "date": "2026-12-02T08:31:12Z",
+   "title": "Коротка проза",
+   "author": "Алгіс Будриc",
+   "original": "Algis Budrys. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика",
+    "Оповідання"
+   ],
+   "source": "https://standardebooks.org/ebooks/algis-budrys/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/algis-budrys-short-fiction-v1/algis-budrys-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "algis-budrys-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/algis-budrys-short-fiction-v1/algis-budrys-short-fiction.uk.epub",
+     "size": 710800
+    },
+    {
+     "ext": "md",
+     "name": "algis-budrys-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/algis-budrys-short-fiction-v1/algis-budrys-short-fiction.uk.md",
+     "size": 652391
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "alexander-mackenzie-journals",
    "version": 1,
@@ -15,6 +52,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Подорожі"
    ],
@@ -50,6 +88,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Нон-фікшн"
    ],
@@ -85,6 +124,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Подорожі"
    ],
@@ -120,6 +160,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Художня проза"
    ],
@@ -155,6 +196,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Художня проза"
    ],
@@ -190,6 +232,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Гумор",
     "Сатира"
@@ -226,6 +269,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Детектив"
    ],
@@ -261,6 +305,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Наукова фантастика"
    ],
@@ -296,6 +341,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Історичний роман",
     "Релігія"
@@ -332,6 +378,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Пригоди"
    ],
@@ -367,6 +414,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Сатира"
    ],
@@ -402,6 +450,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Біографія"
    ],
@@ -437,6 +486,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Поезія"
    ],
@@ -472,6 +522,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Гумор"
    ],
@@ -507,6 +558,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Художня проза"
    ],
@@ -542,6 +594,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Детектив",
     "Сатира"
@@ -578,6 +631,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Філософія",
     "Релігія"
@@ -614,6 +668,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Гумор",
     "Драма"
@@ -650,6 +705,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Любовний роман"
    ],
@@ -685,6 +741,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Детектив"
    ],
@@ -720,6 +777,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Художня проза"
    ],
@@ -755,6 +813,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Детектив"
    ],
@@ -790,6 +849,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Детектив",
     "Подорожі"
@@ -826,6 +886,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Детектив"
    ],
@@ -861,6 +922,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Детектив"
    ],
@@ -896,6 +958,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Детектив"
    ],
@@ -931,6 +994,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Детектив",
     "Пригоди"
@@ -967,6 +1031,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Детектив"
    ],
@@ -1002,6 +1067,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Детектив"
    ],
@@ -1037,6 +1103,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Художня проза"
    ],
@@ -1072,6 +1139,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Художня проза"
    ],
@@ -1107,6 +1175,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Нон-фікшн"
    ],
@@ -1142,6 +1211,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Детектив"
    ],
@@ -1177,6 +1247,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Пригоди"
    ],
@@ -1212,6 +1283,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Художня проза"
    ],
@@ -1247,6 +1319,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Художня проза"
    ],
@@ -1282,6 +1355,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Детектив"
    ],
@@ -1317,6 +1391,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Біографія"
    ],
@@ -1352,6 +1427,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Історичний роман"
    ],
@@ -1387,6 +1463,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Художня проза"
    ],
@@ -1422,6 +1499,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Художня проза"
    ],
@@ -1457,6 +1535,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Історичний роман"
    ],
@@ -1492,6 +1571,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Пригоди",
     "Наукова фантастика"
@@ -1528,6 +1608,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Історичний роман"
    ],
@@ -1563,6 +1644,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Пригоди"
    ],
@@ -1598,6 +1680,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Поезія"
    ],
@@ -1633,6 +1716,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Художня проза"
    ],
@@ -1668,6 +1752,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Художня проза"
    ],
@@ -1703,6 +1788,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Жахи"
    ],
@@ -1738,6 +1824,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Любовний роман",
     "Поезія"
@@ -1774,6 +1861,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Художня проза"
    ],
@@ -1809,6 +1897,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Оповідання"
    ],
@@ -1844,6 +1933,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [],
    "source": "https://standardebooks.org/ebooks/adam-smith/the-wealth-of-nations",
    "notes": "",
@@ -1877,6 +1967,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Художня проза"
    ],
@@ -1912,6 +2003,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Любовний роман",
     "Релігія"
@@ -1948,6 +2040,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Поезія"
    ],
@@ -1983,6 +2076,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Любовний роман"
    ],
@@ -2018,6 +2112,7 @@
    "reviewed": 1,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Художня проза"
    ],
@@ -2053,6 +2148,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Поезія",
     "Релігія"
@@ -2089,6 +2185,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Нон-фікшн"
    ],
@@ -2124,6 +2221,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [],
    "source": "https://standardebooks.org/ebooks/aesop/fables/v-s-vernon-jones",
    "notes": "",
@@ -2157,6 +2255,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Драма"
    ],
@@ -2192,6 +2291,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Драма"
    ],
@@ -2227,6 +2327,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Драма"
    ],
@@ -2262,6 +2363,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Філософія"
    ],
@@ -2297,6 +2399,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Поезія"
    ],
@@ -2332,6 +2435,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Релігія"
    ],
@@ -2367,6 +2471,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Наукова фантастика"
    ],
@@ -2402,6 +2507,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Нон-фікшн"
    ],
@@ -2437,6 +2543,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Детектив"
    ],
@@ -2472,6 +2579,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Пригоди",
     "Любовний роман"
@@ -2508,6 +2616,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Художня проза"
    ],
@@ -2543,6 +2652,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Детектив"
    ],
@@ -2578,6 +2688,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Детектив"
    ],
@@ -2613,6 +2724,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Детектив"
    ],
@@ -2648,6 +2760,7 @@
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
+   "thanks": "",
    "categories": [
     "Художня проза"
    ],
