@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-02T22:34:28+00:00",
+ "generated_at": "2026-12-02T23:24:02+00:00",
  "books": [
+  {
+   "id": "andre-norton-star-hunter",
+   "version": 1,
+   "tag": "andre-norton-star-hunter-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/andre-norton-star-hunter-v1",
+   "date": "2026-12-02T23:23:58Z",
+   "title": "Мисливець на зірки",
+   "author": "Андре Нортон",
+   "original": "Andre Norton. Star Hunter",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/andre-norton/star-hunter",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-star-hunter-v1/andre-norton-star-hunter.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "andre-norton-star-hunter.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-star-hunter-v1/andre-norton-star-hunter.uk.epub",
+     "size": 1044966
+    },
+    {
+     "ext": "md",
+     "name": "andre-norton-star-hunter.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-star-hunter-v1/andre-norton-star-hunter.uk.md",
+     "size": 339043
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "andre-norton-star-born",
    "version": 1,
