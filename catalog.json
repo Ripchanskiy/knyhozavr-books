@@ -1,7 +1,42 @@
 {
  "format": 1,
- "generated_at": "2026-12-02T04:05:43+00:00",
+ "generated_at": "2026-12-02T05:46:05+00:00",
  "books": [
+  {
+   "id": "alexander-hamilton-john-jay-james-madison-the-fe",
+   "version": 1,
+   "tag": "alexander-hamilton-john-jay-james-madison-the-fe-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/alexander-hamilton-john-jay-james-madison-the-fe-v1",
+   "date": "2026-12-02T05:46:00Z",
+   "title": "Федераліст",
+   "author": "Олександр Гамільтон, Джон Джей, Джеймс Медісон",
+   "original": "Alexander Hamilton, John Jay, James Madison. The Federalist Papers",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/alexander-hamilton_john-jay_james-madison/the-federalist-papers",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexander-hamilton-john-jay-james-madison-the-fe-v1/alexander-hamilton-john-jay-james-madison-the-fe.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "alexander-hamilton-john-jay-james-madison-the-fe.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexander-hamilton-john-jay-james-madison-the-fe-v1/alexander-hamilton-john-jay-james-madison-the-fe.uk.epub",
+     "size": 1229518
+    },
+    {
+     "ext": "md",
+     "name": "alexander-hamilton-john-jay-james-madison-the-fe.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexander-hamilton-john-jay-james-madison-the-fe-v1/alexander-hamilton-john-jay-james-madison-the-fe.uk.md",
+     "size": 1932873
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "alexander-berkman-the-bolshevik-myth",
    "version": 1,
