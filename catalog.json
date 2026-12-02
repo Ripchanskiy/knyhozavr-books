@@ -1,7 +1,42 @@
 {
  "format": 1,
- "generated_at": "2026-12-02T05:46:05+00:00",
+ "generated_at": "2026-12-02T06:45:14+00:00",
  "books": [
+  {
+   "id": "alexander-mackenzie-journals",
+   "version": 1,
+   "tag": "alexander-mackenzie-journals-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/alexander-mackenzie-journals-v1",
+   "date": "2026-12-02T06:45:09Z",
+   "title": "Щоденники",
+   "author": "Олександр Маккензі",
+   "original": "Alexander Mackenzie. Journals",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "categories": [
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/alexander-mackenzie/journals",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexander-mackenzie-journals-v1/alexander-mackenzie-journals.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "alexander-mackenzie-journals.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexander-mackenzie-journals-v1/alexander-mackenzie-journals.uk.epub",
+     "size": 1367885
+    },
+    {
+     "ext": "md",
+     "name": "alexander-mackenzie-journals.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexander-mackenzie-journals-v1/alexander-mackenzie-journals.uk.md",
+     "size": 1117220
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "alexander-hamilton-john-jay-james-madison-the-fe",
    "version": 1,
