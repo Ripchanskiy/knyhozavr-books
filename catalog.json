@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-03T05:28:54+00:00",
+ "generated_at": "2026-12-03T08:47:35+00:00",
  "books": [
+  {
+   "id": "ann-radcliffe-the-mysteries-of-udolpho",
+   "version": 1,
+   "tag": "ann-radcliffe-the-mysteries-of-udolpho-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ann-radcliffe-the-mysteries-of-udolpho-v1",
+   "date": "2026-12-03T08:47:29Z",
+   "title": "Таємниці Удольфо",
+   "author": "Енн Редкліф",
+   "original": "Ann Radcliffe. The Mysteries of Udolpho",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Жахи"
+   ],
+   "source": "https://standardebooks.org/ebooks/ann-radcliffe/the-mysteries-of-udolpho",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ann-radcliffe-the-mysteries-of-udolpho-v1/ann-radcliffe-the-mysteries-of-udolpho.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "ann-radcliffe-the-mysteries-of-udolpho.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ann-radcliffe-the-mysteries-of-udolpho-v1/ann-radcliffe-the-mysteries-of-udolpho.uk.epub",
+     "size": 1385351
+    },
+    {
+     "ext": "md",
+     "name": "ann-radcliffe-the-mysteries-of-udolpho.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ann-radcliffe-the-mysteries-of-udolpho-v1/ann-radcliffe-the-mysteries-of-udolpho.uk.md",
+     "size": 2772033
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "ann-radcliffe-a-sicilian-romance",
    "version": 1,
