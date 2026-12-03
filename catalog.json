@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-03T02:49:42+00:00",
+ "generated_at": "2026-12-03T03:20:28+00:00",
  "books": [
+  {
+   "id": "andre-norton-voodoo-planet",
+   "version": 1,
+   "tag": "andre-norton-voodoo-planet-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/andre-norton-voodoo-planet-v1",
+   "date": "2026-12-03T03:20:23Z",
+   "title": "Планета Вуду",
+   "author": "Андре Нортон",
+   "original": "Andre Norton. Voodoo Planet",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/andre-norton/voodoo-planet",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-voodoo-planet-v1/andre-norton-voodoo-planet.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "andre-norton-voodoo-planet.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-voodoo-planet-v1/andre-norton-voodoo-planet.uk.epub",
+     "size": 688533
+    },
+    {
+     "ext": "md",
+     "name": "andre-norton-voodoo-planet.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-voodoo-planet-v1/andre-norton-voodoo-planet.uk.md",
+     "size": 239435
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "andre-norton-the-time-traders",
    "version": 1,
