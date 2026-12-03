@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-03T09:40:12+00:00",
+ "generated_at": "2026-12-03T13:03:59+00:00",
  "books": [
+  {
+   "id": "anna-katharine-green-hand-and-ring",
+   "version": 1,
+   "tag": "anna-katharine-green-hand-and-ring-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anna-katharine-green-hand-and-ring-v1",
+   "date": "2026-12-03T13:03:52Z",
+   "title": "Рука і перстень",
+   "author": "Анна Кетрін Ґрін",
+   "original": "Anna Katharine Green. Hand and Ring",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/anna-katharine-green/hand-and-ring",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-katharine-green-hand-and-ring-v1/anna-katharine-green-hand-and-ring.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "anna-katharine-green-hand-and-ring.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-katharine-green-hand-and-ring-v1/anna-katharine-green-hand-and-ring.uk.epub",
+     "size": 1114202
+    },
+    {
+     "ext": "md",
+     "name": "anna-katharine-green-hand-and-ring.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-katharine-green-hand-and-ring-v1/anna-katharine-green-hand-and-ring.uk.md",
+     "size": 1359315
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "anna-katharine-green-a-strange-disappearance",
    "version": 1,
