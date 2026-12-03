@@ -1,7 +1,44 @@
 {
  "format": 1,
- "generated_at": "2026-12-03T00:29:29+00:00",
+ "generated_at": "2026-12-03T01:42:53+00:00",
  "books": [
+  {
+   "id": "andre-norton-the-defiant-agents",
+   "version": 1,
+   "tag": "andre-norton-the-defiant-agents-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/andre-norton-the-defiant-agents-v1",
+   "date": "2026-12-03T01:42:48Z",
+   "title": "Агенти-бунтівники",
+   "author": "Андре Нортон",
+   "original": "Andre Norton. The Defiant Agents",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика",
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/andre-norton/the-defiant-agents",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-the-defiant-agents-v1/andre-norton-the-defiant-agents.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "andre-norton-the-defiant-agents.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-the-defiant-agents-v1/andre-norton-the-defiant-agents.uk.epub",
+     "size": 857569
+    },
+    {
+     "ext": "md",
+     "name": "andre-norton-the-defiant-agents.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-the-defiant-agents-v1/andre-norton-the-defiant-agents.uk.md",
+     "size": 564319
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "andre-norton-storm-over-warlock",
    "version": 1,
