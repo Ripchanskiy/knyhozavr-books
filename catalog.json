@@ -1,7 +1,44 @@
 {
  "format": 1,
- "generated_at": "2026-12-03T01:42:53+00:00",
+ "generated_at": "2026-12-03T02:49:42+00:00",
  "books": [
+  {
+   "id": "andre-norton-the-time-traders",
+   "version": 1,
+   "tag": "andre-norton-the-time-traders-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/andre-norton-the-time-traders-v1",
+   "date": "2026-12-03T02:49:37Z",
+   "title": "Торговці часом",
+   "author": "Андре Нортон",
+   "original": "Andre Norton. The Time Traders",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика",
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/andre-norton/the-time-traders",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-the-time-traders-v1/andre-norton-the-time-traders.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "andre-norton-the-time-traders.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-the-time-traders-v1/andre-norton-the-time-traders.uk.epub",
+     "size": 604655
+    },
+    {
+     "ext": "md",
+     "name": "andre-norton-the-time-traders.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-the-time-traders-v1/andre-norton-the-time-traders.uk.md",
+     "size": 614102
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "andre-norton-the-defiant-agents",
    "version": 1,
