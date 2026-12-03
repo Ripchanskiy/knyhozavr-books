@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-02T23:24:02+00:00",
+ "generated_at": "2026-12-03T00:29:29+00:00",
  "books": [
+  {
+   "id": "andre-norton-storm-over-warlock",
+   "version": 1,
+   "tag": "andre-norton-storm-over-warlock-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/andre-norton-storm-over-warlock-v1",
+   "date": "2026-12-03T00:29:25Z",
+   "title": "Буря над Варлоком",
+   "author": "Андре Нортон",
+   "original": "Andre Norton. Storm Over Warlock",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/andre-norton/storm-over-warlock",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-storm-over-warlock-v1/andre-norton-storm-over-warlock.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "andre-norton-storm-over-warlock.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-storm-over-warlock-v1/andre-norton-storm-over-warlock.uk.epub",
+     "size": 690564
+    },
+    {
+     "ext": "md",
+     "name": "andre-norton-storm-over-warlock.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-storm-over-warlock-v1/andre-norton-storm-over-warlock.uk.md",
+     "size": 612072
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "andre-norton-star-hunter",
    "version": 1,
