@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-03T04:53:11+00:00",
+ "generated_at": "2026-12-03T05:28:54+00:00",
  "books": [
+  {
+   "id": "ann-radcliffe-a-sicilian-romance",
+   "version": 1,
+   "tag": "ann-radcliffe-a-sicilian-romance-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ann-radcliffe-a-sicilian-romance-v1",
+   "date": "2026-12-03T05:28:50Z",
+   "title": "Сицилійський роман",
+   "author": "Енн Редкліф",
+   "original": "Ann Radcliffe. A Sicilian Romance",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/ann-radcliffe/a-sicilian-romance",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ann-radcliffe-a-sicilian-romance-v1/ann-radcliffe-a-sicilian-romance.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "ann-radcliffe-a-sicilian-romance.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ann-radcliffe-a-sicilian-romance-v1/ann-radcliffe-a-sicilian-romance.uk.epub",
+     "size": 638786
+    },
+    {
+     "ext": "md",
+     "name": "ann-radcliffe-a-sicilian-romance.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ann-radcliffe-a-sicilian-romance-v1/ann-radcliffe-a-sicilian-romance.uk.md",
+     "size": 653940
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "anita-loos-gentlemen-prefer-blondes",
    "version": 1,
