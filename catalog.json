@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-03T04:33:33+00:00",
+ "generated_at": "2026-12-03T04:53:11+00:00",
  "books": [
+  {
+   "id": "anita-loos-gentlemen-prefer-blondes",
+   "version": 1,
+   "tag": "anita-loos-gentlemen-prefer-blondes-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anita-loos-gentlemen-prefer-blondes-v1",
+   "date": "2026-12-03T04:53:06Z",
+   "title": "Джентльмени віддають перевагу блондинкам",
+   "author": "Аніта Лус",
+   "original": "Anita Loos. Gentlemen Prefer Blondes",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/anita-loos/gentlemen-prefer-blondes",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anita-loos-gentlemen-prefer-blondes-v1/anita-loos-gentlemen-prefer-blondes.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "anita-loos-gentlemen-prefer-blondes.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anita-loos-gentlemen-prefer-blondes-v1/anita-loos-gentlemen-prefer-blondes.uk.epub",
+     "size": 686528
+    },
+    {
+     "ext": "md",
+     "name": "anita-loos-gentlemen-prefer-blondes.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anita-loos-gentlemen-prefer-blondes-v1/anita-loos-gentlemen-prefer-blondes.uk.md",
+     "size": 338541
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "angela-brazil-a-popular-schoolgirl",
    "version": 1,
