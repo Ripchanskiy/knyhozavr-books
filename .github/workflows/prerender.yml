@@ -24,8 +24,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - run: cp sitemap.xml "$RUNNER_TEMP/sitemap.old.xml" 2>/dev/null || true  # for IndexNow: what changed
       - run: python .github/scripts/prerender.py
       - name: Commit if changed
+        id: commit
         run: |
           git add -A  # index.html, sitemap.xml, robots.txt and the books' and authors' pages (made or removed)
           if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
@@ -34,3 +36,9 @@ jobs:
           git commit -m "Prerender the book list (catalog.json changed)"
           git pull --rebase --quiet  # the app may have pushed a newer catalog.json meanwhile: that push runs us again
           git push
+          echo "pushed=1" >> "$GITHUB_OUTPUT"
+      - name: Tell search engines (IndexNow)
+        if: steps.commit.outputs.pushed == '1'
+        run: |
+          sleep 90  # GitHub Pages publishes the push first: the new pages must be there when a crawler comes
+          python .github/scripts/indexnow.py "$RUNNER_TEMP/sitemap.old.xml" sitemap.xml
