@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-03T08:47:35+00:00",
+ "generated_at": "2026-12-03T09:40:12+00:00",
  "books": [
+  {
+   "id": "anna-katharine-green-a-strange-disappearance",
+   "version": 1,
+   "tag": "anna-katharine-green-a-strange-disappearance-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anna-katharine-green-a-strange-disappearance-v1",
+   "date": "2026-12-03T09:40:07Z",
+   "title": "Дивне зникнення",
+   "author": "Анна Кетрін Ґрін",
+   "original": "Anna Katharine Green. A Strange Disappearance",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/anna-katharine-green/a-strange-disappearance",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-katharine-green-a-strange-disappearance-v1/anna-katharine-green-a-strange-disappearance.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "anna-katharine-green-a-strange-disappearance.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-katharine-green-a-strange-disappearance-v1/anna-katharine-green-a-strange-disappearance.uk.epub",
+     "size": 660968
+    },
+    {
+     "ext": "md",
+     "name": "anna-katharine-green-a-strange-disappearance.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-katharine-green-a-strange-disappearance-v1/anna-katharine-green-a-strange-disappearance.uk.md",
+     "size": 480488
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "ann-radcliffe-the-mysteries-of-udolpho",
    "version": 1,
