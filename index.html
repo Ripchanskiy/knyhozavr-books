@@ -2,6 +2,7 @@
 <html lang="uk">
 <head>
 <meta charset="utf-8">
+<base href="/"><!-- a book's own page lives at /book/<id>/: links and files resolve from the site root -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Книгозавр — класика українською: безкоштовні книжки EPUB</title>
 <meta name="description" content="Українські переклади класики, якої ще немає українською: детективи, пригоди, фантастика, історичні романи, філософія. EPUB і Markdown, безкоштовно, без реєстрації й реклами.">
@@ -112,6 +113,8 @@ h2 {
   aspect-ratio: 2 / 3; object-fit: cover; display: block; background: var(--line);
 }
 .author { margin: 4px 0 0; font-size: 17px; }
+.author-link { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.author-link:hover { color: var(--accent); text-decoration-color: currentColor; }
 .original { margin: 2px 0 0; font-size: 14px; color: var(--muted); font-style: italic; }
 
 .search { position: relative; margin: 0 0 16px; }
@@ -1169,6 +1172,7 @@ function group(releases) {
       reviewed: Number(meta.reviewed) || 0, // approved human edits; 0 (or an older release): machine only
       complete: meta.complete === true,
       reviewers: Array.isArray(meta.reviewers) ? meta.reviewers.map(String) : [],
+      thanks: typeof meta.thanks === "string" ? meta.thanks : "",
       categories: Array.isArray(meta.categories) ? meta.categories.map(String) : [],
       source: /^https:\/\//.test(meta.source || "") ? meta.source : "", // the original's page
       date: new Date(r.published_at || r.created_at),
@@ -1243,11 +1247,60 @@ function fileButtons(v, primary) {
     }, `⬇ ${a.ext.toUpperCase()}`, el("small", {}, size(a.size)))));
 }
 
-/** A link to this one book: ?book=<id> (shown alone, with "← Усі книжки"). */
+// A book's own page, by author like Standard Ebooks: /agatha-christie/the-secret-of-chimneys/ (/book/<id>/ for a
+// book from elsewhere); an author's page: /agatha-christie/. Static pages made by prerender.py (same rule), so
+// search engines index every book and author.
+const SE_EBOOK = /^https?:\/\/(?:www\.)?standardebooks\.org\/ebooks\/([a-z0-9-]+)\/([a-z0-9-]+)/;
+
+const NO_AUTHOR = new Set(["anonymous", "various-authors"]); // not one person: no author page
+
+function authorSlug(b) {
+  const slug = SE_EBOOK.exec(b.versions[0].source || "")?.[1] || "";
+  return NO_AUTHOR.has(slug) ? "" : slug;
+}
+
+function bookPath(b) {
+  const m = SE_EBOOK.exec(b.versions?.[0]?.source || "");
+  return m ? `${m[1]}/${m[2]}` : `book/${b.id}`;
+}
+
 function bookUrl(b) {
-  const u = new URL(location.pathname, location.origin);
-  u.searchParams.set("book", b.id);
-  return u.toString();
+  return new URL(`/${bookPath(b)}/`, location.origin).toString();
+}
+
+function authorUrl(slug) {
+  return new URL(`/${slug}/`, location.origin).toString();
+}
+
+/** What the address shows: one book, one author's books, or all (the older ?book=<id> still opens its book). */
+function readRoute() {
+  const old = new URLSearchParams(location.search).get("book");
+  const path = location.pathname.replace(/^\/+|\/+$/g, "");
+  only = ""; author = "";
+  if (old && allBooks.some((b) => b.id === old)) {
+    only = old;
+    history.replaceState(null, "", bookUrl(allBooks.find((b) => b.id === old))); // show the new address
+  } else if (path.includes("/")) {
+    only = allBooks.find((b) => bookPath(b) === path)?.id || "";
+  } else if (path) {
+    author = allBooks.some((b) => authorSlug(b) === path) ? path : "";
+  }
+}
+
+function openAuthor(slug) {
+  only = ""; author = slug;
+  document.getElementById("q").value = "";
+  category = "";
+  history.pushState(null, "", authorUrl(slug));
+  renderCategories();
+  show();
+  window.scrollTo({ top: document.getElementById("books").offsetTop - 16 });
+}
+
+/** Tell search engines which address is the real one: the book's own page, or the site itself. */
+function setCanonical(url) {
+  document.querySelector('link[rel="canonical"]')?.setAttribute("href", url);
+  document.querySelector('meta[property="og:url"]')?.setAttribute("content", url);
 }
 
 function bookLink(b, ...children) {
@@ -1255,7 +1308,7 @@ function bookLink(b, ...children) {
   a.addEventListener("click", (e) => {
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return; // a new tab: let the browser do it
     e.preventDefault();
-    only = b.id;
+    only = b.id; author = "";
     history.pushState(null, "", bookUrl(b));
     show();
     window.scrollTo({ top: document.getElementById("books").offsetTop - 16 });
@@ -1285,13 +1338,25 @@ function shareButton(b, last) {
   return btn;
 }
 
+function authorLink(slug, ...children) {
+  const a = el("a", { class: "author-link", href: authorUrl(slug), title: "Усі книжки цього автора" }, ...children);
+  a.addEventListener("click", (e) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+    e.preventDefault();
+    openAuthor(slug);
+  });
+  return a;
+}
+
 function bookCard(b, q) {
   const [last] = b.versions; // readers get the newest version; older ones stay in GitHub Releases
   const cover = b.versions.find((v) => v.cover)?.cover;
   const body = el("div", {},
     el("div", { class: "book-head" },
       el("h3", {}, bookLink(b, highlight(last.title, q))), shareButton(b, last)),
-    last.author && el("p", { class: "author" }, highlight(last.author, q)),
+    last.author && el("p", { class: "author" }, authorSlug(b) && author !== authorSlug(b)
+      ? authorLink(authorSlug(b), highlight(last.author, q))
+      : highlight(last.author, q)),
     last.original && last.original !== `${last.author}. ${last.title}` &&
       el("p", { class: "original", lang: "en" }, highlight(last.original, q)),
     el("p", { class: "meta" },
@@ -1300,6 +1365,7 @@ function bookCard(b, q) {
       el("a", { href: last.source, target: "_blank", rel: "noopener" }, sourceName(last.source)), " ↗"),
     last.models && el("p", { class: "meta" }, `Машинний переклад: ${last.models}`),
     last.reviewers.length ? el("p", { class: "meta" }, `Вичитали: ${last.reviewers.join(", ")}`) : null,
+    last.thanks ? el("p", { class: "meta thanks" }, last.thanks) : null,
     (reviewTag(last) || last.categories.length) ? el("p", { class: "tags" },
       reviewTag(last),
       ...last.categories.map((c) => el("span", { class: "tag" }, c))) : null,
@@ -1324,6 +1390,7 @@ function fromCatalog(catalog) {
       title: b.title || b.id, author: b.author || "", original: b.original || "", models: b.models || "",
       reviewed: Number(b.reviewed) || 0, categories: (b.categories || []).map(String),
       complete: b.complete === true, reviewers: (b.reviewers || []).map(String),
+      thanks: typeof b.thanks === "string" ? b.thanks : "",
       source: /^https:\/\//.test(b.source || "") ? b.source : "", notes: b.notes || "",
       cover: b.cover ? { url: b.cover } : undefined,
       assets: b.files || [],
@@ -1333,6 +1400,7 @@ function fromCatalog(catalog) {
 
 function render(books) {
   allBooks = books;
+  readRoute();
   renderCategories();
   document.getElementById("search-box").hidden = allBooks.length < 2; // nothing to search among 0–1 books
   show();
@@ -1346,17 +1414,35 @@ function show() {
     return root.replaceChildren(el("div", { class: "state" }, "Перші книжки ще вичитуються. Загляньте трохи згодом."));
   }
   if (only && !allBooks.some((b) => b.id === only)) only = ""; // an old or mistyped link: show all
+  if (author) { // /<author>/: their books
+    const theirs = allBooks.filter((b) => authorSlug(b) === author);
+    const name = theirs[0].versions[0].author || author;
+    document.title = `${name}: книжки українською | Книгозавр`;
+    setCanonical(authorUrl(author));
+    root.replaceChildren(...theirs.map((b) => bookCard(b, "")));
+    const all = el("a", { href: "/" }, "Усі книжки");
+    all.addEventListener("click", (e) => { e.preventDefault(); showAll(); });
+    found.replaceChildren("← ", all, ` · ${name}: ${theirs.length}`);
+    document.getElementById("pager").hidden = true;
+    return;
+  }
   if (only) { // ?book=<id>: a link to one book (from the Telegram channel)
     const one = allBooks.find((b) => b.id === only);
-    document.title = `${one.versions[0].title} — Книгозавр`;
+    const v = one.versions[0];
+    document.title = `${v.title}${v.author ? ` — ${v.author}` : ""} | Книгозавр`; // as on the book's own page
+    setCanonical(bookUrl(one));
     root.replaceChildren(bookCard(one, ""));
-    const all = el("a", { href: "./" }, "Усі книжки");
+    const all = el("a", { href: "/" }, "Усі книжки");
     all.addEventListener("click", (e) => { e.preventDefault(); showAll(); });
-    found.replaceChildren("← ", all);
+    const slug = authorSlug(one);
+    const theirs = slug ? allBooks.filter((b) => authorSlug(b) === slug).length : 0;
+    found.replaceChildren("← ", all, ...(theirs > 1
+      ? [" · ", authorLink(slug, `Усі книжки автора: ${one.versions[0].author || slug} (${theirs})`)] : []));
     document.getElementById("pager").hidden = true;
     return;
   }
   document.title = baseTitle;
+  setCanonical(new URL("/", location.origin).toString());
   const q = norm(document.getElementById("q").value);
   const books = allBooks.filter((b) => (!q || searchText(b).includes(q))
     && (!category || b.versions[0].categories.includes(category)));
@@ -1373,14 +1459,12 @@ function show() {
 }
 
 const PAGE = 10; // books per page
-let only = new URLSearchParams(location.search).get("book") || "";
-const baseTitle = document.title;
+let only = "", author = ""; // one book's id / one author's slug, from the address once the books are loaded
+const baseTitle = "Книгозавр — класика українською: безкоштовні книжки EPUB"; // not document.title: a book's page has its own
 
 function showAll() {
-  only = "";
-  const u = new URL(location.href);
-  u.searchParams.delete("book");
-  history.pushState(null, "", u);
+  only = ""; author = "";
+  history.pushState(null, "", "/");
   show();
 }
 let page = pageFromUrl(), shownFor = null;
@@ -1444,18 +1528,16 @@ function pageQuery(n) {
 addEventListener("popstate", () => {
   page = pageFromUrl();
   category = new URLSearchParams(location.search).get("category") || "";
-  only = new URLSearchParams(location.search).get("book") || "";
+  readRoute();
   shownFor = `${norm(document.getElementById("q").value)}|${category}`; // Back must not reset the page
   renderCategories();
   show();
 });
 
 document.getElementById("q").addEventListener("input", () => {
-  if (only) { // typing a search leaves the one-book view
-    only = "";
-    const u = new URL(location.href);
-    u.searchParams.delete("book");
-    history.replaceState(null, "", u);
+  if (only || author) { // typing a search leaves the one-book / one-author view
+    only = ""; author = "";
+    history.replaceState(null, "", "/");
   }
   show();
 });
@@ -1472,8 +1554,9 @@ function renderCategories() {
     const b = el("button", { type: "button", class: "chip", "aria-pressed": String(category === value) }, label);
     b.addEventListener("click", () => {
       category = category === value ? "" : value;
-      only = ""; // a category leaves the one-book view
+      only = ""; author = ""; // a category leaves the one-book / one-author view
       const u = new URL(location.href);
+      u.pathname = "/"; // from a book's own page back to the list
       u.searchParams.delete("book");
       if (category) u.searchParams.set("category", category); else u.searchParams.delete("category");
       history.replaceState(null, "", u);

@@ -139,6 +139,15 @@ def ok(r: dict) -> dict:
     return r
 
 
+SE_EBOOK = re.compile(r"^https?://(?:www\.)?standardebooks\.org/ebooks/([a-z0-9-]+)/([a-z0-9-]+)")
+
+
+def book_path(book: str, source: str) -> str:
+    """The book's page on the site, by author like Standard Ebooks (the same rule as prerender.py)."""
+    m = SE_EBOOK.match(source)
+    return f"{m[1]}/{m[2]}" if m else f"book/{urllib.parse.quote(book)}"
+
+
 def post(rel: dict, bot: str, default_chat: str, site: str) -> None:
     tag = rel["tag_name"]
     meta, notes = meta_and_notes(rel.get("body") or "")
@@ -157,7 +166,7 @@ def post(rel: dict, bot: str, default_chat: str, site: str) -> None:
         sys.exit(f"{tag}: the release has no EPUB")
     cover = next((n for n in assets if re.search(r"\.cover\.(jpe?g|png|webp)$", n)), None)
 
-    link = f"{site}?book={urllib.parse.quote(book)}"
+    link = f"{site}{book_path(book, meta.get('source') or '')}/"
     buttons = json.dumps({"inline_keyboard": [[{"text": t["site"], "url": link}]]},
                          ensure_ascii=False)
     text = caption(meta, notes, tag)

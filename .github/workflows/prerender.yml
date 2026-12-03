@@ -27,7 +27,7 @@ jobs:
       - run: python .github/scripts/prerender.py
       - name: Commit if changed
         run: |
-          git add index.html sitemap.xml robots.txt
+          git add -A  # index.html, sitemap.xml, robots.txt and the books' and authors' pages (made or removed)
           if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898828+github-actions[bot]@users.noreply.github.com"
