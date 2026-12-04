@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-04T19:43:31+00:00",
+ "generated_at": "2026-12-04T19:43:58+00:00",
  "books": [
+  {
+   "id": "alexandre-dumas-the-wolf-leader-alfred-allinson",
+   "version": 2,
+   "tag": "alexandre-dumas-the-wolf-leader-alfred-allinson-v2",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/alexandre-dumas-the-wolf-leader-alfred-allinson-v2",
+   "date": "2026-12-04T19:43:50Z",
+   "title": "Ватажок вовків",
+   "author": "Александр Дюма",
+   "original": "Alexandre Dumas. The Wolf-Leader",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/alexandre-dumas/the-wolf-leader/alfred-allinson",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexandre-dumas-the-wolf-leader-alfred-allinson-v2/alexandre-dumas-the-wolf-leader-alfred-allinson.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "alexandre-dumas-the-wolf-leader-alfred-allinson.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexandre-dumas-the-wolf-leader-alfred-allinson-v2/alexandre-dumas-the-wolf-leader-alfred-allinson.uk.epub",
+     "size": 726367
+    },
+    {
+     "ext": "md",
+     "name": "alexandre-dumas-the-wolf-leader-alfred-allinson.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexandre-dumas-the-wolf-leader-alfred-allinson-v2/alexandre-dumas-the-wolf-leader-alfred-allinson.uk.md",
+     "size": 781295
+    }
+   ],
+   "versions": 2
+  },
   {
    "id": "anna-katharine-green-hand-and-ring",
    "version": 1,
@@ -2604,42 +2640,6 @@
      "name": "alfred-lord-tennyson-idylls-of-the-king.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alfred-lord-tennyson-idylls-of-the-king-v1/alfred-lord-tennyson-idylls-of-the-king.uk.md",
      "size": 825341
-    }
-   ],
-   "versions": 1
-  },
-  {
-   "id": "alexandre-dumas-the-wolf-leader-alfred-allinson",
-   "version": 1,
-   "tag": "alexandre-dumas-the-wolf-leader-alfred-allinson-v1",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/alexandre-dumas-the-wolf-leader-alfred-allinson-v1",
-   "date": "2026-11-27T08:14:43Z",
-   "title": "Ватажок вовків",
-   "author": "Александр Дюма",
-   "original": "Alexandre Dumas. The Wolf-Leader",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Художня проза"
-   ],
-   "source": "https://standardebooks.org/ebooks/alexandre-dumas/the-wolf-leader/alfred-allinson",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexandre-dumas-the-wolf-leader-alfred-allinson-v1/alexandre-dumas-the-wolf-leader-alfred-allinson.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "alexandre-dumas-the-wolf-leader-alfred-allinson.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexandre-dumas-the-wolf-leader-alfred-allinson-v1/alexandre-dumas-the-wolf-leader-alfred-allinson.uk.epub",
-     "size": 726367
-    },
-    {
-     "ext": "md",
-     "name": "alexandre-dumas-the-wolf-leader-alfred-allinson.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexandre-dumas-the-wolf-leader-alfred-allinson-v1/alexandre-dumas-the-wolf-leader-alfred-allinson.uk.md",
-     "size": 781295
     }
    ],
    "versions": 1
