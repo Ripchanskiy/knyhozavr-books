@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-03T13:03:59+00:00",
+ "generated_at": "2026-12-04T19:43:31+00:00",
  "books": [
   {
    "id": "anna-katharine-green-hand-and-ring",
@@ -2614,7 +2614,7 @@
    "tag": "alexandre-dumas-the-wolf-leader-alfred-allinson-v1",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/alexandre-dumas-the-wolf-leader-alfred-allinson-v1",
    "date": "2026-11-27T08:14:43Z",
-   "title": "Вожак вовків",
+   "title": "Ватажок вовків",
    "author": "Александр Дюма",
    "original": "Alexandre Dumas. The Wolf-Leader",
    "models": "MamayLM 27B",
@@ -2633,13 +2633,13 @@
      "ext": "epub",
      "name": "alexandre-dumas-the-wolf-leader-alfred-allinson.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexandre-dumas-the-wolf-leader-alfred-allinson-v1/alexandre-dumas-the-wolf-leader-alfred-allinson.uk.epub",
-     "size": 726314
+     "size": 726367
     },
     {
      "ext": "md",
      "name": "alexandre-dumas-the-wolf-leader-alfred-allinson.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexandre-dumas-the-wolf-leader-alfred-allinson-v1/alexandre-dumas-the-wolf-leader-alfred-allinson.uk.md",
-     "size": 781190
+     "size": 781295
     }
    ],
    "versions": 1
