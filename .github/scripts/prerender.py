@@ -233,9 +233,16 @@ def sitemap(books: list[dict], updated: str) -> str:
 
 
 def short_models(models: str) -> str:
-    """As index.html's modelNames: "MamayLM 27B, MamayLM 12B (399 абз.)" -> "MamayLM 27B, MamayLM 12B"."""
-    names = [re.sub(r"\s*\(.*?\)", "", m).strip() for m in models.split(",")]
-    return ", ".join(dict.fromkeys(n for n in names if n)) or models
+    """As index.html's shortModels: "MamayLM 27B" -> "MamayLM (27B)", both sizes -> "MamayLM (27B, 12B)"."""
+    sizes: dict[str, list[str]] = {}
+    for m in models.split(","):
+        name, *rest = re.sub(r"\s*\(.*?\)", "", m).split() or [""]
+        if not name:
+            continue
+        z = sizes.setdefault(name, [])
+        if rest and " ".join(rest) not in z:
+            z.append(" ".join(rest))
+    return ", ".join(f"{n} ({', '.join(z)})" if z else n for n, z in sizes.items()) or models
 
 
 def tier(b: dict) -> int:
