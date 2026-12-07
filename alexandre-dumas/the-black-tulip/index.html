@@ -150,8 +150,10 @@ button.btn { font: inherit; font-weight: 600; }
 }
 .meta { margin: 6px 0 0; font-size: 14px; color: var(--muted); }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; }
+.tags + .tags { margin-top: 6px; }
 .tag.ok { background: var(--accent); color: var(--accent-text); }
 .tag.part { background: transparent; border: 1px solid var(--accent); color: var(--accent); }
+.tag.model { background: transparent; border: 1px solid var(--line); color: var(--muted); }
 .cats { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; }
 .chip {
   font: inherit; font-size: 14px; padding: 6px 14px; border-radius: 999px; cursor: pointer;
@@ -298,7 +300,7 @@ footer { padding: 16px 0 48px; color: var(--muted); font-size: 14px; text-align:
 <p class="pre-author"><a href="/alexandre-dumas/">Александр Дюма</a></p>
 <p class="pre-original" lang="en">Оригінал: Alexandre Dumas. The Black Tulip</p>
 <p class="pre-cats">Художня проза</p>
-<p class="pre-status">Машинний переклад (MamayLM), вичитка триває. Версія 1.</p>
+<p class="pre-status">Машинний переклад (MamayLM 27B), вичитка триває. Версія 1.</p>
 <p>Завантажити: <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexandre-dumas-the-black-tulip-p-f-collier-and-v1/alexandre-dumas-the-black-tulip-p-f-collier-and.uk.epub">EPUB</a> (783 КБ), <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexandre-dumas-the-black-tulip-p-f-collier-and-v1/alexandre-dumas-the-black-tulip-p-f-collier-and.uk.md">MD</a> (672 КБ)</p>
 </article>
 <!-- /prerender:books -->
@@ -424,11 +426,9 @@ function group(releases) {
     .sort((a, b) => b.versions[0].date - a.versions[0].date);
 }
 
-// Readers see the model's name only: "MamayLM 27B, MamayLM 12B" -> "MamayLM" (the sizes stay in the release
-// data: they order the books on the site)
-function shortModels(models) {
-  const names = models.split(/,\s*/).map((m) => m.trim().split(/\s+/)[0]).filter(Boolean);
-  return [...new Set(names)].join(", ") || models;
+// The models that translated the book, one tag each: "MamayLM 27B, MamayLM 12B (399 абз.)" -> both names
+function modelNames(models) {
+  return [...new Set(models.split(/,\s*/).map((m) => m.replace(/\s*\(.*?\)\s*/g, " ").trim()).filter(Boolean))];
 }
 
 // Three states: machine only (no tag), some human edits, read through by people (a validator says so).
@@ -599,9 +599,10 @@ function bookCard(b, q) {
       dateFmt.format(last.date)),
     last.source && el("p", { class: "meta" }, "Оригінал: ",
       el("a", { href: last.source, target: "_blank", rel: "noopener" }, sourceName(last.source)), " ↗"),
-    last.models && el("p", { class: "meta" }, `Машинний переклад: ${shortModels(last.models)}`),
     last.reviewers.length ? el("p", { class: "meta" }, `Вичитали: ${last.reviewers.join(", ")}`) : null,
     last.thanks ? el("p", { class: "meta thanks" }, last.thanks) : null,
+    last.models ? el("p", { class: "tags" },
+      ...modelNames(last.models).map((m) => el("span", { class: "tag model", title: "Машинний переклад цією моделлю" }, m))) : null,
     (reviewTag(last) || last.categories.length) ? el("p", { class: "tags" },
       reviewTag(last),
       ...last.categories.map((c) => el("span", { class: "tag" }, c))) : null,
