@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-04T19:43:58+00:00",
+ "generated_at": "2026-12-07T16:01:49+00:00",
  "books": [
+  {
+   "id": "anna-katharine-green-that-affair-next-door",
+   "version": 1,
+   "tag": "anna-katharine-green-that-affair-next-door-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anna-katharine-green-that-affair-next-door-v1",
+   "date": "2026-12-07T16:01:40Z",
+   "title": "Таємниця сусідів",
+   "author": "Енн Кетрін Ґрін",
+   "original": "Anna Katharine Green. That Affair Next Door",
+   "models": "MamayLM 12B, MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/anna-katharine-green/that-affair-next-door",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-katharine-green-that-affair-next-door-v1/anna-katharine-green-that-affair-next-door.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "anna-katharine-green-that-affair-next-door.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-katharine-green-that-affair-next-door-v1/anna-katharine-green-that-affair-next-door.uk.epub",
+     "size": 807571
+    },
+    {
+     "ext": "md",
+     "name": "anna-katharine-green-that-affair-next-door.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-katharine-green-that-affair-next-door-v1/anna-katharine-green-that-affair-next-door.uk.md",
+     "size": 970032
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "alexandre-dumas-the-wolf-leader-alfred-allinson",
    "version": 2,
