@@ -637,8 +637,21 @@ function fromCatalog(catalog) {
   }));
 }
 
+// The order on the site: read by people first (fully, then partly), then by the machine translation's model:
+// MamayLM 27B only, a mix of 27B and 12B, 12B only; within each, the newest first.
+function tier(v) {
+  if (v.complete) return 0;
+  if (v.reviewed) return 1;
+  const has27 = /\b27B\b/i.test(v.models), has12 = /\b12B\b/i.test(v.models);
+  if (has27 && !has12) return 2;
+  if (has27 && has12) return 3;
+  if (has12) return 4;
+  return 5; // another model, or not said
+}
+
 function render(books) {
-  allBooks = books;
+  allBooks = [...books].sort((a, b) => tier(a.versions[0]) - tier(b.versions[0])
+    || b.versions[0].date - a.versions[0].date);
   readRoute();
   renderCategories();
   document.getElementById("search-box").hidden = allBooks.length < 2; // nothing to search among 0–1 books
