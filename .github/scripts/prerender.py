@@ -232,9 +232,21 @@ def sitemap(books: list[dict], updated: str) -> str:
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + rows + "\n</urlset>\n")
 
 
+def tier(b: dict) -> int:
+    """The site's order (as in index.html): read by people, then MamayLM 27B, 27B + 12B, 12B."""
+    if b.get("complete"):
+        return 0
+    if int(b.get("reviewed") or 0):
+        return 1
+    models = b.get("models") or ""
+    has27, has12 = bool(re.search(r"\b27B\b", models, re.I)), bool(re.search(r"\b12B\b", models, re.I))
+    return 2 if has27 and not has12 else 3 if has27 else 4 if has12 else 5
+
+
 def main() -> None:
     catalog = json.loads((ROOT / "catalog.json").read_text(encoding="utf-8"))
     books = sorted(catalog.get("books", []), key=lambda b: b.get("date") or "", reverse=True)  # newest first
+    books.sort(key=tier)  # stable: newest first within each tier
     updated = (catalog.get("generated_at") or max((b.get("date") or "" for b in books), default=""))[:10]
 
     index = ROOT / "index.html"
