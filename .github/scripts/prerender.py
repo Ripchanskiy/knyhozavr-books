@@ -47,7 +47,7 @@ def book_html(b: dict) -> str:
     if b.get("categories"):
         lines.append(f'<p class="pre-cats">{e(", ".join(b["categories"]))}</p>')
     status = ("Повністю вичитано" + (f": {', '.join(b['reviewers'])}" if b.get("reviewers") else "")
-              if b.get("complete") else f"Машинний переклад ({b.get('models') or 'мовна модель'}), вичитка триває")
+              if b.get("complete") else f"Машинний переклад ({short_models(b.get('models') or '') or 'мовна модель'}), вичитка триває")
     lines.append(f'<p class="pre-status">{e(status)}. Версія {b.get("version", 1)}.</p>')
     files = ", ".join(f'<a href="{e(f["url"])}">{e(f["ext"].upper())}</a> ({size(f.get("size") or 0)})'
                       for f in b.get("files", []))
@@ -230,6 +230,12 @@ def sitemap(books: list[dict], updated: str) -> str:
     rows = "\n".join(f"  <url><loc>{html.escape(u)}</loc><lastmod>{d[:10]}</lastmod></url>" for u, d in urls)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + rows + "\n</urlset>\n")
+
+
+def short_models(models: str) -> str:
+    """As index.html's shortModels: the model's name only, "MamayLM 27B, MamayLM 12B" -> "MamayLM"."""
+    names = [m.split()[0] for m in models.split(",") if m.strip()]
+    return ", ".join(dict.fromkeys(names)) or models
 
 
 def tier(b: dict) -> int:
