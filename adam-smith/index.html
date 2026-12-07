@@ -702,6 +702,8 @@ function show() {
   const key = `${q}|${category}`;
   if (shownFor !== null && key !== shownFor) setPage(1, false); // a new search starts from the first page
   shownFor = key;
+  const PAGE = perPage();
+  shownCols = columns();
   const pages = Math.max(1, Math.ceil(books.length / PAGE));
   if (page > pages) setPage(pages, false);
   root.replaceChildren(...(books.length
@@ -710,7 +712,28 @@ function show() {
   renderPager(pages);
 }
 
-const PAGE = 10; // books per page
+// Books per page: about 10, but whole rows, so the last row is never half empty on a wide screen
+// (6 columns: 12, 5: 10, 4: 12, 3: 12, 2: 10, 1: 10).
+const ABOUT_PER_PAGE = 10;
+function columns() {
+  const grid = document.getElementById("books");
+  const cols = grid ? getComputedStyle(grid).gridTemplateColumns.split(" ").filter(Boolean).length : 1;
+  return Math.max(1, cols);
+}
+function perPage() {
+  const cols = columns();
+  return cols * Math.ceil(ABOUT_PER_PAGE / cols);
+}
+// another number of columns (window resized): lay the page out again, keeping the first book shown in view
+let shownCols = 0;
+window.addEventListener("resize", () => {
+  const cols = columns();
+  if (cols === shownCols || !allBooks.length || only || author) return;
+  const first = (page - 1) * (shownCols * Math.ceil(ABOUT_PER_PAGE / shownCols));
+  shownCols = cols;
+  setPage(Math.floor(first / perPage()) + 1, false);
+  show();
+});
 let only = "", author = ""; // one book's id / one author's slug, from the address once the books are loaded
 const baseTitle = "Книгозавр — класика українською: безкоштовні книжки EPUB"; // not document.title: a book's page has its own
 
