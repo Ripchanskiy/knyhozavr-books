@@ -437,14 +437,10 @@ function shortModels(models) {
   return [...sizes].map(([n, z]) => (z.length ? `${n} (${z.join(", ")})` : n)).join(", ") || models;
 }
 
-// Three states: machine only (no tag), some human edits, read through by people (a validator says so).
+// Only a book read through by people gets a tag (a validator says so); some edits here and there show nothing
 function reviewTag(v) {
-  if (v.complete) {
-    return el("span", { class: "tag ok", title: "Люди прочитали весь переклад і виправили помилки" }, "✓ вичитано повністю");
-  }
-  if (!v.reviewed) return null;
-  return el("span", { class: "tag part", title: "Люди виправили окремі місця, але весь текст ще не вичитано" },
-    "частково вичитано");
+  if (!v.complete) return null;
+  return el("span", { class: "tag ok", title: "Люди прочитали весь переклад і виправили помилки" }, "✓ вичитано повністю");
 }
 
 // Case, apostrophes (ʼ ’ ' `), ё/е and spaces do not matter.
@@ -605,7 +601,8 @@ function bookCard(b, q) {
       dateFmt.format(last.date)),
     last.source && el("p", { class: "meta" }, "Оригінал: ",
       el("a", { href: last.source, target: "_blank", rel: "noopener" }, sourceName(last.source)), " ↗"),
-    last.models && el("p", { class: "meta" }, `Машинний переклад: ${shortModels(last.models)}`),
+    // read through by people: "✓ вичитано повністю" says it, the model line goes
+    last.models && !last.complete && el("p", { class: "meta" }, `Машинний переклад: ${shortModels(last.models)}`),
     last.reviewers.length ? el("p", { class: "meta" }, `Вичитали: ${last.reviewers.join(", ")}`) : null,
     last.thanks ? el("p", { class: "meta thanks" }, last.thanks) : null,
     (reviewTag(last) || last.categories.length) ? el("p", { class: "tags" },
