@@ -299,7 +299,7 @@ footer { padding: 16px 0 48px; color: var(--muted); font-size: 14px; text-align:
 <p class="pre-author"><a href="/captain-charles-johnson/">Капітан Чарльз Джонсон</a></p>
 <p class="pre-original" lang="en">Оригінал: Captain Charles Johnson. A General History of the Pirates</p>
 <p class="pre-cats">Пригоди</p>
-<p class="pre-status">Машинний переклад (MamayLM 27B), вичитка триває. Версія 1.</p>
+<p class="pre-status">Машинний переклад (MamayLM), вичитка триває. Версія 1.</p>
 <p>Завантажити: <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/captain-charles-johnson-a-general-history-of-the-v1/captain-charles-johnson-a-general-history-of-the.uk.epub">EPUB</a> (1.1 МБ), <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/captain-charles-johnson-a-general-history-of-the-v1/captain-charles-johnson-a-general-history-of-the.uk.md">MD</a> (1.2 МБ)</p>
 </article>
 <!-- /prerender:books -->
@@ -425,16 +425,21 @@ function group(releases) {
     .sort((a, b) => b.versions[0].date - a.versions[0].date);
 }
 
+// Readers see the model's name only: "MamayLM 27B, MamayLM 12B" -> "MamayLM" (the sizes stay in the release
+// data: they order the books on the site)
+function shortModels(models) {
+  const names = models.split(/,\s*/).map((m) => m.trim().split(/\s+/)[0]).filter(Boolean);
+  return [...new Set(names)].join(", ") || models;
+}
+
 // Three states: machine only (no tag), some human edits, read through by people (a validator says so).
 function reviewTag(v) {
   if (v.complete) {
     return el("span", { class: "tag ok", title: "Люди прочитали весь переклад і виправили помилки" }, "✓ вичитано повністю");
   }
   if (!v.reviewed) return null;
-  const n = v.reviewed, d = n % 10, h = n % 100;
-  const word = d === 1 && h !== 11 ? "правка" : d >= 2 && d <= 4 && (h < 12 || h > 14) ? "правки" : "правок";
   return el("span", { class: "tag part", title: "Люди виправили окремі місця, але весь текст ще не вичитано" },
-    `частково вичитано · ${n} ${word}`);
+    "частково вичитано");
 }
 
 // Case, apostrophes (ʼ ’ ' `), ё/е and spaces do not matter.
@@ -595,7 +600,7 @@ function bookCard(b, q) {
       dateFmt.format(last.date)),
     last.source && el("p", { class: "meta" }, "Оригінал: ",
       el("a", { href: last.source, target: "_blank", rel: "noopener" }, sourceName(last.source)), " ↗"),
-    last.models && el("p", { class: "meta" }, `Машинний переклад: ${last.models}`),
+    last.models && el("p", { class: "meta" }, `Машинний переклад: ${shortModels(last.models)}`),
     last.reviewers.length ? el("p", { class: "meta" }, `Вичитали: ${last.reviewers.join(", ")}`) : null,
     last.thanks ? el("p", { class: "meta thanks" }, last.thanks) : null,
     (reviewTag(last) || last.categories.length) ? el("p", { class: "tags" },
