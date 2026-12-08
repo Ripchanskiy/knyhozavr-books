@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-08T18:14:53+00:00",
+ "generated_at": "2026-12-08T21:08:27+00:00",
  "books": [
+  {
+   "id": "anthony-trollope-orley-farm",
+   "version": 1,
+   "tag": "anthony-trollope-orley-farm-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-orley-farm-v1",
+   "date": "2026-12-08T21:08:21Z",
+   "title": "Орлі-Фарм",
+   "author": "Ентоні Троллоп",
+   "original": "Anthony Trollope. Orley Farm",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/anthony-trollope/orley-farm",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-orley-farm-v1/anthony-trollope-orley-farm.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "anthony-trollope-orley-farm.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-orley-farm-v1/anthony-trollope-orley-farm.uk.epub",
+     "size": 1548896
+    },
+    {
+     "ext": "md",
+     "name": "anthony-trollope-orley-farm.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-orley-farm-v1/anthony-trollope-orley-farm.uk.md",
+     "size": 2751175
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "anthony-trollope-framley-parsonage",
    "version": 1,
