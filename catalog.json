@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-08T09:31:28+00:00",
+ "generated_at": "2026-12-08T11:34:39+00:00",
  "books": [
+  {
+   "id": "anthony-berkeley-the-layton-court-mystery",
+   "version": 1,
+   "tag": "anthony-berkeley-the-layton-court-mystery-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-berkeley-the-layton-court-mystery-v1",
+   "date": "2026-12-08T11:34:34Z",
+   "title": "Таємниця маєтку Лейтон-Корт",
+   "author": "Ентоні Берклі",
+   "original": "Anthony Berkeley. The Layton Court Mystery",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/anthony-berkeley/the-layton-court-mystery",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-berkeley-the-layton-court-mystery-v1/anthony-berkeley-the-layton-court-mystery.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "anthony-berkeley-the-layton-court-mystery.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-berkeley-the-layton-court-mystery-v1/anthony-berkeley-the-layton-court-mystery.uk.epub",
+     "size": 635881
+    },
+    {
+     "ext": "md",
+     "name": "anthony-berkeley-the-layton-court-mystery.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-berkeley-the-layton-court-mystery-v1/anthony-berkeley-the-layton-court-mystery.uk.md",
+     "size": 688959
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "anne-parrish-the-perennial-bachelor",
    "version": 1,
