@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-08T15:38:22+00:00",
+ "generated_at": "2026-12-08T18:14:53+00:00",
  "books": [
+  {
+   "id": "anthony-trollope-framley-parsonage",
+   "version": 1,
+   "tag": "anthony-trollope-framley-parsonage-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-framley-parsonage-v1",
+   "date": "2026-12-08T18:14:45Z",
+   "title": "Фремлійська парафіяльна резиденція",
+   "author": "Ентоні Троллоп",
+   "original": "Anthony Trollope. Framley Parsonage",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/anthony-trollope/framley-parsonage",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-framley-parsonage-v1/anthony-trollope-framley-parsonage.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "anthony-trollope-framley-parsonage.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-framley-parsonage-v1/anthony-trollope-framley-parsonage.uk.epub",
+     "size": 928874
+    },
+    {
+     "ext": "md",
+     "name": "anthony-trollope-framley-parsonage.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-framley-parsonage-v1/anthony-trollope-framley-parsonage.uk.md",
+     "size": 1881406
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "anthony-trollope-harry-heathcote-of-gangoil",
    "version": 1,
