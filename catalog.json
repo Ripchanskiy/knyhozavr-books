@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-07T16:36:46+00:00",
+ "generated_at": "2026-12-08T03:52:23+00:00",
  "books": [
+  {
+   "id": "anna-katharine-green-the-sword-of-damocles",
+   "version": 1,
+   "tag": "anna-katharine-green-the-sword-of-damocles-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anna-katharine-green-the-sword-of-damocles-v1",
+   "date": "2026-12-08T03:52:17Z",
+   "title": "Меч Дамоклів",
+   "author": "Енна Кетрін Ґрін",
+   "original": "Anna Katharine Green. The Sword of Damocles",
+   "models": "MamayLM 12B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/anna-katharine-green/the-sword-of-damocles",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-katharine-green-the-sword-of-damocles-v1/anna-katharine-green-the-sword-of-damocles.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "anna-katharine-green-the-sword-of-damocles.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-katharine-green-the-sword-of-damocles-v1/anna-katharine-green-the-sword-of-damocles.uk.epub",
+     "size": 1095390
+    },
+    {
+     "ext": "md",
+     "name": "anna-katharine-green-the-sword-of-damocles.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-katharine-green-the-sword-of-damocles-v1/anna-katharine-green-the-sword-of-damocles.uk.md",
+     "size": 1316874
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "anna-katharine-green-that-affair-next-door",
    "version": 1,
