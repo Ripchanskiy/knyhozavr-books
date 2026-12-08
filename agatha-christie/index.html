@@ -699,7 +699,7 @@ function bookCard(b, q) {
     last.source && el("p", { class: "meta" }, "Оригінал: ",
       el("a", { href: last.source, target: "_blank", rel: "noopener" }, sourceName(last.source)), " ↗"),
     // read through by people: "✓ вичитано повністю" says it, the model line goes
-    last.models && !last.complete && el("p", { class: "meta" }, `Машинний переклад: ${shortModels(last.models)}`),
+    last.models && !last.complete && el("p", { class: "meta", title: "Машинний переклад" }, shortModels(last.models)),
     last.reviewers.length ? el("p", { class: "meta" }, `Вичитали: ${last.reviewers.join(", ")}`) : null,
     last.thanks ? el("p", { class: "meta thanks" }, last.thanks) : null,
     (reviewTag(last) || last.categories.length) ? el("p", { class: "tags" },
