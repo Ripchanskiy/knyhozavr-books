@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-08T14:50:01+00:00",
+ "generated_at": "2026-12-08T15:38:22+00:00",
  "books": [
+  {
+   "id": "anthony-trollope-harry-heathcote-of-gangoil",
+   "version": 1,
+   "tag": "anthony-trollope-harry-heathcote-of-gangoil-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-harry-heathcote-of-gangoil-v1",
+   "date": "2026-12-08T15:38:09Z",
+   "title": "Гаррі Гіткот із «Ґанґойл»",
+   "author": "Ентоні Троллоп",
+   "original": "Anthony Trollope. Harry Heathcote of Gangoil",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/anthony-trollope/harry-heathcote-of-gangoil",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-harry-heathcote-of-gangoil-v1/anthony-trollope-harry-heathcote-of-gangoil.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "anthony-trollope-harry-heathcote-of-gangoil.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-harry-heathcote-of-gangoil-v1/anthony-trollope-harry-heathcote-of-gangoil.uk.epub",
+     "size": 637101
+    },
+    {
+     "ext": "md",
+     "name": "anthony-trollope-harry-heathcote-of-gangoil.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-harry-heathcote-of-gangoil-v1/anthony-trollope-harry-heathcote-of-gangoil.uk.md",
+     "size": 370590
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "anthony-trollope-dr-wortles-school",
    "version": 1,
