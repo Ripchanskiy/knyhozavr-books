@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-08T11:34:39+00:00",
+ "generated_at": "2026-12-08T12:49:15+00:00",
  "books": [
+  {
+   "id": "anthony-berkeley-the-poisoned-chocolates-case",
+   "version": 1,
+   "tag": "anthony-berkeley-the-poisoned-chocolates-case-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-berkeley-the-poisoned-chocolates-case-v1",
+   "date": "2026-12-08T12:49:10Z",
+   "title": "Справа отруєних шоколадок",
+   "author": "Ентоні Берклі",
+   "original": "Anthony Berkeley. The Poisoned Chocolates Case",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/anthony-berkeley/the-poisoned-chocolates-case",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-berkeley-the-poisoned-chocolates-case-v1/anthony-berkeley-the-poisoned-chocolates-case.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "anthony-berkeley-the-poisoned-chocolates-case.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-berkeley-the-poisoned-chocolates-case-v1/anthony-berkeley-the-poisoned-chocolates-case.uk.epub",
+     "size": 858878
+    },
+    {
+     "ext": "md",
+     "name": "anthony-berkeley-the-poisoned-chocolates-case.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-berkeley-the-poisoned-chocolates-case-v1/anthony-berkeley-the-poisoned-chocolates-case.uk.md",
+     "size": 656546
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "anthony-berkeley-the-layton-court-mystery",
    "version": 1,
