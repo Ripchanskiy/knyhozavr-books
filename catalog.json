@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-08T21:08:27+00:00",
+ "generated_at": "2026-12-08T22:51:44+00:00",
  "books": [
+  {
+   "id": "anthony-trollope-phineas-finn",
+   "version": 1,
+   "tag": "anthony-trollope-phineas-finn-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-phineas-finn-v1",
+   "date": "2026-12-08T22:51:39Z",
+   "title": "Фінеас Фінн",
+   "author": "Ентоні Троллоп",
+   "original": "Anthony Trollope. Phineas Finn",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/anthony-trollope/phineas-finn",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-phineas-finn-v1/anthony-trollope-phineas-finn.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "anthony-trollope-phineas-finn.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-phineas-finn-v1/anthony-trollope-phineas-finn.uk.epub",
+     "size": 1138030
+    },
+    {
+     "ext": "md",
+     "name": "anthony-trollope-phineas-finn.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-phineas-finn-v1/anthony-trollope-phineas-finn.uk.md",
+     "size": 2362367
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "anthony-trollope-orley-farm",
    "version": 1,
