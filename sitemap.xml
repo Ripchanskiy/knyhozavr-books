@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://knyhozavr.org/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://knyhozavr.org/anthony-trollope/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://knyhozavr.org/anthony-hope/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://knyhozavr.org/anthony-berkeley/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://knyhozavr.org/alexandre-dumas/</loc><lastmod>2026-12-04</lastmod></url>
@@ -20,7 +21,6 @@
   <url><loc>https://knyhozavr.org/william-hope-hodgson/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://knyhozavr.org/walter-pater/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://knyhozavr.org/alain-rene-lesage/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://knyhozavr.org/anthony-trollope/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://knyhozavr.org/henry-adams/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://knyhozavr.org/william-james/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://knyhozavr.org/ben-jonson/</loc><lastmod>2026-11-30</lastmod></url>
@@ -53,6 +53,7 @@
   <url><loc>https://knyhozavr.org/felix-salten/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://knyhozavr.org/anne-parrish/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://knyhozavr.org/anonymous/the-life-of-lazarillo-de-tormes/</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://knyhozavr.org/anthony-trollope/cousin-henry/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://knyhozavr.org/anthony-hope/the-prisoner-of-zenda/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://knyhozavr.org/anthony-berkeley/the-poisoned-chocolates-case/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://knyhozavr.org/anthony-berkeley/the-layton-court-mystery/</loc><lastmod>2026-12-08</lastmod></url>
