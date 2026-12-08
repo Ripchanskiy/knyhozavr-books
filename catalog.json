@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-08T13:24:48+00:00",
+ "generated_at": "2026-12-08T14:35:46+00:00",
  "books": [
+  {
+   "id": "anthony-trollope-cousin-henry",
+   "version": 1,
+   "tag": "anthony-trollope-cousin-henry-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-cousin-henry-v1",
+   "date": "2026-12-08T14:35:38Z",
+   "title": "Кузен Генрі",
+   "author": "Ентоні Троллоп",
+   "original": "Anthony Trollope. Cousin Henry",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/anthony-trollope/cousin-henry",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-cousin-henry-v1/anthony-trollope-cousin-henry.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "anthony-trollope-cousin-henry.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-cousin-henry-v1/anthony-trollope-cousin-henry.uk.epub",
+     "size": 648695
+    },
+    {
+     "ext": "md",
+     "name": "anthony-trollope-cousin-henry.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-cousin-henry-v1/anthony-trollope-cousin-henry.uk.md",
+     "size": 624693
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "anthony-hope-the-prisoner-of-zenda",
    "version": 1,
