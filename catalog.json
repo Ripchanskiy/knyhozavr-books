@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-08T03:52:23+00:00",
+ "generated_at": "2026-12-08T06:58:45+00:00",
  "books": [
+  {
+   "id": "anne-bronte-agnes-grey",
+   "version": 1,
+   "tag": "anne-bronte-agnes-grey-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anne-bronte-agnes-grey-v1",
+   "date": "2026-12-08T06:58:39Z",
+   "title": "Аґнес Ґрей",
+   "author": "Енн Бронте",
+   "original": "Anne Brontë. Agnes Grey",
+   "models": "MamayLM 12B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Мемуари"
+   ],
+   "source": "https://standardebooks.org/ebooks/anne-bronte/agnes-grey",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anne-bronte-agnes-grey-v1/anne-bronte-agnes-grey.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "anne-bronte-agnes-grey.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anne-bronte-agnes-grey-v1/anne-bronte-agnes-grey.uk.epub",
+     "size": 698729
+    },
+    {
+     "ext": "md",
+     "name": "anne-bronte-agnes-grey.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anne-bronte-agnes-grey-v1/anne-bronte-agnes-grey.uk.md",
+     "size": 652169
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "anna-katharine-green-the-sword-of-damocles",
    "version": 1,
