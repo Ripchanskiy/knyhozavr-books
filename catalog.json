@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-08T08:36:13+00:00",
+ "generated_at": "2026-12-08T09:31:28+00:00",
  "books": [
+  {
+   "id": "anne-parrish-the-perennial-bachelor",
+   "version": 1,
+   "tag": "anne-parrish-the-perennial-bachelor-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anne-parrish-the-perennial-bachelor-v1",
+   "date": "2026-12-08T09:31:19Z",
+   "title": "Вічний неодружений",
+   "author": "Енн Перріш",
+   "original": "Anne Parrish. The Perennial Bachelor",
+   "models": "MamayLM 27B, MamayLM 12B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/anne-parrish/the-perennial-bachelor",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anne-parrish-the-perennial-bachelor-v1/anne-parrish-the-perennial-bachelor.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "anne-parrish-the-perennial-bachelor.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anne-parrish-the-perennial-bachelor-v1/anne-parrish-the-perennial-bachelor.uk.epub",
+     "size": 648575
+    },
+    {
+     "ext": "md",
+     "name": "anne-parrish-the-perennial-bachelor.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anne-parrish-the-perennial-bachelor-v1/anne-parrish-the-perennial-bachelor.uk.md",
+     "size": 727367
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "anna-katharine-green-the-leavenworth-case",
    "version": 1,
