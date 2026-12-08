@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-08T12:49:15+00:00",
+ "generated_at": "2026-12-08T13:24:48+00:00",
  "books": [
+  {
+   "id": "anthony-hope-the-prisoner-of-zenda",
+   "version": 1,
+   "tag": "anthony-hope-the-prisoner-of-zenda-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-hope-the-prisoner-of-zenda-v1",
+   "date": "2026-12-08T13:24:40Z",
+   "title": "В’язень Зенди",
+   "author": "Ентоні Гоуп",
+   "original": "Anthony Hope. The Prisoner of Zenda",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди"
+   ],
+   "source": "https://standardebooks.org/ebooks/anthony-hope/the-prisoner-of-zenda",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-hope-the-prisoner-of-zenda-v1/anthony-hope-the-prisoner-of-zenda.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "anthony-hope-the-prisoner-of-zenda.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-hope-the-prisoner-of-zenda-v1/anthony-hope-the-prisoner-of-zenda.uk.epub",
+     "size": 644989
+    },
+    {
+     "ext": "md",
+     "name": "anthony-hope-the-prisoner-of-zenda.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-hope-the-prisoner-of-zenda-v1/anthony-hope-the-prisoner-of-zenda.uk.md",
+     "size": 510835
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "anthony-berkeley-the-poisoned-chocolates-case",
    "version": 1,
