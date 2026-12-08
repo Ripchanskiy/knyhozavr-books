@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-08T06:58:45+00:00",
+ "generated_at": "2026-12-08T08:36:13+00:00",
  "books": [
+  {
+   "id": "anna-katharine-green-the-leavenworth-case",
+   "version": 1,
+   "tag": "anna-katharine-green-the-leavenworth-case-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anna-katharine-green-the-leavenworth-case-v1",
+   "date": "2026-12-08T08:36:04Z",
+   "title": "Справа Лівенворта",
+   "author": "Ганна Катерина Ґрін",
+   "original": "Anna Katharine Green. The Leavenworth Case",
+   "models": "MamayLM 12B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/anna-katharine-green/the-leavenworth-case",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-katharine-green-the-leavenworth-case-v1/anna-katharine-green-the-leavenworth-case.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "anna-katharine-green-the-leavenworth-case.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-katharine-green-the-leavenworth-case-v1/anna-katharine-green-the-leavenworth-case.uk.epub",
+     "size": 869905
+    },
+    {
+     "ext": "md",
+     "name": "anna-katharine-green-the-leavenworth-case.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-katharine-green-the-leavenworth-case-v1/anna-katharine-green-the-leavenworth-case.uk.md",
+     "size": 1043251
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "anne-bronte-agnes-grey",
    "version": 1,
