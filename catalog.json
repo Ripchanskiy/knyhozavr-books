@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-08T14:35:46+00:00",
+ "generated_at": "2026-12-08T14:50:01+00:00",
  "books": [
+  {
+   "id": "anthony-trollope-dr-wortles-school",
+   "version": 1,
+   "tag": "anthony-trollope-dr-wortles-school-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-dr-wortles-school-v1",
+   "date": "2026-12-08T14:49:55Z",
+   "title": "Школа доктора Вортла",
+   "author": "Ентоні Троллоп",
+   "original": "Anthony Trollope. Dr. Wortle’s School",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/anthony-trollope/dr-wortles-school",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-dr-wortles-school-v1/anthony-trollope-dr-wortles-school.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "anthony-trollope-dr-wortles-school.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-dr-wortles-school-v1/anthony-trollope-dr-wortles-school.uk.epub",
+     "size": 751212
+    },
+    {
+     "ext": "md",
+     "name": "anthony-trollope-dr-wortles-school.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-dr-wortles-school-v1/anthony-trollope-dr-wortles-school.uk.md",
+     "size": 678096
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "anthony-trollope-cousin-henry",
    "version": 1,
