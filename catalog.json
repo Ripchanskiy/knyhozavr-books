@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-09T01:15:10+00:00",
+ "generated_at": "2026-12-09T04:48:26+00:00",
  "books": [
+  {
+   "id": "anthony-trollope-the-american-senator",
+   "version": 1,
+   "tag": "anthony-trollope-the-american-senator-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-the-american-senator-v1",
+   "date": "2026-12-09T04:48:19Z",
+   "title": "Американський сенатор",
+   "author": "Ентоні Троллоп",
+   "original": "Anthony Trollope. The American Senator",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/anthony-trollope/the-american-senator",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-american-senator-v1/anthony-trollope-the-american-senator.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "anthony-trollope-the-american-senator.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-american-senator-v1/anthony-trollope-the-american-senator.uk.epub",
+     "size": 1005631
+    },
+    {
+     "ext": "md",
+     "name": "anthony-trollope-the-american-senator.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-american-senator-v1/anthony-trollope-the-american-senator.uk.md",
+     "size": 1866580
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "anthony-trollope-phineas-redux",
    "version": 1,
