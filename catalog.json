@@ -1,7 +1,44 @@
 {
  "format": 1,
- "generated_at": "2026-12-09T21:20:10+00:00",
+ "generated_at": "2026-12-09T21:32:35+00:00",
  "books": [
+  {
+   "id": "baroness-orczy-the-elusive-pimpernel",
+   "version": 1,
+   "tag": "baroness-orczy-the-elusive-pimpernel-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/baroness-orczy-the-elusive-pimpernel-v1",
+   "date": "2026-12-09T21:32:35Z",
+   "title": "Елюзивний Пампернікель",
+   "author": "Баронеса Орці",
+   "original": "Baroness Orczy. The Elusive Pimpernel",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/baroness-orczy/the-elusive-pimpernel",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-elusive-pimpernel-v1/baroness-orczy-the-elusive-pimpernel.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "baroness-orczy-the-elusive-pimpernel.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-elusive-pimpernel-v1/baroness-orczy-the-elusive-pimpernel.uk.epub",
+     "size": 596826
+    },
+    {
+     "ext": "md",
+     "name": "baroness-orczy-the-elusive-pimpernel.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-elusive-pimpernel-v1/baroness-orczy-the-elusive-pimpernel.uk.md",
+     "size": 813182
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "baroness-orczy-pimpernel-and-rosemary",
    "version": 1,
