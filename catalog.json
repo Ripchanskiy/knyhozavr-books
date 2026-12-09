@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-09T19:42:07+00:00",
+ "generated_at": "2026-12-09T19:44:58+00:00",
  "books": [
+  {
+   "id": "baroness-orczy-i-will-repay",
+   "version": 1,
+   "tag": "baroness-orczy-i-will-repay-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/baroness-orczy-i-will-repay-v1",
+   "date": "2026-12-09T19:44:58Z",
+   "title": "Я відплачу",
+   "author": "Баронеса Орці",
+   "original": "Baroness Orczy. I Will Repay",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/baroness-orczy/i-will-repay",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-i-will-repay-v1/baroness-orczy-i-will-repay.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "baroness-orczy-i-will-repay.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-i-will-repay-v1/baroness-orczy-i-will-repay.uk.epub",
+     "size": 603777
+    },
+    {
+     "ext": "md",
+     "name": "baroness-orczy-i-will-repay.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-i-will-repay-v1/baroness-orczy-i-will-repay.uk.md",
+     "size": 621151
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "baroness-orczy-lord-tonys-wife",
    "version": 1,
