@@ -1,7 +1,45 @@
 {
  "format": 1,
- "generated_at": "2026-12-09T10:42:57+00:00",
+ "generated_at": "2026-12-09T11:34:24+00:00",
  "books": [
+  {
+   "id": "aristophanes-the-birds-the-athenian-society",
+   "version": 1,
+   "tag": "aristophanes-the-birds-the-athenian-society-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/aristophanes-the-birds-the-athenian-society-v1",
+   "date": "2026-12-09T11:34:23Z",
+   "title": "Птахи",
+   "author": "Арістофан",
+   "original": "Aristophanes. The Birds",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор",
+    "Драма",
+    "Релігія"
+   ],
+   "source": "https://standardebooks.org/ebooks/aristophanes/the-birds/the-athenian-society",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aristophanes-the-birds-the-athenian-society-v1/aristophanes-the-birds-the-athenian-society.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "aristophanes-the-birds-the-athenian-society.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aristophanes-the-birds-the-athenian-society-v1/aristophanes-the-birds-the-athenian-society.uk.epub",
+     "size": 621806
+    },
+    {
+     "ext": "md",
+     "name": "aristophanes-the-birds-the-athenian-society.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aristophanes-the-birds-the-athenian-society-v1/aristophanes-the-birds-the-athenian-society.uk.md",
+     "size": 204136
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "archibald-alexander-a-day-at-a-time",
    "version": 1,
