@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-09T16:41:30+00:00",
+ "generated_at": "2026-12-09T16:48:53+00:00",
  "books": [
+  {
+   "id": "arthur-ransome-racundras-first-cruise",
+   "version": 1,
+   "tag": "arthur-ransome-racundras-first-cruise-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arthur-ransome-racundras-first-cruise-v1",
+   "date": "2026-12-09T16:48:53Z",
+   "title": "Перший круїз «Ракундри»",
+   "author": "Артур Ренсом",
+   "original": "Arthur Ransome. Racundra’s First Cruise",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/arthur-ransome/racundras-first-cruise",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-ransome-racundras-first-cruise-v1/arthur-ransome-racundras-first-cruise.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "arthur-ransome-racundras-first-cruise.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-ransome-racundras-first-cruise-v1/arthur-ransome-racundras-first-cruise.uk.epub",
+     "size": 20160904
+    },
+    {
+     "ext": "md",
+     "name": "arthur-ransome-racundras-first-cruise.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-ransome-racundras-first-cruise-v1/arthur-ransome-racundras-first-cruise.uk.md",
+     "size": 522350
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "august-strindberg-the-inferno-claud-field",
    "version": 1,
