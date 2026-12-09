@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-09T12:31:11+00:00",
+ "generated_at": "2026-12-09T13:00:00+00:00",
  "books": [
+  {
+   "id": "anthony-trollope-the-dukes-children",
+   "version": 1,
+   "tag": "anthony-trollope-the-dukes-children-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-the-dukes-children-v1",
+   "date": "2026-12-09T13:00:00Z",
+   "title": "Діти герцога",
+   "author": "Ентоні Троллоп",
+   "original": "Anthony Trollope. The Duke’s Children",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/anthony-trollope/the-dukes-children",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-dukes-children-v1/anthony-trollope-the-dukes-children.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "anthony-trollope-the-dukes-children.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-dukes-children-v1/anthony-trollope-the-dukes-children.uk.epub",
+     "size": 1092076
+    },
+    {
+     "ext": "md",
+     "name": "anthony-trollope-the-dukes-children.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-dukes-children-v1/anthony-trollope-the-dukes-children.uk.md",
+     "size": 1998458
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "anthony-trollope-the-eustace-diamonds",
    "version": 1,
