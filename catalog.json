@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-09T14:57:15+00:00",
+ "generated_at": "2026-12-09T15:36:48+00:00",
  "books": [
+  {
+   "id": "arthur-quiller-couch-on-the-art-of-reading",
+   "version": 1,
+   "tag": "arthur-quiller-couch-on-the-art-of-reading-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arthur-quiller-couch-on-the-art-of-reading-v1",
+   "date": "2026-12-09T15:36:47Z",
+   "title": "Про мистецтво читання",
+   "author": "Артур Квіллер-Кауч",
+   "original": "Arthur Quiller-Couch. On the Art of Reading",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/arthur-quiller-couch/on-the-art-of-reading",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-quiller-couch-on-the-art-of-reading-v1/arthur-quiller-couch-on-the-art-of-reading.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "arthur-quiller-couch-on-the-art-of-reading.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-quiller-couch-on-the-art-of-reading-v1/arthur-quiller-couch-on-the-art-of-reading.uk.epub",
+     "size": 526808
+    },
+    {
+     "ext": "md",
+     "name": "arthur-quiller-couch-on-the-art-of-reading.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-quiller-couch-on-the-art-of-reading-v1/arthur-quiller-couch-on-the-art-of-reading.uk.md",
+     "size": 623614
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "arthur-machen-the-three-impostors",
    "version": 1,
