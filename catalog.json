@@ -1,7 +1,44 @@
 {
  "format": 1,
- "generated_at": "2026-12-09T19:11:28+00:00",
+ "generated_at": "2026-12-09T19:42:07+00:00",
  "books": [
+  {
+   "id": "baroness-orczy-lord-tonys-wife",
+   "version": 1,
+   "tag": "baroness-orczy-lord-tonys-wife-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/baroness-orczy-lord-tonys-wife-v1",
+   "date": "2026-12-09T19:42:07Z",
+   "title": "Дружина лорда Тоні",
+   "author": "Баронеса Орці",
+   "original": "Baroness Orczy. Lord Tony’s Wife",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/baroness-orczy/lord-tonys-wife",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-lord-tonys-wife-v1/baroness-orczy-lord-tonys-wife.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "baroness-orczy-lord-tonys-wife.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-lord-tonys-wife-v1/baroness-orczy-lord-tonys-wife.uk.epub",
+     "size": 711457
+    },
+    {
+     "ext": "md",
+     "name": "baroness-orczy-lord-tonys-wife.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-lord-tonys-wife-v1/baroness-orczy-lord-tonys-wife.uk.md",
+     "size": 845094
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "august-strindberg-the-red-room-ellie-schleussner",
    "version": 1,
