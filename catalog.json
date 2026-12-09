@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-09T18:03:13+00:00",
+ "generated_at": "2026-12-09T18:04:33+00:00",
  "books": [
+  {
+   "id": "barbara-newhall-follett-the-house-without-window",
+   "version": 1,
+   "tag": "barbara-newhall-follett-the-house-without-window-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/barbara-newhall-follett-the-house-without-window-v1",
+   "date": "2026-12-09T18:04:32Z",
+   "title": "Дім без вікон",
+   "author": "Барбара Ньюхолл Фоллетт",
+   "original": "Barbara Newhall Follett. The House Without Windows",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/barbara-newhall-follett/the-house-without-windows",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/barbara-newhall-follett-the-house-without-window-v1/barbara-newhall-follett-the-house-without-window.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "barbara-newhall-follett-the-house-without-window.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/barbara-newhall-follett-the-house-without-window-v1/barbara-newhall-follett-the-house-without-window.uk.epub",
+     "size": 787571
+    },
+    {
+     "ext": "md",
+     "name": "barbara-newhall-follett-the-house-without-window.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/barbara-newhall-follett-the-house-without-window-v1/barbara-newhall-follett-the-house-without-window.uk.md",
+     "size": 338966
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "banjo-paterson-an-outback-marriage",
    "version": 1,
