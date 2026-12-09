@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-09T08:19:49+00:00",
+ "generated_at": "2026-12-09T10:16:01+00:00",
  "books": [
+  {
+   "id": "apollonius-of-rhodes-the-argonautica-arthur-s-wa",
+   "version": 1,
+   "tag": "apollonius-of-rhodes-the-argonautica-arthur-s-wa-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/apollonius-of-rhodes-the-argonautica-arthur-s-wa-v1",
+   "date": "2026-12-09T10:16:01Z",
+   "title": "Аргонавтика",
+   "author": "Аполлоній Родоський",
+   "original": "Apollonius of Rhodes. The Argonautica",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Поезія"
+   ],
+   "source": "https://standardebooks.org/ebooks/apollonius-of-rhodes/the-argonautica/arthur-s-way",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/apollonius-of-rhodes-the-argonautica-arthur-s-wa-v1/apollonius-of-rhodes-the-argonautica-arthur-s-wa.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "apollonius-of-rhodes-the-argonautica-arthur-s-wa.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/apollonius-of-rhodes-the-argonautica-arthur-s-wa-v1/apollonius-of-rhodes-the-argonautica-arthur-s-wa.uk.epub",
+     "size": 762684
+    },
+    {
+     "ext": "md",
+     "name": "apollonius-of-rhodes-the-argonautica-arthur-s-wa.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/apollonius-of-rhodes-the-argonautica-arthur-s-wa-v1/apollonius-of-rhodes-the-argonautica-arthur-s-wa.uk.md",
+     "size": 641127
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "anthony-trollope-short-fiction",
    "version": 1,
