@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-09T16:48:53+00:00",
+ "generated_at": "2026-12-09T16:50:14+00:00",
  "books": [
+  {
+   "id": "arthur-w-pinero-the-second-mrs-tanqueray",
+   "version": 1,
+   "tag": "arthur-w-pinero-the-second-mrs-tanqueray-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arthur-w-pinero-the-second-mrs-tanqueray-v1",
+   "date": "2026-12-09T16:50:14Z",
+   "title": "Друга місіс Тенкерей",
+   "author": "Артур В. Пінеро",
+   "original": "Arthur W. Pinero. The Second Mrs. Tanqueray",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Драма"
+   ],
+   "source": "https://standardebooks.org/ebooks/arthur-w-pinero/the-second-mrs-tanqueray",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-w-pinero-the-second-mrs-tanqueray-v1/arthur-w-pinero-the-second-mrs-tanqueray.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "arthur-w-pinero-the-second-mrs-tanqueray.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-w-pinero-the-second-mrs-tanqueray-v1/arthur-w-pinero-the-second-mrs-tanqueray.uk.epub",
+     "size": 755973
+    },
+    {
+     "ext": "md",
+     "name": "arthur-w-pinero-the-second-mrs-tanqueray.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-w-pinero-the-second-mrs-tanqueray-v1/arthur-w-pinero-the-second-mrs-tanqueray.uk.md",
+     "size": 236413
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "arthur-ransome-racundras-first-cruise",
    "version": 1,
