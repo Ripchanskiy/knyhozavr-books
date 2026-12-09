@@ -1,7 +1,44 @@
 {
  "format": 1,
- "generated_at": "2026-12-09T19:44:58+00:00",
+ "generated_at": "2026-12-09T21:12:23+00:00",
  "books": [
+  {
+   "id": "baroness-orczy-sir-percy-hits-back",
+   "version": 1,
+   "tag": "baroness-orczy-sir-percy-hits-back-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/baroness-orczy-sir-percy-hits-back-v1",
+   "date": "2026-12-09T21:12:22Z",
+   "title": "Сер Персі завдає удару у відповідь",
+   "author": "Баронеса Орці",
+   "original": "Baroness Orczy. Sir Percy Hits Back",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/baroness-orczy/sir-percy-hits-back",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-sir-percy-hits-back-v1/baroness-orczy-sir-percy-hits-back.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "baroness-orczy-sir-percy-hits-back.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-sir-percy-hits-back-v1/baroness-orczy-sir-percy-hits-back.uk.epub",
+     "size": 728470
+    },
+    {
+     "ext": "md",
+     "name": "baroness-orczy-sir-percy-hits-back.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-sir-percy-hits-back-v1/baroness-orczy-sir-percy-hits-back.uk.md",
+     "size": 837004
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "baroness-orczy-i-will-repay",
    "version": 1,
