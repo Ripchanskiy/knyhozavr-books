@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-09T14:49:13+00:00",
+ "generated_at": "2026-12-09T14:57:15+00:00",
  "books": [
+  {
+   "id": "arthur-machen-the-three-impostors",
+   "version": 1,
+   "tag": "arthur-machen-the-three-impostors-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arthur-machen-the-three-impostors-v1",
+   "date": "2026-12-09T14:57:15Z",
+   "title": "Три самозванці",
+   "author": "Артур Мекен",
+   "original": "Arthur Machen. The Three Impostors",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Жахи"
+   ],
+   "source": "https://standardebooks.org/ebooks/arthur-machen/the-three-impostors",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-machen-the-three-impostors-v1/arthur-machen-the-three-impostors.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "arthur-machen-the-three-impostors.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-machen-the-three-impostors-v1/arthur-machen-the-three-impostors.uk.epub",
+     "size": 607972
+    },
+    {
+     "ext": "md",
+     "name": "arthur-machen-the-three-impostors.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-machen-the-three-impostors-v1/arthur-machen-the-three-impostors.uk.md",
+     "size": 541726
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "arthur-b-reeve-craig-kennedy-stories",
    "version": 1,
