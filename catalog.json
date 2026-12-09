@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-09T16:50:14+00:00",
+ "generated_at": "2026-12-09T17:36:42+00:00",
  "books": [
+  {
+   "id": "auguste-comte-a-general-view-of-positivism-j-h-b",
+   "version": 1,
+   "tag": "auguste-comte-a-general-view-of-positivism-j-h-b-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/auguste-comte-a-general-view-of-positivism-j-h-b-v1",
+   "date": "2026-12-09T17:36:42Z",
+   "title": "Загальний огляд позитивізму",
+   "author": "Оґюст Конт",
+   "original": "Auguste Comte. A General View of Positivism",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Філософія"
+   ],
+   "source": "https://standardebooks.org/ebooks/auguste-comte/a-general-view-of-positivism/j-h-bridges",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/auguste-comte-a-general-view-of-positivism-j-h-b-v1/auguste-comte-a-general-view-of-positivism-j-h-b.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "auguste-comte-a-general-view-of-positivism-j-h-b.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/auguste-comte-a-general-view-of-positivism-j-h-b-v1/auguste-comte-a-general-view-of-positivism-j-h-b.uk.epub",
+     "size": 815877
+    },
+    {
+     "ext": "md",
+     "name": "auguste-comte-a-general-view-of-positivism-j-h-b.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/auguste-comte-a-general-view-of-positivism-j-h-b-v1/auguste-comte-a-general-view-of-positivism-j-h-b.uk.md",
+     "size": 1363967
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "arthur-w-pinero-the-second-mrs-tanqueray",
    "version": 1,
