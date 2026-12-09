@@ -1,7 +1,41 @@
 {
  "format": 1,
- "generated_at": "2026-12-09T10:16:01+00:00",
+ "generated_at": "2026-12-09T10:42:57+00:00",
  "books": [
+  {
+   "id": "archibald-alexander-a-day-at-a-time",
+   "version": 1,
+   "tag": "archibald-alexander-a-day-at-a-time-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/archibald-alexander-a-day-at-a-time-v1",
+   "date": "2026-12-09T10:42:57Z",
+   "title": "День за днем",
+   "author": "Арчібальд Александер",
+   "original": "Archibald Alexander. A Day at a Time",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [],
+   "source": "https://standardebooks.org/ebooks/archibald-alexander/a-day-at-a-time",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/archibald-alexander-a-day-at-a-time-v1/archibald-alexander-a-day-at-a-time.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "archibald-alexander-a-day-at-a-time.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/archibald-alexander-a-day-at-a-time-v1/archibald-alexander-a-day-at-a-time.uk.epub",
+     "size": 562735
+    },
+    {
+     "ext": "md",
+     "name": "archibald-alexander-a-day-at-a-time.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/archibald-alexander-a-day-at-a-time-v1/archibald-alexander-a-day-at-a-time.uk.md",
+     "size": 365348
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "apollonius-of-rhodes-the-argonautica-arthur-s-wa",
    "version": 1,
