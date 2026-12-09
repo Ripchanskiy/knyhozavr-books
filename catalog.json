@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-09T08:15:52+00:00",
+ "generated_at": "2026-12-09T08:19:49+00:00",
  "books": [
+  {
+   "id": "anthony-trollope-short-fiction",
+   "version": 1,
+   "tag": "anthony-trollope-short-fiction-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-short-fiction-v1",
+   "date": "2026-12-09T08:19:49Z",
+   "title": "Коротка проза",
+   "author": "Ентоні Троллоп",
+   "original": "Anthony Trollope. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/anthony-trollope/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-short-fiction-v1/anthony-trollope-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "anthony-trollope-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-short-fiction-v1/anthony-trollope-short-fiction.uk.epub",
+     "size": 1934748
+    },
+    {
+     "ext": "md",
+     "name": "anthony-trollope-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-short-fiction-v1/anthony-trollope-short-fiction.uk.md",
+     "size": 4336833
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "anthony-trollope-the-claverings",
    "version": 1,
