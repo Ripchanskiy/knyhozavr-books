@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-09T14:16:10+00:00",
+ "generated_at": "2026-12-09T14:42:53+00:00",
  "books": [
+  {
+   "id": "arnold-bennett-the-grand-babylon-hotel",
+   "version": 1,
+   "tag": "arnold-bennett-the-grand-babylon-hotel-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arnold-bennett-the-grand-babylon-hotel-v1",
+   "date": "2026-12-09T14:42:53Z",
+   "title": "Гранд-готель «Вавилон»",
+   "author": "Арнольд Беннет",
+   "original": "Arnold Bennett. The Grand Babylon Hotel",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/arnold-bennett/the-grand-babylon-hotel",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arnold-bennett-the-grand-babylon-hotel-v1/arnold-bennett-the-grand-babylon-hotel.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "arnold-bennett-the-grand-babylon-hotel.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arnold-bennett-the-grand-babylon-hotel-v1/arnold-bennett-the-grand-babylon-hotel.uk.epub",
+     "size": 691250
+    },
+    {
+     "ext": "md",
+     "name": "arnold-bennett-the-grand-babylon-hotel.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arnold-bennett-the-grand-babylon-hotel-v1/arnold-bennett-the-grand-babylon-hotel.uk.md",
+     "size": 655244
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "arnold-bennett-riceyman-steps",
    "version": 1,
