@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-09T01:13:20+00:00",
+ "generated_at": "2026-12-09T01:15:10+00:00",
  "books": [
+  {
+   "id": "anthony-trollope-phineas-redux",
+   "version": 1,
+   "tag": "anthony-trollope-phineas-redux-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-phineas-redux-v1",
+   "date": "2026-12-09T01:15:04Z",
+   "title": "Фінеас Редьюкс",
+   "author": "Ентоні Троллоп",
+   "original": "Anthony Trollope. Phineas Redux",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/anthony-trollope/phineas-redux",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-phineas-redux-v1/anthony-trollope-phineas-redux.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "anthony-trollope-phineas-redux.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-phineas-redux-v1/anthony-trollope-phineas-redux.uk.epub",
+     "size": 1316352
+    },
+    {
+     "ext": "md",
+     "name": "anthony-trollope-phineas-redux.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-phineas-redux-v1/anthony-trollope-phineas-redux.uk.md",
+     "size": 2373124
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "anthony-trollope-rachel-ray",
    "version": 1,
