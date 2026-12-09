@@ -1,7 +1,44 @@
 {
  "format": 1,
- "generated_at": "2026-12-09T16:35:58+00:00",
+ "generated_at": "2026-12-09T16:41:30+00:00",
  "books": [
+  {
+   "id": "august-strindberg-the-inferno-claud-field",
+   "version": 1,
+   "tag": "august-strindberg-the-inferno-claud-field-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/august-strindberg-the-inferno-claud-field-v1",
+   "date": "2026-12-09T16:41:30Z",
+   "title": "Пекло",
+   "author": "Серпень Стріндберг",
+   "original": "August Strindberg. The Inferno",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія",
+    "Мемуари"
+   ],
+   "source": "https://standardebooks.org/ebooks/august-strindberg/the-inferno/claud-field",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/august-strindberg-the-inferno-claud-field-v1/august-strindberg-the-inferno-claud-field.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "august-strindberg-the-inferno-claud-field.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/august-strindberg-the-inferno-claud-field-v1/august-strindberg-the-inferno-claud-field.uk.epub",
+     "size": 524119
+    },
+    {
+     "ext": "md",
+     "name": "august-strindberg-the-inferno-claud-field.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/august-strindberg-the-inferno-claud-field-v1/august-strindberg-the-inferno-claud-field.uk.md",
+     "size": 429087
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "arthur-quiller-couch-the-splendid-spur",
    "version": 1,
