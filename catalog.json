@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-09T04:48:26+00:00",
+ "generated_at": "2026-12-09T08:15:52+00:00",
  "books": [
+  {
+   "id": "anthony-trollope-the-claverings",
+   "version": 1,
+   "tag": "anthony-trollope-the-claverings-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-the-claverings-v1",
+   "date": "2026-12-09T08:15:52Z",
+   "title": "Клаверінги",
+   "author": "Ентоні Троллоп",
+   "original": "Anthony Trollope. The Claverings",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/anthony-trollope/the-claverings",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-claverings-v1/anthony-trollope-the-claverings.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "anthony-trollope-the-claverings.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-claverings-v1/anthony-trollope-the-claverings.uk.epub",
+     "size": 1123527
+    },
+    {
+     "ext": "md",
+     "name": "anthony-trollope-the-claverings.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-claverings-v1/anthony-trollope-the-claverings.uk.md",
+     "size": 1830094
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "anthony-trollope-the-american-senator",
    "version": 1,
