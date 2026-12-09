@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-09T21:12:23+00:00",
+ "generated_at": "2026-12-09T21:20:10+00:00",
  "books": [
+  {
+   "id": "baroness-orczy-pimpernel-and-rosemary",
+   "version": 1,
+   "tag": "baroness-orczy-pimpernel-and-rosemary-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/baroness-orczy-pimpernel-and-rosemary-v1",
+   "date": "2026-12-09T21:20:10Z",
+   "title": "Пімпернель і розмарин",
+   "author": "Баронеса Орці",
+   "original": "Baroness Orczy. Pimpernel and Rosemary",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди"
+   ],
+   "source": "https://standardebooks.org/ebooks/baroness-orczy/pimpernel-and-rosemary",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-pimpernel-and-rosemary-v1/baroness-orczy-pimpernel-and-rosemary.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "baroness-orczy-pimpernel-and-rosemary.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-pimpernel-and-rosemary-v1/baroness-orczy-pimpernel-and-rosemary.uk.epub",
+     "size": 840262
+    },
+    {
+     "ext": "md",
+     "name": "baroness-orczy-pimpernel-and-rosemary.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-pimpernel-and-rosemary-v1/baroness-orczy-pimpernel-and-rosemary.uk.md",
+     "size": 1016736
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "baroness-orczy-sir-percy-hits-back",
    "version": 1,
