@@ -1,7 +1,44 @@
 {
  "format": 1,
- "generated_at": "2026-12-09T21:32:35+00:00",
+ "generated_at": "2026-12-09T22:54:39+00:00",
  "books": [
+  {
+   "id": "baroness-orczy-the-first-sir-percy",
+   "version": 1,
+   "tag": "baroness-orczy-the-first-sir-percy-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/baroness-orczy-the-first-sir-percy-v1",
+   "date": "2026-12-09T22:54:38Z",
+   "title": "Перший сер Персі",
+   "author": "Баронеса Орці",
+   "original": "Baroness Orczy. The First Sir Percy",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/baroness-orczy/the-first-sir-percy",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-first-sir-percy-v1/baroness-orczy-the-first-sir-percy.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "baroness-orczy-the-first-sir-percy.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-first-sir-percy-v1/baroness-orczy-the-first-sir-percy.uk.epub",
+     "size": 718367
+    },
+    {
+     "ext": "md",
+     "name": "baroness-orczy-the-first-sir-percy.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-first-sir-percy-v1/baroness-orczy-the-first-sir-percy.uk.md",
+     "size": 881734
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "baroness-orczy-the-elusive-pimpernel",
    "version": 1,
