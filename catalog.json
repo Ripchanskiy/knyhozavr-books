@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-08T22:51:44+00:00",
+ "generated_at": "2026-12-09T01:13:20+00:00",
  "books": [
+  {
+   "id": "anthony-trollope-rachel-ray",
+   "version": 1,
+   "tag": "anthony-trollope-rachel-ray-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-rachel-ray-v1",
+   "date": "2026-12-09T01:13:15Z",
+   "title": "Рейчел Рей",
+   "author": "Ентоні Троллоп",
+   "original": "Anthony Trollope. Rachel Ray",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/anthony-trollope/rachel-ray",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-rachel-ray-v1/anthony-trollope-rachel-ray.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "anthony-trollope-rachel-ray.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-rachel-ray-v1/anthony-trollope-rachel-ray.uk.epub",
+     "size": 943782
+    },
+    {
+     "ext": "md",
+     "name": "anthony-trollope-rachel-ray.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-rachel-ray-v1/anthony-trollope-rachel-ray.uk.md",
+     "size": 1281025
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "anthony-trollope-phineas-finn",
    "version": 1,
