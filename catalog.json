@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-09T14:42:53+00:00",
+ "generated_at": "2026-12-09T14:49:13+00:00",
  "books": [
+  {
+   "id": "arthur-b-reeve-craig-kennedy-stories",
+   "version": 1,
+   "tag": "arthur-b-reeve-craig-kennedy-stories-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arthur-b-reeve-craig-kennedy-stories-v1",
+   "date": "2026-12-09T14:49:12Z",
+   "title": "Оповідання про Крейга Кеннеді",
+   "author": "Артур Б. Рів",
+   "original": "Arthur B. Reeve. Craig Kennedy Stories",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/arthur-b-reeve/craig-kennedy-stories",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-b-reeve-craig-kennedy-stories-v1/arthur-b-reeve-craig-kennedy-stories.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "arthur-b-reeve-craig-kennedy-stories.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-b-reeve-craig-kennedy-stories-v1/arthur-b-reeve-craig-kennedy-stories.uk.epub",
+     "size": 578209
+    },
+    {
+     "ext": "md",
+     "name": "arthur-b-reeve-craig-kennedy-stories.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-b-reeve-craig-kennedy-stories-v1/arthur-b-reeve-craig-kennedy-stories.uk.md",
+     "size": 864654
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "arnold-bennett-the-grand-babylon-hotel",
    "version": 1,
