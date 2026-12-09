@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-09T13:07:04+00:00",
+ "generated_at": "2026-12-09T14:16:10+00:00",
  "books": [
+  {
+   "id": "arnold-bennett-riceyman-steps",
+   "version": 1,
+   "tag": "arnold-bennett-riceyman-steps-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arnold-bennett-riceyman-steps-v1",
+   "date": "2026-12-09T14:16:10Z",
+   "title": "Райсманові сходинки",
+   "author": "Арнольд Беннет",
+   "original": "Arnold Bennett. Riceyman Steps",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/arnold-bennett/riceyman-steps",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arnold-bennett-riceyman-steps-v1/arnold-bennett-riceyman-steps.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "arnold-bennett-riceyman-steps.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arnold-bennett-riceyman-steps-v1/arnold-bennett-riceyman-steps.uk.epub",
+     "size": 886483
+    },
+    {
+     "ext": "md",
+     "name": "arnold-bennett-riceyman-steps.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arnold-bennett-riceyman-steps-v1/arnold-bennett-riceyman-steps.uk.md",
+     "size": 932114
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "arnold-bennett-anna-of-the-five-towns",
    "version": 1,
