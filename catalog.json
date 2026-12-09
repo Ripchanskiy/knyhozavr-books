@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-09T15:38:43+00:00",
+ "generated_at": "2026-12-09T16:35:58+00:00",
  "books": [
+  {
+   "id": "arthur-quiller-couch-the-splendid-spur",
+   "version": 1,
+   "tag": "arthur-quiller-couch-the-splendid-spur-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arthur-quiller-couch-the-splendid-spur-v1",
+   "date": "2026-12-09T16:35:57Z",
+   "title": "Чудовий шпорець",
+   "author": "Артур Квіллер-Кауч",
+   "original": "Arthur Quiller-Couch. The Splendid Spur",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/arthur-quiller-couch/the-splendid-spur",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-quiller-couch-the-splendid-spur-v1/arthur-quiller-couch-the-splendid-spur.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "arthur-quiller-couch-the-splendid-spur.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-quiller-couch-the-splendid-spur-v1/arthur-quiller-couch-the-splendid-spur.uk.epub",
+     "size": 755988
+    },
+    {
+     "ext": "md",
+     "name": "arthur-quiller-couch-the-splendid-spur.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-quiller-couch-the-splendid-spur-v1/arthur-quiller-couch-the-splendid-spur.uk.md",
+     "size": 652567
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "arthur-quiller-couch-on-the-art-of-writing",
    "version": 1,
