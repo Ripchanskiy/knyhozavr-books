@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-09T18:04:33+00:00",
+ "generated_at": "2026-12-09T19:11:28+00:00",
  "books": [
+  {
+   "id": "august-strindberg-the-red-room-ellie-schleussner",
+   "version": 1,
+   "tag": "august-strindberg-the-red-room-ellie-schleussner-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/august-strindberg-the-red-room-ellie-schleussner-v1",
+   "date": "2026-12-09T19:11:28Z",
+   "title": "Червона кімната",
+   "author": "Серпень Стріндберг",
+   "original": "August Strindberg. The Red Room",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/august-strindberg/the-red-room/ellie-schleussner",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/august-strindberg-the-red-room-ellie-schleussner-v1/august-strindberg-the-red-room-ellie-schleussner.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "august-strindberg-the-red-room-ellie-schleussner.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/august-strindberg-the-red-room-ellie-schleussner-v1/august-strindberg-the-red-room-ellie-schleussner.uk.epub",
+     "size": 804023
+    },
+    {
+     "ext": "md",
+     "name": "august-strindberg-the-red-room-ellie-schleussner.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/august-strindberg-the-red-room-ellie-schleussner-v1/august-strindberg-the-red-room-ellie-schleussner.uk.md",
+     "size": 934852
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "barbara-newhall-follett-the-house-without-window",
    "version": 1,
