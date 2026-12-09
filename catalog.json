@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-09T17:36:42+00:00",
+ "generated_at": "2026-12-09T18:03:13+00:00",
  "books": [
+  {
+   "id": "banjo-paterson-an-outback-marriage",
+   "version": 1,
+   "tag": "banjo-paterson-an-outback-marriage-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/banjo-paterson-an-outback-marriage-v1",
+   "date": "2026-12-09T18:03:12Z",
+   "title": "Шлюб в австралійській глибинці",
+   "author": "Банжо Патерсон",
+   "original": "Banjo Paterson. An Outback Marriage",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/banjo-paterson/an-outback-marriage",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/banjo-paterson-an-outback-marriage-v1/banjo-paterson-an-outback-marriage.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "banjo-paterson-an-outback-marriage.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/banjo-paterson-an-outback-marriage-v1/banjo-paterson-an-outback-marriage.uk.epub",
+     "size": 749732
+    },
+    {
+     "ext": "md",
+     "name": "banjo-paterson-an-outback-marriage.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/banjo-paterson-an-outback-marriage-v1/banjo-paterson-an-outback-marriage.uk.md",
+     "size": 637979
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "auguste-comte-a-general-view-of-positivism-j-h-b",
    "version": 1,
