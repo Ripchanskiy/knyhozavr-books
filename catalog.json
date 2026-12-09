@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-09T11:34:24+00:00",
+ "generated_at": "2026-12-09T12:31:11+00:00",
  "books": [
+  {
+   "id": "anthony-trollope-the-eustace-diamonds",
+   "version": 1,
+   "tag": "anthony-trollope-the-eustace-diamonds-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-the-eustace-diamonds-v1",
+   "date": "2026-12-09T12:31:10Z",
+   "title": "Діаманти Юстаса",
+   "author": "Ентоні Троллоп",
+   "original": "Anthony Trollope. The Eustace Diamonds",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Сатира"
+   ],
+   "source": "https://standardebooks.org/ebooks/anthony-trollope/the-eustace-diamonds",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-eustace-diamonds-v1/anthony-trollope-the-eustace-diamonds.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "anthony-trollope-the-eustace-diamonds.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-eustace-diamonds-v1/anthony-trollope-the-eustace-diamonds.uk.epub",
+     "size": 1183245
+    },
+    {
+     "ext": "md",
+     "name": "anthony-trollope-the-eustace-diamonds.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-eustace-diamonds-v1/anthony-trollope-the-eustace-diamonds.uk.md",
+     "size": 2450285
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "aristophanes-the-birds-the-athenian-society",
    "version": 1,
