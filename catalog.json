@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T18:38:27+00:00",
+ "generated_at": "2026-12-10T18:45:42+00:00",
  "books": [
+  {
+   "id": "camille-flammarion-omega-j-b-walker",
+   "version": 1,
+   "tag": "camille-flammarion-omega-j-b-walker-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/camille-flammarion-omega-j-b-walker-v1",
+   "date": "2026-12-10T18:45:42Z",
+   "title": "Омега",
+   "author": "Каміль Фламмаріон",
+   "original": "Camille Flammarion. Omega",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/camille-flammarion/omega/j-b-walker",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/camille-flammarion-omega-j-b-walker-v1/camille-flammarion-omega-j-b-walker.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "camille-flammarion-omega-j-b-walker.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/camille-flammarion-omega-j-b-walker-v1/camille-flammarion-omega-j-b-walker.uk.epub",
+     "size": 1132872
+    },
+    {
+     "ext": "md",
+     "name": "camille-flammarion-omega-j-b-walker.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/camille-flammarion-omega-j-b-walker-v1/camille-flammarion-omega-j-b-walker.uk.md",
+     "size": 536484
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "calvin-coolidge-the-autobiography-of-calvin-cool",
    "version": 1,
