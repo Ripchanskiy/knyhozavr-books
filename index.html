@@ -146,7 +146,11 @@ h2 {
 .book { position: relative; }
 .book .title-link::after { content: ""; position: absolute; inset: 0; z-index: 0; }
 .book a:not(.title-link), .book button { position: relative; z-index: 1; }
-.book:has(.title-link):hover { border-color: var(--accent); }
+.book { transition: border-color .2s ease, box-shadow .2s ease; }
+.book:has(.title-link):hover {
+  border-color: color-mix(in srgb, var(--accent) 35%, var(--line));
+  box-shadow: 0 4px 14px color-mix(in srgb, var(--text) 7%, transparent);
+}
 .book:has(.title-link:focus-visible) { outline: 3px solid var(--accent); outline-offset: 2px; }
 /* the cover's frame keeps its place (2:3) and shimmers while the picture loads; the picture then comes out of a
    blur instead of being drawn top to bottom */
