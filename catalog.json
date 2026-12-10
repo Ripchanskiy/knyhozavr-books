@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T11:50:38+00:00",
+ "generated_at": "2026-12-10T12:18:16+00:00",
  "books": [
+  {
+   "id": "bertrand-russell-roads-to-freedom",
+   "version": 1,
+   "tag": "bertrand-russell-roads-to-freedom-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/bertrand-russell-roads-to-freedom-v1",
+   "date": "2026-12-10T12:18:15Z",
+   "title": "Шляхи до свободи",
+   "author": "Бертран Рассел",
+   "original": "Bertrand Russell. Roads to Freedom",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/bertrand-russell/roads-to-freedom",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/bertrand-russell-roads-to-freedom-v1/bertrand-russell-roads-to-freedom.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "bertrand-russell-roads-to-freedom.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/bertrand-russell-roads-to-freedom-v1/bertrand-russell-roads-to-freedom.uk.epub",
+     "size": 750088
+    },
+    {
+     "ext": "md",
+     "name": "bertrand-russell-roads-to-freedom.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/bertrand-russell-roads-to-freedom-v1/bertrand-russell-roads-to-freedom.uk.md",
+     "size": 546824
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "arnold-bennett-the-old-wives-tale",
    "version": 1,
