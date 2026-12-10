@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T23:41:17+00:00",
+ "generated_at": "2026-12-10T23:46:14+00:00",
  "books": [
+  {
+   "id": "carolyn-wells-the-gold-bag",
+   "version": 1,
+   "tag": "carolyn-wells-the-gold-bag-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/carolyn-wells-the-gold-bag-v1",
+   "date": "2026-12-10T23:46:14Z",
+   "title": "Золотий мішок",
+   "author": "Керолайн Веллс",
+   "original": "Carolyn Wells. The Gold Bag",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/carolyn-wells/the-gold-bag",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/carolyn-wells-the-gold-bag-v1/carolyn-wells-the-gold-bag.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "carolyn-wells-the-gold-bag.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/carolyn-wells-the-gold-bag-v1/carolyn-wells-the-gold-bag.uk.epub",
+     "size": 563380
+    },
+    {
+     "ext": "md",
+     "name": "carolyn-wells-the-gold-bag.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/carolyn-wells-the-gold-bag-v1/carolyn-wells-the-gold-bag.uk.md",
+     "size": 638516
+    }
+   ],
+   "versions": 1,
+   "description": [
+    "Детектива Герберта Бурроуза викликають у Вест-Седжвік для розслідування вбивства Джозефа Кроуфорда, заможного чоловіка, якого застрелили у власному будинку. Найвагомішим доказом є золотий мішечок, залишений на місці злочину.",
+    "Серед підозрюваних — племінниця Кроуфорда Флоренс Ллойд та її наречений Ґреґорі Голл, зв’язок з якими Кроуфорд не схвалював. Перед смертю Кроуфорд часто погрожував виключити Ллойд зі свого заповіту, якщо вона не розірве заручини з Голлом, і на момент смерті він уже розпочав цей процес.",
+    "Під час розслідування Бурроуз швидко закохується у Ллойд і намагається довести її невинність, водночас залишаючись підозрілим до Голла, який знову й знову відмовляється надати алібі на час злочину. Після того, як він переслідує, здається, кожну можливу зачіпку до особи вбивці, на допомогу в розв’язанні цієї складної справи викликають кумира Герберта Бурроуза, Флемінга Стоуна, майстра дедукції."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "carolyn-wells-the-clue",
    "version": 1,
