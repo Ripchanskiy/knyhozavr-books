@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T10:51:50+00:00",
+ "generated_at": "2026-12-10T11:50:38+00:00",
  "books": [
+  {
+   "id": "arnold-bennett-the-old-wives-tale",
+   "version": 1,
+   "tag": "arnold-bennett-the-old-wives-tale-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arnold-bennett-the-old-wives-tale-v1",
+   "date": "2026-12-10T11:50:37Z",
+   "title": "Оповідь старих дружин",
+   "author": "Арнольд Беннет",
+   "original": "Arnold Bennett. The Old Wives’ Tale",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/arnold-bennett/the-old-wives-tale",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arnold-bennett-the-old-wives-tale-v1/arnold-bennett-the-old-wives-tale.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "arnold-bennett-the-old-wives-tale.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arnold-bennett-the-old-wives-tale-v1/arnold-bennett-the-old-wives-tale.uk.epub",
+     "size": 1161317
+    },
+    {
+     "ext": "md",
+     "name": "arnold-bennett-the-old-wives-tale.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arnold-bennett-the-old-wives-tale-v1/arnold-bennett-the-old-wives-tale.uk.md",
+     "size": 2125013
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "anthony-trollope-the-last-chronicle-of-barset",
    "version": 1,
