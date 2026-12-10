@@ -1,0 +1,1120 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<base href="/"><!-- a book's own page lives at /book/<id>/: links and files resolve from the site root -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>К. С. Льюїс: книжки українською | Книгозавр</title>
+<meta name="description" content="К. С. Льюїс українською: 1 книжка безкоштовно в EPUB і Markdown — «Поезія».">
+<link rel="canonical" href="https://knyhozavr.org/c-s-lewis/">
+<!-- how a link to the site looks in Telegram, Facebook, Viber, X… -->
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Книгозавр">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:url" content="https://knyhozavr.org/c-s-lewis/">
+<meta property="og:title" content="К. С. Льюїс: книжки українською | Книгозавр">
+<meta property="og:description" content="К. С. Льюїс українською: 1 книжка безкоштовно в EPUB і Markdown — «Поезія».">
+<meta property="og:image" content="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-s-lewis-poetry-v1/c-s-lewis-poetry.uk.cover.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root {
+  --bg: #f7f4ec;
+  --panel: #fffdf8;
+  --text: #22201b;
+  --muted: #736d60;
+  --line: #e3ddcf;
+  --accent: #2f6b4f;
+  --accent-text: #ffffff;
+  --accent-soft: #e2efe6;
+  --warn: #9a5b00;
+  --warn-soft: #fbefd9;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #161714;
+    --panel: #1f201c;
+    --text: #ebe7dc;
+    --muted: #a39d8f;
+    --line: #34352f;
+    --accent: #7ccaa0;
+    --accent-text: #0f1a14;
+    --accent-soft: #1d3127;
+    --warn: #f0b660;
+    --warn-soft: #3a2c14;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #161714; --panel: #1f201c; --text: #ebe7dc; --muted: #a39d8f; --line: #34352f;
+  --accent: #7ccaa0; --accent-text: #0f1a14; --accent-soft: #1d3127; --warn: #f0b660; --warn-soft: #3a2c14;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+a { color: var(--accent); }
+.wrap { margin: 0 auto; padding: 0 clamp(16px, 4vw, 56px); } /* full width; texts keep their own measure */
+
+header { padding: 40px 0 24px; }
+.brand { display: flex; align-items: center; gap: 14px; width: fit-content; color: inherit; text-decoration: none; }
+.brand:hover h1 { color: var(--accent); }
+.brand:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; border-radius: 8px; }
+.brand img { width: 52px; height: 52px; border-radius: 12px; flex: none; }
+h1 {
+  margin: 0; font: 700 34px/1.1 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  letter-spacing: -.01em;
+}
+.intro { margin-top: 24px; }
+.tagline { margin: 0; font: 600 28px/1.25 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+.lead { margin: 12px 0 0; max-width: 68ch; color: var(--muted); font-size: 17px; line-height: 1.55; text-wrap: pretty; }
+@media (max-width: 860px) { .tagline { font-size: 22px; } }
+
+
+h2 {
+  margin: 32px 0 12px; font-size: 13px; font-weight: 600; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--muted);
+}
+
+/* wide screen: as many columns as fit (cover on top, text under it); phone: one per row, see @media */
+/* as many book-sized columns as fit; the card is exactly as wide as its cover */
+#books { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 28px 24px; }
+#books > .state { grid-column: 1 / -1; }
+.book {
+  display: flex; flex-direction: column; overflow: hidden;
+  background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+}
+.book > div, .book > .files { padding: 0 14px; }
+.book > div { padding-top: 12px; }
+.book > .cover { padding: 0; } /* the cover's frame is a div too, but no text column */
+.book.no-cover > div { padding-top: 16px; }
+.book > .files { margin-top: auto; padding-top: 14px; padding-bottom: 14px; } /* buttons line up at the bottom of each row */
+/* the cover's frame keeps its place (2:3) and shimmers while the picture loads; the picture then comes out of a
+   blur instead of being drawn top to bottom */
+.cover {
+  width: 100%; flex: none; aspect-ratio: 2 / 3; display: block; overflow: hidden; position: relative;
+  background: linear-gradient(100deg, var(--line) 30%, var(--panel) 50%, var(--line) 70%) 0 0 / 300% 100%;
+  animation: cover-wait 1.4s linear infinite;
+}
+.cover.loaded { animation: none; background: var(--line); }
+.cover img {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block;
+  opacity: 0; filter: blur(12px); transform: scale(1.04);
+  transition: opacity .5s ease, filter .6s ease, transform .6s ease;
+}
+.cover.loaded img { opacity: 1; filter: none; transform: none; }
+.cover.cached img { transition: none; }
+@keyframes cover-wait { from { background-position: 100% 0; } to { background-position: -50% 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .cover { animation: none; background: var(--line); }
+  .cover img { transition: none; filter: none; transform: none; }
+}
+.author { margin: 4px 0 0; font-size: 17px; }
+.author-link {
+  color: inherit; text-decoration: underline; text-underline-offset: 3px;
+  text-decoration-color: color-mix(in srgb, var(--accent) 55%, transparent);
+}
+.author-link:hover { color: var(--accent); text-decoration-color: currentColor; }
+.original { margin: 2px 0 0; font-size: 14px; color: var(--muted); font-style: italic; }
+
+.search { position: relative; margin: 0 0 16px; }
+.search input {
+  width: 100%; min-height: 48px; padding: 10px 14px 10px 42px; font: inherit; color: var(--text);
+  background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+}
+.search input:focus { outline: 3px solid var(--accent); outline-offset: 1px; border-color: transparent; }
+.search svg { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--muted); pointer-events: none; }
+.found { margin: -8px 0 12px; font-size: 14px; color: var(--muted); min-height: 1.2em; }
+/* authors whose name matches the search: straight to all their books */
+h2.named {
+  font: 700 30px/1.2 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; letter-spacing: 0; text-transform: none;
+  color: var(--text); margin-bottom: 14px;
+}
+/* the search and the order in one row; on a phone the order goes under the search */
+.search-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin: 0 0 16px; }
+.search-row .search { flex: 1 1 320px; margin: 0; }
+.sort { margin-left: auto; }
+/* one segmented control: the chosen order is filled, like a chosen genre */
+.sort { display: inline-flex; align-items: center; font-size: 14px; color: var(--muted); }
+.sort button {
+  font: inherit; font-size: 14px; color: var(--text); background: var(--panel); border: 1px solid var(--line);
+  margin-left: -1px; padding: 0 14px; min-height: 48px; cursor: pointer; white-space: nowrap;
+}
+.sort span + button { border-radius: 999px 0 0 999px; margin-left: 0; }
+.sort button:last-child { border-radius: 0 999px 999px 0; }
+.sort button:hover { color: var(--accent); }
+.sort button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-text); position: relative; }
+.sort button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; position: relative; z-index: 1; }
+.sort #sort-label { margin-right: 10px; }
+.found .back { font-weight: 600; color: var(--accent); }
+.found .back::before { content: "← "; }
+.who { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; padding: 0; }
+.who a {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px; border-radius: 10px;
+  border: 1px solid var(--line); background: var(--panel); color: var(--text); text-decoration: none; font-weight: 600;
+}
+.who a:hover { border-color: var(--accent); color: var(--accent); }
+.who a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.who .n { color: var(--muted); font-weight: 400; font-size: 14px; }
+mark { background: var(--accent-soft); color: inherit; border-radius: 3px; padding: 0 1px; }
+.book-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 6px 8px; }
+.title-link { color: inherit; text-decoration: none; }
+.tg-icon { flex: none; display: inline-block; }
+.nb { white-space: nowrap; } /* the tagline breaks between its two sentences, not inside one */
+/* equal columns: the buttons are always the same width, side by side or one under another */
+.actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 0; }
+.actions .btn { justify-content: center; }
+button.btn { font: inherit; font-weight: 600; }
+.btn:disabled { opacity: .55; cursor: not-allowed; border-style: dashed; }
+.tg-link { display: inline-flex; align-items: center; gap: 5px; vertical-align: middle; }
+.title-link:hover { color: var(--accent); text-decoration: underline; }
+.share {
+  flex: none; min-width: 36px; min-height: 36px; padding: 0 8px; margin: -6px -6px 0 0; border-radius: 8px;
+  font: inherit; font-size: 15px; color: var(--muted); background: transparent; border: 1px solid transparent; cursor: pointer;
+}
+.share:hover { border-color: var(--line); color: var(--accent); }
+.share:focus-visible { outline: 3px solid var(--accent); outline-offset: 1px; }
+.book h3 {
+  margin: 0; font: 600 18px/1.25 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+}
+.tag {
+  font-size: 13px; padding: 1px 9px; border-radius: 999px;
+  background: var(--accent-soft); color: var(--accent); white-space: nowrap;
+}
+.meta { margin: 6px 0 0; font-size: 14px; color: var(--muted); }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; }
+.tag.ok { background: var(--accent); color: var(--accent-text); }
+.tag.part { background: transparent; border: 1px solid var(--accent); color: var(--accent); }
+.cats { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; }
+.chip {
+  font: inherit; font-size: 14px; padding: 6px 14px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--line); background: var(--panel); color: var(--text);
+}
+.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-text); }
+.chip.more { background: transparent; border-color: var(--accent); color: var(--accent); font-weight: 600; }
+.chip.more:hover { background: var(--panel); }
+.more-intro {
+  display: none; font: inherit; font-size: 15px; font-weight: 600; color: var(--accent); background: none; border: 0;
+  padding: 10px 0; min-height: 44px; cursor: pointer; text-decoration: underline; text-underline-offset: 3px;
+}
+.more-intro:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+[hidden] { display: none !important; } /* a class's display: … must not show what is hidden */
+.pager { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px; margin: 32px 0 0; }
+.pager a, .pager span {
+  min-width: 44px; min-height: 44px; padding: 0 12px; display: inline-flex; align-items: center; justify-content: center;
+  border-radius: 10px; font-weight: 600; text-decoration: none;
+}
+.pager a { border: 1px solid var(--line); background: var(--panel); color: var(--text); }
+.pager a:hover { border-color: var(--accent); color: var(--accent); }
+.pager a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.pager [aria-current="page"] { background: var(--accent); color: var(--accent-text); }
+.pager .gap { min-width: 24px; padding: 0; color: var(--muted); font-weight: 400; }
+.pager .off { color: var(--muted); opacity: .45; border: 1px solid var(--line); }
+.chip:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.notes {
+  margin: 12px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 14px;
+  display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden;
+}
+
+.files { display: flex; flex-direction: column; gap: 8px; }
+.book .btn { justify-content: center; padding: 8px 10px; white-space: nowrap; }
+.btn {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 16px;
+  border-radius: 10px; border: 1px solid var(--accent); text-decoration: none; font-weight: 600;
+}
+.btn.primary { background: var(--accent); color: var(--accent-text); }
+.btn.secondary { background: transparent; color: var(--accent); }
+.btn small { font-weight: 400; opacity: .8; }
+.btn:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+details { margin-top: 16px; border-top: 1px solid var(--line); padding-top: 12px; }
+summary { cursor: pointer; color: var(--muted); font-size: 14px; }
+.old { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; padding: 10px 0; font-size: 14px; }
+.old + .old { border-top: 1px dashed var(--line); }
+.old .when { color: var(--muted); }
+
+.state {
+  background: var(--panel); border: 1px dashed var(--line); border-radius: 14px;
+  padding: 28px 20px; color: var(--muted); text-align: center;
+}
+.state.err { border-style: solid; background: var(--warn-soft); color: var(--warn); text-align: left; }
+
+.about {
+  margin-top: 56px; color: var(--muted); font-size: 15px;
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px;
+}
+.intro-cards {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px; margin-top: 24px;
+  color: var(--muted); font-size: 15px;
+}
+.intro-cards > div, .about > div { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
+.intro-cards h3, .about h3 { margin: 0 0 8px; font-size: 16px; color: var(--text); }
+.intro-cards p, .about p { margin: 0 0 8px; text-wrap: pretty; line-height: 1.5; }
+.intro-cards p:last-child, .about p:last-child { margin-bottom: 0; }
+/* a link that opens a new tab says so (the words for screen readers are added by the script) */
+.about a[target="_blank"]::after, footer nav a[target="_blank"]:not(.tg-link)::after { content: " ↗"; font-size: .85em; }
+footer {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 24px;
+  margin-top: 32px; padding: 20px 0 48px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px;
+}
+footer .brand-mini { display: inline-flex; align-items: center; gap: 8px; }
+footer .brand-mini img { border-radius: 6px; }
+footer nav { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+footer nav a { display: inline-flex; align-items: center; gap: 5px; min-height: 44px; color: var(--muted); }
+footer nav a:hover { color: var(--accent); }
+@media (max-width: 560px) { footer { flex-direction: column; align-items: flex-start; } }
+
+.search { max-width: 640px; }
+
+@media (max-width: 560px) {
+  header { padding-top: 28px; }
+  h1 { font-size: 28px; }
+  /* phone: one book per row, cover on the left, text beside it, buttons under both */
+  #books { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .book { display: grid; grid-template-columns: 112px minmax(0, 1fr); align-items: start; }
+  .book.no-cover { grid-template-columns: minmax(0, 1fr); }
+  .book > .cover { grid-column: 1; grid-row: 1; margin: 12px 0 0 12px; width: 100px; border-radius: 6px; }
+  .book > div:not(.files):not(.cover) { grid-column: -2; grid-row: 1; padding: 12px 12px 0 12px; }
+  .book > .files { grid-column: 1 / -1; grid-row: 2; flex-direction: row; padding: 12px; }
+  .book > .files .btn { flex: 1 1 0; min-width: 0; min-height: 44px; }
+  .book h3 { font-size: 17px; }
+  .author { font-size: 15px; }
+  .original, .meta { font-size: 13px; }
+  .notes { -webkit-line-clamp: 3; font-size: 13px; }
+  /* phone: the books within a screen or so; the rest of the story behind "Детальніше" */
+  .intro:not(.open) .intro-cards, .intro:not(.open) .actions .btn:disabled { display: none; }
+  .actions .btn { flex: 1 1 100%; justify-content: center; }
+  .more-intro { display: inline-block; }
+  .chip { min-height: 44px; }
+  /* genres on a phone: one button, and the list under it in two columns */
+  .cats { display: block; }
+  .cat-toggle {
+    width: 100%; min-height: 44px; display: flex; justify-content: space-between; align-items: center; gap: 8px;
+    padding: 0 16px; font: inherit; font-size: 15px; color: var(--text); background: var(--panel);
+    border: 1px solid var(--line); border-radius: 12px; cursor: pointer;
+  }
+  .cat-toggle strong { color: var(--accent); }
+  .cat-toggle[aria-expanded="true"] { border-color: var(--accent); }
+  .cat-toggle:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .cat-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 8px; }
+  .cat-list .chip { width: 100%; border-radius: 10px; text-align: left; padding: 8px 12px; }
+  .search-row .search { flex-basis: 100%; }
+  .sort { margin-left: 0; width: 100%; }
+  .sort button { flex: 1 1 0; padding: 0 6px; min-height: 44px; }
+  /* the label stays for screen readers (aria-labelledby); the buttons say enough on a small screen */
+  .sort #sort-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+}
+/* the book list as plain HTML (for search engines and readers without JavaScript); the script replaces it */
+.pre-count { color: var(--muted); }
+.pre-book { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.pre-book h3 { margin: 0 0 4px; font-size: 17px; }
+.pre-book p { margin: 2px 0; }
+.pre-original, .pre-cats, .pre-status { color: var(--muted); font-size: 14px; }
+</style>
+<!-- Cloudflare Web Analytics: views without cookies (the token is public, it is in every page anyway) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "51ef236081ff4259b5c35dee01f06613"}'></script><!-- End Cloudflare Web Analytics -->
+<!-- prerender:jsonld -->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"К. С. Льюїс","numberOfItems":1,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Book","name":"Поезія","inLanguage":"uk","url":"https://knyhozavr.org/c-s-lewis/poetry/","bookFormat":"https://schema.org/EBook","isAccessibleForFree":true,"license":"https://creativecommons.org/publicdomain/zero/1.0/","author":{"@type":"Person","name":"К. С. Льюїс"},"image":"https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-s-lewis-poetry-v1/c-s-lewis-poetry.uk.cover.jpg","genre":["Поезія","Релігія"],"translationOfWork":{"@type":"Book","name":"C. S. Lewis. Poetry","inLanguage":"en"},"datePublished":"2026-12-10"}}]}</script>
+<!-- /prerender:jsonld -->
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="/" title="На головну">
+      <img src="favicon.png" alt="" width="52" height="52">
+      <h1>Книгозавр</h1>
+    </a>
+    <div class="intro" id="intro-more">
+      <div>
+        <p class="tagline"><span class="nb">Класика українською.</span> <span class="nb">Вільно й безкоштовно.</span></p>
+        <p class="lead">
+          Ми беремо книжки, на які вже не діє авторське право, і перекладаємо їх українською мовною моделлю.
+          Потім люди вичитують переклад і виправляють помилки, а книжка виходить новою версією.
+        </p>
+        <button class="more-intro" type="button" aria-expanded="false" aria-controls="intro-more">Детальніше ▾</button>
+        <div class="actions">
+          <a class="btn secondary tg" hidden data-tg target="_blank" rel="noopener"><svg class="tg-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#229ED9"/><path fill="#fff" transform="translate(2.6 3.2) scale(.78)" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>Нові книжки в Telegram</a>
+          <button class="btn secondary" type="button" disabled aria-describedby="join-note">🤝 Долучитися до вичитки</button>
+          <button class="btn secondary" type="button" disabled title="Незабаром: українська класика в суспільному надбанні англійською, для читачів у всьому світі">🇬🇧 Українська класика англійською</button>
+        </div>
+      </div>
+      <div class="intro-cards">
+        <div>
+          <h3><span aria-hidden="true">🤖</span> Перекладає MamayLM</h3>
+          <p><a href="https://insait.ai/insait-launches-the-first-ai-chat-in-ukrainian-for-more-than-40-million-users/" target="_blank" rel="noopener">MamayLM</a> від інституту INSAIT — мовна модель, створена спеціально для української. Вона передає
+            не лише зміст, а й стиль, тож навіть художній текст звучить живо, а не як дослівний машинний переклад.</p>
+          <p>Та це не професійний літературний переклад: трапляються помилки й неоковирні фрази.</p>
+        </div>
+        <div>
+          <h3><span aria-hidden="true">📚</span> Що тут є</h3>
+          <p>Детективи, пригоди, фантастика, філософія й античні трагедії, яких здебільшого ще немає українською.
+            Оригінали переважно зі Standard Ebooks.</p>
+          <p>EPUB і MD, без реєстрації й реклами. Переклади в суспільному надбанні: читайте, діліться,
+            використовуйте як завгодно.</p>
+        </div>
+        <div>
+          <h3><span aria-hidden="true">✍️</span> Вичитка</h3>
+          <p>Люди читають переклад абзац за абзацем і виправляють помилки, редактор схвалює правки, і книжка
+            виходить новою версією.</p>
+          <p id="join-note"><strong>Незабаром</strong> вичитка буде відкрита для волонтерів. Хочете допомогти вже
+            зараз? Напишіть на <a href="mailto:hello@knyhozavr.org?subject=%D0%92%D0%BE%D0%BB%D0%BE%D0%BD%D1%82%D0%B5%D1%80%D1%81%D1%82%D0%B2%D0%BE%20%D0%B2%20%D0%9A%D0%BD%D0%B8%D0%B3%D0%BE%D0%B7%D0%B0%D0%B2%D1%80%D1%96">hello@knyhozavr.org</a>.</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <h2 id="list-title" class="named">К. С. Льюїс</h2>
+    <div class="search-row">
+      <div class="search" id="search-box" hidden>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="Пошук за назвою або автором" aria-label="Пошук за назвою або автором" autocomplete="off">
+      </div>
+      <div class="sort" id="sort-box" role="group" aria-labelledby="sort-label" hidden>
+        <span id="sort-label">Сортувати:</span>
+        <button type="button" data-sort="" title="Спочатку нові">Нові</button>
+        <button type="button" data-sort="reviewed" title="Спочатку вичитані людьми, потім нові">Вичитані</button>
+        <button type="button" data-sort="title" title="За назвою, за абеткою">А–Я</button>
+        <button type="button" data-sort="author" title="За прізвищем автора">Автор</button>
+      </div>
+    </div>
+    <div class="cats" id="cats" role="group" aria-label="Категорії" hidden></div>
+    <p class="found" id="found" aria-live="polite"></p>
+    <ul class="who" id="who" aria-label="Автори" hidden></ul>
+    <div id="books">
+<!-- prerender:books -->
+<p class="pre-count"><a href="/">← Усі книжки Книгозавра</a></p>
+<article class="pre-book" lang="uk">
+<h3><a href="/c-s-lewis/poetry/">Поезія</a></h3>
+<p class="pre-author"><a href="/c-s-lewis/">К. С. Льюїс</a></p>
+<p class="pre-original" lang="en">Оригінал: C. S. Lewis. Poetry</p>
+<p class="pre-cats">Поезія, Релігія</p>
+<p class="pre-status">Машинний переклад (MamayLM (27B)), вичитка триває. Версія 1.</p>
+<p>Завантажити: <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-s-lewis-poetry-v1/c-s-lewis-poetry.uk.epub">EPUB</a> (422 КБ), <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-s-lewis-poetry-v1/c-s-lewis-poetry.uk.md">MD</a> (263 КБ)</p>
+</article>
+<!-- /prerender:books -->
+    </div>
+    <nav class="pager" id="pager" aria-label="Сторінки" hidden></nav>
+
+    <section class="about" aria-label="Про Книгозавр">
+      <div>
+        <h3><span aria-hidden="true">📖</span> Як читати</h3>
+        <p>EPUB відкривається на телефоні (Apple Books, Google Play Книги, ReadEra) і в читалках PocketBook та Kobo.
+          На Kindle надішліть файл через <a href="https://www.amazon.com/sendtokindle" target="_blank" rel="noopener">Send to Kindle</a>.</p>
+        <p>MD — простий текст, зручний для цитат і порівняння версій.</p>
+      </div>
+      <div>
+        <h3><span aria-hidden="true">✍️</span> Знайшли помилку?</h3>
+        <p>Це машинний переклад: трапляються помилки й неоковирні фрази. Кожна нова версія містить схвалені правки.</p>
+        <p>Напишіть на <a href="mailto:hello@knyhozavr.org?subject=%D0%9A%D0%BD%D0%B8%D0%B3%D0%BE%D0%B7%D0%B0%D0%B2%D1%80">hello@knyhozavr.org</a>.</p>
+      </div>
+      <div>
+        <h3><span aria-hidden="true">🙏</span> Подяка</h3>
+        <p>Інституту <a href="https://insait.ai/insait-launches-the-first-ai-chat-in-ukrainian-for-more-than-40-million-users/" target="_blank" rel="noopener">INSAIT</a>
+          за відкриту українську мовну модель MamayLM, якою зроблено переклад.</p>
+        <p><a href="https://standardebooks.org/" target="_blank" rel="noopener">Standard Ebooks</a> за вичитані видання оригіналів.</p>
+      </div>
+      <div>
+        <h3><span aria-hidden="true">🆓</span> Ліцензія</h3>
+        <p>Переклади передано в суспільне надбання
+          (<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.uk" target="_blank" rel="noopener">CC0</a>):
+          їх можна вільно копіювати, змінювати й поширювати.</p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <span class="brand-mini"><img src="favicon.png" alt="" width="24" height="24"> Книгозавр · 2026</span>
+    <nav aria-label="Контакти">
+      <a class="tg-link tg" hidden data-tg target="_blank" rel="noopener"><svg class="tg-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#229ED9"/><path fill="#fff" transform="translate(2.6 3.2) scale(.78)" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>Telegram</a>
+      <a href="mailto:hello@knyhozavr.org?subject=%D0%9A%D0%BD%D0%B8%D0%B3%D0%BE%D0%B7%D0%B0%D0%B2%D1%80">hello@knyhozavr.org</a>
+    </nav>
+  </footer>
+</div>
+
+<script>
+// Books come straight from the GitHub Releases of this repo: one release per version, tag "<book>-v<N>".
+// Nothing to rebuild: a new release shows up here on the next visit.
+const REPO = "Ripchanskiy/knyhozavr-books";
+const TELEGRAM = "https://t.me/knyhozavr"; // the channel; empty: its links stay hidden
+for (const a of document.querySelectorAll('.about a[target="_blank"], footer a[target="_blank"]')) {
+  a.setAttribute("aria-label", `${a.textContent.trim()} (відкривається в новій вкладці)`);
+}
+if (TELEGRAM) {
+  for (const a of document.querySelectorAll("[data-tg]")) a.href = TELEGRAM;
+  for (const e of document.querySelectorAll(".tg")) e.hidden = false;
+}
+const API = `https://api.github.com/repos/${REPO}/releases?per_page=100`;
+const CACHE_KEY = "knyhozavr.releases";
+const CACHE_MS = 10 * 60 * 1000; // anonymous API calls are limited to 60 per hour per visitor
+
+const dateFmt = new Intl.DateTimeFormat("uk-UA", { day: "numeric", month: "long", year: "numeric" });
+
+function el(tag, attrs = {}, ...children) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (k === "class") e.className = v;
+    else e.setAttribute(k, v);
+  }
+  for (const c of children) if (c != null && c !== false) e.append(c);
+  return e;
+}
+
+function size(bytes) {
+  return bytes < 1024 * 1024
+    ? `${Math.max(1, Math.round(bytes / 1024))} КБ`
+    : `${(bytes / 1024 / 1024).toFixed(1).replace(".", ",")} МБ`;
+}
+
+// Written by the app at the end of the release description; GitHub does not show HTML comments.
+const META = /\n*<!--\s*knyhozavr\s+(\{[\s\S]*?\})\s*-->\s*$/;
+
+function splitMeta(body) {
+  const m = META.exec(body || "");
+  if (!m) return [(body || "").trim(), {}];
+  let meta = {};
+  try { meta = JSON.parse(m[1]) || {}; } catch { /* broken by a hand edit: show the text as is */ }
+  return [body.slice(0, m.index).trim(), meta];
+}
+
+const isCover = (name) => /\.cover\.(jpe?g|png|webp)$/i.test(name);
+
+/** GitHub releases -> books, each with its versions newest first; books with the newest release first. */
+function group(releases) {
+  const books = new Map();
+  for (const r of releases) {
+    if (r.draft || r.prerelease) continue;
+    const m = /^(.+)-v(\d+)$/.exec(r.tag_name || "");
+    if (!m) continue;
+    const [notes, meta] = splitMeta(r.body);
+    const all = (r.assets || []).map((a) => ({
+      name: a.name, url: a.browser_download_url, size: a.size,
+      ext: a.name.split(".").pop().toLowerCase(),
+    }));
+    const v = {
+      version: Number(m[2]),
+      tag: r.tag_name,
+      title: meta.title || (r.name || m[1]).replace(/\s+v\d+$/, ""),
+      author: meta.author || "",
+      original: meta.original || "",
+      models: meta.models || "",
+      reviewed: Number(meta.reviewed) || 0, // approved human edits; 0 (or an older release): machine only
+      complete: meta.complete === true,
+      reviewers: Array.isArray(meta.reviewers) ? meta.reviewers.map(String) : [],
+      thanks: typeof meta.thanks === "string" ? meta.thanks : "",
+      categories: Array.isArray(meta.categories) ? meta.categories.map(String) : [],
+      source: /^https:\/\//.test(meta.source || "") ? meta.source : "", // the original's page
+      date: new Date(r.published_at || r.created_at),
+      notes,
+      url: r.html_url,
+      cover: all.find((a) => isCover(a.name)),
+      // downloads for readers only: not the cover, not <book>.work.zip (the app restores a book from it)
+      assets: all.filter((a) => a.ext === "epub" || a.ext === "md"),
+    };
+    if (!books.has(m[1])) books.set(m[1], []);
+    books.get(m[1]).push(v);
+  }
+  return [...books.entries()]
+    .map(([id, versions]) => ({
+      id,
+      versions: versions.sort((a, b) => b.version - a.version),
+    }))
+    .sort((a, b) => b.versions[0].date - a.versions[0].date);
+}
+
+// The model and its sizes: "MamayLM 27B" -> "MamayLM (27B)", "MamayLM 27B, MamayLM 12B (399 абз.)" ->
+// "MamayLM (27B, 12B)"
+function shortModels(models) {
+  const sizes = new Map();
+  for (const m of models.split(/,\s*/)) {
+    const [name, ...rest] = m.replace(/\s*\(.*?\)/g, "").trim().split(/\s+/);
+    if (!name) continue;
+    if (!sizes.has(name)) sizes.set(name, []);
+    if (rest.length && !sizes.get(name).includes(rest.join(" "))) sizes.get(name).push(rest.join(" "));
+  }
+  return [...sizes].map(([n, z]) => (z.length ? `${n} (${z.join(", ")})` : n)).join(", ") || models;
+}
+
+// Only a book read through by people gets a tag (a validator says so); some edits here and there show nothing
+function reviewTag(v) {
+  if (!v.complete) return null;
+  return el("span", { class: "tag ok", title: "Люди прочитали весь переклад і виправили помилки" }, "✓ вичитано повністю");
+}
+
+// Case, apostrophes (ʼ ’ ' `), ё/е and spaces do not matter.
+function norm(s) {
+  return (s || "").toLocaleLowerCase("uk").replace(/[ʼ’'`]/g, "'").replace(/ё/g, "е").replace(/\s+/g, " ").trim();
+}
+
+function sourceName(url) {
+  const host = new URL(url).hostname.replace(/^www\./, "");
+  return { "standardebooks.org": "Standard Ebooks", "gutenberg.org": "Project Gutenberg" }[host] || host;
+}
+
+function searchText(b) {
+  const v = b.versions[0];
+  return norm([v.title, v.author, v.original, ...v.categories].join(" "));
+}
+
+/** Text with every occurrence of the query marked (case-insensitive, same length after norm). */
+function highlight(text, q) {
+  if (!q) return text;
+  const hay = norm(text);
+  if (hay.length !== text.length) return text; // norm changed the length (spaces): skip marking
+  const out = document.createDocumentFragment();
+  let at = 0;
+  for (let i = hay.indexOf(q); i !== -1; i = hay.indexOf(q, i + q.length)) {
+    out.append(text.slice(at, i), el("mark", {}, text.slice(i, i + q.length)));
+    at = i + q.length;
+  }
+  out.append(text.slice(at));
+  return out;
+}
+
+function fileButtons(v, primary) {
+  const order = { epub: 0, md: 1 };
+  const files = [...v.assets].sort((a, b) => (order[a.ext] ?? 9) - (order[b.ext] ?? 9));
+  return el("div", { class: "files" }, ...files.map((a, i) =>
+    el("a", {
+      class: `btn ${primary && i === 0 ? "primary" : "secondary"}`,
+      href: a.url,
+      download: "",
+      "aria-label": `Завантажити ${a.ext.toUpperCase()}, ${size(a.size)}`,
+    }, `⬇ ${a.ext.toUpperCase()}`, el("small", {}, size(a.size)))));
+}
+
+// A book's own page, by author like Standard Ebooks: /agatha-christie/the-secret-of-chimneys/ (/book/<id>/ for a
+// book from elsewhere); an author's page: /agatha-christie/. Static pages made by prerender.py (same rule), so
+// search engines index every book and author.
+const SE_EBOOK = /^https?:\/\/(?:www\.)?standardebooks\.org\/ebooks\/([a-z0-9-]+)\/([a-z0-9-]+)/;
+
+const NO_AUTHOR = new Set(["anonymous", "various-authors"]); // not one person: no author page
+
+function authorSlug(b) {
+  const slug = SE_EBOOK.exec(b.versions[0].source || "")?.[1] || "";
+  return NO_AUTHOR.has(slug) ? "" : slug;
+}
+
+function bookPath(b) {
+  const m = SE_EBOOK.exec(b.versions?.[0]?.source || "");
+  return m ? `${m[1]}/${m[2]}` : `book/${b.id}`;
+}
+
+function bookUrl(b) {
+  return new URL(`/${bookPath(b)}/`, location.origin).toString();
+}
+
+function authorUrl(slug) {
+  return new URL(`/${slug}/`, location.origin).toString();
+}
+
+/** What the address shows: one book, one author's books, or all (the older ?book=<id> still opens its book). */
+function readRoute() {
+  const old = new URLSearchParams(location.search).get("book");
+  const path = location.pathname.replace(/^\/+|\/+$/g, "");
+  only = ""; author = "";
+  if (old && allBooks.some((b) => b.id === old)) {
+    only = old;
+    history.replaceState(null, "", bookUrl(allBooks.find((b) => b.id === old))); // show the new address
+  } else if (path.includes("/")) {
+    only = allBooks.find((b) => bookPath(b) === path)?.id || "";
+  } else if (path) {
+    author = allBooks.some((b) => authorSlug(b) === path) ? path : "";
+  }
+}
+
+function openAuthor(slug) {
+  only = ""; author = slug;
+  document.getElementById("q").value = "";
+  category = "";
+  history.pushState(null, "", authorUrl(slug));
+  renderCategories();
+  show();
+  window.scrollTo({ top: document.getElementById("list-title").offsetTop - 16 }); // the author's name in view
+}
+
+/** Tell search engines which address is the real one: the book's own page, or the site itself. */
+function setCanonical(url) {
+  document.querySelector('link[rel="canonical"]')?.setAttribute("href", url);
+  document.querySelector('meta[property="og:url"]')?.setAttribute("content", url);
+}
+
+function bookLink(b, ...children) {
+  const a = el("a", { class: "title-link", href: bookUrl(b) }, ...children);
+  a.addEventListener("click", (e) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return; // a new tab: let the browser do it
+    e.preventDefault();
+    only = b.id; author = "";
+    history.pushState(null, "", bookUrl(b));
+    show();
+    window.scrollTo({ top: document.getElementById("books").offsetTop - 16 });
+  });
+  return a;
+}
+
+function shareButton(b, last) {
+  const btn = el("button", { type: "button", class: "share", title: "Поділитися посиланням на книжку",
+    "aria-label": `Поділитися: ${last.title}` }, "🔗");
+  btn.addEventListener("click", async () => {
+    const url = bookUrl(b);
+    try {
+      if (navigator.share && matchMedia("(pointer: coarse)").matches) { // a phone: its own share sheet
+        await navigator.share({ title: `${last.title} — Книгозавр`, url });
+        return;
+      }
+      await navigator.clipboard.writeText(url);
+      btn.textContent = "✓ Скопійовано";
+    } catch (e) {
+      if (e && e.name === "AbortError") return; // closed the share sheet
+      prompt("Посилання на книжку:", url); // no clipboard access: let the reader copy it by hand
+      return;
+    }
+    setTimeout(() => { btn.textContent = "🔗"; }, 1800);
+  });
+  return btn;
+}
+
+function authorLink(slug, ...children) {
+  const a = el("a", { class: "author-link", href: authorUrl(slug), title: "Усі книжки цього автора" }, ...children);
+  a.addEventListener("click", (e) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+    e.preventDefault();
+    openAuthor(slug);
+  });
+  return a;
+}
+
+function bookCard(b, q) {
+  const [last] = b.versions; // readers get the newest version; older ones stay in GitHub Releases
+  const cover = b.versions.find((v) => v.cover)?.cover;
+  const body = el("div", {},
+    el("div", { class: "book-head" },
+      el("h3", {}, bookLink(b, highlight(last.title, q))), shareButton(b, last)),
+    last.author && el("p", { class: "author" }, authorSlug(b) && author !== authorSlug(b)
+      ? authorLink(authorSlug(b), highlight(last.author, q))
+      : highlight(last.author, q)),
+    last.original && last.original !== `${last.author}. ${last.title}` &&
+      el("p", { class: "original", lang: "en" }, highlight(last.original, q)),
+    el("p", { class: "meta" },
+      dateFmt.format(last.date)),
+    last.source && el("p", { class: "meta" }, "Оригінал: ",
+      el("a", { href: last.source, target: "_blank", rel: "noopener" }, sourceName(last.source)), " ↗"),
+    // read through by people: "✓ вичитано повністю" says it, the model line goes
+    last.models && !last.complete && el("p", { class: "meta", title: "Машинний переклад" }, shortModels(last.models)),
+    last.reviewers.length ? el("p", { class: "meta" }, `Вичитали: ${last.reviewers.join(", ")}`) : null,
+    last.thanks ? el("p", { class: "meta thanks" }, last.thanks) : null,
+    (reviewTag(last) || last.categories.length) ? el("p", { class: "tags" },
+      reviewTag(last),
+      ...last.categories.map((c) => el("span", { class: "tag" }, c))) : null,
+    last.notes && el("p", { class: "notes" }, last.notes));
+  const card = el("article", { class: cover ? "book" : "book no-cover", id: b.id },
+    cover && coverImage(cover.url, `Обкладинка: ${last.title}`),
+    body,
+    fileButtons(last, true));
+  return card;
+}
+
+// A cover in its frame (see .cover): shown at once if the browser has it already, else faded in when it loads
+function coverImage(url, alt) {
+  const img = el("img", { src: url, alt, loading: "lazy", width: "180", height: "270" });
+  const frame = el("div", { class: "cover" }, img);
+  const done = () => frame.classList.add("loaded");
+  if (img.complete && img.naturalWidth) frame.classList.add("loaded", "cached");
+  else { img.addEventListener("load", done); img.addEventListener("error", done); }
+  return frame;
+}
+
+let allBooks = [];
+
+// catalog.json (written by the app with every release): the same shape group() makes from the API
+function fromCatalog(catalog) {
+  return catalog.books.map((b) => ({
+    id: b.id,
+    versions: [{
+      version: b.version, tag: b.tag, url: b.url, date: new Date(b.date),
+      title: b.title || b.id, author: b.author || "", original: b.original || "", models: b.models || "",
+      reviewed: Number(b.reviewed) || 0, categories: (b.categories || []).map(String),
+      complete: b.complete === true, reviewers: (b.reviewers || []).map(String),
+      thanks: typeof b.thanks === "string" ? b.thanks : "",
+      source: /^https:\/\//.test(b.source || "") ? b.source : "", notes: b.notes || "",
+      cover: b.cover ? { url: b.cover } : undefined,
+      assets: b.files || [],
+    }],
+  }));
+}
+
+// The order on the site: read by people first (fully, then partly), then by the machine translation's model:
+// MamayLM 27B only, a mix of 27B and 12B, 12B only; within each, the newest first.
+function tier(v) {
+  if (v.complete) return 0;
+  if (v.reviewed) return 1;
+  const has27 = /\b27B\b/i.test(v.models), has12 = /\b12B\b/i.test(v.models);
+  if (has27 && !has12) return 2;
+  if (has27 && has12) return 3;
+  if (has12) return 4;
+  return 5; // another model, or not said
+}
+
+function render(books) {
+  allBooks = [...books].sort((a, b) => tier(a.versions[0]) - tier(b.versions[0])
+    || b.versions[0].date - a.versions[0].date);
+  readRoute();
+  renderCategories();
+  document.getElementById("search-box").hidden = allBooks.length < 2; // nothing to search among 0–1 books
+  show();
+}
+
+function show() {
+  const root = document.getElementById("books");
+  const found = document.getElementById("found");
+  if (!allBooks.length) {
+    found.textContent = "";
+    return root.replaceChildren(el("div", { class: "state" }, "Перші книжки ще вичитуються. Загляньте трохи згодом."));
+  }
+  if (only && !allBooks.some((b) => b.id === only)) only = ""; // an old or mistyped link: show all
+  // A book's or author's own page that the catalogue does not know (yet): a crawler may run the script with an
+  // older catalog.json from its cache. Keep the page as it was served (its books, title and canonical address);
+  // showing the whole list here would point the canonical address at the home page and drop the page from Google.
+  if (location.pathname !== "/" && !only && !author) return;
+  document.getElementById("who").hidden = true;
+  // one author or one book: the search and the genres look through the whole catalogue, so they would leave it
+  const narrow = Boolean(author || only);
+  document.getElementById("search-box").hidden = narrow || allBooks.length < 2;
+  document.getElementById("cats").hidden = narrow || Number(document.getElementById("cats").dataset.genres) < 2;
+  document.getElementById("list-title").textContent = "Книжки";
+  document.getElementById("list-title").classList.remove("named");
+  document.getElementById("sort-box").hidden = narrow || allBooks.length < 2;
+  if (author) { // /<author>/: their books
+    const theirs = allBooks.filter((b) => authorSlug(b) === author);
+    const name = theirs[0].versions[0].author || author;
+    document.title = `${name}: книжки українською | Книгозавр`;
+    setCanonical(authorUrl(author));
+    root.replaceChildren(...theirs.map((b) => bookCard(b, "")));
+    const all = el("a", { href: "/" }, "Усі книжки");
+    all.addEventListener("click", (e) => { e.preventDefault(); showAll(); });
+    document.getElementById("list-title").textContent = name;
+    document.getElementById("list-title").classList.add("named");
+    all.className = "back";
+    found.replaceChildren(all, ` · ${bookCount(theirs.length)}`);
+    document.getElementById("pager").hidden = true;
+    return;
+  }
+  if (only) { // ?book=<id>: a link to one book (from the Telegram channel)
+    const one = allBooks.find((b) => b.id === only);
+    const v = one.versions[0];
+    document.title = `${v.title}${v.author ? ` — ${v.author}` : ""} | Книгозавр`; // as on the book's own page
+    setCanonical(bookUrl(one));
+    root.replaceChildren(bookCard(one, ""));
+    const all = el("a", { href: "/" }, "Усі книжки");
+    all.addEventListener("click", (e) => { e.preventDefault(); showAll(); });
+    const slug = authorSlug(one);
+    const theirs = slug ? allBooks.filter((b) => authorSlug(b) === slug).length : 0;
+    all.className = "back";
+    found.replaceChildren(all, ...(theirs > 1
+      ? [" · ", authorLink(slug, `Усі книжки автора: ${one.versions[0].author || slug} (${theirs})`)] : []));
+    document.getElementById("pager").hidden = true;
+    return;
+  }
+  document.title = baseTitle;
+  setCanonical(new URL("/", location.origin).toString());
+  const q = norm(document.getElementById("q").value);
+  const books = sortBooks(allBooks.filter((b) => (!q || searchText(b).includes(q))
+    && (!category || b.versions[0].categories.includes(category))));
+  found.textContent = q || category ? `Знайдено: ${books.length}` : "";
+  showAuthors(q);
+  const key = `${q}|${category}|${sort}`;
+  if (shownFor !== null && key !== shownFor) setPage(1, false); // a new search starts from the first page
+  shownFor = key;
+  const PAGE = perPage();
+  shownCols = columns();
+  const pages = Math.max(1, Math.ceil(books.length / PAGE));
+  if (page > pages) setPage(pages, false);
+  root.replaceChildren(...(books.length
+    ? books.slice((page - 1) * PAGE, page * PAGE).map((b) => bookCard(b, q))
+    : [el("div", { class: "state" }, "Нічого не знайдено. Спробуйте інше слово або прізвище автора.")]));
+  renderPager(pages);
+}
+
+// Books per page: about 10, but whole rows, so the last row is never half empty on a wide screen
+// (6 columns: 12, 5: 10, 4: 12, 3: 12, 2: 10, 1: 10).
+const ABOUT_PER_PAGE = 10;
+function columns() {
+  const grid = document.getElementById("books");
+  const cols = grid ? getComputedStyle(grid).gridTemplateColumns.split(" ").filter(Boolean).length : 1;
+  return Math.max(1, cols);
+}
+function perPage() {
+  const cols = columns();
+  return cols * Math.ceil(ABOUT_PER_PAGE / cols);
+}
+// another number of columns (window resized): lay the page out again, keeping the first book shown in view
+let shownCols = 0;
+window.addEventListener("resize", () => {
+  const cols = columns();
+  if (cols === shownCols || !allBooks.length || only || author) return;
+  const first = (page - 1) * (shownCols * Math.ceil(ABOUT_PER_PAGE / shownCols));
+  shownCols = cols;
+  setPage(Math.floor(first / perPage()) + 1, false);
+  show();
+});
+let only = "", author = ""; // one book's id / one author's slug, from the address once the books are loaded
+const baseTitle = "Книгозавр — класика українською: безкоштовні книжки EPUB"; // not document.title: a book's page has its own
+
+function showAll() {
+  only = ""; author = "";
+  history.pushState(null, "", "/");
+  show();
+}
+let page = pageFromUrl(), shownFor = null;
+
+function pageFromUrl() {
+  return Math.max(1, parseInt(new URLSearchParams(location.search).get("page") || "1", 10) || 1);
+}
+
+/** The page in the address: ?page=3 can be shared, Back goes to the previous page. */
+function setPage(n, push) {
+  page = n;
+  const u = new URL(location.href);
+  if (n > 1) u.searchParams.set("page", String(n)); else u.searchParams.delete("page");
+  history[push ? "pushState" : "replaceState"](null, "", u);
+}
+
+function goTo(n) {
+  setPage(n, true);
+  show();
+  document.getElementById("books").scrollIntoView({ block: "start" });
+}
+
+// 1 … 4 5 [6] 7 8 … 38: the first, the last and two on each side of the current one
+function pageNumbers(pages) {
+  const want = new Set([1, pages]);
+  for (let i = page - 2; i <= page + 2; i++) if (i >= 1 && i <= pages) want.add(i);
+  const out = [];
+  let prev = 0;
+  for (const n of [...want].sort((a, b) => a - b)) {
+    if (n - prev > 1) out.push(n - prev === 2 ? n - 1 : null); // a single missing number is shown, not "…"
+    out.push(n);
+    prev = n;
+  }
+  return out;
+}
+
+function renderPager(pages) {
+  const nav = document.getElementById("pager");
+  nav.hidden = pages < 2;
+  if (pages < 2) return nav.replaceChildren();
+  const link = (n, label, aria) => {
+    const a = el("a", { href: `?${pageQuery(n)}`, "aria-label": aria || `Сторінка ${n}` }, label);
+    a.addEventListener("click", (e) => { e.preventDefault(); goTo(n); });
+    return a;
+  };
+  nav.replaceChildren(
+    page > 1 ? link(page - 1, "‹", "Попередня сторінка") : el("span", { class: "off", "aria-hidden": "true" }, "‹"),
+    ...pageNumbers(pages).map((n) => n === null
+      ? el("span", { class: "gap", "aria-hidden": "true" }, "…")
+      : n === page ? el("span", { "aria-current": "page" }, String(n)) : link(n, String(n))),
+    page < pages ? link(page + 1, "›", "Наступна сторінка") : el("span", { class: "off", "aria-hidden": "true" }, "›"),
+  );
+}
+
+function pageQuery(n) {
+  const p = new URLSearchParams(location.search);
+  if (n > 1) p.set("page", String(n)); else p.delete("page");
+  return p.toString();
+}
+
+addEventListener("popstate", () => {
+  page = pageFromUrl();
+  category = new URLSearchParams(location.search).get("category") || "";
+  readRoute();
+  sort = sortFromUrl();
+  markSort();
+  shownFor = `${norm(document.getElementById("q").value)}|${category}|${sort}`; // Back must not reset the page
+  renderCategories();
+  show();
+});
+
+document.getElementById("q").addEventListener("input", () => {
+  if (only || author || location.pathname !== "/") { // typing a search leaves the one-book / one-author view
+    only = ""; author = "";
+    history.replaceState(null, "", "/");
+  }
+  show();
+});
+
+let category = new URLSearchParams(location.search).get("category") || ""; // a shareable filter: ?category=Детектив
+
+function renderCategories() {
+  const counts = new Map();
+  for (const b of allBooks) for (const c of b.versions[0].categories) counts.set(c, (counts.get(c) || 0) + 1);
+  const box = document.getElementById("cats");
+  if (category && !counts.has(category)) category = "";
+  box.hidden = counts.size < 2; // one category for everything filters nothing
+  box.dataset.genres = String(counts.size);
+  const chip = (value, label) => {
+    const b = el("button", { type: "button", class: "chip", "aria-pressed": String(category === value) }, label);
+    b.addEventListener("click", () => {
+      category = category === value ? "" : value;
+      only = ""; author = ""; // a category leaves the one-book / one-author view
+      const u = new URL(location.href);
+      u.pathname = "/"; // from a book's own page back to the list
+      u.searchParams.delete("book");
+      if (category) u.searchParams.set("category", category); else u.searchParams.delete("category");
+      history.replaceState(null, "", u);
+      if (PHONE.matches) catsOpen = false; // a phone: the list closes on a choice
+      renderCategories();
+      show();
+      if (PHONE.matches) box.querySelector(".cat-toggle")?.focus();
+    });
+    return b;
+  };
+  const sorted = [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "uk"));
+  if (PHONE.matches) { // one button "Жанр: …" and, opened, the whole list under it
+    box.classList.remove("open");
+    const toggle = el("button", { type: "button", class: "cat-toggle", "aria-expanded": String(catsOpen),
+      "aria-controls": "cat-list" },
+      el("span", {}, "Жанр: ", el("strong", {}, category || "усі")), el("span", { "aria-hidden": "true" }, catsOpen ? "▴" : "▾"));
+    toggle.addEventListener("click", () => {
+      catsOpen = !catsOpen;
+      renderCategories();
+      box.querySelector(".cat-toggle").focus();
+    });
+    const list = catsOpen ? el("div", { class: "cat-list", id: "cat-list" },
+      chip("", `Усі · ${allBooks.length}`), ...sorted.map(([c, n]) => chip(c, `${c} · ${n}`))) : null;
+    return box.replaceChildren(toggle, ...(list ? [list] : []));
+  }
+  // folded: the biggest genres only (and the chosen one, wherever it is); the rest behind "+N"
+  const top = TOP_CATS;
+  const hide = catsOpen || sorted.length <= top + 1 ? []
+    : sorted.slice(top).filter(([c]) => c !== category);
+  const shown = sorted.filter((x) => !hide.includes(x));
+  box.classList.toggle("open", catsOpen);
+  const more = hide.length || (catsOpen && sorted.length > top + 1) ? el("button", {
+    type: "button", class: "chip more", "aria-expanded": String(catsOpen),
+    title: catsOpen ? "Показати лише найбільші жанри" : "Показати всі жанри",
+  }, catsOpen ? "Менше ▴" : `Ще ${hide.length} ▾`) : null;
+  more?.addEventListener("click", () => {
+    catsOpen = !catsOpen;
+    renderCategories();
+    box.querySelector(".more")?.focus(); // the button is made anew: keep the keyboard on it
+  });
+  box.replaceChildren(chip("", "Усі"), ...shown.map(([c, n]) => chip(c, `${c} · ${n}`)), ...(more ? [more] : []));
+}
+const TOP_CATS = 6; // genres shown before "+N" (a phone has its own list, see renderCategories)
+const PHONE = matchMedia("(max-width: 560px)");
+PHONE.addEventListener("change", () => allBooks.length && renderCategories());
+let catsOpen = false;
+
+// The order of the list: "" = the newest first, or read by people first (see tier()), by title, by author.
+// In the address (?sort=title) so a link keeps it; the default is not written there.
+const SORTS = new Set(["reviewed", "title", "author"]);
+function sortFromUrl() {
+  const v = new URLSearchParams(location.search).get("sort") || "";
+  return SORTS.has(v) ? v : ""; // ?sort=new (an older link) is the default now
+}
+let sort = sortFromUrl();
+const surname = (v) => (v.author || "").trim().split(/\s+/).pop() || "\uffff"; // no author: at the end
+function sortBooks(books) {
+  const uk = (a, b) => a.localeCompare(b, "uk");
+  if (sort === "reviewed") return books; // allBooks is kept in that order (render)
+  const by = {
+    "": (a, b) => b.versions[0].date - a.versions[0].date,
+    title: (a, b) => uk(a.versions[0].title, b.versions[0].title),
+    author: (a, b) => uk(surname(a.versions[0]), surname(b.versions[0])) || uk(a.versions[0].author, b.versions[0].author)
+      || uk(a.versions[0].title, b.versions[0].title),
+  }[sort];
+  return [...books].sort(by);
+}
+function markSort() {
+  for (const b of document.querySelectorAll("#sort-box button")) b.setAttribute("aria-pressed", String(b.dataset.sort === sort));
+}
+markSort();
+document.getElementById("sort-box").addEventListener("click", (e) => {
+  const b = e.target.closest("button");
+  if (!b || b.dataset.sort === sort) return;
+  sort = b.dataset.sort;
+  markSort();
+  const u = new URL(location.href);
+  if (sort) u.searchParams.set("sort", sort); else u.searchParams.delete("sort");
+  history.replaceState(null, "", u);
+  show();
+});
+
+// "тро" → "Ентоні Троллоп · 8 книжок": the authors the search matches by name (Ukrainian, English or the slug)
+function showAuthors(q) {
+  const box = document.getElementById("who");
+  const found = new Map();
+  if (q.length >= 2) {
+    for (const b of allBooks) {
+      const slug = authorSlug(b);
+      if (!slug) continue;
+      const v = b.versions[0];
+      const english = v.original.includes(". ") ? v.original.split(". ")[0] : "";
+      if (!norm(`${v.author} ${english} ${slug.replace(/-/g, " ")}`).includes(q)) continue;
+      const a = found.get(slug) || { name: v.author || english || slug, n: 0 };
+      a.n += 1;
+      found.set(slug, a);
+    }
+  }
+  const top = [...found].sort((x, y) => y[1].n - x[1].n || x[1].name.localeCompare(y[1].name, "uk")).slice(0, 6);
+  box.hidden = !top.length;
+  box.replaceChildren(...top.map(([slug, a]) => el("li", {},
+    authorLink(slug, el("span", { "aria-hidden": "true" }, "👤"), el("span", {}, highlight(a.name, q)),
+      el("span", { class: "n" }, `· ${bookCount(a.n)}`)))));
+}
+function bookCount(n) { // 1 книжка, 3 книжки, 8 книжок
+  const t = n % 10, h = n % 100;
+  return `${n} ${t === 1 && h !== 11 ? "книжка" : t >= 2 && t <= 4 && (h < 12 || h > 14) ? "книжки" : "книжок"}`;
+}
+
+document.querySelector(".more-intro").addEventListener("click", (e) => {
+  const open = document.getElementById("intro-more").classList.toggle("open");
+  e.currentTarget.setAttribute("aria-expanded", String(open));
+  e.currentTarget.textContent = open ? "Згорнути ▴" : "Детальніше ▾";
+});
+
+function showError(message) {
+  document.getElementById("books").replaceChildren(el("div", { class: "state err" },
+    message, " Оновіть сторінку трохи згодом."));
+}
+
+async function load() {
+  try {
+    // next to this page on GitHub Pages; no-cache: a new release shows up without waiting for the browser cache
+    const res = await fetch("catalog.json", { cache: "no-cache" });
+    if (res.ok) {
+      const catalog = await res.json();
+      if (catalog.format === 1 && Array.isArray(catalog.books)) return render(fromCatalog(catalog));
+    }
+  } catch { /* no catalog yet (or a broken one): ask the GitHub API like before */ }
+  return loadFromApi();
+}
+
+// Fallback: the first 100 releases from the API (60 requests/hour per visitor without a token).
+async function loadFromApi() {
+  try {
+    const cached = JSON.parse(sessionStorage.getItem(CACHE_KEY) || "null");
+    if (cached && Date.now() - cached.at < CACHE_MS) return render(group(cached.data));
+  } catch { /* storage blocked or broken: just ask GitHub */ }
+  try {
+    const res = await fetch(API, { headers: { Accept: "application/vnd.github+json" } });
+    if (res.status === 403 || res.status === 429) {
+      return showError("Забагато запитів з вашої мережі.");
+    }
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const data = await res.json();
+    try { sessionStorage.setItem(CACHE_KEY, JSON.stringify({ at: Date.now(), data })); } catch { /* ignore */ }
+    render(group(data));
+  } catch (e) {
+    showError("Не вдалося завантажити список книжок.");
+  }
+}
+
+load();
+</script>
+</body>
+</html>
