@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T12:38:44+00:00",
+ "generated_at": "2026-12-10T12:41:11+00:00",
  "books": [
+  {
+   "id": "beatrix-potter-short-fiction",
+   "version": 1,
+   "tag": "beatrix-potter-short-fiction-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/beatrix-potter-short-fiction-v1",
+   "date": "2026-12-10T12:41:10Z",
+   "title": "Коротка проза",
+   "author": "Беатрікс Поттер",
+   "original": "Beatrix Potter. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/beatrix-potter/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/beatrix-potter-short-fiction-v1/beatrix-potter-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "beatrix-potter-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/beatrix-potter-short-fiction-v1/beatrix-potter-short-fiction.uk.epub",
+     "size": 50669867
+    },
+    {
+     "ext": "md",
+     "name": "beatrix-potter-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/beatrix-potter-short-fiction-v1/beatrix-potter-short-fiction.uk.md",
+     "size": 474163
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "bertrand-russell-the-problems-of-philosophy",
    "version": 1,
