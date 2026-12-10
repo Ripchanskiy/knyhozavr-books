@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T18:08:50+00:00",
+ "generated_at": "2026-12-10T18:10:55+00:00",
  "books": [
+  {
+   "id": "c-s-forester-payment-deferred",
+   "version": 1,
+   "tag": "c-s-forester-payment-deferred-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/c-s-forester-payment-deferred-v1",
+   "date": "2026-12-10T18:10:55Z",
+   "title": "Відтермінована оплата",
+   "author": "К. С. Форестер",
+   "original": "C. S. Forester. Payment Deferred",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/c-s-forester/payment-deferred",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-s-forester-payment-deferred-v1/c-s-forester-payment-deferred.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "c-s-forester-payment-deferred.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-s-forester-payment-deferred-v1/c-s-forester-payment-deferred.uk.epub",
+     "size": 772584
+    },
+    {
+     "ext": "md",
+     "name": "c-s-forester-payment-deferred.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-s-forester-payment-deferred-v1/c-s-forester-payment-deferred.uk.md",
+     "size": 567817
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "c-s-lewis-poetry",
    "version": 1,
