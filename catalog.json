@@ -1,7 +1,48 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T21:57:00+00:00",
+ "generated_at": "2026-12-10T21:58:26+00:00",
  "books": [
+  {
+   "id": "carolyn-keene-the-mystery-at-lilac-inn",
+   "version": 1,
+   "tag": "carolyn-keene-the-mystery-at-lilac-inn-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/carolyn-keene-the-mystery-at-lilac-inn-v1",
+   "date": "2026-12-10T21:58:25Z",
+   "title": "Таємниця в готелі «Бузкова галявина»",
+   "author": "Керолайн Кін",
+   "original": "Carolyn Keene. The Mystery at Lilac Inn",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/carolyn-keene/the-mystery-at-lilac-inn",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/carolyn-keene-the-mystery-at-lilac-inn-v1/carolyn-keene-the-mystery-at-lilac-inn.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "carolyn-keene-the-mystery-at-lilac-inn.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/carolyn-keene-the-mystery-at-lilac-inn-v1/carolyn-keene-the-mystery-at-lilac-inn.uk.epub",
+     "size": 711596
+    },
+    {
+     "ext": "md",
+     "name": "carolyn-keene-the-mystery-at-lilac-inn.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/carolyn-keene-the-mystery-at-lilac-inn-v1/carolyn-keene-the-mystery-at-lilac-inn.uk.md",
+     "size": 373158
+    }
+   ],
+   "versions": 1,
+   "description": [
+    "Молода детективка Ненсі Дрю знову випробовує свої детективні здібності, коли в її подруги викрадають діаманти, успадковані нею, вартістю сорок тисяч доларів, просто під час обіду. Ненсі намагається знайти достатньо зачіпок, щоб розплутати справу, перш ніж поліція заарештує опікуна її подруги, останню людину, яка бачила діаманти. Чи зможе Ненсі розв’язати цю загадку та виправдати невинну людину, поки не стало надто пізно?",
+    "«Загадка в будинку „Бузкова галявина“» була написана Мілдред Вірт Бенсон, однією з багатьох авторів-привидів, які писали історії про Ненсі Дрю під псевдонімом Керолін Кін. Вперше вона була опублікована в 1930 році, а в 1961-му майже повністю переписана Гаррієт Стратемеєр Адамс. Це видання Standard Ebooks відповідає тексту першого видання."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "carolyn-keene-the-hidden-staircase",
    "version": 1,
