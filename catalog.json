@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T12:55:44+00:00",
+ "generated_at": "2026-12-10T13:20:07+00:00",
  "books": [
+  {
+   "id": "black-hawk-the-autobiography-of-ma-ka-tai-me-she",
+   "version": 1,
+   "tag": "black-hawk-the-autobiography-of-ma-ka-tai-me-she-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/black-hawk-the-autobiography-of-ma-ka-tai-me-she-v1",
+   "date": "2026-12-10T13:20:06Z",
+   "title": "Автобіографія Ма-Ка-Та-Ме-Ше-Кіа-Кіака, або Чорного Яструба",
+   "author": "Чорний Яструб",
+   "original": "Black Hawk. The Autobiography of Ma-Ka-Tai-Me-She-Kia-Kiak, or Black Hawk",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/black-hawk/the-autobiography-of-ma-ka-tai-me-she-kia-kiak-or-black-hawk",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/black-hawk-the-autobiography-of-ma-ka-tai-me-she-v1/black-hawk-the-autobiography-of-ma-ka-tai-me-she.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "black-hawk-the-autobiography-of-ma-ka-tai-me-she.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/black-hawk-the-autobiography-of-ma-ka-tai-me-she-v1/black-hawk-the-autobiography-of-ma-ka-tai-me-she.uk.epub",
+     "size": 744571
+    },
+    {
+     "ext": "md",
+     "name": "black-hawk-the-autobiography-of-ma-ka-tai-me-she.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/black-hawk-the-autobiography-of-ma-ka-tai-me-she-v1/black-hawk-the-autobiography-of-ma-ka-tai-me-she.uk.md",
+     "size": 615627
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "bertrand-russell-the-practice-and-theory-of-bols",
    "version": 1,
