@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T13:58:43+00:00",
+ "generated_at": "2026-12-10T15:20:48+00:00",
  "books": [
+  {
+   "id": "booth-tarkington-alice-adams",
+   "version": 1,
+   "tag": "booth-tarkington-alice-adams-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/booth-tarkington-alice-adams-v1",
+   "date": "2026-12-10T15:20:48Z",
+   "title": "Аліса Адамс",
+   "author": "Бут Таркінгтон",
+   "original": "Booth Tarkington. Alice Adams",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/booth-tarkington/alice-adams",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booth-tarkington-alice-adams-v1/booth-tarkington-alice-adams.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "booth-tarkington-alice-adams.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booth-tarkington-alice-adams-v1/booth-tarkington-alice-adams.uk.epub",
+     "size": 887501
+    },
+    {
+     "ext": "md",
+     "name": "booth-tarkington-alice-adams.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booth-tarkington-alice-adams-v1/booth-tarkington-alice-adams.uk.md",
+     "size": 824764
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "anthony-trollope-the-prime-minister",
    "version": 1,
