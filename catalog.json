@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T13:20:07+00:00",
+ "generated_at": "2026-12-10T13:34:37+00:00",
  "books": [
+  {
+   "id": "booker-t-washington-up-from-slavery",
+   "version": 1,
+   "tag": "booker-t-washington-up-from-slavery-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/booker-t-washington-up-from-slavery-v1",
+   "date": "2026-12-10T13:34:37Z",
+   "title": "Від рабства до свободи",
+   "author": "Букер Т. Вашингтон",
+   "original": "Booker T. Washington. Up from Slavery",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/booker-t-washington/up-from-slavery",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booker-t-washington-up-from-slavery-v1/booker-t-washington-up-from-slavery.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "booker-t-washington-up-from-slavery.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booker-t-washington-up-from-slavery-v1/booker-t-washington-up-from-slavery.uk.epub",
+     "size": 699884
+    },
+    {
+     "ext": "md",
+     "name": "booker-t-washington-up-from-slavery.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booker-t-washington-up-from-slavery-v1/booker-t-washington-up-from-slavery.uk.md",
+     "size": 704814
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "black-hawk-the-autobiography-of-ma-ka-tai-me-she",
    "version": 1,
