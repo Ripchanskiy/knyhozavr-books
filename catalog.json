@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T15:27:04+00:00",
+ "generated_at": "2026-12-10T15:55:22+00:00",
  "books": [
+  {
+   "id": "c-e-montague-disenchantment",
+   "version": 1,
+   "tag": "c-e-montague-disenchantment-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/c-e-montague-disenchantment-v1",
+   "date": "2026-12-10T15:55:21Z",
+   "title": "Розчарування",
+   "author": "К. Е. Монтеґ’ю",
+   "original": "C. E. Montague. Disenchantment",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/c-e-montague/disenchantment",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-e-montague-disenchantment-v1/c-e-montague-disenchantment.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "c-e-montague-disenchantment.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-e-montague-disenchantment-v1/c-e-montague-disenchantment.uk.epub",
+     "size": 543536
+    },
+    {
+     "ext": "md",
+     "name": "c-e-montague-disenchantment.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-e-montague-disenchantment-v1/c-e-montague-disenchantment.uk.md",
+     "size": 604418
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "booth-tarkington-national-avenue",
    "version": 1,
