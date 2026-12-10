@@ -158,6 +158,13 @@ button.btn { font: inherit; font-weight: 600; }
   border: 1px solid var(--line); background: var(--panel); color: var(--text);
 }
 .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-text); }
+.chip.more { background: transparent; border-color: var(--accent); color: var(--accent); font-weight: 600; }
+.chip.more:hover { background: var(--panel); }
+.more-intro {
+  display: none; font: inherit; font-size: 15px; font-weight: 600; color: var(--accent); background: none; border: 0;
+  padding: 10px 0; min-height: 44px; cursor: pointer; text-decoration: underline; text-underline-offset: 3px;
+}
+.more-intro:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
 [hidden] { display: none !important; } /* a class's display: … must not show what is hidden */
 .pager { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px; margin: 32px 0 0; }
 .pager a, .pager span {
@@ -223,6 +230,11 @@ footer { padding: 16px 0 48px; color: var(--muted); font-size: 14px; text-align:
   .author { font-size: 15px; }
   .original, .meta { font-size: 13px; }
   .notes { -webkit-line-clamp: 3; font-size: 13px; }
+  /* phone: the books within a screen or so; the rest of the story behind "Детальніше" */
+  .intro:not(.open) .lead ~ .lead, .intro:not(.open) .join-note, .intro:not(.open) .steps,
+  .intro:not(.open) .actions .btn:disabled { display: none; }
+  .more-intro { display: inline-block; }
+  .chip { min-height: 44px; }
 }
 /* the book list as plain HTML (for search engines and readers without JavaScript); the script replaces it */
 .pre-count { color: var(--muted); }
@@ -243,13 +255,14 @@ footer { padding: 16px 0 48px; color: var(--muted); font-size: 14px; text-align:
       <img src="favicon.png" alt="" width="52" height="52">
       <h1>Книгозавр</h1>
     </div>
-    <div class="intro">
+    <div class="intro" id="intro-more">
       <div>
         <p class="tagline"><span class="nb">Класика українською.</span> <span class="nb">Вільно й безкоштовно.</span></p>
         <p class="lead">
           Ми беремо книжки, на які вже не діє авторське право, і перекладаємо їх українською мовною моделлю.
           Потім люди вичитують переклад і виправляють помилки, а книжка виходить новою версією.
         </p>
+        <button class="more-intro" type="button" aria-expanded="false" aria-controls="intro-more">Детальніше ▾</button>
         <p class="lead">
           Перекладає <strong>MamayLM</strong>, потужна мовна модель, створена спеціально для української.
           Вона передає не лише зміст, а й стиль, тож навіть художній текст звучить живо й природно,
@@ -929,10 +942,34 @@ function renderCategories() {
     });
     return b;
   };
-  box.replaceChildren(chip("", "Усі"),
-    ...[...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "uk"))
-      .map(([c, n]) => chip(c, `${c} · ${n}`)));
+  const sorted = [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "uk"));
+  // folded: the biggest genres only (and the chosen one, wherever it is); the rest behind "+N"
+  const top = PHONE.matches ? TOP_CATS_PHONE : TOP_CATS;
+  const hide = catsOpen || sorted.length <= top + 1 ? []
+    : sorted.slice(top).filter(([c]) => c !== category);
+  const shown = sorted.filter((x) => !hide.includes(x));
+  box.classList.toggle("open", catsOpen);
+  const more = hide.length || (catsOpen && sorted.length > top + 1) ? el("button", {
+    type: "button", class: "chip more", "aria-expanded": String(catsOpen),
+    title: catsOpen ? "Показати лише найбільші жанри" : "Показати всі жанри",
+  }, catsOpen ? "Менше ▴" : `Ще ${hide.length} ▾`) : null;
+  more?.addEventListener("click", () => {
+    catsOpen = !catsOpen;
+    renderCategories();
+    box.querySelector(".more")?.focus(); // the button is made anew: keep the keyboard on it
+  });
+  box.replaceChildren(chip("", "Усі"), ...shown.map(([c, n]) => chip(c, `${c} · ${n}`)), ...(more ? [more] : []));
 }
+const TOP_CATS = 6, TOP_CATS_PHONE = 3; // genres shown before "+N" (a phone: two rows)
+const PHONE = matchMedia("(max-width: 560px)");
+PHONE.addEventListener("change", () => allBooks.length && renderCategories());
+let catsOpen = false;
+
+document.querySelector(".more-intro").addEventListener("click", (e) => {
+  const open = document.getElementById("intro-more").classList.toggle("open");
+  e.currentTarget.setAttribute("aria-expanded", String(open));
+  e.currentTarget.textContent = open ? "Згорнути ▴" : "Детальніше ▾";
+});
 
 function showError(message) {
   document.getElementById("books").replaceChildren(el("div", { class: "state err" },
