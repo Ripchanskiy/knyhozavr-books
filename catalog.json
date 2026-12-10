@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T18:10:55+00:00",
+ "generated_at": "2026-12-10T18:38:27+00:00",
  "books": [
+  {
+   "id": "calvin-coolidge-the-autobiography-of-calvin-cool",
+   "version": 1,
+   "tag": "calvin-coolidge-the-autobiography-of-calvin-cool-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/calvin-coolidge-the-autobiography-of-calvin-cool-v1",
+   "date": "2026-12-10T18:38:26Z",
+   "title": "Автобіографія Калвіна Куліджа",
+   "author": "Калвін Кулідж",
+   "original": "Calvin Coolidge. The Autobiography of Calvin Coolidge",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/calvin-coolidge/the-autobiography-of-calvin-coolidge",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/calvin-coolidge-the-autobiography-of-calvin-cool-v1/calvin-coolidge-the-autobiography-of-calvin-cool.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "calvin-coolidge-the-autobiography-of-calvin-cool.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/calvin-coolidge-the-autobiography-of-calvin-cool-v1/calvin-coolidge-the-autobiography-of-calvin-cool.uk.epub",
+     "size": 4256795
+    },
+    {
+     "ext": "md",
+     "name": "calvin-coolidge-the-autobiography-of-calvin-cool.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/calvin-coolidge-the-autobiography-of-calvin-cool-v1/calvin-coolidge-the-autobiography-of-calvin-cool.uk.md",
+     "size": 444685
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "c-s-forester-payment-deferred",
    "version": 1,
