@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T12:18:16+00:00",
+ "generated_at": "2026-12-10T12:38:44+00:00",
  "books": [
+  {
+   "id": "bertrand-russell-the-problems-of-philosophy",
+   "version": 1,
+   "tag": "bertrand-russell-the-problems-of-philosophy-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/bertrand-russell-the-problems-of-philosophy-v1",
+   "date": "2026-12-10T12:38:44Z",
+   "title": "Проблеми філософії",
+   "author": "Бертран Рассел",
+   "original": "Bertrand Russell. The Problems of Philosophy",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Філософія"
+   ],
+   "source": "https://standardebooks.org/ebooks/bertrand-russell/the-problems-of-philosophy",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/bertrand-russell-the-problems-of-philosophy-v1/bertrand-russell-the-problems-of-philosophy.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "bertrand-russell-the-problems-of-philosophy.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/bertrand-russell-the-problems-of-philosophy-v1/bertrand-russell-the-problems-of-philosophy.uk.epub",
+     "size": 608286
+    },
+    {
+     "ext": "md",
+     "name": "bertrand-russell-the-problems-of-philosophy.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/bertrand-russell-the-problems-of-philosophy-v1/bertrand-russell-the-problems-of-philosophy.uk.md",
+     "size": 428554
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "bertrand-russell-roads-to-freedom",
    "version": 1,
