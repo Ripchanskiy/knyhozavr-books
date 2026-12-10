@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T04:34:20+00:00",
+ "generated_at": "2026-12-10T04:45:22+00:00",
  "books": [
+  {
+   "id": "anthony-trollope-can-you-forgive-her",
+   "version": 1,
+   "tag": "anthony-trollope-can-you-forgive-her-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-can-you-forgive-her-v1",
+   "date": "2026-12-10T04:45:22Z",
+   "title": "Чи можна їй пробачити?",
+   "author": "Ентоні Троллоп",
+   "original": "Anthony Trollope. Can You Forgive Her?",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/anthony-trollope/can-you-forgive-her",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-can-you-forgive-her-v1/anthony-trollope-can-you-forgive-her.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "anthony-trollope-can-you-forgive-her.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-can-you-forgive-her-v1/anthony-trollope-can-you-forgive-her.uk.epub",
+     "size": 1219053
+    },
+    {
+     "ext": "md",
+     "name": "anthony-trollope-can-you-forgive-her.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-can-you-forgive-her-v1/anthony-trollope-can-you-forgive-her.uk.md",
+     "size": 2832825
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "baroness-orczy-el-dorado",
    "version": 1,
