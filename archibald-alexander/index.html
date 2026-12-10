@@ -748,6 +748,10 @@ function show() {
     return root.replaceChildren(el("div", { class: "state" }, "Перші книжки ще вичитуються. Загляньте трохи згодом."));
   }
   if (only && !allBooks.some((b) => b.id === only)) only = ""; // an old or mistyped link: show all
+  // A book's or author's own page that the catalogue does not know (yet): a crawler may run the script with an
+  // older catalog.json from its cache. Keep the page as it was served (its books, title and canonical address);
+  // showing the whole list here would point the canonical address at the home page and drop the page from Google.
+  if (location.pathname !== "/" && !only && !author) return;
   document.getElementById("who").hidden = true;
   // one author or one book: the search and the genres look through the whole catalogue, so they would leave it
   const narrow = Boolean(author || only);
@@ -907,7 +911,7 @@ addEventListener("popstate", () => {
 });
 
 document.getElementById("q").addEventListener("input", () => {
-  if (only || author) { // typing a search leaves the one-book / one-author view
+  if (only || author || location.pathname !== "/") { // typing a search leaves the one-book / one-author view
     only = ""; author = "";
     history.replaceState(null, "", "/");
   }
