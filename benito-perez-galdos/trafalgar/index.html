@@ -60,7 +60,7 @@ body {
   font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 a { color: var(--accent); }
-.wrap { margin: 0 auto; padding: 0 clamp(16px, 4vw, 56px); } /* full width; texts keep their own measure */
+.wrap { max-width: 1440px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 56px); } /* centred; texts keep their own measure */
 
 header { padding: 40px 0 24px; }
 .brand { display: flex; align-items: center; gap: 14px; width: fit-content; color: inherit; text-decoration: none; }
@@ -84,8 +84,52 @@ h2 {
 
 /* wide screen: as many columns as fit (cover on top, text under it); phone: one per row, see @media */
 /* as many book-sized columns as fit; the card is exactly as wide as its cover */
-#books { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 28px 24px; }
+#books { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 28px 24px; }
 #books > .state { grid-column: 1 / -1; }
+/* one book's page: its card, and next to it what the book is about and, under that, more books */
+#books.single { grid-template-columns: minmax(300px, 380px) minmax(0, 1fr); gap: 28px 48px; }
+#books.single > .book { align-self: start; }
+.book-side { display: flex; flex-direction: column; } /* as tall as the card: more books sit at its bottom */
+.book-side > .book-about { margin-top: 28px; }
+.book-side > .more-books { margin-top: auto; padding-top: 32px; }
+.book-side h2 { margin-top: 0; }
+/* the card's text, bigger, at the top of the right side */
+.book-page-head h3 { margin: 0; font: 700 34px/1.15 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+.book-page-head .book-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.book-page-head .author { margin: 8px 0 0; font-size: 19px; }
+.book-page-head .original { font-size: 15px; }
+.book-page-head .meta { display: inline; font-size: 14px; }
+.book-page-head .meta + .meta::before { content: " · "; }
+.book-page-head .tags { margin-top: 12px; }
+.book-side > .page-files { flex-direction: row; flex-wrap: wrap; margin-top: 20px; }
+@media (max-width: 700px) { .read-hint { order: 4; } }
+.page-files .btn { flex: 0 1 160px; min-height: 40px; }
+#books.single:not(:has(.page-cover)) { grid-template-columns: minmax(0, 1fr); } /* no cover: the text alone */
+.book-about p { margin: 0 0 14px; font-size: 17px; line-height: 1.6; text-wrap: pretty; }
+/* a row of small cards: more by the author, or books of the same genre */
+.more-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap; margin-bottom: 12px; }
+.more-head h2 { margin: 0; }
+.more-all { font-size: 14px; font-weight: 600; color: var(--accent); }
+.more-row { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 24px; }
+.more-row .title-link {
+  display: flex; flex-direction: column; overflow: hidden; text-decoration: none;
+  background: var(--panel); border: 1px solid var(--line); border-radius: 12px; /* as .book */
+}
+.more-row .no-cover { aspect-ratio: 2 / 3; background: var(--line); }
+.more-row b { display: block; padding: 10px 12px 0; font: 600 16px/1.3 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+.more-row span { display: block; padding: 2px 12px 12px; font-size: 13px; color: var(--muted); }
+.more-row b:last-child { padding-bottom: 12px; }
+.more-row .title-link:hover b { color: var(--accent); text-decoration: underline; }
+/* phone: one column, the title first, then the cover and files, then the rest */
+@media (max-width: 700px) {
+  #books.single { display: flex; flex-direction: column; }
+  #books.single > .book { order: 2; align-self: center; width: min(220px, 60%); }
+  #books.single > .book-side { display: contents; }
+  .book-page-head { order: 1; } .book-about { order: 3; } .page-files { order: 4; } .more-books { order: 5; }
+  .book-side > .page-files { margin-top: 0; } .page-files .btn { flex: 1 1 0; }
+  .book-page-head h3 { font-size: 26px; }
+  .book-side > .book-about, .book-side > .more-books { margin-top: 0; padding-top: 0; }
+}
 .book {
   display: flex; flex-direction: column; overflow: hidden;
   background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
@@ -95,6 +139,12 @@ h2 {
 .book > .cover { padding: 0; } /* the cover's frame is a div too, but no text column */
 .book.no-cover > div { padding-top: 16px; }
 .book > .files { margin-top: auto; padding-top: 14px; padding-bottom: 14px; } /* buttons line up at the bottom of each row */
+/* the whole card opens the book: the title's link covers it; the author, source, share and download stay on top */
+.book { position: relative; }
+.book .title-link::after { content: ""; position: absolute; inset: 0; z-index: 0; }
+.book a:not(.title-link), .book button { position: relative; z-index: 1; }
+.book:has(.title-link):hover { border-color: var(--accent); }
+.book:has(.title-link:focus-visible) { outline: 3px solid var(--accent); outline-offset: 2px; }
 /* the cover's frame keeps its place (2:3) and shimmers while the picture loads; the picture then comes out of a
    blur instead of being drawn top to bottom */
 .cover {
@@ -264,6 +314,15 @@ footer {
   margin-top: 32px; padding: 20px 0 48px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px;
 }
 footer .brand-mini { display: inline-flex; align-items: center; gap: 8px; }
+/* a book's own page (body.book-page, set by prerender.py and by the script): the book at once, no site intro */
+.book-page .intro, .book-page main > .about, .book-page #list-title { display: none; }
+.footer-credits { flex-basis: 100%; margin: 0; font-size: 13px; line-height: 1.6; }
+.credits-thanks { display: none; } /* the home page thanks INSAIT and Standard Ebooks in a card of its own */
+.book-page .credits-thanks { display: inline; }
+.footer-credits a { color: inherit; }
+.mt-note { margin: 16px 0 0; padding: 10px 14px; font-size: 14px; color: var(--muted); background: var(--panel);
+  border: 1px solid var(--line); border-radius: 10px; }
+.read-hint { margin: 10px 0 0; font-size: 14px; color: var(--muted); max-width: 72ch; }
 footer .brand-mini img { border-radius: 6px; }
 footer nav { display: flex; flex-wrap: wrap; gap: 4px 18px; }
 footer nav a { display: inline-flex; align-items: center; gap: 5px; min-height: 44px; color: var(--muted); }
@@ -287,6 +346,8 @@ footer nav a:hover { color: var(--accent); }
   .author { font-size: 15px; }
   .original, .meta { font-size: 13px; }
   .notes { -webkit-line-clamp: 3; font-size: 13px; }
+  #books.single > .page-cover { display: block; } /* a book's own page: the cover alone, not the phone card */
+  #books.single > .page-cover > .cover { margin: 0; width: 100%; }
   /* phone: the books within a screen or so; the rest of the story behind "Детальніше" */
   .intro:not(.open) .intro-cards, .intro:not(.open) .actions .btn:disabled { display: none; }
   .actions .btn { flex: 1 1 100%; justify-content: center; }
@@ -322,7 +383,7 @@ footer nav a:hover { color: var(--accent); }
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Book","name":"Трафальгар","inLanguage":"uk","url":"https://knyhozavr.org/benito-perez-galdos/trafalgar/","bookFormat":"https://schema.org/EBook","isAccessibleForFree":true,"license":"https://creativecommons.org/publicdomain/zero/1.0/","author":{"@type":"Person","name":"Беніто Перес Ґальдос"},"image":"https://github.com/Ripchanskiy/knyhozavr-books/releases/download/benito-perez-galdos-trafalgar-clara-bell-v1/benito-perez-galdos-trafalgar-clara-bell.uk.cover.jpg","genre":["Художня проза"],"translationOfWork":{"@type":"Book","name":"Benito Pérez Galdós. Trafalgar","inLanguage":"en"},"datePublished":"2026-11-29"}</script>
 <!-- /prerender:jsonld -->
 </head>
-<body>
+<body class="book-page">
 <div class="wrap">
   <header>
     <a class="brand" href="/" title="На головну">
@@ -406,7 +467,6 @@ footer nav a:hover { color: var(--accent); }
         <h3><span aria-hidden="true">📖</span> Як читати</h3>
         <p>EPUB відкривається на телефоні (Apple Books, Google Play Книги, ReadEra) і в читалках PocketBook та Kobo.
           На Kindle надішліть файл через <a href="https://www.amazon.com/sendtokindle" target="_blank" rel="noopener">Send to Kindle</a>.</p>
-        <p>MD — простий текст, зручний для цитат і порівняння версій.</p>
       </div>
       <div>
         <h3><span aria-hidden="true">✍️</span> Знайшли помилку?</h3>
@@ -419,15 +479,14 @@ footer nav a:hover { color: var(--accent); }
           за відкриту українську мовну модель MamayLM, якою зроблено переклад.</p>
         <p><a href="https://standardebooks.org/" target="_blank" rel="noopener">Standard Ebooks</a> за вичитані видання оригіналів.</p>
       </div>
-      <div>
-        <h3><span aria-hidden="true">🆓</span> Ліцензія</h3>
-        <p>Переклади передано в суспільне надбання
-          (<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.uk" target="_blank" rel="noopener">CC0</a>):
-          їх можна вільно копіювати, змінювати й поширювати.</p>
-      </div>
     </section>
   </main>
   <footer>
+    <p class="footer-credits"><span class="credits-thanks">Переклад зроблено відкритою мовною моделлю MamayLM від
+      <a href="https://insait.ai/" target="_blank" rel="noopener">INSAIT</a>; оригінали з
+      <a href="https://standardebooks.org/" target="_blank" rel="noopener">Standard Ebooks</a>. </span>Переклади передано в суспільне надбання
+      (<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.uk" target="_blank" rel="noopener">CC0</a>):
+      їх можна вільно копіювати, змінювати й поширювати.</p>
     <span class="brand-mini"><img src="favicon.png" alt="" width="24" height="24"> Книгозавр · 2026</span>
     <nav aria-label="Контакти">
       <a class="tg-link tg" hidden data-tg target="_blank" rel="noopener"><svg class="tg-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#229ED9"/><path fill="#fff" transform="translate(2.6 3.2) scale(.78)" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>Telegram</a>
@@ -575,9 +634,10 @@ function highlight(text, q) {
   return out;
 }
 
-function fileButtons(v, primary) {
+function fileButtons(v, primary, only = null) {
   const order = { epub: 0, md: 1 };
-  const files = [...v.assets].sort((a, b) => (order[a.ext] ?? 9) - (order[b.ext] ?? 9));
+  const files = [...v.assets].filter((a) => !only || only.includes(a.ext))
+    .sort((a, b) => (order[a.ext] ?? 9) - (order[b.ext] ?? 9));
   return el("div", { class: "files" }, ...files.map((a, i) =>
     el("a", {
       class: `btn ${primary && i === 0 ? "primary" : "secondary"}`,
@@ -691,7 +751,18 @@ function authorLink(slug, ...children) {
 function bookCard(b, q) {
   const [last] = b.versions; // readers get the newest version; older ones stay in GitHub Releases
   const cover = b.versions.find((v) => v.cover)?.cover;
-  const body = el("div", {},
+  const card = el("article", { class: cover ? "book" : "book no-cover", id: b.id },
+    cover && coverImage(cover.url, `Обкладинка: ${last.title}`),
+    bookInfo(b, q, true),
+    fileButtons(last, true, ["epub"])); // in the list EPUB only; MD is on the book's own page
+  return card;
+}
+
+// Title, author, original, date, source, model, reviewers, genres: in a card, or at the top of a book's own page
+// card: in the list, without what nearly every book shares (date, source, model): those are on the book's page
+function bookInfo(b, q, card = false) {
+  const [last] = b.versions;
+  return el("div", {},
     el("div", { class: "book-head" },
       el("h3", {}, bookLink(b, highlight(last.title, q))), shareButton(b, last)),
     last.author && el("p", { class: "author" }, authorSlug(b) && author !== authorSlug(b)
@@ -699,23 +770,39 @@ function bookCard(b, q) {
       : highlight(last.author, q)),
     last.original && last.original !== `${last.author}. ${last.title}` &&
       el("p", { class: "original", lang: "en" }, highlight(last.original, q)),
-    el("p", { class: "meta" },
+    !card && el("p", { class: "meta" },
       dateFmt.format(last.date)),
-    last.source && el("p", { class: "meta" }, "Оригінал: ",
+    !card && last.source && el("p", { class: "meta" }, "Оригінал: ",
       el("a", { href: last.source, target: "_blank", rel: "noopener" }, sourceName(last.source)), " ↗"),
     // read through by people: "✓ вичитано повністю" says it, the model line goes
-    last.models && !last.complete && el("p", { class: "meta", title: "Машинний переклад" }, shortModels(last.models)),
+    !card && last.models && !last.complete && el("p", { class: "meta", title: "Машинний переклад" }, shortModels(last.models)),
     last.reviewers.length ? el("p", { class: "meta" }, `Вичитали: ${last.reviewers.join(", ")}`) : null,
     last.thanks ? el("p", { class: "meta thanks" }, last.thanks) : null,
     (reviewTag(last) || last.categories.length) ? el("p", { class: "tags" },
       reviewTag(last),
       ...last.categories.map((c) => el("span", { class: "tag" }, c))) : null,
     last.notes && el("p", { class: "notes" }, last.notes));
-  const card = el("article", { class: cover ? "book" : "book no-cover", id: b.id },
-    cover && coverImage(cover.url, `Обкладинка: ${last.title}`),
-    body,
-    fileButtons(last, true));
-  return card;
+}
+
+// A book's own page: on the left only its cover; on the right what the card says, the description, the files
+// and more books
+function bookPage(one) {
+  const [v] = one.versions;
+  const cover = one.versions.find((x) => x.cover)?.cover;
+  const left = cover ? [el("article", { class: "book page-cover", id: one.id }, coverImage(cover.url, `Обкладинка: ${v.title}`))] : [];
+  const head = bookInfo(one, "");
+  head.className = "book-page-head";
+  if (!v.complete) head.append(el("p", { class: "mt-note" },
+    `Машинний переклад${v.models ? ` (${shortModels(v.models)})` : ""}${v.reviewed ? "" : ", ще не вичитаний людьми"}. `,
+    "Трапляються помилки й неоковирні фрази: знайшли таку — напишіть на ",
+    el("a", { href: "mailto:hello@knyhozavr.org?subject=" + encodeURIComponent(`Помилка: ${v.title}`) }, "hello@knyhozavr.org"), "."));
+  const files = fileButtons(v, true);
+  files.classList.add("page-files");
+  const hint = el("p", { class: "read-hint" },
+    "EPUB відкривається в Apple Books, Google Play Книгах, ReadEra, на PocketBook і Kobo; на Kindle — через ",
+    el("a", { href: "https://www.amazon.com/sendtokindle", target: "_blank", rel: "noopener" }, "Send to Kindle"),
+    ". MD — простий текст.");
+  return [...left, el("div", { class: "book-side" }, head, ...bookAbout(v), files, hint, ...moreBooks(one))];
 }
 
 // A cover in its frame (see .cover): shown at once if the browser has it already, else faded in when it loads
@@ -740,6 +827,8 @@ function fromCatalog(catalog) {
       reviewed: Number(b.reviewed) || 0, categories: (b.categories || []).map(String),
       complete: b.complete === true, reviewers: (b.reviewers || []).map(String),
       thanks: typeof b.thanks === "string" ? b.thanks : "",
+      description: Array.isArray(b.description) ? b.description.map(String) : [],
+      descriptionLang: typeof b.description_lang === "string" ? b.description_lang : "",
       source: /^https:\/\//.test(b.source || "") ? b.source : "", notes: b.notes || "",
       cover: b.cover ? { url: b.cover } : undefined,
       assets: b.files || [],
@@ -780,6 +869,8 @@ function show() {
   // older catalog.json from its cache. Keep the page as it was served (its books, title and canonical address);
   // showing the whole list here would point the canonical address at the home page and drop the page from Google.
   if (location.pathname !== "/" && !only && !author) return;
+  document.body.classList.toggle("book-page", Boolean(only && allBooks.some((b) => b.id === only)));
+  root.classList.toggle("single", Boolean(only && allBooks.some((b) => b.id === only)));
   document.getElementById("who").hidden = true;
   // one author or one book: the search and the genres look through the whole catalogue, so they would leave it
   const narrow = Boolean(author || only);
@@ -808,7 +899,8 @@ function show() {
     const v = one.versions[0];
     document.title = `${v.title}${v.author ? ` — ${v.author}` : ""} | Книгозавр`; // as on the book's own page
     setCanonical(bookUrl(one));
-    root.replaceChildren(bookCard(one, ""));
+    root.replaceChildren(...bookPage(one));
+    fitMoreRow();
     const all = el("a", { href: "/" }, "Усі книжки");
     all.addEventListener("click", (e) => { e.preventDefault(); showAll(); });
     const slug = authorSlug(one);
@@ -839,24 +931,82 @@ function show() {
   renderPager(pages);
 }
 
-// Books per page: about 10, but whole rows, so the last row is never half empty on a wide screen
-// (6 columns: 12, 5: 10, 4: 12, 3: 12, 2: 10, 1: 10).
+// One book's page: next to its cover, what the book is about
+function bookAbout(v) {
+  return v.description.length
+    ? [el("section", { class: "book-about", lang: v.descriptionLang || "uk" }, el("h2", { lang: "uk" }, "Про книжку"),
+      ...v.description.map((t) => el("p", {}, t)))] : [];
+}
+
+// One book's page, under what it is about: more by its author; with fewer than two, books of the same genre
+// (the most genres in common first), after the author's one other book if there is one. One row of them, as many
+// as fit (fitMoreRow); when there are more, a link to all: the author's page or the list of the book's genre.
+function moreBooks(one) {
+  const slug = authorSlug(one);
+  const theirs = slug ? allBooks.filter((b) => b !== one && authorSlug(b) === slug) : [];
+  let title, list, all = null;
+  if (theirs.length >= 2) {
+    const name = one.versions[0].author || slug;
+    title = `Ще від автора: ${name}`;
+    list = theirs;
+    all = el("a", { href: authorUrl(slug) }, `Усі книжки автора (${theirs.length + 1}) →`);
+  } else {
+    const cats = one.versions[0].categories;
+    const shared = (b) => b.versions[0].categories.filter((c) => cats.includes(c)).length;
+    const alike = allBooks.filter((b) => b !== one && !theirs.includes(b) && shared(b) > 0)
+      .map((b, i) => [b, shared(b), i]).sort((x, y) => y[1] - x[1] || x[2] - y[2]).map(([b]) => b);
+    title = "Схожі книжки";
+    list = [...theirs, ...alike];
+    if (cats.length) {
+      const n = allBooks.filter((b) => b.versions[0].categories.includes(cats[0])).length;
+      all = el("a", { href: `/?category=${encodeURIComponent(cats[0])}` }, `Усі: ${cats[0]} (${n}) →`);
+    }
+  }
+  if (!list.length) return [];
+  list = list.slice(0, 12); // more than a row ever holds
+  if (all) all.className = "more-all";
+  return [el("section", { class: "more-books" },
+    el("div", { class: "more-head" }, el("h2", {}, title), all),
+    el("div", { class: "more-row" }, ...list.map((b) => {
+      const v = b.versions[0];
+      const cover = b.versions.find((x) => x.cover)?.cover;
+      return bookLink(b, cover ? coverImage(cover.url, `Обкладинка: ${v.title}`) : el("div", { class: "no-cover" }),
+        el("b", {}, v.title), v.author ? el("span", {}, v.author) : null);
+    })))];
+}
+
+// Show one row of the cards under a book: as many as its columns, the rest hidden; the link to all only if some are
+function fitMoreRow() {
+  const row = document.querySelector(".more-books .more-row");
+  if (!row) return;
+  const cards = [...row.children];
+  const cols = getComputedStyle(row).gridTemplateColumns.split(" ").filter(Boolean).length || 1;
+  cards.forEach((c, i) => { c.hidden = i >= cols; });
+  const all = document.querySelector(".more-books .more-all");
+  if (all) all.hidden = cards.length <= cols;
+}
+window.addEventListener("resize", fitMoreRow);
+
+// Books per page: on a wide screen (3 columns or more) two rows; narrower, about 10 in whole rows
+// (6 columns: 12, 5: 10, 4: 8, 3: 6, 2: 10, 1: 10).
 const ABOUT_PER_PAGE = 10;
+function perPageFor(cols) {
+  return cols >= 3 ? cols * 2 : cols * Math.ceil(ABOUT_PER_PAGE / cols);
+}
 function columns() {
   const grid = document.getElementById("books");
   const cols = grid ? getComputedStyle(grid).gridTemplateColumns.split(" ").filter(Boolean).length : 1;
   return Math.max(1, cols);
 }
 function perPage() {
-  const cols = columns();
-  return cols * Math.ceil(ABOUT_PER_PAGE / cols);
+  return perPageFor(columns());
 }
 // another number of columns (window resized): lay the page out again, keeping the first book shown in view
 let shownCols = 0;
 window.addEventListener("resize", () => {
   const cols = columns();
   if (cols === shownCols || !allBooks.length || only || author) return;
-  const first = (page - 1) * (shownCols * Math.ceil(ABOUT_PER_PAGE / shownCols));
+  const first = (page - 1) * perPageFor(shownCols);
   shownCols = cols;
   setPage(Math.floor(first / perPage()) + 1, false);
   show();
@@ -953,7 +1103,8 @@ function renderCategories() {
   for (const b of allBooks) for (const c of b.versions[0].categories) counts.set(c, (counts.get(c) || 0) + 1);
   const box = document.getElementById("cats");
   if (category && !counts.has(category)) category = "";
-  box.hidden = counts.size < 2; // one category for everything filters nothing
+  // one category for everything filters nothing; a book's or an author's own page has no genre filter
+  box.hidden = counts.size < 2 || Boolean(only || author);
   box.dataset.genres = String(counts.size);
   const chip = (value, label) => {
     const b = el("button", { type: "button", class: "chip", "aria-pressed": String(category === value) }, label);
