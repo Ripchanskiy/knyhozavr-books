@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T15:20:48+00:00",
+ "generated_at": "2026-12-10T15:27:04+00:00",
  "books": [
+  {
+   "id": "booth-tarkington-national-avenue",
+   "version": 1,
+   "tag": "booth-tarkington-national-avenue-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/booth-tarkington-national-avenue-v1",
+   "date": "2026-12-10T15:27:04Z",
+   "title": "Національний проспект",
+   "author": "Бут Таркінгтон",
+   "original": "Booth Tarkington. National Avenue",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/booth-tarkington/national-avenue",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booth-tarkington-national-avenue-v1/booth-tarkington-national-avenue.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "booth-tarkington-national-avenue.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booth-tarkington-national-avenue-v1/booth-tarkington-national-avenue.uk.epub",
+     "size": 924118
+    },
+    {
+     "ext": "md",
+     "name": "booth-tarkington-national-avenue.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booth-tarkington-national-avenue-v1/booth-tarkington-national-avenue.uk.md",
+     "size": 960995
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "booth-tarkington-alice-adams",
    "version": 1,
