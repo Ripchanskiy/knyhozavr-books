@@ -63,7 +63,9 @@ a { color: var(--accent); }
 .wrap { margin: 0 auto; padding: 0 clamp(16px, 4vw, 56px); } /* full width; texts keep their own measure */
 
 header { padding: 40px 0 24px; }
-.brand { display: flex; align-items: center; gap: 14px; }
+.brand { display: flex; align-items: center; gap: 14px; width: fit-content; color: inherit; text-decoration: none; }
+.brand:hover h1 { color: var(--accent); }
+.brand:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; border-radius: 8px; }
 .brand img { width: 52px; height: 52px; border-radius: 12px; flex: none; }
 h1 {
   margin: 0; font: 700 34px/1.1 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
@@ -90,11 +92,28 @@ h2 {
 }
 .book > div, .book > .files { padding: 0 14px; }
 .book > div { padding-top: 12px; }
+.book > .cover { padding: 0; } /* the cover's frame is a div too, but no text column */
 .book.no-cover > div { padding-top: 16px; }
 .book > .files { margin-top: auto; padding-top: 14px; padding-bottom: 14px; } /* buttons line up at the bottom of each row */
+/* the cover's frame keeps its place (2:3) and shimmers while the picture loads; the picture then comes out of a
+   blur instead of being drawn top to bottom */
 .cover {
-  width: 100%; height: auto; flex: none; /* height: auto, or the img's height="…" crops it */
-  aspect-ratio: 2 / 3; object-fit: cover; display: block; background: var(--line);
+  width: 100%; flex: none; aspect-ratio: 2 / 3; display: block; overflow: hidden; position: relative;
+  background: linear-gradient(100deg, var(--line) 30%, var(--panel) 50%, var(--line) 70%) 0 0 / 300% 100%;
+  animation: cover-wait 1.4s linear infinite;
+}
+.cover.loaded { animation: none; background: var(--line); }
+.cover img {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block;
+  opacity: 0; filter: blur(12px); transform: scale(1.04);
+  transition: opacity .5s ease, filter .6s ease, transform .6s ease;
+}
+.cover.loaded img { opacity: 1; filter: none; transform: none; }
+.cover.cached img { transition: none; }
+@keyframes cover-wait { from { background-position: 100% 0; } to { background-position: -50% 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .cover { animation: none; background: var(--line); }
+  .cover img { transition: none; filter: none; transform: none; }
 }
 .author { margin: 4px 0 0; font-size: 17px; }
 .author-link {
@@ -261,7 +280,7 @@ footer nav a:hover { color: var(--accent); }
   .book { display: grid; grid-template-columns: 112px minmax(0, 1fr); align-items: start; }
   .book.no-cover { grid-template-columns: minmax(0, 1fr); }
   .book > .cover { grid-column: 1; grid-row: 1; margin: 12px 0 0 12px; width: 100px; border-radius: 6px; }
-  .book > div:not(.files) { grid-column: -2; grid-row: 1; padding: 12px 12px 0 12px; }
+  .book > div:not(.files):not(.cover) { grid-column: -2; grid-row: 1; padding: 12px 12px 0 12px; }
   .book > .files { grid-column: 1 / -1; grid-row: 2; flex-direction: row; padding: 12px; }
   .book > .files .btn { flex: 1 1 0; min-width: 0; min-height: 44px; }
   .book h3 { font-size: 17px; }
@@ -306,10 +325,10 @@ footer nav a:hover { color: var(--accent); }
 <body>
 <div class="wrap">
   <header>
-    <div class="brand">
+    <a class="brand" href="/" title="На головну">
       <img src="favicon.png" alt="" width="52" height="52">
       <h1>Книгозавр</h1>
-    </div>
+    </a>
     <div class="intro" id="intro-more">
       <div>
         <p class="tagline"><span class="nb">Класика українською.</span> <span class="nb">Вільно й безкоштовно.</span></p>
@@ -701,12 +720,20 @@ function bookCard(b, q) {
       ...last.categories.map((c) => el("span", { class: "tag" }, c))) : null,
     last.notes && el("p", { class: "notes" }, last.notes));
   const card = el("article", { class: cover ? "book" : "book no-cover", id: b.id },
-    cover && el("img", {
-      class: "cover", src: cover.url, alt: `Обкладинка: ${last.title}`, loading: "lazy", width: "180", height: "270",
-    }),
+    cover && coverImage(cover.url, `Обкладинка: ${last.title}`),
     body,
     fileButtons(last, true));
   return card;
+}
+
+// A cover in its frame (see .cover): shown at once if the browser has it already, else faded in when it loads
+function coverImage(url, alt) {
+  const img = el("img", { src: url, alt, loading: "lazy", width: "180", height: "270" });
+  const frame = el("div", { class: "cover" }, img);
+  const done = () => frame.classList.add("loaded");
+  if (img.complete && img.naturalWidth) frame.classList.add("loaded", "cached");
+  else { img.addEventListener("load", done); img.addEventListener("error", done); }
+  return frame;
 }
 
 let allBooks = [];
