@@ -110,7 +110,10 @@ h2 {
   aspect-ratio: 2 / 3; object-fit: cover; display: block; background: var(--line);
 }
 .author { margin: 4px 0 0; font-size: 17px; }
-.author-link { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.author-link {
+  color: inherit; text-decoration: underline; text-underline-offset: 3px;
+  text-decoration-color: color-mix(in srgb, var(--accent) 55%, transparent);
+}
 .author-link:hover { color: var(--accent); text-decoration-color: currentColor; }
 .original { margin: 2px 0 0; font-size: 14px; color: var(--muted); font-style: italic; }
 
@@ -122,6 +125,21 @@ h2 {
 .search input:focus { outline: 3px solid var(--accent); outline-offset: 1px; border-color: transparent; }
 .search svg { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--muted); pointer-events: none; }
 .found { margin: -8px 0 12px; font-size: 14px; color: var(--muted); min-height: 1.2em; }
+/* authors whose name matches the search: straight to all their books */
+h2.named {
+  font: 700 30px/1.2 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; letter-spacing: 0; text-transform: none;
+  color: var(--text); margin-bottom: 14px;
+}
+.found .back { font-weight: 600; color: var(--accent); }
+.found .back::before { content: "← "; }
+.who { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; padding: 0; }
+.who a {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px; border-radius: 10px;
+  border: 1px solid var(--line); background: var(--panel); color: var(--text); text-decoration: none; font-weight: 600;
+}
+.who a:hover { border-color: var(--accent); color: var(--accent); }
+.who a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.who .n { color: var(--muted); font-weight: 400; font-size: 14px; }
 mark { background: var(--accent-soft); color: inherit; border-radius: 3px; padding: 0 1px; }
 .book-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 6px 8px; }
 .title-link { color: inherit; text-decoration: none; }
@@ -296,17 +314,17 @@ footer { padding: 16px 0 48px; color: var(--muted); font-size: 14px; text-align:
   </header>
 
   <main>
-    <h2>Книжки</h2>
+    <h2 id="list-title" class="named">Енн Перріш</h2>
     <div class="search" id="search-box" hidden>
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
       <input id="q" type="search" placeholder="Пошук за назвою або автором" aria-label="Пошук за назвою або автором" autocomplete="off">
     </div>
     <div class="cats" id="cats" role="group" aria-label="Категорії" hidden></div>
     <p class="found" id="found" aria-live="polite"></p>
+    <ul class="who" id="who" aria-label="Автори" hidden></ul>
     <div id="books">
 <!-- prerender:books -->
 <p class="pre-count"><a href="/">← Усі книжки Книгозавра</a></p>
-<h2>Енн Перріш</h2>
 <article class="pre-book" lang="uk">
 <h3><a href="/anne-parrish/the-perennial-bachelor/">Вічний неодружений</a></h3>
 <p class="pre-author"><a href="/anne-parrish/">Енн Перріш</a></p>
@@ -546,7 +564,7 @@ function openAuthor(slug) {
   history.pushState(null, "", authorUrl(slug));
   renderCategories();
   show();
-  window.scrollTo({ top: document.getElementById("books").offsetTop - 16 });
+  window.scrollTo({ top: document.getElementById("list-title").offsetTop - 16 }); // the author's name in view
 }
 
 /** Tell search engines which address is the real one: the book's own page, or the site itself. */
@@ -680,6 +698,13 @@ function show() {
     return root.replaceChildren(el("div", { class: "state" }, "Перші книжки ще вичитуються. Загляньте трохи згодом."));
   }
   if (only && !allBooks.some((b) => b.id === only)) only = ""; // an old or mistyped link: show all
+  document.getElementById("who").hidden = true;
+  // one author or one book: the search and the genres look through the whole catalogue, so they would leave it
+  const narrow = Boolean(author || only);
+  document.getElementById("search-box").hidden = narrow || allBooks.length < 2;
+  document.getElementById("cats").hidden = narrow || document.getElementById("cats").childElementCount < 3;
+  document.getElementById("list-title").textContent = "Книжки";
+  document.getElementById("list-title").classList.remove("named");
   if (author) { // /<author>/: their books
     const theirs = allBooks.filter((b) => authorSlug(b) === author);
     const name = theirs[0].versions[0].author || author;
@@ -688,7 +713,10 @@ function show() {
     root.replaceChildren(...theirs.map((b) => bookCard(b, "")));
     const all = el("a", { href: "/" }, "Усі книжки");
     all.addEventListener("click", (e) => { e.preventDefault(); showAll(); });
-    found.replaceChildren("← ", all, ` · ${name}: ${theirs.length}`);
+    document.getElementById("list-title").textContent = name;
+    document.getElementById("list-title").classList.add("named");
+    all.className = "back";
+    found.replaceChildren(all, ` · ${bookCount(theirs.length)}`);
     document.getElementById("pager").hidden = true;
     return;
   }
@@ -702,7 +730,8 @@ function show() {
     all.addEventListener("click", (e) => { e.preventDefault(); showAll(); });
     const slug = authorSlug(one);
     const theirs = slug ? allBooks.filter((b) => authorSlug(b) === slug).length : 0;
-    found.replaceChildren("← ", all, ...(theirs > 1
+    all.className = "back";
+    found.replaceChildren(all, ...(theirs > 1
       ? [" · ", authorLink(slug, `Усі книжки автора: ${one.versions[0].author || slug} (${theirs})`)] : []));
     document.getElementById("pager").hidden = true;
     return;
@@ -713,6 +742,7 @@ function show() {
   const books = allBooks.filter((b) => (!q || searchText(b).includes(q))
     && (!category || b.versions[0].categories.includes(category)));
   found.textContent = q || category ? `Знайдено: ${books.length}` : "";
+  showAuthors(q);
   const key = `${q}|${category}`;
   if (shownFor !== null && key !== shownFor) setPage(1, false); // a new search starts from the first page
   shownFor = key;
@@ -876,6 +906,33 @@ const TOP_CATS = 6, TOP_CATS_PHONE = 3; // genres shown before "+N" (a phone: tw
 const PHONE = matchMedia("(max-width: 560px)");
 PHONE.addEventListener("change", () => allBooks.length && renderCategories());
 let catsOpen = false;
+
+// "тро" → "Ентоні Троллоп · 8 книжок": the authors the search matches by name (Ukrainian, English or the slug)
+function showAuthors(q) {
+  const box = document.getElementById("who");
+  const found = new Map();
+  if (q.length >= 2) {
+    for (const b of allBooks) {
+      const slug = authorSlug(b);
+      if (!slug) continue;
+      const v = b.versions[0];
+      const english = v.original.includes(". ") ? v.original.split(". ")[0] : "";
+      if (!norm(`${v.author} ${english} ${slug.replace(/-/g, " ")}`).includes(q)) continue;
+      const a = found.get(slug) || { name: v.author || english || slug, n: 0 };
+      a.n += 1;
+      found.set(slug, a);
+    }
+  }
+  const top = [...found].sort((x, y) => y[1].n - x[1].n || x[1].name.localeCompare(y[1].name, "uk")).slice(0, 6);
+  box.hidden = !top.length;
+  box.replaceChildren(...top.map(([slug, a]) => el("li", {},
+    authorLink(slug, el("span", { "aria-hidden": "true" }, "👤"), el("span", {}, highlight(a.name, q)),
+      el("span", { class: "n" }, `· ${bookCount(a.n)}`)))));
+}
+function bookCount(n) { // 1 книжка, 3 книжки, 8 книжок
+  const t = n % 10, h = n % 100;
+  return `${n} ${t === 1 && h !== 11 ? "книжка" : t >= 2 && t <= 4 && (h < 12 || h > 14) ? "книжки" : "книжок"}`;
+}
 
 document.querySelector(".more-intro").addEventListener("click", (e) => {
   const open = document.getElementById("intro-more").classList.toggle("open");
