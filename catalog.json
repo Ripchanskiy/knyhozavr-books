@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T07:42:18+00:00",
+ "generated_at": "2026-12-10T09:13:47+00:00",
  "books": [
+  {
+   "id": "augustine-of-hippo-the-city-of-god-marcus-dods-g",
+   "version": 1,
+   "tag": "augustine-of-hippo-the-city-of-god-marcus-dods-g-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/augustine-of-hippo-the-city-of-god-marcus-dods-g-v1",
+   "date": "2026-12-10T09:13:47Z",
+   "title": "Місто Боже",
+   "author": "Августин Блаженний",
+   "original": "Augustine of Hippo. The City of God",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Релігія"
+   ],
+   "source": "https://standardebooks.org/ebooks/augustine-of-hippo/the-city-of-god/marcus-dods_george-wilson_j-j-smith",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/augustine-of-hippo-the-city-of-god-marcus-dods-g-v1/augustine-of-hippo-the-city-of-god-marcus-dods-g.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "augustine-of-hippo-the-city-of-god-marcus-dods-g.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/augustine-of-hippo-the-city-of-god-marcus-dods-g-v1/augustine-of-hippo-the-city-of-god-marcus-dods-g.uk.epub",
+     "size": 1771361
+    },
+    {
+     "ext": "md",
+     "name": "augustine-of-hippo-the-city-of-god-marcus-dods-g.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/augustine-of-hippo-the-city-of-god-marcus-dods-g-v1/augustine-of-hippo-the-city-of-god-marcus-dods-g.uk.md",
+     "size": 4077155
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "arthur-ransome-swallows-and-amazons",
    "version": 1,
