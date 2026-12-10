@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T16:16:44+00:00",
+ "generated_at": "2026-12-10T17:37:12+00:00",
  "books": [
+  {
+   "id": "c-s-forester-brown-on-resolution",
+   "version": 1,
+   "tag": "c-s-forester-brown-on-resolution-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/c-s-forester-brown-on-resolution-v1",
+   "date": "2026-12-10T17:37:12Z",
+   "title": "Браун про рішучість",
+   "author": "С. Форестер",
+   "original": "C. S. Forester. Brown on Resolution",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди"
+   ],
+   "source": "https://standardebooks.org/ebooks/c-s-forester/brown-on-resolution",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-s-forester-brown-on-resolution-v1/c-s-forester-brown-on-resolution.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "c-s-forester-brown-on-resolution.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-s-forester-brown-on-resolution-v1/c-s-forester-brown-on-resolution.uk.epub",
+     "size": 608792
+    },
+    {
+     "ext": "md",
+     "name": "c-s-forester-brown-on-resolution.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-s-forester-brown-on-resolution-v1/c-s-forester-brown-on-resolution.uk.md",
+     "size": 498485
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "c-h-spurgeon-the-art-of-illustration",
    "version": 1,
