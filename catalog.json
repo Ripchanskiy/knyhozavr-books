@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T00:06:03+00:00",
+ "generated_at": "2026-12-10T00:07:26+00:00",
  "books": [
+  {
+   "id": "baroness-orczy-the-old-man-in-the-corner",
+   "version": 1,
+   "tag": "baroness-orczy-the-old-man-in-the-corner-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/baroness-orczy-the-old-man-in-the-corner-v1",
+   "date": "2026-12-10T00:07:26Z",
+   "title": "Старий у кутку",
+   "author": "Баронеса Орці",
+   "original": "Baroness Orczy. The Old Man in the Corner",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/baroness-orczy/the-old-man-in-the-corner",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-old-man-in-the-corner-v1/baroness-orczy-the-old-man-in-the-corner.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "baroness-orczy-the-old-man-in-the-corner.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-old-man-in-the-corner-v1/baroness-orczy-the-old-man-in-the-corner.uk.epub",
+     "size": 1256062
+    },
+    {
+     "ext": "md",
+     "name": "baroness-orczy-the-old-man-in-the-corner.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-old-man-in-the-corner-v1/baroness-orczy-the-old-man-in-the-corner.uk.md",
+     "size": 682820
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "baroness-orczy-the-laughing-cavalier",
    "version": 1,
