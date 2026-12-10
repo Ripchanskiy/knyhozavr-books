@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T12:41:11+00:00",
+ "generated_at": "2026-12-10T12:55:44+00:00",
  "books": [
+  {
+   "id": "bertrand-russell-the-practice-and-theory-of-bols",
+   "version": 1,
+   "tag": "bertrand-russell-the-practice-and-theory-of-bols-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/bertrand-russell-the-practice-and-theory-of-bols-v1",
+   "date": "2026-12-10T12:55:44Z",
+   "title": "Практика і теорія більшовизму",
+   "author": "Бертран Рассел",
+   "original": "Bertrand Russell. The Practice and Theory of Bolshevism",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/bertrand-russell/the-practice-and-theory-of-bolshevism",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/bertrand-russell-the-practice-and-theory-of-bols-v1/bertrand-russell-the-practice-and-theory-of-bols.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "bertrand-russell-the-practice-and-theory-of-bols.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/bertrand-russell-the-practice-and-theory-of-bols-v1/bertrand-russell-the-practice-and-theory-of-bols.uk.epub",
+     "size": 633764
+    },
+    {
+     "ext": "md",
+     "name": "bertrand-russell-the-practice-and-theory-of-bols.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/bertrand-russell-the-practice-and-theory-of-bols-v1/bertrand-russell-the-practice-and-theory-of-bols.uk.md",
+     "size": 392623
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "beatrix-potter-short-fiction",
    "version": 1,
