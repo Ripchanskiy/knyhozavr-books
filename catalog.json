@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T13:34:37+00:00",
+ "generated_at": "2026-12-10T13:58:43+00:00",
  "books": [
+  {
+   "id": "anthony-trollope-the-prime-minister",
+   "version": 1,
+   "tag": "anthony-trollope-the-prime-minister-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-the-prime-minister-v1",
+   "date": "2026-12-10T13:58:43Z",
+   "title": "Прем'єр-міністр",
+   "author": "Ентоні Троллоп",
+   "original": "Anthony Trollope. The Prime Minister",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/anthony-trollope/the-prime-minister",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-prime-minister-v1/anthony-trollope-the-prime-minister.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "anthony-trollope-the-prime-minister.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-prime-minister-v1/anthony-trollope-the-prime-minister.uk.epub",
+     "size": 1434733
+    },
+    {
+     "ext": "md",
+     "name": "anthony-trollope-the-prime-minister.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-prime-minister-v1/anthony-trollope-the-prime-minister.uk.md",
+     "size": 2537745
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "booker-t-washington-up-from-slavery",
    "version": 1,
