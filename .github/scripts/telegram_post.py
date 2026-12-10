@@ -1,5 +1,6 @@
-"""Post one book release to the Telegram channel: the cover as a big photo with a caption and a button
-to the site, and the EPUB file right under it (a reply to the photo).
+"""Post one book release to the Telegram channel: the cover as a big photo with a caption and two buttons
+(the book's page on the site, the EPUB on GitHub), and the EPUB file right under it (a reply to the photo).
+If the file does not go through, the photo's EPUB button still gives the book.
 
 Usage: python telegram_post.py <tag>   (e.g. arthur-conan-doyle-sir-nigel-v1)
        python telegram_post.py all     (every book on the site, its newest version, oldest first)
@@ -28,6 +29,7 @@ import urllib.request
 import uuid
 
 CAPTION_MAX = 1024  # Telegram's limit for a file's caption
+RETRIES = (5, 20)  # seconds to wait before each new try when the connection to Telegram breaks
 PAUSE = 8  # seconds between books of "all" (2 messages each): Telegram allows a bot ~20 messages/min in a channel
 
 
@@ -54,10 +56,10 @@ def meta_and_notes(body: str) -> tuple[dict, str]:
 TEXTS = {
     "uk": {"new": "🆕 Нова версія {v}: зі схваленими правками.", "complete": "✅ Повністю вичитано",
            "machine": "Машинний переклад ({m}), вичитка триває.", "model": "мовна модель",
-           "site": "📖 На сайті", "epub": "EPUB"},
+           "site": "📖 На сайті", "epub": "EPUB", "download": "⬇️ EPUB"},
     "en": {"new": "🆕 Version {v}: with approved corrections.", "complete": "✅ Fully proofread",
            "machine": "Machine translation ({m}), proofreading in progress.", "model": "a language model",
-           "site": "📖 On the site", "epub": "EPUB"},
+           "site": "📖 On the site", "epub": "EPUB", "download": "⬇️ EPUB"},
 }
 
 
@@ -106,8 +108,13 @@ def thumbnail(cover: bytes) -> bytes | None:
     return out.getvalue()
 
 
+class TelegramError(Exception):
+    pass
+
+
 def send(token: str, method: str, fields: dict, files: dict[str, tuple[str, bytes, str]], retry: bool = True) -> dict:
-    """A Bot API call with files (sendPhoto, sendDocument) as multipart/form-data."""
+    """A Bot API call with files (sendPhoto, sendDocument) as multipart/form-data.
+    A broken connection is tried again (RETRIES); a refusal from Telegram is not, except "too fast" (429)."""
     boundary = uuid.uuid4().hex
     body = io.BytesIO()
     for k, v in fields.items():
@@ -120,6 +127,18 @@ def send(token: str, method: str, fields: dict, files: dict[str, tuple[str, byte
     body.write(f"--{boundary}--\r\n".encode())
     req = urllib.request.Request(f"https://api.telegram.org/bot{token}/{method}", body.getvalue(),
                                  {"Content-Type": f"multipart/form-data; boundary={boundary}"})
+    for wait in (*RETRIES, None):
+        try:
+            return call(req, token, method, fields, files, retry)
+        except (urllib.error.URLError, ConnectionError, TimeoutError) as err:
+            if isinstance(err, urllib.error.HTTPError) or wait is None:
+                raise TelegramError(f"{method}: {err}") from None
+            print(f"{method}: {err}; trying again in {wait} s", flush=True)
+            time.sleep(wait)
+    raise AssertionError("unreachable")
+
+
+def call(req: urllib.request.Request, token: str, method: str, fields: dict, files: dict, retry: bool) -> dict:
     try:
         with urllib.request.urlopen(req, timeout=120) as r:
             return json.loads(r.read())
@@ -130,12 +149,12 @@ def send(token: str, method: str, fields: dict, files: dict[str, tuple[str, byte
             print(f"Telegram asks to wait {wait} s", flush=True)
             time.sleep(wait + 1)
             return send(token, method, fields, files, retry=False)
-        sys.exit(f"Telegram: HTTP {err.code}: {detail}")
+        raise TelegramError(f"{method}: HTTP {err.code}: {detail}") from None
 
 
 def ok(r: dict) -> dict:
     if not r.get("ok"):
-        sys.exit(f"Telegram: {r}")
+        raise TelegramError(f"Telegram: {r}")
     return r
 
 
@@ -167,7 +186,8 @@ def post(rel: dict, bot: str, default_chat: str, site: str) -> None:
     cover = next((n for n in assets if re.search(r"\.cover\.(jpe?g|png|webp)$", n)), None)
 
     link = f"{site}{book_path(book, meta.get('source') or '')}/"
-    buttons = json.dumps({"inline_keyboard": [[{"text": t["site"], "url": link}]]},
+    buttons = json.dumps({"inline_keyboard": [[{"text": t["site"], "url": link},
+                                                {"text": t["download"], "url": assets[epub]}]]},
                          ensure_ascii=False)
     text = caption(meta, notes, tag)
     cover_bytes = get(assets[cover]) if cover else None
@@ -183,13 +203,28 @@ def post(rel: dict, bot: str, default_chat: str, site: str) -> None:
                                            "reply_markup": buttons},
                         {"photo": (cover, cover_bytes, "image/jpeg")}))
         reply = json.dumps({"message_id": photo["result"]["message_id"]})
-        ok(send(bot, "sendDocument", {"chat_id": chat, "reply_parameters": reply,
-                                      "caption": f"{t['epub']} · {html.escape(meta.get('title') or tag)}",
-                                      "parse_mode": "HTML"}, document))
+        fields = {"chat_id": chat, "reply_parameters": reply,
+                  "caption": f"{t['epub']} · {html.escape(meta.get('title') or tag)}", "parse_mode": "HTML"}
+        try:
+            ok(send(bot, "sendDocument", fields, document))
+        except TelegramError as err:
+            if "thumbnail" not in document:
+                return warn(f"{tag}: the cover is posted, the EPUB is not ({err}); its button gives the file")
+            print(f"{tag}: the EPUB did not go through ({err}); once more without the thumbnail", flush=True)
+            del document["thumbnail"]
+            try:
+                ok(send(bot, "sendDocument", fields, document))
+            except TelegramError as err2:
+                return warn(f"{tag}: the cover is posted, the EPUB is not ({err2}); its button gives the file")
     else:  # no cover: one message, the file with the caption
         ok(send(bot, "sendDocument", {"chat_id": chat, "caption": text, "parse_mode": "HTML",
                                       "reply_markup": buttons}, document))
     print(f"posted {tag} to {chat}", flush=True)
+
+
+def warn(text: str) -> None:
+    """A yellow note in the Actions run: the post is there, but not whole."""
+    print(f"::warning::{text}", flush=True)
 
 
 def site_books(repo: str, token: str) -> list[dict]:
@@ -219,4 +254,7 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except TelegramError as e:
+        sys.exit(str(e))
