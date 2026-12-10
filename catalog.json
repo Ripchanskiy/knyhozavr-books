@@ -1,7 +1,48 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T21:54:57+00:00",
+ "generated_at": "2026-12-10T21:57:00+00:00",
  "books": [
+  {
+   "id": "carolyn-keene-the-hidden-staircase",
+   "version": 1,
+   "tag": "carolyn-keene-the-hidden-staircase-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/carolyn-keene-the-hidden-staircase-v1",
+   "date": "2026-12-10T21:57:00Z",
+   "title": "Сховані сходи",
+   "author": "Керолайн Кін",
+   "original": "Carolyn Keene. The Hidden Staircase",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/carolyn-keene/the-hidden-staircase",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/carolyn-keene-the-hidden-staircase-v1/carolyn-keene-the-hidden-staircase.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "carolyn-keene-the-hidden-staircase.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/carolyn-keene-the-hidden-staircase-v1/carolyn-keene-the-hidden-staircase.uk.epub",
+     "size": 708866
+    },
+    {
+     "ext": "md",
+     "name": "carolyn-keene-the-hidden-staircase.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/carolyn-keene-the-hidden-staircase-v1/carolyn-keene-the-hidden-staircase.uk.md",
+     "size": 374056
+    }
+   ],
+   "versions": 1,
+   "description": [
+    "Репутація Ненсі Дрю як детектива-аматора випереджає її, коли дві літні сестри просять її розслідувати полтергейст у їхньому маєтку. Чи зможе Ненсі допомогти їм знайти джерело дивних подій, перш ніж сестер змусять продати будинок?",
+    "«Прихований схід» — друга з серії «Таємниці Ненсі Дрю». Керолін Кін була псевдонімом, яким користувалися автори серії; цю конкретну книгу написала Мілдред Вірт Бенсон, яка стверджувала, що це її улюблена історія про Ненсі Дрю з тих, що вона написала. Вперше її було опубліковано 1930 року, а пізніше перероблено 1959-го. Це видання Standard Ebooks відповідає тексту першого видання."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "carolyn-keene-the-secret-of-the-old-clock",
    "version": 1,
