@@ -1,7 +1,44 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T01:59:13+00:00",
+ "generated_at": "2026-12-10T04:34:20+00:00",
  "books": [
+  {
+   "id": "baroness-orczy-el-dorado",
+   "version": 1,
+   "tag": "baroness-orczy-el-dorado-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/baroness-orczy-el-dorado-v1",
+   "date": "2026-12-10T04:34:20Z",
+   "title": "Ельдорадо",
+   "author": "Баронеса Орці",
+   "original": "Baroness Orczy. El Dorado",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/baroness-orczy/el-dorado",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-el-dorado-v1/baroness-orczy-el-dorado.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "baroness-orczy-el-dorado.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-el-dorado-v1/baroness-orczy-el-dorado.uk.epub",
+     "size": 928314
+    },
+    {
+     "ext": "md",
+     "name": "baroness-orczy-el-dorado.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-el-dorado-v1/baroness-orczy-el-dorado.uk.md",
+     "size": 1153444
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "baroness-orczy-the-triumph-of-the-scarlet-pimper",
    "version": 1,
