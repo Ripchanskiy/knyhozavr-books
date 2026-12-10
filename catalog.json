@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T16:00:10+00:00",
+ "generated_at": "2026-12-10T16:16:44+00:00",
  "books": [
+  {
+   "id": "c-h-spurgeon-the-art-of-illustration",
+   "version": 1,
+   "tag": "c-h-spurgeon-the-art-of-illustration-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/c-h-spurgeon-the-art-of-illustration-v1",
+   "date": "2026-12-10T16:16:44Z",
+   "title": "Мистецтво ілюстрації",
+   "author": "Ч. Г. Сперджен",
+   "original": "C. H. Spurgeon. The Art of Illustration",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/c-h-spurgeon/the-art-of-illustration",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-h-spurgeon-the-art-of-illustration-v1/c-h-spurgeon-the-art-of-illustration.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "c-h-spurgeon-the-art-of-illustration.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-h-spurgeon-the-art-of-illustration-v1/c-h-spurgeon-the-art-of-illustration.uk.epub",
+     "size": 649382
+    },
+    {
+     "ext": "md",
+     "name": "c-h-spurgeon-the-art-of-illustration.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-h-spurgeon-the-art-of-illustration-v1/c-h-spurgeon-the-art-of-illustration.uk.md",
+     "size": 432736
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "booth-tarkington-the-magnificent-ambersons",
    "version": 1,
