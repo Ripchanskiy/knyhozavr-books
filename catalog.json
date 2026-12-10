@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T09:13:47+00:00",
+ "generated_at": "2026-12-10T10:51:50+00:00",
  "books": [
+  {
+   "id": "anthony-trollope-the-last-chronicle-of-barset",
+   "version": 1,
+   "tag": "anthony-trollope-the-last-chronicle-of-barset-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-the-last-chronicle-of-barset-v1",
+   "date": "2026-12-10T10:51:50Z",
+   "title": "Останній літопис Барсета",
+   "author": "Ентоні Троллоп",
+   "original": "Anthony Trollope. The Last Chronicle of Barset",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/anthony-trollope/the-last-chronicle-of-barset",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-last-chronicle-of-barset-v1/anthony-trollope-the-last-chronicle-of-barset.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "anthony-trollope-the-last-chronicle-of-barset.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-last-chronicle-of-barset-v1/anthony-trollope-the-last-chronicle-of-barset.uk.epub",
+     "size": 1430275
+    },
+    {
+     "ext": "md",
+     "name": "anthony-trollope-the-last-chronicle-of-barset.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-last-chronicle-of-barset-v1/anthony-trollope-the-last-chronicle-of-barset.uk.md",
+     "size": 3050165
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "augustine-of-hippo-the-city-of-god-marcus-dods-g",
    "version": 1,
