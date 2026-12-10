@@ -156,6 +156,7 @@ def with_head(template: str, title: str, desc: str, url: str, kind: str, image: 
 
 
 BACK = '<p class="pre-count"><a href="/">← Усі книжки Книгозавра</a></p>\n'
+LIST_TITLE = '<h2 id="list-title">Книжки</h2>'  # an author's page: their name instead
 
 
 def book_page(template: str, b: dict) -> str:
@@ -175,7 +176,10 @@ def author_page(template: str, slug: str, books: list[dict]) -> str:
     desc = (f"{name} українською: {n} {plural(n, 'книжка', 'книжки', 'книжок')} безкоштовно в EPUB і Markdown — "
             f"{titles}.")
     page = with_head(template, title, desc, f"{SITE}{slug}/", "profile", books[0].get("cover"))
-    page = between(page, BOOKS, BACK + f"<h2>{html.escape(name)}</h2>\n" + "\n".join(book_html(b) for b in books))
+    if LIST_TITLE not in page:
+        raise SystemExit(f"index.html has no {LIST_TITLE}")
+    page = page.replace(LIST_TITLE, f'<h2 id="list-title" class="named">{html.escape(name)}</h2>', 1)
+    page = between(page, BOOKS, BACK + "\n".join(book_html(b) for b in books))
     items = [{"@type": "ListItem", "position": i, "item": book_ld(b)} for i, b in enumerate(books, 1)]
     return between(page, JSONLD, ld_script({"@context": "https://schema.org", "@type": "ItemList", "name": name,
                                             "numberOfItems": n, "itemListElement": items}))
