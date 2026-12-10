@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T20:33:24+00:00",
+ "generated_at": "2026-12-10T20:51:30+00:00",
  "books": [
+  {
+   "id": "booth-tarkington-the-magnificent-ambersons",
+   "version": 2,
+   "tag": "booth-tarkington-the-magnificent-ambersons-v2",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/booth-tarkington-the-magnificent-ambersons-v2",
+   "date": "2026-12-10T20:51:30Z",
+   "title": "Чудові Емберсони",
+   "author": "Бут Таркінгтон",
+   "original": "Booth Tarkington. The Magnificent Ambersons",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Драма"
+   ],
+   "source": "https://standardebooks.org/ebooks/booth-tarkington/the-magnificent-ambersons",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booth-tarkington-the-magnificent-ambersons-v2/booth-tarkington-the-magnificent-ambersons.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "booth-tarkington-the-magnificent-ambersons.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booth-tarkington-the-magnificent-ambersons-v2/booth-tarkington-the-magnificent-ambersons.uk.epub",
+     "size": 787358
+    },
+    {
+     "ext": "md",
+     "name": "booth-tarkington-the-magnificent-ambersons.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booth-tarkington-the-magnificent-ambersons-v2/booth-tarkington-the-magnificent-ambersons.uk.md",
+     "size": 986814
+    }
+   ],
+   "versions": 2,
+   "description": [
+    "«Чудові Емберсони», лауреат Пулітцерівської премії 1919 року, вважається багатьма найкращим романом Бута Таркінгтона та американською класикою. Дія відбувається на Середньому Заході, де Джордж, розпещений і нетямущий нащадок старої багатої родини, мусить змиритися з їхнім згасанням статків і піднесенням промислових баронів в автомобільну епоху.",
+    "Антигероїчна боротьба Джорджа з модерністю втілює більшу тему змін і оновлення — зокрема, суто американську ідею про те, як маленька громада миттєво перетворюється на темне й брудне місто завдяки промисловому «прогресу». Нюансоване зображення Таркінгтоном часто неприємної родини Емберсонів і його парадоксальне трактування прогресу як руйнівника сім’ї, громади та довкілля роблять «Чудових Емберсонів» захопливим і далекоглядним романом — безумовно, твором, який назавжди увійшов до американського соціального канону. Попри часто важкі теми, проза Таркінгтона залишається унікально дотепною, чарівною та жвавою.",
+    "Роман є другим у трилогії «Зростання» Таркінгтона і був кілька разів адаптований для радіо, кіно та телебачення, зокрема у фільмі 1942 року, знятому Орсоном Веллсом, який багато хто вважає одним із найкращих американських фільмів, що будь-коли були створені."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "carey-rockwell-stand-by-for-mars",
    "version": 1,
@@ -40,11 +82,11 @@
    ],
    "versions": 1,
    "description": [
-    "Inspired by Robert A. Heinlein’s 1948 novel Space Cadet, the Tom Corbett series started as a TV show in 1950. It stayed on the air for five years and, among other things, spawned a series of novels published by Grosset & Dunlap. Written by unknown authors, they were published under the pseudonym Carey Rockwell, with Willy Ley (the TV show’s technical director) listed as technical advisor.",
-    "Stand by for Mars! is the first of eight novels written between 1952 and 1956. It features a young Tom Corbett who is trying to fulfill his dream of becoming a Space Cadet on his way to joining the Solar Guard. But interpersonal conflicts stand in his way. Tom, along with his unit-mates Astro and Roger Manning, must find a way past their difficulties or else risk being washed out. Their adventure takes them from the rigours of the Academy on Earth to the rugged and deadly deserts of Mars where they need to learn that only by working together can they hope to survive.",
-    "An entire generation grew up on the adventures of Tom Corbett—it spawned radio shows, music recordings and a whole series of toys and tie-ins. Fans still maintain a Tom Corbett Space Cadet website and have held reunions as recently as 2006. Stand by for Mars! is a classic example of the space-crazy juvenile fiction of its era."
+    "Натхненний романом Роберта А. Гайнлайна «Космічний кадет» 1948 року, серія про Тома Корбетта розпочалася як телешоу в 1950-му. Воно залишалося в ефірі п’ять років і, серед іншого, породило серію романів, виданих Grosset & Dunlap. Написані невідомими авторами, вони виходили під псевдонімом Кері Роквелл, а Віллі Лей (технічний директор телешоу) був вказаний як технічний консультант.",
+    "«Готуємось до Марса!» — це перший з восьми романів, написаних між 1952 і 1956 роками. У ньому йдеться про молодого Тома Корбетта, який намагається здійснити свою мрію стати космічним кадетом і вступити до Сонячної гвардії. Але міжособистісні конфлікти стають йому на заваді. Том разом зі своїми товаришами по підрозділу Астро та Роджером Меннінгом повинні знайти спосіб подолати труднощі, інакше ризикують бути відрахованими. Їхня пригода веде їх від суворих випробувань Академії на Землі до безплідних і смертоносних пустель Марса, де вони мають усвідомити, що лише спільними зусиллями вони можуть сподіватися вижити.",
+    "Ціле покоління виросло на пригодах Тома Корбетта — це породило радіошоу, музичні записи та цілу серію іграшок і супутніх товарів. Шанувальники досі підтримують вебсайт «Том Корбетт — космічний кадет» і проводили зустрічі ще у 2006 році. «Готуємось до Марса!» — це класичний приклад космічної юнацької фантастики своєї епохи."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "c-kay-scott-blind-mice",
@@ -82,10 +124,10 @@
    ],
    "versions": 1,
    "description": [
-    "An idealistic young architect, John Winter, and his wife, Lucy, find their lives uprooted when Lucy’s mother, Nannie, comes to town for an extended visit, having been thrown out of her cousin’s home because of their disapproval of her relationship with the principal of the local academy. Lucy must try to protect herself, her friendships, and her marriage from her manipulative mother. The contrast of Lucy’s and Nannie’s lives plays into themes of class and determination.",
-    "Blind Mice is C. Kay Scott’s first novel."
+    "Ідеалістичний молодий архітектор Джон Вінтер та його дружина Люсі опиняються у скрутному становищі, коли до них у гості на тривалий час приїжджає мати Люсі, Ненні, яку вигнала з дому її кузина через несхвалення її стосунків із директором місцевої академії. Люсі мусить захистити себе, свою дружбу та шлюб від маніпуляцій матері. Протиставлення життя Люсі та Ненні розкриває теми класової нерівності та наполегливості.",
+    "«Сліпі миші» — дебютний роман Кей Скотт."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "carolyn-keene-the-bungalow-mystery",
@@ -123,10 +165,10 @@
    ],
    "versions": 1,
    "description": [
-    "Young amateur detective Nancy Drew and her friend Helen Corning make a new friend when Laura Pendleton saves them from drowning in a storm. But when Laura runs away from her abusive guardian, can Nancy get to the bottom of what’s happening in a mysterious bungalow Laura’s guardian owns in the woods?",
-    "The Bungalow Mystery is the third book in the Nancy Drew Mystery Stories. It was first published in 1930. A revised edition was published in 1960, which changed the plot significantly; this Standard Ebooks edition follows the first edition text."
+    "Молода детективка-аматорка Ненсі Дрю та її подруга Гелен Корнінг знайомляться з Лаурою Пендлтон, яка рятує їх від утоплення під час бурі. Але коли Лаура тікає від свого жорстокого опікуна, чи зможе Ненсі розібратися, що відбувається в таємничому будиночку в лісі, який належить опікунові Лаури?",
+    "«Таємниця будиночка» — третя книга із серії «Таємниці Ненсі Дрю». Вперше її було опубліковано 1930 року. Переглянуте видання вийшло 1960 року, в якому сюжет було значно змінено; це видання Standard Ebooks відповідає тексту першого видання."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "camille-flammarion-omega-j-b-walker",
@@ -376,48 +418,6 @@
    "versions": 1,
    "description": [
     "Хоч Чарльз Гаддон Сперджен найбільше знаний як «князь проповідників», він також був засновником і викладачем Пасторського коледжу в Лондоні, який згодом, на його честь, перейменували в «Коледж Сперджена». «Мистецтво ілюстрації» — це серія лекцій, опублікована посмертно, які Сперджен читав наприкінці свого життя студентам коледжу на тему вдосконалення проповідей за допомогою метафор, анекдотів та інших ілюстрацій, щоб зміцнити розуміння та запам’ятовування проповіді слухачами. Разом лекції становлять повний посібник із використання ілюстрацій у проповідях, від вступу про те, як ілюстрації надають цінність, до демонстрації того, як знаходити або створювати ілюстрації не лише з буденних, повсякденних історій, а й з природничих наук. Будучи водночас науковцем, ненаситним читачем і одним з найбільш широко публікованих баптистських проповідників в історії, Сперджен привносить унікальне поєднання досвіду в тему ілюстрації в публічних виступах."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "booth-tarkington-the-magnificent-ambersons",
-   "version": 1,
-   "tag": "booth-tarkington-the-magnificent-ambersons-v1",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/booth-tarkington-the-magnificent-ambersons-v1",
-   "date": "2026-12-10T16:00:10Z",
-   "title": "Чудові Емберсони",
-   "author": "Бут Таркінгтон",
-   "original": "Booth Tarkington. The Magnificent Ambersons",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Дитяча література"
-   ],
-   "source": "https://standardebooks.org/ebooks/booth-tarkington/the-magnificent-ambersons",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booth-tarkington-the-magnificent-ambersons-v1/booth-tarkington-the-magnificent-ambersons.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "booth-tarkington-the-magnificent-ambersons.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booth-tarkington-the-magnificent-ambersons-v1/booth-tarkington-the-magnificent-ambersons.uk.epub",
-     "size": 787358
-    },
-    {
-     "ext": "md",
-     "name": "booth-tarkington-the-magnificent-ambersons.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booth-tarkington-the-magnificent-ambersons-v1/booth-tarkington-the-magnificent-ambersons.uk.md",
-     "size": 986814
-    }
-   ],
-   "versions": 1,
-   "description": [
-    "«Чудові Емберсони», лауреат Пулітцерівської премії 1919 року, вважається багатьма найкращим романом Бута Таркінгтона та американською класикою. Дія відбувається на Середньому Заході, де Джордж, розпещений і нетямущий нащадок старої багатої родини, мусить змиритися з їхнім згасанням статків і піднесенням промислових баронів в автомобільну епоху.",
-    "Антигероїчна боротьба Джорджа з модерністю втілює більшу тему змін і оновлення — зокрема, суто американську ідею про те, як маленька громада миттєво перетворюється на темне й брудне місто завдяки промисловому «прогресу». Нюансоване зображення Таркінгтоном часто неприємної родини Емберсонів і його парадоксальне трактування прогресу як руйнівника сім’ї, громади та довкілля роблять «Чудових Емберсонів» захопливим і далекоглядним романом — безумовно, твором, який назавжди увійшов до американського соціального канону. Попри часто важкі теми, проза Таркінгтона залишається унікально дотепною, чарівною та жвавою.",
-    "Роман є другим у трилогії «Зростання» Таркінгтона і був кілька разів адаптований для радіо, кіно та телебачення, зокрема у фільмі 1942 року, знятому Орсоном Веллсом, який багато хто вважає одним із найкращих американських фільмів, що будь-коли були створені."
    ],
    "description_lang": "uk"
   },
@@ -5252,11 +5252,11 @@
    ],
    "versions": 1,
    "description": [
-    "The Murder on the Links is Agatha Christie’s second Poirot novel, featuring the brilliant Belgian detective and his sidekick, Captain Hastings.",
-    "In this characteristic whodunit, Poirot is summoned to a seaside town in northern France by a desperate letter from a rich businessman, who fears that he is being stalked. Poirot arrives to find the businessman already dead, his body lying facedown in an open grave on a golf course, a knife in his back—the victim of a mysterious murder. Over the coming days Poirot clashes wits with an arrogant Parisian detective, Giraud, while Hastings finds himself pining after a beautiful but shadowy American expatriate known to him only as “Cinderella.” Together, Poirot and Hastings unravel the intricate web of mystery and deceit behind the murder.",
-    "Christie based this mystery after a real-life French murder case, and it’s believed that this is the first detective novel to use the phrase “the scene of the crime.”"
+    "«Вбивство на полі для гольфу» — другий роман Агати Крісті про Пуаро, в якому фігурує блискучий бельгійський детектив та його помічник, капітан Гастінгс.",
+    "У цій характерній детективній історії Пуаро викликають до приморського містечка на півночі Франції відчайдушним листом від багатого бізнесмена, який боїться, що за ним полюють. Пуаро прибуває, щоб виявити, що бізнесмен уже мертвий, його тіло лежить обличчям донизу у відкритій могилі на полі для гольфу, з ножем у спині — жертва таємничого вбивства. Протягом наступних днів Пуаро змагається в кмітливості з зарозумілим паризьким детективом Жиро, а Гастінгс відчуває тугу за вродливою, але загадковою американською емігранткою, відомою йому лише як «Попелюшка». Разом Пуаро та Гастінгс розплутують складну мережу таємниць і обману, що стоять за вбивством.",
+    "Крісті заснувала цю таємницю на реальній французькій справі про вбивство, і вважається, що це перший детективний роман, який використав фразу «місце злочину»."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "agatha-christie-the-murder-of-roger-ackroyd",
@@ -5294,10 +5294,10 @@
    ],
    "versions": 1,
    "description": [
-    "Hercule Poirot has retired to the English village of King’s Abbot, determined to use his little grey cells in the growing of vegetable marrows. But when Roger Ackroyd, a local businessman and former acquaintance of Poirot’s, is murdered, the man’s niece begs Poirot to investigate in order to clear her fiancé. With Hastings having married and moved to Argentina, Poirot enlists the local doctor to be his assistant and scribe, and the two of them sift through clues to try to discern the ones that will lead them to the killer.",
-    "Agatha Christie’s two previous Poirot novels had been generally well-received, but The Murder of Roger Ackroyd made her a household name. Consistently ranked among Christie’s best works, in 2013 it was voted as the best crime novel ever written by the 600-member Crime Writers’ Association of the United Kingdom."
+    "Еркюль Пуаро вийшов на пенсію і оселився в англійському селі Кінґз-Еббот, сповнений рішучості задіяти свої сірі клітинки у вирощуванні кабачків. Але коли Роджера Екройда, місцевого бізнесмена та колишнього знайомого Пуаро, вбивають, племінниця загиблого благає Пуаро розслідувати справу, щоб виправдати її нареченого. Оскільки Гастінґс одружився і переїхав до Аргентини, Пуаро залучає до співпраці місцевого лікаря як свого помічника та писаря, і разом вони перебирають зачіпки, намагаючись визначити ті, що приведуть їх до вбивці.",
+    "Два попередні романи Крісті про Пуаро були сприйняті досить добре, але «Вбивство Роджера Екройда» зробило її ім’я відомим у кожному домі. Постійно входячи до числа найкращих творів Крісті, у 2013 році він був визнаний найкращим детективним романом, коли-небудь написаним, 600 членами Асоціації письменників-детективістів Великої Британії."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "agatha-christie-the-man-in-the-brown-suit",
@@ -5336,12 +5336,12 @@
    ],
    "versions": 1,
    "description": [
-    "After her father’s death, young Anne Beddingfeld moves to London with her meagre inheritance, hopeful and ready to meet adventure. She witnesses a fatal accident at a Tube station and picks up a cryptic note dropped by the anonymous doctor who appeared on the scene. When Anne learns of a murder at the estate that the dead man was on his way to visit, it confirms her suspicion that the man in the brown suit who lost the note was not a real doctor.",
-    "With her clue in hand she gains a commission from the newspaper leading the search for the “man in the brown suit,” and her investigation leads her to take passage on a South Africa–bound ocean liner. On board, she meets a famous socialite, a fake missionary, a possible secret service agent, and the M.P. at whose estate the second murder occurred. She learns about a secretive criminal mastermind known only as the Colonel and of stolen diamonds connected to it all.",
-    "During the voyage, she evades an attempt on her life, and in South Africa she escapes from a kidnapping and barely survives another attack on her at Victoria Falls. She falls in love, finds the diamonds, and discovers the truth about the two deaths in London that started it all. Finally, she confronts the mysterious criminal mastermind, the Colonel.",
-    "Published in 1924 by the Bodley Head, The Man in the Brown Suit is Agatha Christie’s fourth novel. Unlike the classic murder mysteries that made her famous, The Man in the Brown Suit, like her second novel The Secret Adversary, is an international crime thriller."
+    "Після смерті батька юна Енн Беддінгфелд переїжджає до Лондона з мізерним спадком, сповнена надій і готова зустріти пригоди. Вона стає свідком смертельного випадку на станції метро та підбирає загадковий папірець, який випав у чоловіка в коричневому костюмі, що з’явився на місці події. Коли Енн дізнається про вбивство в маєтку, який прямував відвідати померлий, це підтверджує її підозру, що чоловік у коричневому костюмі, який загубив папірець, зовсім не був лікарем.",
+    "Маючи зачіпку, вона отримує завдання від газети, яка веде пошуки «чоловіка в коричневому костюмі», і її розслідування приводить її до того, що вона купує квиток на океанський лайнер, який прямує до Південної Африки. На борту вона зустрічає відому світську левицю, фальшивого місіонера, ймовірного агента секретної служби та члена парламенту, на чиєму маєтку сталося друге вбивство. Вона дізнається про таємничого кримінального генія, відомого лише як Полковник, і про викрадені діаманти, пов’язані з усім цим.",
+    "Під час подорожі на неї намагаються скоїти замах, а в Південній Африці вона тікає від викрадачів і ледь виживає після чергової атаки на неї біля водоспаду Вікторія. Вона закохується, знаходить діаманти та дізнається правду про дві смерті в Лондоні, з яких усе почалося. Нарешті, вона протистоїть таємничому кримінальному генію, Полковнику.",
+    "Опублікований у 1924 році видавництвом «Бодлі Гед», «Чоловік у коричневому костюмі» — четвертий роман Агати Крісті. На відміну від класичних детективів, які зробили її знаменитою, «Чоловік у коричневому костюмі», як і її другий роман «Таємний противник», є міжнародним кримінальним трилером."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "agatha-christie-the-big-four",
@@ -5379,12 +5379,12 @@
    ],
    "versions": 1,
    "description": [
-    "“The American Soap King” has offered Hercule Poirot a ridiculous amount of money to investigate some dodgy business in South America. But right before he’s due to leave London, Poirot discovers that a man has broken into his apartment. The addled stranger, covered in dust and mud, can do little more than repeat Poirot’s address and draw the number 4 over and over. Could the Big Four, a shadowy and seemingly all-powerful organization, be behind these and other strange events?",
-    "To stay ahead of supercriminals, Poirot needs the loyalty of his friend Captain Hastings almost as much as he needs his little grey cells. Soon they are rushing to country houses, a mysterious laboratory, the site of a deadly chess game, and a mountaintop hideaway in the Alps.",
-    "The year before this book was published, personal turmoil made it impossible for Agatha Christie to write—but her publisher was anxious for another novel to follow the highly successful Murder of Roger Ackroyd.",
-    "Her brother-in-law helped her turn a twelve-part serial she had written several years before into The Big Four, and it’s this origin as separate stories that helps explain its occasional choppiness. As much a thriller as a mystery novel, the novel has never been considered her finest work by either readers or Christie herself, but it remains a fascinating example of Poirot and Hastings at their most spy-like and adventurous."
+    "«Американський король мила» запропонував Еркюлю Пуаро неймовірну суму грошей, щоб той розслідував якісь сумнівні справи в Південній Америці. Але якраз перед від’їздом із Лондона Пуаро виявляє, що до його квартири вдерся чоловік. Збентежений незнайомець, укритий пилом і багнюкою, ледь здатен повторити адресу Пуаро та знову й знову малювати цифру 4. Чи не стоїть за цими та іншими дивними подіями «Велика четвірка» — таємнича й, здається, всемогутня організація?",
+    "Щоб випередити надзвичайно небезпечних злочинців, Пуаро потребує відданості свого друга капітана Гастінгса майже так само, як і роботи його маленьких сірих клітинок. Незабаром вони мчать до заміських будинків, таємничої лабораторії, місця смертельної шахової партії та гірського сховку в Альпах.",
+    "За рік до виходу цієї книжки особисті потрясіння зробили неможливим для Агати Крісті писати, але її видавець наполягав на новому романі після надзвичайно успішного «Вбивства Роджера Екройда».",
+    "Її шурин допоміг їй переробити дванадцятисерійний роман, який вона написала кілька років тому, на «Велику четвірку», і саме це походження з окремих оповідань допомагає пояснити його часом рваний стиль. Цей роман, що є скоріше трилером, ніж детективним твором, ніколи не вважався ні читачами, ні самою Крісті її найкращою роботою, але він залишається захопливим прикладом Пуаро та Гастінгса в їхньому найшпигунському та найпригодницькому амплуа."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "agatha-christie-poirot-investigates",
@@ -5422,9 +5422,9 @@
    ],
    "versions": 1,
    "description": [
-    "Poirot Investigates is a classic collection of Agatha Christie’s short stories first published in 1924. It follows the famous Belgian detective Hercule Poirot and his companion Arthur Hastings as they solve a series of mysteries. From threatening letters to Egyptian curses to missing wills, Poirot’s little grey cells never falter. While Hastings and the reader are lost in the minutiae of the case, Poirot sees it all—and with impeccable attention to detail, finds the culprit."
+    "Розслідування Пуаро — це класична збірка оповідань Агати Крісті, вперше опублікована 1924 року. У ній ідеться про знаменитого бельгійського детектива Еркюля Пуаро та його супутника Артура Гастінгса, які розплутують серію загадок. Від погрозливих листів до єгипетських проклять і зниклих заповітів — маленькі сірі клітинки Пуаро ніколи не підводять. У той час як Гастінгс і читач губляться в дрібницях справи, Пуаро бачить усе — і з бездоганною увагою до деталей знаходить винуватця."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "wallace-thurman-the-blacker-the-berry",
@@ -5462,10 +5462,10 @@
    ],
    "versions": 1,
    "description": [
-    "The Blacker the Berry, Wallace Thurman’s debut novel, follows the life of Emma Lou, a dark-skinned young woman from Boise, as she graduates high school and enters adult life as a college student. After being the target of colorist prejudice from her fellow African-American students at the University of Southern California, Emma Lou decides to drop out and move to Harlem—where she’s swept into a torrid love affair that only deepens her sense of color-consciousness.",
-    "Written and set during the height of the Harlem Renaissance, The Blacker the Berry was one of the first African-American novels to address the themes of colorism and homosexuality. It remains one of the canonical novels of the Harlem Renaissance."
+    "Що чорніша ягода, дебютний роман Воллеса Термана, розповідає про життя Емми Лу, темношкірої дівчини з Бойсе, від закінчення школи до початку дорослого життя як студентки коледжу. Після того, як вона стає мішенню кольорового упередження з боку своїх темношкірих однокурсників в Університеті Південної Каліфорнії, Емма Лу вирішує кинути навчання та переїхати до Гарлема, де її захоплює пристрасний роман, який лише посилює її відчуття кольорової свідомості.",
+    "Написаний і розгортаючись у розпал Гарлемського ренесансу, роман «Що чорніша ягода» був одним із перших афроамериканських творів, що порушували теми кольорового упередження та гомосексуальності. Він і досі залишається одним із канонічних романів Гарлемського ренесансу."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "benito-perez-galdos-trafalgar-clara-bell",
@@ -5503,12 +5503,12 @@
    ],
    "versions": 1,
    "description": [
-    "Gabriel de Araceli is a young orphan living in Cádiz, Spain. His caretakers, a retired naval officer and his wife, keep a close eye on him until one of their old navy friends comes to visit to tell of a grand upcoming battle between England on one side, and France and Spain allied on the other.",
-    "Gabriel’s master is stirred by memories of daring and adventure, and, when his disapproving wife is otherwise occupied, steals away with Gabriel to board the Santísima Trinidad—then the largest battleship in the world—and sail off to cover themselves in glory.",
-    "The action they encounter later becomes known worldwide as the Battle of Trafalgar, one of England’s greatest naval victories and one of Spain’s most tragic defeats, the final laurel on the crown of Horatio Nelson’s legend.",
-    "Galdós composed this novel, the first in what would become his lengthy Episodios Nacionales, with realism and verisimilitude in mind. He interviewed a survivor of the battle and conducted significant research to ensure his story was as historically accurate as its fictional frame would allow. The novel was hugely popular and went on to become a cornerstone of the historical realism genre."
+    "Габріель де Араселі — молодий сирота, що живе в Кадісі, Іспанія. Його опікуни, відставний морський офіцер та його дружина, пильно стежать за ним, аж поки до них у гості не приходить старий приятель по флоту, щоб розповісти про велику майбутню битву між Англією з одного боку та Францією і Іспанією, що об’єдналися, з іншого.",
+    "Господар Габріеля збуджений спогадами про зухвальство та пригоди, і, коли його дружина, яка не схвалює цього, зайнята іншим, крадькома вирушає з Габріелем на борт «Сантісіми Тринідад» — тоді найбільшого лінкора у світі, — щоб поплисти й покрити себе славою.",
+    "Бій, свідками якого вони стають згодом, увійде в історію як Трафальгарська битва, одна з найбільших морських перемог Англії та одна з найтрагічніших поразок Іспанії, остання лаврова гілка на короні легенди про Гораціо Нельсона.",
+    "Ґальдос написав цей роман, перший у тому, що згодом стане його багатотомною серією «Національні епізоди», з огляду на реалізм і правдоподібність. Він брав інтерв’ю в учасника битви та провів значні дослідження, щоб його історія була якомога більш історично точною, наскільки дозволяла її художня рамка. Роман мав величезний успіх і став наріжним каменем жанру історичного реалізму."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "w-e-b-du-bois-darkwater",
@@ -5546,10 +5546,10 @@
    ],
    "versions": 1,
    "description": [
-    "In The Souls of Black Folk the sociologist W. E. B. Du Bois introduced the concept of the “veil,” a separation of the inner lives of black Americans from their white counterparts. Darkwater: Voices from Within the Veil is a collection of essays, poems, and short fiction that attempts to provide a nuanced look behind the veil at the lives of black Americans and to give voice to their often neglected concerns.",
-    "Written in the aftermath of the First World War, seventeen years after The Souls of Black Folk and during a time when racial tension had been codified into the infamous Jim Crow laws, Du Bois touches on a wide range of topics, from the philosophical to the concrete. His over-arching message is a desire for equality. He argues strongly against colonialism, excessive materialism, and Jim Crow, and discusses how only proper education and universal suffrage can provide the foundation for a more fair society. The unique combination of different writing styles on display vividly captures both his frustration and his belief in the possibility of a future shared on an equal basis between people of all colors."
+    "У праці «Душі чорношкірих людей» соціолог В. Е. Б. Дюбуа ввів поняття «завіси» — відокремлення внутрішнього світу чорношкірих американців від їхніх білих співвітчизників. «Темні води: голоси з-за завіси» — це збірка есе, віршів і короткої прози, яка намагається дати багатогранний погляд за завісу на життя чорношкірих американців і висловити їхні часто ігноровані проблеми.",
+    "Написана після Першої світової війни, сімнадцять років по тому, як з’явилися «Душі чорношкірих людей», і в час, коли расова напруга була закріплена в сумнозвісних законах Джима Кроу, ця праця торкається широкого кола тем — від філософських до конкретних. Головний меседж Дюбуа — прагнення до рівності. Він рішуче виступає проти колоніалізму, надмірного матеріалізму та законів Джима Кроу, а також розмірковує про те, що лише належна освіта та загальне виборче право можуть закласти основу для більш справедливого суспільства. Унікальне поєднання різних стилів письма яскраво передає як його розчарування, так і віру в можливість майбутнього, в якому люди всіх кольорів шкіри житимуть на рівних."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "agatha-christie-partners-in-crime",
@@ -5587,11 +5587,11 @@
    ],
    "versions": 1,
    "description": [
-    "Following their successful first outing, Tommy and Tuppence featured in a number of Agatha Christie’s short stories. Christie drew these together and lightly revised them to produce the second novel in the series. Although a collection of stories, there is a frame narrative to give the collection coherence.",
-    "As Tommy and Tuppence settle into their role of running Theodore Blunt’s International Detective Agency, they make use of a library of “Classics”—by which is meant “classics” of detective fiction—to investigate their cases. As the episodes unfold, the couple model their investigations on the manner of—among others—Sherlock Holmes, Dr. Thorndyke, Inspector French, and even Christie’s own Hercule Poirot.",
-    "Christie recounts these early adventures of Tommy and Tuppence with a light touch, not neglecting the relationship of the husband and wife team of sleuths along the way."
+    "Після їхнього вдалого першого виступу Томмі та Таппенс з’явилися в низці оповідань Агати Крісті. Письменниця зібрала їх докупи та трохи відредагувала, щоб створити другий роман серії. Попри те, що це збірка оповідань, у ній є обрамлювальна оповідь, яка надає збірці цілісності.",
+    "Коли Томмі та Таппенс освоюються у своїй ролі керівників Міжнародного детективного агентства Теодора Бланта, вони використовують бібліотеку «Класиків» — а під цим мається на увазі «класика» детективної літератури — щоб розслідувати свої справи. У міру розвитку епізодів подружжя моделює свої розслідування за манерою, зокрема, Шерлока Холмса, доктора Торндайка, інспектора Френча і навіть власного Еркюля Пуаро Агати Крісті.",
+    "Крісті розповідає про ці ранні пригоди Томмі та Таппенс з легкою іронією, не забуваючи про стосунки подружжя детективів."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "captain-charles-johnson-a-general-history-of-the",
@@ -5629,12 +5629,12 @@
    ],
    "versions": 1,
    "description": [
-    "During the Golden Age of Piracy, a writer calling himself “Captain” Charles Johnson introduced London readers to the denizens of a savage world just beyond their shores. These pirates took up residence in readers’ imaginations, where they’ve been a mainstay of popular culture ever since.",
-    "Pirate history especially resonates for American readers, as what would become the wild frontier of the American west began in the piratical eastern seaboard of Colonial times. When revolutionaries gathered in Philadelphia to found a continental republic, it was with a memory of the Pirate Republic founded eighty years earlier in Nassau and its attempt at self-government, ship-board democracy, and defiance of empire. When Grant arrived in Virginia to restore thirteen breakaway states to that republic, he came with a memory of Woodes Rogers’ arrival in the Bahamas to reclaim those islands for the Empire. The legacy of triangular trade, on which these pirates preyed and depended, has continued to play out across the nation’s history.",
-    "For its contemporary readers piracy was serious business, and this book describes their exploits with a journalistic spirit. Johnson writes history, but history in the present tense. He editorializes, shares his personal knowledge of seamanship, and offers practical advice both to maritime merchants and to powerful policymakers. He draws stories from interviews with living pirates, draws from public and legal records, and develops historical context, bringing his own social analysis to bear. In some parts, he presents human interest stories as tabloid journalism with “a little the air of a novel,” recounted mostly because they’re interesting.",
-    "And they are interesting: the bored gentleman and inept pirate Stede Bonnet as he arrives unarmed to a battle of wits with the experienced, savage, and polygamous Edward Teach; Teach, who said of this crew that “if he did not now and then kill one of them, they would forget who he was”; the scandalous pirate-thruple of Mary Read, Anne Bonny, and “Calico” Jack Rackham. To the present day, in countless works, across media, Johnson’s pirates and the world they inhabit live on."
+    "За часів Золотої доби піратства письменник, який називав себе «капітаном» Чарльзом Джонсоном, познайомив лондонських читачів із мешканцями дикого світу, що лежав за межами їхніх берегів. Ці пірати оселилися в уяві читачів, де вони й досі є невід’ємною частиною популярної культури.",
+    "Особливо відгукується історія піратів в американських читачів, адже те, що згодом стало диким Заходом Америки, почалося з піратського східного узбережжя колоніальних часів. Коли революціонери зібралися у Філадельфії, щоб заснувати континентальну республіку, вони пам’ятали про Піратську Республіку, засновану вісімдесят років раніше в Нассау та її спробу самоврядування, корабельної демократії й непокори імперії. Коли Ґрант прибув до Вірджинії, щоб повернути тринадцять штатів-відступників до республіки, він згадав про прибуття Вудса Роджерса на Багами, щоб повернути ці острови до імперії. Спадщина трикутної торгівлі, на яку полювали й від якої залежали ці пірати, продовжує відігравати свою роль в історії нації.",
+    "Для сучасних йому читачів піратство було серйозною справою, і ця книга описує їхні подвиги в журналістському дусі. Джонсон пише історію, але історію в теперішньому часі. Він робить редакційні зауваження, ділиться своїми особистими знаннями мореплавства та дає практичні поради як морським купцям, так і впливовим політикам. Він черпає історії з інтерв’ю з живими піратами, з публічних і юридичних документів, а також розвиває історичний контекст, застосовуючи власний соціальний аналіз. У деяких частинах він подає історії про людей як таблоїдна журналістика «з легким відтінком роману», переказуючи їх переважно тому, що вони цікаві.",
+    "І вони цікаві: нудьгуючий джентльмен і незграбний пірат Стіде Боннет, коли він беззбройний прибуває на битву розумів з досвідченим, жорстоким і багатожонним Едвардом Тічем; Тіч, який сказав про свою команду, що «якби він не вбивав час від часу когось із них, вони б забули, хто він такий»; скандальна піратська трійця Мері Рід, Енн Бонні та «Каліко» Джека Рекгема. До сьогодні, у незліченних творах, у різних медіа, пірати Джонсона та світ, у якому вони живуть, продовжують існувати."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "voltairine-de-cleyre-short-fiction",
@@ -5672,9 +5672,9 @@
    ],
    "versions": 1,
    "description": [
-    "Although most of Voltairine de Cleyre’s literary output was in the form of poetry, she also wrote several short stories and sketches in prose form. De Cleyre, whose life and career overlapped with the height of the Gilded Age in the United States, depicted the lives of the urban poor—especially women—in her stories, reflecting her social concerns and her radical politics as an anarchist feminist."
+    "Хоча більшість творів Вольтаріни де Клер була написана у формі поезії, вона також створила кілька коротких оповідань та нарисів у прозовій формі. Де Клер, чиє життя і кар’єра збіглися з розквітом Позолоченого віку в Сполучених Штатах, у своїх творах зобразила життя міської бідноти, особливо жінок, відображаючи свої соціальні занепокоєння та радикальні політичні погляди як анархо-феміністки."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "walter-white-the-fire-in-the-flint",
@@ -5712,10 +5712,10 @@
    ],
    "versions": 1,
    "description": [
-    "Set in the Jim Crow South following World War I, The Fire in the Flint follows Dr. Kenneth Harper, a young, sometimes naive Black physician and war veteran. After graduating from a Northern medical school, he returns to his hometown of Central City, Georgia to start a practice. He arrives believing he can avoid discrimination by simply not getting involved with the town’s racial affairs—but he quickly finds out otherwise, and must confront the reality of living in a place where systemic racism and the Ku Klux Klan run rampant.",
-    "The Fire in the Flint, published in 1924, is American civil rights activist Walter White’s debut novel. Written during the height of the Harlem Renaissance—a period where African American literature flourished—White sought to promote anti-racist themes and showcase the oppression Black people faced in the early twentieth-century."
+    "Події роману «Вогонь у кремені» розгортаються на Півдні США в період дії законів Джима Кроу після Першої світової війни. У центрі сюжету — молодий, часом наївний темношкірий лікар і ветеран війни Кеннет Гарпер. Закінчивши медичний університет на Півночі, він повертається до рідного міста Централ-Сіті, штат Джорджія, щоб відкрити власну практику. Він приїжджає з переконанням, що зможе уникнути дискримінації, просто не втручаючись у расові справи міста, але швидко переконується у протилежному й мусить зіткнутися з реальністю життя в місці, де панують системний расизм і Ку-клукс-клан.",
+    "«Вогонь у кремені», опублікований 1924 року, є дебютним романом американського борця за громадянські права Волтера Вайта. Написаний у розпал Гарлемського ренесансу — періоду розквіту афроамериканської літератури — Вайт прагнув пропагувати антирасистські теми та показати утиски, з якими стикалися темношкірі люди на початку двадцятого століття."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "agatha-christie-the-murder-at-the-vicarage",
@@ -5753,11 +5753,11 @@
    ],
    "versions": 1,
    "description": [
-    "Not much happens in the sleepy rural town of St. Mary Mead—but that all changes when Colonel Protheroe, a “pompous old brute,” is murdered while awaiting the Vicar in the vicarage study. The main problem isn’t the paucity of suspects—in this case, there seem to be too many willing to confess to the crime.",
-    "The Vicar, who narrates the story, does his best to unravel the mystery himself, as the police seem not to be making a very good job of it. His investigation soon begins to benefit from the observations of his neighbor, a gossipy old spinster by the name of Miss Marple.",
-    "This wasn’t Miss Marple’s first fictional appearance: she had played a part in an Agatha Christie short story three years earlier. Miss Marple went on to become one of Christie’s most enduring and endearing characters, portrayed in many adaptations for television, stage, and film."
+    "У сонному сільському містечку Сент-Мері-Мід не відбувається майже нічого, але все змінюється, коли полковника Протероу, «зарозумілого старого бугая», вбивають, поки він чекає вікарія в його робочому кабінеті. Головна проблема не в тому, що підозрюваних мало — у цьому випадку їх, здається, забагато охочих зізнатися у злочині.",
+    "Вікарій, який веде розповідь, робить усе можливе, щоб розплутати цю загадку самотужки, оскільки поліція, здається, не дуже добре з цим справляється. Незабаром його розслідування починає приносити плоди завдяки спостереженням його сусідки, балакучої старої діви на ім’я міс Марпл.",
+    "Це не був перший вихід міс Марпл у літературі: вона з’явилася в оповіданні Агати Крісті за три роки до цього. Міс Марпл стала однією з найвідоміших і найулюбленіших героїнь Крісті, яку втілювали в численних екранізаціях для телебачення, сцени та кіно."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "benjamin-franklin-the-autobiography-of-benjamin",
@@ -5795,12 +5795,12 @@
    ],
    "versions": 1,
    "description": [
-    "Benjamin Franklin is a man who needs little introduction. He wore many hats over the course of his fascinating life, from that of a printer, to an inventor, to a scientist, to a politician, a founding father and statesman, and even a postmaster-general. He was famous for all of these things in his day, but he was also famed for his keen insight into people and human nature, and his sparkling talent as a conversationalist.",
-    "Despite his accomplishments, Franklin seemed to keep a down-to-earth demeanor, favoring home-spun sayings and simple, direct, honest prose—the kind of prose that shines in this autobiography.",
-    "The autobiography itself has a long and complex publication history. Franklin composed it in fits and spurts between 1771 and 1790, and never had a chance to complete it, let alone publish it, in his lifetime. It was first published as a poor French translation of an unrevised edition of the manuscript, and then as a heavily editorialized and inaccurate English edition by Franklin’s son, William Temple Franklin. In 1868 John Bigelow purchased the original copy of the autobiography and published the first accurate edition, which is what subsequent publications, including this one, are based on.",
-    "Though incomplete, this autobiography is a highly readable and fascinating insight into the legendary life of the man some people call the “First American.”"
+    "Бенджаміну Франкліну не потрібне особливе представлення. Він носив багато капелюхів протягом свого захопливого життя: від друкаря до винахідника, від науковця до політика, батька-засновника і державного діяча, і навіть генерального поштмейстера. Він був відомий за всі ці речі за свого життя, але також славився своїм гострим розумінням людей і людської природи та своєю блискучою майстерністю співрозмовника.",
+    "Попри свої досягнення, Франклін, здавалося, зберігав приземлену вдачу, віддаючи перевагу народним висловам і простій, прямій, чесній прозі — такій, що сяє в цій автобіографії.",
+    "Сама автобіографія має довгу та складну історію публікацій. Франклін писав її з перервами між 1771 і 1790 роками, так і не встиг її завершити, не кажучи вже про те, щоб видати за життя. Вперше вона була опублікована як неякісний французький переклад непереглянутого видання рукопису, а потім як сильно зредаговане та неточне англійське видання, здійснене сином Франкліна, Вільямом Темплом Франкліном. У 1868 році Джон Біґелоу придбав оригінальну копію автобіографії та опублікував перше точне видання, на основі якого згодом було видано й це видання.",
+    "Попри свою незавершеність, ця автобіографія є надзвичайно цікавим і захопливим поглядом на легендарне життя людини, яку дехто називає «першим американцем»."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "benito-perez-galdos-saragossa-minna-caroline-smi",
@@ -5838,10 +5838,10 @@
    ],
    "versions": 1,
    "description": [
-    "Gabriel de Araceli is a young volunteer in the Spanish army who arrives in the city of Zaragoza eager to defend it against an anticipated attack by the French. Gabriel quickly befriends a local youth, Augustine Montoria, who faces not only the extramural struggle against the invading French, but also the personal intramural turmoil caused by his love of Mariquilla, the daughter of his father’s enemy.",
-    "This sixth book in Benito Pérez Galdós’s National Episodes of Spain puts a human face on the brutal historical events of the 1809 Siege of Zaragoza. Saragossa explores themes of valor, patriotism, and duty in the face of overwhelming odds."
+    "Габріель де Араселі — молодий доброволець в іспанській армії, який прибуває до міста Сарагоса, сповнений бажання захищати його від очікуваного нападу французів. Габріель швидко знайомиться з місцевим юнаком Августином Монторією, який стикається не лише із зовнішньою боротьбою проти французьких загарбників, але й з внутрішніми особистими переживаннями, спричиненими його коханням до Марікільї, дочки ворога його батька.",
+    "Ця шоста книга з «Національних епізодів» Беніто Переса Гальдоса показує людське обличчя жорстоких історичних подій облоги Сарагоси 1809 року. «Сарагоса» досліджує теми мужності, патріотизму та обов’язку перед лицем нездоланних перешкод."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "arthur-machen-the-secret-glory",
@@ -5879,11 +5879,11 @@
    ],
    "versions": 1,
    "description": [
-    "Ambrose Meyrick has high expectations of the world, and is disappointed in the mundane factory town around him. He finds that others fail to see or even try to appreciate what he thinks is beautiful and excellent, but he gets along by pretending to conform, while the English public school tries to beat any individualism or imagination out of him.",
-    "While Ambrose has trouble meeting the school’s expectations, he reaches back in his memory to a time with his father and their visit to an old Welsh farmer who had an ancient holy cup. This cup opens up a mystical world of beauty and splendor to Ambrose, which provides an escape from his troubled life.",
-    "This book is considered a fantasy leaning on the theme of a holy grail. It’s one of Machen’s later works, and is sometimes compared to his earlier and more significant work, The Hill of Dreams."
+    "Емброз Мейрик має високі очікування від світу й розчаровується буденним фабричним містечком навколо нього. Він помічає, що інші не бачать і навіть не намагаються оцінити те, що він вважає прекрасним і досконалим, але він дає собі раду, прикидаючись, що підкоряється, поки англійська публічна школа намагається вибити з нього будь-яку індивідуальність чи уяву.",
+    "Поки Емброз має труднощі з тим, щоб відповідати шкільним вимогам, він занурюється у спогади про час, проведений з батьком, та їхню подорож до старого валлійського фермера, який мав стародавній священний кубок. Цей кубок відкриває Емброзу містичний світ краси та пишності, що стає порятунком від його неспокійного життя.",
+    "Цю книжку вважають фентезі, що спирається на тему святого Ґрааля. Це один з пізніших творів Махена, і його іноді порівнюють з його раннішою та значнішою роботою «Пагорб мрій»."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "arthur-machen-the-hill-of-dreams",
@@ -5921,11 +5921,11 @@
    ],
    "versions": 1,
    "description": [
-    "An ancient Roman hilltop fort proves an irresistible draw to Lucian Taylor, but what awaits at the top isn’t just a view of the surrounding Welsh landscape but a bacchal experience his young soul isn’t ready for. This experience sets his path as he attempts to transcribe his increasingly elaborate visions into the perfect book; the book that will actually mean something more than the banal novels he sees the publishing houses push out.",
-    "The Hill of Dreams is a semi-autobiographical work, with Arthur Machen following a similar physical journey to the novel: a childhood in rural Wales followed by attempts to become an author in London. Machen was inspired by a review of Tristram Shandy that described it as “a picaresque of the mind,” and determined to write “a Robinson Crusoe of the soul.” The protagonist’s isolation from the rest of society certainly resonates with that description.",
-    "Machen wrote this ten years earlier than its original 1907 publication, it having been turned down by the publishers of the time. While it was mostly ignored on its initial release, it has picked up admirers over the years and is now viewed as one of Machen’s most important works."
+    "Стародавній римський форт на вершині пагорба виявляється непереборною принадою для Луціана Тейлора, але нагорі на нього чекає не лише вид на навколишній валлійський пейзаж, а й містичний досвід, до якого його юна душа не готова. Цей досвід визначає його подальший шлях, коли він намагається перенести свої дедалі вишуканіші видіння на сторінки ідеальної книги; книги, яка насправді матиме більше значення, ніж банальні романи, що їх, на його думку, видавництва просувають на ринок.",
+    "«Пагорб мрій» — напівавтобіографічний твір, у якому Артур Мекен повторює подібну фізичну подорож, що й головний герой роману: дитинство в сільському Уельсі, за яким ідуть спроби стати письменником у Лондоні. Мекен надихнувся рецензією на «Трістрама Шенді», де його назвали «пікарескним романом розуму», і вирішив написати «Робінзона Крузо душі». Ізоляція головного героя від решти суспільства цілком відповідає цьому опису.",
+    "Мекен написав цей твір за десять років до його першої публікації 1907 року, оскільки тогочасні видавці відхилили його. Хоча на момент виходу він здебільшого залишився непоміченим, з роками він здобув чимало прихильників і тепер вважається одним із найважливіших творів Мекенa."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "arthur-conan-doyle-the-white-company",
@@ -5963,11 +5963,11 @@
    ],
    "versions": 1,
    "description": [
-    "It is the Middle Ages, and the Hundred Years War rages on in England and France. Alleyne Edricson, the son of an English landowner, is training as a novice at an abbey. As his training draws to a close, he’s called upon to spend a year in the outside world to decide if he really wants to devote his life to prayer and contemplation.",
-    "He quickly meets Hordle John, a fellow novice expelled for misbehavior, and Aylward, a French archer traveling to meet the famous knight Sir Nigel Loring and join his band of archers, the titular White Company. The three decide to travel together, and embark on a series of action-packed adventures across England, France, and Spain.",
-    "Doyle was inspired to write about the time period after attending a lecture on the subject. He spent years researching the era, and his careful research is evident in the novel’s detail: period-correct words and names add a flavor of verisimilitude, and nearly all of the people and places in the tale really did exist—and are moreover depicted to a great degree of historical accuracy."
+    "У розпалі Середньовіччя, і Столітня війна триває в Англії та Франції. Елейн Едріксон, син англійського землевласника, проходить навчання послушником в абатстві. Коли його навчання добігає кінця, його просять провести рік у зовнішньому світі, щоб вирішити, чи дійсно він хоче присвятити своє життя молитві та роздумам.",
+    "Він швидко зустрічає Гордла Джона, іншого послушника, вигнаного за негідну поведінку, та Ейварда, французького лучника, який подорожує, щоб зустрітися зі знаменитим лицарем сером Найджелом Лорінгом і приєднатися до його загону лучників, так званої Білої роти. Троє вирішують подорожувати разом і вирушають у серію захопливих пригод Англією, Францією та Іспанією.",
+    "Дойла надихнув написати про цей період відвідування лекції на цю тему. Він витратив роки на дослідження епохи, і його ретельне дослідження очевидне в деталях роману: слова та імена, що відповідають періоду, додають смак правдоподібності, і майже всі люди та місця в оповіді насправді існували — і до того ж зображені з великою історичною точністю."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "arthur-conan-doyle-the-maracot-deep",
@@ -6006,11 +6006,11 @@
    ],
    "versions": 1,
    "description": [
-    "While investigating the deepest part of the Atlantic Ocean, a team led by Dr. Maracot is cut off from their ship and hurled to the bottom of the ocean. There, they find themselves in the remnants of the ancient civilization of Atlantis.",
-    "Like some other later works by Arthur Conan Doyle, this novel shows elements of spiritualism and the supernatural, themes and ideas that interested him later in life.",
-    "The Maracot Deep was first serialized in both The Saturday Evening Post and The Strand Magazine between 1927 and 1928, and later published in a book alongside other stories in 1929. This Standard Ebooks edition is based on the 1929 edition."
+    "Досліджуючи найглибшу частину Атлантичного океану, команда під керівництвом доктора Маракота втрачає зв’язок зі своїм кораблем і падає на дно океану. Там вони опиняються серед руїн стародавньої цивілізації Атлантиди.",
+    "Як і деякі інші пізніші твори Артура Конан Дойла, цей роман містить елементи спіритизму та надприродного, теми й ідеї, що цікавили його в пізніші роки життя.",
+    "«Безодня Маракота» вперше публікувалася частинами в журналах «The Saturday Evening Post» і «The Strand Magazine» у 1927–1928 роках, а згодом вийшла окремою книгою разом з іншими оповіданнями в 1929 році. Це видання Standard Ebooks базується на виданні 1929 року."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "arthur-conan-doyle-sir-nigel",
@@ -6048,11 +6048,11 @@
    ],
    "versions": 1,
    "description": [
-    "Nigel Loring, the last offspring of a noble and once thriving line of warriors, struggles, along with his grandmother, to maintain their dwindling estate. Nigel dreams of becoming a knight and performing honorable deeds, but has no means to equip himself. Through some luck and skill, he soon comes to possess a powerful warhorse and a suit of armor. He attaches himself as squire to an old family friend who is going to the wars in France. Before leaving the shores of England, Nigel pledges to his beloved that he will not return to claim her for his bride until he has performed three great deeds.",
-    "The adventure moves from England to war on the sea, and then to France. In the face of much danger, the company of knights is always looking to do worshipful acts to bring honor upon themselves, and they are always guided by the highest ideals of chivalry.",
-    "Sir Nigel was first published serially in 1905. It is a prequel to The White Company, and takes place at the outset of the Hundred Years’ War."
+    "Найджел Лорінг, останній нащадок знатного і колись процвітаючого роду воїнів, разом зі своєю бабусею намагається втримати їхній занепадаючий маєток. Найджел мріє стати лицарем і звершувати благородні вчинки, але не має засобів, щоб належно спорядитися. Завдяки щасливому випадку та власній вправності він невдовзі стає власником могутнього бойового коня та лицарських лат. Він приєднується до старого сімейного друга як зброєносець і вирушає з ним на війну до Франції. Перед тим, як покинути береги Англії, Найджел обіцяє своїй коханій, що не повернеться, щоб взяти її за дружину, доки не звершить три великі подвиги.",
+    "Події розгортаються від Англії до морської війни, а потім до Франції. У вирі численних небезпек лицарська дружина завжди прагне звершувати благородні вчинки, щоб здобути собі славу, і завжди керується найвищими ідеалами лицарства.",
+    "«Сер Найджел» уперше було опубліковано частинами 1905 року. Це приквел до «Білої роти», дія якого відбувається на початку Столітньої війни."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "arthur-conan-doyle-brigadier-gerard-stories",
@@ -6090,11 +6090,11 @@
    ],
    "versions": 1,
    "description": [
-    "When Arthur Conan Doyle’s gallant French cavalryman Brigadier Gerard first appeared in print, the reading public was still reeling from the “death” of Conan Doyle’s most famous creation, Sherlock Holmes, the previous year. What they found in Brigadier Gerard was someone very different from the intense, emotionless consulting detective: a courageous and skilled, but vain and emotional, soldier-adventurer in search of glory for himself and for France, devoted to his elderly mother and the Emperor Napoleon in the extreme, and witness to some of the greatest events in European history as he fought the men and wooed the women of countless countries during the Napoleonic Wars. The Gerard of these stories is aged and retired, but vividly recounts the grand adventures of his youth, weaving romance and adventure, conflict and cunning, and world-changing events of military and political history with the human drama of those caught up in a turbulent era of war. His tales are thrilling ones in which he—of course—plays the leading role.",
-    "In writing the Brigadier’s tales of his adventures, Conan Doyle brought to bear his own knowledge of Napoleonic history, informed by the insights on warfare he gained in South Africa during the Boer War. His interest in sport is displayed in the tales which touch upon boxing, fox-hunting, and cricket. His keen eye as a social observer is evident in a number of stories where the Brigadier’s misperceptions of English society, prejudices from his own French viewpoint, and errors from his limited perspective of some events, highlight the idiosyncrasies of English life in both the upper and lower classes during the late Georgian and Regency eras.",
-    "In the dozen and a half stories collected here, readers will experience the Napoleonic Era from a perspective very unlike that of War and Peace or other Napoleonic memoirs, histories, or works of fiction."
+    "Коли хоробрий французький кавалерійський бригадир Жерар з’явився на сторінках друкованих видань, читацька публіка все ще приходила до тями після «смерті» найвідомішого творіння Артура Конан Дойла, Шерлока Холмса, попереднього року. У бригадирі Жерарі вони знайшли персонажа, дуже відмінного від зосередженого, безпристрасного детектива-консультанта: відважного та вправного, але марнославного й емоційного, солдата-авантюриста, який шукав слави для себе та Франції, відданого своїй літній матері та імператору Наполеону до крайності, і свідка деяких із найвеличніших подій в європейській історії, воюючи з чоловіками та залицяючись до жінок незліченних країн під час Наполеонівських війн. Жерар у цих історіях постарів і вийшов у відставку, але яскраво згадує великі пригоди своєї юності, переплітаючи романтику та авантюри, конфлікти та хитрощі, а також світові події військової та політичної історії з людською драмою тих, хто опинився у буремну епоху війни. Його історії захопливі, і в них він, звісно, відіграє головну роль.",
+    "Пишучи історії бригадира про його пригоди, Конан Дойл використав власні знання наполеонівської історії, збагачені розумінням військової справи, здобутим у Південній Африці під час Бурської війни. Його інтерес до спорту відображено в оповідях, які торкаються боксу, полювання на лисиць і крикету. Його гострий погляд як соціального спостерігача очевидний у низці історій, де хибні уявлення бригадира про англійське суспільство, упередження з його французької точки зору та помилки, зумовлені його обмеженим поглядом на деякі події, висвітлюють особливості англійського життя як у вищих, так і в нижчих класах у пізню грузинську та регентську епохи.",
+    "У півтора десятках історій, зібраних тут, читачі відчують наполеонівську епоху з перспективи, дуже відмінної від тієї, що зображена у «Війні і мирі» або інших наполеонівських мемуарах, історичних працях чи художніх творах."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anonymous-gudrun-mary-pickering-nichols",
@@ -6132,10 +6132,10 @@
    ],
    "versions": 1,
    "description": [
-    "The epic poem Gudrun (or Kudrun) is a Middle High German heroic epic from the 13th century, written by an unidentified poet who was likely Bavarian or Austrian. The work is preserved in a single manuscript and is often regarded as an antithesis to the Nibelungenlied; where the Nibelungenlied emphasizes tragic vengeance, Gudrun emphasizes female resilience and reconciliation.",
-    "The story begins with the abduction of Gudrun’s mother, Hilda, by the warrior Hagen, who later becomes her husband. Their daughter, Gudrun, is betrothed to Herwic of Sealand, but she is kidnapped by Hartmut of Normandy and held captive for years, enduring hardship and refusing to marry him. After a long struggle, her betrothed Herwic and her family, led by her brother Ortwin, wage war to rescue her."
+    "Епічна поема «Ґудрун» (або «Кудрун») — це героїчний епос середньоверхньонімецькою мовою XIII століття, написаний невідомим поетом, який, ймовірно, був баварцем або австрійцем. Твір зберігся в єдиному рукописі й часто розглядається як антитеза до «Пісні про Нібелунгів»; там, де «Пісня про Нібелунгів» наголошує на трагічній помсті, «Ґудрун» підкреслює жіночу стійкість і примирення.",
+    "Історія починається з викрадення матері Ґудрун, Гільди, воїном Гаґеном, який згодом стає її чоловіком. Їхня дочка Ґудрун заручена з Гервіком із Зеландії, але її викрадає Гартмут із Нормандії та тримає в полоні багато років, змушуючи її зазнавати злигоднів і відмовляючись одружитися з ним. Після тривалої боротьби її наречений Гервік і її родина на чолі з братом Ортвіном розпочинають війну, щоб її врятувати."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "alexandre-dumas-the-black-tulip-p-f-collier-and",
@@ -6173,10 +6173,10 @@
    ],
    "versions": 1,
    "description": [
-    "After the conviction of two prominent politicians for sedition, story focuses on the trial of an accused collaborator: one Cornelius van Baerle, whose only wish is to grow his tulips in peace. His crowning achievement is set to be the impossible black tulip, a feat worth one hundred thousand guilders from the Horticultural Society of Haarlem, but before he can sprout the bulb he’s imprisoned with only the daughter of the prison warden to give him a glimmer of hope.",
-    "Set a few decades after the tulip mania of the 1630s, Alexandre Dumas’s novel opens with a historical incident: the mob killing of Johan and Cornelius de Witt, then high up in the government. Dumas successfully balances the romance of the protagonist’s love for both the heroine and his precious tulip with a quest to prove his innocence and thwart the schemes of his rival tulip-fancier Boxtel. The Black Tulip was originally published in three volumes in French in 1850; presented here is the 1902 translation by publisher P. F. Collier & Son."
+    "Після засудження двох видатних політиків за державну зраду, історія зосереджується на суді над обвинуваченим у колабораціонізмі: Корнеліусом ван Берле, чиє єдине бажання — вирощувати тюльпани в спокої. Його головним досягненням має стати неможливий чорний тюльпан, за який Садівниче товариство Гарлема готове заплатити сто тисяч гульденів, але перш ніж він зможе проростити цибулину, його ув’язнюють, і лише дочка тюремного наглядача дарує йому промінь надії.",
+    "Дія роману Александра Дюма відбувається через кілька десятиліть після тюльпаноманії 1630-х років і починається з історичної події: вбивства натовпом Йогана та Корнеліуса де Віттів, які на той час займали високі посади в уряді. Дюма успішно поєднує романтику кохання головного героя до героїні та його дорогого тюльпана з прагненням довести свою невинність і зірвати підступні плани свого суперника-любителя тюльпанів Бокстеля. «Чорний тюльпан» вперше був опублікований французькою мовою в трьох томах у 1850 році; тут представлено переклад 1902 року, здійснений видавництвом P. F. Collier & Son."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anne-bronte-the-tenant-of-wildfell-hall",
@@ -6214,11 +6214,11 @@
    ],
    "versions": 1,
    "description": [
-    "The Tenant of Wildfell Hall was the second novel written by Anne Brontë, the youngest of the Brontë sisters.",
-    "The novel begins with the arrival of a young widow, Mrs. Graham, in a rural neighborhood. She brings with her her five year old son Arthur and takes up residence in the partly ruined Wildfell Hall. Gossip soon begins to swirl around her, questioning her mysterious background and the closeness of her relationship with her landlord.",
-    "First released in 1848 under the pseudonym Acton Bell, The Tenant of Wildfell Hall was considered shocking by the standards of the time due to its themes of domestic disharmony, drunkenness and adultery. Perhaps this was why it quickly became a publishing success. However, when Anne died from tuberculosis her sister Charlotte prevented its republication until 1854, perhaps fearing for her sister’s reputation, though some attributed her actions to jealousy."
+    "«Мешканка Дикого Холу» був другим романом, написаним Енн Бронте, наймолодшою з сестер Бронте.",
+    "Роман починається з приїзду молодої вдови, місіс Ґрем, у сільську місцевість. Вона привозить із собою п’ятирічного сина Артура й оселяється в напівзруйнованому Дикому Холі. Невдовзі навколо неї починають кружляти плітки, які ставлять під сумнів її таємниче минуле та близькість її стосунків із домовласником.",
+    "Вперше опублікований у 1848 році під псевдонімом Ектон Белл, роман «Мешканка Дикого Холу» вважався шокуючим за тогочасними мірками через теми сімейної незлагоди, пияцтва та подружньої зради. Можливо, саме тому він швидко став успішним видавничим проєктом. Однак, коли Енн померла від туберкульозу, її сестра Шарлотта заборонила перевидання роману до 1854 року, можливо, побоюючись за репутацію сестри, хоча дехто приписував її дії заздрощам."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "algernon-blackwood-john-silence-stories",
@@ -6256,9 +6256,9 @@
    ],
    "versions": 1,
    "description": [
-    "John Silence is a doctor turned detective who uses his psychic training to solve strange cases sent to him by acquaintances. This collection features all six stories Algernon Blackwood wrote featuring the character. Silence is an early example of the occult detective trope, whose influence was later seen in media like The X-Files and the 1999 film Sleepy Hollow."
+    "Джон Сайленс — лікар, який став детективом і використовує свої психічні здібності для розслідування дивних справ, що надходять до нього від знайомих. Ця збірка містить усі шість оповідань, які Алджернон Блеквуд написав про цього персонажа. Сайленс — один із перших прикладів образу окультного детектива, чий вплив згодом простежується в таких медіа, як «Цілком таємно» та фільмі 1999 року «Сонна лощина»."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "alfred-lord-tennyson-idylls-of-the-king",
@@ -6297,10 +6297,10 @@
    ],
    "versions": 1,
    "description": [
-    "The Idylls are a series of twelve long blank verse poems by Alfred, Lord Tennyson, telling the tale of Arthur and his round table. While some of them are stories of adventure and daring of the kind you’d expect from an Arthurian epic, many take on a darker tone, relating how Arthur was betrayed and how his kingdom grew decadent and eventually fell.",
-    "The poems stand on their own as carefully constructed and masterful examples of long-form blank-verse poetry, and they’re engaging to read strictly as tales of knighthood and intrigue—but many also read the Idylls as allegorical references to Victorian societal mores."
+    "«Ідилії» — це серія з дванадцяти довгих віршів білим віршем Альфреда, лорда Теннісона, що розповідають історію Артура та його круглого столу. Хоча деякі з них — це історії про пригоди та відвагу, яких можна очікувати від артурівського епосу, багато з них мають похмуріший тон, розповідаючи про те, як Артура зрадили і як його королівство занепало та зрештою впало.",
+    "Ці вірші самостійно постають як ретельно сконструйовані та майстерні зразки поезії білим віршем великої форми, і їх цікаво читати суто як історії про лицарство та інтриги, — але багато хто також сприймає «Ідилії» як алегоричні посилання на вікторіанські суспільні норми."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "akutagawa-ryunosuke-short-fiction-various-transl",
@@ -6338,9 +6338,9 @@
    ],
    "versions": 1,
    "description": [
-    "Akutagawa Ryūnosuke was a respected author in pre-WWII Japan. He was well-read, and having received a Westernized education, his work blends traditional themes of Japanese culture with Western concepts. This edition collects the handful of English translations in the U.S. public domain of his nearly 200 short stories. The stories deal with a variety of themes and concepts: “The Nose” is a tale about vanity and perception of one’s image, “Rashōmon” deals with morality in the face of necessity, and “The Story of a Fallen Head” is an anti-war story. Akutagawa often ends his stories with a reflection related to the plot, spoken either by a character or by the narrator to the reader."
+    "Рюноске Акутаґава був шанованим автором у Японії до Другої світової війни. Він був начитаним, і, отримавши західну освіту, його творчість поєднує традиційні теми японської культури із західними концепціями. Це видання містить невелику кількість англійських перекладів його майже двохсот оповідань, що перебувають у суспільному надбанні США. Оповідання торкаються різноманітних тем і концепцій: «Ніс» — це історія про марнославство та сприйняття власного образу, «Ворота Расьомон» розглядають мораль перед обличчям необхідності, а «Історія відрубаної голови» — антивоєнна розповідь. Акутаґава часто завершує свої історії роздумами, пов’язаними з сюжетом, які промовляє або персонаж, або оповідач до читача."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "adam-smith-the-wealth-of-nations",
@@ -6376,11 +6376,11 @@
    ],
    "versions": 1,
    "description": [
-    "The Wealth of Nations is economist Adam Smith’s magnum opus and the foundational text of what today we call classical economics. Its publication ushered in a new era of thinking and discussion about how economies function, a sea change away from the older, increasingly irrelevant mercantilist and physiocratic views of economics towards a new practical application of economics for the birth of the industrial era. Its scope is vast, touching on concepts like free markets, supply and demand, division of labor, war, and public debt. Its fundamental message is that the wealth of a nation is measured not by the gold in the monarch’s treasury, but by its national income, which in turn is produced by labor, land, and capital.",
-    "Some ten years in the writing, The Wealth of Nations is the product of almost two decades of notes, study, and discussion. It was released to glowing praise, selling out its first print run in just six months and going through five subsequent editions and countless reprintings in Smith’s lifetime. It began inspiring legislators almost immediately and continued to do so well into the 1800s, and influenced thinkers ranging from Alexander Hamilton to Karl Marx.",
-    "Today, it is the second-most-cited book in the social sciences that was published before 1950, and its legacy as a foundational text places it in the stratosphere of civilization-changing books like Principia Mathematica and The Origin of Species."
+    "«Багатство народів» – головний твір економіста Адама Сміта і основоположний текст того, що сьогодні ми називаємо класичною економікою. Його публікація започаткувала нову еру мислення та дискусій про те, як функціонують економіки, кардинальну зміну від старих, дедалі більш неактуальних меркантилістських і фізіократичних поглядів на економіку до нового практичного застосування економіки для народження індустріальної ери. Його обсяг величезний, він торкається таких понять, як вільні ринки, попит і пропозиція, поділ праці, війна та державний борг. Його основний меседж полягає в тому, що багатство нації вимірюється не золотом у скарбниці монарха, а її національним доходом, який, у свою чергу, виробляється працею, землею та капіталом.",
+    "«Багатство народів», над яким працювали близько десяти років, є результатом майже двох десятиліть нотаток, досліджень і дискусій. Його вихід супроводжувався захопленими відгуками, перший тираж розійшовся лише за шість місяців, а за життя Сміта вийшло ще п’ять видань і незліченна кількість перевидань. Він майже одразу почав надихати законодавців і продовжував це робити аж до 1800-х років, вплинувши на таких мислителів, як Олександр Гамільтон і Карл Маркс.",
+    "Сьогодні це друга за цитованістю книга в суспільних науках, видана до 1950 року, і її спадщина як основоположного тексту ставить її в один ряд із книгами, що змінили цивілізацію, такими як «Математичні начала натуральної філософії» та «Походження видів»."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "agatha-christie-giants-bread",
@@ -6418,11 +6418,11 @@
    ],
    "versions": 1,
    "description": [
-    "Vernon Deyre lives with his parents, Nurse, and a selection of imaginary friends including the enigmatic Mr. Green, at the Deyre’s ancestral home of Abbots Puissants. As he grows, his nebulous fears crystallize into more specific forms, most notably in the Beast: a terrifying piano that symbolizes the way music makes him feel.",
-    "His early inability to engage with music stems from the lack of his hearing the right kind of music, as a later experience at a concert makes very clear. This Titanic Concert triggers an epiphany and sets Vernon on a new life path that will sweep his friends along with him, regardless of their own needs.",
-    "Agatha Christie, already famous for her Poirot crime stories among others, had determined that a pen name would give her the freedom to pursue other types of literature. Giant’s Bread, originally published in 1930 under the name of Mary Westmacott, was the first of six of these non-crime novels. The press, while stymied over which author had adopted the pen name, were enthusiastic, praising in particular the characterizations."
+    "Вернон Дейр живе з батьками, медсестрою та добіркою уявних друзів, зокрема з загадковим містером Гріном, у родинному маєтку Дейрів — Абатстві Пуісан. Зростаючи, його невиразні страхи кристалізуються в конкретніші форми, найпомітніше — у Потвору: жахливе піаніно, що символізує те, як він відчуває музику.",
+    "Його раннє небажання долучатися до музики походить від того, що він не чув потрібного виду музики, як стає очевидним згодом під час концерту. Цей Титанічний концерт стає одкровенням і виводить Вернона на новий життєвий шлях, який захопить його друзів, незалежно від їхніх власних потреб.",
+    "Аґата Крісті, вже відома своїми детективними історіями про Пуаро та іншими, вирішила, що псевдонім дасть їй свободу писати в інших літературних жанрах. «Хліб велетнів», вперше опублікований у 1930 році під ім’ям Мері Вестмакотт, став першим із шести таких не-детективних романів. Преса, хоч і була спантеличена тим, який автор обрав собі псевдонім, відгукнулася з ентузіазмом, особливо відзначивши вдалі характери персонажів."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anonymous-barlaam-and-ioasaph-george-ratcliffe-w",
@@ -6461,10 +6461,10 @@
    ],
    "versions": 1,
    "description": [
-    "Barlaam and Ioasaph, a hagiographic novel, was one of the most popular literary works in medieval Europe. It depicts the life of a cloistered young prince named Ioasaph (more often spelled “Josaphat” in other sources), who is converted to Christianity by the monk Barlaam, before he undergoes several trials that test his newfound faith. Although Barlaam and Ioasaph teaches Christian doctrine and quotes extensively from the Bible and later Christian sources, its plot can be traced back to the story of the Buddha. The name “Ioasaph” is even derived from the Sanskrit word bodhisattva, referring to beings in Mahayana Buddhist cosmology who delay personal liberation from the cycle of reincarnation in order to save others. Ioasaph’s depiction retains traces of the Buddha’s story. For example, both Ioasaph and the Buddha are sealed up in their palaces by their fathers before they venture into the world to encounter sickness, age, and death.",
-    "Unaware that Barlaam and Ioasaph was fictional, much less derived from another religious tradition, medieval Europeans treated them as historical persons and canonized them in both the Eastern and Western churches. Barlaam and Ioasaph are still recognized as saints in the Catholic and Eastern Orthodox religious calendars."
+    "«Варлаам і Йоасаф», агіографічний роман, був одним із найпопулярніших літературних творів середньовічної Європи. У ньому зображено життя юного принца на ім’я Йоасаф (частіше пишеться як «Йосафат» в інших джерелах), який навертається до християнства завдяки ченцю Варлааму, перш ніж проходить через кілька випробувань, що перевіряють його новознайдену віру. Хоча «Варлаам і Йоасаф» навчає християнської доктрини та рясно цитує Біблію та пізніші християнські джерела, його сюжет можна простежити до історії Будди. Навіть ім’я «Йоасаф» походить від санскритського слова «бодхісаттва», що стосується істот у буддійській космології Махаяни, які відкладають особисте звільнення від циклу перероджень, щоб врятувати інших. Зображення Йоасафа зберігає сліди історії Будди. Наприклад, і Йоасафа, і Будду їхні батьки замикають у палацах, перш ніж вони вирушають у світ, щоб зіткнутися з хворобою, старістю та смертю.",
+    "Не знаючи, що Варлаам і Йоасаф були вигаданими персонажами, не кажучи вже про те, що вони походять з іншої релігійної традиції, середньовічні європейці ставилися до них як до історичних осіб і канонізували їх як у східній, так і в західній церквах. Варлаам і Йоасаф досі визнаються святими в католицькому та східноправославному релігійних календарях."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anonymous-beowulf-john-lesslie-hall",
@@ -6502,10 +6502,10 @@
    ],
    "versions": 1,
    "description": [
-    "Horothgar, King of the Danes, invites warriors from neighboring kingdoms to his great mead hall with the hope that one of them will solve his problem. A monster named Grendel has been terrorizing the land and killing his people. One of the warriors who answers this call is our epic hero, Beowulf.",
-    "The Beowulf Manuscript, also known as the Nowell Codex, dates back to the late 10th century or early 11th century and is the only copy in existence. In 1731, the manuscript was damaged from the Cotton Library fire, making several lines in the poem unreadable. Today, with the help of modern technology, advanced techniques are being used not only to preserve the document from further degradation but also to reveal missing letters. All this is done to ensure that this epic story will continue to live on for many more generations."
+    "Горо́тгар, король данів, запрошує воїнів із сусідніх королівств до своєї великої зали для бенкетів, сподіваючись, що хтось із них розв’яже його проблему. Монстр на ім’я Ґрендель тероризує землю й убиває його людей. Один із воїнів, який відгукується на цей заклик, — наш епічний герой Беовульф.",
+    "Рукопис «Беовульфа», також відомий як Кодекс Новелла, датується кінцем X або початком XI століття і є єдиною існуючою копією. У 1731 році під час пожежі в бібліотеці Коттона рукопис було пошкоджено, що зробило кілька рядків поеми нечитабельними. Сьогодні, за допомогою сучасних технологій, застосовуються передові методи не лише для збереження документа від подальшого руйнування, а й для виявлення відсутніх літер. Усе це робиться для того, щоб ця епічна історія продовжувала жити ще багато поколінь."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anonymous-sir-gawain-and-the-green-knight-s-o-an",
@@ -6543,10 +6543,10 @@
    ],
    "versions": 1,
    "description": [
-    "King Arthur’s court is celebrating a New Year’s feast when a mysterious knight suddenly appears at their table. His skin, hair, clothing, and even his horse are entirely green, and he carries a holly branch as well as a large axe, symbolizing both life and death. This Green Knight proposes a beheading game to test the courage and honor of Arthur’s knights: any knight may strike him with an axe, on the condition that the Green Knight may return the blow in one year and a day. To protect King Arthur, Sir Gawain, his nephew, accepts the challenge and beheads the Green Knight—only to watch the Green Knight calmly pick up his severed head and ride away astride his green horse. As the green giant rides away, he reminds Gawain to meet him at the Green Chapel the following year to receive his retribution.",
-    "Sir Gawain and the Green Knight is a late 14th-century Middle English romance written by an unnamed poet now known as the Gawain Poet, who was likely from the northwest Midlands of England. The poem survives in a single manuscript, and reflects a blend of regional dialect, Christian morality, and courtly romance. Drawing on Arthurian legend, it centers on Sir Gawain, traditionally depicted as the ideal knight, while incorporating older Celtic folklore, especially the beheading game motif seen in Irish and Welsh tales. The work explores medieval chivalric values like honor, courage, and courtesy, but also questions their perfection by portraying human weakness. Through its combination of Christian symbolism, supernatural elements, and moral testing, the poem illustrates the cultural and literary influences that shaped late medieval England."
+    "Двір короля Артура святкує новорічний бенкет, коли за їхнім столом раптово з’являється таємничий лицар. Його шкіра, волосся, одяг і навіть кінь — усе зелене, і він несе гілку падуба, а також велику сокиру, що символізує і життя, і смерть. Цей Зелений Лицар пропонує гру з відрубуванням голови, щоб випробувати мужність та честь лицарів Артура: будь-який лицар може вдарити його сокирою за умови, що Зелений Лицар матиме право завдати удару у відповідь через рік і день. Щоб захистити короля Артура, його племінник сер Гавейн приймає виклик і відрубує голову Зеленому Лицарю, — лише для того, щоб спостерігати, як Зелений Лицар спокійно піднімає свою відтяту голову й від’їжджає верхи на зеленому коні. Коли зелений велетень їде геть, він нагадує Гавейну зустрітися з ним у Зеленій Каплиці наступного року, щоб отримати відплату.",
+    "«Сер Гавейн і Зелений Лицар» — це пізньочотирнадцятистолітній середньоанглійський романс, написаний невідомим поетом, якого тепер називають Поетом Гавейна, що, ймовірно, походив із північно-західних Мідлендсів Англії. Поема збереглася в єдиному рукописі й відображає поєднання регіонального діалекту, християнської моралі та придворного романсу. Спираючись на артурівську легенду, вона зосереджується на серові Гавейні, традиційно зображуваному як ідеальний лицар, водночас включаючи давніший кельтський фольклор, особливо мотив гри з відрубуванням голови, що зустрічається в ірландських та валлійських казках. Твір досліджує середньовічні лицарські цінності, як-от честь, мужність і ввічливість, але й ставить під сумнів їхню досконалість, змальовуючи людську слабкість. Завдяки поєднанню християнської символіки, надприродних елементів і моральних випробувань поема ілюструє культурні та літературні впливи, що сформували пізньосередньовічну Англію."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anonymous-the-life-of-lazarillo-de-tormes-clemen",
@@ -6584,11 +6584,11 @@
    ],
    "versions": 1,
    "description": [
-    "Lazarillo de Tormes is not much older than ten when, after some unfortunate choices by his stepfather, he’s turned out of his house to become a seeing companion for a blind man who travels from place to place selling cures for all types of complaints. This works out pretty well for both of them until Lazarillo, having taken a liking to his new master’s jug of wine, takes one too many sips and is violently put in his place. Finding a second master only increases his difficulties, as this one is miserly with food to the point of danger; after another misadventure he has to move on again. Over the course of many archetypal masters, Lazarillo tells the story of his boyhood.",
-    "Published anonymously in 1554, The Life of Lazarillo de Tormes and of His Fortunes and Adversities is generally held to be the first picaresque novella, and accrued considerable fame and notoriety. Its less-than-generous characterization of the priesthood saw the Inquisition place it on their list of banned books, although a couple of decades later an expurgated version was allowed. Even half a century later, Cervantes was still referencing the work in Don Quixote as something his readership would be assumed to be familiar with.",
-    "While the translator of this 1908 edition, Clements Markham, confidently explains in the introduction that this book was authored by Don Diego Hurtado de Mendoza, the authorship remains disputed to this day."
+    "Ласарільйо де Тормес ледь виповнилося десять, коли, після кількох нещасливих рішень його вітчима, його вигнали з дому, щоб він став провідником для сліпого чоловіка, який подорожував з місця на місце, продаючи ліки від усіх видів хвороб. Для обох це складалося досить непогано, поки Ласарільйо, пристрастившись до глечика вина свого нового господаря, не випив зайвого і не був жорстоко покараний. Пошук другого господаря лише посилив його труднощі, адже цей був настільки скупий на їжу, що це стало небезпечним; після чергової пригоди він змушений був знову рушити в дорогу. Протягом багатьох років, служачи в різних господарів, Ласарільйо розповідає історію свого дитинства.",
+    "Опублікована анонімно 1554 року, «Життя Ласарільйо де Тормеса та його злети й падіння» вважається першою пікарескною новелою і здобула чималу славу та скандальну популярність. Її не надто прихильна характеристика духовенства призвела до того, що інквізиція внесла її до списку заборонених книг, хоча через пару десятиліть було дозволено видавати виправлену версію. Навіть пів століття потому, Сервантес згадував цей твір у «Дон Кіхоті», вважаючи, що його читачі будуть з ним знайомі.",
+    "Хоча перекладач цього видання 1908 року, Клементс Маркгем, упевнено стверджує у вступі, що автором цієї книги є Дон Дієго Уртадо де Мендоса, питання авторства залишається спірним і донині."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anonymous-the-pearl-sophie-jewett",
@@ -6627,10 +6627,10 @@
    ],
    "versions": 1,
    "description": [
-    "A father is heartbroken after losing his young daughter, whom he thinks of as a beautiful pearl he can never get back. One day, while grieving in a garden, he falls asleep and dreams of a strange, perfect world where he meets her again—only now she appears as a glowing, peaceful young woman in heaven. She tries to comfort him, explaining that she’s safe and happy with God, and that her place there isn’t something she earned but rather was given through divine love. The father desperately wants to be with her again, but he struggles to fully understand and accept what she’s saying. When he tries to cross a river to reach her, he suddenly awakes.",
-    "The Pearl was written in the late 14th century by the unnamed Gawain Poet, the same author believed to have written Sir Gawain and the Green Knight. It’s a Middle English poem that reflects strong Christian beliefs, especially grief, salvation, and divine grace, which were central themes of medieval life. The poem is part of the “dream vision” tradition, where a narrator falls asleep and experiences a symbolic dream that reveals deeper spiritual truths."
+    "Батько розбитий горем після втрати своєї маленької доньки, яку він вважає прекрасною перлиною, котру вже ніколи не поверне. Одного дня, оплакуючи її в саду, він засинає і бачить дивний, досконалий світ, де знову зустрічає її — тільки тепер вона постає перед ним сяйливою, спокійною юною жінкою на небесах. Вона намагається його втішити, пояснюючи, що вона в безпеці та щаслива з Богом, і що її місце там — не те, що вона заслужила, а те, що їй було даровано через божественну любов. Батько відчайдушно хоче бути з нею знову, але йому важко до кінця зрозуміти й прийняти те, що вона говорить. Коли він намагається перейти річку, щоб дістатися до неї, він раптом прокидається.",
+    "«Перлина» була написана наприкінці XIV століття невідомим поетом Ґавейна, якого вважають також автором «Сер Ґавейн і Зелений Лицар». Це середньоанглійська поема, що відображає сильні християнські переконання, особливо скорботу, спасіння та божественну благодать, які були центральними темами середньовічного життя. Поема належить до традиції «сновидінь», де оповідач засинає і переживає символічний сон, що розкриває глибші духовні істини."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anna-julia-cooper-a-voice-from-the-south",
@@ -6668,10 +6668,10 @@
    ],
    "versions": 1,
    "description": [
-    "A Voice from the South was published in 1892 by Anna Julia Cooper, an educator who was one of the first two African-American women to be awarded a master’s degree. Since then it has been recognized as one of the first works of Black feminist theory.",
-    "Setting forth a perspective that would be described as “intersectional” in contemporary terms, Cooper explores her own lived experience as an educated African-American woman, and advocates for the education of African-American women as a necessary means of achieving racial equality. However, her marked emphasis on women’s roles in the household has been critiqued by later theorists as a concession to the 19th century “cult of domesticity”—or, alternatively, a strategic engagement with the dominant cultural view towards women in her time. A Voice from the South continues to be read and analyzed today for its pioneering role in African-American female scholarship."
+    "«Голос з Півдня» було опубліковано 1892 року Анною Джулією Купер, освітянкою, яка стала однією з перших двох афроамериканок, що здобули ступінь магістра. Відтоді цей твір визнано однією з перших праць, присвячених теорії чорного фемінізму.",
+    "Висловлюючи погляд, який у сучасних термінах можна описати як «інтерсекційний», Купер досліджує власний життєвий досвід освіченої афроамериканки та виступає за освіту афроамериканок як необхідний засіб досягнення расової рівності. Однак її виразна увага до ролі жінок у домогосподарстві була піддана критиці пізнішими теоретиками як поступка «культу домогосподарства» ХІХ століття, або ж, альтернативно, як стратегічна взаємодія з панівним культурним поглядом на жінок у її час. «Голос з Півдня» й досі читають та аналізують як новаторську працю в галузі афроамериканських жіночих досліджень."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "aesop-fables-v-s-vernon-jones",
@@ -6707,10 +6707,10 @@
    ],
    "versions": 1,
    "description": [
-    "Whether it’s the benefits of taking it slow and steady (“The Tortoise and the Hare”), the necessity of invention (“The Crow and the Pitcher”), or the problems of cognitive dissonance (“The Fox and the Grapes”), Aesop has a fable for every occasion. Aesop lived in Greece in the 6th century BCE, far enough in the past that it’s become impossible to ascribe all these fables to him. Some were certainly retellings of older myths, some share their roots in collections of fables from India and further afield, and many were added well after his time. However, they all share a certain quality of prose that marks them out as belonging to the collection regardless of authorship. It’s that quality, combined with their insight into the human character, that has meant that they’ve stood the test of time for twenty-five centuries.",
-    "This collection is the 1912 translation by V. S. Vernon Jones, comprising two hundred and eighty-four of the fables."
+    "Чи то йдеться про користь повільного й стабільного поступу («Черепаха і Заєць»), необхідність винахідливості («Ворона і Глек»), чи про проблеми когнітивного дисонансу («Лисиця і Виноград»), у Езопа є байка на будь-який випадок. Езоп жив у Греції в VI столітті до нашої ери, настільки давно, що стало неможливо приписати йому авторство всіх цих байок. Деякі, безсумнівно, були переказами давніших міфів, деякі мають спільне коріння зі збірками байок з Індії та інших країв, а багато було додано вже після його смерті. Проте всі вони мають певну якість прози, яка вирізняє їх як такі, що належать до збірки, незалежно від авторства. Саме ця якість, у поєднанні з їхнім розумінням людської природи, означає, що вони витримали випробування часом протягом двадцяти п’яти століть.",
+    "Ця збірка — переклад 1912 року, здійснений В. С. Верноном Джонсом, і містить двісті вісімдесят чотири байки."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "aeschylus-the-libation-bearers-gilbert-murray",
@@ -6748,9 +6748,9 @@
    ],
    "versions": 1,
    "description": [
-    "In Aeschylus’ The Libation Bearers, the second play of his Oresteia trilogy, the story continues the cycle of vengeance that began with the murder of Agamemnon. The play opens with Orestes, the son of Agamemnon and Clytemnestra, returning to Argos to avenge his father’s death. Commanded by Apollo, Orestes and his sister Electra plot to kill Agamemnon’s murderers—their mother Clytemnestra and her lover Aegisthus."
+    "У трагедії Есхіла «Хоефори», другій частині його трилогії «Орестея», триває цикл помсти, що почався з убивства Агамемнона. П’єса відкривається поверненням Ореста, сина Агамемнона та Клітемнестри, до Аргоса, щоб помститися за смерть батька. За наказом Аполлона, Орест і його сестра Електра планують убити вбивць Агамемнона — їхню матір Клітемнестру та її коханця Егісфа."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "aeschylus-the-eumenides-gilbert-murray",
@@ -6788,9 +6788,9 @@
    ],
    "versions": 1,
    "description": [
-    "In Aeschylus’ The Eumenides, the final play of the Oresteia trilogy, Orestes is tormented by the Furies after avenging his father, Agamemnon, by killing his mother, Clytemnestra. Seeking refuge at the temple of Apollo in Delphi, he is guided to Athens, where he faces trial for his actions. The goddess Athena intervenes, establishing a court to judge Orestes, symbolizing the shift in Greece from personal vendetta to a structured legal system."
+    "В «Евменідах» Есхіла, останній частині трилогії «Орестея», Ореста переслідують Еринії після того, як він помстився за свого батька Агамемнона, вбивши свою матір Клітемнестру. Шукаючи притулку в храмі Аполлона в Дельфах, його направляють до Афін, де він постає перед судом за свої дії. Богиня Афіна втручається, засновуючи суд для розгляду справи Ореста, що символізує перехід у Греції від особистої помсти до структурованої правової системи."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "aeschylus-agamemnon-gilbert-murray",
@@ -6828,9 +6828,9 @@
    ],
    "versions": 1,
    "description": [
-    "Aeschylus’ Agamemnon opens with a watchman anxiously awaiting King Agamemnon’s return from the Trojan War. As Agamemnon arrives home in triumph, he is greeted by his wife, Clytemnestra, who feigns loyalty but harbors a deadly secret: she has plotted his murder in revenge for the sacrifice of their daughter, Iphigenia, which Agamemnon made to secure favorable winds for the Greek fleet. Clytemnestra’s manipulation and cunning are revealed as the plot unfolds, and the play ends with the ominous foreshadowing of further retribution, setting the stage for the tragedies to come in the rest of the Oresteia."
+    "«Агамемнон» Есхіла починається з вартівника, який з нетерпінням чекає повернення царя Агамемнона з Троянської війни. Коли Агамемнон повертається додому переможцем, його зустрічає дружина Клітемнестра, яка вдає вірність, але приховує смертельну таємницю: вона замислила його вбивство в помсту за принесення в жертву їхньої доньки Іфігенії, що Агамемнон зробив, аби забезпечити сприятливий вітер для грецького флоту. Маніпуляції та хитрість Клітемнестри розкриваються в міру розвитку сюжету, і п’єса закінчується зловісним передчуттям подальшої відплати, готуючи ґрунт для трагедій, що розгортатимуться в решті «Орестеї»."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "adam-smith-the-theory-of-moral-sentiments",
@@ -6868,11 +6868,11 @@
    ],
    "versions": 1,
    "description": [
-    "In The Theory of Moral Sentiments, Adam Smith assesses the sources of human morality and the role of human sympathies in judging the propriety of our actions and behaviors. Initially published in 1759 and revised by Smith in 1790 (as the 6th Edition), this work bookended Smith’s writing career, and served as the foundation for some of his other works like The Wealth of Nations.",
-    "In Moral Sentiments, Smith delves into the inner workings and presumed sources of human morality. One important concept, frequently referenced by Smith, is that of the “impartial spectator.” This supposed viewer—who could be a stranger, a friend, a family member, or even our own conscience—observes all of our actions and judges their propriety and seemliness. Whether we express grief, anger, gratitude, benevolence, or some other feeling, the impartial spectator can only approve of our behavior to the extent they can “go along with” it, if they were to imagine themselves in our situation.",
-    "Smith deals with self-interest, sacrifice, magnanimity, education, cultural expectations, self-command, justice and other factors driving the choices we make. He frequently references the great minds of antiquity, while also grappling with some of his near-contemporaries, scrutinizing their assertions and indicating where he felt they went astray. Moral Sentiments not only influenced The Wealth of Nations, but is an influential work of early modern moral philosophy in its own right, influencing many of the great thinkers of the 18th, 19th and 20th centuries, including the crafters of modern democracies."
+    "У «Теорії моральних почуттів» Адам Сміт оцінює джерела людської моралі та роль людських симпатій у судженні про доречність наших дій і поведінки. Вперше опублікована 1759 року та переглянута Смітом 1790 року (як 6-те видання), ця праця стала завершенням його письменницької кар’єри та слугувала підґрунтям для деяких його інших робіт, як-от «Дослідження про природу і причини багатства народів».",
+    "У «Моральних почуттях» Сміт заглиблюється у внутрішні механізми та ймовірні джерела людської моралі. Одним важливим поняттям, до якого часто звертається Сміт, є «неупереджений спостерігач». Цей уявний глядач — яким може бути незнайомець, друг, член родини або навіть власне сумління — спостерігає за всіма нашими діями та судить про їхню доречність і пристойність. Який би ми не виявляли смуток, гнів, вдячність, доброзичливість чи інше почуття, неупереджений спостерігач може схвалити нашу поведінку лише тією мірою, якою він здатен «погодитися» з нею, якби уявив себе в нашій ситуації.",
+    "Сміт розглядає такі питання, як особистий інтерес, самопожертва, великодушність, виховання, культурні очікування, самоконтроль, справедливість та інші чинники, що визначають наш вибір. Він часто посилається на видатних мислителів античності, водночас полемізуючи з деякими своїми майже сучасниками, критикуючи їхні твердження та вказуючи, де, на його думку, вони помилялися. «Моральні почуття» не лише вплинули на «Дослідження про природу і причини багатства народів», але й самі є впливовим твором ранньої новочасної моральної філософії, вплинувши на багатьох видатних мислителів XVIII, XIX і XX століть, зокрема на творців сучасних демократій."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "abu-al-ala-al-maarri-the-luzumiyat-ameen-rihani",
@@ -6910,10 +6910,10 @@
    ],
    "versions": 1,
    "description": [
-    "At the height of the Islamic Golden Age, in the first half of the 11th century, the Arab poet and freethinker Abu al-ʻAlaʼ al-Maʻarri touched off an entire literary scene around himself in his hometown of Maʻarra, Syria. With a religious skepticism bordering on atheism, al-Maʻarri attacked the established religious orthodoxy of his day, venturing to criticize Islamic, Christian, and Jewish doctrines alike. Calling himself “thrice-imprisoned” by his blindness, isolation, and physical embodiment, he argued for the ethical position of antinatalism and lived a life of asceticism (becoming in the process one of the first recorded individuals who intentionally lived what contemporary individuals might call a “vegan” lifestyle). These concepts all emerged in his poetry, part of which has survived in a collection known as the Luzumiyat or Unnecessary Necessity, a title referring to a challenging rhyme scheme that he invented and adopted for his quatrains.",
-    "This Standard Ebooks edition of the Luzumiyat is based on Ameen Rihani’s translation. Rihani, a notable Syrian-American poet and author in his own right, was one of the first major translators of al-Maʻarri into English. This translation is not a complete translation of the Luzumiyat, which even today is not generally available to the English-reading public, but is a selection of quatrains presented alongside some from an earlier poetry collection, the Saqt az-Zand."
+    "У розквіт Ісламського золотого віку, у першій половині XI століття, арабський поет і вільнодумець Абу-ль-Аля аль-Мааррі започаткував цілу літературну сцену навколо себе у своєму рідному місті Маарра, що в Сирії. З релігійним скептицизмом, який межував з атеїзмом, аль-Мааррі атакував усталену релігійну ортодоксію свого часу, наважуючись критикувати ісламські, християнські та юдейські доктрини. Називаючи себе «тричі ув’язненим» своєю сліпотою, ізоляцією та фізичним втіленням, він обстоював етичну позицію антинаталізму і вів життя аскета (стаючи в процесі одним з перших зафіксованих осіб, які свідомо жили тим, що сучасні люди могли б назвати «веганським» способом життя). Усі ці концепції виникли в його поезії, частина якої збереглася у збірці, відомій як «Лузумійят», або «Необхідна непотрібність», назва, що відсилає до складного римування, яке він винайшов і застосував для своїх рубаїв.",
+    "Це видання «Лузумійят» від Standard Ebooks базується на перекладі Аміна Ріхані. Ріхані, відомий сирійсько-американський поет і письменник, був одним із перших значних перекладачів аль-Мааррі англійською мовою. Цей переклад не є повним перекладом «Лузумійят», який і сьогодні не є загальнодоступним для англомовної публіки, а є добіркою рубаїв, представлених разом із деякими з ранішої поетичної збірки «Сактаз-Занд»."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "a-w-tozer-the-pursuit-of-god",
@@ -6951,11 +6951,11 @@
    ],
    "versions": 1,
    "description": [
-    "Written in a single night on a train and first published in 1948, A. W. Tozer’s The Pursuit of God is a classic Christian devotional book that explores the nature of the believer’s relationship with God. In it, Tozer emphasizes the importance of pursuing a deep and intimate relationship with God, rather than simply seeking religious knowledge or following a set of rules. Tozer argues that the pursuit of God requires a complete surrender of oneself to Him, as well as a willingness to embrace the mysteries and paradoxes of faith. He also stresses the importance of cultivating a life of prayer and meditation, and of seeking to experience the presence of God in every aspect of one’s life.",
-    "Throughout The Pursuit of God, Tozer offers practical advice for those who desire to grow in their relationship with God. He encourages readers to seek God with a whole heart, to trust in His goodness and love, and to allow the Holy Spirit to transform their hearts and minds. Ultimately, Tozer’s message is one of hope and encouragement, reminding believers that the pursuit of God is not a burdensome duty, but a joyful and fulfilling journey that leads to abundant life and spiritual growth.",
-    "In 2000, The Pursuit of God was named to Christianity Today’s list of 100 “Books of the Century.”"
+    "Написана за одну ніч у поїзді та вперше опублікована 1948 року, «У пошуках Бога» Е. В. Тозера — це класична християнська книга для духовних роздумів, яка досліджує характер стосунків віруючого з Богом. У ній Тозер наголошує на важливості прагнення до глибоких і щирих стосунків із Богом, а не просто до релігійних знань чи дотримання певних правил. Тозер стверджує, що пошуки Бога вимагають цілковитої віддачі себе Йому, а також готовності прийняти таємниці та парадокси віри. Він також підкреслює важливість плекання життя молитви та медитації, а також прагнення відчувати присутність Бога в кожному аспекті свого життя.",
+    "Упродовж усієї книги «У пошуках Бога» Тозер пропонує практичні поради тим, хто прагне зростати у своїх стосунках із Богом. Він заохочує читачів шукати Бога всім серцем, довіряти Його доброті та любові, а також дозволити Святому Духу перетворити їхні серця та розум. Зрештою, послання Тозера сповнене надії та підбадьорення, нагадуючи віруючим, що пошуки Бога — це не обтяжливий обов’язок, а радісна й сповнена подорож, яка веде до повноцінного життя та духовного зростання.",
+    "У 2000 році «У пошуках Бога» було внесено до списку 100 «Книг століття» журналу Christianity Today."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "a-merritt-the-moon-pool",
@@ -6993,12 +6993,12 @@
    ],
    "versions": 1,
    "description": [
-    "The Moon Pool, in novel form, is a combination and fix-up of two previously published short stories: “The Moon Pool,” and “Conquest of the Moon Pool.” Initially serialized in All-Story Weekly, Merritt made the interesting choice of framing the novel as a sort of scientific retelling, going so far as to include footnotes from fictional scientists, to give this completely fantastic work an air of authenticity.",
-    "In it we find the adventuresome botanist William T. Goodwin embarking on a quest to help his friend Throckmortin, whose wife and friends have fallen victim to a mysterious temple ruin on a remote South Pacific island. A series of coincidences provides Goodwin with a colorful cast of accompanying adventurers, and they soon find themselves in a mysterious futuristic underworld.",
-    "The Moon Pool is an important entry in the Lost World genre, in no small part because it was a significant influence on H. P. Lovecraft—hints of The Moon Pool can be seen in his short story “The Call of Cthulhu,” and hints of Merritt’s Nan-Madol can be seen in Lovecraft’s R’lyeh.",
-    "Today, The Moon Pool is a pulp classic, featuring many of the themes, tropes, and archetypes that characterized so many of the pulp adventure works of the era."
+    "«Місячний басейн» у формі роману є комбінацією та переробкою двох раніше опублікованих оповідань: «Місячний басейн» і «Завоювання Місячного басейну». Спочатку надрукований частинами в журналі «All-Story Weekly», Мерріт зробив цікавий вибір, оформивши роман як своєрідну наукову переповідь, дійшовши до того, що включив примітки від вигаданих учених, щоб надати цій цілком фантастичній роботі вигляду достовірності.",
+    "У ньому ми знаходимо відважного ботаніка Вільяма Т. Ґудвіна, який вирушає на пошуки, щоб допомогти своєму другові Трокмортону, чия дружина та друзі стали жертвами таємничих руїн храму на віддаленому острові в південній частині Тихого океану. Серія збігів забезпечує Ґудвіну барвистий склад супутників-авантюристів, і незабаром вони опиняються в загадковому футуристичному підземному світі.",
+    "«Місячний басейн» є важливим твором у жанрі «Загубленого світу», не в останню чергу тому, що він мав значний вплив на Г. Ф. Лавкрафта — відголоски «Місячного басейну» можна побачити в його оповіданні «Поклик Ктулху», а натяки на Меррітівський Нан-Мадол — у Лавкрафтовому Р’льєху.",
+    "Сьогодні «Місячний басейн» є класикою пригодницької літератури, що містить багато тем, тропів та архетипів, які характеризували чимало пригодницьких творів тієї епохи."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "ada-elizabeth-chesterton-in-darkest-london",
@@ -7036,12 +7036,12 @@
    ],
    "versions": 1,
    "description": [
-    "In 1925 the journalist Ada Elizabeth Chesterton decided on a dare to live on the streets of London. In Darkest London chronicles her two week experience.",
-    "What she found was a class of individuals, all without permanent homes, traveling between shelters in which overly bureaucratic organizations made life incredibly difficult. Chesterton concludes that the number of shelters, in particular those catering to women, were insufficient to handle the volume of people needing help, and those that did exist were too often unnecessarily restrictive. She claims that the government-run shelters in particular were designed not to help women, but to reform them, which are two very different propositions.",
-    "Chesterton portrays the women she meets sympathetically. At the time, there were many unflattering portraits of the homeless, some of which linger to this day. Claims of drug or alcohol problems, mental health issues, criminality, and low morals or intelligence are shown to be exaggerations if not outright fabrications. The problem of homelessness should instead be considered as both a political and an economic issue, which leads to the conclusion that people have a right to be treated with a dignity that was too often lacking.",
-    "The publication of In Darkest London led to increased interest in the lives of homeless people and improving public shelters. Chesterton herself went on to found the Cecil Houses, a system of shelters still in operation today, and named after her late husband Cecil Chesterton, G. K. Chesterton’s brother."
+    "У 1925 році журналістка Ада Елізабет Честертон, піддавшись на парі, вирішила жити на вулицях Лондона. «У найтемнішому Лондоні» — хроніка її двотижневого досвіду.",
+    "Те, що вона побачила, — це клас людей, усі без постійного житла, які переміщувалися між притулками, де надмірно бюрократичні організації неймовірно ускладнювали життя. Честертон робить висновок, що кількість притулків, особливо тих, що приймали жінок, була недостатньою, щоб впоратися з обсягом людей, які потребували допомоги, а ті, що існували, надто часто були без потреби обмежувальними. Вона стверджує, що державні притулки зокрема були створені не для того, щоб допомогти жінкам, а щоб їх перевиховати, що є двома зовсім різними речами.",
+    "Честертон з симпатією зображує жінок, з якими зустрічається. На той час існувало багато непривабливих портретів бездомних, деякі з яких збереглися до сьогодні. Твердження про проблеми з наркотиками чи алкоголем, психічні розлади, злочинність, низьку мораль чи інтелект виявляються перебільшеннями, якщо не відвертою вигадкою. Проблему бездомності слід розглядати як політичне та економічне питання, що веде до висновку, що люди мають право на гідність, якої їм так часто бракувало.",
+    "Публікація «В найтемнішому Лондоні» викликала підвищений інтерес до життя бездомних людей та покращення громадських притулків. Сама Честертон заснувала будинки Сесіла, систему притулків, яка діє й донині, і названа на честь її покійного чоловіка Сесіла Честертона, брата Ґ. К. Честертона."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "a-e-w-mason-at-the-villa-rose",
@@ -7079,10 +7079,10 @@
    ],
    "versions": 1,
    "description": [
-    "When the wealthy widow Madame Dauvray is found murdered at the Villa Rose in Aix-les-Bains, suspicion falls on her young companion Celia Harland, who has gone missing—along with Dauvray’s valuable jewels. The famous French detective Inspector Hanaud is called in to solve the mystery, which involves a séance, a missing chauffeur, and a web of deceit.",
-    "A. E. W. Mason was inspired to write this story after his own stay at an inn near London, where he saw the names of two victims of a famous murder scratched into a windowpane. Inspired by that case, he incorporated other small details from other murder cases into this narrative."
+    "Коли заможну вдову мадам Довре знаходять убитою у віллі «Роза» в Екс-ле-Бен, підозра падає на її молоду супутницю Селію Гарланд, яка зникла безвісти — разом із коштовностями Довре. Відомий французький детектив інспектор Ано запрошений розплутати цю загадку, що включає спіритичний сеанс, зниклого шофера та мереживо обману.",
+    "А. Е. В. Мейсон був натхненний написати цю історію після власного перебування в готелі поблизу Лондона, де він побачив імена двох жертв відомого вбивства, видряпані на віконному склі. Надихнувшись цією справою, він включив до цієї розповіді й інші дрібні деталі з інших справ про вбивства."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "a-e-w-mason-the-four-feathers",
@@ -7121,11 +7121,11 @@
    ],
    "versions": 1,
    "description": [
-    "Recently engaged Harry Feversham, son of a soldier and descendant of a long line of soldiers, receives word that his regiment is going overseas. For complex reasons he suddenly resigns rather than be deployed. This action brands him a coward among his fellow officers and his fiancée, who present him with white feathers, a symbol of cowardice.",
-    "To regain his honor, Feversham sets out for Egypt and Sudan, where he awaits opportunities to redeem himself. His daring adventures are beset with betrayal, torture, and imprisonment. Meanwhile, his fiancée is racked with regret, and tries to convince herself she no longer loves him, while simultaneously becoming romantically entangled with Feversham’s friend, a soldier in the regiment.",
-    "The Four Feathers is recognized for its vivid settings, as well as its characters’ complex emotions and motivations. Mason had traveled widely in Egypt and Sudan by camel along caravan routes, visiting the places he describes so clearly in the novel."
+    "Нещодавно заручений Гаррі Фівершем, син військового та нащадок довгого роду вояків, отримує звістку, що його полк вирушає за кордон. Зі складних причин він раптом подає у відставку, аби не бути відправленим на фронт. Цей вчинок таврує його як боягуза серед товаришів по службі та нареченої, які вручають йому білі пера — символ боягузтва.",
+    "Щоб повернути свою честь, Фівершем вирушає до Єгипту та Судану, де чекає нагоди спокутувати провину. Його відчайдушні пригоди супроводжуються зрадою, тортурами та ув’язненням. Тим часом його наречена розривається від жалю, намагається переконати себе, що більше не кохає його, водночас вплутуючись у романтичні стосунки з другом Фівершема, солдатом з того ж полку.",
+    "«Чотири пера» відзначається яскравими описами місць, а також складними емоціями та мотиваціями персонажів. Мейсон багато подорожував Єгиптом і Суданом верхи на верблюдах караванними шляхами, відвідуючи місця, які так чітко змальовує в романі."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "a-p-herbert-the-house-by-the-river",
@@ -7163,10 +7163,10 @@
    ],
    "versions": 1,
    "description": [
-    "In west London on the bank of the Thames is a well-heeled but down to earth street. The residents are all accomplished in their own ways, but the shining star that dominates their attention is Stephen Byrne, the war poet. But Stephen isn’t the perfect specimen that they imagine him to be: he spontaneously assaults his new maid, killing her, and setting his life—and that of his friend John Egerton—on a dangerously out-of-control path.",
-    "The House by the River is A. P. Herbert’s second novel, following the success of The Secret Battle, and it was here that he began to develop—despite the subject matter—his trademark wit. These days the novel is perhaps best known as the source material for Fritz Lang’s 1950 film of the same name."
+    "У престижному, але не позбавленому приземленості районі західного Лондона, на березі Темзи, розташована вулиця. Її мешканці всі досягли певних успіхів у житті, але сяючою зіркою, що привертає їхню увагу, є Стівен Берн, поет-фронтовик. Проте Стівен не є тим ідеальним взірцем, яким його уявляють: він спонтанно нападає на свою нову покоївку, вбиваючи її, і цим запускає своє життя — і життя свого друга Джона Егертона — на небезпечну, неконтрольовану траєкторію.",
+    "«Будинок над річкою» — другий роман А. П. Герберта, що вийшов після успіху «Таємної битви», і саме в ньому він почав розвивати — попри тематику — свій фірмовий гумор. Нині цей роман, мабуть, найбільше відомий як джерело натхнення для однойменного фільму Фріца Ланґа 1950 року."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "a-e-w-mason-the-prisoner-in-the-opal",
@@ -7204,10 +7204,10 @@
    ],
    "versions": 1,
    "description": [
-    "A pretty American implores wine enthusiast Ricardo to alter his plans for an upcoming visit to vineyards in France to protect her friend, who she fears is threatened by ominous occult forces. He tries to evade responsibility, only to find that his plans have been switched for him. Thrust unanticipated among unfamiliar guests at the chateau, including, unexpectedly, the pretty American, he witnesses odd events and senses sinister intrigue. The uneasy gathering erupts into chaos when two young women vanish.",
-    "Famous Parisian detective Inspector Hanaud is in the area investigating a series of young women gone missing, and now he’s faced with another disappearance and a murder. Confusing clues are gathered from detective work, coincidences, and chance conversations, while complex characters who hide secrets ranging from amusing to insidious to satanic rotate into the picture. Hanaud desperately tries to prevent another murder of a witness as the group races to find her."
+    "Вродлива американка благає знавця вин Рікардо змінити плани майбутньої поїздки виноградниками Франції, щоб захистити її подругу, якій, як вона побоюється, загрожують зловісні окультні сили. Він намагається ухилитися від відповідальності, але з’ясовує, що його плани змінено без його відома. Несподівано опинившись серед незнайомих гостей у замку, зокрема й тієї вродливої американки, він стає свідком дивних подій і відчуває зловісну інтригу. Неспокійне зібрання перетворюється на хаос, коли зникають дві молоді жінки.",
+    "Відомий паризький детектив інспектор Ано, який розслідує серію зникнень молодих жінок, тепер стикається з черговим зникненням і вбивством. Заплутані докази збирають під час детективної роботи, збігів обставин і випадкових розмов, а в поле зору потрапляють складні персонажі, які приховують секрети — від кумедних до підступних і сатанинських. Ано відчайдушно намагається запобігти ще одному вбивству свідка, поки група поспішає її знайти."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "a-e-w-mason-the-house-of-the-arrow",
@@ -7245,11 +7245,11 @@
    ],
    "versions": 1,
    "description": [
-    "After the apparently natural death of wealthy widow Madame Harlowe, a blackmailer accuses her niece of murder by poison—an accusation he knows to be false. The famous French detective Inspector Hanaud is called in, with Madame Harlowe’s death only an excuse to investigate a series of anonymous blackmailings the local police have been helpless to solve.",
-    "The police exhume Madame Harlowe’s body and find no trace of poison, defeating the blackmailer—yet there’s a treatise on untraceable poison in the house library. Perhaps the accusation was really true?",
-    "A. E. W. Mason had learned about untraceable poisons during his time as a Secret Service agent in 1915."
+    "Після очевидно природної смерті багатої вдови мадам Гарлоу шантажист звинувачує її племінницю у вбивстві отрутою — звинувачення, яке він знає, що неправдиве. Відомого французького детектива інспектора Ано викликають, а смерть мадам Гарлоу є лише приводом для розслідування серії анонімних шантажів, які місцева поліція виявилася безсилою розв’язати.",
+    "Поліція ексгумує тіло мадам Гарлоу і не знаходить жодного сліду отрути, спростовуючи звинувачення шантажиста — проте в бібліотеці будинку є трактат про отрути, які неможливо виявити. Можливо, звинувачення насправді було правдивим?",
+    "А. Е. В. Мейсон дізнався про отрути, які неможливо виявити, під час роботи агентом секретної служби в 1915 році."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "a-a-milne-the-red-house-mystery",
@@ -7287,11 +7287,11 @@
    ],
    "versions": 1,
    "description": [
-    "The Red House Mystery is a detective novel by A. A. Milne, better known for his children’s writing, who wrote this book for his father in 1922. It is his only mystery novel and was very popular at the time.",
-    "Mark Ablett is the amiable host of a country-house party to which his estranged brother, Robert, arrives from Australia. Robert is the black sheep of the family who is said to have borrowed money in the past and had written to warn of his visit. One afternoon a gunshot is heard, and Robert is found shot in the head while locked in the library, while his brother Mark has vanished. Tony Gillingham, who has arrived to visit Bill Beverley, one of the guests at the house-party, takes it upon himself to investigate the death. Together Tony and Bill form a Holmes and Watson partnership and seek to solve the mystery in an unorthodox manner, taking over from a bumbling police force.",
-    "The Red House Mystery has divided opinion on its literary merit but it remains an entertaining and intriguing read nonetheless."
+    "«Загадка Червоного будинку» — детективний роман А. А. Мілна, більш відомого своїми творами для дітей, який написав цю книгу для свого батька у 1922 році. Це його єдиний детективний роман, який був дуже популярним у свій час.",
+    "Марк Еблетт — привітний господар заміської вечірки, на яку прибуває його відчужений брат Роберт з Австралії. Роберт — родинна вівця-відступниця, який нібито позичав гроші в минулому і написав, щоб попередити про свій візит. Одного пополудня чути постріл, і Роберта знаходять застреленим у голову, замкненим у бібліотеці, а його брат Марк зникає. Тоні Ґіллінґем, який приїхав відвідати Білла Беверлі, одного з гостей на вечірці, бере на себе розслідування смерті. Разом Тоні та Білл утворюють пару на кшталт Холмса і Ватсона і намагаються розгадати таємницю в нетрадиційний спосіб, перехоплюючи ініціативу в незграбної поліції.",
+    "«Загадка Червоного будинку» викликала розбіжності в оцінці її літературної цінності, проте залишається захопливим і цікавим читанням."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "bambi27b",
@@ -7329,11 +7329,11 @@
    ],
    "versions": 1,
    "description": [
-    "Bambi follows the life of the eponymous roe deer, from birth to maturity. Through the years Bambi meets friends, learns how to survive in the forest, finds love, and learns how to survive “He”—the name animals give to man. The novel gives a glimpse into forest life: dangerous, yet awe-inspiring; unforgiving, yet beautiful.",
-    "Written by Felix Salten and published in 1923 in German, it was translated to English in 1928 by Whittaker Chambers. It is considered one of the first environmental novels, and in 1936 was banned by Nazi Germany for being a parable of the persecution of Jews in Europe.",
-    "Although adapted into multiple movies, ballets, and plays, Bambi is perhaps most popularly remembered as the subject of Walt Disney’s famous animated feature of the same name."
+    "Бембі розповідає про життя однойного сарни, від народження до зрілості. Протягом років Бембі зустрічає друзів, навчається виживати в лісі, знаходить кохання та вчиться виживати перед «Ним» — так тварини називають людину. Роман дає змогу зазирнути в лісове життя: небезпечне, але водночас надихаюче; невблаганне, але прекрасне.",
+    "Написана Феліксом Зальтеном і видана 1923 року німецькою мовою, вона була перекладена англійською 1928 року Вітекером Чемберсом. Її вважають одним із перших екологічних романів, а 1936 року нацистська Німеччина заборонила її як притчу про переслідування євреїв у Європі.",
+    "Хоча за мотивами «Бембі» було створено чимало фільмів, балетів і п’єс, цей твір, мабуть, найчастіше згадують як основу для знаменитого однойменного анімаційного фільму Волта Діснея."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   }
  ]
 }
