@@ -1,7 +1,48 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T20:13:33+00:00",
+ "generated_at": "2026-12-10T20:30:15+00:00",
  "books": [
+  {
+   "id": "c-kay-scott-blind-mice",
+   "version": 1,
+   "tag": "c-kay-scott-blind-mice-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/c-kay-scott-blind-mice-v1",
+   "date": "2026-12-10T20:30:15Z",
+   "title": "Сліпі миші",
+   "author": "К. Кей Скотт",
+   "original": "C. Kay Scott. Blind Mice",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/c-kay-scott/blind-mice",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-kay-scott-blind-mice-v1/c-kay-scott-blind-mice.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "c-kay-scott-blind-mice.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-kay-scott-blind-mice-v1/c-kay-scott-blind-mice.uk.epub",
+     "size": 860037
+    },
+    {
+     "ext": "md",
+     "name": "c-kay-scott-blind-mice.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-kay-scott-blind-mice-v1/c-kay-scott-blind-mice.uk.md",
+     "size": 964825
+    }
+   ],
+   "versions": 1,
+   "description": [
+    "An idealistic young architect, John Winter, and his wife, Lucy, find their lives uprooted when Lucy’s mother, Nannie, comes to town for an extended visit, having been thrown out of her cousin’s home because of their disapproval of her relationship with the principal of the local academy. Lucy must try to protect herself, her friendships, and her marriage from her manipulative mother. The contrast of Lucy’s and Nannie’s lives plays into themes of class and determination.",
+    "Blind Mice is C. Kay Scott’s first novel."
+   ],
+   "description_lang": "en"
+  },
   {
    "id": "carolyn-keene-the-bungalow-mystery",
    "version": 1,
@@ -2010,11 +2051,11 @@
    ],
    "versions": 1,
    "description": [
-    "Craig Kennedy is not just a highly intelligent chemist and scientist—he’s also a detective for hire who uses his training and laboratory full of advanced gadgets to solve crimes.",
-    "Much like his predecessor, Sherlock Holmes, Kennedy’s stories are narrated by his faithful sidekick: newspaper reporter Walter Jameson. Together they travel New York and the world to use the power of science and technology to close cases that stump the local police.",
-    "Kennedy was a very popular character who made appearances in over 150 short stories published between 1910 and 1935, many of which were later repurposed as novels or themed collections."
+    "Крейґ Кеннеді — не просто надзвичайно розумний хімік і науковець, він ще й приватний детектив, який використовує свою підготовку та лабораторію, повну передових пристроїв, щоб розкривати злочини.",
+    "Як і його попередник, Шерлок Холмс, історії Кеннеді розповідає його вірний помічник — репортер газети Волтер Джеймсон. Разом вони подорожують Нью-Йорком і світом, щоб за допомогою сили науки й технологій розкривати справи, які ставлять у глухий кут місцеву поліцію.",
+    "Кеннеді був дуже популярним персонажем, який з’являвся більш ніж у 150 оповіданнях, опублікованих між 1910 і 1935 роками, багато з яких згодом були перероблені на романи або тематичні збірки."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "arnold-bennett-the-grand-babylon-hotel",
@@ -2052,10 +2093,10 @@
    ],
    "versions": 1,
    "description": [
-    "When Theodore Racksole—one of the richest men in America, and consequently the world—sits down in London’s Grand Babylon Hotel and orders a beefsteak and a bottle of beer, he isn’t aware that he’s about to become part of a plot involving blackmail, espionage, murder, the royal families of Europe and his daughter Nella. As he’s sucked in to the inner workings of the hotel and its staff he has to make a series of stark choices for the safety of his family and guests.",
-    "The Grand Babylon Hotel proceeds at a pace that betrays the novel’s roots: it was originally serialized in 1901 in the Golden Penny. It was Arnold Bennett’s second novel, and was followed by at least forty works of fiction along with numerous plays and non-fiction works. Since its original publication The Grand Babylon Hotel has remained in print, and it has also been adapted for film and radio."
+    "Коли Теодор Рексол — один із найбагатших людей в Америці, а отже, і у світі — сідає в лондонському готелі «Ґранд Бабілон» і замовляє біфштекс та пляшку пива, він навіть не підозрює, що ось-ось стане частиною змови, яка включає шантаж, шпигунство, вбивство, королівські родини Європи та його доньку Неллу. Поринаючи у внутрішні справи готелю та його персоналу, він змушений робити низку жорстких виборів заради безпеки своєї родини та гостей.",
+    "«Ґранд Бабілон» розвивається у темпі, який видає коріння роману: спочатку він публікувався частинами у 1901 році в журналі «Золотий пенні». Це був другий роман Арнольда Беннетта, за яким послідували щонайменше сорок творів художньої літератури, а також численні п’єси та науково-популярні праці. Від часу першої публікації «Ґранд Бабілон» не переставав видаватися, а також був екранізований та адаптований для радіо."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "arnold-bennett-riceyman-steps",
@@ -2093,11 +2134,11 @@
    ],
    "versions": 1,
    "description": [
-    "Riceyman Steps, first published in 1923, is set in “dingy and sordid” Clerkenwell, in central London, where “existence was a dangerous and difficult adventure in almost frantic quest of food, drink and shelter.” It’s there that Henry Earlforward runs a gloomy, dusty store full of secondhand books. He eats less and less with every day, keeps his young servant Elsie working long hours for minimal pay, and never lights a candle when darkness will do. One day he takes notice of Violet, a middle-aged widow who owns a confectionary shop nearby, and they become husband and wife soon after.",
-    "It quickly becomes clear that his miserliness, his “grand passion and vice,” has rubbed off on Violet, threatening her chances at happiness just as much as his. His obsession also imperils Elsie’s ability to help her lover Joe, who returned from World War I with shell shock, and who desperately needs her.",
-    "The year it was published Riceyman Steps won the James Tait Black Memorial Prize for Fiction. Its tragic tone represents a departure from many of the novels and stories Arnold Bennett set in the “Five Towns,” the fictional location inspired by his Staffordshire childhood. Instead, it reflects the pain and disappointment of the years immediately following the Great War. As Earlforward tells a customer early on, “We’re not quite straight here yet. The truth is, we haven’t been straight since 1914.”"
+    "Вулиця Райсмана, вперше опублікована 1923 року, розгортається в «похмурому й брудному» Клеркенвеллі, в центрі Лондона, де «існування було небезпечною і важкою пригодою в майже шалених пошуках їжі, питва та притулку». Саме там Генрі Ерлфорвард тримає похмуру, запорошену крамницю, повну старих книжок. Він їсть дедалі менше з кожним днем, змушує свою молоду служницю Елсі працювати довгі години за мінімальну платню і ніколи не запалює свічку, коли можна обійтися темрявою. Одного дня він звертає увагу на Віолет, середніх років вдову, яка володіє кондитерською крамницею неподалік, і невдовзі вони стають чоловіком і дружиною.",
+    "Незабаром стає очевидно, що його скнарість, його «велика пристрасть і вада», передалася Віолет, загрожуючи її шансам на щастя так само, як і йому. Його одержимість також ставить під загрозу здатність Елсі допомогти своєму коханому Джо, який повернувся з Першої світової війни з контузією і відчайдушно потребує її.",
+    "У рік публікації «Вулиця Райсмана» отримала премію імені Джеймса Тейта Блека за художню літературу. Її трагічний тон є відходом від багатьох романів та оповідань Арнольда Беннета, дія яких відбувається у «П’яти Містах», вигаданому місці, натхненному його дитинством у Стаффордширі. Натомість, вона відображає біль і розчарування років, що настали одразу після Великої війни. Як Ерлфорвард каже покупцеві на початку: «Ми тут ще не зовсім оговталися. Справа в тому, що ми не оговталися з 1914 року»."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "arnold-bennett-anna-of-the-five-towns",
@@ -2135,10 +2176,10 @@
    ],
    "versions": 1,
    "description": [
-    "Anna of the Five Towns, first published in 1902, is one of Arnold Bennett’s earliest published works. It’s his first novel to take place in the Five Towns, a fictional district in Middle England based on the real Stoke-on-Trent, and the setting for many of his later books.",
-    "The story takes place in an industrial district in late nineteenth-century England, where the rigid social structures and morals of the Methodist church define the area’s way of life. The novel follows Anna Tellwright, a young woman who lives with her younger sister and their authoritarian father. Her life takes a decisive turn when one day she unexpectedly inherits the fortune of her long-dead grandmother. The novel explores themes of personal autonomy, love, and social expectations, particularly as they affect women in an industrial society."
+    "Анна з П’яти Містечок, вперше опублікована 1902 року, є одним із найперших творів Арнольда Беннетта. Це його перший роман, дія якого відбувається у П’яти Містечках — вигаданому районі в Середній Англії, що базується на реальному Сток-он-Тренті, і місці дії багатьох його пізніших книжок.",
+    "Події розгортаються в індустріальному районі Англії наприкінці дев’ятнадцятого століття, де суворі соціальні структури та мораль методистської церкви визначають спосіб життя місцевих мешканців. Роман розповідає про Анну Теллрайт, молоду жінку, яка живе зі своєю молодшою сестрою та авторитарним батьком. Її життя кардинально змінюється, коли одного дня вона несподівано успадковує статки своєї давно померлої бабусі. У романі досліджуються теми особистої автономії, кохання та соціальних очікувань, особливо в тому, як вони впливають на жінок в індустріальному суспільстві."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anthony-trollope-the-dukes-children",
@@ -2176,12 +2217,12 @@
    ],
    "versions": 1,
    "description": [
-    "Almost since the first appearance of Plantagenet Palliser in the novels of Anthony Trollope, he has been accompanied by his effervescent wife, Lady Glencora. As the final installment of the Palliser series begins, she has been cruelly taken from him by a fatal illness, just at the moment when their three children are making their way in the world—and finding marriage partners of their own. But the younger generation does not seem to share the Duke’s values. The loves of both his eldest son and his only daughter in particular trouble him deeply, bringing into conflict his intellectual commitments and his emotional attachments.",
-    "As with Phineas Finn, there are three notable female characters to add to Trollope’s roster of impressive women: Lady Mabel Grex, the American Isabel Boncassen, and the youngest of the Duke’s children, Lady Mary. The last in particular serves as a foil to the disappointments of Lady Laura Standish seen in the previous novels, and explores again the might-have-beens of choices gone awry.",
-    "In other ways, too, The Duke’s Children gathers up themes from earlier Palliser novels: forgiveness, constancy, the maturing of youth, the constraints of nature, the disruptions of chance. Importantly, too, it displays complexities of political commitments from the vantage point of a younger generation coming of age. All this seems to have been deliberate. The manuscript for the novel shows Trollope made cuts—very rare in his corpus—of about 65,000 words at the request of the publisher. These often develop more explicitly the back-references to the earlier novels. Scholars have since restored those cuts and published a complete edition, but this Standard Ebooks edition follows the original.",
-    "As the series concludes, Trollope finally gives vent to his own bitter experience of parliamentary elections: “Parliamentary canvassing is not a pleasant occupation. Perhaps nothing more disagreeable, more squalid, more revolting to the senses, more opposed to personal dignity, can be conceived.” This account is often to taken to arise out of Trollope’s own experience of campaigning in Beverly where he stood as a Liberal candidate in east Yorkshire. Despite Trollope’s disgust at the process, and disappointment at the outcome, The Duke’s Children ends with the Duke of Omnium returning to office, and an optimistic outlook for the political careers of the next generation."
+    "Майже від першої появи Плантагенета Паллісера в романах Ентоні Троллопа, його супроводжувала його жвава дружина, леді Гленкора. Коли починається останній том серії про Паллісерів, вона жорстоко відібрана в нього смертельною хворобою, саме в той момент, коли їхні троє дітей прокладають собі шлях у світі — і знаходять собі подружжя. Але молодше покоління, здається, не поділяє цінностей герцога. Особливо його глибоко турбують кохання як його старшого сина, так і єдиної доньки, що призводить до конфлікту між його інтелектуальними переконаннями та емоційними прихильностями.",
+    "Як і у випадку з Файнесом Фіном, до списку вражаючих жінок Троллопа додаються три помітні жіночі персонажі: леді Мейбл Ґрекс, американка Ізабель Бонкассен і наймолодша з дітей герцога, леді Мері. Остання, зокрема, слугує контрастом до розчарувань леді Лаури Стендіш, побачених у попередніх романах, і знову досліджує те, що могло б бути, якби вибір був іншим.",
+    "В інших аспектах «Діти герцога» також збирає теми з попередніх романів про Паллісерів: прощення, вірність, дорослішання молоді, обмеження природи, порушення долі. Важливо й те, що вона показує складнощі політичних зобов’язань з точки зору молодшого покоління, яке вступає в доросле життя. Все це, здається, було зроблено навмисно. Рукопис роману показує, що Троллоп зробив скорочення — дуже рідкісне явище в його творчості — приблизно на 65 000 слів на прохання видавця. Вони часто більш відкрито розвивають ретроспективні посилання на попередні романи. Вчені згодом відновили ці скорочення та опублікували повне видання, але це видання Standard Ebooks відповідає оригінальному.",
+    "Завершуючи серію, Троллоп нарешті висловлює власний гіркий досвід парламентських виборів: «Парламентське оббивання порогів — не приємне заняття. Мабуть, нічого більш неприємного, більш брудного, більш відразливого для почуттів, більш суперечливого людській гідності, не можна й уявити». Цей опис часто пов’язують із власним досвідом Троллопа під час кампанії в Беверлі, де він балотувався як кандидат від лібералів у Східному Йоркширі. Незважаючи на огиду Троллопа до цього процесу та розчарування результатом, «Діти герцога» закінчуються поверненням герцога Омніума до влади та оптимістичним поглядом на політичну кар’єру наступного покоління."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anthony-trollope-the-eustace-diamonds",
@@ -2219,13 +2260,13 @@
    ],
    "versions": 1,
    "description": [
-    "Lady Eustace—more familiarly known as Lizzie—is very beautiful, very clever, and very rich. On closer inspection, she turns out also to be a “nasty, low, scheming, ill-conducted, dishonest little wretch.” Her calculated marriage to a wealthy but sickly young baronet brought her the wealth she desired, including a spectacular diamond necklace which she wore in the days before her husband’s demise. Upon his death, the lawyer for the estate is determined to recover it as a family heirloom. The young widow is equally determined to keep it as her own.",
-    "But just as Lizzie sought a life of ease by marrying money, so too there are those who see in Lady Eustace their opportunity to acquire riches along with the beautiful widow herself. Given the relentless, even fierce, legal forces she faces regarding the diamonds, Lizzie is also alert to the benefit she would enjoy from having a husband to support her. But which is it to be? The tedious Lord Fawn, who would bring a title? Her cousin and confidant, Frank Greystock, who is a member of Parliament but saddled with debt? Or the debonair but dubious Lord George de Bruce Carruthers? Or perhaps none of them!",
-    "Lizzie’s life of lies and calculation has echoes and mirrors in the novel’s subplots. She falls in with an unsavory and scheming set which includes a desperately ill-suited couple being driven towards a potentially disastrous marriage. Meanwhile, the love life of her childhood friend, the plain, poor, and pure Lucy Morris, seems to be the antithesis to Lizzie’s own.",
-    "Anthony Trollope felt real ambivalence about the growing interest in mystery novels, whose popularity was burgeoning as he sat down to write The Eustace Diamonds. Wilkie Collins’s The Moonstone had just been published to huge success, giving birth to the detective novel genre. Trollope would have none of it, and kept no secrets from his readers. That The Eustace Diamonds maintains a sense of drama and intrigue in spite of Trollope’s forthright narration is a testament to his skill as a storyteller.",
-    "There are also signs of Trollope plotting a future course for his Palliser series, of which The Eustace Diamonds is the third. Political life is not absent, but it is wholly subservient to the events that swirl around Lizzie and her companions. As the novel closes, Trollope winks at his readers, informing us that we haven’t seen the last of Lizzie Eustace yet."
+    "Леді Юстес, більш відома як Ліззі, дуже вродлива, дуже розумна і дуже багата. При ближчому розгляді виявляється, що вона також є «бридкою, низькою, підступною, нечесною, негідною маленькою мерзотницею». Її розрахований шлюб із заможним, але хворобливим молодим баронетом приніс їй багатство, якого вона прагнула, зокрема розкішне діамантове намисто, яке вона носила в дні перед смертю чоловіка. Після його смерті адвокат маєтку сповнений рішучості повернути його як родинну реліквію. Молода вдова так само сповнена рішучості залишити його собі.",
+    "Але так само, як Ліззі прагнула безтурботного життя, одружившись із багатим чоловіком, так і є ті, хто вбачає в леді Юстес свою можливість набути багатства разом із прекрасною вдовою. Враховуючи невпинні, навіть жорстокі, юридичні сили, з якими вона стикається щодо діамантів, Ліззі також усвідомлює вигоду, яку вона отримала б, маючи чоловіка, який би її підтримував. Але кого ж обрати? Нудного лорда Фоуна, який принесе титул? Свого кузена і довірену особу, Френка Ґрейстока, члена парламенту, але обтяженого боргами? Чи галантного, але сумнівного лорда Джорджа де Брюса Каррутерса? Чи, можливо, нікого з них!",
+    "Життя Ліззі, сповнене брехні та розрахунків, знаходить відголоски та відображення в сюжетних лініях роману. Вона потрапляє в сумнівне та підступне товариство, до якого входять відчайдушно невідповідна пара, яку штовхають до потенційно катастрофічного шлюбу. Тим часом любовне життя її подруги дитинства, непримітної, бідної та чистої Люсі Морріс, здається повною протилежністю власному життю Ліззі.",
+    "Ентоні Троллоп відчував справжню амбівалентність щодо зростаючого інтересу до детективних романів, чия популярність стрімко зростала, коли він сідав писати «Діаманти леді Юстес». Щойно було опубліковано «Місячний камінь» Вілкі Коллінза, який мав величезний успіх і започаткував жанр детективного роману. Троллоп не хотів мати з цим нічого спільного і не приховував від читачів жодних таємниць. Той факт, що «Діаманти леді Юстес» зберігають відчуття драми та інтриги, незважаючи на відверту розповідь Троллопа, є свідченням його майстерності як оповідача.",
+    "Також є ознаки того, що Троллоп планує подальший розвиток своєї серії про Паллісерів, третім романом якої є «Діаманти леді Юстес». Політичне життя не відсутнє, але воно цілком підпорядковане подіям, що вирують навколо Ліззі та її супутників. Наприкінці роману Троллоп підморгує своїм читачам, повідомляючи нам, що ми ще не бачили Ліззі Юстес востаннє."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "aristophanes-the-birds-the-athenian-society",
@@ -2265,11 +2306,11 @@
    ],
    "versions": 1,
    "description": [
-    "Two Athenians, lead by a crow and a jay sold to them as guides, have walked a long way away from their homeland because they’re fed up with its constant lawsuits. Finding the noble Epops, a talking hoopoe bird, they hatch a plan to join the birds in building a new city in the clouds where society will be better. The city, though, floating as it does in the sky, stops the smoke of the burnt sacrifices on the ground from reaching the gods in the heavens, and incurs their wrath.",
-    "The Birds, written in 414 BC, has most of Aristophanes’ common tropes: satire of the famous figures of Athens, puns and wordplay, and an unbelievable scenario. It’s regularly performed to this day, but its biggest impact in modern times is probably its contribution to the English language of the phrase “cloud cuckoo land,” a direct translation of the name the birds give their floating city.",
-    "This edition of The Birds is based on the unattributed translation and numerous annotations first published by The Athenian Society in 1912."
+    "Двоє афінян, ведені круком і сойкою, яких їм продали як провідників, пройшли довгий шлях від своєї батьківщини, бо їм набридли її постійні судові процеси. Знайшовши шляхетного Епопса, балакучого одуда, вони вигадують план приєднатися до птахів у будівництві нового міста в хмарах, де суспільство буде кращим. Однак місто, що пливе в небі, перешкоджає диму жертовних вогнищ на землі досягати богів на небесах, і накликає їхній гнів.",
+    "«Птахи», написані 414 року до н. е., містять більшість звичних тропів Арістофана: сатиру на відомих діячів Афін, каламбури та гру слів, а також неймовірний сценарій. Її й досі регулярно ставлять, але, мабуть, найбільший вплив у сучасні часи вона мала завдяки внеску в англійську мову фрази «cloud cuckoo land» — прямого перекладу назви, яку птахи дають своєму плавучому місту.",
+    "Це видання «Птахів» ґрунтується на перекладі без зазначення імені перекладача та численних примітках, уперше опублікованих Афінським товариством у 1912 році."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "archibald-alexander-a-day-at-a-time",
@@ -2305,10 +2346,10 @@
    ],
    "versions": 1,
    "description": [
-    "A Day at a Time, authored by Rev. Archibald Alexander in 1916, is a Christian devotional work set against the backdrop of World War I. This collection of daily meditations, crafted by a pastor, delves into themes of faith, morality, and spiritual introspection. Notably dedicated to the Admiral of the Grand Fleet of Great Britain, the book reflects the wartime context of its creation.",
-    "With its focus on timeless spiritual insights and the challenges of World War I, the book addresses the moral complexities individuals faced during this period. A Day at a Time also stands as a historical document, providing readers with a glimpse into the moral and spiritual atmosphere of the World War I era, offering solace and reflection amid turbulent times."
+    "«День за днем», написана преподобним Арчібальдом Александром у 1916 році, — це християнський збірник духовних роздумів, створений на тлі Першої світової війни. Ця збірка щоденних медитацій, написана пастором, заглиблюється в теми віри, моралі та духовного самоаналізу. Книга, присвячена адміралу Великого флоту Великої Британії, відображає воєнний контекст її створення.",
+    "Зосереджуючись на вічних духовних істинах і викликах Першої світової війни, книга порушує моральні дилеми, з якими стикалися люди в цей період. «День за днем» також є історичним документом, що дає читачам змогу зазирнути в моральну та духовну атмосферу епохи Першої світової війни, пропонуючи розраду та можливість для роздумів серед буремних часів."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "apollonius-of-rhodes-the-argonautica-arthur-s-wa",
@@ -2346,10 +2387,10 @@
    ],
    "versions": 1,
    "description": [
-    "The Argonautica is an epic mythical poem by Apollonius of Rhodes. The myth tells of how Jason and his crew of Argonauts sail to Kolchis at the far end of the world to retrieve the Golden Fleece. They face many dangers and ask the favor of the Greek gods to help them along the way. These gods induce Medea, a daughter of the king of Kolchis, to fall in love with Jason so that she will be bound to help him win the Fleece. The voyage takes the crew through the Hellespont to the Black Sea, and back out to further adventures around the Mediterranean. While the characters were already known to ancient audiences, this is the first known work to tell this particular story in full.",
-    "This edition was translated into English verse from ancient Greek by Arthur S. Way. Way states in his epilogue that this poem, written in the third century BC, is the one great epic between Homer and Virgil. When Apollonius wrote this story, it was thought by the literary elites in Alexandria that the era of epic poetry was over, and there was nothing left to write except for short, carefully polished works—certainly no attempt should be made to improve or expand on Homer. Yet this work became well known in the ancient world, and was used as inspiration by the later Latin writers."
+    "«Аргонавтика» — епічна міфічна поема Аполлонія Родоського. Міф розповідає про те, як Ясон і його команда аргонавтів пливуть до Колхіди, на край світу, щоб здобути Золоте руно. Вони стикаються з багатьма небезпеками та просять грецьких богів допомогти їм на цьому шляху. Ці боги змушують Медею, дочку царя Колхіди, закохатися в Ясона, щоб вона була зобов’язана допомогти йому здобути руно. Подорож веде команду через Геллеспонт до Чорного моря, а потім знову назустріч подальшим пригодам у Середземномор’ї. Хоча персонажі вже були відомі давній публіці, це перша відома праця, яка розповідає цю конкретну історію в повному обсязі.",
+    "Це видання перекладено англійським віршем з давньогрецької Артуром С. Веєм. У своєму епілозі Вей зазначає, що ця поема, написана в третьому столітті до нашої ери, є єдиним великим епосом між Гомером і Вергілієм. Коли Аполлоній писав цю історію, літературна еліта Александрії вважала, що епоха епічної поезії минула, і писати можна було лише короткі, ретельно відшліфовані твори, — безумовно, не варто було намагатися покращити чи розширити Гомера. Проте ця праця стала добре відомою в античному світі та надихнула пізніших латинських авторів."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anthony-trollope-short-fiction",
@@ -2387,13 +2428,13 @@
    ],
    "versions": 1,
    "description": [
-    "Most of the many novels by Anthony Trollope share a common feature: they are long books. Trollope was an energetic and productive writer in an energetic and productive age, and that in addition to his regular job as a highly placed civil servant in the postal service. The appearance of his first published short story coincided with his rise to prominence as a novelist with the popularity of Framley Parsonage.",
-    "In spite of this prodigious output, Trollope could struggle with the short story form. He was more at home in his novels, living in his imagination with his characters who were then patiently brought to life on the page. Still, as one of his modern editors notes, only rarely in his short stories does he seem to be “deliberately cramping his hand to work on a smaller canvas.”",
-    "In his autobiography, Trollope identifies a moment of encouragement to produce short stories. It came in a letter from William Makepeace Thackeray who was at the time editor of the Cornhill magazine. “You must have tossed a good deal about the world,” Thackeray wrote to Trollope, “and have countless sketches in your memory and your portfolio. Please to think if you can furbish up any of these besides a novel. When events occur, and you have a good lively tale, bear us in mind.” In fact, Trollope travelled the world negotiating postal treaties, and he used these exotic locations and odd experiences as the source of many of his shorter tales.",
-    "The range in this collection is remarkable. Some of the stories bear on current events, from the American Civil War, to inflation with the growing establishment of the gold standard. Some stories are bawdy, even burlesque in their humor; some dark with pathos and tragedy. A good number follow the trials of courtship, a theme familiar from his larger works. His “editor’s tales” have an autobiographical cast, depicting the travails of the aspiring writer. And among the very last of the short stories he wrote was one final return to the setting of Barsetshire, long since left behind after completing The Last Chronicle of Barset.",
-    "In all, Trollope published forty-three short stories, of which all but six appeared also in various anthologies during his lifetime. Of those six, two are not available in the public domain. The remaining forty-one are included in this collection, ordered by date of their first publication."
+    "Більшість численних романів Ентоні Троллопа мають спільну рису: це довгі книги. Троллоп був енергійним і плідним письменником в енергійну й плідну добу, і це попри його постійну роботу на високій посаді державного службовця в поштовій службі. Поява його першого опублікованого оповідання збіглася з його піднесенням до слави як романіста завдяки популярності «Фремлійського пасторату».",
+    "Попри такий величезний обсяг написаного, Троллоп міг мати труднощі з формою оповідання. Він почувався комфортніше у своїх романах, живучи у своїй уяві зі своїми персонажами, яких потім терпляче втілював у життя на сторінці. Проте, як зазначає один із його сучасних редакторів, лише зрідка в його оповіданнях здається, що він «навмисне стискає руку, щоб працювати на меншому полотні».",
+    "У своїй автобіографії Троллоп визначає момент заохочення до написання оповідань. Він надійшов у листі від Вільяма Мейкпіса Теккерея, який на той час був редактором журналу «Корнхілл». «Ви, мабуть, чимало поїздили світом, — писав Теккерей Троллопу, — і маєте незліченні замальовки у своїй пам’яті та портфелі. Будь ласка, подумайте, чи не зможете ви підготувати щось із цього, крім роману. Коли трапляються події, і у вас є добра, жвава історія, згадайте про нас». Насправді Троллоп об’їздив світ, укладаючи поштові угоди, і використовував ці екзотичні місця та дивні переживання як джерело багатьох своїх коротких оповідань.",
+    "Різноманітність у цій збірці вражає. Деякі з оповідань стосуються поточних подій, від Громадянської війни в Америці до інфляції з розвитком золотого стандарту. Деякі історії непристойні, навіть бурлескні за своїм гумором; деякі похмурі з пафосом і трагедією. Чимало з них розповідають про випробування залицяння, тема, добре знайома з його більших творів. Його «оповідання редактора» мають автобіографічний характер, зображуючи труднощі письменника-початківця. А серед останніх оповідань, які він написав, було ще одне повернення до місця дії Барсетшира, давно покинутого після завершення «Останньої хроніки Барсетшира».",
+    "Загалом Троллоп опублікував сорок три оповідання, з яких усе, крім шести, також з’являлися в різних антологіях за його життя. З тих шести двох немає у вільному доступі. Решта сорок одне включено до цієї збірки, розташовані за датою їх першої публікації."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anthony-trollope-the-claverings",
@@ -2431,13 +2472,13 @@
    ],
    "versions": 1,
    "description": [
-    "Harry Clavering is an able, ambitious, and attractive young man, son of a country vicar and cousin to a baronet. His love for the baronet’s beautiful sister-in-law is at first reciprocated, but then rebuffed as her own ambitions incline her towards marrying a wealthy but personally repellent earl. Harry licks his wounds, and seeks to make his own fortune by training for a career as a civil engineer.",
-    "While in the home of his new patrons, he meets the daughter of the head of his firm, a new love flourishes, and they become engaged. But the earl dies, and the widow, Harry’s first love, is now free—and also wealthy. Unaware of his new attachment, she seeks help from Harry, wondering whether the spark between them can be rekindled. It now transpires that Harry is also “fickle, vain, easily led, and almost as easily led to evil as to good.”",
-    "Like Trollope’s Phineas Finn, The Claverings includes strong and fully realized female characters. Lady Julia Ongar is the outstanding example here, the seemingly mercenary femme fatale whose conflicting choices, hopes, and spiritual struggles are so acutely portrayed that they prevent her from simply being a stereotypical predator.",
-    "Written between the last two Barchester books, The Claverings is among the very few other of Trollope’s works set in Barsetshire. The setting remains a subtle touch here: Harry’s clergyman father is annoyed by Bishop Proudie, the notorious prelate of the later Barchester series.",
-    "The Trollope scholar Michael Sadleir grouped The Claverings, along with Doctor Thorne and Sir Harry Hotspur of Humblethwaite, as Trollope’s “three faultless books.” Of The Claverings itself, he found it “as surely conceived as any book [Trollope] ever wrote,” marked by “qualities of sure-footed subtlety,” especially in the many and varied acute social observations it contains—from the most intimate and intense private dramas, to more awkward and even amusing public encounters. Like many of Trollope’s books, The Claverings is “not only readable, but perpetually re-readable.”"
+    "Гаррі Клеверінг — здібний, амбітний і привабливий молодий чоловік, син сільського вікарія та кузен баронета. Його кохання до вродливої невістки баронета спочатку зустрічає взаємність, але потім зазнає відмови, оскільки її власні амбіції схиляють її до шлюбу з багатим, але особисто неприємним графом. Гаррі зализує рани й намагається зробити власну кар’єру, навчаючись на інженера-будівельника.",
+    "Перебуваючи в домі своїх нових покровителів, він зустрічає доньку керівника своєї фірми, між ними спалахує нове кохання, і вони заручаються. Але граф помирає, і вдова, перше кохання Гаррі, тепер вільна — і також багата. Не знаючи про його нову прихильність, вона звертається по допомогу до Гаррі, розмірковуючи, чи можна відродити іскру між ними. Тепер з’ясовується, що Гаррі також «легковажний, марнославний, легко піддається впливу і майже так само легко схиляється до зла, як і до добра».",
+    "Як і в романі Троллопа «Фінеас Фінн», «Клеверінги» містять сильних і повноцінних жіночих персонажів. Леді Джулія Онгар — найяскравіший приклад тут, здавалося б, меркантильна фатальна жінка, чиї суперечливі вибори, надії та духовні вагання настільки гостро зображені, що не дозволяють їй бути просто стереотипною хижачкою.",
+    "Написаний між останніми двома книгами про Барчестер, «Клеверінги» є одним із небагатьох інших творів Троллопа, дія яких відбувається в Барсетширі. Місце дії тут залишається тонким штрихом: священник, батько Гаррі, роздратований єпископом Прауді, сумнозвісним прелатом пізніших романів про Барчестер.",
+    "Дослідник творчості Троллопа Майкл Седлер об’єднав «Клеверінгів», разом із «Доктором Торном» і «Сером Гаррі Готспуром з Гамблтуейта», як «три бездоганні книги» Троллопа. Про самі «Клеверінги» він зауважив, що вони «задумані так само впевнено, як і будь-яка інша книга [Троллопа]», відзначені «якостями безпомилкової тонкості», особливо в численних і різноманітних гострих соціальних спостереженнях, які вона містить, — від найінтимніших і найінтенсивніших приватних драм до більш незручних і навіть кумедних публічних зустрічей. Як і багато інших книг Троллопа, «Клеверінги» «не тільки читабельні, а й незмінно перечитувані»."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anthony-trollope-the-american-senator",
@@ -2475,12 +2516,12 @@
    ],
    "versions": 1,
    "description": [
-    "When John Morton returns to his rural English estate from a diplomatic posting in Washington, he returns not only with an American senator seeking to understand England, but also with a fiancée, the aristocratic beauty Arabella Trefoil. Morton’s return also brings him back into contact with his slightly older and estranged cousin, Reginald, who still resides in Dillsborough, their ancestral town.",
-    "Out of these elements, Trollope constructs a “chronicle of a winter at Dillsborough”—as the Senator of the title does not, in fact, take pride of place, which instead goes to the goings-on among residents of the town and its environs. As romantic intrigues unfold, elements of status, class, and wealth propel and dispel various attachments. The Senator acts as a foil to reflect on the absurdities of English life—somewhat tempered by the noble but headstrong character of the American.",
-    "As is so often the case with Trollope, some female characters are drawn with especial depth and clarity. Chief among these is Arabella Trefoil, whose heartless predatory pursuits of a husband are nonetheless depicted with some poignancy. Likewise, some minor characters—the wife of Dillsborough’s leading lawyer in particular—are nevertheless forcefully present.",
-    "Trollope wrote The American Senator between the last two installments of his political Palliser series, and a few characters from those novels make cameo appearances here. Trollope began writing the book while in Australia, and completed it at sea during the return voyage to England. Perhaps something of that distance contributes an ambivalence about life in his home country: so often marked by deep irrationalities, but so lovingly defended by the novel’s English protagonists."
+    "Коли Джон Мортон повертається до свого сільського маєтку в Англії після дипломатичної місії у Вашингтоні, він привозить із собою не лише американського сенатора, який прагне зрозуміти Англію, а й наречену, аристократичну красуню Арабеллу Тріфойл. Повернення Мортона також зводить його з трохи старшим і відчуженим кузеном Реджинальдом, який досі мешкає в Ділсборо, їхньому родинному містечку.",
+    "З цих елементів Троллоп будує «хроніку однієї зими в Ділсборо», адже сенатор, що дав назву твору, насправді не посідає чільне місце, яке натомість належить подіям, що розгортаються серед мешканців містечка та його околиць. У міру того, як розгортаються любовні інтриги, статус, клас і багатство рухають і розбивають різні прихильності. Сенатор виступає контрастним персонажем, що дає змогу поміркувати над абсурдністю англійського життя, дещо пом’якшеною шляхетним, але впертим характером американця.",
+    "Як це часто буває у Троллопа, деякі жіночі персонажі змальовані з особливою глибиною та виразністю. Серед них передусім Арабелла Тріфойл, чиї безсердечні хижацькі пошуки чоловіка все ж таки зображені з певною зворушливістю. Так само, деякі другорядні персонажі — зокрема, дружина провідного адвоката Ділсборо — все ж таки відчутно присутні.",
+    "Троллоп написав «Американського сенатора» між останніми двома частинами свого політичного циклу про Паллісерів, і тут з’являються епізодичні персонажі з тих романів. Троллоп почав писати книгу, перебуваючи в Австралії, і завершив її в морі під час зворотного рейсу до Англії. Можливо, саме ця дистанція зумовлює амбівалентність щодо життя у своїй рідній країні: так часто позначене глибокими ірраціональностями, але так любовно захищене англійськими героями роману."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anthony-trollope-phineas-redux",
@@ -2518,12 +2559,12 @@
    ],
    "versions": 1,
    "description": [
-    "At the end of Phineas Finn, the second of Anthony Trollope’s Palliser series, Phineas has abandoned his parliamentary career, accepted a sinecure in the civil service in Dublin, and married his Irish sweetheart. As Phineas Redux begins, he is a widower and tired of Dublin life.",
-    "Fortunately for him, his friends in London believe he might be enticed back to take a role as a member of Parliament in the face of the latest political crisis. Phineas answers the call—but all does not turn out as planned. His friends welcome him back, but even this involves serious social complications. And, it transpires, even the likable Phineas Finn has political enemies who wish to spoil his return to public life. Along the way, Phineas continues to deepen his understanding of both personal and public politics.",
-    "As in The Eustace Diamonds, Trollope weaves high drama into his plot, but refuses to keep secrets from his readers. Far from having a dampening effect on the tension, the focus of Trollope’s art directs his readers’ attention to the psychological conflicts that arise.",
-    "At this point in the series, something of Trollope’s own political disappointments begin to cast a shadow over the maneuvers and machinations of both local and parliamentary politics. There is still a nobility about public service, though, of which Trollope never loses sight, and which will play a larger role as the series moves towards its conclusion."
+    "Наприкінці «Фінеаса Фінна», другої частини серії Ентоні Троллопа про Паллізерів, Фінеас відмовився від парламентської кар’єри, прийняв оплачувану, але бездіяльну посаду в цивільній службі в Дубліні та одружився зі своєю ірландською коханою. З початком «Повернення Фінеаса» він овдовів і втомився від дублінського життя.",
+    "На щастя для нього, його друзі в Лондоні вважають, що його можна буде переконати повернутися до ролі члена парламенту в умовах останньої політичної кризи. Фінеас приймає цей заклик, але все не йде за планом. Друзі радо вітають його, але навіть це супроводжується серйозними соціальними ускладненнями. І, як з’ясовується, навіть приємний Фінеас Фінн має політичних ворогів, які прагнуть зіпсувати його повернення до публічного життя. По дорозі Фінеас продовжує поглиблювати своє розуміння як особистої, так і публічної політики.",
+    "Як і в «Діамантах Естас», Троллоп вплітає високу драму у свій сюжет, але відмовляється приховувати таємниці від своїх читачів. Замість того, щоб послаблювати напругу, фокус мистецтва Троллопа спрямовує увагу читачів на психологічні конфлікти, що виникають.",
+    "На цьому етапі серії певні політичні розчарування самого Троллопа починають відкидати тінь на маневри та інтриги як місцевої, так і парламентської політики. Проте, у публічній службі все ще є щось шляхетне, чого Троллоп ніколи не втрачає з поля зору, і що відіграватиме більшу роль, коли серія наближатиметься до свого завершення."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anthony-trollope-rachel-ray",
@@ -2561,11 +2602,11 @@
    ],
    "versions": 1,
    "description": [
-    "Both Rachel Ray’s mother and elder sister are widows. They live a quiet life in their rural village, under the shadow of the nearby town of Baslehurst. When Rachel’s attractions catch the eye of Luke Rowan—a young man recently arrived in town to develop a brewery in which he has a commercial interest—reactions are varied. Her friends are jealous, her pious sister affronted; and Luke’s status in the town suffers a blow. While the nature of Rachel’s attachment to Mr. Rowan provokes speculation, the affairs of others in the town run their own course.",
-    "Rachel Ray is a tale of obstacles to the course of true love, told in Anthony Trollope’s gentle and well-observed style. Yet Trollope laces this otherwise unexacting narrative with probing explorations of personal morals, religious integrity, and even political prejudice.",
-    "It might now seem remarkable that this innocuous novel should have been the focus of controversy when it was serialized, but Trollope’s capacity to display the potentially hypocritical elements in Christian morality drew the ire of certain prominent ministers. If anything, the controversy only fueled its commercial success after it was published in a single volume. Since then, its charms have won for it a continuing readership, appreciative of the deft and delicate strokes with which Trollope depicts a few moments in the life of a Devonshire town."
+    "І мати, і старша сестра Рейчел Рей є вдовами. Вони живуть тихим життям у своєму сільському селі, в тіні сусіднього містечка Бейзлгерст. Коли привабливість Рейчел привертає увагу Люка Рована — молодого чоловіка, який нещодавно приїхав до міста, щоб розвивати пивоварню, в якій він має комерційний інтерес, — реакції бувають різними. Її подруги заздрять, благочестива сестра обурена; а статус Люка в місті зазнає удару. Поки характер прихильності Рейчел до містера Рована викликає спекуляції, справи інших мешканців міста йдуть своїм звичаєм.",
+    "«Рейчел Рей» — це історія про перешкоди на шляху до справжнього кохання, розказана в лагідному та спостережливому стилі Ентоні Троллопа. Проте Троллоп присмачує цю інакше невибагливу розповідь глибокими роздумами про особисту мораль, релігійну чесність і навіть політичні упередження.",
+    "Можливо, зараз здасться дивним, що цей невинний роман викликав суперечки під час публікації в періодиці, але здатність Троллопа виявляти потенційно лицемірні елементи в християнській моралі викликала гнів певних відомих священнослужителів. Якщо вже на те пішло, суперечка лише підігріла його комерційний успіх після виходу окремим виданням. Відтоді його чарівність завоювала йому постійну читацьку аудиторію, яка цінує вправні та делікатні штрихи, якими Троллоп змальовує кілька миттєвостей із життя деванширського містечка."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anthony-trollope-phineas-finn",
@@ -2603,13 +2644,13 @@
    ],
    "versions": 1,
    "description": [
-    "High politics are not always centrally in view in Anthony Trollope’s Palliser novels, but parliamentary life comes to the fore throughout Phineas Finn, the second in the series.",
-    "The hero of the tale is the young son of an Irish country doctor, now attaining manhood and striking out in life. Although training for the Bar, he feels the lure of Parliament and manages to secure a seat. Blessed with good fortune, “comely inside and out,” and pleasant company to both women and men, he begins to climb the ladder. Along with his undoubted triumphs there come also palpable failures—social as well as political. Leaving behind a sweetheart in Ireland, he encounters women of high status and fashion in London who place their own claims on his heart.",
-    "While Phineas is clearly the hero of the novel bearing his name, the lives of a number of remarkable women become intertwined with his own, each of whom he loves, after a fashion. The portrait of Lady Laura Standish—who serves as his political muse as well—is especially poignantly drawn, while Violet Effingham and the somewhat mysterious Madame Max Goesler each have an individuated strength and depth of character. Each, too, mirrors in different ways the dilemma faced by Phineas in his political career: whether it is better to be subservient and “succeed,” or maintain independence and risk being an outcast.",
-    "The writing of Phineas Finn coincided with Trollope’s own political awakening and aspirations. While working on this novel, he was also composing a memoir of Lord Palmerston, the Prime Minister who had died in office only a couple years previously. (The memoir remained unpublished until 1882.) By this point in his mid fifties, Trollope made his own attempt to secure a seat as a member of Parliament in 1868, failed, and was scarred by the experience. The literary critic Michael Sadleir characterized Trollope’s parliamentary fiction as showing a “preoccupation with political society [but] indifference to political theory,” perhaps unfairly. Especially in the character of Mr. Monk, Phineas’s chief political mentor, much wisdom for parliamentary life is imparted.",
-    "Trollope’s political failure does not yet cast a shadow on the optimism which pervades Phineas Finn. The novelist’s own views would ripen along with those of his characters as the series took shape. Still, in his autobiography Trollope was able to declare, “Phineas Finn, I certainly think, was successful from first to last.”"
+    "Висока політика не завжди перебуває в центрі уваги в паллісерівських романах Ентоні Троллопа, але парламентське життя виходить на перший план протягом усього роману «Фінеас Фінн», другого в серії.",
+    "Герой оповіді — молодий син ірландського сільського лікаря, який тепер досягає повноліття та вирушає в самостійне життя. Хоча він навчається на адвоката, його вабить парламент, і йому вдається здобути місце в ньому. Обдарований щасливою долею, «вродливий і всередині, і зовні», приємний у товаристві як для жінок, так і для чоловіків, він починає підійматися щаблями кар’єри. Разом з безсумнівними тріумфами приходять і відчутні невдачі — як у суспільному, так і в політичному житті. Залишивши кохану в Ірландії, він зустрічає в Лондоні жінок високого статусу та моди, які також претендують на його серце.",
+    "Хоча Фінеас, безперечно, є героєм роману, що носить його ім’я, життя багатьох видатних жінок переплітається з його власним, кожну з яких він, так чи інакше, кохає. Особливо проникливо змальовано портрет леді Лаури Стендіш, яка також слугує його політичною музою, а Вайолет Ефінґем і дещо загадкова мадам Макс Ґьослер кожна має індивідуальну силу та глибину характеру. Кожна з них також по-різному відображає дилему, з якою стикається Фінеас у своїй політичній кар’єрі: чи краще бути покірним і «домогтися успіху», чи зберегти незалежність і ризикувати стати вигнанцем.",
+    "Написання «Фінеаса Фіна» збіглося з власним політичним пробудженням і прагненнями Троллопа. Працюючи над цим романом, він також складав мемуари лорда Пальмерстона, прем’єр-міністра, який помер на посаді лише кілька років тому. (Мемуари залишалися неопублікованими до 1882 року.) На той час, у середині п’ятдесятих, Троллоп сам спробував здобути місце в парламенті в 1868 році, зазнав невдачі та був травмований цим досвідом. Літературний критик Майкл Седлер охарактеризував парламентську прозу Троллопа як таку, що демонструє «заклопотаність політичним суспільством, але байдужість до політичної теорії», можливо, несправедливо. Особливо в образі містера Монка, головного політичного наставника Фінеаса, передається чимало мудрості щодо парламентського життя.",
+    "Політична невдача Троллопа ще не затьмарює оптимізму, який пронизує «Фінеаса Фіна». Погляди самого романіста зріли разом із поглядами його персонажів, коли серія набувала форми. Проте у своїй автобіографії Троллоп зміг заявити: «Фінеас Фін, я безперечно думаю, був успішним від початку до кінця»."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anthony-trollope-orley-farm",
@@ -2647,12 +2688,12 @@
    ],
    "versions": 1,
    "description": [
-    "When the elderly magnate Sir Joseph Mason died, he left behind a very young widow and their little boy. This was his second marriage, the children by his first wife being fully grown with families of their own. He left his main Yorkshire estate to his eldest son, also Joseph Mason, but a codicil to his will left his town estate, Orley Farm, to the infant son of his second marriage. The eldest son believed his father intended to leave him the full estate, however, and the matter was taken up in court. The codicil was proved, despite irregularities, and Orley Farm became the home of Lady Mason and her boy, Lucius.",
-    "This is the state of affairs as Orley Farm begins, with Lucius now coming of age and taking possession of his inheritance. Owing to his own ambitious and stern personality—something of a Mason family trait—he claims back some acres that a local solicitor had been managing. The aggrieved solicitor cannot let matters rest, goes back over old papers, and discovers evidence which he believes demonstrates that the eldest son, Joseph Mason, had been in the right all along.",
-    "This sets in motion the main plot of the novel, declared already in its opening paragraph. But the plot thickens nicely and, as the legal case develops, a number of subplots emerge. The neighboring gentry, the lawyers, the judges, the witnesses—these each have their own tales to tell, and across generations: both the older ones who remember the original case, and the younger ones (contemporaries of Lucius Mason himself) embarking on adult life, with hopes and ideals of their own.",
-    "As ever, Trollope will not (and, it appears, cannot) keep secrets from his readers. The inherent drama of “Did she? or didn’t she?” is of little concern to Trollope’s crafting of the plot. In his autobiography he expresses some regret that he didn’t withhold a little more from the reader to heighten the drama, although he was pleased overall with the story itself. Despite this, his chief gifts as a novelist reach maturity with Orley Farm—his insight into human nature in particular—and these gifts have ample scope for expression in a novel deeply engaged in the great themes of sin and forgiveness, greed and avarice, truth and justice. It’s no wonder that C. P. Snow includes Orley Farm as one of his recommended entry points into Trollope’s vast body of work."
+    "Коли помер старий багатій сер Джозеф Мейсон, він залишив по собі дуже молоду вдову та їхнього маленького сина. Це був його другий шлюб, діти від першої дружини вже виросли й мали власні родини. Свій головний маєток у Йоркширі він заповів старшому синові, теж Джозефу Мейсону, але кодицил до заповіту залишав його міський маєток, Орлі-Фарм, малолітньому синові від другого шлюбу. Старший син вважав, що батько мав намір заповiсти йому весь маєток, і справу було передано до суду. Кодицил було визнано дійсним, незважаючи на невідповідності, і Орлі-Фарм став домом леді Мейсон та її сина Луціуса.",
+    "Ось такий стан справ на початку роману «Орлі-Фарм», коли Луціус досягає повноліття й вступає у володіння своїм спадком. Через свій амбітний і суворий характер — дещо властивий родині Мейсонів — він повертає собі кілька акрів землі, якими керував місцевий повірений. Ображений повірений не може залишити справу так, перебирає старі папери й знаходить докази, які, на його думку, свідчать, що старший син, Джозеф Мейсон, мав рацію від самого початку.",
+    "Це запускає основний сюжет роману, проголошений вже в його вступному абзаці. Але сюжет вдало ускладнюється, і в міру розвитку судової справи виникає низка побічних ліній. Сусідні землевласники, адвокати, судді, свідки — кожен має власну історію, і це історії різних поколінь: як старших, які пам’ятають оригінальну справу, так і молодших (ровесників самого Луціуса Мейсона), які починають доросле життя, сповнені власних надій та ідеалів.",
+    "Як завжди, Троллоп не (і, здається, не може) приховувати таємниці від своїх читачів. Притаманна драма «Чи вона це зробила, чи ні?» мало турбує Троллопа в побудові сюжету. У своїй автобіографії він висловлює деякий жаль, що не приховав від читача трохи більше, щоб посилити драматизм, хоча загалом був задоволений самою історією. Попри це, головні таланти Троллопа як романіста досягають зрілості в «Орлі-Фарм» — зокрема, його проникливість у людську природу, — і ці таланти мають широкі можливості для вираження в романі, глибоко залученому до великих тем гріха й прощення, жадібності й користолюбства, правди та справедливості. Не дивно, що Ч. П. Сноу включає «Орлі-Фарм» до числа рекомендованих ним точок входу в величезний доробок Троллопа."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anthony-trollope-framley-parsonage",
@@ -2690,13 +2731,13 @@
    ],
    "versions": 1,
    "description": [
-    "Framley Parsonage is the fourth novel in Trollope’s Chronicles of Barsetshire series. Originally a serial, it was first published as a book in 1861, and it has since been praised for its unsentimental depiction of the lives of middle-class people in the mid-Victorian era.",
-    "As with the other books in the series, Framley Parsonage is set in the fictious English county of Barsetshire, and deals with the doings of a variety of families and characters who live in the region, several of whom have appeared in the previous books; but it primarily concerns the young Reverend Mark Robarts.",
-    "Robarts has been appointed as vicar of the parish of Framley through the patronage of Lady Lufton of Framley Court, the mother of his long-time friend Ludovic, now Lord Lufton. After he and his wife Fanny take up residence in Framley Parsonage, Robarts is led into the society of some loose-living aristocrats through his friendship with Ludovic. Robarts eventually finds himself weakly consenting to his name being included on a bill for a loan to one of his new connections, Sowerby. By so doing, he becomes liable for debts he cannot possibly satisfy.",
-    "An important secondary thread involves Mark Robarts’ sister Lucy, who after their father’s death comes to live with her brother’s family at the parsonage. Through them, she becomes acquainted with Lady Lufton and her son Ludovic, and romantic complications ensue.",
-    "Framley Parsonage was originally published anonymously in serial form in Cornhill Magazine, and such was its popularity that during its publication a hysterical young woman apparently tried to gain notoriety in her country town by claiming to be its author. “The real writer,” we are told, “dealt very gently with the pretender.”"
+    "Фремлійська парафія — четвертий роман із серії «Хроніки Барсетширу» Троллопа. Спочатку він виходив окремими випусками, а в 1861 році був опублікований як книга. Відтоді його хвалять за безпристрасне зображення життя людей середнього класу в середині вікторіанської епохи.",
+    "Як і інші книги серії, «Фремлійська парафія» розгортається у вигаданому англійському графстві Барсетшир і розповідає про життя різних родин та персонажів, які мешкають у цьому регіоні, дехто з яких з’являвся в попередніх книгах; але головним чином вона стосується молодого преподобного Марка Робартса.",
+    "Робартса призначено вікарієм парафії Фремлі за протекцією леді Люфтон із Фремлійського двору, матері його давнього друга Людовіка, тепер лорда Люфтона. Після того як він і його дружина Фанні оселяються у Фремлійській парафії, Робартса втягують у товариство деяких легковажних аристократів через його дружбу з Людовіком. Зрештою Робартс слабко погоджується, щоб його ім’я було внесене до векселя на позику для одного зі своїх нових знайомих, Совербі. Так він стає відповідальним за борги, які не може сплатити.",
+    "Важлива другорядна сюжетна лінія стосується сестри Марка Робартса Люсі, яка після смерті батька приїжджає жити до родини брата в парафіяльний будинок. Через них вона знайомиться з леді Люфтон та її сином Людовіком, і виникають романтичні ускладнення.",
+    "«Фремлійська парафія» спочатку була опублікована анонімно у вигляді серії в журналі «Корнгіл», і її популярність була настільки великою, що під час публікації якась істерична молода жінка, очевидно, намагалася здобути сумнівну славу у своєму провінційному містечку, заявивши, що вона є її автором. «Справжній автор, — розповідають нам, — дуже делікатно поставився до самозванки»."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anthony-trollope-harry-heathcote-of-gangoil",
@@ -2734,11 +2775,11 @@
    ],
    "versions": 1,
    "description": [
-    "Harry Heathcote is a young immigrant “squatter,” farming thousands of acres in Queensland, Australia. His strong personality wins the loyalty of friends and family. But that same imperious nature makes him enemies, too, who would like nothing more than to see him ruined. As Christmas approaches, the conditions for his ruin arise naturally in the intense, scorching heat of a southern hemisphere summer. His enemies, however, spot an opportunity to give nature a helping hand. Their sharp conflict contrasts with a muted romantic subplot—but even here, Heathcote’s tone and temper complicate the path of true love.",
-    "An invitation to produce a “Christmas story” came while Anthony Trollope was writing The Way We Live Now. Harry Heathcote was the result, fulfilling the brief, but without the “humbug” that Trollope believed marred too much writing in that genre.",
-    "Harry Heathcote is one of Trollope’s shorter novels, but still displays his sharp psychological insight into his leading characters, and his capacity to produce natural dialog. It also draws on his first-hand knowledge of his son’s experience of farming in Australia, observed during Trollope’s extended tour of the Antipodes in 1871."
+    "Гаррі Гіткот — молодий іммігрант, «сквотер», який обробляє тисячі акрів у Квінсленді, Австралія. Його сильна особистість завойовує відданість друзів і родини. Але та сама владна вдача наживає йому й ворогів, які нічого більше не бажають, ніж його розорення. З наближенням Різдва умови для його краху природно виникають у спекотній, палючій спеці південно-австралійського літа. Проте його вороги вбачають можливість допомогти природі. Їхній гострий конфлікт контрастує з приглушеним романтичним підсюжетом, але навіть тут тон і темперамент Гіткота ускладнюють шлях до справжнього кохання.",
+    "Запрошення написати «різдвяну історію» надійшло, коли Ентоні Троллоп працював над романом «Так ми живемо». Гаррі Гіткот став результатом, виконавши завдання, але без того «лицемірства», яке, на думку Троллопа, псувало надто багато творів цього жанру.",
+    "«Гаррі Гіткот» — один із коротших романів Троллопа, але він усе одно демонструє його гострий психологічний погляд на головних героїв і його вміння створювати природний діалог. Він також спирається на його особистий досвід, отриманий від сина, який займався фермерством в Австралії, що Троллоп спостерігав під час свого тривалого турне Антиподами у 1871 році."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anthony-trollope-dr-wortles-school",
@@ -2776,10 +2817,10 @@
    ],
    "versions": 1,
    "description": [
-    "Dr. Wortle, village rector and headmaster, needs a respectable married couple to serve as assistant master and matron of the school he runs. Mr. and Mrs. Peacocke seem to be the perfect candidates, and soon settle into life in the quiet town of Bowick. But in a society where reputation is everything, rumors about their past cause a scandal that threatens to upend the Doctor’s quiet life.",
-    "In this 1879 novel, written just three years before Trollope’s death, Trollope uses the Doctor’s predicament to explore the difficult choices that must be made when rigid social and moral codes stand in conflict with personal integrity and simple human compassion."
+    "Доктор Вортл, сільський пастор і директор школи, потребує поважної подружньої пари на посади помічника вчителя та виховательки в школі, якою він керує. Пан і пані Пікок здаються ідеальними кандидатами й незабаром облаштовуються в тихому містечку Бовік. Але в суспільстві, де репутація — це все, чутки про їхнє минуле спричиняють скандал, що загрожує зруйнувати спокійне життя доктора.",
+    "У цьому романі 1879 року, написаному лише за три роки до смерті Троллопа, автор використовує скрутне становище доктора, щоб дослідити важкий вибір, який доводиться робити, коли суворі соціальні та моральні кодекси вступають у конфлікт з особистою чесністю та звичайною людською добротою."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anthony-trollope-cousin-henry",
@@ -2817,10 +2858,10 @@
    ],
    "versions": 1,
    "description": [
-    "As an old squire approaches his death, he vacillates over how to leave his substantial property: to the niece he loves, or to the nephew he despises? A will is made in favor of the nephew, following the squire’s sense of duty. But during the young man’s visit to the estate, the squire’s revulsion makes him produce a new will in favor of his niece. After his funeral, the earlier will is found among his papers, but not the later one. Cousin Henry takes his place as the new squire under a cloud, and worse—as it transpires that, unknown to anyone else, he alone knows where the later will is hidden. Too weak to destroy the will, and too greedy to disclose its existence, he descends into misery as the lawyers close in.",
-    "Anthony Trollope’s later fiction is marked by his keen interest in the psychology of his characters, what Michael Sadleir called his “novels of the mind.” In Cousin Henry, the plot is simple, but the psychological is paramount. The inner life of each of the leading characters is laid bare under Trollope’s pen: not only the unfortunate Cousin Henry, but equally his proud and imperious rival, Isabel, and the indefatigable lawyer, Mr. Apjohn."
+    "Коли старий сквайр наближається до смерті, він вагається, як розпорядитися своїм чималим майном: віддати його племінниці, яку любить, чи племіннику, якого зневажає? Заповіт складається на користь племінника, згідно з почуттям обов’язку сквайра. Але під час візиту молодого чоловіка до маєтку, відраза сквайра змушує його скласти новий заповіт на користь племінниці. Після похорону серед його паперів знаходять перший заповіт, але не другий. Кузен Генрі займає місце нового сквайра під підозрою, та ще гірше — виявляється, що, невідомо нікому іншому, лише він знає, де заховано другий заповіт. Заслабкий, щоб знищити заповіт, і занадто жадібний, щоб розкрити його існування, він поринає в нещастя, коли адвокати починають його переслідувати.",
+    "Пізніша проза Ентоні Троллопа позначена його пильним інтересом до психології своїх персонажів, тим, що Майкл Седлер назвав його «романами розуму». У «Кузені Генрі» сюжет простий, але психологічний аспект є найважливішим. Внутрішнє життя кожного з головних героїв розкривається під пером Троллопа: не лише нещасного кузена Генрі, але й його гордої та владної суперниці Ізабель, і невсипущого адвоката містера Епджона."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anthony-hope-the-prisoner-of-zenda",
@@ -2858,12 +2899,12 @@
    ],
    "versions": 1,
    "description": [
-    "The Prisoner of Zenda by Anthony Hope is an adventure novel first published in 1894 that takes place in the fictional Kingdom of Ruritania.",
-    "It tells the story of Rudolph Rassendyll, who is, because of past indiscretions in the family and unbeknownst to him, the near twin of King Rudolph V of Ruritania. Labeled a ne’er-do-well by his sister-in-law, young Rudolph determines to escape his family and secretly travel to Ruritania for the coronation of his distant relative. But when the king is drugged and abducted on the eve of this ceremony, young Rassendyll is convinced to take his place to try and save the day.",
-    "But things don’t go as planned as the conspirators fail to reckon with the king’s brother, the dastardly Duke of Strelsau, or his fiancée, the beautiful Princess Flavia. What follows is a tale of bravery, sacrifice and love, filled with romance and feats of derring-do that still stands the test of time.",
-    "The Prisoner of Zenda was Hope’s most famous novel and achieved instant success. Such was the impact of this novel that the setting of Ruritania became famous in its own right as the generic term referring to romantic stories set in fictional central European countries. It went on to spawn numerous adaptations, retellings and homages. Anthony Hope wrote a sequel in 1898 called Rupert of Hentzau but it never achieved the success of the original."
+    "«В’язень Зенди» Ентоні Гоупа — пригодницький роман, уперше опублікований 1894 року, дія якого відбувається у вигаданому королівстві Руританія.",
+    "У романі йдеться про Рудольфа Расенділла, який через колишні родинні витівки та без його відома є майже повною копією короля Рудольфа V Руританії. Названий неробою своєю зовицею, молодий Рудольф вирішує втекти з родини та таємно вирушити до Руританії на коронацію свого далекого родича. Але коли короля накачують наркотиками та викрадають напередодні цієї церемонії, молодого Расенділла переконують зайняти його місце, щоб спробувати врятувати ситуацію.",
+    "Проте все йде не за планом, адже змовники не врахували короля брата, підступного герцога Стрельзау, та його наречену, прекрасну принцесу Флавію. Далі розгортається історія про мужність, самопожертву та кохання, сповнена романтики й героїчних вчинків, яка досі витримує випробування часом.",
+    "«В’язень Зенди» став найвідомішим романом Гоупа та здобув миттєвий успіх. Настільки великим був вплив цього твору, що Руританія стала знаменитою сама по собі як загальний термін, що позначає романтичні історії, дія яких відбувається у вигаданих центральноєвропейських країнах. Згодом з’явилася безліч екранізацій, переказів та пародій. Ентоні Гоуп написав продовження у 1898 році під назвою «Руперт із Генцау», але воно так і не досягло успіху оригіналу."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anthony-berkeley-the-poisoned-chocolates-case",
@@ -2901,11 +2942,11 @@
    ],
    "versions": 1,
    "description": [
-    "The noted amateur detective Roger Sheringham has formed his own private club of “criminologists.” As a challenge for this august group, he proposes that they individually attempt to solve a murder that has baffled Scotland Yard: the death of wealthy businessman Graham Bendix’s wife after he presented her a box of poisoned chocolates. The mystery lies in the fact that Bendix only got those chocolates by chance at his club from Sir Eustace Pennefather, a notorious man about town.",
-    "Rather than the six members of the Crimes Circle converging on a single criminal, each one arrives at a completely different solution to the same murder.",
-    "Anthony Berkeley’s artifice of forming a club for his amateur detectives in this mystery anticipated in real life the foundation the following year of the famous Detection Club, of which he was a founding member. The Poisoned Chocolates Case is considered one of the classics of the Golden Age of detective fiction."
+    "Відомий детектив-аматор Роджер Шерінгем створив власний приватний клуб «кримінологів». Як виклик для цієї поважної групи, він пропонує їм індивідуально спробувати розплутати вбивство, яке спантеличило Скотланд-Ярд: смерть дружини заможного бізнесмена Грема Бендікса після того, як він подарував їй коробку отруєних цукерок. Загадка полягає в тому, що Бендікс отримав ці цукерки випадково у своєму клубі від сера Юстеса Пеннефазера, відомого світського лева.",
+    "Замість того, щоб шість членів «Кримінального кола» зійшлися на єдиному злочинцеві, кожен з них доходить до цілком іншого розв’язання одного й того ж убивства.",
+    "Художній прийом Ентоні Берклі, який полягав у створенні клубу для своїх детективів-аматорів у цій таємниці, передбачив у реальному житті заснування наступного року знаменитого Детективного клубу, одним із засновників якого він був. «Справа з отруєними цукерками» вважається одним із класичних творів «золотого віку» детективної літератури."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anthony-berkeley-the-layton-court-mystery",
@@ -2943,11 +2984,11 @@
    ],
    "versions": 1,
    "description": [
-    "The Layton Court Mystery introduces best friends Roger Sheringham and Alexander “Alec” Grierson, who join a distinguished roster of London society guests at the country estate of wealthy bachelor Victor Stanworth. The retreat takes a grim turn when Stanworth is discovered dead in his study with a gunshot wound to the head. At first glance, the scene suggests suicide: the study is locked from the inside, there are no signs of forced entry, and nothing unusual was reported the night before. Yet Roger, ever suspicious of neat explanations, sees inconsistencies everywhere he looks. Convinced that something is amiss, he recruits Alec to help him search for clues.",
-    "Anthony Berkeley originally published The Layton Court Mystery anonymously; its modest success launched Berkeley’s career. More importantly, it introduced Roger Sheringham, the amateur sleuth who would become Berkeley’s signature creation.",
-    "Readers new to Berkeley may find The Layton Court Mystery refreshingly brisk compared to many of its contemporaries. The setting functions primarily as a backdrop, established efficiently so the plot can take center stage; the dialogue moves quickly. Berkeley’s most delightful innovation, however, is his use of humor. Rather than presenting Sheringham as an infallible genius, he allows his protagonist to stumble—often spectacularly. Roger’s ego and overconfidence frequently lead him astray, and Alec’s occasioned exasperation towards Roger’s idiosyncrasies provides a perfect counterbalance. Their playful habit of calling each other “Roger Holmes” and “Alec Watson” underscores a self-aware charm hardly seen in other mysteries of the time."
+    "Таємниця маєтку Лейтон-Корт знайомить нас із найкращими друзями Роджером Шерінгемом та Александром «Алеком» Ґрірсоном, які приєднуються до поважного товариства лондонських гостей у заміському маєтку заможного холостяка Віктора Стенворта. Відпочинок набуває похмурого забарвлення, коли Стенворта знаходять мертвим у своєму кабінеті з вогнепальним пораненням у голову. На перший погляд, сцена натякає на самогубство: кабінет замкнений зсередини, немає жодних ознак зламу, і нічого незвичайного не повідомлялося попередньої ночі. Проте Роджер, завжди підозрілий до простих пояснень, бачить невідповідності всюди, куди не гляне. Переконаний, що щось не так, він залучає Алека, щоб той допоміг йому шукати зачіпки.",
+    "Ентоні Берклі спочатку опублікував «Таємницю маєтку Лейтон-Корт» анонімно; її скромний успіх започаткував кар’єру Берклі. Важливіше те, що він представив Роджера Шерінгема, детектива-аматора, який став візитівкою Берклі.",
+    "Читачі, які вперше знайомляться з Берклі, можуть знайти «Таємницю маєтку Лейтон-Корт» приємно динамічною порівняно з багатьма її сучасниками. Місце дії слугує переважно тлом, швидко встановлюється, щоб сюжет міг вийти на перший план; діалоги рухаються жваво. Проте найприємнішою новацією Берклі є використання гумору. Замість того, щоб представляти Шерінгема як безпомилкового генія, він дозволяє своєму героєві помилятися — часто досить ефектно. Его Роджера та його надмірна самовпевненість нерідко збивають його зі шляху, а часом роздратування Алека через дивацтва Роджера забезпечує ідеальний баланс. Їхня грайлива звичка називати один одного «Роджером Голмсом» та «Алеком Вотсоном» підкреслює самоусвідомлену чарівність, яку рідко можна зустріти в інших детективах того часу."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anne-parrish-the-perennial-bachelor",
@@ -2985,10 +3026,10 @@
    ],
    "versions": 1,
    "description": [
-    "The Campion family of Delaware is living a genteel existence, even after the sudden, unexpected death of the family patriarch. When the family’s first son, Victor, is born, he’s doted on by his mother and three sisters. But as the days turn to decades the family’s devotion to Victor, and their hopes that he’ll be the key to their entrance into Gilded Age society, robs them of their own chances for happiness. Victor grows into a man of charm and social promise but little real urgency, drifting through opportunities and relationships while remaining the unquestioned center of the household. In the end, the Campions are left to confront the consequences of a life organized around possibility rather than fulfillment.",
-    "The Perennial Bachelor is Anne Parrish’s most acclaimed novel. It won the Harper Novel Prize in 1925, and was one of the top ten most popular books of the year."
+    "Родина Кемпіонів із Делаверу живе заможно, навіть після раптової, несподіваної смерті патріарха. Коли в родині народжується первісток, Віктор, його обожнює мати та три сестри. Але з плином днів, що перетворюються на десятиліття, відданість родини Вікторові та їхні сподівання, що він стане ключем до їхнього входження у вище товариство Золотої доби, позбавляють їх самих шансу на щастя. Віктор виростає в чоловіка, сповненого чарівності та соціальних перспектив, але без справжньої наполегливості, марнуючи можливості та стосунки, залишаючись незаперечним центром родини. Зрештою, Кемпіони змушені зіткнутися з наслідками життя, організованого навколо можливостей, а не здійснення.",
+    "«Вічний холостяк» — найвідоміший роман Енн Перріш. У 1925 році він отримав премію Harper Novel Prize і ввійшов до десятки найпопулярніших книг року."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anna-katharine-green-the-leavenworth-case",
@@ -3026,11 +3067,11 @@
    ],
    "versions": 1,
    "description": [
-    "Horatio Leavenworth, a wealthy and widowed philanthropist, raises his two beautiful orphaned nieces, Mary and Eleanore. One of the cousins, Mary, is his designated heir. When Mr. Leavenworth is murdered in mysterious circumstances, a young lawyer is called upon to support the distraught cousins. At the coroner’s inquest it becomes clear that the perpetrator can only be a member of the household—but no positive evidence is found to incriminate anyone. As the investigating detective digs in, the lawyer, Mr. Raymond, becomes ever more deeply embroiled.",
-    "The Leavenworth Case is Anna Katharine Green’s first novel, and quickly became a best-seller. Among the very earliest women to write mystery novels, Green’s expert handling of legal details enhanced her reputation and contributed to this novel being widely admired. “Have I read The Leavenworth Case?” Wilkie Collins wrote to Green’s American publisher, “I have read it through at one sitting.”",
-    "The Leavenworth Case is also notable for having launched the career of the character Ebenezer Gryce, one of the first “series” detectives, years before his more famous English counterpart, Sherlock Holmes. He appears in a dozen of Green’s later whodunits."
+    "Гораціо Лівенворт, заможний і овдовілий філантроп, виховує двох своїх прекрасних племінниць-сиріт, Мері та Елеонору. Одна з кузин, Мері, є його призначеною спадкоємицею. Коли містера Лівенворта вбивають за таємничих обставин, молодого адвоката викликають, щоб підтримати засмучених кузин. На судовому розслідуванні стає зрозуміло, що злочинець може бути лише членом родини, але не знаходять жодних доказів, які б викрили когось. У міру того, як детектив, що веде розслідування, копає глибше, адвокат, містер Реймонд, дедалі більше втягується в цю справу.",
+    "«Справа Лівенворта» — перший роман Анни Кетрін Ґрін, який швидко став бестселером. Серед перших жінок, які почали писати детективні романи, Ґрін здобула репутацію завдяки майстерному володінню юридичними деталями, що сприяло широкому визнанню цього твору. «Чи я читав «Справу Лівенворта»?» — написав Вілкі Коллінз американському видавцеві Ґрін. — «Я прочитав її на одному подиху».",
+    "«Справа Лівенворта» також примітна тим, що започаткувала кар’єру персонажа Ебенезера Ґрайса, одного з перших детективів, які з’являються в серії романів, за кілька років до його більш відомого англійського колеги Шерлока Холмса. Він з’являється у дюжині пізніших детективних романів Ґрін."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anne-bronte-agnes-grey",
@@ -3068,10 +3109,10 @@
    ],
    "versions": 1,
    "description": [
-    "Agnes Grey, published in the month of December, 1847, is the debut novel of Anne Brontë, writing under the pen name of Acton Bell. Written largely based on Anne’s own personal experiences as a governess, the novel tries to highlight what a governess’ work entailed in the 1800s and the consequences it had on the protagonist.",
-    "Agnes, an eager young woman, tired of being treated as the youngest and filled with overwhelming ambition, takes on work as a governess for the rich and cruel Bloomfields. The unprecedented and abysmal depravity with which she is treated renders her lonely and isolated, missing her family, wanting to go back home."
+    "«Еґнес Ґрей», опублікований у грудні 1847 року, є дебютним романом Енн Бронте, яка писала під псевдонімом Ектон Белл. Здебільшого заснований на особистому досвіді Енн як гувернантки, роман намагається висвітлити, що передбачала робота гувернантки у 1800-х роках і які наслідки вона мала для головної героїні.",
+    "Еґнес, молода й енергійна жінка, стомлена тим, що до неї ставляться як до найменшої, сповнена нестримних амбіцій, береться за роботу гувернантки в заможній і жорстокій родині Блумфілдів. Безпрецедентна й жахлива зневага, з якою до неї ставляться, робить її самотньою та ізольованою, вона сумує за родиною, хоче повернутися додому."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anna-katharine-green-the-sword-of-damocles",
@@ -3109,10 +3150,10 @@
    ],
    "versions": 1,
    "description": [
-    "Edward is a successful businessman and president of a bank—but his success is founded on a secret that leaves him haunted and guilt-ridden. When the exposure of this secret threatens to undo the life of his nephew Bertram, he wrestles with how to maintain his honor while accepting the consequences of his past decisions.",
-    "This is the third in Anna Katharine Green’s Detective Gryce series, but in this story, Detective Gryce plays a minor role and isn’t involved in the central mystery. Instead, the novel focuses on themes of guilt, repentance, redemption, mercy, and, of course, the main characters’ love interests."
+    "Едвард — успішний бізнесмен і президент банку, але його успіх ґрунтується на таємниці, яка переслідує його та мучить почуттям провини. Коли розкриття цієї таємниці загрожує зруйнувати життя його племінника Бертрама, він бореться з тим, як зберегти свою честь, водночас приймаючи наслідки своїх минулих рішень.",
+    "Це третя книга в серії про детектива Ґрайса Анни Кетрін Ґрін, але в цій історії детектив Ґрайс відіграє другорядну роль і не бере участі в центральній таємниці. Натомість, роман зосереджується на темах провини, каяття, спокути, милосердя і, звісно, на любовних інтересах головних героїв."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anna-katharine-green-that-affair-next-door",
@@ -3150,10 +3191,10 @@
    ],
    "versions": 1,
    "description": [
-    "When Miss Amelia Butterworth observes a couple entering the neighboring Van Burnam mansion, her instinct tells her that something isn’t right. Investigating, she discovers a woman’s body and realizes she has stumbled upon a murder, and that she’s a vitally important witness. But Miss Butterworth aspires to be more than simply a witness, however important—she sets out to solve the crime. Initially she works in competition with the famed New York detective, Ebenezer Gryce, but as the mystery deepens, nothing but their cooperation will lead to the truth.",
-    "With the creation of the character of Miss Butterworth, Anna Katharine Green anticipated by thirty years the advent of Agatha Christie’s more famous elder spinster and amateur sleuth, Miss Marple."
+    "Коли міс Амелія Баттерворт помічає, як пара заходить у сусідній особняк Ван Бернем, її інстинкт підказує, що щось не так. Розслідуючи, вона знаходить тіло жінки й розуміє, що натрапила на вбивство і що вона — надзвичайно важливий свідок. Але міс Баттерворт прагне бути не просто свідком, хоч і важливим, — вона вирішує розкрити злочин. Спочатку вона працює в суперництві з відомим нью-йоркським детективом Ебінізером Ґрайсом, але з поглибленням таємниці лише їхня співпраця приведе до істини.",
+    "Створивши персонажку міс Баттерворт, Анна Катерина Ґрін на тридцять років випередила появу більш відомої літньої самотньої жінки та детективки-аматорки, міс Марпл, від Агати Крісті."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "alexandre-dumas-the-wolf-leader-alfred-allinson",
@@ -3191,10 +3232,10 @@
    ],
    "versions": 2,
    "description": [
-    "Thibault, a French shoemaker in his mid twenties, has his craft and the possibility of marriage with Agnelette, but he’s unhappy with his status in society and wants to move up the social ladder. A contretemps with the Baron of Vez leads to Thibault’s failed attempt to poach a deer from the Baron’s land, but Thibault’s wishes are unexpectedly answered when a black wolf that walks on its hind legs—and speaks!—delivers him the buck. The wolf explains that Thibault can have anything he desires, in exchange for just a few of his hairs. The wishes granted by this compact become reality—but not necessarily in the way that Thibault expects.",
-    "The Wolf-Leader, written in 1857, isn’t considered to be one of Dumas’ classic works, but it remains of interest as an early example of werewolf fiction. Many of the werewolf tropes modern readers are familiar with aren’t present in this work: rather, the werewolf is primarily an agent of the devil, sent to tempt Christians away from the moral life. Dumas’ portrayal builds on the 15th-century French legend of the loup-garou: a werewolf who’s as much wizard as shapeshifter, and who has magical powers like invulnerability and the ability to disappear at will."
+    "Тібо, французький швець років двадцяти п’яти, має своє ремесло та можливість одружитися з Аньєлет, але він не задоволений своїм становищем у суспільстві й прагне піднятися соціальними сходами. Конфлікт із бароном де Везом призводить до невдалої спроби Тібо вполювати оленя на землях барона, але бажання Тібо несподівано здійснюються, коли чорний вовк, який ходить на задніх лапах і говорить, приносить йому оленя. Вовк пояснює, що Тібо може отримати все, чого забажає, в обмін на лише кілька волосин. Бажання, здійснені завдяки цій угоді, стають реальністю, але не зовсім так, як очікував Тібо.",
+    "«Вожак-вовк», написаний 1857 року, не вважається одним із класичних творів Дюма, але він залишається цікавим як ранній приклад літератури про перевертнів. Багато з тих тропів про перевертнів, з якими знайомі сучасні читачі, тут відсутні: радше перевертень є насамперед посланцем диявола, відправленим, щоб спокусити християн від морального життя. Зображення Дюма спирається на французьку легенду XV століття про лю-ґару: перевертня, який є водночас чаклуном і мінливим, і який володіє магічними здібностями, як-от невразливість і здатність зникати за бажанням."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anna-katharine-green-hand-and-ring",
@@ -3232,11 +3273,11 @@
    ],
    "versions": 1,
    "description": [
-    "A conversation on the steps of a quiet courthouse in Sibley, New York turns to a chilling topic: how to commit the perfect murder. A mysterious stranger declares that the secret lies in striking a blow in a busy thoroughfare using a weapon found on the spot, allowing the tracks of innocent passersby to naturally erase those of the killer.",
-    "Then, minutes later and just yards away from where the conversation took place, a deaf widow is found brutally struck down in her dining room in the exact fashion the stranger had just described. The dying woman’s last words, “Hand! Ring! Ring! Hand!”, only confuse and misdirect the young detectives until Detective Gryce arrives.",
-    "This is the fourth novel to feature Detective Gryce, though in this one, Gryce doesn’t come into the picture until the end, where he plays a critical role in uncovering the true perpetrator."
+    "Розмова на сходах тихого суду в Сіблі, штат Нью-Йорк, переходить до моторошної теми: як скоїти ідеальне вбивство. Якийсь таємничий незнайомець заявляє, що секрет полягає в тому, щоб завдати удару на жвавій вулиці, використовуючи зброю, знайдену на місці, дозволяючи слідам невинних перехожих природно стерти сліди вбивці.",
+    "А потім, за лічені хвилини і лише за кілька ярдів від місця розмови, в їдальні знаходять жорстоко вбиту глуху вдову — саме так, як щойно описав незнайомець. Останні слова вмираючої жінки — «Рука! Перстень! Перстень! Рука!» — лише збивають з пантелику та вводять в оману молодих детективів, поки не прибуває детектив Ґрайс.",
+    "Це четвертий роман, у якому фігурує детектив Ґрайс, хоча в цьому творі він з’являється лише наприкінці, де відіграє вирішальну роль у викритті справжнього злочинця."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anna-katharine-green-a-strange-disappearance",
@@ -3274,10 +3315,10 @@
    ],
    "versions": 1,
    "description": [
-    "When the housekeeper of a New York City magnate reports that a young woman from her staff has gone missing, both the disappearance and the housekeeper’s behavior strike the police as odd. The senior detective, Mr. Gryce, detects a few decisive clues which elude his younger colleague charged with the investigation, Q.",
-    "A Strange Disappearance is the second outing for Mr. Gryce. Much like the earlier novel, The Leavenworth Case, he does not often take center stage, but his interventions are decisive in unravelling the mystery."
+    "Коли економка нью-йоркського магната повідомляє, що зникла молода жінка з її штату, і зникнення, і поведінка економки здаються поліції дивними. Старший детектив, містер Ґрайс, помічає кілька вирішальних зачіпок, які вислизають від його молодшого колеги, якому доручено розслідування, К’ю.",
+    "«Дивне зникнення» — друга справа містера Ґрайса. Як і в попередньому романі «Справа Лівенворта», він не часто опиняється в центрі уваги, але його втручання є вирішальним у розплутуванні таємниці."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "ann-radcliffe-the-mysteries-of-udolpho",
@@ -3315,11 +3356,11 @@
    ],
    "versions": 1,
    "description": [
-    "The Mysteries of Udolpho is Ann Radcliffe’s fourth novel, first published in four volumes in 1794. It’s a typical gothic novel: set in a large castle which experiences supposedly supernatural events, a cruel and cunning villain is opposed by a young, virtuous heroine, who experiences great terror in the hands of her adversary.",
-    "Emily St. Aubert, the novel’s protagonist, loses her parents and is placed in the care of her aunt, who unwittingly puts her in great danger. Emily must outwit the count Montoni, her late guardian’s husband and a cruel and manipulating man, who attempts to deceive and coerce her. The hope of returning to her home in France and being reunited with her suitor Valancourt gives her the strength she needs to oppose the count’s schemes.",
-    "The novel was parodied by Jane Austen in Northanger Abbey, where that novel’s protagonist draws parallels between Udolpho and the people around her."
+    "«Таємниці Удольфо» — четвертий роман Анни Редкліф, уперше опублікований у чотирьох томах 1794 року. Це типовий готичний роман: дія відбувається у великому замку, де нібито відбуваються надприродні події, жорстокий і хитрий лиходій протистоїть молодій, доброчесній героїні, яка зазнає великого жаху в руках свого супротивника.",
+    "Емілі Сент-Обер, головна героїня роману, втрачає батьків і потрапляє під опіку тітки, яка несвідомо наражає її на велику небезпеку. Емілі мусить перехитрити графа Монтоні, чоловіка її покійного опікуна, жорстокого і маніпулятивного чоловіка, який намагається обманом і примусом змусити її підкоритися. Надія повернутися додому у Францію та возз’єднатися зі своїм коханим Валанкуром дає їй сили протистояти підступам графа.",
+    "Роман був пародійований Джейн Остін у «Нортенґерському абатстві», де головна героїня цього твору проводить паралелі між «Удольфо» та людьми, які її оточують."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "ann-radcliffe-a-sicilian-romance",
@@ -3357,10 +3398,10 @@
    ],
    "versions": 1,
    "description": [
-    "A Sicilian Romance begins when a tourist meets a local monk at the crumbling ruins of the castle Mazzini. The monk invites her to the monastery to view a manuscript that records the mysterious happenings that occurred hundreds of years ago in the once-great castle. The manuscript tells of the plight of two sisters, Julia and Emilia Mazzini, who, after the return of their tyrannical father, witness supernatural phenomena around the castle’s neglected southern wing.",
-    "Radcliffe was viewed as the greatest writer of the Gothic literary style by most early 19th century critics and literary historians despite Horace Walpole seemingly “inventing” the genre in The Castle of Otranto. A Sicilian Romance was first published anonymously in 1790, making it the second of her published works."
+    "Сицилійський роман починається, коли туристка зустрічає місцевого ченця біля похилених руїн замку Мацціні. Чернець запрошує її до монастиря, щоб показати рукопис, який розповідає про таємничі події, що відбувалися сотні років тому в колись величному замку. Рукопис оповідає про долю двох сестер, Юлії та Емілії Мацціні, які після повернення їхнього тиранічного батька стають свідками надприродних явищ навколо занедбаного південного крила замку.",
+    "Незважаючи на те, що Горас Волпол, здавалося, «винайшов» цей жанр у «Замку Отранто», Редкліф вважалася найвидатнішим автором готичного літературного стилю більшістю критиків і літературних істориків початку XIX століття. «Сицилійський роман» було вперше опубліковано анонімно в 1790 році, ставши її другою виданою працею."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anita-loos-gentlemen-prefer-blondes",
@@ -3398,11 +3439,11 @@
    ],
    "versions": 1,
    "description": [
-    "It’s the roaring 20s, and a young flapper named Lorelei decides to keep a diary after receiving a blank journal from a “gentleman friend.” She has an apartment in New York paid for by a Chicago businessman named Gus Eisman; when he’s in town, Mr. Eisman spends his time “educating” Lorelei by going out to dinner, taking in shows, and then escorting her to her apartment to “talk about the topics of the day until quite late.” When he’s away, Lorelei does much the same with the other men she has charmed.",
-    "Joined by her best friend Dorothy, Lorelei embarks on a cruise to Europe in order to meet Mr. Eisman in Paris and continue her education. As the diary unfolds, we learn more about Lorelei’s past and her cynical, rather mercenary approach towards romance, all set in a light, funny, and very charming atmosphere.",
-    "Originally published as a series of sketches known as “the Lorelei stories” in Harper’s Bazaar, Gentlemen Prefer Blondes was published as a novel in 1925. Despite lukewarm initial reviews, it quickly became a success, becoming the second-best seller of 1926. Since then it has gone on to be an international bestseller, having been printed in over eighty-five editions and adapted several times—most famously as the 1953 film starring Marilyn Monroe and Jane Russell. Edith Wharton called it “the great American novel,” and it has garnered praise from many authors including James Joyce and F. Scott Fitzgerald."
+    "Це ревучі двадцяті, і молода флепперка на ім’я Лорелей вирішує вести щоденник після того, як отримала порожній записник від «друга-джентльмена». Вона має квартиру в Нью-Йорку, оплачену чиказьким бізнесменом на ім’я Ґас Айзман; коли він у місті, містер Айзман проводить час, «навчаючи» Лорелей, ходячи з нею на вечерю, відвідуючи вистави, а потім проводжаючи її до квартири, щоб «говорити на теми дня допізна». Коли його немає, Лорелей робить те саме з іншими чоловіками, яких вона зачарувала.",
+    "Разом зі своєю найкращою подругою Дороті Лорелей вирушає в круїз до Європи, щоб зустрітися з містером Айзманом у Парижі та продовжити свою освіту. У міру того, як розгортається щоденник, ми дізнаємося більше про минуле Лорелей та її цинічний, доволі меркантильний підхід до романтики, усе це подано в легкій, кумедній і дуже чарівній атмосфері.",
+    "Спочатку опублікована як серія нарисів, відомих як «історії про Лорелей», у Harper’s Bazaar, «Джентльмени віддають перевагу блондинкам» вийшла окремою книгою в 1925 році. Незважаючи на спочатку стримані відгуки, вона швидко стала успішною, ставши другим бестселером 1926 року. Відтоді вона стала міжнародним бестселером, видана понад вісімдесят п’ять разів і кілька разів екранізована — найвідоміше у фільмі 1953 року з Мерилін Монро та Джейн Рассел у головних ролях. Едіт Вортон назвала її «великим американським романом», і вона отримала схвальні відгуки від багатьох авторів, зокрема Джеймса Джойса та Френсіса Скотта Фіцджеральда."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "angela-brazil-a-popular-schoolgirl",
@@ -3440,10 +3481,10 @@
    ],
    "versions": 1,
    "description": [
-    "Ingred Saxon grew up in luxury in Rotherwood, a large house in southern England, and is looking forwards to moving back in after its wartime usage as a Red Cross hospital. Unfortunately for her, her family is weathering unforeseen financial troubles, and has had to let it out to a different family while they cram into their dramatically smaller bungalow. Even more unfortunately, the popular new girl at Grovebury College is the new tenant, leaving Ingred to remake previous bonds she’d taken for granted.",
-    "A Popular Schoolgirl is just one of nearly fifty “schoolgirl fiction” books written by Angela Brazil, and put together they sold over three million copies. As a boarder at a girls’ school herself in her youth, she successfully mined this rich seam of experience to the tune of two novels and several short stories a year. Her protagonists are ultimately believable young women, written in a way that exposes their hopes and fears at a time where possibilities for women were rapidly opening up."
+    "Інгред Саксон виросла в розкоші в Ротервуді, великому будинку на півдні Англії, і з нетерпінням чекає, коли зможе повернутися туди після його використання як шпиталю Червоного Хреста під час війни. На жаль для неї, її родина переживає непередбачені фінансові труднощі й змушена була здати будинок в оренду іншій сім’ї, поки сама тісниться в їхній значно меншій хатині. Ще гірше те, що найпопулярніша нова дівчина в коледжі Ґровбері виявляється новою квартиранткою, і Інгред доводиться відновлювати колишні зв’язки, які вона сприймала як належне.",
+    "«Популярна школярка» — лише одна з майже п’ятдесяти книжок «шкільної прози», написаних Анджелою Бразіл, які разом розійшлися накладом понад три мільйони примірників. Сама вона в юності була пансіонеркою в школі для дівчат, і успішно використовувала цей багатий досвід, видаючи по два романи та кілька оповідань на рік. Її героїні — зрештою правдоподібні молоді жінки, зображені так, що розкриваються їхні надії та страхи в час, коли можливості для жінок стрімко розширювалися."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "andre-norton-voodoo-planet",
@@ -3481,10 +3522,10 @@
    ],
    "versions": 1,
    "description": [
-    "Voodoo Planet is the third in a series of novels featuring the adventures of Dane Thorson and the spaceship Solar Queen, written in the 1950s by Andre Norton under her male pseudonym, Andrew North. In this installment, Dane and his shipmates land on the safari planet Khatka, settled by African refugees of an atomic race war on Earth. They soon face off with a witch doctor seeking to take over the planet.",
-    "This short work was originally published as a double title paperback by Ace Books in 1959 along with a reprint of Plague Ship, the second novel in the series. Norton followed it with a sequel ten years later and then co-authored a revival of the series in the 1990s."
+    "«Вуду-планета» — третій роман із серії про пригоди Дейна Торсона та космічного корабля «Сонячна королева», написаний у 1950-х роках Андре Нортон під чоловічим псевдонімом Ендрю Норт. У цій частині Дейн і його товариші приземляються на сафарі-планету Хатка, заселену африканськими біженцями з атомної гонки озброєнь на Землі. Незабаром вони стикаються з чаклуном, який прагне захопити владу над планетою.",
+    "Цей короткий твір спочатку вийшов друком у 1959 році у вигляді подвійного видання в м’якій обкладинці від Ace Books разом із перевиданням «Корабля чуми», другого роману серії. Через десять років Нортон написала продовження, а в 1990-х роках спільно з іншими авторами відродила серію."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "andre-norton-the-time-traders",
@@ -3523,10 +3564,10 @@
    ],
    "versions": 1,
    "description": [
-    "The Time Traders is the first book in Andre Norton’s Time Traders series. First published in 1958 by World Publishing Co., The Time Traders is told from the perspective of Ross Murdock, a young criminal faced with a choice: be turned over to the new Rehabilitation Service or volunteer for a secret government project.",
-    "Murdock chooses the secret government project, hoping for a chance to escape. At the Arctic base he learns what the project is, and instead of escaping he joins a team posing as Beaker Traders during Europe’s Bronze Age. His team makes several jumps through time searching for the source of technology the Reds are using to gain advantages in the present."
+    "«Торговці часом» — перша книжка із серії «Торговці часом» Андре Нортон. Уперше опублікована 1958 року видавництвом World Publishing Co., «Торговці часом» розказана від імені Росса Мердока, молодого злочинця, перед яким постав вибір: бути переданим до нової Служби реабілітації чи стати добровольцем для таємного урядового проєкту.",
+    "Мердок обирає таємний урядовий проєкт, сподіваючись на шанс утекти. На арктичній базі він дізнається, у чому полягає проєкт, і замість утечі приєднується до команди, яка видає себе за торговців посудом у бронзову добу Європи. Його команда здійснює кілька стрибків у часі, шукаючи джерело технологій, які червоні використовують для здобуття переваг у сучасному світі."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "andre-norton-the-defiant-agents",
@@ -3565,11 +3606,11 @@
    ],
    "versions": 1,
    "description": [
-    "The space race has gone interstellar! Western and Soviet agents vie for control of the strategic alien world of Topaz and the lost technology it conceals.",
-    "Agent Travis Fox awakens on Topaz after a crash landing, his memories a confusing mix of his own and those of a 19th-century Apache ancestor. His fellow agents have all been subject to the same experiment, some more thoroughly entangled in the past than others. Driven by his present-day memories and aided by a pair of mutant coyotes, he sets out to explore the landscape and finds Mongols of the Golden Horde who have escaped from the Russians’ colony. Despite suspicion and scrambled memories on both sides—and a Russian mind-control device—Fox is determined to unite the Apache and Mongol tribes against their common enemy and keep Topaz’ secrets from falling into Russian hands.",
-    "The third novel in Andre Norton’s Time Traders series continues her tale of the Cold War expanded across time and space through the relics of a lost alien empire. It was originally published in 1962 by The World Publishing Company."
+    "Космічні перегони перейшли у міжзоряний простір! Західні та радянські агенти змагаються за контроль над стратегічним світом інопланетян Топаз і втраченими технологіями, які він приховує.",
+    "Агент Тревіс Фокс прокидається на Топазі після аварійної посадки, його спогади — заплутана суміш власних і спогадів його предка, апача XIX століття. Його колеги-агенти також зазнали цього експерименту, дехто з них набагато глибше занурився в минуле. Керуючись спогадами сьогодення та за допомогою пари мутантних койотів, він вирушає досліджувати ландшафт і натрапляє на монголів Золотої Орди, які втекли з російської колонії. Попри підозри та переплутані спогади по обидва боки — і російський пристрій для контролю свідомості — Фокс сповнений рішучості об’єднати племена апачів і монголів проти спільного ворога та не допустити, щоб секрети Топаза потрапили до рук росіян.",
+    "Третій роман із серії «Торговці часом» Андре Нортон продовжує її історію про Холодну війну, що розгортається в часі та просторі через реліквії втраченої інопланетної імперії. Він був уперше опублікований у 1962 році видавництвом The World Publishing Company."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "andre-norton-storm-over-warlock",
@@ -3607,9 +3648,9 @@
    ],
    "versions": 1,
    "description": [
-    "A brutal force of insectoid aliens called Throgs effortlessly destroy a Terran survey camp on Warlock, a planet seemingly devoid of intelligent life that both Throgs and Terrans hope to colonize. Two Terrans who survive the enemy attack must go on the run, weaponless and with only a pair of wolverines as their companions. These survivors are driven to an unknown destination by dreams so powerful that they may be visions; but as they get closer to their goal, crossing brutal landscapes, tumultuous seas, and fog-filled caverns, the two find themselves losing control over their actions and unsure of what is real in this strange and hostile world."
+    "Жорстока сила інсектоїдних прибульців, названих троґами, без зусиль знищує табір землян-дослідників на планеті Варлок, яка здається позбавленою розумного життя і яку троґи та земляни сподіваються колонізувати. Двом землянам, що вижили після нападу ворога, доводиться тікати, беззбройними і лише з парою росомах як супутниками. Ці вцілілі, керовані такими сильними снами, що вони можуть бути видіннями, вирушають до невідомого місця призначення; але, наближаючись до своєї мети, перетинаючи суворі ландшафти, бурхливі моря та печери, сповнені туману, двоє починають втрачати контроль над своїми діями і не впевнені, що є реальним у цьому дивному та ворожому світі."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "andre-norton-star-hunter",
@@ -3647,10 +3688,10 @@
    ],
    "versions": 1,
    "description": [
-    "On the unexplored jungle world of Jumala, former pilot turned safari guide Ras Hume schemes to collect the reward for finding a missing heir to a fortune. A busboy from local dive bar is brainwashed into believing he is the missing heir, but he soon begins to doubt his own memories.",
-    "This standalone story was originally published in 1961 as part of a double title paperback by Ace Books along with an abridged version of The Beast Master, and again in 1968 paired with the short novel Voodoo Planet, all by Andre Norton."
+    "На недослідженому джунглевому світі Джумала колишній пілот, а нині гід сафарі Рас Г’юм замишляє отримати винагороду за пошук зниклого спадкоємця величезного статку. Офіціанта з місцевого забігайлівки обробляють, щоб він повірив, ніби він і є той зниклий спадкоємець, але невдовзі він починає сумніватися у власних спогадах.",
+    "Це самостійна історія, яка вперше була опублікована 1961 року як частина подвійного видання у м’якій обкладинці від Ace Books разом зі скороченою версією «Володаря звірів», а згодом 1968 року — у парі з коротким романом «Планета вуду», обидва твори Андре Нортон."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "andre-norton-star-born",
@@ -3688,11 +3729,11 @@
    ],
    "versions": 1,
    "description": [
-    "This sequel to The Stars Are Ours! was first published in 1957 by the World Publishing Company. It continues the tale of the humans who escaped an anti-intellectual Earth and founded a colony on Astra, a planet across the galaxy. Astra has a vibrant, intelligent species, as well as the ruins of a much older civilization.",
-    "Norton weaves two stories together by alternating points of view with each chapter. We follow a 4th generation colonist, as well as a mechanic-pilot newly arrived on Astra as a member of a research mission from a recently revived Earth.",
-    "Each is on a journey of discovery, and they find themselves allied with opposing sides of an ongoing war between two intelligent, indigenous species."
+    "Це продовження роману «Зорі наші!» вперше було опубліковане 1957 року видавництвом World Publishing Company. Воно продовжує історію людей, які втекли з антиінтелектуальної Землі та заснували колонію на Астрі, планеті на іншому кінці галактики. На Астрі є яскрава, розумна раса, а також руїни набагато давнішої цивілізації.",
+    "Нортон переплітає дві історії, чергуючи точки зору з кожним розділом. Ми стежимо за колоністом у четвертому поколінні, а також за механіком-пілотом, який нещодавно прибув на Астру як член дослідницької місії з Землі, що знову відродилася.",
+    "Кожен з них вирушає у подорож відкриттів і опиняється в союзі з протилежними сторонами триваючої війни між двома розумними корінними видами."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "andre-norton-short-fiction",
@@ -3731,10 +3772,10 @@
    ],
    "versions": 1,
    "description": [
-    "Andre Norton was an American author of fantasy and science fiction. She achieved significant commercial and critical success with her stories during her over seventy-year literary career, influencing many authors and winning various awards—as well as having an award named after her.",
-    "Most of her short works are still under copyright; this collection contains the few of her short stories that are believed to be in the U.S. public domain."
+    "Андре Нортон — американська письменниця, авторка фентезі та наукової фантастики. Вона досягла значного комерційного та критичного успіху зі своїми творами протягом понад сімдесятирічної літературної кар’єри, вплинувши на багатьох авторів і здобувши різні нагороди, а також премію, названу на її честь.",
+    "Більшість її коротких творів досі перебувають під захистом авторського права; ця збірка містить небагато її оповідань, які, як вважається, є суспільним надбанням у США."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "andre-norton-ralestone-luck",
@@ -3772,11 +3813,11 @@
    ],
    "versions": 1,
    "description": [
-    "A young brother and sister return to their family’s mansion with their older brother. They all know their family’s history: that their ancestors had resorted to piracy to survive—and family legend has it that there’s hidden pirate’s treasure, and lost “luck,” hidden somewhere in the mansion. With barely enough money to carry on, they seek the “luck” of the family, knowing neither what it is nor where it is.",
-    "Their precarious situation is worsened by the appearance of a rival claimant who asserts legal rights to the property. And there’s the mysterious young boy living in the swamps who also seems to be looking for something on their land. But despite these challenges, they’re certain that the “luck” will restore their fortunes.",
-    "Ralestone Luck, written circa 1930, is the first book Andre Norton wrote, but the second one she actually published. It was first published in 1938."
+    "Молодий брат і сестра повертаються до родинного маєтку разом зі старшим братом. Усі вони знають історію своєї родини: що їхні предки вдалися до піратства, аби вижити, — і за родинними переказами, десь у маєтку заховано піратський скарб і втрачену «удачу». Маючи ледь достатньо грошей, щоб звести кінці з кінцями, вони шукають родинну «удачу», не знаючи, що це таке і де її шукати.",
+    "Їхнє скрутне становище погіршується появою суперника, який заявляє законні права на майно. А ще є таємничий юнак, що живе в болотах і теж, здається, шукає щось на їхній землі. Але попри всі ці виклики, вони впевнені, що «удача» відновить їхні статки.",
+    "«Удача Ралстонів», написана приблизно 1930 року, — це перша книжка, яку написала Андре Нортон, але друга, яку вона фактично опублікувала. Вперше її було видано 1938 року."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "andre-norton-plague-ship",
@@ -3814,10 +3855,10 @@
    ],
    "versions": 1,
    "description": [
-    "After an unusual mission trading catnip to the catlike Salariki of planet Sargol, Dane Thorson and other low-ranking crew members of the Solar Queen watch in horror as the rest of their crew falls mysteriously ill. Only the four men left standing—and maybe the Captain’s bizarre pet Hoobat—can save their ship from drifting through space for all time, condemned as a plague ship.",
-    "Originally published by Gnome Press in 1956 under the name Andrew North, Plague Ship is the second installment in the Solar Queen series of science fiction novels by Andre Norton, the male pseudonym of Alice Mary Norton."
+    "Після незвичайної місії з обміну котячою м’ятою на котячих салариків планети Саргол, Дейн Торсон та інші рядові члени екіпажу «Сонячної королеви» з жахом спостерігають, як решта їхніх товаришів таємниче захворює. Лише четверо чоловіків, що залишилися на ногах, — і, можливо, дивний вихованець капітана Губат, — можуть врятувати свій корабель від блукання в космосі назавжди, приреченого бути чумним судном.",
+    "Вперше опубліковано видавництвом Gnome Press у 1956 році під ім’ям Ендрю Норт, «Чумний корабель» — це друга частина серії науково-фантастичних романів «Сонячна королева» Андре Нортон, чоловічого псевдоніма Аліси Мері Нортон."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "andre-norton-key-out-of-time",
@@ -3856,10 +3897,10 @@
    ],
    "versions": 1,
    "description": [
-    "The fourth novel in Andre Norton’s Time Traders series, Key Out of Time follows Ross Murdock, Gordon Ashe, Karara Trehern, and the rest of a Terran settlement team as they search the planet Hawaika for traces of a galactic civilization.",
-    "All of the knowledge they had about Hawaika before embarking on their exploratory mission had been obtained from an ancient space-navigation guide. Yet, the world it described was nowhere in sight. Surrounded on all sides by shallow seas and archipelagos instead of the major landmasses they had expected to find, the Terrans must now try to reconcile the planet’s past with its present. What could have transformed the planet so dramatically and what happened to the intelligent beings who had once colonized the planet? The key to this mystery lies somewhere in time."
+    "Четвертий роман із серії «Торговці часом» Андре Нортон «Ключ поза часом» розповідає про Росса Мердока, Гордона Еша, Карару Трехерн та решту команди поселенців з Землі, які шукають на планеті Гаваїка сліди галактичної цивілізації.",
+    "Усі знання, які вони мали про Гаваїку перед початком дослідницької місії, були отримані зі стародавнього космічного навігаційного довідника. Проте світ, який він описував, ніде не було видно. Оточені з усіх боків мілководними морями та архіпелагами замість великих суходолів, які вони сподівалися знайти, земляни тепер повинні спробувати узгодити минуле планети з її сьогоденням. Що могло так драматично змінити планету і що сталося з розумними істотами, які колись її колонізували? Ключ до цієї таємниці десь у часі."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anatole-france-penguin-island-a-w-evans",
@@ -3897,10 +3938,10 @@
    ],
    "versions": 1,
    "description": [
-    "Penguin Island, published by Anatole France in 1908, is a comic novel that satirizes the history of France, from its prehistory to the author’s vision of a distant future.",
-    "After setting out on a storm-tossed voyage of evangelization, the myopic St. Maël finds himself on an island populated by penguins. Mistaking them to be humans, Maël baptizes them—touching off a dispute in Heaven and ushering the Penguin nation into history."
+    "Острів пінгвінів, опублікований Анатолем Франсом 1908 року, — це комічний роман, який висміює історію Франції, від її доісторичних часів до бачення автором далекого майбутнього.",
+    "Відпливши у буремну подорож для поширення віри, короткозорий святий Маель опиняється на острові, населеному пінгвінами. Помилково прийнявши їх за людей, Маель хрестить їх, що спричиняє суперечку на Небі та вводить пінгвінячу націю в історію."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "ameen-rihani-the-book-of-khalid",
@@ -3938,10 +3979,10 @@
    ],
    "versions": 1,
    "description": [
-    "After being turned out by his parents for his disobedience, a Maronite teenager named Khalid scrapes up the funds to emigrate to the United States of America by working as a muleteer. Crossing the Atlantic with his friend Shakib, Khalid sets himself up in New York city as a peddler of counterfeit trinkets “made in the Holy Land.” He quickly loses interest in peddling and develops eccentric philosophical views as he immerses himself in various turn-of-the-century subcultures, including the freethought movement, Bohemianism, and Tammany Hall. Spurred on by his love for his cousin Najma, Khalid returns to his Lebanese hometown, Baalbek, where his iconoclastic philosophy earns him the enmity of the religious and secular authorities. Becoming an exile in his own homeland, Khalid takes on the mantle of a prophet and develops an eclectic Arab nationalist philosophy that mixes Eastern and Western ideals.",
-    "Although it was composed in Lebanon, The Book of Khalid is hailed as the first Arab-American novel. A reflection of Ameen Rihani’s own Arab nationalism, the novel has served as a literary touchpoint between the Arab and American worlds. The 100th anniversary of the novel’s publication coincided with the outbreak of the 2011 Arab Spring protests, which led some commentators to connect the anti-authoritarian Arab protests with Khalid’s revolutionary vision."
+    "Вигнаний з дому батьками за непослух, підліток-мароніт на ім’я Халід збирає гроші, щоб емігрувати до Сполучених Штатів Америки, працюючи погоничем мулів. Перепливши Атлантику разом зі своїм другом Шакібом, Халід оселяється в Нью-Йорку та починає торгувати підробленими дрібничками «зробленими у Святій Землі». Він швидко втрачає інтерес до торгівлі та розвиває ексцентричні філософські погляди, занурюючись у різні субкультури кінця століття, зокрема рух вільнодумства, богему та Теммі-Гол. Підштовхуваний любов’ю до своєї кузини Наджми, Халід повертається до свого ліванського рідного міста Баальбека, де його іконоборча філософія викликає ворожість як релігійних, так і світських властей. Ставши вигнанцем на своїй батьківщині, Халід бере на себе роль пророка та розробляє еклектичну арабо-націоналістичну філософію, що поєднує східні та західні ідеали.",
+    "Хоча «Книга Халіда» була написана в Лівані, її вважають першим арабо-американським романом. Відображаючи власний арабський націоналізм Аміна Ріхані, роман став літературною точкою дотику між арабським та американським світами. Столітній ювілей публікації роману збігся з початком протестів «Арабської весни» 2011 року, що спонукало деяких коментаторів пов’язати антиавторитарні арабські протести з революційним баченням Халіда."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "ameen-rihani-poetry",
@@ -3979,9 +4020,9 @@
    ],
    "versions": 1,
    "description": [
-    "Born in Lebanon and brought to the United States by his father as a teenager, Ameen Rihani was a pioneer in the literary movement of Mahjar (Arab diaspora) literature. During his lifetime, he published two volumes of original English-language poetry, titled Myrtle and Myrrh (1905) and A Chant of Mystics and Other Poems (1921). Major themes explored in Rihani’s poetry include Orientalism, mysticism, and cultural encounters between East and West. This Standard Ebooks edition presents both of Rihani’s poetry collections in one volume."
+    "Народившись у Лівані та привезений до Сполучених Штатів батьком у підлітковому віці, Амін Ріхані був піонером літературного руху Махджар (арабської діаспори). За життя він опублікував два томи оригінальної англомовної поезії під назвами «Мирт і смирна» (1905) та «Спів містиків та інші вірші» (1921). Основними темами, які досліджував Ріхані у своїй поезії, є орієнталізм, містика та культурні зустрічі між Сходом і Заходом. Це видання Standard Ebooks представляє обидві поетичні збірки Ріхані в одному томі."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "ambrose-bierce-poetry",
@@ -4019,11 +4060,11 @@
    ],
    "versions": 1,
    "description": [
-    "While better known for his short stories and his satirical The Devil’s Dictionary, American journalist Ambrose Bierce was also a prolific writer of serious, comic, sentimental, and satirical poetry, verse, and epigrams.",
-    "Bierce’s poetry contains similar themes as much of his other work. His bitter cynicism on human nature is exemplified in “Montefiore,” “Incurable,” and “The Man Born Blind.” Echoes of the American Civil War, in which Bierce fought for the Union, appear in works such as “At a ‘National Encampment,’ ” “The Death of Grant,” and “The Hesitating Veteran.” Religion is not spared, and he addresses it in “The Lord’s Prayer on a Coin,” “Religion,” and “Theosophistry.” He even wrote several short satirical dramas in verse, addressing, among other topics, Prohibition (“Metempsychosis”), the railroads (“The Birth of the Rail”), and Chinese expulsion in California (“ ‘Peaceful Expulsion’ ”). His poems such as “A Vision of Doom,” “Avalon,” “The Passing Show,” and “Invocation” (one of his most well-known poems) capture his metaphysical outlook and pessimism. He even pens a fine elegy to his cat in “In Memoriam.”",
-    "This comprehensive collection contains much of Bierce’s poetical work from multiple sources: his early poems and epigrams published in The Fiend’s Delight under his pseudonym “Dod Grile”; his poetry collections Shapes of Clay and Black Beetles in Amber, as edited and revised by him in his Collected Works; his various “ante-mortem” epitaphs on individuals who had not yet died (“On Stone”); his collection of hundreds of epigrams, also published in his Collected Works; and several uncollected poems, published in various newspapers."
+    "Хоча Амброз Бірс більш відомий своїми оповіданнями та сатиричним «Словником диявола», американський журналіст також був плідним автором серйозної, комічної, сентиментальної та сатиричної поезії, віршів та епіграм.",
+    "Поезія Бірса містить схожі теми з багатьма іншими його творами. Його гіркий цинізм щодо людської природи втілено у віршах «Монтефіоре», «Невиліковний» та «Чоловік, народжений сліпим». Відлуння Громадянської війни в Америці, в якій Бірс воював на боці Союзу, з’являються у творах, таких як «На ‘Національному з’їзді’», «Смерть Ґранта» та «Ветеран, що вагається». Релігія не залишається осторонь, і він звертається до неї у віршах «Отче наш на монеті», «Релігія» та «Теософія». Він навіть написав кілька коротких сатиричних драм у віршах, присвячених, серед іншого, забороні («Метемпсихоз»), залізницям («Народження залізниці») та вигнанню китайців у Каліфорнії («‘Мирне вигнання’»). Його вірші, такі як «Видіння загибелі», «Авалон», «Минуле шоу» та «Заклик» (один із його найвідоміших віршів), передають його метафізичний погляд і песимізм. Він навіть пише чудову елегію своєму коту у вірші «Пам’яті».",
+    "Ця вичерпна збірка містить значну частину поетичної творчості Бірса з різних джерел: його ранні вірші та епіграми, опубліковані в «Задоволенні диявола» під псевдонімом «Дод Ґрайл»; його поетичні збірки «Форми глини» та «Чорні жуки в бурштині», відредаговані та переглянуті ним у його «Зібранні творів»; його різноманітні «посмертні» епітафії на честь людей, які ще не померли («На камені»); його збірку з сотень епіграм, також опубліковану в його «Зібранні творів»; і кілька неопублікованих віршів, надрукованих у різних газетах."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "ambrose-bierce-can-such-things-be",
@@ -4061,13 +4102,13 @@
    ],
    "versions": 1,
    "description": [
-    "Ambrose Bierce’s second major short story collection, Can Such Things Be? collected nearly all of Bierce’s supernatural horror stories.",
-    "Bierce himself was a skeptic of the supernatural, having once written a satirical essay “The Clothing of Ghosts,” in which he insisted that “The materialized spook appealing to our senses for recognition of his ghostly character must authenticate himself otherwise than by familiar and remembered habiliments. He must be credentialed by nudity—and that regardless of temperature or who may happen to be present.”",
-    "Despite his personal skepticism, Bierce was able to capture the essence of the supernatural horror story. “The Moonlit Road” is a strong example, providing three distinct vantage points of the same events, and both “The Death of Halpin Frayser” and “The Damned Thing” are frequently anthologized as pioneers in the genre. Not all stories in the collection are strictly “ghost stories”—“Moxon’s Master” is one of the first examples in English literature to describe a robotic thinking machine (and the fate of its master), and “Haïta the Shepherd” is a tale of a young man’s search for meaning in his life. Bierce also plays with the idea of holes in reality in the various “Mysterious Disappearances” stories, portals to horrifying locations in “The Spook House,” and parallel dimensions or altered states in “A Psychological Shipwreck” and “The Realm of the Unreal.”",
-    "H.P. Lovecraft discusses Bierce in his essay “Supernatural Horror in Literature,” quoting Samuel Loveman: “In Bierce, the evocation of horror becomes for the first time, not so much the prescription or perversion of Poe and Maupassant, but an atmosphere definite and uncannily precise. Words, so simple that one would be prone to ascribe them to the limitations of a literary hack, take on an unholy horror, a new and unguessed transformation.”",
-    "Like his other major published collection of short stories, Bierce updated and modified his stories for each new edition. This collection includes all stories as revised and published in his 1910 Collected Works, Volume III: Can Such Things Be?, as well as several stories from the “Bodies of the Dead” section in an earlier 1903 edition, which were not included in his Collected Works."
+    "Друга велика збірка оповідань Амброза Бірса «Чи може таке бути?» зібрала майже всі його історії жахів про надприродне.",
+    "Сам Бірс був скептиком щодо надприродного, колись написавши сатиричний нарис «Одяг привидів», у якому він наполягав, що «матеріалізований привид, який звертається до наших відчуттів, щоб ми впізнали його примарну сутність, повинен підтвердити свою справжність не звичним і знайомим одягом. Він має бути акредитований наготою — і це незалежно від температури чи того, хто може бути присутнім».",
+    "Попри особистий скептицизм, Бірсу вдалося передати суть історії жахів про надприродне. «Осяяна місяцем дорога» — яскравий приклад, що подає три різні погляди на одні й ті самі події, а «Смерть Галпіна Фрейзера» та «Проклята річ» часто включають до антологій як піонерські твори жанру. Не всі історії в збірці є суто «історіями про привидів» — «Господар Моксона» є одним із перших прикладів у англійській літературі, що описує робота-мислячу машину (і долю її господаря), а «Гайта-пастух» — це розповідь про пошуки молодою людиною сенсу життя. Бірс також грається з ідеєю дір у реальності в різних історіях про «Загадкові зникнення», порталами до жахливих місць у «Будинку з привидами» та паралельними вимірами чи зміненими станами у «Психологічній корабельній аварії» та «Царстві нереального».",
+    "Г. Ф. Лавкрафт обговорює Бірса у своєму есе «Надприродний жах у літературі», цитуючи Семюела Лавмена: «У Бірса викликання жаху стає вперше не стільки наслідуванням чи збоченням По та Мопассана, скільки чіткою й моторошно точною атмосферою. Слова, такі прості, що їх легко було б приписати обмеженням літературного ремісника, набувають нечестивого жаху, нової й незвіданої трансформації».",
+    "Як і в іншій його великій опублікованій збірці оповідань, Бірс оновлював і змінював свої історії для кожного нового видання. Ця збірка містить усі історії в редакції, опублікованій у його «Зібранні творів» 1910 року, том III: «Чи може таке бути?», а також кілька оповідань із розділу «Тіла мертвих» у ранішому виданні 1903 року, які не були включені до його «Зібрання творів»."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "algis-budrys-short-fiction",
@@ -4106,9 +4147,9 @@
    ],
    "versions": 1,
    "description": [
-    "Algis Budrys’ science fiction writing career is long and storied. This collection of his early stories published in science fiction pulp magazines is a window into his imagination and style."
+    "Науково-фантастична кар’єра Алгіса Будриса довга й сповнена історій. Ця збірка його ранніх оповідань, опублікованих у науково-фантастичних журналах, — це вікно в його уяву та стиль."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "alexander-mackenzie-journals",
@@ -4146,10 +4187,10 @@
    ],
    "versions": 1,
    "description": [
-    "Alexander Mackenzie was the first European to complete a land crossing of the continent of America north of Mexico, preceding the famous Lewis and Clark expedition by twelve years. In his journals he details two separate voyages: one up what is now known as the Mackenzie River to the Arctic Ocean in 1789, and another to what is now Bella Coola on the Pacific Ocean in 1792 and 1793.",
-    "Both journals provide a detailed description of the many difficulties in navigating and traveling in a country that had yet to be mapped. Having to rely on Native guides and rumors, and enduring hardships that almost beggar belief, Mackenzie and his team were able to achieve their objective of finding an east to west land crossing through the Rocky Mountains and to the Pacific Ocean. Although his route didn’t prove as practical as routes found by later explorers, Mackenzie has cemented himself as a key explorer of Western Canada."
+    "Олександр Маккензі був першим європейцем, який завершив сухопутний перетин Північної Америки на північ від Мексики, випередивши знамениту експедицію Льюїса і Кларка на дванадцять років. У своїх щоденниках він детально описує дві окремі подорожі: одну вгору тим, що тепер відомо як річка Маккензі, до Північного Льодовитого океану в 1789 році, та іншу до того, що зараз є Белла-Кула на Тихому океані, у 1792 та 1793 роках.",
+    "Обидва щоденники містять детальний опис численних труднощів, пов’язаних із навігацією та подорожами в країні, яка ще не була нанесена на карту. Покладаючись на індіанських провідників і чутки та витримуючи злигодні, яким важко повірити, Маккензі та його команда змогли досягти своєї мети — знайти сухопутний шлях зі сходу на захід через Скелясті гори до Тихого океану. Хоча його маршрут виявився не таким практичним, як маршрути, знайдені пізнішими дослідниками, Маккензі назавжди увійшов в історію як ключовий дослідник Західної Канади."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "alexander-hamilton-john-jay-james-madison-the-fe",
@@ -4187,11 +4228,11 @@
    ],
    "versions": 1,
    "description": [
-    "In early 1787, the Congress of the United States called a meeting of delegates from each state to try to fix what was wrong with the Articles of Confederation. The Articles had created an intentionally weak central government, and that weakness had brought the nation to a crisis in only a few years. Over the next several months, the delegates worked to produce the document that would become the U.S. Constitution.",
-    "When Congress released the proposed Constitution to the states for ratification in the fall of 1787, reaction was swift: in newspapers throughout each state, columnists were quick to condemn the radical reworking of the nation’s formative document. In New York State, a member of the convention decided to launch into the fray; he and two other men he recruited began writing their own anonymous series defending the proposed Constitution, each one signed “Publius.” They published seventy-seven articles in four different New York papers over the course of several months. When the articles were collected and published as a book early the following year, the authors added another eight articles. Although many at the time guessed the true identities of the authors, it would be a few years before the authors were confirmed to be Alexander Hamilton, James Madison, and John Jay, Hamilton and Madison both being delegates at the convention.",
-    "Although the articles’ influence on the Constitution’s ratification is debated—newspapers were largely local at the time, so few outside New York saw the articles—their influence on the interpretation of the Constitution within the judiciary is immense. They are a window not only into the structure and content of the document, but also the reasons for the structure and content, written by men who helped author the document. Consequently, they have been quoted almost 300 times in Supreme Court cases. They remain perhaps the best and clearest explanation of the document that is the cornerstone of the United States government."
+    "На початку 1787 року Конгрес Сполучених Штатів скликав зустріч делегатів від кожного штату, щоб спробувати виправити недоліки Статей Конфедерації. Статті створили навмисно слабкий центральний уряд, і ця слабкість призвела країну до кризи лише за кілька років. Протягом наступних кількох місяців делегати працювали над створенням документа, який став би Конституцією США.",
+    "Коли Конгрес оприлюднив запропоновану Конституцію для ратифікації штатами восени 1787 року, реакція була швидкою: у газетах по всій країні колумністи поспішали засудити радикальне перероблення основного документа нації. У штаті Нью-Йорк один із членів конвенту вирішив вступити в полеміку; він та двоє інших чоловіків, яких він залучив, почали писати власну анонімну серію на захист запропонованої Конституції, кожна з яких була підписана «Публій». Протягом кількох місяців вони опублікували сімдесят сім статей у чотирьох різних нью-йоркських газетах. Коли статті були зібрані та видані у вигляді книги на початку наступного року, автори додали ще вісім статей. Хоча багато хто в той час здогадувався про справжні особи авторів, знадобилося кілька років, щоб підтвердити, що ними були Олександр Гамільтон, Джеймс Медісон і Джон Джей, обидва Гамільтон і Медісон були делегатами конвенту.",
+    "Хоча вплив статей на ратифікацію Конституції є предметом дискусій — газети в той час були переважно місцевими, тому мало хто за межами Нью-Йорка бачив статті — їхній вплив на тлумачення Конституції в судовій системі є величезним. Вони є не лише вікном у структуру та зміст документа, але й у причини цієї структури та змісту, написані людьми, які допомагали створювати цей документ. Як наслідок, на них посилалися майже 300 разів у рішеннях Верховного суду. Вони залишаються, можливо, найкращим і найчіткішим поясненням документа, який є наріжним каменем уряду Сполучених Штатів."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "alexander-berkman-the-bolshevik-myth",
@@ -4229,11 +4270,11 @@
    ],
    "versions": 1,
    "description": [
-    "After being imprisoned in the Atlanta Federal Penitentiary for his role in opposing mandatory conscription following the U.S. entry into World War I, Alexander Berkman became one of 246 left-wing radicals (including his fellow anarchist and lover Emma Goldman) deported to Russia in December 1919 aboard the U.S.S. Buford. While initially an enthusiastic supporter of the revolutionary Bolshevik regime, Berkman’s travels throughout Russia and Ukraine led to increasing discomfort with the authoritarianism and corruption characteristic of Bolshevik rule. Eventually, the violent suppression of the Kronstadt rebellion completely broke his support for the Bolshevik regime, leading to his emigration from Russia.",
-    "Berkman recorded his experiences in the years from 1920 to 1922 in a diary, which he reworked into The Bolshevik Myth. (While the book is presented as the original diary, archival research has shown that much of the original material from Berkman’s diary was rewritten.) Readers of The Bolshevik Myth may note considerable structural and topical similarities with Goldman’s more famous memoir on the Russian Revolution, My Disillusionment in Russia. Since Goldman and Berkman were deported from the U.S. together and traveled throughout Russia and Ukraine as part of the same committees and delegations, the two memoirs represent two different perspectives on effectively the same journey.",
-    "This Standard Ebooks edition includes the final chapter of Berkman’s original manuscript, which was rejected by the publisher Boni & Liveright as a literary “anti-climax.” Berkman later published the final chapter, which provides a theoretical analysis on the Bolshevik regime from an anarchist perspective, separately under the title of “The Anti-Climax.”"
+    "Після ув’язнення у федеральній в’язниці Атланти за участь в опорі обов’язковому призову після вступу США в Першу світову війну, Олександр Беркман став одним із 246 лівих радикалів (включно з його товаришкою-анархісткою та коханою Еммою Ґольдман), депортованих до Росії в грудні 1919 року на борту U.S.S. Buford. Хоча спочатку він був палким прихильником революційного більшовицького режиму, подорожі Беркмана Росією та Україною призвели до зростаючого невдоволення авторитаризмом і корупцією, характерними для більшовицького правління. Зрештою, жорстоке придушення Кронштадтського повстання остаточно підірвало його підтримку більшовицького режиму, що призвело до його еміграції з Росії.",
+    "Беркман занотував свої враження від 1920 до 1922 року в щоденнику, який згодом переробив у «Більшовицький міф». (Хоча книга подається як оригінальний щоденник, архівні дослідження показали, що значну частину первинного матеріалу з Беркманового щоденника було переписано.) Читачі «Більшовицького міфу» можуть помітити значну структурну та тематичну схожість із більш відомими мемуарами Ґольдман про Російську революцію «Моє розчарування в Росії». Оскільки Ґольдман і Беркман були депортовані зі США разом і подорожували Росією та Україною як члени одних і тих самих комітетів і делегацій, ці два мемуари представляють два різні погляди на фактично одну й ту саму подорож.",
+    "Це видання Standard Ebooks містить останній розділ оригінального рукопису Беркмана, який було відхилено видавництвом Boni & Liveright як літературний «антикульмінаційний момент». Згодом Беркман опублікував цей останній розділ, який містить теоретичний аналіз більшовицького режиму з анархістської перспективи, окремо під назвою «Антикульмінація»."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "aldous-huxley-those-barren-leaves",
@@ -4271,12 +4312,12 @@
    ],
    "versions": 1,
    "description": [
-    "Mrs. Aldwinkle, an English aristocrat of a certain age, has purchased a mansion in the Italian countryside. She wishes to bring a salon of intellectual luminaries into her orbit, and to that end she invites a strange cast of characters to spend time with her in her palazzo: Irene, her young niece; Ms. Thriplow, a governess-turned-novelist; Mr. Calamy, a handsome young man of great privilege and even greater ennui; Mr. Cardan, a worldly gentleman whose main talent seems to be the enjoyment of life; Hovenden, a young motorcar-obsessed lord with a speech impediment; and Mr. Falx, a socialist leader. To this unlikely cast is soon added Mr. Chelifer, an author with an especially florid, overwrought style that is wasted on his day job as editor of The Rabbit Fancier’s Gazette, and the Elvers, a scheming brother who is the guardian of his mentally challenged sister.",
-    "As this unlikely group mingles, they discuss a great many grand topics: love, art, language, life, culture. Yet very early on the reader comes to realize that behind the pompousness of their elaborate discussions lies nothing but vacuity—these characters are a satire of the self-important intellectuals of Huxley’s era.",
-    "His skewering of their intellectual barrenness continues as the group moves on to a trip around the surrounding country, in a satire of the Grand Tour tradition. The party brings their English snobbery out in full force as they traipse around Rome, sure of nothing else except in their belief that Italy is culturally superior simply because it’s Italy.",
-    "As the vacation winds down, we’re left with a biting lampoon of the elites who suppose themselves to be at the height of art and culture—the kinds of personalities that arise in every generation, sure of their own greatness but unable to actually contribute anything to the world of art and culture that they feel is so important."
+    "Пані Олдвінкл, англійська аристократка певного віку, придбала маєток в італійській провінції. Вона прагне залучити до свого кола салон інтелектуальних світил, і з цією метою запрошує дивний набір персонажів провести час у її палаццо: Ірен, свою юну племінницю; міс Тріплоу, гувернантку, яка стала письменницею; містера Каламі, вродливого молодого чоловіка з великими привілеями і ще більшою нудьгою; містера Кардана, світського джентльмена, чий головний талант, здається, полягає в умінні насолоджуватися життям; Говендена, молодого лорда, одержимого автомобілями і з вадою мовлення; і містера Фалкса, лідера соціалістів. До цього малоймовірного гурту невдовзі приєднується містер Челіфер, автор з особливо пишним, перебільшеним стилем, який марнується на його повсякденній роботі редактора «Газети кролівників», і Елверси, хитрий брат, який є опікуном своєї розумово відсталої сестри.",
+    "Поки ця малоймовірна група спілкується, вони обговорюють безліч великих тем: кохання, мистецтво, мову, життя, культуру. Проте дуже швидко читач розуміє, що за пишномовністю їхніх вишуканих дискусій ховається лише порожнеча — ці персонажі є сатирою на самовпевнених інтелектуалів епохи Гакслі.",
+    "Його викриття їхньої інтелектуальної безплідності триває, коли група вирушає в подорож навколишньою країною, у сатирі на традицію Гранд-туру. Під час мандрівки Римом вони виставляють напоказ свою англійську снобістську пиху, впевнені лише в тому, що Італія культурно вища за інші країни просто тому, що це Італія.",
+    "Коли відпустка добігає кінця, ми залишаємося з дошкульним висміюванням еліти, яка вважає себе вершиною мистецтва й культури — таких особистостей, що з’являються в кожному поколінні, впевнених у власній величі, але неспроможних насправді зробити будь-який внесок у світ мистецтва й культури, який вони вважають таким важливим."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "aldous-huxley-point-counter-point",
@@ -4314,11 +4355,11 @@
    ],
    "versions": 1,
    "description": [
-    "Point Counter Point is Aldous Huxley’s fourth novel. More complex and serious than his previous work, it weaves together several stories to amusingly satirize English intellectual life and comment on fundamental human issues.",
-    "Through these connected stories and characters Huxley strives to find meaning in the rapidly changing society of the late 1920s. Points are presented with their counterpoint: love and sex, life and death, religion and science, society and individualism. Many of the same themes are treated again in a very different way in Huxley’s next novel, Brave New World.",
-    "Point Counter Point is a roman à clef, with many of the characters based on real life figures. In addition to Huxley himself, other characters are based on people Huxley knew personally, such as the author D. H. Lawrence, the political activist Nancy Cunard, and the painter Augustus John."
+    "«Точка зустрічі — точка розриву» — четвертий роман Олдоса Гакслі. Складніший і серйозніший за його попередні твори, він переплітає кілька історій, щоб дотепно висміяти англійське інтелектуальне життя та поміркувати над фундаментальними людськими проблемами.",
+    "За допомогою цих пов’язаних історій і персонажів Гакслі намагається знайти сенс у суспільстві, що стрімко змінюється наприкінці 1920-х років. Точки зору подаються разом з їхніми контраргументами: любов і секс, життя і смерть, релігія і наука, суспільство та індивідуалізм. Багато з тих самих тем знову розглядаються, але вже зовсім по-іншому, в наступному романі Гакслі «Прекрасний новий світ».",
+    "«Точка зустрічі — точка розриву» — роман з ключем, у якому багато персонажів засновані на реальних особистостях. Окрім самого Гакслі, інші персонажі створені за зразком людей, яких він знав особисто, таких як письменник Д. Г. Лоуренс, політична активістка Ненсі Кюнар і художник Огастес Джон."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "aldous-huxley-antic-hay",
@@ -4357,10 +4398,10 @@
    ],
    "versions": 1,
    "description": [
-    "Theodore Gumbril Junior is fed up with his job as a teacher, and tries a new tack as an inventor of pneumatic trousers. The development and marketing of these is set against his attempts to find love, and the backdrop of his friends’ and acquaintances’ similar quest for meaning in what seems to them a meaningless world.",
-    "Aldous Huxley, although primarily known these days for his seminal work Brave New World, gained fame in the 1920s as a writer of social satires such as this, his second novel. Condemned at the time for its frank treatment of sexuality and adultery—it was even banned in Australia—the book’s characters’ comic lack of stability following the society-wide alignment of the Great War still resonates today."
+    "Теодор Ґамбріл-молодший набрид собі як учитель і вирішує спробувати себе в ролі винахідника пневматичних штанів. Розробка та маркетинг цих штанів відбувається на тлі його спроб знайти кохання, а також на тлі пошуків сенсу життя його друзями та знайомими, які вважають, що живуть у безглуздому світі.",
+    "Олдос Гакслі, хоча сьогодні найбільше відомий своїм знаковим твором «Прекрасний новий світ», здобув славу в 1920-х роках як автор соціальних сатир, як-от цей, його другий роман. Книгу засуджували свого часу за відверте зображення сексуальності та подружньої зради — її навіть заборонили в Австралії, — але комічна нестабільність її персонажів після суспільного зламу, спричиненого Першою світовою війною, й досі знаходить відгук у читачів."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "alan-sullivan-the-jade-god",
@@ -4398,10 +4439,10 @@
    ],
    "versions": 1,
    "description": [
-    "Writer Jack Derrick and his sister Edith move into a suspiciously inexpensive countryside manor. They quickly discover the reason for their luck—two years earlier an unsolved murder had taken place in the study. Jack is extremely sensitive and feels that both the house and the deceased former owner are communicating with him. But to what end?",
-    "Alan Sullivan was the winner of Canada’s Governor General Award for English-language fiction in 1941 for his novel Three Came to Ville Marie. In The Jade God he blends mystery, mysticism, and romance to create a chilling but ultimately uplifting story of obsession gone wrong."
+    "Письменник Джек Деррік і його сестра Едіт переїжджають у підозріло дешевий заміський маєток. Вони швидко з’ясовують причину своєї удачі — два роки тому в кабінеті сталося нерозкрите вбивство. Джек надзвичайно чутливий і відчуває, що і будинок, і покійний колишній власник спілкуються з ним. Але з якою метою?",
+    "Алан Салліван став лауреатом премії генерал-губернатора Канади за англомовну художню літературу в 1941 році за свій роман «Троє прийшли до Віль-Марі». У романі «Нефритовий бог» він поєднує детектив, містику та романтику, щоб створити моторошну, але зрештою підбадьорливу історію про одержимість, яка пішла не так."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "william-hope-hodgson-the-night-land",
@@ -4439,13 +4480,13 @@
    ],
    "versions": 1,
    "description": [
-    "The Night Land is science fiction ahead of its time. Published in 1912, the book introduces a 17th-century gentleman who loses his wife. He soon discovers himself somehow reanimated in Earth’s far future, millions of years from now, when the sun has died and the Earth has become a hellish waste. What remains of humanity lives in titanic mile-high pyramids surrounded by energy shields to protect them from the abhuman monsters lurking in the darkness.",
-    "The human survivors soon receive a distress signal sent by a long-forgotten lesser pyramid, and the narrator embarks on a bloody quest to rescue the maiden of the pyramid—which he knows to be his lost love, somehow transcending time and space. On his journey the narrator is beset by countless horrifying monsters, many of them mutated former-humans. These depictions are so singular that H. P. Lovecraft called The Night Land “one of the most potent pieces of macabre imagination ever written.”",
-    "The novel is unique in its farsighted depiction of technology. The narrator has telepathic powers and is able to communicate with others over long distances. These powers are enabled by his “brain elements,” which are possibly surgically implanted. Telepathic communications may be spied upon by the monsters of the waste, but a “master word” sent by the caller may verify the integrity of the signal—a description of a kind of early public-key cryptography.",
-    "The narrator survives on food pellets and “powdered water,” predicting a kind of astronaut food. His weapon of choice is a Diskos, a kind of whirling razor-sharp blade that shoots fire and energy. The machines and force fields of the human pyramid monument are powered by “Earth current,” which the narrator worries is slowly becoming dimmer over the years. The pyramid itself is a jewel of imagination: described as miles wide and miles high, each layer is its own city, and it continues deep underground where artificial grow chambers provide food for millions of humans.",
-    "Though the novel maintains a sort of legendary status for its grim and imaginative depiction of a monstrous future world, critics acknowledge the work as a flawed masterpiece. The narrative is written in a highly affected style, perhaps meant to emulate 17th century speech, or perhaps meant to be a stylized form of speech used by far-future humans. In any case, it resembles no real style of English, past or present. While some critics praise this style as uniquely atmospheric, others point to it, along with the lack of dialog or proper names, as some of the book’s more difficult aspects. Critics also frequently cite the book’s highly repetitious nature, simplistic characterization, and inordinate length—nearly 200,000 words—as major flaws. But despite whatever flaws the novel may have, the awesome vision of The Night Land remains a marvel to behold."
+    "«Нічна земля» — наукова фантастика, що випередила свій час. Книга, видана 1912 року, знайомить нас із джентльменом XVII століття, який втрачає дружину. Невдовзі він незбагненним чином опиняється відродженим у далекому майбутньому Землі, через мільйони років, коли сонце згасло, а планета перетворилася на пекельну пустку. Те, що лишилося від людства, живе у титанічних пірамідах заввишки в милю, оточених енергетичними щитами, щоб захистити їх від нелюдських монстрів, які чатують у темряві.",
+    "Люди, що вижили, невдовзі отримують сигнал лиха з давно забутої меншої піраміди, і оповідач вирушає у кривавий похід, щоб врятувати панну піраміди, — він знає, що це його втрачене кохання, яке якимось чином подолало час і простір. Під час своєї подорожі оповідач стикається з незліченними жахливими монстрами, багато з яких є мутованими колишніми людьми. Ці описи настільки унікальні, що Г. Ф. Лавкрафт назвав «Нічну землю» «одним із найсильніших творів макабричної уяви, коли-небудь написаних».",
+    "Роман унікальний у своєму далекоглядному зображенні технологій. Оповідач має телепатичні здібності й здатен спілкуватися з іншими на великих відстанях. Ці здібності забезпечуються його «елементами мозку», які, можливо, були хірургічно імплантовані. За телепатичним зв’язком можуть стежити монстри з пустки, але «головне слово», надіслане абонентом, може підтвердити цілісність сигналу, — це опис своєрідної ранньої криптографії з відкритим ключем.",
+    "Оповідач виживає на харчових гранулах і «порошковій воді», передбачаючи своєрідну їжу для астронавтів. Його зброєю вибору є Диск, своєрідне обертове лезо, гостре як бритва, що вистрілює вогнем та енергією. Машини й силові поля людського пірамідального монумента живляться «земним струмом», який, на думку оповідача, з роками поступово слабшає. Сама піраміда — це коштовність уяви: описана як милі завширшки й милі заввишки, кожен її шар — це окреме місто, і вона продовжується глибоко під землю, де штучні теплиці забезпечують їжею мільйони людей.",
+    "Хоча роман і зберігає своєрідний легендарний статус за похмуре й винахідливе зображення жахливого світу майбутнього, критики визнають твір недосконалим шедевром. Оповідь написана надмірно вишуканим стилем, можливо, щоб наслідувати мову XVII століття, або, можливо, щоб бути стилізованою формою мови, якою користуються люди далекого майбутнього. У будь-якому разі, вона не нагадує жоден реальний стиль англійської мови, ні минулого, ні сучасного. Деякі критики хвалять цей стиль як унікально атмосферний, інші ж вказують на нього, а також на відсутність діалогів чи власних імен, як на одні з найскладніших аспектів книги. Критики також часто наголошують на надмірній повторюваності книги, спрощеності характеристики персонажів та її надмірній довжині — майже 200 000 слів — як на основні недоліки. Але попри будь-які вади, якими роман може володіти, величне бачення «Нічної землі» залишається дивом, на яке варто подивитися."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "walter-pater-marius-the-epicurean",
@@ -4484,13 +4525,13 @@
    ],
    "versions": 1,
    "description": [
-    "Marius is born in the second-century Roman Empire to a patrician family. In his youth he takes in the rituals, religion, and surroundings of his native land, and when his parents die, he’s sent away to a boarding school.",
-    "As young Marius develops into manhood, he explores various schools of philosophy and ways of life, until he lands into the position of amanuensis to the emperor Marcus Aurelius—who of course is not just the head of the largest empire the world had yet seen, but also a respected thinker and philosopher of Stoicism. Marius dips into Stoicism himself, until a fledgling new religion catches his attention: Christianity.",
-    "Marius’s search for meaning gives Pater a broad canvas on which to expound on some of the central theses he would return to often in his career: how childhood experiences are essential to the personality of the adult, and how a carefully curated, aesthetic life—but not one of pure hedonic abandon—is one of the most satisfying ways to live. Indeed, Pater is careful to distinguish Epicureanism and its emphasis on modest sensory pleasures and limiting desire, from hedonism and the ruin a life of pure consumption can bring.",
-    "Despite this focus on philosophical searching, Pater also puts the conflict Marius feels over religion at the story’s forefront. Like Pater himself, who yearned for the simpler atmosphere of religion he had experienced in youth, Marius finds himself bouncing from paganism, to philosophy, to the new religion of Christianity, in search of the comfort of the lost rituals of his youth. In the end, a satisfactory peace seems elusive.",
-    "Marius the Epicurean remains an important milestone in 19th century investigations of religion and philosophy, while also being a rich example of a text brought alive with allusion and experiments in form. The story isn’t a straightforward narrative, but rather features frame narratives, epistolary fragments, orations, and dialogues. This structure looks forward to the modernism that would emerge in 20th century literature. Literary critic Harold Bloom called it “one of the more remarkable fictional experiments of the late nineteenth century.”"
+    "Марій народжується в Римській імперії другого століття в патриціанській родині. У юності він переймає ритуали, релігію та навколишнє середовище своєї рідної землі, а коли помирають його батьки, його відправляють у школу-інтернат.",
+    "Змужнівши, молодий Марій досліджує різні філософські школи та способи життя, поки не стає аманuенсисом імператора Марка Аврелія, який, звісно, є не лише головою найбільшої імперії, яку світ досі бачив, але й шанованим мислителем і філософом-стоїком. Сам Марій заглиблюється у стоїцизм, поки його увагу не привертає нова, ще незміцніла релігія — християнство.",
+    "Пошуки сенсу життя Марієм дають Патеру широке полотно, на якому він розгортає деякі з центральних тез, до яких він часто повертатиметься у своїй кар’єрі: як дитячий досвід є суттєвим для особистості дорослої людини, і як ретельно підібране, естетичне життя — але не життя суцільної гедоністичної розпусти — є одним із найзадовільніших способів існування. Справді, Патер ретельно розрізняє епікуреїзм і його акцент на помірних чуттєвих насолодах та обмеженні бажань, від гедонізму та руйнування, яке може принести життя суцільного споживання.",
+    "Попри цю зосередженість на філософських пошуках, Патер також виносить на передній план конфлікт, який відчуває Марій щодо релігії. Як і сам Патер, який прагнув простішої атмосфери релігії, яку він відчував у юності, Марій опиняється в стані постійного переходу від язичництва, до філософії, до нової релігії християнства, у пошуках затишку втрачених ритуалів своєї молодості. Зрештою, задовільний мир здається невловимим.",
+    "«Марій-епікуреєць» залишається важливою віхою у дослідженнях релігії та філософії ХІХ століття, а також є багатим прикладом тексту, оживленого алюзіями та експериментами з формою. Оповідь не є прямолінійною, а скоріше містить обрамлені наративи, епістолярні фрагменти, промови та діалоги. Ця структура провіщає модернізм, який з’явиться в літературі ХХ століття. Літературний критик Гарольд Блум назвав її «одним із найпримітніших художніх експериментів кінця дев’ятнадцятого століття»."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "alain-rene-lesage-gil-blas-tobias-smollett",
@@ -4528,12 +4569,12 @@
    ],
    "versions": 1,
    "description": [
-    "Gil Blas isn’t the first picaresque novel, but it’s one of the genre’s most famous examples; it’s a novel that at one point in history was on the bookshelf of every good reader, and it has been featured in allusions across literature for centuries after its publication between 1715 and 1735.",
-    "Gil Blas is the name of a Spanish boy born to a poor stablehand and a chambermaid. He’s educated by his uncle before leaving to attend a university, but on the way his journey is interrupted by a band of robbers, and his picaresque adventures begin. Blas embarks on a series of jobs, challenges, advances, setbacks, romances, and fights on his path through life, ultimately continuing to rise in station thanks to his affability and quick wit. On his way he encounters many different kinds of people, both honest and dishonest, as well as many different social classes. Blas’ series of breezy, episodic adventures give Lesage an opportunity to satirize every stratum of society, from the poor, to doctors, the clergy, writers and playwrights, the rich, and even royalty.",
-    "Though Lesage wrote in French, Gil Blas is ultimately a Spanish novel in nature: Blas himself is Spanish, and his adventures take place in Spain. The details Lesage wrote into the novel were so accurate that some accused him of lifting from earlier works, like Marcos de Obregón by Vicente Espinel; others even accuse it of being written by someone else, arguing that no Frenchman could know so much detail about Spanish life and society.",
-    "Despite any controversy, Gil Blas was translated into English by Tobias Smollett in 1748. His translation was so complete that it became the standard translation up to the modern day."
+    "Хіль Блас не є першим пікарескним романом, але це один із найвідоміших прикладів цього жанру; це роман, який колись був на полиці кожного освіченого читача, і він фігурував у літературних алюзіях протягом століть після його публікації між 1715 і 1735 роками.",
+    "Хіль Блас — ім’я іспанського хлопчика, народженого від бідного конюха та покоївки. Його навчає дядько, перш ніж він вирушає до університету, але дорогою його подорож перериває банда розбійників, і починаються його пікарескні пригоди. Блас береться за серію робіт, випробувань, успіхів, невдач, романів і бійок на своєму життєвому шляху, зрештою продовжуючи підніматися по соціальних сходах завдяки своїй привітності та дотепності. На своєму шляху він зустрічає багато різних людей, як чесних, так і нечесних, а також представників різних соціальних класів. Серія легких, епізодичних пригод Бласа дає Лесажу можливість висміяти всі верстви суспільства, від бідних, до лікарів, духовенства, письменників і драматургів, багатих і навіть королівської родини.",
+    "Хоча Лесаж писав французькою, «Хіль Блас» за своєю суттю є іспанським романом: сам Блас — іспанець, і його пригоди відбуваються в Іспанії. Деталі, які Лесаж вписав у роман, були настільки точними, що деякі звинувачували його в запозиченні з попередніх творів, як-от «Маркос де Обреґон» Вісенте Еспінеля; інші навіть стверджують, що його написала інша людина, заявляючи, що жоден француз не міг знати стільки подробиць про іспанське життя та суспільство.",
+    "Попри будь-які суперечки, «Хіль Блас» був перекладений англійською Тобіасом Смоллеттом у 1748 році. Його переклад був настільки повним, що став стандартним і до сьогодні."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anthony-trollope-the-warden",
@@ -4571,12 +4612,12 @@
    ],
    "versions": 1,
    "description": [
-    "The Warden is concerned with the unassuming Rev. Septimus Harding, who has for many years been the Warden of Hiram’s Hospital in the fictional town of Barchester. This “hospital” is what we would today probably call an aged-care or retirement home. It was established under the provisions of a will to look after the needs of old men too feeble to work any longer and unable to support themselves. Mr. Harding benefits financially from his position, though the duties are very slight.",
-    "A local doctor, though sweet on Mr. Harding’s daughter Eleanor, is nevertheless a keen reformer, zealous to overturn what he sees as corrupt patronage in the Church. He investigates the terms of Hiram’s will and concludes that the money intended for the benefit of the aged wool-carders is unfairly being consumed by the salary of the Warden. He proceeds to pursue this issue through the pages of a crusading journal, The Jupiter.",
-    "Though strongly defended by the Church authorities, including his son-in-law Archdeacon Grantly, Mr. Harding has long struggles with his conscience because of this imputation.",
-    "The Warden, published in 1855, was Trollope’s first major writing success, and formed the basis for a series of six novels set in the same fictional county and its cathedral city of Barchester, now known as the “Chronicles of Barsetshire.”"
+    "Варден стурбований скромним преподобним Септимусом Гардінгом, який ось уже багато років є Варденом шпиталю імені Гайрема у вигаданому містечку Барчестер. Цей «шпиталь» ми сьогодні, ймовірно, назвали б будинком для літніх людей або пансіонатом для пенсіонерів. Його було засновано на підставі заповіту, щоб опікуватися потребами старих чоловіків, які вже не в змозі працювати й не можуть себе утримувати. Пан Гардінг отримує фінансову вигоду зі свого становища, хоча обов’язки його дуже незначні.",
+    "Місцевий лікар, хоч і закоханий у доньку пана Гардінга, Елеонору, все ж є завзятим реформатором, сповненим запалу повалити те, що він вважає корумпованим заступництвом у Церкві. Він досліджує умови заповіту Гайрема і доходить висновку, що гроші, призначені на користь літніх чесальників вовни, несправедливо йдуть на зарплату Вардена. Він береться за цю справу і висвітлює її на сторінках войовничого журналу «Юпітер».",
+    "Хоча церковна влада, зокрема його зять архідиякон Ґрентлі, рішуче захищають пана Гардінга, він вже давно бореться з докорами сумління через це звинувачення.",
+    "«Варден», опублікований 1855 року, став першим великим письменницьким успіхом Троллопа і поклав початок серії з шести романів, дія яких відбувається в одному й тому ж вигаданому графстві та його кафедральному місті Барчестері, нині відомій як «Хроніки Барсетширу»."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "henry-adams-the-education-of-henry-adams",
@@ -4614,12 +4655,12 @@
    ],
    "versions": 1,
    "description": [
-    "One of the most well-known and influential autobiographies ever written, The Education of Henry Adams is told in the third person, as if its author were watching his own life unwind. It begins with his early life in Quincy, the family seat outside of Boston, and soon moves on to primary school, Harvard College, and beyond. He learns about the unpredictability of politics from statesmen and diplomats, and the newest discoveries in technology, science, history, and art from some of the most important thinkers and creators of the day. In essentially every case, Adams claims, his education and upbringing let him down, leaving him in the dark.",
-    "But as the historian David S. Brown puts it, this is a “charade”: The Education’s “greatest irony is its claim to telling the story of its author’s ignorance, confusion, and misdirection.” Instead, Adams uses its “vigorous prose and confident assertions” to attack “the West after 1400.” For instance, industrialization and technology make Adams wonder “whether the American people knew where they were driving.” And in one famous chapter, “The Dynamo and the Virgin,” he contrasts the rise of electricity and the power it brings with the strength and resilience of religious belief in the Middle Ages.",
-    "The grandson and great-grandson of two presidents and the son of a politician and diplomat who served under Lincoln as minister to Great Britain, Adams was born into immense privilege, as he knew well: “Probably no child, born in the year, held better cards than he.” After growing up a Boston Brahmin, he worked as a journalist, historian, and professor, moving in early middle age to Washington.",
-    "Although Adams distributed a privately printed edition of a hundred copies of The Education for friends and family in 1907, it wasn’t published more widely until 1918, the year he died. The book won the Pulitzer Prize for biography in 1919, and in 1999 a Modern Library panel placed it first on its list of the best nonfiction books published in the twentieth century."
+    "Одне з найвідоміших і найвпливовіших автобіографій, коли-небудь написаних, «Освіта Генрі Адамса» розказана від третьої особи, ніби її автор спостерігає за розгортанням власного життя. Вона починається з його ранніх років у Квінсі, родинному маєтку неподалік Бостона, і невдовзі переходить до початкової школи, Гарвардського коледжу і далі. Він дізнається про непередбачуваність політики від державних діячів і дипломатів, а також про найновіші відкриття в технологіях, науці, історії та мистецтві від найважливіших мислителів і творців свого часу. Практично в кожному випадку, стверджує Адамс, його освіта та виховання його підвели, залишивши його в невіданні.",
+    "Але, як зазначає історик Девід С. Браун, це «шарлатанство»: «найбільша іронія «Освіти» полягає в її твердженні про те, що вона розповідає історію невігластва, розгубленості та дезорієнтації її автора». Натомість Адамс використовує її «енергійну прозу та впевнені твердження», щоб атакувати «Захід після 1400 року». Наприклад, індустріалізація та технології змушують Адамса замислитися, «чи знає американський народ, куди він прямує». А в одній знаменитій главі, «Динамо і Діва», він протиставляє піднесення електрики та сили, яку вона приносить, силі та стійкості релігійних вірувань у Середньовіччі.",
+    "Онук і правнук двох президентів, син політика та дипломата, який служив під керівництвом Лінкольна міністром у Великій Британії, Адамс народився в умовах величезних привілеїв, що він добре усвідомлював: «Мабуть, жодна дитина, народжена в тому році, не мала кращих карт, ніж він». Вирісши в бостонській еліті, він працював журналістом, істориком і професором, а в ранньому середньому віці переїхав до Вашингтона.",
+    "Хоча Адамс поширив приватним друком сто примірників «Освіти» для друзів і родини в 1907 році, ширше вона була опублікована лише в 1918-му, в рік його смерті. Книга отримала Пулітцерівську премію за біографію в 1919 році, а в 1999-му експертна комісія Modern Library поставила її на перше місце у своєму списку найкращих нон-фікшн книг, виданих у двадцятому столітті."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anonymous-the-nibelungenlied-alice-horton",
