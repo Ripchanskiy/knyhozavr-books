@@ -164,6 +164,7 @@ def book_page(template: str, b: dict) -> str:
     title = f"{b['title']}" + (f" — {b['author']}" if b.get("author") else "") + " | Книгозавр"
     page = with_head(template, title, describe(b), book_url(b), "book", b.get("cover"))
     page = between(page, BOOKS, BACK + book_html(b))
+    page = page.replace("<body>", '<body class="book-page">', 1)  # no site intro: the book at once (see index.html)
     return between(page, JSONLD, ld_script({"@context": "https://schema.org", **book_ld(b)}))
 
 
