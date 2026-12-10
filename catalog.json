@@ -1,7 +1,44 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T00:54:04+00:00",
+ "generated_at": "2026-12-10T01:59:13+00:00",
  "books": [
+  {
+   "id": "baroness-orczy-the-triumph-of-the-scarlet-pimper",
+   "version": 1,
+   "tag": "baroness-orczy-the-triumph-of-the-scarlet-pimper-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/baroness-orczy-the-triumph-of-the-scarlet-pimper-v1",
+   "date": "2026-12-10T01:59:13Z",
+   "title": "Тріумф Багряного Пімпернела",
+   "author": "Баронеса Орці",
+   "original": "Baroness Orczy. The Triumph of the Scarlet Pimpernel",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/baroness-orczy/the-triumph-of-the-scarlet-pimpernel",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-triumph-of-the-scarlet-pimper-v1/baroness-orczy-the-triumph-of-the-scarlet-pimper.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "baroness-orczy-the-triumph-of-the-scarlet-pimper.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-triumph-of-the-scarlet-pimper-v1/baroness-orczy-the-triumph-of-the-scarlet-pimper.uk.epub",
+     "size": 738300
+    },
+    {
+     "ext": "md",
+     "name": "baroness-orczy-the-triumph-of-the-scarlet-pimper.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-triumph-of-the-scarlet-pimper-v1/baroness-orczy-the-triumph-of-the-scarlet-pimper.uk.md",
+     "size": 881837
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "baroness-orczy-the-scarlet-pimpernel",
    "version": 1,
