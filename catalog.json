@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T21:58:26+00:00",
+ "generated_at": "2026-12-10T23:41:17+00:00",
  "books": [
+  {
+   "id": "carolyn-wells-the-clue",
+   "version": 1,
+   "tag": "carolyn-wells-the-clue-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/carolyn-wells-the-clue-v1",
+   "date": "2026-12-10T23:41:17Z",
+   "title": "Зачіпка",
+   "author": "Керолайн Веллс",
+   "original": "Carolyn Wells. The Clue",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/carolyn-wells/the-clue",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/carolyn-wells-the-clue-v1/carolyn-wells-the-clue.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "carolyn-wells-the-clue.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/carolyn-wells-the-clue-v1/carolyn-wells-the-clue.uk.epub",
+     "size": 630273
+    },
+    {
+     "ext": "md",
+     "name": "carolyn-wells-the-clue.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/carolyn-wells-the-clue-v1/carolyn-wells-the-clue.uk.md",
+     "size": 616077
+    }
+   ],
+   "versions": 1,
+   "description": [
+    "Меделін Ван Норман, остання жива нащадка знатного роду в непримітному американському містечку, готова розпочати новий розділ у своєму житті, ставши дружиною Скайлера Карлтона, порядної, але далеко не багатої молодої людини. Ця подія привернула увагу місцевої громади, яка святкує союз двох закоханих, а також використовує нагоду, щоб попліткувати про їхні особисті справи та справжні наміри.",
+    "Усі з нетерпінням чекали на весілля, і родина та гості прибули до міста, щоб розділити цю знаменну подію. На жаль, весілля може бути відкладене на невизначений термін після того, як напередодні церемонії було знайдено труп. Час цієї несподіваної смерті та ті, хто може від неї виграти, нависають над усім містом завісою страху та підозри.",
+    "Адвокатові Роберту Фессендену та подрузі Меделін і її дружці Кітті Френч належить з’ясувати, що насправді сталося тієї ночі. Роберт і Кітті проводять допити осіб, які викликають підозри, та шукають будь-які зачіпки, які можуть знайти. Зрештою, для допомоги викликають Флемінга Стоуна, відомого приватного детектива. Професійні та аматорські детективи повинні пройти лабіринтом зачіпок і хибних слідів, намагаючись розкрити правду та покласти край цій передчасній смерті.",
+    "«Зачіпка» — це перший детективний роман Керолін Веллс після кар’єри, присвяченої виключно дитячій літературі. У ньому вперше з’являється Флемінг Стоун, популярний персонаж, який згодом став головним героєм понад шістдесяти книг."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "carolyn-keene-the-mystery-at-lilac-inn",
    "version": 1,
