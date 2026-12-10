@@ -1,7 +1,44 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T04:52:10+00:00",
+ "generated_at": "2026-12-10T07:42:18+00:00",
  "books": [
+  {
+   "id": "arthur-ransome-swallows-and-amazons",
+   "version": 1,
+   "tag": "arthur-ransome-swallows-and-amazons-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arthur-ransome-swallows-and-amazons-v1",
+   "date": "2026-12-10T07:42:18Z",
+   "title": "Ластівки та Амазонки",
+   "author": "Артур Ренсом",
+   "original": "Arthur Ransome. Swallows and Amazons",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/arthur-ransome/swallows-and-amazons",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-ransome-swallows-and-amazons-v1/arthur-ransome-swallows-and-amazons.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "arthur-ransome-swallows-and-amazons.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-ransome-swallows-and-amazons-v1/arthur-ransome-swallows-and-amazons.uk.epub",
+     "size": 1260480
+    },
+    {
+     "ext": "md",
+     "name": "arthur-ransome-swallows-and-amazons.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-ransome-swallows-and-amazons-v1/arthur-ransome-swallows-and-amazons.uk.md",
+     "size": 923676
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "anthony-trollope-doctor-thorne",
    "version": 1,
