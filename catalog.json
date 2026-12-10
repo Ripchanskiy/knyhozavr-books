@@ -1,7 +1,48 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T20:55:28+00:00",
+ "generated_at": "2026-12-10T21:54:57+00:00",
  "books": [
+  {
+   "id": "carolyn-keene-the-secret-of-the-old-clock",
+   "version": 1,
+   "tag": "carolyn-keene-the-secret-of-the-old-clock-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/carolyn-keene-the-secret-of-the-old-clock-v1",
+   "date": "2026-12-10T21:54:57Z",
+   "title": "Таємниця старого годинника",
+   "author": "Керолайн Кін",
+   "original": "Carolyn Keene. The Secret of the Old Clock",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/carolyn-keene/the-secret-of-the-old-clock",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/carolyn-keene-the-secret-of-the-old-clock-v1/carolyn-keene-the-secret-of-the-old-clock.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "carolyn-keene-the-secret-of-the-old-clock.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/carolyn-keene-the-secret-of-the-old-clock-v1/carolyn-keene-the-secret-of-the-old-clock.uk.epub",
+     "size": 511180
+    },
+    {
+     "ext": "md",
+     "name": "carolyn-keene-the-secret-of-the-old-clock.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/carolyn-keene-the-secret-of-the-old-clock-v1/carolyn-keene-the-secret-of-the-old-clock.uk.md",
+     "size": 391713
+    }
+   ],
+   "versions": 1,
+   "description": [
+    "Коли шістнадцятирічна Ненсі Дрю ховається від бурі, вона знайомиться з родиною заможного чоловіка, який нещодавно помер. Хоча чоловік запевняв свою сім’ю, що заповіт про них подбає, заповіт, який зрештою з’явився, залишає все заможній — і нелюбимій — родичці. Усі очікують, що десь заховано другий заповіт, але чи зможе Ненсі його знайти?",
+    "Ця книжка, видана 1930 року, є першою в серії романів «Таємниці Ненсі Дрю». Пізніше роман було повністю перероблено 1959 року Гаррієт Стратемеєр Адамс; це видання Standard Ebooks відповідає тексту першого видання."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "booth-tarkington-the-magnificent-ambersons",
    "version": 2,
