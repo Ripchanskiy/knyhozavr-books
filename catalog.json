@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T15:55:22+00:00",
+ "generated_at": "2026-12-10T16:00:10+00:00",
  "books": [
+  {
+   "id": "booth-tarkington-the-magnificent-ambersons",
+   "version": 1,
+   "tag": "booth-tarkington-the-magnificent-ambersons-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/booth-tarkington-the-magnificent-ambersons-v1",
+   "date": "2026-12-10T16:00:10Z",
+   "title": "Чудові Емберсони",
+   "author": "Бут Таркінгтон",
+   "original": "Booth Tarkington. The Magnificent Ambersons",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/booth-tarkington/the-magnificent-ambersons",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booth-tarkington-the-magnificent-ambersons-v1/booth-tarkington-the-magnificent-ambersons.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "booth-tarkington-the-magnificent-ambersons.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booth-tarkington-the-magnificent-ambersons-v1/booth-tarkington-the-magnificent-ambersons.uk.epub",
+     "size": 787358
+    },
+    {
+     "ext": "md",
+     "name": "booth-tarkington-the-magnificent-ambersons.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booth-tarkington-the-magnificent-ambersons-v1/booth-tarkington-the-magnificent-ambersons.uk.md",
+     "size": 986814
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "c-e-montague-disenchantment",
    "version": 1,
