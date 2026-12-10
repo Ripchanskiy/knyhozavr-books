@@ -71,22 +71,9 @@ h1 {
 }
 .intro { margin-top: 24px; }
 .tagline { margin: 0; font: 600 28px/1.25 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
-.lead { margin: 12px 0 0; max-width: 1100px; color: var(--muted); font-size: 17px; line-height: 1.55; text-wrap: pretty; }
-.steps {
-  list-style: none; counter-reset: step; margin: 22px 0 0; padding: 0;
-  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; max-width: 1100px;
-}
-.steps li {
-  counter-increment: step; display: grid; grid-template-columns: 32px minmax(0, 1fr); column-gap: 12px;
-  background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px;
-}
-.steps li::before {
-  content: counter(step); grid-row: span 2; width: 32px; height: 32px; border-radius: 50%;
-  display: grid; place-items: center; background: var(--accent-soft); color: var(--accent); font-weight: 700;
-}
-.steps strong { font-size: 15px; }
-.steps span { font-size: 14px; color: var(--muted); line-height: 1.45; }
-@media (max-width: 860px) { .steps { grid-template-columns: minmax(0, 1fr); } .tagline { font-size: 22px; } }
+.lead { margin: 12px 0 0; max-width: 68ch; color: var(--muted); font-size: 17px; line-height: 1.55; text-wrap: pretty; }
+@media (max-width: 860px) { .tagline { font-size: 22px; } }
+
 
 h2 {
   margin: 32px 0 12px; font-size: 13px; font-weight: 600; letter-spacing: .08em;
@@ -130,6 +117,22 @@ h2.named {
   font: 700 30px/1.2 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; letter-spacing: 0; text-transform: none;
   color: var(--text); margin-bottom: 14px;
 }
+/* the search and the order in one row; on a phone the order goes under the search */
+.search-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin: 0 0 16px; }
+.search-row .search { flex: 1 1 320px; margin: 0; }
+.sort { margin-left: auto; }
+/* one segmented control: the chosen order is filled, like a chosen genre */
+.sort { display: inline-flex; align-items: center; font-size: 14px; color: var(--muted); }
+.sort button {
+  font: inherit; font-size: 14px; color: var(--text); background: var(--panel); border: 1px solid var(--line);
+  margin-left: -1px; padding: 0 14px; min-height: 48px; cursor: pointer; white-space: nowrap;
+}
+.sort span + button { border-radius: 999px 0 0 999px; margin-left: 0; }
+.sort button:last-child { border-radius: 0 999px 999px 0; }
+.sort button:hover { color: var(--accent); }
+.sort button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-text); position: relative; }
+.sort button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; position: relative; z-index: 1; }
+.sort #sort-label { margin-right: 10px; }
 .found .back { font-weight: 600; color: var(--accent); }
 .found .back::before { content: "← "; }
 .who { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; padding: 0; }
@@ -146,11 +149,10 @@ mark { background: var(--accent-soft); color: inherit; border-radius: 3px; paddi
 .tg-icon { flex: none; display: inline-block; }
 .nb { white-space: nowrap; } /* the tagline breaks between its two sentences, not inside one */
 /* equal columns: the buttons are always the same width, side by side or one under another */
-.actions { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 10px; margin: 4px 0 0; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 0; }
 .actions .btn { justify-content: center; }
 button.btn { font: inherit; font-weight: 600; }
 .btn:disabled { opacity: .55; cursor: not-allowed; border-style: dashed; }
-.join-note { margin: 10px 0 0; max-width: 70ch; font-size: 14px; color: var(--muted); }
 .tg-link { display: inline-flex; align-items: center; gap: 5px; vertical-align: middle; }
 .title-link:hover { color: var(--accent); text-decoration: underline; }
 .share {
@@ -225,11 +227,29 @@ summary { cursor: pointer; color: var(--muted); font-size: 14px; }
 .state.err { border-style: solid; background: var(--warn-soft); color: var(--warn); text-align: left; }
 
 .about {
-  margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px;
-  text-align: center;
+  margin-top: 56px; color: var(--muted); font-size: 15px;
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px;
 }
-.about p { margin: 0 auto 12px; max-width: 70ch; text-wrap: pretty; }
-footer { padding: 16px 0 48px; color: var(--muted); font-size: 14px; text-align: center; }
+.intro-cards {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px; margin-top: 24px;
+  color: var(--muted); font-size: 15px;
+}
+.intro-cards > div, .about > div { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
+.intro-cards h3, .about h3 { margin: 0 0 8px; font-size: 16px; color: var(--text); }
+.intro-cards p, .about p { margin: 0 0 8px; text-wrap: pretty; line-height: 1.5; }
+.intro-cards p:last-child, .about p:last-child { margin-bottom: 0; }
+/* a link that opens a new tab says so (the words for screen readers are added by the script) */
+.about a[target="_blank"]::after, footer nav a[target="_blank"]:not(.tg-link)::after { content: " ↗"; font-size: .85em; }
+footer {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 24px;
+  margin-top: 32px; padding: 20px 0 48px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px;
+}
+footer .brand-mini { display: inline-flex; align-items: center; gap: 8px; }
+footer .brand-mini img { border-radius: 6px; }
+footer nav { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+footer nav a { display: inline-flex; align-items: center; gap: 5px; min-height: 44px; color: var(--muted); }
+footer nav a:hover { color: var(--accent); }
+@media (max-width: 560px) { footer { flex-direction: column; align-items: flex-start; } }
 
 .search { max-width: 640px; }
 
@@ -249,10 +269,27 @@ footer { padding: 16px 0 48px; color: var(--muted); font-size: 14px; text-align:
   .original, .meta { font-size: 13px; }
   .notes { -webkit-line-clamp: 3; font-size: 13px; }
   /* phone: the books within a screen or so; the rest of the story behind "Детальніше" */
-  .intro:not(.open) .lead ~ .lead, .intro:not(.open) .join-note, .intro:not(.open) .steps,
-  .intro:not(.open) .actions .btn:disabled { display: none; }
+  .intro:not(.open) .intro-cards, .intro:not(.open) .actions .btn:disabled { display: none; }
+  .actions .btn { flex: 1 1 100%; justify-content: center; }
   .more-intro { display: inline-block; }
   .chip { min-height: 44px; }
+  /* genres on a phone: one button, and the list under it in two columns */
+  .cats { display: block; }
+  .cat-toggle {
+    width: 100%; min-height: 44px; display: flex; justify-content: space-between; align-items: center; gap: 8px;
+    padding: 0 16px; font: inherit; font-size: 15px; color: var(--text); background: var(--panel);
+    border: 1px solid var(--line); border-radius: 12px; cursor: pointer;
+  }
+  .cat-toggle strong { color: var(--accent); }
+  .cat-toggle[aria-expanded="true"] { border-color: var(--accent); }
+  .cat-toggle:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .cat-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 8px; }
+  .cat-list .chip { width: 100%; border-radius: 10px; text-align: left; padding: 8px 12px; }
+  .search-row .search { flex-basis: 100%; }
+  .sort { margin-left: 0; width: 100%; }
+  .sort button { flex: 1 1 0; padding: 0 6px; min-height: 44px; }
+  /* the label stays for screen readers (aria-labelledby); the buttons say enough on a small screen */
+  .sort #sort-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 }
 /* the book list as plain HTML (for search engines and readers without JavaScript); the script replaces it */
 .pre-count { color: var(--muted); }
@@ -281,43 +318,51 @@ footer { padding: 16px 0 48px; color: var(--muted); font-size: 14px; text-align:
           Потім люди вичитують переклад і виправляють помилки, а книжка виходить новою версією.
         </p>
         <button class="more-intro" type="button" aria-expanded="false" aria-controls="intro-more">Детальніше ▾</button>
-        <p class="lead">
-          Перекладає <strong>MamayLM</strong>, потужна мовна модель, створена спеціально для української.
-          Вона передає не лише зміст, а й стиль, тож навіть художній текст звучить живо й природно,
-          а не як дослівний машинний переклад. Та все ж це не професійний літературний переклад:
-          у тексті можуть траплятися помилки чи неоковирні фрази. Саме їх і виправляють люди під час вичитки.
-        </p>
-        <p class="lead">
-          Тут детективи, пригоди, фантастика, філософія й античні трагедії, яких здебільшого ще
-          немає українською. Усі книжки у форматах EPUB і MD, без реєстрації й реклами.
-          Переклади передано в суспільне надбання: їх можна читати, ділитися ними й використовувати як завгодно.
-        </p>
         <div class="actions">
           <a class="btn secondary tg" hidden data-tg target="_blank" rel="noopener"><svg class="tg-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#229ED9"/><path fill="#fff" transform="translate(2.6 3.2) scale(.78)" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>Нові книжки в Telegram</a>
           <button class="btn secondary" type="button" disabled aria-describedby="join-note">🤝 Долучитися до вичитки</button>
           <button class="btn secondary" type="button" disabled title="Незабаром: українська класика в суспільному надбанні англійською, для читачів у всьому світі">🇬🇧 Українська класика англійською</button>
         </div>
-        <p class="join-note" id="join-note">
-          <strong>Незабаром.</strong> Готуємо сервіс для <strong>краудсорсингової вичитки</strong>: волонтери-редактори
-          разом, абзац за абзацем, виправлятимуть машинний переклад, а книжки виходитимуть новими, кращими версіями.
-          Хочете допомогти вже зараз?
-          Напишіть нам на <a href="mailto:hello@knyhozavr.org?subject=%D0%92%D0%BE%D0%BB%D0%BE%D0%BD%D1%82%D0%B5%D1%80%D1%81%D1%82%D0%B2%D0%BE%20%D0%B2%20%D0%9A%D0%BD%D0%B8%D0%B3%D0%BE%D0%B7%D0%B0%D0%B2%D1%80%D1%96">hello@knyhozavr.org</a><span class="tg" hidden>
-          або в <a data-tg target="_blank" rel="noopener">Telegram</a></span>.
-        </p>
       </div>
-      <ol class="steps" aria-label="Як з'являється книжка">
-        <li><strong>Оригінал</strong><span>Вільне від авторського права видання, переважно зі Standard Ebooks.</span></li>
-        <li><strong>Машинний переклад</strong><span>Українська мовна модель <a href="https://insait.ai/insait-launches-the-first-ai-chat-in-ukrainian-for-more-than-40-million-users/" target="_blank" rel="noopener">MamayLM</a> від інституту INSAIT перекладає абзац за абзацом.</span></li>
-        <li><strong>Вичитка</strong><span>Люди пропонують правки, редактор їх схвалює, і виходить нова версія.</span></li>
-      </ol>
+      <div class="intro-cards">
+        <div>
+          <h3><span aria-hidden="true">🤖</span> Перекладає MamayLM</h3>
+          <p><a href="https://insait.ai/insait-launches-the-first-ai-chat-in-ukrainian-for-more-than-40-million-users/" target="_blank" rel="noopener">MamayLM</a> від інституту INSAIT — мовна модель, створена спеціально для української. Вона передає
+            не лише зміст, а й стиль, тож навіть художній текст звучить живо, а не як дослівний машинний переклад.</p>
+          <p>Та це не професійний літературний переклад: трапляються помилки й неоковирні фрази.</p>
+        </div>
+        <div>
+          <h3><span aria-hidden="true">📚</span> Що тут є</h3>
+          <p>Детективи, пригоди, фантастика, філософія й античні трагедії, яких здебільшого ще немає українською.
+            Оригінали переважно зі Standard Ebooks.</p>
+          <p>EPUB і MD, без реєстрації й реклами. Переклади в суспільному надбанні: читайте, діліться,
+            використовуйте як завгодно.</p>
+        </div>
+        <div>
+          <h3><span aria-hidden="true">✍️</span> Вичитка</h3>
+          <p>Люди читають переклад абзац за абзацем і виправляють помилки, редактор схвалює правки, і книжка
+            виходить новою версією.</p>
+          <p id="join-note"><strong>Незабаром</strong> вичитка буде відкрита для волонтерів. Хочете допомогти вже
+            зараз? Напишіть на <a href="mailto:hello@knyhozavr.org?subject=%D0%92%D0%BE%D0%BB%D0%BE%D0%BD%D1%82%D0%B5%D1%80%D1%81%D1%82%D0%B2%D0%BE%20%D0%B2%20%D0%9A%D0%BD%D0%B8%D0%B3%D0%BE%D0%B7%D0%B0%D0%B2%D1%80%D1%96">hello@knyhozavr.org</a><span class="tg" hidden> або в <a data-tg target="_blank" rel="noopener">Telegram</a></span>.</p>
+        </div>
+      </div>
     </div>
   </header>
 
   <main>
     <h2 id="list-title" class="named">Ада Елізабет Честертон</h2>
-    <div class="search" id="search-box" hidden>
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-      <input id="q" type="search" placeholder="Пошук за назвою або автором" aria-label="Пошук за назвою або автором" autocomplete="off">
+    <div class="search-row">
+      <div class="search" id="search-box" hidden>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="Пошук за назвою або автором" aria-label="Пошук за назвою або автором" autocomplete="off">
+      </div>
+      <div class="sort" id="sort-box" role="group" aria-labelledby="sort-label" hidden>
+        <span id="sort-label">Сортувати:</span>
+        <button type="button" data-sort="" title="Спочатку нові">Нові</button>
+        <button type="button" data-sort="reviewed" title="Спочатку вичитані людьми, потім нові">Вичитані</button>
+        <button type="button" data-sort="title" title="За назвою, за абеткою">А–Я</button>
+        <button type="button" data-sort="author" title="За прізвищем автора">Автор</button>
+      </div>
     </div>
     <div class="cats" id="cats" role="group" aria-label="Категорії" hidden></div>
     <p class="found" id="found" aria-live="polite"></p>
@@ -337,35 +382,38 @@ footer { padding: 16px 0 48px; color: var(--muted); font-size: 14px; text-align:
     </div>
     <nav class="pager" id="pager" aria-label="Сторінки" hidden></nav>
 
-    <section class="about">
-      <p>
-        <strong>Як читати.</strong> EPUB відкривається на телефоні (Apple Books, Google Play Книги, ReadEra),
-        у читалках PocketBook і Kobo. Kindle приймає EPUB через
-        <a href="https://www.amazon.com/sendtokindle" target="_blank" rel="noopener">Send to Kindle</a>.
-        MD — простий текст, зручний для порівняння версій і цитат.
-      </p>
-      <p>
-        <strong>Якість.</strong> Це не літературний переклад: трапляються помилки й неоковирні фрази.
-        Кожна нова версія містить схвалені правки. Знайшли помилку?
-        Напишіть на <a href="mailto:hello@knyhozavr.org?subject=%D0%9A%D0%BD%D0%B8%D0%B3%D0%BE%D0%B7%D0%B0%D0%B2%D1%80">hello@knyhozavr.org</a>
-        або відкрийте <a id="issues" href="https://github.com/Ripchanskiy/knyhozavr-books/issues" target="_blank" rel="noopener">issue на GitHub</a>:
-        вкажіть книжку, версію і процитуйте абзац.
-      </p>
-      <p>
-        <strong>Подяка.</strong> Дякуємо інституту <a href="https://insait.ai/insait-launches-the-first-ai-chat-in-ukrainian-for-more-than-40-million-users/" target="_blank" rel="noopener">INSAIT</a>
-        за відкриту українську мовну модель MamayLM, якою зроблено машинний переклад.
-      </p>
-      <p>
-        <strong>Ліцензія.</strong> Переклади передано в суспільне надбання
-        (<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.uk" target="_blank" rel="noopener">CC0</a>): їх можна вільно копіювати
-        й поширювати.
-      </p>
+    <section class="about" aria-label="Про Книгозавр">
+      <div>
+        <h3><span aria-hidden="true">📖</span> Як читати</h3>
+        <p>EPUB відкривається на телефоні (Apple Books, Google Play Книги, ReadEra) і в читалках PocketBook та Kobo.
+          На Kindle надішліть файл через <a href="https://www.amazon.com/sendtokindle" target="_blank" rel="noopener">Send to Kindle</a>.</p>
+        <p>MD — простий текст, зручний для цитат і порівняння версій.</p>
+      </div>
+      <div>
+        <h3><span aria-hidden="true">✍️</span> Знайшли помилку?</h3>
+        <p>Це машинний переклад: трапляються помилки й неоковирні фрази. Кожна нова версія містить схвалені правки.</p>
+        <p>Напишіть на <a href="mailto:hello@knyhozavr.org?subject=%D0%9A%D0%BD%D0%B8%D0%B3%D0%BE%D0%B7%D0%B0%D0%B2%D1%80">hello@knyhozavr.org</a>.</p>
+      </div>
+      <div>
+        <h3><span aria-hidden="true">🙏</span> Подяка</h3>
+        <p>Інституту <a href="https://insait.ai/insait-launches-the-first-ai-chat-in-ukrainian-for-more-than-40-million-users/" target="_blank" rel="noopener">INSAIT</a>
+          за відкриту українську мовну модель MamayLM, якою зроблено переклад.</p>
+        <p><a href="https://standardebooks.org/" target="_blank" rel="noopener">Standard Ebooks</a> за вичитані видання оригіналів.</p>
+      </div>
+      <div>
+        <h3><span aria-hidden="true">🆓</span> Ліцензія</h3>
+        <p>Переклади передано в суспільне надбання
+          (<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.uk" target="_blank" rel="noopener">CC0</a>):
+          їх можна вільно копіювати, змінювати й поширювати.</p>
+      </div>
     </section>
   </main>
-
   <footer>
-    Файли зберігаються на <a id="repo" href="https://github.com/Ripchanskiy/knyhozavr-books/releases" target="_blank" rel="noopener">GitHub</a>.
-    <span class="tg" hidden>Нові книжки: <a class="tg-link" data-tg target="_blank" rel="noopener"><svg class="tg-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#229ED9"/><path fill="#fff" transform="translate(2.6 3.2) scale(.78)" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>Telegram-канал</a>.</span>
+    <span class="brand-mini"><img src="favicon.png" alt="" width="24" height="24"> Книгозавр · 2026</span>
+    <nav aria-label="Контакти">
+      <a class="tg-link tg" hidden data-tg target="_blank" rel="noopener"><svg class="tg-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#229ED9"/><path fill="#fff" transform="translate(2.6 3.2) scale(.78)" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>Telegram</a>
+      <a href="mailto:hello@knyhozavr.org?subject=%D0%9A%D0%BD%D0%B8%D0%B3%D0%BE%D0%B7%D0%B0%D0%B2%D1%80">hello@knyhozavr.org</a>
+    </nav>
   </footer>
 </div>
 
@@ -374,6 +422,9 @@ footer { padding: 16px 0 48px; color: var(--muted); font-size: 14px; text-align:
 // Nothing to rebuild: a new release shows up here on the next visit.
 const REPO = "Ripchanskiy/knyhozavr-books";
 const TELEGRAM = "https://t.me/knyhozavr"; // the channel; empty: its links stay hidden
+for (const a of document.querySelectorAll('.about a[target="_blank"], footer a[target="_blank"]')) {
+  a.setAttribute("aria-label", `${a.textContent.trim()} (відкривається в новій вкладці)`);
+}
 if (TELEGRAM) {
   for (const a of document.querySelectorAll("[data-tg]")) a.href = TELEGRAM;
   for (const e of document.querySelectorAll(".tg")) e.hidden = false;
@@ -702,9 +753,10 @@ function show() {
   // one author or one book: the search and the genres look through the whole catalogue, so they would leave it
   const narrow = Boolean(author || only);
   document.getElementById("search-box").hidden = narrow || allBooks.length < 2;
-  document.getElementById("cats").hidden = narrow || document.getElementById("cats").childElementCount < 3;
+  document.getElementById("cats").hidden = narrow || Number(document.getElementById("cats").dataset.genres) < 2;
   document.getElementById("list-title").textContent = "Книжки";
   document.getElementById("list-title").classList.remove("named");
+  document.getElementById("sort-box").hidden = narrow || allBooks.length < 2;
   if (author) { // /<author>/: their books
     const theirs = allBooks.filter((b) => authorSlug(b) === author);
     const name = theirs[0].versions[0].author || author;
@@ -739,11 +791,11 @@ function show() {
   document.title = baseTitle;
   setCanonical(new URL("/", location.origin).toString());
   const q = norm(document.getElementById("q").value);
-  const books = allBooks.filter((b) => (!q || searchText(b).includes(q))
-    && (!category || b.versions[0].categories.includes(category)));
+  const books = sortBooks(allBooks.filter((b) => (!q || searchText(b).includes(q))
+    && (!category || b.versions[0].categories.includes(category))));
   found.textContent = q || category ? `Знайдено: ${books.length}` : "";
   showAuthors(q);
-  const key = `${q}|${category}`;
+  const key = `${q}|${category}|${sort}`;
   if (shownFor !== null && key !== shownFor) setPage(1, false); // a new search starts from the first page
   shownFor = key;
   const PAGE = perPage();
@@ -848,7 +900,9 @@ addEventListener("popstate", () => {
   page = pageFromUrl();
   category = new URLSearchParams(location.search).get("category") || "";
   readRoute();
-  shownFor = `${norm(document.getElementById("q").value)}|${category}`; // Back must not reset the page
+  sort = sortFromUrl();
+  markSort();
+  shownFor = `${norm(document.getElementById("q").value)}|${category}|${sort}`; // Back must not reset the page
   renderCategories();
   show();
 });
@@ -869,6 +923,7 @@ function renderCategories() {
   const box = document.getElementById("cats");
   if (category && !counts.has(category)) category = "";
   box.hidden = counts.size < 2; // one category for everything filters nothing
+  box.dataset.genres = String(counts.size);
   const chip = (value, label) => {
     const b = el("button", { type: "button", class: "chip", "aria-pressed": String(category === value) }, label);
     b.addEventListener("click", () => {
@@ -879,14 +934,30 @@ function renderCategories() {
       u.searchParams.delete("book");
       if (category) u.searchParams.set("category", category); else u.searchParams.delete("category");
       history.replaceState(null, "", u);
+      if (PHONE.matches) catsOpen = false; // a phone: the list closes on a choice
       renderCategories();
       show();
+      if (PHONE.matches) box.querySelector(".cat-toggle")?.focus();
     });
     return b;
   };
   const sorted = [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "uk"));
+  if (PHONE.matches) { // one button "Жанр: …" and, opened, the whole list under it
+    box.classList.remove("open");
+    const toggle = el("button", { type: "button", class: "cat-toggle", "aria-expanded": String(catsOpen),
+      "aria-controls": "cat-list" },
+      el("span", {}, "Жанр: ", el("strong", {}, category || "усі")), el("span", { "aria-hidden": "true" }, catsOpen ? "▴" : "▾"));
+    toggle.addEventListener("click", () => {
+      catsOpen = !catsOpen;
+      renderCategories();
+      box.querySelector(".cat-toggle").focus();
+    });
+    const list = catsOpen ? el("div", { class: "cat-list", id: "cat-list" },
+      chip("", `Усі · ${allBooks.length}`), ...sorted.map(([c, n]) => chip(c, `${c} · ${n}`))) : null;
+    return box.replaceChildren(toggle, ...(list ? [list] : []));
+  }
   // folded: the biggest genres only (and the chosen one, wherever it is); the rest behind "+N"
-  const top = PHONE.matches ? TOP_CATS_PHONE : TOP_CATS;
+  const top = TOP_CATS;
   const hide = catsOpen || sorted.length <= top + 1 ? []
     : sorted.slice(top).filter(([c]) => c !== category);
   const shown = sorted.filter((x) => !hide.includes(x));
@@ -902,10 +973,45 @@ function renderCategories() {
   });
   box.replaceChildren(chip("", "Усі"), ...shown.map(([c, n]) => chip(c, `${c} · ${n}`)), ...(more ? [more] : []));
 }
-const TOP_CATS = 6, TOP_CATS_PHONE = 3; // genres shown before "+N" (a phone: two rows)
+const TOP_CATS = 6; // genres shown before "+N" (a phone has its own list, see renderCategories)
 const PHONE = matchMedia("(max-width: 560px)");
 PHONE.addEventListener("change", () => allBooks.length && renderCategories());
 let catsOpen = false;
+
+// The order of the list: "" = the newest first, or read by people first (see tier()), by title, by author.
+// In the address (?sort=title) so a link keeps it; the default is not written there.
+const SORTS = new Set(["reviewed", "title", "author"]);
+function sortFromUrl() {
+  const v = new URLSearchParams(location.search).get("sort") || "";
+  return SORTS.has(v) ? v : ""; // ?sort=new (an older link) is the default now
+}
+let sort = sortFromUrl();
+const surname = (v) => (v.author || "").trim().split(/\s+/).pop() || "\uffff"; // no author: at the end
+function sortBooks(books) {
+  const uk = (a, b) => a.localeCompare(b, "uk");
+  if (sort === "reviewed") return books; // allBooks is kept in that order (render)
+  const by = {
+    "": (a, b) => b.versions[0].date - a.versions[0].date,
+    title: (a, b) => uk(a.versions[0].title, b.versions[0].title),
+    author: (a, b) => uk(surname(a.versions[0]), surname(b.versions[0])) || uk(a.versions[0].author, b.versions[0].author)
+      || uk(a.versions[0].title, b.versions[0].title),
+  }[sort];
+  return [...books].sort(by);
+}
+function markSort() {
+  for (const b of document.querySelectorAll("#sort-box button")) b.setAttribute("aria-pressed", String(b.dataset.sort === sort));
+}
+markSort();
+document.getElementById("sort-box").addEventListener("click", (e) => {
+  const b = e.target.closest("button");
+  if (!b || b.dataset.sort === sort) return;
+  sort = b.dataset.sort;
+  markSort();
+  const u = new URL(location.href);
+  if (sort) u.searchParams.set("sort", sort); else u.searchParams.delete("sort");
+  history.replaceState(null, "", u);
+  show();
+});
 
 // "тро" → "Ентоні Троллоп · 8 книжок": the authors the search matches by name (Ukrainian, English or the slug)
 function showAuthors(q) {
@@ -942,8 +1048,7 @@ document.querySelector(".more-intro").addEventListener("click", (e) => {
 
 function showError(message) {
   document.getElementById("books").replaceChildren(el("div", { class: "state err" },
-    message, " Файли можна завантажити прямо з ",
-    el("a", { href: `https://github.com/${REPO}/releases`, target: "_blank", rel: "noopener" }, "GitHub"), "."));
+    message, " Оновіть сторінку трохи згодом."));
 }
 
 async function load() {
@@ -967,7 +1072,7 @@ async function loadFromApi() {
   try {
     const res = await fetch(API, { headers: { Accept: "application/vnd.github+json" } });
     if (res.status === 403 || res.status === 429) {
-      return showError("GitHub тимчасово обмежив кількість запитів з вашої мережі. Спробуйте за годину.");
+      return showError("Забагато запитів з вашої мережі.");
     }
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
