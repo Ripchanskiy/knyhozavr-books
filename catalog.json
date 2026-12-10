@@ -1,7 +1,44 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T17:37:12+00:00",
+ "generated_at": "2026-12-10T18:08:50+00:00",
  "books": [
+  {
+   "id": "c-s-lewis-poetry",
+   "version": 1,
+   "tag": "c-s-lewis-poetry-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/c-s-lewis-poetry-v1",
+   "date": "2026-12-10T18:08:50Z",
+   "title": "Поезія",
+   "author": "К. С. Льюїс",
+   "original": "C. S. Lewis. Poetry",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Поезія",
+    "Релігія"
+   ],
+   "source": "https://standardebooks.org/ebooks/c-s-lewis/poetry",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-s-lewis-poetry-v1/c-s-lewis-poetry.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "c-s-lewis-poetry.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-s-lewis-poetry-v1/c-s-lewis-poetry.uk.epub",
+     "size": 422081
+    },
+    {
+     "ext": "md",
+     "name": "c-s-lewis-poetry.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-s-lewis-poetry-v1/c-s-lewis-poetry.uk.md",
+     "size": 263342
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "c-s-forester-brown-on-resolution",
    "version": 1,
