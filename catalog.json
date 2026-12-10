@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T20:30:15+00:00",
+ "generated_at": "2026-12-10T20:33:24+00:00",
  "books": [
+  {
+   "id": "carey-rockwell-stand-by-for-mars",
+   "version": 1,
+   "tag": "carey-rockwell-stand-by-for-mars-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/carey-rockwell-stand-by-for-mars-v1",
+   "date": "2026-12-10T20:33:24Z",
+   "title": "Готуємось до Марса!",
+   "author": "Кері Роквелл",
+   "original": "Carey Rockwell. Stand by for Mars!",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Наукова фантастика",
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/carey-rockwell/stand-by-for-mars",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/carey-rockwell-stand-by-for-mars-v1/carey-rockwell-stand-by-for-mars.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "carey-rockwell-stand-by-for-mars.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/carey-rockwell-stand-by-for-mars-v1/carey-rockwell-stand-by-for-mars.uk.epub",
+     "size": 494440
+    },
+    {
+     "ext": "md",
+     "name": "carey-rockwell-stand-by-for-mars.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/carey-rockwell-stand-by-for-mars-v1/carey-rockwell-stand-by-for-mars.uk.md",
+     "size": 581579
+    }
+   ],
+   "versions": 1,
+   "description": [
+    "Inspired by Robert A. Heinlein’s 1948 novel Space Cadet, the Tom Corbett series started as a TV show in 1950. It stayed on the air for five years and, among other things, spawned a series of novels published by Grosset & Dunlap. Written by unknown authors, they were published under the pseudonym Carey Rockwell, with Willy Ley (the TV show’s technical director) listed as technical advisor.",
+    "Stand by for Mars! is the first of eight novels written between 1952 and 1956. It features a young Tom Corbett who is trying to fulfill his dream of becoming a Space Cadet on his way to joining the Solar Guard. But interpersonal conflicts stand in his way. Tom, along with his unit-mates Astro and Roger Manning, must find a way past their difficulties or else risk being washed out. Their adventure takes them from the rigours of the Academy on Earth to the rugged and deadly deserts of Mars where they need to learn that only by working together can they hope to survive.",
+    "An entire generation grew up on the adventures of Tom Corbett—it spawned radio shows, music recordings and a whole series of toys and tie-ins. Fans still maintain a Tom Corbett Space Cadet website and have held reunions as recently as 2006. Stand by for Mars! is a classic example of the space-crazy juvenile fiction of its era."
+   ],
+   "description_lang": "en"
+  },
   {
    "id": "c-kay-scott-blind-mice",
    "version": 1,
@@ -4698,11 +4742,11 @@
    ],
    "versions": 1,
    "description": [
-    "The Nibelungenlied was Germany’s first heroic epic put into writing. Thomas Carlyle considered it “a precious national possession, recovered after six centuries of neglect, [which] takes undisputed place among the sacred books of German literature.” Due to a lack of interest in copying the manuscripts, the work was forgotten, only faintly remembered as an influence in other German writing. Today, a total of 36 manuscripts have been unearthed. Many of these are only poem fragments, but three manuscripts have been viewed as the most complete and authentic versions to exist: these manuscripts are referred to as “A,” “B,” and “C.”",
-    "“A” follows most of the original written forms, but is the shortest manuscript of the three. “C” is the most altered edition, as it was changed to suit later cultural tastes. Manuscript “B” is considered the gold standard since it shows signs of minimal alterations and is of intermediate length. Alice Horton has used manuscript “B” as the foundation of her English edition, creating a work that is accurate in translation and with its lyrical quality preserved. It portrays an epic adventure that grabs and holds the reader’s attention.",
-    "Siegfried, the knighted prince of Netherland, has plans to marry the beautiful Princess Kriemhilda of Burgundy. He visits Worms to bargain with the three kings and Kriemhilda’s brothers: Gunther, Gernot, and Giselher. Famed for his impenetrable skin and inhuman strength after bathing in dragon’s blood, Siegfried may be the perfect man to help them. To marry their sister and receive her wealth, Siegfried must convince the ruler beyond the sea and the mighty maiden warrior to be Gunther’s wife. This queen has sworn only to marry a man who can beat her three challenges, at the risk of beheading if he should fail."
+    "«Пісня про Нібелунгів» була першою героїчною епопеєю Німеччини, записаною на письмі. Томас Карлейль вважав її «дорогоцінним національним надбанням, віднайденим після шести століть нехтування, [яке] беззаперечно посідає місце серед священних книг німецької літератури». Через брак зацікавленості в переписуванні рукописів, твір було забуто, лише ледь пам’ятали як вплив на інші німецькі твори. Сьогодні було знайдено загалом 36 рукописів. Багато з них є лише уривками поеми, але три рукописи вважаються найбільш повними та автентичними версіями, що існують: ці рукописи позначаються як «А», «B» і «C».",
+    "Рукопис «А» найбільше відповідає оригінальним написаним формам, але є найкоротшим із трьох. Рукопис «C» — найбільш змінена редакція, оскільки його було змінено, щоб відповідати пізнішим культурним смакам. Рукопис «B» вважається золотим стандартом, оскільки він має ознаки мінімальних змін і є середньої довжини. Еліс Гортон використала рукопис «B» як основу для свого англійського видання, створивши твір, який є точним у перекладі та зберіг свою ліричну якість. Він зображує епічну пригоду, що захоплює та утримує увагу читача.",
+    "Зіґфрід, посвячений у лицарі принц Нідерландів, має намір одружитися з прекрасною принцесою Крімгільдою Бургундською. Він відвідує Вормс, щоб домовитися з трьома королями та братами Крімгільди: Ґунтером, Ґернотом і Ґізельгером. Зіґфрід, знаний своєю нездоланною шкірою та надлюдською силою після купання в драконячій крові, може стати ідеальною людиною, щоб допомогти їм. Щоб одружитися з їхньою сестрою та отримати її багатство, Зіґфрід повинен переконати правителя за морем і могутню войовницю стати дружиною Ґунтера. Ця королева присягнулася вийти заміж лише за чоловіка, який зможе витримати її три випробування, ризикуючи головою, якщо він не впорається."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "ambrose-bierce-the-devils-dictionary",
@@ -4740,14 +4784,14 @@
    ],
    "versions": 1,
    "description": [
-    "“Dictionary, n: A malevolent literary device for cramping the growth of a language and making it hard and inelastic. This dictionary, however, is a most useful work.”",
-    "Bierce’s groundbreaking Devil’s Dictionary had a complex publication history. Started in the mid-1800s as an irregular column in Californian newspapers under various titles, he gradually refined the new-at-the-time idea of an irreverent set of glossary-like definitions. The final name, as we see it titled in this work, did not appear until an 1881 column published in the periodical The San Francisco Illustrated Wasp.",
-    "There were no publications of the complete glossary in the 1800s. Not until 1906 did a portion of Bierce’s collection get published by Doubleday, under the name The Cynic’s Word Book—the publisher not wanting to use the word “Devil” in the title, to the great disappointment of the author. The 1906 word book only went from A to L, however, and the remainder was never released under the compromised title.",
-    "In 1911 the Devil’s Dictionary as we know it was published in complete form as part of Bierce’s collected works (volume 7 of 12), including the remainder of the definitions from M to Z. It has been republished a number of times, including more recent efforts where older definitions from his columns that never made it into the original book were included. Due to the complex nature of copyright, some of those found definitions have unclear public domain status and were not included. This edition of the book includes, however, a set of definitions attributed to his one-and-only “Demon’s Dictionary” column, including Bierce’s classic definition of A: “the first letter in every properly constructed alphabet.”",
-    "Bierce enjoyed “quoting” his pseudonyms in his work. Most of the poetry, dramatic scenes and stories in this book attributed to others were self-authored and do not exist outside of this work. This includes the prolific Father Gassalasca Jape, whom he thanks in the preface—“jape” of course having the definition: “a practical joke.”",
-    "This book is a product of its time and must be approached as such. Many of the definitions hold up well today, but some might be considered less palatable by modern readers. Regardless, the book’s humorous style is a valuable snapshot of American culture from past centuries."
+    "«Словник, ім.: Зловмисний літературний прийом, що стримує розвиток мови та робить її твердою й негнучкою. Проте цей словник — надзвичайно корисна праця».",
+    "Створення новаторського «Словника Диявола» Бірса мало складну історію публікації. Розпочате в середині 1800-х років як нерегулярна рубрика в каліфорнійських газетах під різними назвами, він поступово вдосконалював тоді ще нову ідею — збірку іронічних, словникоподібних визначень. Остаточна назва, як ми її бачимо в цій праці, з’явилася лише в колонці 1881 року, опублікованій у періодичному виданні The San Francisco Illustrated Wasp.",
+    "У 1800-х роках не було опубліковано повного глосарію. Лише в 1906 році частина збірки Бірса побачила світ у видавництві Doubleday під назвою The Cynic’s Word Book — видавець не хотів використовувати слово «Диявол» у назві, на велике розчарування автора. Проте словник 1906 року охоплював лише літери від А до L, а решта так і не була випущена під зміненою назвою.",
+    "У 1911 році «Словник Диявола» в тому вигляді, в якому ми його знаємо, був опублікований у повному обсязі як частина зібрання творів Бірса (том 7 з 12), включно з рештою визначень від M до Z. Його було перевидано кілька разів, зокрема й у новіших виданнях, де було додано старіші визначення з його колонок, які не потрапили до оригінальної книги. Через складний характер авторського права деякі з цих знайдених визначень мають незрозумілий статус суспільного надбання і не були включені. Це видання книги, однак, містить набір визначень, приписаних його єдиній колонці «Demon’s Dictionary», включно з класичним визначенням Бірса літери А: «перша літера в кожному правильно складеному алфавіті».",
+    "Бірс любив «цитувати» свої псевдоніми у своїх творах. Більшість поезій, драматичних сцен і оповідань у цій книзі, приписаних іншим, були написані ним самим і не існують поза цим виданням. Це стосується й плодовитого отця Ґассаласки Джейпа, якому він дякує в передмові — «jape», звісно, має таке визначення: «практичний жарт».",
+    "Ця книга є продуктом свого часу і до неї слід ставитися саме так. Багато визначень добре сприймаються й сьогодні, але деякі сучасним читачам можуть здатися менш приємними. Незалежно від цього, гумористичний стиль книги є цінним знімком американської культури минулих століть."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anthony-trollope-barchester-towers",
@@ -4785,13 +4829,13 @@
    ],
    "versions": 1,
    "description": [
-    "Barchester Towers, published in 1857, is the sequel to Trollope’s The Warden and continues the story of the clerical doings in the fictional cathedral town of Barchester.",
-    "As this novel opens, the old Bishop of Barchester lies dying, and there is considerable doubt as to who will replace him. The Bishop’s son Dr. Grantly, the Archdeacon, has high hopes of succeeding him, but these hopes are dashed and a new Bishop, Dr. Proudie, is appointed. Along with Dr. Proudie comes his domineering wife and their ambitious chaplain the Reverend Mr. Slope.",
-    "The old clerical party headed by Dr. Grantly and the new, championed by Mrs. Proudie and Mr. Slope, are soon in contention over Church matters. These two parties represent a then-significant struggle between different evangelical approaches in the Church of England. One local issue in particular is fought over—the appointment of a new Warden for Hiram’s Hospital, the focus of the preceding book.",
-    "Mrs. Eleanor Bold is the daughter of Mr. Harding, the prior Warden. She has recently been widowed. The wealth she inherited from her late husband makes her an attractive match, and her affections are in contention from several prospective suitors, including the oily Mr. Slope. All of this lends itself to considerable humor and interest.",
-    "Though not well received by critics on its initial publication, Barchester Towers is now regarded as one of Trollope’s most popular novels. Together with The Warden, it was made into a very successful television series by the BBC in 1982."
+    "«Баштові вежі Барчестера», опубліковані 1857 року, є продовженням «Вартового» Троллопа і продовжують історію про церковні справи у вигаданому соборному містечку Барчестері.",
+    "Коли починається ця повість, старий єпископ Барчестерський лежить при смерті, і є значні сумніви щодо того, хто його замінить. Син єпископа доктор Ґрентлі, архідиякон, плекає великі надії на цю посаду, але вони руйнуються, і призначають нового єпископа, доктора Прауді. Разом із доктором Прауді приїздить його владна дружина та їхній амбітний капелан преподобний містер Слоуп.",
+    "Стара церковна партія на чолі з доктором Ґрентлі та нова, яку очолюють місіс Прауді та містер Слоуп, невдовзі вступають у протистояння через церковні справи. Ці дві партії представляють тодішню значну боротьбу між різними євангельськими підходами в Церкві Англії. Особливо запекло точиться боротьба за одне місцеве питання — призначення нового Вартового для лікарні Гайрема, яка була в центрі уваги попередньої книги.",
+    "Місіс Елеонор Болд — дочка містера Гардінга, попереднього Вартового. Нещодавно вона овдовіла. Майно, яке вона успадкувала від покійного чоловіка, робить її привабливою партією, і її прихильність оскаржують кілька потенційних женихів, зокрема підлабузний містер Слоуп. Усе це додає чимало гумору та інтересу.",
+    "Хоча після першої публікації роман не здобув схвалення критиків, «Баштові вежі Барчестера» нині вважається одним із найпопулярніших творів Троллопа. Разом із «Вартовим» він був екранізований BBC у дуже успішному телесеріалі 1982 року."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "anthony-trollope-the-way-we-live-now",
@@ -4830,11 +4874,11 @@
    ],
    "versions": 1,
    "description": [
-    "The Way We Live Now is Anthony Trollope’s longest novel, published in two volumes in 1875 after first appearing in serial form.",
-    "After an extended visit to Australia and New Zealand in 1872, Trollope was outraged on his return to England by a number of financial scandals, and was determined to expose the dishonesty, corruption, and greed they embodied. The Way We Live Now centers around a foreign businessman, Augustus Melmotte, who has come to prominence in London despite rumors about his past dealings on the Continent. He is immensely rich, and his daughter Marie is considered to be a desirable catch for several aristocratic young men in search of a fortune. Melmotte gains substantial influence because of his wealth. He rises in society and is even put up as a candidate for Parliament, despite a general feeling that he must be a fraudster and liar. A variety of sub-plots are woven around this central idea.",
-    "The Way We Live Now is generally considered to be one of Trollope’s best novels and is often included in lists of the best novels written in English."
+    "«Сучасний спосіб життя» Ентоні Троллопа — його найдовший роман, виданий у двох томах 1875 року після першої публікації в серійній формі.",
+    "Після тривалого візиту до Австралії та Нової Зеландії 1872 року Троллоп був обурений, повернувшись до Англії, низкою фінансових скандалів, і вирішив викрити нечесність, корупцію та жадібність, які вони втілювали. «Сучасний спосіб життя» зосереджується навколо іноземного бізнесмена Августа Мельмотта, який здобув популярність у Лондоні, незважаючи на чутки про його минулі оборудки на континенті. Він надзвичайно багатий, і його дочка Марі вважається бажаною партією для кількох аристократичних юнаків, які шукають статків. Мельмотт здобуває значний вплив завдяки своєму багатству. Він піднімається в суспільстві і його навіть висувають кандидатом у парламент, незважаючи на загальне відчуття, що він має бути шахраєм і брехуном. Різноманітні побічні сюжети переплітаються навколо цієї центральної ідеї.",
+    "«Сучасний спосіб життя» зазвичай вважається одним із найкращих романів Троллопа і часто входить до списків найкращих романів, написаних англійською мовою."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "william-james-the-varieties-of-religious-experie",
@@ -4873,10 +4917,10 @@
    ],
    "versions": 1,
    "description": [
-    "The Varieties of Religious Experience is the edited form of William James’s Gifford Lectures on natural theology, which he delivered at the University of Edinburgh, Scotland, between 1901 and 1902. James intended these lectures to more completely assess religion through a philosophical lens, but health problems forced him to curtail that goal, leaving the lectures largely a description of the many different ways people directly and immediately experience religion. These include ways like healthy-mindedness, saintliness, conversion, and mysticism.",
-    "This work is one of the foundational texts of the field of psychology of religion, which developed alongside modern approaches to experimental psychology dating to the 1890s. The Varieties of Religious Experience has been in print since its publication and has an established place in the western canon."
+    "«Різновиди релігійного досвіду» — це відредагований варіант Ґіффордових лекцій Вільяма Джеймса з природної теології, які він прочитав в Единбурзькому університеті, Шотландія, між 1901 і 1902 роками. Джеймс мав намір у цих лекціях повніше оцінити релігію через філософську призму, але проблеми зі здоров’ям змусили його відмовитися від цієї мети, залишивши лекції переважно описом багатьох різних способів, якими люди безпосередньо та миттєво переживають релігію. До них належать такі способи, як здоровий глузд, святість, навернення та містицизм.",
+    "Ця праця є одним із фундаментальних текстів у галузі психології релігії, яка розвивалася паралельно з сучасними підходами до експериментальної психології, що сягають 1890-х років. «Різновиди релігійного досвіду» не виходить з друку від часу публікації та має усталене місце в західному каноні."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "ben-jonson-the-alchemist",
@@ -4915,10 +4959,10 @@
    ],
    "versions": 1,
    "description": [
-    "First performed in 1610, The Alchemist is one of Ben Jonson’s greatest comedies. Written for the King’s Men—the acting company to which Shakespeare belonged—it was first performed in Oxford because the playhouses in London were closed due to the plague. It was an immediate success and has remained a popular staple ever since.",
-    "The play centers around a con man, his female accomplice, and a roguish butler who uses his master’s house to gull a series of victims out of their money and goods. Jonson uses the play to satirize as many people as he can—pompous lords, greedy commoners, and self-righteous Anabaptists alike—as his three con artists proceed to bilk everyone who comes to their door. They don multiple roles and weave elaborate tales to exploit their victims’ greed and amass a small fortune. But it all comes to a sudden, raucous end when the master unexpectedly returns to London and all the victims gather to try and reclaim their property."
+    "Вперше поставлена 1610 року, «Алхімік» є однією з найвидатніших комедій Бена Джонсона. Написана для «Слуг короля» — акторської трупи, до якої належав Шекспір, — п’єса вперше була показана в Оксфорді, оскільки лондонські театри були закриті через чуму. Вона мала миттєвий успіх і відтоді залишається популярною.",
+    "П’єса зосереджується навколо шахрая, його жіночої спільниці та пройдисвітського дворецького, який використовує будинок свого господаря, щоб видурювати гроші та майно в цілої низки жертв. Джонсон використовує п’єсу, щоб висміяти якомога більше людей — пихатих лордів, жадібних простолюдинів і самовдоволених анабаптистів, — коли його троє шахраїв починають обдурювати кожного, хто приходить до їхніх дверей. Вони приміряють на себе різні ролі та плетуть хитромудрі історії, щоб скористатися жадібністю своїх жертв і нажити невеликий статок. Але все раптово й галасливо закінчується, коли господар несподівано повертається до Лондона, і всі жертви збираються, щоб спробувати повернути своє майно."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "benjamin-disraeli-sybil",
@@ -4956,11 +5000,11 @@
    ],
    "versions": 1,
    "description": [
-    "Benjamin Disraeli was a remarkable historical figure. Born into a Jewish family, he converted to Anglican Christianity as a child. He is now almost certainly most famous for his political career. Becoming a member of the British Parliament at the age of 33, he initially rose to prominence within the Conservative (“Tory”) party because of his clashes with the then Prime Minister Sir Robert Peel. Rising to lead the Conservative Party, Disraeli became Prime Minister for a short period in 1868, and then for an extended period between 1874 and 1880. He became friendly with Queen Victoria and was appointed Earl of Beaconsfield by her in 1876.",
-    "However, Disraeli was much more than a politician. He wrote both political treatises and no less than seventeen novels during his lifetime, of which Sybil, or The Two Nations is now among the best regarded. The “Two Nations” of the subtitle refer to the divisions in Britain between the rich and the poor, each of whom might as well be living in a different country from the other. In the novel, Disraeli highlights the terrible living conditions of the poor and the shocking injustices of how they were treated by most employers and land-owners. He contrasts this with the frivolous, pampered lifestyles of the aristocracy. He covers the rise of the Chartist movement, which was demanding universal manhood suffrage—the right for all adult men to vote, regardless of whether they owned property—and other reforms to enable working men a voice in the government of the country. (Female suffrage was to come much later). The upheavals of the time led to the development of the People’s Charter and a massive petition with millions of signatures being presented to Parliament. However the Parliament of the time refused to even consider the petition, triggering violent protests in Birmingham and elsewhere. All of this is well covered and explained in the novel.",
-    "Sybil is rather disjointed in structure as it ranges over these different topics, but the main plot revolves around Egremont, the younger son of a nobleman, who encounters some of the leaders of the workers’ movement and in particular Walter Gerard, one of the most respected of these leaders, whom Egremont befriends while concealing his real name and social position. During visits to Gerard under an assumed name, Egremont falls for the beautiful and saintly Sybil, Gerard’s daughter, but she rejects him when his true identity is exposed. Sybil subsequently undergoes many difficult trials as the people’s movement develops and comes into conflict with the authorities."
+    "Бенджамін Дізраелі був видатною історичною постаттю. Народившись у єврейській родині, він у дитинстві навернувся до англіканського християнства. Нині він, безперечно, найбільше відомий своєю політичною кар’єрою. Ставши членом британського парламенту у віці 33 років, він спочатку здобув популярність у Консервативній («Торі») партії завдяки своїм сутичкам із тодішнім прем’єр-міністром сером Робертом Пілем. Очоливши Консервативну партію, Дізраелі став прем’єр-міністром на короткий період у 1868 році, а потім на тривалий термін між 1874 і 1880 роками. Він подружився з королевою Вікторією, і в 1876 році вона надала йому титул графа Біконсфілда.",
+    "Проте Дізраелі був значно більшим, ніж просто політик. За своє життя він написав як політичні трактати, так і не менше сімнадцяти романів, серед яких «Сибіл, або Дві нації» нині вважається одним із найкращих. «Дві нації» з підзаголовка стосуються поділів у Британії між багатими та бідними, які, здавалося, жили в різних країнах. У романі Дізраелі висвітлює жахливі умови життя бідних і вражаючу несправедливість, із якою до них ставилися більшість роботодавців і землевласників. Він протиставляє це легковажному, розпещеному способу життя аристократії. Він розповідає про піднесення чартистського руху, який вимагав загального виборчого права для чоловіків — права всіх дорослих чоловіків голосувати, незалежно від того, чи володіли вони майном, — та інших реформ, щоб дати працюючим чоловікам голос в уряді країни. (Виборче право для жінок настало значно пізніше). Заворушення того часу призвели до розробки Народної хартії та подання до парламенту масової петиції з мільйонами підписів. Однак парламент того часу навіть відмовився розглядати петицію, що спровокувало насильницькі протести в Бірмінгемі та інших містах. Усе це добре висвітлено та пояснено в романі.",
+    "«Сибіл» має дещо розірвану структуру, оскільки охоплює ці різні теми, але головний сюжет обертається навколо Егремонта, молодшого сина вельможі, який зустрічає деяких лідерів робітничого руху, і зокрема Волтера Жерара, одного з найшанованіших із цих лідерів, з яким Егремонт заприятелював, приховуючи своє справжнє ім’я та соціальне становище. Під час відвідин Жерара під вигаданим ім’ям Егремонт закохується в прекрасну та святу Сибіл, дочку Жерара, але вона відкидає його, коли розкривається його справжня особа. Згодом Сибіл переживає багато важких випробувань, коли народний рух розвивається та вступає в конфлікт із владою."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "agatha-christie-the-secret-of-chimneys",
@@ -4998,11 +5042,11 @@
    ],
    "versions": 1,
    "description": [
-    "Anthony Cade, a quick-witted rogue spending some time working as a tour guide in Zimbabwe, meets a friend who hands him a manuscript with instructions to deliver it to its publishers in London. Cade agrees, and quickly discovers that the manuscript is desperately sought after by high-level dignitaries—and revolutionaries—of the country of Herzoslovakia.",
-    "As he does his best to complete his task in bustling London, he soon finds himself a guest of one Lord Caterham for a weekend party at his country estate, Chimneys. Chimneys, legendary for its long history of esteemed guests ranging from politicians to business magnates to royalty, is an ideal location for a murder mystery: it’s palatial, filled with secret rooms, and surrounded by rolling country. Sure enough, without delay one of the guests is murdered, kicking off a series of fast-paced intrigues as local and international police, led by Superintendent Battle, try to snag the killer—all while a famed French jewel thief seems to be lurking among them.",
-    "The Secret of Chimneys was a well-received entry in Agatha Christie’s canon, and is often considered among her best early thrillers. Events unfold quickly, the plot is thick with misdirection and secret identities, and the ending is unexpected while simultaneously putting a neat bow on the futures of the witty and charming main characters. This is the novel in which Superintendent Battle, a character Christie returns to often, is introduced."
+    "Ентоні Кейд, дотепний шахрай, який проводить час, працюючи гідом у Зімбабве, зустрічає друга, котрий передає йому рукопис з інструкцією доставити його до видавництва в Лондоні. Кейд погоджується, і незабаром з’ясовує, що цей рукопис відчайдушно розшукують високопосадовці — і революціонери — країни Герцословаччини.",
+    "Намагаючись виконати завдання в гамірному Лондоні, він незабаром стає гостем лорда Катергема на вихідні в його заміському маєтку Чимніз. Чимніз, відомий своєю давньою історією та поважними гостями, серед яких політики, магнати та королівські особи, є ідеальним місцем для детективної історії: він палацовий, сповнений таємних кімнат і оточений пагорбами. І справді, без зволікань одного з гостей убивають, що запускає низку стрімких інтриг, коли місцева та міжнародна поліція на чолі з суперінтендантом Беттлом намагаються схопити вбивцю, — і все це в той час, як серед них, здається, ховається відомий французький злодій коштовностей.",
+    "«Таємниця Чимніз» стала добре сприйнятою книгою в доробку Агати Крісті, і її часто вважають одним із найкращих ранніх трилерів письменниці. Події розгортаються стрімко, сюжет рясніє хибними слідами та таємними особистостями, а фінал несподіваний, водночас гармонійно завершуючи долі дотепних і чарівних головних героїв. Саме в цьому романі вперше з’являється суперінтендант Беттл, персонаж, до якого Крісті часто повертається."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "agatha-christie-the-seven-dials-mystery",
@@ -5040,11 +5084,11 @@
    ],
    "versions": 1,
    "description": [
-    "The country mansion Chimneys, the setting of Christie’s earlier novel The Secret of Chimneys, has been rented out by Lord and Lady Coote, who are hosting a weekend party. One of the guests, Gerry Wade, has a habit of oversleeping, so his friends decide to play a prank on him by surrounding his bed with eight alarm clocks. Naturally, the next morning he is found murdered in his bed, with one of the alarm clocks missing—leaving only seven dials in his bedroom.",
-    "Eileen “Bundle” Caterham, the daughter of the owner of Chimneys and one of the characters in The Secret of Chimneys, joins Superintendent Battle in investigating the crime. Her doggedness leads her to a scheme of grand industrial espionage—and a mysterious secret society.",
-    "Unlike The Secret of Chimneys, The Seven Dials Mystery met with a middling reception, with contemporary reviewers complaining about a lack of the vivacity that made Secret so charming, an almost-unguessable solution to the mystery, and an unlikely ending to the novel. Christie wrote it in what she called her “plutocratic era,” when she favored easily and quickly written stories that could be sold for very large sums to American publishers."
+    "Садиба Чімніз, що була місцем дії попереднього роману Крісті «Таємниця Чімнізів», здана в оренду лордом і леді Кут, які влаштовують вечірку на вихідні. Один із гостей, Джеррі Вейд, має звичку довго спати, тому друзі вирішують розіграти його, оточивши його ліжко вісьмома будильниками. Звісно, наступного ранку його знаходять убитим у ліжку, а одного з будильників бракує — у його спальні залишаються лише сім циферблатів.",
+    "Ейлін «Бандел» Катергем, дочка власниці Чімнізів і одна з героїнь роману «Таємниця Чімнізів», приєднується до суперінтенданта Беттла в розслідуванні злочину. Її наполегливість приводить її до схеми масштабного промислового шпигунства — і таємничого таємного товариства.",
+    "На відміну від «Таємниці Чімнізів», «Таємниця семи циферблатів» була зустрінута посередньо: сучасні критики скаржилися на брак тієї жвавості, яка робила «Таємницю» такою чарівною, майже нерозв’язну загадку та неймовірну кінцівку роману. Крісті написала його в те, що вона називала своєю «плутократичною епохою», коли вона віддавала перевагу легко та швидко написаним історіям, які можна було продати за дуже великі суми американським видавцям."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "agatha-christie-the-secret-adversary",
@@ -5082,11 +5126,11 @@
    ],
    "versions": 1,
    "description": [
-    "The Secret Adversary, Agatha Christie’s second novel, introduces Tommy and Tuppence, the two much-loved mystery-solving adventurers.",
-    "The novel centers around a mysterious young girl, suffering from amnesia, who was present on the sinking of the Lusitania. As Tommy and Tuppence try to unravel the mystery, they find themselves embroiled with mysterious millionaires and the dangerous politics of nation-states.",
-    "Contemporary reviews of The Secret Adversary were positive, and the success of the novel paved the way not just for future Tommy and Tuppence adventures, but for a long, storied career of literary success for Christie."
+    "Таємничий супротивник, другий роман Агати Крісті, знайомить нас із Томмі та Таппенс, двома улюбленими читачами шукачами пригод і розгадувачами таємниць.",
+    "Роман обертається навколо таємничої молодої дівчини, яка страждає на амнезію та була присутня на борту «Лузитанії» під час її затоплення. Намагаючись розгадати цю таємницю, Томмі та Таппенс опиняються вплутаними в інтриги з таємничими мільйонерами та небезпечну політику держав.",
+    "Сучасні рецензії на «Таємничого супротивника» були позитивними, а успіх роману проклав шлях не лише для майбутніх пригод Томмі та Таппенс, а й для довгої та славної кар’єри Крісті як письменниці."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "agatha-christie-the-mystery-of-the-blue-train",
@@ -5125,11 +5169,11 @@
    ],
    "versions": 1,
    "description": [
-    "The Mystery of the Blue Train revolves around a set of fabulous rubies, said to have been worn by Catherine the Great, now purchased by an American millionaire as a gift to his daughter. When she takes them with her on a luxury train to the Riviera, she is unaware that among her fellow passengers are her unfaithful husband, his not-so-secret mistress, a quiet Englishwoman who believes that nothing exciting ever happens to her—and the famous retired detective Hercule Poirot. And, possibly, a murderer.",
-    "Despite positive critical reception of this entry in the Poirot canon, Christie described this as the least favorite of her own novels. However, this is almost certainly due to the events in her personal life during that time: the death of her mother, followed closely by the discovery of her husband’s affair and his request for divorce. Suffering from what appears to have been a nervous breakdown, Christie famously disappeared for over a week in December 1926, triggering a nationwide search before she was discovered to have checked into a hotel under an assumed name. This novel was written in part during a three-month convalescence following those events.",
-    "The book is dedicated to Christie’s secretary Charlotte Fisher and her pet terrier Peter, calling them “distinguished members of the O.F.D.” The “Order of Faithful Dogs” was Christie’s name for her circle of closest friends."
+    "Таємниця «Блакитного експреса» обертається навколо набору розкішних рубінів, які, за переказами, носила Катерина Велика, а тепер їх придбав американський мільйонер як подарунок для своєї доньки. Коли вона бере їх із собою на розкішному поїзді до Рив’єри, вона й не підозрює, що серед її попутників — її невірний чоловік, його не надто таємна коханка, спокійна англійка, яка вважає, що з нею ніколи нічого цікавого не трапляється, і знаменитий відставний детектив Еркюль Пуаро. І, можливо, вбивця.",
+    "Попри позитивне сприйняття цього твору в каноні Пуаро, Крісті назвала цей роман найменш улюбленим серед своїх власних. Однак це майже напевно пов’язано з подіями в її особистому житті в той час: смерть її матері, за якою невдовзі пішла звістка про зраду чоловіка та його прохання про розлучення. Страждаючи, вочевидь, від нервового зриву, Крісті прославилася тим, що зникла на понад тиждень у грудні 1926 року, спровокувавши загальнонаціональний пошук, перш ніж з’ясувалося, що вона зареєструвалася в готелі під вигаданим ім’ям. Цей роман був написаний частково під час тримісячного періоду відновлення після тих подій.",
+    "Книгу присвячено секретарці Крісті Шарлотті Фішер та її тер’єрові Пітеру, яких вона називає «видатними членами О.В.П.». «Орден вірних псів» — так Крісті називала своє найближче коло друзів."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "agatha-christie-the-mysterious-affair-at-styles",
@@ -5167,10 +5211,10 @@
    ],
    "versions": 1,
    "description": [
-    "The Mysterious Affair at Styles isn’t just Agatha Christie’s first Poirot novel, it was the only Poirot novel in the public domain until 2019. It was written on a bet that Christie couldn’t write a detective novel in which the reader couldn’t deduce the criminal. Her attempt laid the foundation for one of literature’s most famous detectives.",
-    "In this novel we’re introduced to Poirot as he’s settling in to a new life in England. After a woman is murdered at the country estate he’s visiting, he has to use his detective skills to catch the criminal. The Mysterious Affair at Styles sets the stage for the Golden Age of Detective Fiction, and has everything you’d expect from a story rich in those classic detective fiction tropes."
+    "«Таємнича справа в Стайлзі» – це не лише перший роман Агати Крісті про Пуаро, це був єдиний роман про Пуаро, який перебував у суспільному надбанні до 2019 року. Його було написано на парі, що Крісті не зможе написати детективний роман, у якому читач не зможе вирахувати злочинця. Її спроба заклала основу для одного з найвідоміших детективів у літературі.",
+    "У цьому романі ми знайомимося з Пуаро, який влаштовується до нового життя в Англії. Після того, як жінку вбивають у заміському маєтку, який він відвідує, він мусить застосувати свої детективні здібності, щоб спіймати злочинця. «Таємнича справа в Стайлзі» задає тон Золотій добі детективної прози, і має все, чого можна очікувати від історії, багатої на класичні детективні кліше."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "agatha-christie-the-murder-on-the-links",
