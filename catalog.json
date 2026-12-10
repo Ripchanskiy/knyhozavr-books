@@ -1,7 +1,44 @@
 {
  "format": 1,
- "generated_at": "2026-12-09T23:02:38+00:00",
+ "generated_at": "2026-12-10T00:06:03+00:00",
  "books": [
+  {
+   "id": "baroness-orczy-the-laughing-cavalier",
+   "version": 1,
+   "tag": "baroness-orczy-the-laughing-cavalier-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/baroness-orczy-the-laughing-cavalier-v1",
+   "date": "2026-12-10T00:06:02Z",
+   "title": "Сміхотливий кавалер",
+   "author": "Баронеса Орці",
+   "original": "Baroness Orczy. The Laughing Cavalier",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/baroness-orczy/the-laughing-cavalier",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-laughing-cavalier-v1/baroness-orczy-the-laughing-cavalier.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "baroness-orczy-the-laughing-cavalier.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-laughing-cavalier-v1/baroness-orczy-the-laughing-cavalier.uk.epub",
+     "size": 984652
+    },
+    {
+     "ext": "md",
+     "name": "baroness-orczy-the-laughing-cavalier.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-laughing-cavalier-v1/baroness-orczy-the-laughing-cavalier.uk.md",
+     "size": 1197605
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "baroness-orczy-the-league-of-the-scarlet-pimpern",
    "version": 1,
