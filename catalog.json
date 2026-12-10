@@ -1,7 +1,43 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T04:45:22+00:00",
+ "generated_at": "2026-12-10T04:52:10+00:00",
  "books": [
+  {
+   "id": "anthony-trollope-doctor-thorne",
+   "version": 1,
+   "tag": "anthony-trollope-doctor-thorne-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-doctor-thorne-v1",
+   "date": "2026-12-10T04:52:10Z",
+   "title": "Доктор Торн",
+   "author": "Ентоні Троллоп",
+   "original": "Anthony Trollope. Doctor Thorne",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/anthony-trollope/doctor-thorne",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-doctor-thorne-v1/anthony-trollope-doctor-thorne.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "anthony-trollope-doctor-thorne.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-doctor-thorne-v1/anthony-trollope-doctor-thorne.uk.epub",
+     "size": 891134
+    },
+    {
+     "ext": "md",
+     "name": "anthony-trollope-doctor-thorne.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-doctor-thorne-v1/anthony-trollope-doctor-thorne.uk.md",
+     "size": 1978076
+    }
+   ],
+   "versions": 1
+  },
   {
    "id": "anthony-trollope-can-you-forgive-her",
    "version": 1,
