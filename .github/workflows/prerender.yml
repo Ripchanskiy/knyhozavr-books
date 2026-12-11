@@ -14,7 +14,7 @@ name: Prerender
 on:
   push:
     branches: [master]
-    paths: [catalog.json, index.html, .github/scripts/prerender.py, .github/scripts/chapters.py]
+    paths: [catalog.json, index.html, .github/scripts/prerender.py, .github/scripts/chapters.py, .github/workflows/prerender.yml]
   workflow_dispatch:
     inputs:
       all:
@@ -38,10 +38,12 @@ jobs:
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
       R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
-      MD_CACHE: ${{ runner.temp }}/md-cache
-      OUT: ${{ runner.temp }}/chapters
     steps:
       - uses: actions/checkout@v4
+      - name: "Work folders (the runner context is not available in the job's env)"
+        run: |
+          echo "MD_CACHE=$RUNNER_TEMP/md-cache" >> "$GITHUB_ENV"
+          echo "OUT=$RUNNER_TEMP/chapters" >> "$GITHUB_ENV"
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
