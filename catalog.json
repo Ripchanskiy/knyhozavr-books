@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-11T11:16:04+00:00",
+ "generated_at": "2026-12-11T11:52:44+00:00",
  "books": [
+  {
+   "id": "charles-beaumont-short-fiction",
+   "version": 1,
+   "tag": "charles-beaumont-short-fiction-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/charles-beaumont-short-fiction-v1",
+   "date": "2026-12-11T11:52:44Z",
+   "title": "Коротка проза",
+   "author": "Чарльз Бомон",
+   "original": "Charles Beaumont. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика",
+    "Оповідання"
+   ],
+   "source": "https://standardebooks.org/ebooks/charles-beaumont/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-beaumont-short-fiction-v1/charles-beaumont-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "charles-beaumont-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-beaumont-short-fiction-v1/charles-beaumont-short-fiction.uk.epub",
+     "size": 563442
+    },
+    {
+     "ext": "md",
+     "name": "charles-beaumont-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-beaumont-short-fiction-v1/charles-beaumont-short-fiction.uk.md",
+     "size": 138972
+    }
+   ],
+   "versions": 1,
+   "description": [
+    "Чарльз Бомон — американський письменник і сценарист. Окрім публікації значної кількості оповідань, Бомон найбільше відомий своєю роботою над фільмами та телевізійними шоу, особливо «Сутінковою зоною», в якій деякі з його оповідань були адаптовані в епізоди, часто ним самим.",
+    "Більшість його творів досі перебувають під захистом авторського права; кілька оповідань, які вважаються суспільним надбанням у США, зібрані в цьому виданні Standard Ebooks."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "charles-babbage-passages-from-the-life-of-a-phil",
    "version": 1,
