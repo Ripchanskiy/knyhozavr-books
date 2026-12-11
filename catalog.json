@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-11T07:05:59+00:00",
+ "generated_at": "2026-12-11T07:40:05+00:00",
  "books": [
+  {
+   "id": "catherine-louisa-pirkis-short-fiction",
+   "version": 1,
+   "tag": "catherine-louisa-pirkis-short-fiction-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/catherine-louisa-pirkis-short-fiction-v1",
+   "date": "2026-12-11T07:40:05Z",
+   "title": "Коротка проза",
+   "author": "Кетрін Луїза Піркіс",
+   "original": "Catherine Louisa Pirkis. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/catherine-louisa-pirkis/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/catherine-louisa-pirkis-short-fiction-v1/catherine-louisa-pirkis-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "catherine-louisa-pirkis-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/catherine-louisa-pirkis-short-fiction-v1/catherine-louisa-pirkis-short-fiction.uk.epub",
+     "size": 836553
+    },
+    {
+     "ext": "md",
+     "name": "catherine-louisa-pirkis-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/catherine-louisa-pirkis-short-fiction-v1/catherine-louisa-pirkis-short-fiction.uk.md",
+     "size": 800478
+    }
+   ],
+   "versions": 1,
+   "description": [
+    "Кетрін Луїза Піркіс була вікторіанською письменницею, яка переважно писала любовні та детективні романи й оповідання, що друкувалися частинами в літературних журналах того часу.",
+    "Типові історії Піркіс обертаються навколо труднощів збереження соціального статусу молодої вікторіанської жінки, коли з тобою відбувається щось більше, ніж просто суспільне життя. Оповідання написані з теплотою до завжди сильних духом головних героїнь і зазвичай містять дотепне почуття гумору, що вплітається у виклики, з якими вони стикаються. Піркіс любила тварин у своїх історіях, особливо собак, які з’являються багато разів; останнє оповідання в цій збірці — «Джек: Жебрак» — це трагедія, яка була спеціально написана, щоб підкреслити небезпеку для бездомних собак у вікторіанській Англії з боку вівасекціоністів, а всі кошти від її публікації пішли на користь найбільшого лондонського благодійного фонду захисту тварин.",
+    "Ця збірка містить усі опубліковані короткі оповідання Піркіс, за винятком історій про Лавдей Брук, леді-детектива, які зібрані в окремому виданні."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "c-j-cutcliffe-hyne-the-lost-continent",
    "version": 1,
