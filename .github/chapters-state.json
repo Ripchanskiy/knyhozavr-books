@@ -1471,6 +1471,14 @@
   "review": true,
   "tag": "charles-darwin-the-origin-of-species-v1"
  },
+ "charles-dickens-barnaby-rudge": {
+  "bytes": 6379903,
+  "chapters": 83,
+  "date": "2026-12-11",
+  "rel": "charles-dickens/barnaby-rudge",
+  "review": true,
+  "tag": "charles-dickens-barnaby-rudge-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3732538,
   "chapters": 37,
