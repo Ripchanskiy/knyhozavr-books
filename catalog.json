@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-10T23:46:14+00:00",
+ "generated_at": "2026-12-11T02:36:48+00:00",
  "books": [
+  {
+   "id": "anthony-trollope-the-small-house-at-allington",
+   "version": 1,
+   "tag": "anthony-trollope-the-small-house-at-allington-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-the-small-house-at-allington-v1",
+   "date": "2026-12-11T02:36:48Z",
+   "title": "Маленький будинок в Олінгтоні",
+   "author": "Ентоні Троллоп",
+   "original": "Anthony Trollope. The Small House at Allington",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/anthony-trollope/the-small-house-at-allington",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-small-house-at-allington-v1/anthony-trollope-the-small-house-at-allington.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "anthony-trollope-the-small-house-at-allington.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-small-house-at-allington-v1/anthony-trollope-the-small-house-at-allington.uk.epub",
+     "size": 1156287
+    },
+    {
+     "ext": "md",
+     "name": "anthony-trollope-the-small-house-at-allington.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-small-house-at-allington-v1/anthony-trollope-the-small-house-at-allington.uk.md",
+     "size": 2266660
+    }
+   ],
+   "versions": 1,
+   "description": [
+    "Маленький будинок в Олінгтоні вперше друкувався частинами в журналі «Корнгіл» з липня по грудень 1862 року. Це п’ята книга в серії Троллопа «Хроніки Барсетширу», дія якої здебільшого відбувається в цій вигаданій англійській місцевості. У ній з’являються деякі персонажі з попередніх книг, хоча й у дуже незначних ролях. Її також можна вважати першою з серії Троллопа про Паллізерів, оскільки вона знайомить читача з Плантагенетом Паллізером як спадкоємцем герцога Омініума.",
+    "Проте основна історія розповідає про мешканців Маленького будинку в маєтку Олінгтон. Маленький будинок колись був удовиною садибою маєтку (житлом, де могла мешкати вдова сквайра, подалі від Великого будинку). Тепер там живе Мері Дейл, вдова брата сквайра, та її дві доньки, Ізабелла (Белл) і Ліліан (Лілі). Головна увага роману зосереджена на Лілі Дейл, до якої залицяється Адольфус Кросбі, друг племінника сквайра. За кілька тижнів Лілі глибоко закохується в Кросбі, який швидко робить їй пропозицію і отримує згоду. Однак через кілька тижнів, відвідуючи замок Курсі, Кросбі вирішує, що союз із донькою графа Александріною був би набагато вигіднішим із соціальної та фінансової точки зору. Не поговоривши з Лілі, він раптово змінює свої плани та просить Александріну вийти за нього заміж. Цей зрадницький вчинок стає для Лілі та її родини нищівним ударом.",
+    "Цей роман, як і інші книги серії «Хроніки Барсетширу», у 1990-х роках було екранізовано у вигляді радіовистави для Радіо 4 у Великій Британії. Британський прем’єр-міністр Джон Мейджор у 1990-х роках заявив, що «Маленький будинок в Олінгтоні» — його улюблена книга."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "carolyn-wells-the-gold-bag",
    "version": 1,
