@@ -1487,6 +1487,14 @@
   "review": true,
   "tag": "charles-dickens-dombey-and-son-v1"
  },
+ "charles-dickens-little-dorrit": {
+  "bytes": 7419664,
+  "chapters": 71,
+  "date": "2026-12-11",
+  "rel": "charles-dickens/little-dorrit",
+  "review": true,
+  "tag": "charles-dickens-little-dorrit-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3950431,
   "chapters": 37,
