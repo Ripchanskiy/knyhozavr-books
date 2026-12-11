@@ -104,6 +104,9 @@ h2 {
 .book-side > .page-files { flex-direction: row; flex-wrap: wrap; margin-top: 20px; }
 @media (max-width: 700px) { .read-hint { order: 4; } }
 .page-files .btn { flex: 0 1 160px; min-height: 40px; }
+/* "Читати онлайн": a line of its own, centred, a link rather than a button */
+.page-files .btn.read { flex: 1 1 100%; order: -1; justify-content: center; min-height: 0; padding: 4px 0; background: none; border: 0; box-shadow: none; color: var(--accent); font-size: 17px; }
+.page-files .btn.read:hover { background: none; text-decoration: underline; }
 #books.single:not(:has(.page-cover)) { grid-template-columns: minmax(0, 1fr); } /* no cover: the text alone */
 .book-about p { margin: 0 0 14px; font-size: 17px; line-height: 1.6; text-wrap: pretty; }
 /* a row of small cards: more by the author, or books of the same genre */
@@ -123,9 +126,9 @@ h2 {
 /* phone: one column, the title first, then the cover and files, then the rest */
 @media (max-width: 700px) {
   #books.single { display: flex; flex-direction: column; }
-  #books.single > .book { order: 2; align-self: center; width: min(220px, 60%); }
+  #books.single > .book { order: 2; align-self: center; width: min(400px, 100%); }
   #books.single > .book-side { display: contents; }
-  .book-page-head { order: 1; } .book-about { order: 3; } .page-files { order: 4; } .more-books { order: 5; }
+  .book-page-head { order: 1; } .book-about { order: 3; } .page-files { order: 4; } .toc { order: 5; } .more-books { order: 6; }
   .book-side > .page-files { margin-top: 0; } .page-files .btn { flex: 1 1 0; }
   .book-page-head h3 { font-size: 26px; }
   .book-side > .book-about, .book-side > .more-books { margin-top: 0; padding-top: 0; }
@@ -326,6 +329,13 @@ footer .brand-mini { flex-basis: 100%; text-align: center; font-size: 13px; } /*
 .footer-credits a { color: inherit; }
 .mt-note { margin: 16px 0 0; padding: 10px 14px; font-size: 14px; color: var(--muted); background: var(--panel);
   border: 1px solid var(--line); border-radius: 10px; }
+.toc { margin: 28px 0 0; }
+.toc h2 { margin: 0 0 10px; font: 700 22px/1.2 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+.toc-list { margin: 0; padding: 0; list-style: none; columns: 2 260px; column-gap: 32px; }
+.toc-list li { break-inside: avoid; padding: 4px 0; }
+.toc-list li[hidden] { display: none; }
+.toc-part { margin-top: 8px; font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.toc-more { margin-top: 10px; padding: 0; border: 0; background: none; color: var(--accent); font: inherit; cursor: pointer; min-height: 40px; }
 .read-hint { margin: 10px 0 0; font-size: 14px; color: var(--muted); max-width: 72ch; }
 footer nav { display: flex; flex-wrap: wrap; gap: 4px 18px; }
 footer nav a { display: inline-flex; align-items: center; gap: 5px; min-height: 44px; color: var(--muted); }
@@ -461,6 +471,56 @@ footer nav a:hover { color: var(--accent); }
 <p class="pre-status">Машинний переклад (MamayLM (27B)), вичитка триває. Версія 1.</p>
 <p>Завантажити: <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-laughing-cavalier-v1/baroness-orczy-the-laughing-cavalier.uk.epub">EPUB</a> (985 КБ), <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-laughing-cavalier-v1/baroness-orczy-the-laughing-cavalier.uk.md">MD</a> (1.2 МБ)</p>
 </article>
+<nav class="pre-toc" id="chapters" aria-label="Зміст"><h2>Зміст</h2>
+<ol>
+<li><a href="/baroness-orczy/the-laughing-cavalier/1/">Апологія</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/2/">Пролог. Гарлем — 29 березня 1623 року</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/3/">І. Напередодні Нового року</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/4/">II. Заворушення біля Потайних воріт</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/5/">III. Інтерлюдія</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/6/">IV. Ніч напередодні Нового року</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/7/">V. Брат і сестра</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/8/">VI. Поради розсудливості</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/9/">VII. Три філософи та їхні друзі</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/10/">VIII. Кімната, за яку було заплачено</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/11/">IX. Художник картин</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/12/">X. Галантний кавалер</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/13/">XI. Угода</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/14/">XII. Портрет</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/15/">XIII. Іспанська дівчина</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/16/">XIV. Після вечірні</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/17/">XV. Зупинка в Беннеброку</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/18/">XVI. Лейден</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/19/">XVII. Взаєморозуміння</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/20/">XVIII. Початок</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/21/">XIX. У Королівстві Ночі</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/22/">XX. Знову в Гарлемі</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/23/">XXI. Батько в жалобі</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/24/">XXII. Подвійна обіцянка</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/25/">XXIII. Шпигун із табору</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/26/">XXIV. Народження ненависті</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/27/">XXV. Негідник з негідників</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/28/">XXVI. Повернення в Гудекерк</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/29/">XXVII. До Роттердама</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/30/">XXVIII. Перевірка</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/31/">XXIX. Перевірте ще раз</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/32/">XXX. Ноктюрн</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/33/">XXXI. Молени</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/34/">XXXII. Нічний забіг</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/35/">XXXIII. Полонений лев</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/36/">XXXIV. Протести</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/37/">XXXV. Свідок захисту</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/38/">XXXVI. Брати-філософи</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/39/">XXXVII. Світанок</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/40/">XXXVIII. Година</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/41/">XXXIX</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/42/">XL. Хто програв, той і платить</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/43/">XLI</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/44/">XLII. Бійка в дверях</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/45/">XLIII. Знову Лейден</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/46/">XLIV. Блейк з Блейкені</a></li>
+<li><a href="/baroness-orczy/the-laughing-cavalier/47/">XLV. Кінець</a></li>
+</ol></nav>
 <!-- /prerender:books -->
     </div>
     <nav class="pager" id="pager" aria-label="Сторінки" hidden></nav>
@@ -805,7 +865,34 @@ function bookPage(one) {
     "EPUB відкривається в Apple Books, Google Play Книгах, ReadEra, на PocketBook і Kobo; на Kindle — через ",
     el("a", { href: "https://www.amazon.com/sendtokindle", target: "_blank", rel: "noopener" }, "Send to Kindle"),
     ". MD — простий текст.");
-  return [...left, el("div", { class: "book-side" }, head, ...bookAbout(v), files, hint, ...moreBooks(one))];
+  return [...left, el("div", { class: "book-side" }, head, ...bookAbout(v), files, hint, ...bookToc(one, files), ...moreBooks(one))];
+}
+
+// The contents of a book whose chapters are pages of the site (chapters.py writes <book>/chapters.json for
+// every book whose release has an .md); with them, «Читати онлайн» above the downloads. Long contents fold.
+const TOC_SHOWN = 12;
+function bookToc(one, files) {
+  const list = el("ol", { class: "toc-list" });
+  const more = el("button", { class: "toc-more", type: "button", hidden: "" });
+  const box = el("section", { class: "toc", id: "chapters", hidden: "" }, el("h2", {}, "Зміст"), list, more);
+  fetch(`/${bookPath(one)}/chapters.json`).then((r) => (r.ok ? r.json() : [])).then((toc) => {
+    if (!toc.length) { box.remove(); return; }
+    box.hidden = false;
+    files.prepend(el("a", { class: "btn read", href: `/${bookPath(one)}/1/` }, "📖 Читати онлайн"));
+    let part = "";
+    for (const c of toc) {
+      if (c.part && c.part !== part) { part = c.part; list.append(el("li", { class: "toc-part" }, part)); }
+      list.append(el("li", { class: "toc-item" }, el("a", { href: `/${bookPath(one)}/${c.n}/` }, c.title)));
+    }
+    const items = [...list.children];
+    if (items.length > TOC_SHOWN + 3) {
+      items.slice(TOC_SHOWN).forEach((li) => (li.hidden = true));
+      more.textContent = `Показати всі розділи (${toc.length}) ▾`;
+      more.hidden = false;
+      more.addEventListener("click", () => { items.forEach((li) => (li.hidden = false)); more.remove(); });
+    }
+  }).catch(() => box.remove());
+  return [box];
 }
 
 // A cover in its frame (see .cover): shown at once if the browser has it already, else faded in when it loads

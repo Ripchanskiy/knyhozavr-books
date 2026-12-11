@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://knyhozavr.org/sitemap.xml
+Sitemap: https://knyhozavr.org/sitemap-chapters-1.xml

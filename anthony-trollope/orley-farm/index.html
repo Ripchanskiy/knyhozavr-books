@@ -104,6 +104,9 @@ h2 {
 .book-side > .page-files { flex-direction: row; flex-wrap: wrap; margin-top: 20px; }
 @media (max-width: 700px) { .read-hint { order: 4; } }
 .page-files .btn { flex: 0 1 160px; min-height: 40px; }
+/* "Читати онлайн": a line of its own, centred, a link rather than a button */
+.page-files .btn.read { flex: 1 1 100%; order: -1; justify-content: center; min-height: 0; padding: 4px 0; background: none; border: 0; box-shadow: none; color: var(--accent); font-size: 17px; }
+.page-files .btn.read:hover { background: none; text-decoration: underline; }
 #books.single:not(:has(.page-cover)) { grid-template-columns: minmax(0, 1fr); } /* no cover: the text alone */
 .book-about p { margin: 0 0 14px; font-size: 17px; line-height: 1.6; text-wrap: pretty; }
 /* a row of small cards: more by the author, or books of the same genre */
@@ -123,9 +126,9 @@ h2 {
 /* phone: one column, the title first, then the cover and files, then the rest */
 @media (max-width: 700px) {
   #books.single { display: flex; flex-direction: column; }
-  #books.single > .book { order: 2; align-self: center; width: min(220px, 60%); }
+  #books.single > .book { order: 2; align-self: center; width: min(400px, 100%); }
   #books.single > .book-side { display: contents; }
-  .book-page-head { order: 1; } .book-about { order: 3; } .page-files { order: 4; } .more-books { order: 5; }
+  .book-page-head { order: 1; } .book-about { order: 3; } .page-files { order: 4; } .toc { order: 5; } .more-books { order: 6; }
   .book-side > .page-files { margin-top: 0; } .page-files .btn { flex: 1 1 0; }
   .book-page-head h3 { font-size: 26px; }
   .book-side > .book-about, .book-side > .more-books { margin-top: 0; padding-top: 0; }
@@ -326,6 +329,13 @@ footer .brand-mini { flex-basis: 100%; text-align: center; font-size: 13px; } /*
 .footer-credits a { color: inherit; }
 .mt-note { margin: 16px 0 0; padding: 10px 14px; font-size: 14px; color: var(--muted); background: var(--panel);
   border: 1px solid var(--line); border-radius: 10px; }
+.toc { margin: 28px 0 0; }
+.toc h2 { margin: 0 0 10px; font: 700 22px/1.2 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+.toc-list { margin: 0; padding: 0; list-style: none; columns: 2 260px; column-gap: 32px; }
+.toc-list li { break-inside: avoid; padding: 4px 0; }
+.toc-list li[hidden] { display: none; }
+.toc-part { margin-top: 8px; font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.toc-more { margin-top: 10px; padding: 0; border: 0; background: none; color: var(--accent); font: inherit; cursor: pointer; min-height: 40px; }
 .read-hint { margin: 10px 0 0; font-size: 14px; color: var(--muted); max-width: 72ch; }
 footer nav { display: flex; flex-wrap: wrap; gap: 4px 18px; }
 footer nav a { display: inline-flex; align-items: center; gap: 5px; min-height: 44px; color: var(--muted); }
@@ -461,6 +471,89 @@ footer nav a:hover { color: var(--accent); }
 <p class="pre-status">Машинний переклад (MamayLM (27B)), вичитка триває. Версія 1.</p>
 <p>Завантажити: <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-orley-farm-v1/anthony-trollope-orley-farm.uk.epub">EPUB</a> (1.5 МБ), <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-orley-farm-v1/anthony-trollope-orley-farm.uk.md">MD</a> (2.8 МБ)</p>
 </article>
+<nav class="pre-toc" id="chapters" aria-label="Зміст"><h2>Зміст</h2>
+<ol>
+<li><a href="/anthony-trollope/orley-farm/1/">I</a></li>
+<li><a href="/anthony-trollope/orley-farm/2/">II. Леді Мейсон та її син</a></li>
+<li><a href="/anthony-trollope/orley-farm/3/">III. Клів</a></li>
+<li><a href="/anthony-trollope/orley-farm/4/">IV. Небезпеки юності</a></li>
+<li><a href="/anthony-trollope/orley-farm/5/">V. Сер Перегрін Дає Другу Обіцянку</a></li>
+<li><a href="/anthony-trollope/orley-farm/6/">VI. Комерційний зал, готель «Бик», Лідс</a></li>
+<li><a href="/anthony-trollope/orley-farm/7/">VII. Масони Ґробі-Парку</a></li>
+<li><a href="/anthony-trollope/orley-farm/8/">VIII. Гарячий обід місіс Мейсон</a></li>
+<li><a href="/anthony-trollope/orley-farm/9/">IX. Весела зустріч</a></li>
+<li><a href="/anthony-trollope/orley-farm/10/">X. пан, пані та міс Фернівал</a></li>
+<li><a href="/anthony-trollope/orley-farm/11/">XI. Місіс Фернівал удома</a></li>
+<li><a href="/anthony-trollope/orley-farm/12/">XII. Кабінет містера Фернівала</a></li>
+<li><a href="/anthony-trollope/orley-farm/13/">XIII. Винний, чи не винний</a></li>
+<li><a href="/anthony-trollope/orley-farm/14/">XIV. Вечеря в Кліві</a></li>
+<li><a href="/anthony-trollope/orley-farm/15/">XV</a></li>
+<li><a href="/anthony-trollope/orley-farm/16/">XVI. Містер Докврат у Бедфорд-Роу</a></li>
+<li><a href="/anthony-trollope/orley-farm/17/">XVII. Фон Баур</a></li>
+<li><a href="/anthony-trollope/orley-farm/18/">XVIII. Англійський фон Баур</a></li>
+<li><a href="/anthony-trollope/orley-farm/19/">XIX. Родина Стейвлі</a></li>
+<li><a href="/anthony-trollope/orley-farm/20/">XX. Пан Докврат у власному кабінеті</a></li>
+<li><a href="/anthony-trollope/orley-farm/21/">XXI. Різдво на Гарлі-стріт</a></li>
+<li><a href="/anthony-trollope/orley-farm/22/">XXII. Різдво в Нонінґсбі</a></li>
+<li><a href="/anthony-trollope/orley-farm/23/">XXIII. Різдво в Ґробі-Парку</a></li>
+<li><a href="/anthony-trollope/orley-farm/24/">XXIV. Різдво у Великому Сент-Геленсі</a></li>
+<li><a href="/anthony-trollope/orley-farm/25/">XXV. Містер Фернівал знову у своїй конторі</a></li>
+<li><a href="/anthony-trollope/orley-farm/26/">XXVI</a></li>
+<li><a href="/anthony-trollope/orley-farm/27/">XXVII. Комерція</a></li>
+<li><a href="/anthony-trollope/orley-farm/28/">XXVIII. Монктон Ґрейндж</a></li>
+<li><a href="/anthony-trollope/orley-farm/29/">XXIX. Розкриття таємниці</a></li>
+<li><a href="/anthony-trollope/orley-farm/30/">XXX. Ще одна осінь</a></li>
+<li><a href="/anthony-trollope/orley-farm/31/">XXXI. Кроки в коридорі</a></li>
+<li><a href="/anthony-trollope/orley-farm/32/">XXXII. Що мала сказати Бріджет Болстер</a></li>
+<li><a href="/anthony-trollope/orley-farm/33/">XXXIII. Ангел світла</a></li>
+<li><a href="/anthony-trollope/orley-farm/34/">XXXIV. Пан Фернівал шукає допомоги</a></li>
+<li><a href="/anthony-trollope/orley-farm/35/">XXXV. Любов усе ще була володаркою всього</a></li>
+<li><a href="/anthony-trollope/orley-farm/36/">XXXVI. Що думали про це молоді люди</a></li>
+<li><a href="/anthony-trollope/orley-farm/37/">XXXVII. Промови Пілігрима</a></li>
+<li><a href="/anthony-trollope/orley-farm/38/">XXXVIII</a></li>
+<li><a href="/anthony-trollope/orley-farm/39/">XXXIX</a></li>
+<li><a href="/anthony-trollope/orley-farm/40/">XL. Я називаю це жахливим</a></li>
+<li><a href="/anthony-trollope/orley-farm/41/">XLI</a></li>
+<li><a href="/anthony-trollope/orley-farm/42/">XLII. Джон Кеннебі їде до Гемворта</a></li>
+<li><a href="/anthony-trollope/orley-farm/43/">XLIII. Залицяння Джона Кеннебі</a></li>
+<li><a href="/anthony-trollope/orley-farm/44/">XLIV. Як леді Мейсон могла бути дуже шляхетною</a></li>
+<li><a href="/anthony-trollope/orley-farm/45/">XLV. Як місіс Орм могла бути дуже слабоумною</a></li>
+<li><a href="/anthony-trollope/orley-farm/46/">XLVI. Жіноче розуміння дружби</a></li>
+<li><a href="/anthony-trollope/orley-farm/47/">XLVII. Перлина Чотирьох Родин</a></li>
+<li><a href="/anthony-trollope/orley-farm/48/">XLVIII. Ангел Світла під Хмарою</a></li>
+<li><a href="/anthony-trollope/orley-farm/49/">XLIX. Пані Фернівал Не Може Змиритися З Цим</a></li>
+<li><a href="/anthony-trollope/orley-farm/50/">Л. Це Абсолютно Неможливо</a></li>
+<li><a href="/anthony-trollope/orley-farm/51/">LI. Подорож місіс Фернівал до Гемворта</a></li>
+<li><a href="/anthony-trollope/orley-farm/52/">LII. Як ішли справи в Нонінгсбі</a></li>
+<li><a href="/anthony-trollope/orley-farm/53/">LIII. Леді Мейсон повертається додому</a></li>
+<li><a href="/anthony-trollope/orley-farm/54/">LIV. Розповідаючи про все, що сталося під ліхтарем</a></li>
+<li><a href="/anthony-trollope/orley-farm/55/">LV. Що відбулося на Гарлі-стріт</a></li>
+<li><a href="/anthony-trollope/orley-farm/56/">LVI. Як сер Перегрін вів справи з містером Раундом</a></li>
+<li><a href="/anthony-trollope/orley-farm/57/">LVII. Кохання та сподівання Альберта Фітзалена</a></li>
+<li><a href="/anthony-trollope/orley-farm/58/">LVIII. Міс Стейвлі відмовляється їсти телячий фарш</a></li>
+<li><a href="/anthony-trollope/orley-farm/59/">LIX. Без капітуляції</a></li>
+<li><a href="/anthony-trollope/orley-farm/60/">LX. Що Ребека зробила для свого сина</a></li>
+<li><a href="/anthony-trollope/orley-farm/61/">LXI. Стан громадської думки</a></li>
+<li><a href="/anthony-trollope/orley-farm/62/">LXII. Що думали про це четверо адвокатів</a></li>
+<li><a href="/anthony-trollope/orley-farm/63/">LXIII. Напередодні суду</a></li>
+<li><a href="/anthony-trollope/orley-farm/64/">LXIV. Перша подорож до Алстона</a></li>
+<li><a href="/anthony-trollope/orley-farm/65/">LXV. Фелікс Ґрем повертається до Нонінґсбі</a></li>
+<li><a href="/anthony-trollope/orley-farm/66/">LXVI. Як міс Фарнівал ставилася до своїх шанувальників</a></li>
+<li><a href="/anthony-trollope/orley-farm/67/">LXVII. Містер Маулдер підтверджує свою думку</a></li>
+<li><a href="/anthony-trollope/orley-farm/68/">LXVIII. Перший день суду</a></li>
+<li><a href="/anthony-trollope/orley-farm/69/">LXIX. Два судді</a></li>
+<li><a href="/anthony-trollope/orley-farm/70/">LXX</a></li>
+<li><a href="/anthony-trollope/orley-farm/71/">LXXI. Як Джон Кеннебі та Бріджет Болстер поводилися в суді</a></li>
+<li><a href="/anthony-trollope/orley-farm/72/">LXXII. Промова пана Фернівала</a></li>
+<li><a href="/anthony-trollope/orley-farm/73/">LXXIII. Пані Орм розповідає історію</a></li>
+<li><a href="/anthony-trollope/orley-farm/74/">LXXIV. Молодий Лохінвар</a></li>
+<li><a href="/anthony-trollope/orley-farm/75/">LXXV. Останній день</a></li>
+<li><a href="/anthony-trollope/orley-farm/76/">LXXVI. Я все ще кохаю її</a></li>
+<li><a href="/anthony-trollope/orley-farm/77/">LXXVII. Доля Джона Кеннебі</a></li>
+<li><a href="/anthony-trollope/orley-farm/78/">LXXVIII. Останній з правників</a></li>
+<li><a href="/anthony-trollope/orley-farm/79/">LXXIX. Прощавай</a></li>
+<li><a href="/anthony-trollope/orley-farm/80/">LXXX. Як справи владналися в Нонінгсбі</a></li>
+</ol></nav>
 <!-- /prerender:books -->
     </div>
     <nav class="pager" id="pager" aria-label="Сторінки" hidden></nav>
@@ -805,7 +898,34 @@ function bookPage(one) {
     "EPUB відкривається в Apple Books, Google Play Книгах, ReadEra, на PocketBook і Kobo; на Kindle — через ",
     el("a", { href: "https://www.amazon.com/sendtokindle", target: "_blank", rel: "noopener" }, "Send to Kindle"),
     ". MD — простий текст.");
-  return [...left, el("div", { class: "book-side" }, head, ...bookAbout(v), files, hint, ...moreBooks(one))];
+  return [...left, el("div", { class: "book-side" }, head, ...bookAbout(v), files, hint, ...bookToc(one, files), ...moreBooks(one))];
+}
+
+// The contents of a book whose chapters are pages of the site (chapters.py writes <book>/chapters.json for
+// every book whose release has an .md); with them, «Читати онлайн» above the downloads. Long contents fold.
+const TOC_SHOWN = 12;
+function bookToc(one, files) {
+  const list = el("ol", { class: "toc-list" });
+  const more = el("button", { class: "toc-more", type: "button", hidden: "" });
+  const box = el("section", { class: "toc", id: "chapters", hidden: "" }, el("h2", {}, "Зміст"), list, more);
+  fetch(`/${bookPath(one)}/chapters.json`).then((r) => (r.ok ? r.json() : [])).then((toc) => {
+    if (!toc.length) { box.remove(); return; }
+    box.hidden = false;
+    files.prepend(el("a", { class: "btn read", href: `/${bookPath(one)}/1/` }, "📖 Читати онлайн"));
+    let part = "";
+    for (const c of toc) {
+      if (c.part && c.part !== part) { part = c.part; list.append(el("li", { class: "toc-part" }, part)); }
+      list.append(el("li", { class: "toc-item" }, el("a", { href: `/${bookPath(one)}/${c.n}/` }, c.title)));
+    }
+    const items = [...list.children];
+    if (items.length > TOC_SHOWN + 3) {
+      items.slice(TOC_SHOWN).forEach((li) => (li.hidden = true));
+      more.textContent = `Показати всі розділи (${toc.length}) ▾`;
+      more.hidden = false;
+      more.addEventListener("click", () => { items.forEach((li) => (li.hidden = false)); more.remove(); });
+    }
+  }).catch(() => box.remove());
+  return [box];
 }
 
 // A cover in its frame (see .cover): shown at once if the browser has it already, else faded in when it loads

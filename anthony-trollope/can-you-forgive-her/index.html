@@ -104,6 +104,9 @@ h2 {
 .book-side > .page-files { flex-direction: row; flex-wrap: wrap; margin-top: 20px; }
 @media (max-width: 700px) { .read-hint { order: 4; } }
 .page-files .btn { flex: 0 1 160px; min-height: 40px; }
+/* "Читати онлайн": a line of its own, centred, a link rather than a button */
+.page-files .btn.read { flex: 1 1 100%; order: -1; justify-content: center; min-height: 0; padding: 4px 0; background: none; border: 0; box-shadow: none; color: var(--accent); font-size: 17px; }
+.page-files .btn.read:hover { background: none; text-decoration: underline; }
 #books.single:not(:has(.page-cover)) { grid-template-columns: minmax(0, 1fr); } /* no cover: the text alone */
 .book-about p { margin: 0 0 14px; font-size: 17px; line-height: 1.6; text-wrap: pretty; }
 /* a row of small cards: more by the author, or books of the same genre */
@@ -123,9 +126,9 @@ h2 {
 /* phone: one column, the title first, then the cover and files, then the rest */
 @media (max-width: 700px) {
   #books.single { display: flex; flex-direction: column; }
-  #books.single > .book { order: 2; align-self: center; width: min(220px, 60%); }
+  #books.single > .book { order: 2; align-self: center; width: min(400px, 100%); }
   #books.single > .book-side { display: contents; }
-  .book-page-head { order: 1; } .book-about { order: 3; } .page-files { order: 4; } .more-books { order: 5; }
+  .book-page-head { order: 1; } .book-about { order: 3; } .page-files { order: 4; } .toc { order: 5; } .more-books { order: 6; }
   .book-side > .page-files { margin-top: 0; } .page-files .btn { flex: 1 1 0; }
   .book-page-head h3 { font-size: 26px; }
   .book-side > .book-about, .book-side > .more-books { margin-top: 0; padding-top: 0; }
@@ -326,6 +329,13 @@ footer .brand-mini { flex-basis: 100%; text-align: center; font-size: 13px; } /*
 .footer-credits a { color: inherit; }
 .mt-note { margin: 16px 0 0; padding: 10px 14px; font-size: 14px; color: var(--muted); background: var(--panel);
   border: 1px solid var(--line); border-radius: 10px; }
+.toc { margin: 28px 0 0; }
+.toc h2 { margin: 0 0 10px; font: 700 22px/1.2 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+.toc-list { margin: 0; padding: 0; list-style: none; columns: 2 260px; column-gap: 32px; }
+.toc-list li { break-inside: avoid; padding: 4px 0; }
+.toc-list li[hidden] { display: none; }
+.toc-part { margin-top: 8px; font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.toc-more { margin-top: 10px; padding: 0; border: 0; background: none; color: var(--accent); font: inherit; cursor: pointer; min-height: 40px; }
 .read-hint { margin: 10px 0 0; font-size: 14px; color: var(--muted); max-width: 72ch; }
 footer nav { display: flex; flex-wrap: wrap; gap: 4px 18px; }
 footer nav a { display: inline-flex; align-items: center; gap: 5px; min-height: 44px; color: var(--muted); }
@@ -461,6 +471,89 @@ footer nav a:hover { color: var(--accent); }
 <p class="pre-status">Машинний переклад (MamayLM (27B)), вичитка триває. Версія 1.</p>
 <p>Завантажити: <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-can-you-forgive-her-v1/anthony-trollope-can-you-forgive-her.uk.epub">EPUB</a> (1.2 МБ), <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-can-you-forgive-her-v1/anthony-trollope-can-you-forgive-her.uk.md">MD</a> (2.8 МБ)</p>
 </article>
+<nav class="pre-toc" id="chapters" aria-label="Зміст"><h2>Зміст</h2>
+<ol>
+<li><a href="/anthony-trollope/can-you-forgive-her/1/">І. Містер Вавазор і його дочка</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/2/">II. Леді Маклеод</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/3/">III. Джон Ґрей, Гідний Чоловік</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/4/">IV. Джордж Вавасор, Дикий Чоловік</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/5/">V. Балкон у Базелі</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/6/">VI. Міст через Рейн</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/7/">VII. Тітка Ґріноу</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/8/">VIII. Містер Чізакр</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/9/">IX. Суперники</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/10/">Десята глава. Нетеркотс</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/11/">XI. Джон Ґрей їде до Лондона</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/12/">XII. Містер Джордж Вавазор удома</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/13/">XIII. Містер Ґраймс отримує свої дивні гроші</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/14/">XIV. Еліс Вавасор стривожена</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/15/">XV. Парамаунт-Кресент</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/16/">XVI</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/17/">XVII. Еджгілл</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/18/">XVIII. Великі родичі Аліси Вавасор</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/19/">XIX. Данина від Ойліміду</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/20/">XX</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/21/">XXI. Алісу вчать рости вгору, до світла</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/22/">XXII. Денді та Кокетка</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/23/">XXIII. Вечеря в Метчинґ-Пріорі</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/24/">XXIV. Три політики</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/25/">XXV. У якій розповідається чимало з історії родини Паллісерів</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/26/">XXVI. Леді Мідлотіан</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/27/">XXVII. Руїни пріорату</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/28/">XXVIII. Аліса покидає пріорат</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/29/">XXIX. Бурґо Фіцджеральд</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/30/">XXX. Містить любовний лист</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/31/">XXXI. Серед пагорбів</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/32/">XXXII. Містить відповідь на любовного листа</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/33/">XXXIII. Монкшейд</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/34/">XXXIV. Містер Вавазор розмовляє з дочкою</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/35/">XXXV. Пристрасть проти розсудливості</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/36/">XXXVI. Джон Ґрей вдруге їде до Лондона</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/37/">XXXVII. Порада містера Томба</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/38/">XXXVIII. Заїзд у Шапі</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/39/">XXXIX. Гостинність містера Чізекра</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/40/">XL. Невеличкий обід місіс Ґрінов у Клоузі</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/41/">XLI. Помирає шляхетний лорд</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/42/">XLII. Парламент збирається</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/43/">XLIII. Місіс Маршем</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/44/">XLIV. Вибори в округах Челсі</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/45/">XLV. Джордж Вавасор займає своє місце</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/46/">XLVI. Подарунок кохання</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/47/">XLVII. Розчарування містера Чізекра</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/48/">XLVIII. Підготовка до вечірки леді Монк</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/49/">XLIX. Як леді Ґленкора пішла на вечірку до леді Монк</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/50/">Л. Як леді Ґленкора повернулася з вечірки в леді Монк</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/51/">LI. Сміливі припущення про вбивство</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/52/">LII. Що сталося на Саффолк-стріт, Пелл-Мелл</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/53/">LIII. Заповіт старого сквайра</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/54/">LIV. Як Еліс була покарана</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/55/">LV. Заповіт</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/56/">LVI. Ще одна прогулянка пагорбами</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/57/">LVII. Як дикий звір повернувся з гір</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/58/">LVIII. Пелісери за сніданком</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/59/">LIX. Герцог Сент-Бангей у пошуках міністра</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/60/">LX. Ім’я Аліси Вавазор потрапляє на фінансовий ринок</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/61/">LXI. Рахунки складено як слід</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/62/">LXII. За кордон</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/63/">LXIII. Пан Джон Ґрей у вулиці Королеви Анни</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/64/">LXIV. Скелі та Долини</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/65/">LXV. Перший поцілунок</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/66/">LXVI. План леді Монк</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/67/">LXVII. Останній поцілунок</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/68/">LXVIII. З Лондона до Бадена</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/69/">LXIX. Від Бадена до Люцерна</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/70/">LXX. У Люцерні</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/71/">LXXI. Як Джордж Вавазор прийняв візитера</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/72/">LXXII. Як Джордж Вавазор відвідав когось</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/73/">LXXIII. У якій з’являються звістки великої ваги для всіх Пелісерів</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/74/">LXXIV. Показуючи, що сталося на цвинтарі</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/75/">LXXV. Руж е Нуар</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/76/">LXXVI. Законопроєкт про землевласників</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/77/">LXXVII. Мандрівники повертаються додому</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/78/">LXXVIII. Доля містера Чізекра</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/79/">LXXIX. Діаманти є діаманти</a></li>
+<li><a href="/anthony-trollope/can-you-forgive-her/80/">LXXX. Оповідь завершується в палатах герцога Омніума</a></li>
+</ol></nav>
 <!-- /prerender:books -->
     </div>
     <nav class="pager" id="pager" aria-label="Сторінки" hidden></nav>
@@ -805,7 +898,34 @@ function bookPage(one) {
     "EPUB відкривається в Apple Books, Google Play Книгах, ReadEra, на PocketBook і Kobo; на Kindle — через ",
     el("a", { href: "https://www.amazon.com/sendtokindle", target: "_blank", rel: "noopener" }, "Send to Kindle"),
     ". MD — простий текст.");
-  return [...left, el("div", { class: "book-side" }, head, ...bookAbout(v), files, hint, ...moreBooks(one))];
+  return [...left, el("div", { class: "book-side" }, head, ...bookAbout(v), files, hint, ...bookToc(one, files), ...moreBooks(one))];
+}
+
+// The contents of a book whose chapters are pages of the site (chapters.py writes <book>/chapters.json for
+// every book whose release has an .md); with them, «Читати онлайн» above the downloads. Long contents fold.
+const TOC_SHOWN = 12;
+function bookToc(one, files) {
+  const list = el("ol", { class: "toc-list" });
+  const more = el("button", { class: "toc-more", type: "button", hidden: "" });
+  const box = el("section", { class: "toc", id: "chapters", hidden: "" }, el("h2", {}, "Зміст"), list, more);
+  fetch(`/${bookPath(one)}/chapters.json`).then((r) => (r.ok ? r.json() : [])).then((toc) => {
+    if (!toc.length) { box.remove(); return; }
+    box.hidden = false;
+    files.prepend(el("a", { class: "btn read", href: `/${bookPath(one)}/1/` }, "📖 Читати онлайн"));
+    let part = "";
+    for (const c of toc) {
+      if (c.part && c.part !== part) { part = c.part; list.append(el("li", { class: "toc-part" }, part)); }
+      list.append(el("li", { class: "toc-item" }, el("a", { href: `/${bookPath(one)}/${c.n}/` }, c.title)));
+    }
+    const items = [...list.children];
+    if (items.length > TOC_SHOWN + 3) {
+      items.slice(TOC_SHOWN).forEach((li) => (li.hidden = true));
+      more.textContent = `Показати всі розділи (${toc.length}) ▾`;
+      more.hidden = false;
+      more.addEventListener("click", () => { items.forEach((li) => (li.hidden = false)); more.remove(); });
+    }
+  }).catch(() => box.remove());
+  return [box];
 }
 
 // A cover in its frame (see .cover): shown at once if the browser has it already, else faded in when it loads

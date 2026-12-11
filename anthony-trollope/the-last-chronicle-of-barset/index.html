@@ -104,6 +104,9 @@ h2 {
 .book-side > .page-files { flex-direction: row; flex-wrap: wrap; margin-top: 20px; }
 @media (max-width: 700px) { .read-hint { order: 4; } }
 .page-files .btn { flex: 0 1 160px; min-height: 40px; }
+/* "Читати онлайн": a line of its own, centred, a link rather than a button */
+.page-files .btn.read { flex: 1 1 100%; order: -1; justify-content: center; min-height: 0; padding: 4px 0; background: none; border: 0; box-shadow: none; color: var(--accent); font-size: 17px; }
+.page-files .btn.read:hover { background: none; text-decoration: underline; }
 #books.single:not(:has(.page-cover)) { grid-template-columns: minmax(0, 1fr); } /* no cover: the text alone */
 .book-about p { margin: 0 0 14px; font-size: 17px; line-height: 1.6; text-wrap: pretty; }
 /* a row of small cards: more by the author, or books of the same genre */
@@ -123,9 +126,9 @@ h2 {
 /* phone: one column, the title first, then the cover and files, then the rest */
 @media (max-width: 700px) {
   #books.single { display: flex; flex-direction: column; }
-  #books.single > .book { order: 2; align-self: center; width: min(220px, 60%); }
+  #books.single > .book { order: 2; align-self: center; width: min(400px, 100%); }
   #books.single > .book-side { display: contents; }
-  .book-page-head { order: 1; } .book-about { order: 3; } .page-files { order: 4; } .more-books { order: 5; }
+  .book-page-head { order: 1; } .book-about { order: 3; } .page-files { order: 4; } .toc { order: 5; } .more-books { order: 6; }
   .book-side > .page-files { margin-top: 0; } .page-files .btn { flex: 1 1 0; }
   .book-page-head h3 { font-size: 26px; }
   .book-side > .book-about, .book-side > .more-books { margin-top: 0; padding-top: 0; }
@@ -326,6 +329,13 @@ footer .brand-mini { flex-basis: 100%; text-align: center; font-size: 13px; } /*
 .footer-credits a { color: inherit; }
 .mt-note { margin: 16px 0 0; padding: 10px 14px; font-size: 14px; color: var(--muted); background: var(--panel);
   border: 1px solid var(--line); border-radius: 10px; }
+.toc { margin: 28px 0 0; }
+.toc h2 { margin: 0 0 10px; font: 700 22px/1.2 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+.toc-list { margin: 0; padding: 0; list-style: none; columns: 2 260px; column-gap: 32px; }
+.toc-list li { break-inside: avoid; padding: 4px 0; }
+.toc-list li[hidden] { display: none; }
+.toc-part { margin-top: 8px; font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.toc-more { margin-top: 10px; padding: 0; border: 0; background: none; color: var(--accent); font: inherit; cursor: pointer; min-height: 40px; }
 .read-hint { margin: 10px 0 0; font-size: 14px; color: var(--muted); max-width: 72ch; }
 footer nav { display: flex; flex-wrap: wrap; gap: 4px 18px; }
 footer nav a { display: inline-flex; align-items: center; gap: 5px; min-height: 44px; color: var(--muted); }
@@ -461,6 +471,93 @@ footer nav a:hover { color: var(--accent); }
 <p class="pre-status">Машинний переклад (MamayLM (27B)), вичитка триває. Версія 1.</p>
 <p>Завантажити: <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-last-chronicle-of-barset-v1/anthony-trollope-the-last-chronicle-of-barset.uk.epub">EPUB</a> (1.4 МБ), <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-last-chronicle-of-barset-v1/anthony-trollope-the-last-chronicle-of-barset.uk.md">MD</a> (3.1 МБ)</p>
 </article>
+<nav class="pre-toc" id="chapters" aria-label="Зміст"><h2>Зміст</h2>
+<ol>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/1/">І</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/2/">II</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/3/">III. Погроза Архідиякона</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/4/">IV. Будинок священика в Гоґлстоці</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/5/">V. Що думав про це світ</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/6/">VI. Грейс Кроулі</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/7/">VII. Особистий кабінет міс Преттімен</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/8/">VIII. Містера Кроулі відвозять до Сільвербриджу</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/9/">IX. Грейс Кроулі їде в Еллінгтон</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/10/">Десята глава. Обід у Фремлі-Корті</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/11/">XI. Єпископ Надсилає Своє Застереження</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/12/">XII. Містер Кроулі шукає співчуття</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/13/">XIII. Ангел єпископа</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/14/">XIV. Майор Ґрентлі радиться з другом</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/15/">XV. У Лондоні</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/16/">XVI. В Аллінгтоні</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/17/">XVII. Містера Кроулі викликають до Барчестера</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/18/">XVIII. Єпископа Барчестерського пригнічено</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/19/">XIX</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/20/">XX. Що думав про це містер Вокер</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/21/">XXI. Містер Робартс у дипломатичній місії</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/22/">XXII. Майор Ґрентлі вдома</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/23/">XXIII. Рішучість міс Лілі Дейл</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/24/">XXIV. Вечірка в пані Доббс Бротон</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/25/">XXV. Міс Мадаліна Демолін</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/26/">XXVI. Картина</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/27/">XXVII. Герой у себе вдома</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/28/">XXVIII. Як майор Ґрентлі пішов на прогулянку</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/29/">XXIX. Логіка міс Лілі Дейл</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/30/">XXX. Як майор Ґрентлі провів час після прогулянки</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/31/">XXXI. Як майор Ґрентлі повернувся до Ґествіка</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/32/">XXXII. Містер Туґуд</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/33/">XXXIII. Пламстедські Лисиці</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/34/">XXXIV. Місіс Прауд відправляє за своїм адвокатом</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/35/">XXXV. Лілі Дейл записує два слова у свій щоденник</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/36/">XXXVI. Грейс Кроулі повертається додому</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/37/">XXXVII. Гук-Корт</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/38/">XXXVIII. Яїль</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/39/">XXXIX. Новий флірт</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/40/">XL. Погляди містера Туґуда на суспільство</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/41/">XLI. Грейс Кроулі вдома</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/42/">XLII. Пан Туґуд подорожує у справах</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/43/">XLIII. Пан Кросбі вирушає до міста</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/44/">XLIV</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/45/">XLV. Лілі Дейл їде до Лондона</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/46/">XLVI. Бейсуотерський роман</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/47/">XLVII. Доктор Темпест у палаці</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/48/">XLVIII. М’якосердість сера Рафла Бафла</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/49/">XLIX. Біля Клоуз</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/50/">Л. Пропозиція леді Люфтон</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/51/">LI. Місіс Доббс Бротон Назбирала Хмизу</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/52/">LII</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/53/">LIII. Роттен-Роу</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/54/">LIV. Клерикальна комісія</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/55/">LV. Фремлі-Пасторат</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/56/">LVI. Архідиякон їде до Фремлі</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/57/">LVII. Подвійна обіцянка</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/58/">LVIII. Непоступливість чоловіків</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/59/">LIX</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/60/">LX. Кінець Яїлі та Сісери</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/61/">LXI</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/62/">LXII. Лист містера Кроулі деканові</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/63/">LXIII. Два відвідувачі Гоґлстока</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/64/">LXIV. Трагедія в Гук-Корті</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/65/">LXV. Клара ван Сівер робить свій вибір</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/66/">LXVI. Хай спочиває з миром</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/67/">LXVII. Пам’яті</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/68/">LXVIII. Упертість містера Кроулі</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/69/">LXIX. Останній виступ містера Кроулі на власній кафедрі</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/70/">LXX. Місіс Арабін спіймана</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/71/">LXXI. Містер Туґуд у Сільвербриджі</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/72/">LXXII</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/73/">LXXIII. У Пламстеді є розрада</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/74/">LXXIV. Кроулі Дізнаються</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/75/">LXXV. Серце Мадаліни обливається кров’ю</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/76/">LXXVI. Мені здається, він на дусі</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/77/">LXXVII. Зрубане дерево</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/78/">LXXVIII. Арабіни повертаються до Барчестера</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/79/">LXXIX. Пан Кроулі про свій піджак</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/80/">LXXX. Міс Демолайнс прагне стати дороговказом</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/81/">LXXXI. Барчестерські келії</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/82/">LXXXII. Остання сцена в Гоґлстоці</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/83/">LXXXIII. Містер Кроулі здається</a></li>
+<li><a href="/anthony-trollope/the-last-chronicle-of-barset/84/">LXXXIV. Висновок</a></li>
+</ol></nav>
 <!-- /prerender:books -->
     </div>
     <nav class="pager" id="pager" aria-label="Сторінки" hidden></nav>
@@ -805,7 +902,34 @@ function bookPage(one) {
     "EPUB відкривається в Apple Books, Google Play Книгах, ReadEra, на PocketBook і Kobo; на Kindle — через ",
     el("a", { href: "https://www.amazon.com/sendtokindle", target: "_blank", rel: "noopener" }, "Send to Kindle"),
     ". MD — простий текст.");
-  return [...left, el("div", { class: "book-side" }, head, ...bookAbout(v), files, hint, ...moreBooks(one))];
+  return [...left, el("div", { class: "book-side" }, head, ...bookAbout(v), files, hint, ...bookToc(one, files), ...moreBooks(one))];
+}
+
+// The contents of a book whose chapters are pages of the site (chapters.py writes <book>/chapters.json for
+// every book whose release has an .md); with them, «Читати онлайн» above the downloads. Long contents fold.
+const TOC_SHOWN = 12;
+function bookToc(one, files) {
+  const list = el("ol", { class: "toc-list" });
+  const more = el("button", { class: "toc-more", type: "button", hidden: "" });
+  const box = el("section", { class: "toc", id: "chapters", hidden: "" }, el("h2", {}, "Зміст"), list, more);
+  fetch(`/${bookPath(one)}/chapters.json`).then((r) => (r.ok ? r.json() : [])).then((toc) => {
+    if (!toc.length) { box.remove(); return; }
+    box.hidden = false;
+    files.prepend(el("a", { class: "btn read", href: `/${bookPath(one)}/1/` }, "📖 Читати онлайн"));
+    let part = "";
+    for (const c of toc) {
+      if (c.part && c.part !== part) { part = c.part; list.append(el("li", { class: "toc-part" }, part)); }
+      list.append(el("li", { class: "toc-item" }, el("a", { href: `/${bookPath(one)}/${c.n}/` }, c.title)));
+    }
+    const items = [...list.children];
+    if (items.length > TOC_SHOWN + 3) {
+      items.slice(TOC_SHOWN).forEach((li) => (li.hidden = true));
+      more.textContent = `Показати всі розділи (${toc.length}) ▾`;
+      more.hidden = false;
+      more.addEventListener("click", () => { items.forEach((li) => (li.hidden = false)); more.remove(); });
+    }
+  }).catch(() => box.remove());
+  return [box];
 }
 
 // A cover in its frame (see .cover): shown at once if the browser has it already, else faded in when it loads

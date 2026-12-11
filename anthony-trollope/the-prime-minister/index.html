@@ -104,6 +104,9 @@ h2 {
 .book-side > .page-files { flex-direction: row; flex-wrap: wrap; margin-top: 20px; }
 @media (max-width: 700px) { .read-hint { order: 4; } }
 .page-files .btn { flex: 0 1 160px; min-height: 40px; }
+/* "Читати онлайн": a line of its own, centred, a link rather than a button */
+.page-files .btn.read { flex: 1 1 100%; order: -1; justify-content: center; min-height: 0; padding: 4px 0; background: none; border: 0; box-shadow: none; color: var(--accent); font-size: 17px; }
+.page-files .btn.read:hover { background: none; text-decoration: underline; }
 #books.single:not(:has(.page-cover)) { grid-template-columns: minmax(0, 1fr); } /* no cover: the text alone */
 .book-about p { margin: 0 0 14px; font-size: 17px; line-height: 1.6; text-wrap: pretty; }
 /* a row of small cards: more by the author, or books of the same genre */
@@ -123,9 +126,9 @@ h2 {
 /* phone: one column, the title first, then the cover and files, then the rest */
 @media (max-width: 700px) {
   #books.single { display: flex; flex-direction: column; }
-  #books.single > .book { order: 2; align-self: center; width: min(220px, 60%); }
+  #books.single > .book { order: 2; align-self: center; width: min(400px, 100%); }
   #books.single > .book-side { display: contents; }
-  .book-page-head { order: 1; } .book-about { order: 3; } .page-files { order: 4; } .more-books { order: 5; }
+  .book-page-head { order: 1; } .book-about { order: 3; } .page-files { order: 4; } .toc { order: 5; } .more-books { order: 6; }
   .book-side > .page-files { margin-top: 0; } .page-files .btn { flex: 1 1 0; }
   .book-page-head h3 { font-size: 26px; }
   .book-side > .book-about, .book-side > .more-books { margin-top: 0; padding-top: 0; }
@@ -326,6 +329,13 @@ footer .brand-mini { flex-basis: 100%; text-align: center; font-size: 13px; } /*
 .footer-credits a { color: inherit; }
 .mt-note { margin: 16px 0 0; padding: 10px 14px; font-size: 14px; color: var(--muted); background: var(--panel);
   border: 1px solid var(--line); border-radius: 10px; }
+.toc { margin: 28px 0 0; }
+.toc h2 { margin: 0 0 10px; font: 700 22px/1.2 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+.toc-list { margin: 0; padding: 0; list-style: none; columns: 2 260px; column-gap: 32px; }
+.toc-list li { break-inside: avoid; padding: 4px 0; }
+.toc-list li[hidden] { display: none; }
+.toc-part { margin-top: 8px; font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.toc-more { margin-top: 10px; padding: 0; border: 0; background: none; color: var(--accent); font: inherit; cursor: pointer; min-height: 40px; }
 .read-hint { margin: 10px 0 0; font-size: 14px; color: var(--muted); max-width: 72ch; }
 footer nav { display: flex; flex-wrap: wrap; gap: 4px 18px; }
 footer nav a { display: inline-flex; align-items: center; gap: 5px; min-height: 44px; color: var(--muted); }
@@ -461,6 +471,89 @@ footer nav a:hover { color: var(--accent); }
 <p class="pre-status">Машинний переклад (MamayLM (27B)), вичитка триває. Версія 1.</p>
 <p>Завантажити: <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-prime-minister-v1/anthony-trollope-the-prime-minister.uk.epub">EPUB</a> (1.4 МБ), <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-prime-minister-v1/anthony-trollope-the-prime-minister.uk.md">MD</a> (2.5 МБ)</p>
 </article>
+<nav class="pre-toc" id="chapters" aria-label="Зміст"><h2>Зміст</h2>
+<ol>
+<li><a href="/anthony-trollope/the-prime-minister/1/">I. Фердинанд Лопес</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/2/">II. Еверетт Вортон</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/3/">III. Абель Вартон, королівський адвокат</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/4/">IV. Місіс Робі</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/5/">V</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/6/">VI. Старий друг їде до Віндзора</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/7/">VII. Ще один старий друг</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/8/">VIII. Початок нової кар’єри</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/9/">IX. Вечірка в місіс Дік.—№ 1</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/10/">X. Вечірка місіс Дік.—№ II</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/11/">XI. Карлтон-Террас</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/12/">XII. Згущення хмар</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/13/">XIII. Містер Вортон нарікає</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/14/">XIV. Наполегливість закоханого</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/15/">XV. Артур Флетчер</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/16/">XVI</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/17/">XVII. Прощавай</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/18/">XVIII. Герцог О́мніум міркує про себе</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/19/">XIX. Вульгарність</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/20/">XX. Політика сера Орландо</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/21/">XXI. Новий лебідь герцогині</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/22/">XXII. Сент-Джеймський парк</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/23/">XXIII. Капітуляція</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/24/">XXIV. Весілля</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/25/">XXV. Початок медового місяця</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/26/">XXVI. Кінець медового місяця</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/27/">XXVII. Нещастя герцога</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/28/">XXVIII. Герцогиня Дуже Стурбована</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/29/">XXIX. Два кандидати на Сільвербридж</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/30/">XXX</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/31/">XXXI</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/32/">XXXII</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/33/">XXXIII. Показуючи, що чоловікові не слід вити</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/34/">XXXIV. Вибори в Сільвербриджі</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/35/">XXXV. Лопес повертається до Лондона</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/36/">XXXVI. Веселий Дрізд</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/37/">XXXVII. Роги</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/38/">XXXVIII. Сер Орландо відходить у відставку</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/39/">XXXIX</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/40/">XL</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/41/">XLI. Цінність товстої шкіри</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/42/">XLII. Відплата</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/43/">РОЗДІЛ XLIII. Каурі-ґум</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/44/">XLIV. Пан Вартон має намір скласти новий заповіт</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/45/">XLV. Місіс Сексті Паркер</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/46/">XLVI</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/47/">XLVII</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/48/">XLVIII</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/49/">XLIX</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/50/">Л. Помста містера Слайда</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/51/">LI. Опіка над прем’єр-міністром</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/52/">LII</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/53/">LIII. Гартлпод</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/54/">LIV. Ліззі</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/55/">LV. Нещастя місіс Паркер</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/56/">LVI. Що герцогиня думала про свого чоловіка</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/57/">LVII. Пояснення</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/58/">LVIII</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/59/">LIX</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/60/">LX. Вузол Десяти Шляхів</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/61/">LXI. Удова та її друзі</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/62/">LXII. Фінеас Фінн Має Книжку для Читання</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/63/">LXIII. Герцогиня та її подруга</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/64/">LXIV. Новий кавалер Ордена Підв&#x27;язки</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/65/">LXV</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/66/">LXVI. Кінець сеансу</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/67/">LXVII. Пані Лопес готується до переїзду</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/68/">LXVIII. Політичне кредо прем’єр-міністра</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/69/">LXIX. Доля місіс Паркер</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/70/">LXX. У Вартоні</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/71/">LXXI. Пані з Лонґбарнс сумніваються</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/72/">LXXII</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/73/">LXXIII. Лише герцог О́мніум</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/74/">LXXIV</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/75/">LXXV. Великий союз Вартонів</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/76/">LXXVI</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/77/">LXXVII. Герцогиня на Манчестер-сквер</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/78/">LXXVIII. Новий уряд</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/79/">LXXIX. Весілля Вартонів</a></li>
+<li><a href="/anthony-trollope/the-prime-minister/80/">LXXX. Остання зустріч у Метчінгу</a></li>
+</ol></nav>
 <!-- /prerender:books -->
     </div>
     <nav class="pager" id="pager" aria-label="Сторінки" hidden></nav>
@@ -805,7 +898,34 @@ function bookPage(one) {
     "EPUB відкривається в Apple Books, Google Play Книгах, ReadEra, на PocketBook і Kobo; на Kindle — через ",
     el("a", { href: "https://www.amazon.com/sendtokindle", target: "_blank", rel: "noopener" }, "Send to Kindle"),
     ". MD — простий текст.");
-  return [...left, el("div", { class: "book-side" }, head, ...bookAbout(v), files, hint, ...moreBooks(one))];
+  return [...left, el("div", { class: "book-side" }, head, ...bookAbout(v), files, hint, ...bookToc(one, files), ...moreBooks(one))];
+}
+
+// The contents of a book whose chapters are pages of the site (chapters.py writes <book>/chapters.json for
+// every book whose release has an .md); with them, «Читати онлайн» above the downloads. Long contents fold.
+const TOC_SHOWN = 12;
+function bookToc(one, files) {
+  const list = el("ol", { class: "toc-list" });
+  const more = el("button", { class: "toc-more", type: "button", hidden: "" });
+  const box = el("section", { class: "toc", id: "chapters", hidden: "" }, el("h2", {}, "Зміст"), list, more);
+  fetch(`/${bookPath(one)}/chapters.json`).then((r) => (r.ok ? r.json() : [])).then((toc) => {
+    if (!toc.length) { box.remove(); return; }
+    box.hidden = false;
+    files.prepend(el("a", { class: "btn read", href: `/${bookPath(one)}/1/` }, "📖 Читати онлайн"));
+    let part = "";
+    for (const c of toc) {
+      if (c.part && c.part !== part) { part = c.part; list.append(el("li", { class: "toc-part" }, part)); }
+      list.append(el("li", { class: "toc-item" }, el("a", { href: `/${bookPath(one)}/${c.n}/` }, c.title)));
+    }
+    const items = [...list.children];
+    if (items.length > TOC_SHOWN + 3) {
+      items.slice(TOC_SHOWN).forEach((li) => (li.hidden = true));
+      more.textContent = `Показати всі розділи (${toc.length}) ▾`;
+      more.hidden = false;
+      more.addEventListener("click", () => { items.forEach((li) => (li.hidden = false)); more.remove(); });
+    }
+  }).catch(() => box.remove());
+  return [box];
 }
 
 // A cover in its frame (see .cover): shown at once if the browser has it already, else faded in when it loads

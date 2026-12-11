@@ -104,6 +104,9 @@ h2 {
 .book-side > .page-files { flex-direction: row; flex-wrap: wrap; margin-top: 20px; }
 @media (max-width: 700px) { .read-hint { order: 4; } }
 .page-files .btn { flex: 0 1 160px; min-height: 40px; }
+/* "Читати онлайн": a line of its own, centred, a link rather than a button */
+.page-files .btn.read { flex: 1 1 100%; order: -1; justify-content: center; min-height: 0; padding: 4px 0; background: none; border: 0; box-shadow: none; color: var(--accent); font-size: 17px; }
+.page-files .btn.read:hover { background: none; text-decoration: underline; }
 #books.single:not(:has(.page-cover)) { grid-template-columns: minmax(0, 1fr); } /* no cover: the text alone */
 .book-about p { margin: 0 0 14px; font-size: 17px; line-height: 1.6; text-wrap: pretty; }
 /* a row of small cards: more by the author, or books of the same genre */
@@ -123,9 +126,9 @@ h2 {
 /* phone: one column, the title first, then the cover and files, then the rest */
 @media (max-width: 700px) {
   #books.single { display: flex; flex-direction: column; }
-  #books.single > .book { order: 2; align-self: center; width: min(220px, 60%); }
+  #books.single > .book { order: 2; align-self: center; width: min(400px, 100%); }
   #books.single > .book-side { display: contents; }
-  .book-page-head { order: 1; } .book-about { order: 3; } .page-files { order: 4; } .more-books { order: 5; }
+  .book-page-head { order: 1; } .book-about { order: 3; } .page-files { order: 4; } .toc { order: 5; } .more-books { order: 6; }
   .book-side > .page-files { margin-top: 0; } .page-files .btn { flex: 1 1 0; }
   .book-page-head h3 { font-size: 26px; }
   .book-side > .book-about, .book-side > .more-books { margin-top: 0; padding-top: 0; }
@@ -326,6 +329,13 @@ footer .brand-mini { flex-basis: 100%; text-align: center; font-size: 13px; } /*
 .footer-credits a { color: inherit; }
 .mt-note { margin: 16px 0 0; padding: 10px 14px; font-size: 14px; color: var(--muted); background: var(--panel);
   border: 1px solid var(--line); border-radius: 10px; }
+.toc { margin: 28px 0 0; }
+.toc h2 { margin: 0 0 10px; font: 700 22px/1.2 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+.toc-list { margin: 0; padding: 0; list-style: none; columns: 2 260px; column-gap: 32px; }
+.toc-list li { break-inside: avoid; padding: 4px 0; }
+.toc-list li[hidden] { display: none; }
+.toc-part { margin-top: 8px; font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.toc-more { margin-top: 10px; padding: 0; border: 0; background: none; color: var(--accent); font: inherit; cursor: pointer; min-height: 40px; }
 .read-hint { margin: 10px 0 0; font-size: 14px; color: var(--muted); max-width: 72ch; }
 footer nav { display: flex; flex-wrap: wrap; gap: 4px 18px; }
 footer nav a { display: inline-flex; align-items: center; gap: 5px; min-height: 44px; color: var(--muted); }
@@ -461,6 +471,57 @@ footer nav a:hover { color: var(--accent); }
 <p class="pre-status">Машинний переклад (MamayLM (27B)), вичитка триває. Версія 1.</p>
 <p>Завантажити: <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-framley-parsonage-v1/anthony-trollope-framley-parsonage.uk.epub">EPUB</a> (929 КБ), <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-framley-parsonage-v1/anthony-trollope-framley-parsonage.uk.md">MD</a> (1.9 МБ)</p>
 </article>
+<nav class="pre-toc" id="chapters" aria-label="Зміст"><h2>Зміст</h2>
+<ol>
+<li><a href="/anthony-trollope/framley-parsonage/1/">І</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/2/">ІІ. Фремлійське коло та Чалдікотське коло</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/3/">III. Чалдікоутс</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/4/">IV. Справа совісті</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/5/">V</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/6/">VI. Лекція містера Гарольда Сміта</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/7/">VII. Недільний ранок</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/8/">VIII. Замок Ґезерем</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/9/">IX. Повернення вікарія</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/10/">X. Люсі Робартс</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/11/">XI. Гризельда Ґрентлі</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/12/">XII. Маленький рахунок</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/13/">XIII. Делікатні натяки</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/14/">XIV. Містер Кроулі з Гоґлстока</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/15/">XV. Посол леді Люфтон</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/16/">XVI. Дитина місіс Подженс</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/17/">XVII. Вечір у місіс Праудів</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/18/">XVIII. Нове призначення патрона</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/19/">XIX. Грошові справи</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/20/">XX. Гарольд Сміт у кабінеті міністрів</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/21/">XXI. Чому Пак, поні, був покараний</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/22/">XXII. Пасторський будинок Гоґґлсток</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/23/">XXIII. Тріумф велетнів</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/24/">XXIV. Велика є істина</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/25/">XXV. Неімпульсивний</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/26/">XXVI. Імпульсивний</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/27/">XXVII. Саут-О́длі-стріт</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/28/">XXVIII. Доктор Торн</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/29/">XXIX. Міс Данстебл удома</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/30/">XXX. Тріумф Ґрентлі</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/31/">XXXI. Ловля лосося в Норвегії</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/32/">XXXII. Коза і Циркуль</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/33/">XXXIII. Утіха</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/34/">XXXIV. Леді Люфтон Заскочена Зненацька</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/35/">XXXV. Історія про короля Кофета</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/36/">XXXVI. Викрадення в Гоґлстоку</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/37/">XXXVII. Містер Совербі без товариства</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/38/">XXXVIII</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/39/">XXXIX. Як написати любовного листа</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/40/">XL. Міжусобний</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/41/">XLI. Дон Кіхот</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/42/">XLII. Бруднити руки</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/43/">XLIII</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/44/">XLIV. Філістимляни в парафіяльному будинку</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/45/">XLV. Палацові благословення</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/46/">XLVI. Прохання леді Люфтон</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/47/">XLVII. Немезида</a></li>
+<li><a href="/anthony-trollope/framley-parsonage/48/">XLVIII. Як вони всі одружилися, мали по двоє дітей і жили довго та щасливо</a></li>
+</ol></nav>
 <!-- /prerender:books -->
     </div>
     <nav class="pager" id="pager" aria-label="Сторінки" hidden></nav>
@@ -805,7 +866,34 @@ function bookPage(one) {
     "EPUB відкривається в Apple Books, Google Play Книгах, ReadEra, на PocketBook і Kobo; на Kindle — через ",
     el("a", { href: "https://www.amazon.com/sendtokindle", target: "_blank", rel: "noopener" }, "Send to Kindle"),
     ". MD — простий текст.");
-  return [...left, el("div", { class: "book-side" }, head, ...bookAbout(v), files, hint, ...moreBooks(one))];
+  return [...left, el("div", { class: "book-side" }, head, ...bookAbout(v), files, hint, ...bookToc(one, files), ...moreBooks(one))];
+}
+
+// The contents of a book whose chapters are pages of the site (chapters.py writes <book>/chapters.json for
+// every book whose release has an .md); with them, «Читати онлайн» above the downloads. Long contents fold.
+const TOC_SHOWN = 12;
+function bookToc(one, files) {
+  const list = el("ol", { class: "toc-list" });
+  const more = el("button", { class: "toc-more", type: "button", hidden: "" });
+  const box = el("section", { class: "toc", id: "chapters", hidden: "" }, el("h2", {}, "Зміст"), list, more);
+  fetch(`/${bookPath(one)}/chapters.json`).then((r) => (r.ok ? r.json() : [])).then((toc) => {
+    if (!toc.length) { box.remove(); return; }
+    box.hidden = false;
+    files.prepend(el("a", { class: "btn read", href: `/${bookPath(one)}/1/` }, "📖 Читати онлайн"));
+    let part = "";
+    for (const c of toc) {
+      if (c.part && c.part !== part) { part = c.part; list.append(el("li", { class: "toc-part" }, part)); }
+      list.append(el("li", { class: "toc-item" }, el("a", { href: `/${bookPath(one)}/${c.n}/` }, c.title)));
+    }
+    const items = [...list.children];
+    if (items.length > TOC_SHOWN + 3) {
+      items.slice(TOC_SHOWN).forEach((li) => (li.hidden = true));
+      more.textContent = `Показати всі розділи (${toc.length}) ▾`;
+      more.hidden = false;
+      more.addEventListener("click", () => { items.forEach((li) => (li.hidden = false)); more.remove(); });
+    }
+  }).catch(() => box.remove());
+  return [box];
 }
 
 // A cover in its frame (see .cover): shown at once if the browser has it already, else faded in when it loads

@@ -104,6 +104,9 @@ h2 {
 .book-side > .page-files { flex-direction: row; flex-wrap: wrap; margin-top: 20px; }
 @media (max-width: 700px) { .read-hint { order: 4; } }
 .page-files .btn { flex: 0 1 160px; min-height: 40px; }
+/* "Читати онлайн": a line of its own, centred, a link rather than a button */
+.page-files .btn.read { flex: 1 1 100%; order: -1; justify-content: center; min-height: 0; padding: 4px 0; background: none; border: 0; box-shadow: none; color: var(--accent); font-size: 17px; }
+.page-files .btn.read:hover { background: none; text-decoration: underline; }
 #books.single:not(:has(.page-cover)) { grid-template-columns: minmax(0, 1fr); } /* no cover: the text alone */
 .book-about p { margin: 0 0 14px; font-size: 17px; line-height: 1.6; text-wrap: pretty; }
 /* a row of small cards: more by the author, or books of the same genre */
@@ -123,9 +126,9 @@ h2 {
 /* phone: one column, the title first, then the cover and files, then the rest */
 @media (max-width: 700px) {
   #books.single { display: flex; flex-direction: column; }
-  #books.single > .book { order: 2; align-self: center; width: min(220px, 60%); }
+  #books.single > .book { order: 2; align-self: center; width: min(400px, 100%); }
   #books.single > .book-side { display: contents; }
-  .book-page-head { order: 1; } .book-about { order: 3; } .page-files { order: 4; } .more-books { order: 5; }
+  .book-page-head { order: 1; } .book-about { order: 3; } .page-files { order: 4; } .toc { order: 5; } .more-books { order: 6; }
   .book-side > .page-files { margin-top: 0; } .page-files .btn { flex: 1 1 0; }
   .book-page-head h3 { font-size: 26px; }
   .book-side > .book-about, .book-side > .more-books { margin-top: 0; padding-top: 0; }
@@ -326,6 +329,13 @@ footer .brand-mini { flex-basis: 100%; text-align: center; font-size: 13px; } /*
 .footer-credits a { color: inherit; }
 .mt-note { margin: 16px 0 0; padding: 10px 14px; font-size: 14px; color: var(--muted); background: var(--panel);
   border: 1px solid var(--line); border-radius: 10px; }
+.toc { margin: 28px 0 0; }
+.toc h2 { margin: 0 0 10px; font: 700 22px/1.2 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+.toc-list { margin: 0; padding: 0; list-style: none; columns: 2 260px; column-gap: 32px; }
+.toc-list li { break-inside: avoid; padding: 4px 0; }
+.toc-list li[hidden] { display: none; }
+.toc-part { margin-top: 8px; font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.toc-more { margin-top: 10px; padding: 0; border: 0; background: none; color: var(--accent); font: inherit; cursor: pointer; min-height: 40px; }
 .read-hint { margin: 10px 0 0; font-size: 14px; color: var(--muted); max-width: 72ch; }
 footer nav { display: flex; flex-wrap: wrap; gap: 4px 18px; }
 footer nav a { display: inline-flex; align-items: center; gap: 5px; min-height: 44px; color: var(--muted); }
@@ -461,6 +471,67 @@ footer nav a:hover { color: var(--accent); }
 <p class="pre-status">Машинний переклад (MamayLM (27B)), вичитка триває. Версія 1.</p>
 <p>Завантажити: <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/adam-smith-the-theory-of-moral-sentiments-v1/adam-smith-the-theory-of-moral-sentiments.uk.epub">EPUB</a> (945 КБ), <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/adam-smith-the-theory-of-moral-sentiments-v1/adam-smith-the-theory-of-moral-sentiments.uk.md">MD</a> (1.6 МБ)</p>
 </article>
+<nav class="pre-toc" id="chapters" aria-label="Зміст"><h2>Зміст</h2>
+<ol>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/1/">Реклама до шостого видання</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/2/">І. Про співчуття</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/3/">II. Про насолоду взаємної симпатії</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/4/">III</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/5/">IV. Продовження тієї ж теми</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/6/">V. Про приємні та шановані чесноти</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/7/">Розділ II. Про ступені різних пристрастей, які відповідають пристойності</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/8/">І. Про пристрасті, що беруть свій початок у тілі</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/9/">II. Про ті пристрасті, що беруть свій початок від особливого складу чи звички уяви</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/10/">III. Про несуспільні пристрасті</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/11/">IV. Про суспільні почуття</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/12/">V. Про егоїстичні пристрасті</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/13/">І</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/14/">II. Про походження честолюбства та розрізнення станів</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/15/">III</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/16/">Розділ І. Про почуття заслуг і провин</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/17/">І</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/18/">II. Про належні об’єкти вдячності та обурення</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/19/">III</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/20/">IV. Підсумок попередніх розділів</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/21/">V. Аналіз почуття заслуг і провин</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/22/">І. Порівняння цих двох чеснот</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/23/">II. Про почуття справедливості, докори сумління та усвідомлення заслуг</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/24/">III. Про Користь Цього Природного Устрою</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/25/">Розділ III. Про вплив фортуни на почуття людей щодо заслуг чи недоліків їхніх дій</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/26/">І. Про причини цього впливу долі</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/27/">II. Про межі цього впливу Фортуни</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/28/">III. Про кінцеву причину цієї невідповідності почуттів</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/29/">І. Про принцип самозатвердження та самоосуду</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/30/">II. Про любов до похвали та любов до похвальності; і про страх осуду та страх осудності</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/31/">III. Про вплив і владу сумління</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/32/">IV. Про природу самообману, а також про походження та застосування загальних правил</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/33/">V</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/34/">VI</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/35/">І</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/36/">II</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/37/">І. Про вплив звичаю та моди на наші уявлення про красу та потворність</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/38/">II. Про вплив звичаю та моди на моральні почуття</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/39/">Розділ І. Про характер особистості, наскільки він впливає на її власне щастя; або про розважливість</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/40/">Розділ II. Про характер особистості, наскільки він може впливати на щастя інших людей</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/41/">І. Про порядок, у якому природа рекомендує нам піклуватися та звертати увагу на окремих людей</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/42/">II. Про порядок, у якому суспільства за своєю природою рекомендуються нашій доброзичливості</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/43/">III. Про всезагальну доброзичливість</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/44/">Розділ III. Про самовладання</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/45/">Висновок шостої частини</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/46/">Розділ І. Про питання, які слід розглянути в теорії моральних почуттів</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/47/">Розділ II. Про різні погляди на природу чесноти</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/48/">І. Про ті системи, які роблять чесноту властивістю належності</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/49/">II. Про Ті Системи, Які Вважають Доброчесність Проявом Розсудливості</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/50/">III. Про ті системи, які вбачають чесноту в доброзичливості</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/51/">IV. Про розбещені системи</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/52/">Розділ III. Про різні системи, що були сформовані щодо принципу схвалення</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/53/">І. Про ті системи, які виводять принцип схвалення з любові до себе</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/54/">II. Про ті системи, які роблять розум основою схвалення</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/55/">III. Про ті системи, які роблять почуття принципом схвалення</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/56/">Розділ IV. Про те, як різні автори трактували практичні правила моралі</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/57/">Міркування щодо первісного формування мов тощо</a></li>
+<li><a href="/adam-smith/the-theory-of-moral-sentiments/58/">Примітки</a></li>
+</ol></nav>
 <!-- /prerender:books -->
     </div>
     <nav class="pager" id="pager" aria-label="Сторінки" hidden></nav>
@@ -805,7 +876,34 @@ function bookPage(one) {
     "EPUB відкривається в Apple Books, Google Play Книгах, ReadEra, на PocketBook і Kobo; на Kindle — через ",
     el("a", { href: "https://www.amazon.com/sendtokindle", target: "_blank", rel: "noopener" }, "Send to Kindle"),
     ". MD — простий текст.");
-  return [...left, el("div", { class: "book-side" }, head, ...bookAbout(v), files, hint, ...moreBooks(one))];
+  return [...left, el("div", { class: "book-side" }, head, ...bookAbout(v), files, hint, ...bookToc(one, files), ...moreBooks(one))];
+}
+
+// The contents of a book whose chapters are pages of the site (chapters.py writes <book>/chapters.json for
+// every book whose release has an .md); with them, «Читати онлайн» above the downloads. Long contents fold.
+const TOC_SHOWN = 12;
+function bookToc(one, files) {
+  const list = el("ol", { class: "toc-list" });
+  const more = el("button", { class: "toc-more", type: "button", hidden: "" });
+  const box = el("section", { class: "toc", id: "chapters", hidden: "" }, el("h2", {}, "Зміст"), list, more);
+  fetch(`/${bookPath(one)}/chapters.json`).then((r) => (r.ok ? r.json() : [])).then((toc) => {
+    if (!toc.length) { box.remove(); return; }
+    box.hidden = false;
+    files.prepend(el("a", { class: "btn read", href: `/${bookPath(one)}/1/` }, "📖 Читати онлайн"));
+    let part = "";
+    for (const c of toc) {
+      if (c.part && c.part !== part) { part = c.part; list.append(el("li", { class: "toc-part" }, part)); }
+      list.append(el("li", { class: "toc-item" }, el("a", { href: `/${bookPath(one)}/${c.n}/` }, c.title)));
+    }
+    const items = [...list.children];
+    if (items.length > TOC_SHOWN + 3) {
+      items.slice(TOC_SHOWN).forEach((li) => (li.hidden = true));
+      more.textContent = `Показати всі розділи (${toc.length}) ▾`;
+      more.hidden = false;
+      more.addEventListener("click", () => { items.forEach((li) => (li.hidden = false)); more.remove(); });
+    }
+  }).catch(() => box.remove());
+  return [box];
 }
 
 // A cover in its frame (see .cover): shown at once if the browser has it already, else faded in when it loads

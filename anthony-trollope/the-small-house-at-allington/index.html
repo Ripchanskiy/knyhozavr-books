@@ -104,6 +104,9 @@ h2 {
 .book-side > .page-files { flex-direction: row; flex-wrap: wrap; margin-top: 20px; }
 @media (max-width: 700px) { .read-hint { order: 4; } }
 .page-files .btn { flex: 0 1 160px; min-height: 40px; }
+/* "Читати онлайн": a line of its own, centred, a link rather than a button */
+.page-files .btn.read { flex: 1 1 100%; order: -1; justify-content: center; min-height: 0; padding: 4px 0; background: none; border: 0; box-shadow: none; color: var(--accent); font-size: 17px; }
+.page-files .btn.read:hover { background: none; text-decoration: underline; }
 #books.single:not(:has(.page-cover)) { grid-template-columns: minmax(0, 1fr); } /* no cover: the text alone */
 .book-about p { margin: 0 0 14px; font-size: 17px; line-height: 1.6; text-wrap: pretty; }
 /* a row of small cards: more by the author, or books of the same genre */
@@ -123,9 +126,9 @@ h2 {
 /* phone: one column, the title first, then the cover and files, then the rest */
 @media (max-width: 700px) {
   #books.single { display: flex; flex-direction: column; }
-  #books.single > .book { order: 2; align-self: center; width: min(220px, 60%); }
+  #books.single > .book { order: 2; align-self: center; width: min(400px, 100%); }
   #books.single > .book-side { display: contents; }
-  .book-page-head { order: 1; } .book-about { order: 3; } .page-files { order: 4; } .more-books { order: 5; }
+  .book-page-head { order: 1; } .book-about { order: 3; } .page-files { order: 4; } .toc { order: 5; } .more-books { order: 6; }
   .book-side > .page-files { margin-top: 0; } .page-files .btn { flex: 1 1 0; }
   .book-page-head h3 { font-size: 26px; }
   .book-side > .book-about, .book-side > .more-books { margin-top: 0; padding-top: 0; }
@@ -326,6 +329,13 @@ footer .brand-mini { flex-basis: 100%; text-align: center; font-size: 13px; } /*
 .footer-credits a { color: inherit; }
 .mt-note { margin: 16px 0 0; padding: 10px 14px; font-size: 14px; color: var(--muted); background: var(--panel);
   border: 1px solid var(--line); border-radius: 10px; }
+.toc { margin: 28px 0 0; }
+.toc h2 { margin: 0 0 10px; font: 700 22px/1.2 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+.toc-list { margin: 0; padding: 0; list-style: none; columns: 2 260px; column-gap: 32px; }
+.toc-list li { break-inside: avoid; padding: 4px 0; }
+.toc-list li[hidden] { display: none; }
+.toc-part { margin-top: 8px; font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.toc-more { margin-top: 10px; padding: 0; border: 0; background: none; color: var(--accent); font: inherit; cursor: pointer; min-height: 40px; }
 .read-hint { margin: 10px 0 0; font-size: 14px; color: var(--muted); max-width: 72ch; }
 footer nav { display: flex; flex-wrap: wrap; gap: 4px 18px; }
 footer nav a { display: inline-flex; align-items: center; gap: 5px; min-height: 44px; color: var(--muted); }
@@ -461,6 +471,69 @@ footer nav a:hover { color: var(--accent); }
 <p class="pre-status">Машинний переклад (MamayLM (27B)), вичитка триває. Версія 1.</p>
 <p>Завантажити: <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-small-house-at-allington-v1/anthony-trollope-the-small-house-at-allington.uk.epub">EPUB</a> (1.2 МБ), <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-small-house-at-allington-v1/anthony-trollope-the-small-house-at-allington.uk.md">MD</a> (2.3 МБ)</p>
 </article>
+<nav class="pre-toc" id="chapters" aria-label="Зміст"><h2>Зміст</h2>
+<ol>
+<li><a href="/anthony-trollope/the-small-house-at-allington/1/">I. Сквайр з Еллінгтона</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/2/">II. Дві перлини Еллінгтона</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/3/">III. Вдова Дейл з Олінгтона</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/4/">IV. Пансіон місіс Ропер</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/5/">V</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/6/">VI. Прекрасні дні</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/7/">VII. Початок клопотів</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/8/">VIII. Не може бути</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/9/">IX. Маленький вечір у місіс Дейл</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/10/">Десята глава. Пані Лупекс і Амелія Ропер</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/11/">XI. Суспільне життя</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/12/">XII. Ліліан Дейл стає метеликом</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/13/">XIII. Візит до Ґествіка</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/14/">XIV. Джон Імс іде на прогулянку</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/15/">XV. Останній день</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/16/">XVI. Пан Кросбі зустрічає старого священника дорогою до замку Курсі</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/17/">XVII. Замок Курсі</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/18/">XVIII. Перший любовний лист Лілі Дейл</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/19/">XIX. Сквайр відвідує Малий будинок</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/20/">XX. Доктор Крофтс</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/21/">XXI. Джон Імс потрапляє у дві пригоди та виявляє неабияку хоробрість в обох</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/22/">XXII. Лорд де Ґест удома</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/23/">XXIII. Плантагенет Палісер</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/24/">XXIV. Свекруха і свекор</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/25/">XXV. Адольфус Кросбі проводить вечір у своєму клубі</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/26/">XXVI. Лорд де Курсі в колі родини</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/27/">XXVII</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/28/">XXVIII. Рада</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/29/">XXIX. Джон Імс повертається на Бертон Кресент</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/30/">XXX</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/31/">XXXI. Поранена лань</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/32/">XXXII. Павкінс на Джермін-стріт</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/33/">XXXIII</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/34/">XXXIV. Бій</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/35/">XXXV. Горе переможеним</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/36/">XXXVI</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/37/">XXXVII. Скарги старого</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/38/">XXXVIII. Доктора Крофтса викликають</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/39/">XXXIX. Доктора Крофтса виставили геть</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/40/">XL. Підготовка до весілля</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/41/">XLI. Домашні клопоти</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/42/">XLII. Біля ліжка Лілі</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/43/">XLIII</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/44/">XLIV. День святого Валентина в Олінгтоні</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/45/">XLV. День святого Валентина в Лондоні</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/46/">XLVI. I</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/47/">XLVII. Новий приватний секретар</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/48/">XLVIII. Немезида</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/49/">XLIX. Підготовка до від’їзду</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/50/">Л. Місіс Дейл вдячна за добре діло</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/51/">ЛИ. Джон Імс робить те, чого не повинен був робити</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/52/">LII. Перший візит до Ґествікського мосту</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/53/">LIII. Мовить Гопкінс</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/54/">LIV. Другий візит до Ґествікського мосту</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/55/">LV. Не такий вже й поганий Фі-Фі, зрештою</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/56/">LVI. Як містер Кросбі знову став щасливою людиною</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/57/">LVII. Ліліан Дейл Перемагає Матір</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/58/">LVIII. Доля маленького будинку</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/59/">LIX. Джон Імс стає чоловіком</a></li>
+<li><a href="/anthony-trollope/the-small-house-at-allington/60/">LX. Висновок</a></li>
+</ol></nav>
 <!-- /prerender:books -->
     </div>
     <nav class="pager" id="pager" aria-label="Сторінки" hidden></nav>
@@ -805,7 +878,34 @@ function bookPage(one) {
     "EPUB відкривається в Apple Books, Google Play Книгах, ReadEra, на PocketBook і Kobo; на Kindle — через ",
     el("a", { href: "https://www.amazon.com/sendtokindle", target: "_blank", rel: "noopener" }, "Send to Kindle"),
     ". MD — простий текст.");
-  return [...left, el("div", { class: "book-side" }, head, ...bookAbout(v), files, hint, ...moreBooks(one))];
+  return [...left, el("div", { class: "book-side" }, head, ...bookAbout(v), files, hint, ...bookToc(one, files), ...moreBooks(one))];
+}
+
+// The contents of a book whose chapters are pages of the site (chapters.py writes <book>/chapters.json for
+// every book whose release has an .md); with them, «Читати онлайн» above the downloads. Long contents fold.
+const TOC_SHOWN = 12;
+function bookToc(one, files) {
+  const list = el("ol", { class: "toc-list" });
+  const more = el("button", { class: "toc-more", type: "button", hidden: "" });
+  const box = el("section", { class: "toc", id: "chapters", hidden: "" }, el("h2", {}, "Зміст"), list, more);
+  fetch(`/${bookPath(one)}/chapters.json`).then((r) => (r.ok ? r.json() : [])).then((toc) => {
+    if (!toc.length) { box.remove(); return; }
+    box.hidden = false;
+    files.prepend(el("a", { class: "btn read", href: `/${bookPath(one)}/1/` }, "📖 Читати онлайн"));
+    let part = "";
+    for (const c of toc) {
+      if (c.part && c.part !== part) { part = c.part; list.append(el("li", { class: "toc-part" }, part)); }
+      list.append(el("li", { class: "toc-item" }, el("a", { href: `/${bookPath(one)}/${c.n}/` }, c.title)));
+    }
+    const items = [...list.children];
+    if (items.length > TOC_SHOWN + 3) {
+      items.slice(TOC_SHOWN).forEach((li) => (li.hidden = true));
+      more.textContent = `Показати всі розділи (${toc.length}) ▾`;
+      more.hidden = false;
+      more.addEventListener("click", () => { items.forEach((li) => (li.hidden = false)); more.remove(); });
+    }
+  }).catch(() => box.remove());
+  return [box];
 }
 
 // A cover in its frame (see .cover): shown at once if the browser has it already, else faded in when it loads

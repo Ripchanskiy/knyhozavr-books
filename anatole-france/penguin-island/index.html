@@ -104,6 +104,9 @@ h2 {
 .book-side > .page-files { flex-direction: row; flex-wrap: wrap; margin-top: 20px; }
 @media (max-width: 700px) { .read-hint { order: 4; } }
 .page-files .btn { flex: 0 1 160px; min-height: 40px; }
+/* "Читати онлайн": a line of its own, centred, a link rather than a button */
+.page-files .btn.read { flex: 1 1 100%; order: -1; justify-content: center; min-height: 0; padding: 4px 0; background: none; border: 0; box-shadow: none; color: var(--accent); font-size: 17px; }
+.page-files .btn.read:hover { background: none; text-decoration: underline; }
 #books.single:not(:has(.page-cover)) { grid-template-columns: minmax(0, 1fr); } /* no cover: the text alone */
 .book-about p { margin: 0 0 14px; font-size: 17px; line-height: 1.6; text-wrap: pretty; }
 /* a row of small cards: more by the author, or books of the same genre */
@@ -123,9 +126,9 @@ h2 {
 /* phone: one column, the title first, then the cover and files, then the rest */
 @media (max-width: 700px) {
   #books.single { display: flex; flex-direction: column; }
-  #books.single > .book { order: 2; align-self: center; width: min(220px, 60%); }
+  #books.single > .book { order: 2; align-self: center; width: min(400px, 100%); }
   #books.single > .book-side { display: contents; }
-  .book-page-head { order: 1; } .book-about { order: 3; } .page-files { order: 4; } .more-books { order: 5; }
+  .book-page-head { order: 1; } .book-about { order: 3; } .page-files { order: 4; } .toc { order: 5; } .more-books { order: 6; }
   .book-side > .page-files { margin-top: 0; } .page-files .btn { flex: 1 1 0; }
   .book-page-head h3 { font-size: 26px; }
   .book-side > .book-about, .book-side > .more-books { margin-top: 0; padding-top: 0; }
@@ -326,6 +329,13 @@ footer .brand-mini { flex-basis: 100%; text-align: center; font-size: 13px; } /*
 .footer-credits a { color: inherit; }
 .mt-note { margin: 16px 0 0; padding: 10px 14px; font-size: 14px; color: var(--muted); background: var(--panel);
   border: 1px solid var(--line); border-radius: 10px; }
+.toc { margin: 28px 0 0; }
+.toc h2 { margin: 0 0 10px; font: 700 22px/1.2 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+.toc-list { margin: 0; padding: 0; list-style: none; columns: 2 260px; column-gap: 32px; }
+.toc-list li { break-inside: avoid; padding: 4px 0; }
+.toc-list li[hidden] { display: none; }
+.toc-part { margin-top: 8px; font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.toc-more { margin-top: 10px; padding: 0; border: 0; background: none; color: var(--accent); font: inherit; cursor: pointer; min-height: 40px; }
 .read-hint { margin: 10px 0 0; font-size: 14px; color: var(--muted); max-width: 72ch; }
 footer nav { display: flex; flex-wrap: wrap; gap: 4px 18px; }
 footer nav a { display: inline-flex; align-items: center; gap: 5px; min-height: 44px; color: var(--muted); }
@@ -461,6 +471,71 @@ footer nav a:hover { color: var(--accent); }
 <p class="pre-status">Машинний переклад (MamayLM (27B)), вичитка триває. Версія 1.</p>
 <p>Завантажити: <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anatole-france-penguin-island-a-w-evans-v1/anatole-france-penguin-island-a-w-evans.uk.epub">EPUB</a> (781 КБ), <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anatole-france-penguin-island-a-w-evans-v1/anatole-france-penguin-island-a-w-evans.uk.md">MD</a> (808 КБ)</p>
 </article>
+<nav class="pre-toc" id="chapters" aria-label="Зміст"><h2>Зміст</h2>
+<ol>
+<li><a href="/anatole-france/penguin-island/1/">Передмова</a></li>
+<li><a href="/anatole-france/penguin-island/2/">I. Життя святого Меля</a></li>
+<li><a href="/anatole-france/penguin-island/3/">II. Апостольське покликання святого Меля</a></li>
+<li><a href="/anatole-france/penguin-island/4/">III. Спокуса святого Меля</a></li>
+<li><a href="/anatole-france/penguin-island/5/">IV. Мандрівка святого Меля океаном криги</a></li>
+<li><a href="/anatole-france/penguin-island/6/">V. Хрещення пінгвінів</a></li>
+<li><a href="/anatole-france/penguin-island/7/">VI. Збори в раю</a></li>
+<li><a href="/anatole-france/penguin-island/8/">VI. Збори в раю</a></li>
+<li><a href="/anatole-france/penguin-island/9/">VIII. Перетворення пінгвінів</a></li>
+<li><a href="/anatole-france/penguin-island/10/">I. Перший одяг</a></li>
+<li><a href="/anatole-france/penguin-island/11/">II. Перший одяг</a></li>
+<li><a href="/anatole-france/penguin-island/12/">III. Обгородження полів і походження власності</a></li>
+<li><a href="/anatole-france/penguin-island/13/">IV. Перші Генеральні штати Пінгвінії</a></li>
+<li><a href="/anatole-france/penguin-island/14/">V. Одруження Кракен і Орберозії</a></li>
+<li><a href="/anatole-france/penguin-island/15/">VI. Дракон Альки</a></li>
+<li><a href="/anatole-france/penguin-island/16/">VII. Дракон Альки</a></li>
+<li><a href="/anatole-france/penguin-island/17/">VIII. Дракон Альки</a></li>
+<li><a href="/anatole-france/penguin-island/18/">IX. Дракон Альки</a></li>
+<li><a href="/anatole-france/penguin-island/19/">X. Дракон Альки</a></li>
+<li><a href="/anatole-france/penguin-island/20/">XI. Дракон Альки</a></li>
+<li><a href="/anatole-france/penguin-island/21/">XII. Дракон Альки</a></li>
+<li><a href="/anatole-france/penguin-island/22/">XII. Дракон Альки</a></li>
+<li><a href="/anatole-france/penguin-island/23/">I. Браян Добрий і королева Ґламорґан</a></li>
+<li><a href="/anatole-france/penguin-island/24/">II. Драко Великий</a></li>
+<li><a href="/anatole-france/penguin-island/25/">III. Королева Круха</a></li>
+<li><a href="/anatole-france/penguin-island/26/">IV. Листи</a></li>
+<li><a href="/anatole-france/penguin-island/27/">V. Мистецтва</a></li>
+<li><a href="/anatole-france/penguin-island/28/">VI. Марбодій</a></li>
+<li><a href="/anatole-france/penguin-island/29/">VII. Знаки на Місяці</a></li>
+<li><a href="/anatole-france/penguin-island/30/">I. Мати Рукан</a></li>
+<li><a href="/anatole-france/penguin-island/31/">II. Трінко</a></li>
+<li><a href="/anatole-france/penguin-island/32/">III. Подорож доктора Обнубіле</a></li>
+<li><a href="/anatole-france/penguin-island/33/">I. Отець Агарик і отець Корнемюз</a></li>
+<li><a href="/anatole-france/penguin-island/34/">II. Принц Крушо</a></li>
+<li><a href="/anatole-france/penguin-island/35/">III. Кабала</a></li>
+<li><a href="/anatole-france/penguin-island/36/">IV. Віконтеса Олів</a></li>
+<li><a href="/anatole-france/penguin-island/37/">V. Принц де Босено</a></li>
+<li><a href="/anatole-france/penguin-island/38/">VI. Падіння Еміралу</a></li>
+<li><a href="/anatole-france/penguin-island/39/">VII. Висновок</a></li>
+<li><a href="/anatole-france/penguin-island/40/">I. Генерал Ґретаук, герцог Скулл</a></li>
+<li><a href="/anatole-france/penguin-island/41/">II. Пірот</a></li>
+<li><a href="/anatole-france/penguin-island/42/">III. Граф де Мобе де ла Дандюленкс</a></li>
+<li><a href="/anatole-france/penguin-island/43/">IV. Коломбан</a></li>
+<li><a href="/anatole-france/penguin-island/44/">V. Отець Агарик і отець Корнемюз</a></li>
+<li><a href="/anatole-france/penguin-island/45/">VI. Сімсот піротехніків</a></li>
+<li><a href="/anatole-france/penguin-island/46/">VII. Бідо-Кокіль і Маніфлор, соціалісти</a></li>
+<li><a href="/anatole-france/penguin-island/47/">VIII. Суд над Коломбаном</a></li>
+<li><a href="/anatole-france/penguin-island/48/">IX. Отець Дуйяр</a></li>
+<li><a href="/anatole-france/penguin-island/49/">X. Суддя Шосеп’є</a></li>
+<li><a href="/anatole-france/penguin-island/50/">XI. Висновок</a></li>
+<li><a href="/anatole-france/penguin-island/51/">I. Вітальня мадам Кларенс</a></li>
+<li><a href="/anatole-france/penguin-island/52/">II. Милосердя святої Орберозії</a></li>
+<li><a href="/anatole-france/penguin-island/53/">III. Іполіт Серес</a></li>
+<li><a href="/anatole-france/penguin-island/54/">IV. Шлюб політика</a></li>
+<li><a href="/anatole-france/penguin-island/55/">V. Кабінет Візір</a></li>
+<li><a href="/anatole-france/penguin-island/56/">VI. Софа Улюблениці</a></li>
+<li><a href="/anatole-france/penguin-island/57/">VII. Перші наслідки</a></li>
+<li><a href="/anatole-france/penguin-island/58/">VIII. Подальші наслідки</a></li>
+<li><a href="/anatole-france/penguin-island/59/">IX. Остаточні наслідки</a></li>
+<li><a href="/anatole-france/penguin-island/60/">Зеніт цивілізації пінгвінів</a></li>
+<li><a href="/anatole-france/penguin-island/61/">Книга VIII. Майбутні часи</a></li>
+<li><a href="/anatole-france/penguin-island/62/">Примітки. Ж. Лекуант, У країні пінгвінів. Брюссель, 1904. 8°. ↩</a></li>
+</ol></nav>
 <!-- /prerender:books -->
     </div>
     <nav class="pager" id="pager" aria-label="Сторінки" hidden></nav>
@@ -805,7 +880,34 @@ function bookPage(one) {
     "EPUB відкривається в Apple Books, Google Play Книгах, ReadEra, на PocketBook і Kobo; на Kindle — через ",
     el("a", { href: "https://www.amazon.com/sendtokindle", target: "_blank", rel: "noopener" }, "Send to Kindle"),
     ". MD — простий текст.");
-  return [...left, el("div", { class: "book-side" }, head, ...bookAbout(v), files, hint, ...moreBooks(one))];
+  return [...left, el("div", { class: "book-side" }, head, ...bookAbout(v), files, hint, ...bookToc(one, files), ...moreBooks(one))];
+}
+
+// The contents of a book whose chapters are pages of the site (chapters.py writes <book>/chapters.json for
+// every book whose release has an .md); with them, «Читати онлайн» above the downloads. Long contents fold.
+const TOC_SHOWN = 12;
+function bookToc(one, files) {
+  const list = el("ol", { class: "toc-list" });
+  const more = el("button", { class: "toc-more", type: "button", hidden: "" });
+  const box = el("section", { class: "toc", id: "chapters", hidden: "" }, el("h2", {}, "Зміст"), list, more);
+  fetch(`/${bookPath(one)}/chapters.json`).then((r) => (r.ok ? r.json() : [])).then((toc) => {
+    if (!toc.length) { box.remove(); return; }
+    box.hidden = false;
+    files.prepend(el("a", { class: "btn read", href: `/${bookPath(one)}/1/` }, "📖 Читати онлайн"));
+    let part = "";
+    for (const c of toc) {
+      if (c.part && c.part !== part) { part = c.part; list.append(el("li", { class: "toc-part" }, part)); }
+      list.append(el("li", { class: "toc-item" }, el("a", { href: `/${bookPath(one)}/${c.n}/` }, c.title)));
+    }
+    const items = [...list.children];
+    if (items.length > TOC_SHOWN + 3) {
+      items.slice(TOC_SHOWN).forEach((li) => (li.hidden = true));
+      more.textContent = `Показати всі розділи (${toc.length}) ▾`;
+      more.hidden = false;
+      more.addEventListener("click", () => { items.forEach((li) => (li.hidden = false)); more.remove(); });
+    }
+  }).catch(() => box.remove());
+  return [box];
 }
 
 // A cover in its frame (see .cover): shown at once if the browser has it already, else faded in when it loads

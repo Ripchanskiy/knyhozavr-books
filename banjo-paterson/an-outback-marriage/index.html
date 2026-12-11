@@ -104,6 +104,9 @@ h2 {
 .book-side > .page-files { flex-direction: row; flex-wrap: wrap; margin-top: 20px; }
 @media (max-width: 700px) { .read-hint { order: 4; } }
 .page-files .btn { flex: 0 1 160px; min-height: 40px; }
+/* "Читати онлайн": a line of its own, centred, a link rather than a button */
+.page-files .btn.read { flex: 1 1 100%; order: -1; justify-content: center; min-height: 0; padding: 4px 0; background: none; border: 0; box-shadow: none; color: var(--accent); font-size: 17px; }
+.page-files .btn.read:hover { background: none; text-decoration: underline; }
 #books.single:not(:has(.page-cover)) { grid-template-columns: minmax(0, 1fr); } /* no cover: the text alone */
 .book-about p { margin: 0 0 14px; font-size: 17px; line-height: 1.6; text-wrap: pretty; }
 /* a row of small cards: more by the author, or books of the same genre */
@@ -123,9 +126,9 @@ h2 {
 /* phone: one column, the title first, then the cover and files, then the rest */
 @media (max-width: 700px) {
   #books.single { display: flex; flex-direction: column; }
-  #books.single > .book { order: 2; align-self: center; width: min(220px, 60%); }
+  #books.single > .book { order: 2; align-self: center; width: min(400px, 100%); }
   #books.single > .book-side { display: contents; }
-  .book-page-head { order: 1; } .book-about { order: 3; } .page-files { order: 4; } .more-books { order: 5; }
+  .book-page-head { order: 1; } .book-about { order: 3; } .page-files { order: 4; } .toc { order: 5; } .more-books { order: 6; }
   .book-side > .page-files { margin-top: 0; } .page-files .btn { flex: 1 1 0; }
   .book-page-head h3 { font-size: 26px; }
   .book-side > .book-about, .book-side > .more-books { margin-top: 0; padding-top: 0; }
@@ -326,6 +329,13 @@ footer .brand-mini { flex-basis: 100%; text-align: center; font-size: 13px; } /*
 .footer-credits a { color: inherit; }
 .mt-note { margin: 16px 0 0; padding: 10px 14px; font-size: 14px; color: var(--muted); background: var(--panel);
   border: 1px solid var(--line); border-radius: 10px; }
+.toc { margin: 28px 0 0; }
+.toc h2 { margin: 0 0 10px; font: 700 22px/1.2 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+.toc-list { margin: 0; padding: 0; list-style: none; columns: 2 260px; column-gap: 32px; }
+.toc-list li { break-inside: avoid; padding: 4px 0; }
+.toc-list li[hidden] { display: none; }
+.toc-part { margin-top: 8px; font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.toc-more { margin-top: 10px; padding: 0; border: 0; background: none; color: var(--accent); font: inherit; cursor: pointer; min-height: 40px; }
 .read-hint { margin: 10px 0 0; font-size: 14px; color: var(--muted); max-width: 72ch; }
 footer nav { display: flex; flex-wrap: wrap; gap: 4px 18px; }
 footer nav a { display: inline-flex; align-items: center; gap: 5px; min-height: 44px; color: var(--muted); }
@@ -461,6 +471,38 @@ footer nav a:hover { color: var(--accent); }
 <p class="pre-status">Машинний переклад (MamayLM (27B)), вичитка триває. Версія 1.</p>
 <p>Завантажити: <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/banjo-paterson-an-outback-marriage-v1/banjo-paterson-an-outback-marriage.uk.epub">EPUB</a> (750 КБ), <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/banjo-paterson-an-outback-marriage-v1/banjo-paterson-an-outback-marriage.uk.md">MD</a> (638 КБ)</p>
 </article>
+<nav class="pre-toc" id="chapters" aria-label="Зміст"><h2>Зміст</h2>
+<ol>
+<li><a href="/banjo-paterson/an-outback-marriage/1/">I. У клубі</a></li>
+<li><a href="/banjo-paterson/an-outback-marriage/2/">ІІ. Обід на п’ятьох</a></li>
+<li><a href="/banjo-paterson/an-outback-marriage/3/">III. У Товаристві Поштовхів</a></li>
+<li><a href="/banjo-paterson/an-outback-marriage/4/">IV. Стара станція</a></li>
+<li><a href="/banjo-paterson/an-outback-marriage/5/">V. Прибуття спадкоємиці</a></li>
+<li><a href="/banjo-paterson/an-outback-marriage/6/">VI. Автокатастрофа</a></li>
+<li><a href="/banjo-paterson/an-outback-marriage/7/">VII. Родинні зв’язки містера Блейка</a></li>
+<li><a href="/banjo-paterson/an-outback-marriage/8/">VIII. На Гомстеді</a></li>
+<li><a href="/banjo-paterson/an-outback-marriage/9/">IX. Деякі відвідувачі</a></li>
+<li><a href="/banjo-paterson/an-outback-marriage/10/">Х. Адвокат у хащах</a></li>
+<li><a href="/banjo-paterson/an-outback-marriage/11/">XI. Прогулянка при місячному світлі</a></li>
+<li><a href="/banjo-paterson/an-outback-marriage/12/">XII. Пан Блейк Розриває Заручини</a></li>
+<li><a href="/banjo-paterson/an-outback-marriage/13/">XIII. Суперники</a></li>
+<li><a href="/banjo-paterson/an-outback-marriage/14/">XIV. Червоний Мік і його вівчарки</a></li>
+<li><a href="/banjo-paterson/an-outback-marriage/15/">XV. Пропозиція та її наслідки</a></li>
+<li><a href="/banjo-paterson/an-outback-marriage/16/">XVI. Дорога в Нічию землю</a></li>
+<li><a href="/banjo-paterson/an-outback-marriage/17/">XVII. Консідайн</a></li>
+<li><a href="/banjo-paterson/an-outback-marriage/18/">XVIII. Дикі бики</a></li>
+<li><a href="/banjo-paterson/an-outback-marriage/19/">XIX. Випадкова зустріч</a></li>
+<li><a href="/banjo-paterson/an-outback-marriage/20/">XX</a></li>
+<li><a href="/banjo-paterson/an-outback-marriage/21/">XXI. Без компромісів</a></li>
+<li><a href="/banjo-paterson/an-outback-marriage/22/">XXII. Медсестра та її помічниця</a></li>
+<li><a href="/banjo-paterson/an-outback-marriage/23/">XXIII. Г’ю вирушає на пошуки</a></li>
+<li><a href="/banjo-paterson/an-outback-marriage/24/">XXIV. Другі пошуки Консідайна</a></li>
+<li><a href="/banjo-paterson/an-outback-marriage/25/">XXV. У таборі бізонів</a></li>
+<li><a href="/banjo-paterson/an-outback-marriage/26/">XXVI. Порятунок Консідайна</a></li>
+<li><a href="/banjo-paterson/an-outback-marriage/27/">XXVII. Справжній сертифікат</a></li>
+<li><a href="/banjo-paterson/an-outback-marriage/28/">XXVIII. Юридична битва</a></li>
+<li><a href="/banjo-paterson/an-outback-marriage/29/">XXIX. Перегони та перемога</a></li>
+</ol></nav>
 <!-- /prerender:books -->
     </div>
     <nav class="pager" id="pager" aria-label="Сторінки" hidden></nav>
@@ -805,7 +847,34 @@ function bookPage(one) {
     "EPUB відкривається в Apple Books, Google Play Книгах, ReadEra, на PocketBook і Kobo; на Kindle — через ",
     el("a", { href: "https://www.amazon.com/sendtokindle", target: "_blank", rel: "noopener" }, "Send to Kindle"),
     ". MD — простий текст.");
-  return [...left, el("div", { class: "book-side" }, head, ...bookAbout(v), files, hint, ...moreBooks(one))];
+  return [...left, el("div", { class: "book-side" }, head, ...bookAbout(v), files, hint, ...bookToc(one, files), ...moreBooks(one))];
+}
+
+// The contents of a book whose chapters are pages of the site (chapters.py writes <book>/chapters.json for
+// every book whose release has an .md); with them, «Читати онлайн» above the downloads. Long contents fold.
+const TOC_SHOWN = 12;
+function bookToc(one, files) {
+  const list = el("ol", { class: "toc-list" });
+  const more = el("button", { class: "toc-more", type: "button", hidden: "" });
+  const box = el("section", { class: "toc", id: "chapters", hidden: "" }, el("h2", {}, "Зміст"), list, more);
+  fetch(`/${bookPath(one)}/chapters.json`).then((r) => (r.ok ? r.json() : [])).then((toc) => {
+    if (!toc.length) { box.remove(); return; }
+    box.hidden = false;
+    files.prepend(el("a", { class: "btn read", href: `/${bookPath(one)}/1/` }, "📖 Читати онлайн"));
+    let part = "";
+    for (const c of toc) {
+      if (c.part && c.part !== part) { part = c.part; list.append(el("li", { class: "toc-part" }, part)); }
+      list.append(el("li", { class: "toc-item" }, el("a", { href: `/${bookPath(one)}/${c.n}/` }, c.title)));
+    }
+    const items = [...list.children];
+    if (items.length > TOC_SHOWN + 3) {
+      items.slice(TOC_SHOWN).forEach((li) => (li.hidden = true));
+      more.textContent = `Показати всі розділи (${toc.length}) ▾`;
+      more.hidden = false;
+      more.addEventListener("click", () => { items.forEach((li) => (li.hidden = false)); more.remove(); });
+    }
+  }).catch(() => box.remove());
+  return [box];
 }
 
 // A cover in its frame (see .cover): shown at once if the browser has it already, else faded in when it loads

@@ -104,6 +104,9 @@ h2 {
 .book-side > .page-files { flex-direction: row; flex-wrap: wrap; margin-top: 20px; }
 @media (max-width: 700px) { .read-hint { order: 4; } }
 .page-files .btn { flex: 0 1 160px; min-height: 40px; }
+/* "Читати онлайн": a line of its own, centred, a link rather than a button */
+.page-files .btn.read { flex: 1 1 100%; order: -1; justify-content: center; min-height: 0; padding: 4px 0; background: none; border: 0; box-shadow: none; color: var(--accent); font-size: 17px; }
+.page-files .btn.read:hover { background: none; text-decoration: underline; }
 #books.single:not(:has(.page-cover)) { grid-template-columns: minmax(0, 1fr); } /* no cover: the text alone */
 .book-about p { margin: 0 0 14px; font-size: 17px; line-height: 1.6; text-wrap: pretty; }
 /* a row of small cards: more by the author, or books of the same genre */
@@ -123,9 +126,9 @@ h2 {
 /* phone: one column, the title first, then the cover and files, then the rest */
 @media (max-width: 700px) {
   #books.single { display: flex; flex-direction: column; }
-  #books.single > .book { order: 2; align-self: center; width: min(220px, 60%); }
+  #books.single > .book { order: 2; align-self: center; width: min(400px, 100%); }
   #books.single > .book-side { display: contents; }
-  .book-page-head { order: 1; } .book-about { order: 3; } .page-files { order: 4; } .more-books { order: 5; }
+  .book-page-head { order: 1; } .book-about { order: 3; } .page-files { order: 4; } .toc { order: 5; } .more-books { order: 6; }
   .book-side > .page-files { margin-top: 0; } .page-files .btn { flex: 1 1 0; }
   .book-page-head h3 { font-size: 26px; }
   .book-side > .book-about, .book-side > .more-books { margin-top: 0; padding-top: 0; }
@@ -326,6 +329,13 @@ footer .brand-mini { flex-basis: 100%; text-align: center; font-size: 13px; } /*
 .footer-credits a { color: inherit; }
 .mt-note { margin: 16px 0 0; padding: 10px 14px; font-size: 14px; color: var(--muted); background: var(--panel);
   border: 1px solid var(--line); border-radius: 10px; }
+.toc { margin: 28px 0 0; }
+.toc h2 { margin: 0 0 10px; font: 700 22px/1.2 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+.toc-list { margin: 0; padding: 0; list-style: none; columns: 2 260px; column-gap: 32px; }
+.toc-list li { break-inside: avoid; padding: 4px 0; }
+.toc-list li[hidden] { display: none; }
+.toc-part { margin-top: 8px; font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.toc-more { margin-top: 10px; padding: 0; border: 0; background: none; color: var(--accent); font: inherit; cursor: pointer; min-height: 40px; }
 .read-hint { margin: 10px 0 0; font-size: 14px; color: var(--muted); max-width: 72ch; }
 footer nav { display: flex; flex-wrap: wrap; gap: 4px 18px; }
 footer nav a { display: inline-flex; align-items: center; gap: 5px; min-height: 44px; color: var(--muted); }
@@ -461,6 +471,109 @@ footer nav a:hover { color: var(--accent); }
 <p class="pre-status">Машинний переклад (MamayLM (27B)), вичитка триває. Версія 1.</p>
 <p>Завантажити: <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-way-we-live-now-v1/anthony-trollope-the-way-we-live-now.uk.epub">EPUB</a> (1.3 МБ), <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-way-we-live-now-v1/anthony-trollope-the-way-we-live-now.uk.md">MD</a> (3.2 МБ)</p>
 </article>
+<nav class="pre-toc" id="chapters" aria-label="Зміст"><h2>Зміст</h2>
+<ol>
+<li><a href="/anthony-trollope/the-way-we-live-now/1/">I. Три редактори</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/2/">II. Родина Карбері</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/3/">ІІІ. Ведмежий сад</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/4/">IV. Бал у мадам Мельмот</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/5/">V. Після балу</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/6/">VI. Роджер Карбері та Пол Монтегю</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/7/">VII. Ментор</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/8/">VIII. Закоханий</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/9/">IX. Велика залізниця до Веракруса</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/10/">X. Успіх містера Фіскера</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/11/">XI. Леді Карбері вдома</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/12/">XII. Сер Фелікс у домі своєї матері</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/13/">XIII. Лонґстаффи</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/14/">XIV. Карбері-Менор</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/15/">XV</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/16/">XVI. Єпископ і священик</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/17/">XVII. Марі Мельмот чує любовну історію</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/18/">XVIII. Рубі Раґлз чує любовну історію</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/19/">XIX. Гетта Карбері чує любовну історію</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/20/">XX. Вечеря у леді Помони</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/21/">XXI. Усі ходять до них</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/22/">XXII. Моральність лорда Нідердейла</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/23/">XXIII</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/24/">XXIV. Тріумф Майлза Ґрендалла</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/25/">XXV. У Ґросвенор-сквер</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/26/">XXVI. Місіс Герл</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/27/">XXVII. Пані Герл іде в театр</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/28/">XXVIII. Доллі Лонгстаф їде до міста</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/29/">XXIX. Мужність міс Мельмот</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/30/">XXX. Обіцянка містера Мельмота</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/31/">XXXI. Пан Браун Ухвалив Рішення</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/32/">XXXII. Леді Монограм</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/33/">XXXIII. Джон Крамб</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/34/">XXXIV. Рубі Раґлз слухається діда</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/35/">XXXV. Слава Мельмота</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/36/">XXXVI. Небезпеки містера Брауна</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/37/">XXXVII. Зала засідань</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/38/">XXXVIII. Неприємності Пола Монтегю</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/39/">XXXIX</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/40/">XL</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/41/">XLI. Усе готово</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/42/">XLII</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/43/">XLIII. Сіті-роуд</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/44/">XLIV. Наближення виборів</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/45/">XLV. Пан Мельмотт обмежений у часі</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/46/">XLVI. Роджер Карбері та його двоє друзів</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/47/">XLVII. Пані Гьортл у Лоустофті</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/48/">XLVIII. Рубі в полоні</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/49/">XLIX. Сер Фелікс готується</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/50/">Л. Подорож до Ліверпуля</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/51/">LI</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/52/">LII. Наслідки кохання та вина</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/53/">LIII. День у місті</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/54/">LIV. Індійський офіс</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/55/">LV. Церковні благодійні організації</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/56/">LVI. Отець Баргем відвідує Лондон</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/57/">LVII. Лорд Нідердейл знову береться за справу</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/58/">LVIII. Містера Скверкума Найнято</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/59/">LIX. Вечеря</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/60/">LX. Коханець міс Лонґстафф</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/61/">LXI. Леді Монограм готується до прийому</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/62/">LXII. Вечірка</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/63/">LXIII. Пан Мельмот у день виборів</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/64/">LXIV. Вибори</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/65/">LXV. Міс Лонґстаф пише додому</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/66/">LXVI</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/67/">LXVII. Сер Фелікс Захищає Свою Сестру</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/68/">LXVIII. Міс Мельмот Оголошує Свій Намір</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/69/">LXIX. Мельмот у парламенті</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/70/">LXX. Сер Фелікс Втручається в Багато Справ</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/71/">LXXI. Джон Крамб потрапляє в халепу</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/72/">LXXII</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/73/">LXXIII. Фортуна Марі</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/74/">LXXIV. Мелмот Заводить Друга</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/75/">LXXV. На вулиці Брутон</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/76/">LXXVI. Гетта та її коханий</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/77/">LXXVII. Ще одна сцена на вулиці Брутон</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/78/">LXXVIII. Міс Лонґстаф знову в Кавершемі</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/79/">LXXIX. Листування Брегертів</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/80/">LXXX. Рубі готується до служби</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/81/">LXXXI. Пан Коенлупе покидає Лондон</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/82/">LXXXII. Марієва наполегливість</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/83/">LXXXIII. Мельмотт знову в домі</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/84/">LXXXIV. Виправдання Пола Монтегю</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/85/">LXXXV. Сніданок у Берклі-сквері</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/86/">LXXXVI. Зустріч на Брутон-стріт</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/87/">LXXXVII. У Карбері</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/88/">LXXXVIII. Слідство</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/89/">LXXXIX</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/90/">ХС. Смуток Гетти</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/91/">ХСІ. Суперники</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/92/">ХСІІ. Гемілтон К. Фіскер знову</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/93/">ХСІІІ. Справжній коханець</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/94/">XCIX. Перемога Джона Крамба</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/95/">XCV. Шлюби Лонґстафів</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/96/">XCVІ. Де дикі осли втамовують спрагу</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/97/">XCVII. Доля місіс Герл</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/98/">XCVIII. Доля Марі Мельмотте</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/99/">XCIX. Леді Карбері та містер Браун</a></li>
+<li><a href="/anthony-trollope/the-way-we-live-now/100/">Глава C. У Саффолку</a></li>
+</ol></nav>
 <!-- /prerender:books -->
     </div>
     <nav class="pager" id="pager" aria-label="Сторінки" hidden></nav>
@@ -805,7 +918,34 @@ function bookPage(one) {
     "EPUB відкривається в Apple Books, Google Play Книгах, ReadEra, на PocketBook і Kobo; на Kindle — через ",
     el("a", { href: "https://www.amazon.com/sendtokindle", target: "_blank", rel: "noopener" }, "Send to Kindle"),
     ". MD — простий текст.");
-  return [...left, el("div", { class: "book-side" }, head, ...bookAbout(v), files, hint, ...moreBooks(one))];
+  return [...left, el("div", { class: "book-side" }, head, ...bookAbout(v), files, hint, ...bookToc(one, files), ...moreBooks(one))];
+}
+
+// The contents of a book whose chapters are pages of the site (chapters.py writes <book>/chapters.json for
+// every book whose release has an .md); with them, «Читати онлайн» above the downloads. Long contents fold.
+const TOC_SHOWN = 12;
+function bookToc(one, files) {
+  const list = el("ol", { class: "toc-list" });
+  const more = el("button", { class: "toc-more", type: "button", hidden: "" });
+  const box = el("section", { class: "toc", id: "chapters", hidden: "" }, el("h2", {}, "Зміст"), list, more);
+  fetch(`/${bookPath(one)}/chapters.json`).then((r) => (r.ok ? r.json() : [])).then((toc) => {
+    if (!toc.length) { box.remove(); return; }
+    box.hidden = false;
+    files.prepend(el("a", { class: "btn read", href: `/${bookPath(one)}/1/` }, "📖 Читати онлайн"));
+    let part = "";
+    for (const c of toc) {
+      if (c.part && c.part !== part) { part = c.part; list.append(el("li", { class: "toc-part" }, part)); }
+      list.append(el("li", { class: "toc-item" }, el("a", { href: `/${bookPath(one)}/${c.n}/` }, c.title)));
+    }
+    const items = [...list.children];
+    if (items.length > TOC_SHOWN + 3) {
+      items.slice(TOC_SHOWN).forEach((li) => (li.hidden = true));
+      more.textContent = `Показати всі розділи (${toc.length}) ▾`;
+      more.hidden = false;
+      more.addEventListener("click", () => { items.forEach((li) => (li.hidden = false)); more.remove(); });
+    }
+  }).catch(() => box.remove());
+  return [box];
 }
 
 // A cover in its frame (see .cover): shown at once if the browser has it already, else faded in when it loads

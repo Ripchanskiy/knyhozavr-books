@@ -104,6 +104,9 @@ h2 {
 .book-side > .page-files { flex-direction: row; flex-wrap: wrap; margin-top: 20px; }
 @media (max-width: 700px) { .read-hint { order: 4; } }
 .page-files .btn { flex: 0 1 160px; min-height: 40px; }
+/* "Читати онлайн": a line of its own, centred, a link rather than a button */
+.page-files .btn.read { flex: 1 1 100%; order: -1; justify-content: center; min-height: 0; padding: 4px 0; background: none; border: 0; box-shadow: none; color: var(--accent); font-size: 17px; }
+.page-files .btn.read:hover { background: none; text-decoration: underline; }
 #books.single:not(:has(.page-cover)) { grid-template-columns: minmax(0, 1fr); } /* no cover: the text alone */
 .book-about p { margin: 0 0 14px; font-size: 17px; line-height: 1.6; text-wrap: pretty; }
 /* a row of small cards: more by the author, or books of the same genre */
@@ -123,9 +126,9 @@ h2 {
 /* phone: one column, the title first, then the cover and files, then the rest */
 @media (max-width: 700px) {
   #books.single { display: flex; flex-direction: column; }
-  #books.single > .book { order: 2; align-self: center; width: min(220px, 60%); }
+  #books.single > .book { order: 2; align-self: center; width: min(400px, 100%); }
   #books.single > .book-side { display: contents; }
-  .book-page-head { order: 1; } .book-about { order: 3; } .page-files { order: 4; } .more-books { order: 5; }
+  .book-page-head { order: 1; } .book-about { order: 3; } .page-files { order: 4; } .toc { order: 5; } .more-books { order: 6; }
   .book-side > .page-files { margin-top: 0; } .page-files .btn { flex: 1 1 0; }
   .book-page-head h3 { font-size: 26px; }
   .book-side > .book-about, .book-side > .more-books { margin-top: 0; padding-top: 0; }
@@ -326,6 +329,13 @@ footer .brand-mini { flex-basis: 100%; text-align: center; font-size: 13px; } /*
 .footer-credits a { color: inherit; }
 .mt-note { margin: 16px 0 0; padding: 10px 14px; font-size: 14px; color: var(--muted); background: var(--panel);
   border: 1px solid var(--line); border-radius: 10px; }
+.toc { margin: 28px 0 0; }
+.toc h2 { margin: 0 0 10px; font: 700 22px/1.2 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+.toc-list { margin: 0; padding: 0; list-style: none; columns: 2 260px; column-gap: 32px; }
+.toc-list li { break-inside: avoid; padding: 4px 0; }
+.toc-list li[hidden] { display: none; }
+.toc-part { margin-top: 8px; font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.toc-more { margin-top: 10px; padding: 0; border: 0; background: none; color: var(--accent); font: inherit; cursor: pointer; min-height: 40px; }
 .read-hint { margin: 10px 0 0; font-size: 14px; color: var(--muted); max-width: 72ch; }
 footer nav { display: flex; flex-wrap: wrap; gap: 4px 18px; }
 footer nav a { display: inline-flex; align-items: center; gap: 5px; min-height: 44px; color: var(--muted); }
@@ -461,6 +471,89 @@ footer nav a:hover { color: var(--accent); }
 <p class="pre-status">Машинний переклад (MamayLM (27B)), вичитка триває. Версія 1.</p>
 <p>Завантажити: <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-eustace-diamonds-v1/anthony-trollope-the-eustace-diamonds.uk.epub">EPUB</a> (1.2 МБ), <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-eustace-diamonds-v1/anthony-trollope-the-eustace-diamonds.uk.md">MD</a> (2.5 МБ)</p>
 </article>
+<nav class="pre-toc" id="chapters" aria-label="Зміст"><h2>Зміст</h2>
+<ol>
+<li><a href="/anthony-trollope/the-eustace-diamonds/1/">I. Ліззі Ґрейсток</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/2/">II. Леді Юстес</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/3/">III. Люсі Морріс</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/4/">IV. Френк Ґрейсток</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/5/">V. Намисто Юстейсів</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/6/">VI. Місія леді Лінлітгоу</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/7/">VII. Промови містера Берка</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/8/">VIII. Переможний герой повертається</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/9/">IX. Що говорили міс Фон і що думала місіс Гіттевей</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/10/">X. Ліззі та її коханий</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/11/">XI. Лорд Фоун у своєму офісі</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/12/">XII</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/13/">XIII. Що зробив Френк Ґрейсток</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/14/">XIV</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/15/">XV</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/16/">XVI. Безперечно, родинна реліквія</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/17/">XVII. Діаманти з’являються на публіці</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/18/">XVIII</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/19/">XIX</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/20/">XX. Діаманти стають проблемою</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/21/">XXI</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/22/">XXII. Леді Юстес купує поні для своєї кузини</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/23/">XXIII. Перший візит Френка Ґрейстока до Портрея</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/24/">XXIV. Про те, що думав Френк Ґрейсток про шлюб</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/25/">XXV. Думка містера Доува</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/26/">XXVI. Містер Ґовран дуже смішний</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/27/">XXVII. Люсі Морріс Поводиться Нечемно</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/28/">XXVIII. Пан Доув у своїй конторі</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/29/">XXIX</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/30/">XXX. Неприємності містера Ґрейстока</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/31/">XXXI. Другий візит Френка Ґрейстока до Портрея</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/32/">XXXII. Пан і пані Гіттевей у Шотландії</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/33/">XXXIII</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/34/">XXXIV. Леді Лінлітгоу вдома</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/35/">XXXV. Занадто погано для співчуття</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/36/">XXXVI. Гості Ліззі</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/37/">XXXVII. Перший день Ліззі</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/38/">XXXVIII. Сірий кінь Неппі</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/39/">XXXIX. Сер Ґріффін Скористався Нечесною Перевагою</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/40/">XL</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/41/">XLI</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/42/">XLII. Недільний ранок</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/43/">XLIII. Життя в Портреї</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/44/">XLIV. Нічна пригода</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/45/">XLV. Подорож до Лондона</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/46/">XLVI. Люсі Морріс на Брук-стріт</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/47/">XLVII. Метчінг-Пріорі</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/48/">XLVIII. Стан Ліззі</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/49/">XLIX. Банфіт і Ґейджер</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/50/">Л. На вулиці Гертфорд</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/51/">ЛИ. Впевненість</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/52/">LII. Місіс Карбанкл іде до театру</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/53/">LIII. Хвора кімната Ліззі</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/54/">LIV</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/55/">LV. Квінти або Семидесяті</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/56/">LVI. Утішителі Іова</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/57/">LVII. Гампті-Дампі</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/58/">LVIII. Скрипка з однією струною</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/59/">LIX. Пан Ґовран у Лондоні</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/60/">LX</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/61/">LXI. Велика подруга Ліззі</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/62/">LXII</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/63/">LXIII. «Корсар» боїться</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/64/">LXIV. Останній задум Ліззі</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/65/">LXV. Подяка</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/66/">LXVI. Прагнення містера Еміліуса</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/67/">LXVII. Око громадськості</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/68/">LXVIII. Майор</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/69/">LXIX</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/70/">LXX</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/71/">LXXI. Ліззі загрожує бігова доріжка</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/72/">LXXII. Ліззі перемагає</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/73/">LXXIII. Останній коханець Ліззі</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/74/">LXXIV. Ліззі в поліцейському суді</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/75/">LXXV. Лорд Джордж Пояснює Свої Мотиви</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/76/">LXXVI. Ліззі повертається до Шотландії</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/77/">LXXVII. Історія Люсі Морріс завершена</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/78/">LXXVIII. Суд</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/79/">LXXIX. Знову за портретами</a></li>
+<li><a href="/anthony-trollope/the-eustace-diamonds/80/">LXXX. Що про все це говорили в Метчингу</a></li>
+</ol></nav>
 <!-- /prerender:books -->
     </div>
     <nav class="pager" id="pager" aria-label="Сторінки" hidden></nav>
@@ -805,7 +898,34 @@ function bookPage(one) {
     "EPUB відкривається в Apple Books, Google Play Книгах, ReadEra, на PocketBook і Kobo; на Kindle — через ",
     el("a", { href: "https://www.amazon.com/sendtokindle", target: "_blank", rel: "noopener" }, "Send to Kindle"),
     ". MD — простий текст.");
-  return [...left, el("div", { class: "book-side" }, head, ...bookAbout(v), files, hint, ...moreBooks(one))];
+  return [...left, el("div", { class: "book-side" }, head, ...bookAbout(v), files, hint, ...bookToc(one, files), ...moreBooks(one))];
+}
+
+// The contents of a book whose chapters are pages of the site (chapters.py writes <book>/chapters.json for
+// every book whose release has an .md); with them, «Читати онлайн» above the downloads. Long contents fold.
+const TOC_SHOWN = 12;
+function bookToc(one, files) {
+  const list = el("ol", { class: "toc-list" });
+  const more = el("button", { class: "toc-more", type: "button", hidden: "" });
+  const box = el("section", { class: "toc", id: "chapters", hidden: "" }, el("h2", {}, "Зміст"), list, more);
+  fetch(`/${bookPath(one)}/chapters.json`).then((r) => (r.ok ? r.json() : [])).then((toc) => {
+    if (!toc.length) { box.remove(); return; }
+    box.hidden = false;
+    files.prepend(el("a", { class: "btn read", href: `/${bookPath(one)}/1/` }, "📖 Читати онлайн"));
+    let part = "";
+    for (const c of toc) {
+      if (c.part && c.part !== part) { part = c.part; list.append(el("li", { class: "toc-part" }, part)); }
+      list.append(el("li", { class: "toc-item" }, el("a", { href: `/${bookPath(one)}/${c.n}/` }, c.title)));
+    }
+    const items = [...list.children];
+    if (items.length > TOC_SHOWN + 3) {
+      items.slice(TOC_SHOWN).forEach((li) => (li.hidden = true));
+      more.textContent = `Показати всі розділи (${toc.length}) ▾`;
+      more.hidden = false;
+      more.addEventListener("click", () => { items.forEach((li) => (li.hidden = false)); more.remove(); });
+    }
+  }).catch(() => box.remove());
+  return [box];
 }
 
 // A cover in its frame (see .cover): shown at once if the browser has it already, else faded in when it loads
