@@ -1,7 +1,48 @@
 {
  "format": 1,
- "generated_at": "2026-12-11T08:44:37+00:00",
+ "generated_at": "2026-12-11T11:16:04+00:00",
  "books": [
+  {
+   "id": "charles-babbage-passages-from-the-life-of-a-phil",
+   "version": 1,
+   "tag": "charles-babbage-passages-from-the-life-of-a-phil-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/charles-babbage-passages-from-the-life-of-a-phil-v1",
+   "date": "2026-12-11T11:16:04Z",
+   "title": "З життя філософа",
+   "author": "Чарлз Беббідж",
+   "original": "Charles Babbage. Passages from the Life of a Philosopher",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/charles-babbage/passages-from-the-life-of-a-philosopher",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-babbage-passages-from-the-life-of-a-phil-v1/charles-babbage-passages-from-the-life-of-a-phil.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "charles-babbage-passages-from-the-life-of-a-phil.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-babbage-passages-from-the-life-of-a-phil-v1/charles-babbage-passages-from-the-life-of-a-phil.uk.epub",
+     "size": 1521705
+    },
+    {
+     "ext": "md",
+     "name": "charles-babbage-passages-from-the-life-of-a-phil.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-babbage-passages-from-the-life-of-a-phil-v1/charles-babbage-passages-from-the-life-of-a-phil.uk.md",
+     "size": 1395410
+    }
+   ],
+   "versions": 1,
+   "description": [
+    "Чарльз Беббідж був вікторіанським поліматом і людиною з, здавалося б, невичерпною інтелектуальною цікавістю до навколишнього світу. Математик за освітою, він також багато писав на такі теми, як економіка, фізика, інженерія, обчислення, криптографія, релігія та освіта, а також проводив практичні експерименти з усім, що привертало його увагу в той чи інший час. Сьогодні його широко вважають батьком комп’ютера завдяки його Різницевій та Аналітичній машинам. Хоча жодна з них не була повністю завершена за його життя, у 1990-х роках було побудовано робочу репліку Різницевої машини, а Аналітична машина зараз перебуває на стадії планування.",
+    "Ця автобіографія (вперше опублікована наприкінці його життя, у 1864 році) перескакує з теми на тему й рідко затримується на якійсь довше ніж на одну главу. Окрім розповідей про ранні роки та пояснення ідей, що стоять за його обчислювальними машинами, Беббідж також переказує спогади про те, як він залазив у діючий вулкан, сперечався з вуличними музикантами, відмикав замки, балотувався на виборах і уявляв життя сирного кліща, серед інших різноманітних тем. Первісне значення титульного слова «Філософ» — «любитель мудрості», і ця книга показує Беббіджа саме таким."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "catherine-louisa-pirkis-the-experiences-of-loved",
    "version": 1,
