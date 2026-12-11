@@ -1,7 +1,48 @@
 {
  "format": 1,
- "generated_at": "2026-12-11T07:40:05+00:00",
+ "generated_at": "2026-12-11T08:44:37+00:00",
  "books": [
+  {
+   "id": "catherine-louisa-pirkis-the-experiences-of-loved",
+   "version": 1,
+   "tag": "catherine-louisa-pirkis-the-experiences-of-loved-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/catherine-louisa-pirkis-the-experiences-of-loved-v1",
+   "date": "2026-12-11T08:44:37Z",
+   "title": "Пригоди Леведей Брук, жінки-детектива",
+   "author": "Кетрін Луїза Піркіс",
+   "original": "Catherine Louisa Pirkis. The Experiences of Loveday Brooke, Lady Detective",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/catherine-louisa-pirkis/the-experiences-of-loveday-brooke-lady-detective",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/catherine-louisa-pirkis-the-experiences-of-loved-v1/catherine-louisa-pirkis-the-experiences-of-loved.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "catherine-louisa-pirkis-the-experiences-of-loved.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/catherine-louisa-pirkis-the-experiences-of-loved-v1/catherine-louisa-pirkis-the-experiences-of-loved.uk.epub",
+     "size": 922393
+    },
+    {
+     "ext": "md",
+     "name": "catherine-louisa-pirkis-the-experiences-of-loved.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/catherine-louisa-pirkis-the-experiences-of-loved-v1/catherine-louisa-pirkis-the-experiences-of-loved.uk.md",
+     "size": 595844
+    }
+   ],
+   "versions": 1,
+   "description": [
+    "Лаведей Брук, «зовсім непримітна» жінка, – одна з найздібніших слідчих детективного агентства «Лінч Корт». Її проникливий розум і величезний здоровий глузд дозволяють легко оминути очевидне рішення, щоб дістатися до суті справи, коли її навички стають у пригоді. У цій збірці оповідань міс Брук розплутує справи, які спантеличили місцеву поліцію, зокрема крадіжки зі зломом, зникнення людей і навіть убивства.",
+    "Кетрін Луїза Піркіс була вже успішною авторкою, коли почала писати історії про Лаведей Брук. Спочатку вони публікувалися частинами в журналі The Ludgate Monthly між 1893 і 1894 роками, а пізніше, у 1894-му, були зібрані в окремий том. Книга отримала схвальні відгуки від сучасних критиків, зокрема від одного, який похвалив її за те, що вона «перевершує детектива Шерлока Холмса надприродною прозорливістю», – перш ніж зробити висновок, що їй навряд чи вдасться вийти заміж, якщо вона продовжить працювати детективом. Здебільшого забута у двадцятому столітті, Лаведей Брук переживає нещодавнє відродження, з сучасними перевиданнями та похвалою як приклад вікторіанської історії, що зосереджується на роботі жінки в галузі, яка зазвичай домінує чоловіками."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "catherine-louisa-pirkis-short-fiction",
    "version": 1,
