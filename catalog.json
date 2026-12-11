@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-11T07:04:57+00:00",
+ "generated_at": "2026-12-11T07:05:59+00:00",
  "books": [
+  {
+   "id": "c-j-cutcliffe-hyne-the-lost-continent",
+   "version": 1,
+   "tag": "c-j-cutcliffe-hyne-the-lost-continent-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/c-j-cutcliffe-hyne-the-lost-continent-v1",
+   "date": "2026-12-11T07:05:59Z",
+   "title": "Загублений континент",
+   "author": "Сі Джей Каткліф Гайн",
+   "original": "C. J. Cutcliffe Hyne. The Lost Continent",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика",
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/c-j-cutcliffe-hyne/the-lost-continent",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-j-cutcliffe-hyne-the-lost-continent-v1/c-j-cutcliffe-hyne-the-lost-continent.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "c-j-cutcliffe-hyne-the-lost-continent.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-j-cutcliffe-hyne-the-lost-continent-v1/c-j-cutcliffe-hyne-the-lost-continent.uk.epub",
+     "size": 835682
+    },
+    {
+     "ext": "md",
+     "name": "c-j-cutcliffe-hyne-the-lost-continent.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-j-cutcliffe-hyne-the-lost-continent-v1/c-j-cutcliffe-hyne-the-lost-continent.uk.md",
+     "size": 881227
+    }
+   ],
+   "versions": 1,
+   "description": [
+    "Загублений континент, вперше опублікований як серіал у 1899 році, залишається одним із незмінних класичних творів жанру «загубленої раси». У ньому ми стежимо за Деукаліоном, воїном-жерцем із загубленого континенту Атлантиди, який намагається боротися з впливом зарозумілої імператриці-самозванки. Наповнена магією, інтригами, міфічними чудовиськами та запеклими боями на суші й на морі, ця історія є не чим іншим, як пригодницьким романом.",
+    "«Загублений континент» мав значний вплив на пригодницьку літературу наступних десятиліть, і відголоски його стилю можна знайти у творах Едгара Райса Берроуза, Роберта Говарда та інших."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "booth-tarkington-the-turmoil",
    "version": 1,
