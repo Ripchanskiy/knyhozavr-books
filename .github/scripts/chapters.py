@@ -422,8 +422,12 @@ def md_text(b: dict, md_dir: Path | None) -> str | None:
     if not cached.exists():
         CACHE.mkdir(parents=True, exist_ok=True)
         req = urllib.request.Request(f["url"], headers={"User-Agent": "knyhozavr-chapters"})
-        with urllib.request.urlopen(req, timeout=120) as r:
-            cached.write_bytes(r.read())
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                cached.write_bytes(r.read())
+        except urllib.error.HTTPError as e:  # the release was deleted, the catalog not yet rebuilt: skip the book
+            print(f"::warning::{b['id']}: the MD gives HTTP {e.code}, skipped")
+            return None
     return cached.read_text(encoding="utf-8")
 
 
