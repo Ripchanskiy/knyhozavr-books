@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-11T16:43:12+00:00",
+ "generated_at": "2026-12-11T20:01:14+00:00",
  "books": [
+  {
+   "id": "charles-dickens-dombey-and-son",
+   "version": 1,
+   "tag": "charles-dickens-dombey-and-son-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/charles-dickens-dombey-and-son-v1",
+   "date": "2026-12-11T20:01:14Z",
+   "title": "Домбі і син",
+   "author": "Чарльз Дікенс",
+   "original": "Charles Dickens. Dombey and Son",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/charles-dickens/dombey-and-son",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-dickens-dombey-and-son-v1/charles-dickens-dombey-and-son.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "charles-dickens-dombey-and-son.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-dickens-dombey-and-son-v1/charles-dickens-dombey-and-son.uk.epub",
+     "size": 1366063
+    },
+    {
+     "ext": "md",
+     "name": "charles-dickens-dombey-and-son.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-dickens-dombey-and-son-v1/charles-dickens-dombey-and-son.uk.md",
+     "size": 3339177
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Вигадана фірма «Домбі і син» є відомим торговим «домом» в Англії, і коли починається роман «Домбі і син», народжується вже третє покоління «і син». Для Пола Домбі, гордого другого «і сина», який доріс до «Домбі», ця мить була сенсом його життя до цього часу. Настільки, що він ледь знає, що існує його шестирічна дочка Флоренс.",
+    "Вплив надмірно владного характеру батька, з одного боку, та байдужості (і навіть гіршого) — з іншого, є темою решти роману. Пол зосереджений лише на підготовці юного Пола, щоб той став «і сином», і в цих приготуваннях для Флоренс місця немає. Досягаючи повноліття, вона зустрічає добрих і поганих опікунів, переживає великі та малі пригоди, водночас прагнучи знайти місце в серці батька.",
+    "«Домбі і син» — це роман про руйнівну природу гордині та зарозумілості, але він також має чимало сказати про сутнісні якості материнства та грошей. Це був би не Дікенс, якби в ньому не було безлічі персонажів усіх мастей, станів і характерів, кожен з яких залишає незабутнє враження як на сторінці, так і в пам’яті."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "charles-dickens-barnaby-rudge",
    "version": 1,
