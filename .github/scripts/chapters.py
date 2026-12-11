@@ -562,6 +562,7 @@ def main() -> None:
         write_sitemaps(state)
     # for the upload: what to replace and what to delete in R2 (folders of chapter pages)
     if a.out != ROOT:
+        a.out.mkdir(parents=True, exist_ok=True)  # nothing new to build: the folder was never made
         (a.out / "changed.txt").write_text("".join(f"{r}\n" for r in changed), encoding="utf-8")
         (a.out / "removed.txt").write_text("".join(f"{r}\n" for r in removed), encoding="utf-8")
     total = sum(s.get("bytes", 0) for s in state.values())
