@@ -1,7 +1,48 @@
 {
  "format": 1,
- "generated_at": "2026-12-11T05:13:37+00:00",
+ "generated_at": "2026-12-11T06:19:30+00:00",
  "books": [
+  {
+   "id": "catherine-louisa-pirkis-a-bride-of-a-summers-day",
+   "version": 1,
+   "tag": "catherine-louisa-pirkis-a-bride-of-a-summers-day-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/catherine-louisa-pirkis-a-bride-of-a-summers-day-v1",
+   "date": "2026-12-11T06:19:30Z",
+   "title": "Наречена літнього дня",
+   "author": "Кетрін Луїза Піркіс",
+   "original": "Catherine Louisa Pirkis. A Bride of a Summer’s Day",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/catherine-louisa-pirkis/a-bride-of-a-summers-day",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/catherine-louisa-pirkis-a-bride-of-a-summers-day-v1/catherine-louisa-pirkis-a-bride-of-a-summers-day.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "catherine-louisa-pirkis-a-bride-of-a-summers-day.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/catherine-louisa-pirkis-a-bride-of-a-summers-day-v1/catherine-louisa-pirkis-a-bride-of-a-summers-day.uk.epub",
+     "size": 785183
+    },
+    {
+     "ext": "md",
+     "name": "catherine-louisa-pirkis-a-bride-of-a-summers-day.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/catherine-louisa-pirkis-a-bride-of-a-summers-day-v1/catherine-louisa-pirkis-a-bride-of-a-summers-day.uk.md",
+     "size": 447382
+    }
+   ],
+   "versions": 1,
+   "description": [
+    "Шлюб Іди Калверс із її кузеном Сефтоном здається вдалим: вона отримує його титул, а він — доступ до її статків. Але перед від’їздом у весільну подорож Іда просить трохи часу наодинці на могилі матері, а потім зникає. Єдина зачіпка — лист, доставлений її батькові, в якому вона повідомляє, що в безпеці та з друзями. Це мало заспокоює родину, а коли брошка Іди знайдена розбитою та без коштовного каміння, пошуки стають ще активнішими.",
+    "Вперше опублікована в 1891 році в журналі Чарльза Дікенса «All the Year Round», «Наречена літнього дня» показує, як Катерина Луїза Піркіс продовжує розвивати свій каталог детективних історій, який досягне вершини з «Лаведей Брук, леді-детектив». Тут Піркіс зосереджується на турботах вищого класу: хоча детектив і з’являється, його залучають лише неохоче, побоюючись, що скандал призведе до втрати соціального статусу; а коли з’являється пояснення, перша думка Калверсів — негайно припинити розслідування."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "apsley-cherry-garrard-the-worst-journey-in-the-w",
    "version": 1,
