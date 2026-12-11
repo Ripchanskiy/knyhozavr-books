@@ -159,11 +159,23 @@ BACK = '<p class="pre-count"><a href="/">← Усі книжки Книгоза�
 LIST_TITLE = '<h2 id="list-title">Книжки</h2>'  # an author's page: their name instead
 
 
+def toc_html(b: dict) -> str:
+    """The book's contents for readers without JavaScript, from <book>/chapters.json (chapters.py writes it;
+    the pages themselves are in R2, see worker/); "" for a book without chapter pages."""
+    f = ROOT / rel_path(b) / "chapters.json"
+    if not f.exists():
+        return ""
+    e = html.escape
+    items = "\n".join(f'<li><a href="/{rel_path(b)}/{c["n"]}/">{e(c["title"])}</a></li>'
+                      for c in json.loads(f.read_text(encoding="utf-8")))
+    return f'\n<nav class="pre-toc" id="chapters" aria-label="Зміст"><h2>Зміст</h2>\n<ol>\n{items}\n</ol></nav>'
+
+
 def book_page(template: str, b: dict) -> str:
     """index.html for one book: its own <head> and, for readers without JavaScript, just that book."""
     title = f"{b['title']}" + (f" — {b['author']}" if b.get("author") else "") + " | Книгозавр"
     page = with_head(template, title, describe(b), book_url(b), "book", b.get("cover"))
-    page = between(page, BOOKS, BACK + book_html(b))
+    page = between(page, BOOKS, BACK + book_html(b) + toc_html(b))
     page = page.replace("<body>", '<body class="book-page">', 1)  # no site intro: the book at once (see index.html)
     return between(page, JSONLD, ld_script({"@context": "https://schema.org", **book_ld(b)}))
 
@@ -277,7 +289,9 @@ def main() -> None:
     # in catalog.json, so a link works before its page is made (a Telegram post goes out with the release)
     (ROOT / "404.html").write_text(page, encoding="utf-8")
     (ROOT / "sitemap.xml").write_text(sitemap(books, updated), encoding="utf-8")
-    (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\n", encoding="utf-8")
+    maps = ["sitemap.xml"] + sorted(p.name for p in ROOT.glob("sitemap-chapters-*.xml"))  # chapters.py writes those
+    (ROOT / "robots.txt").write_text("User-agent: *\nAllow: /\n\n" + "".join(f"Sitemap: {SITE}{m}\n" for m in maps),
+                                     encoding="utf-8")
     print(f"prerendered {len(books)} books, {made} pages of books and authors")
 
 

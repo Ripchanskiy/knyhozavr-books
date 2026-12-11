@@ -1,13 +1,26 @@
 # catalog.json changed (the app rewrites it with every release) -> put the book list into index.html as plain
 # HTML and refresh sitemap.xml / robots.txt, so search engines and AI readers that do not run JavaScript see the
 # books. The commit is made with the workflow's own token: it does not start this workflow again.
+#
+# Chapter pages (chapters.py): every chapter of a book whose version is new becomes a page, made from the
+# release's .md (and .align.json: the original beside the text). The pages go to Cloudflare R2, not into the
+# repository (a thousand books are gigabytes); the Worker in worker/ serves them at knyhozavr.org/<author>/<book>/<N>/.
+# Only the small files are committed: each book's chapters.json (its contents), the chapters' sitemaps and
+# .github/chapters-state.json (what R2 holds). Without the R2 secrets these steps are skipped.
+#   secrets: CLOUDFLARE_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY (an R2 API token, "Object Read & Write")
+#   variable (optional): R2_BUCKET, default knyhozavr-chapters
 name: Prerender
 
 on:
   push:
     branches: [master]
-    paths: [catalog.json, index.html, .github/scripts/prerender.py]
+    paths: [catalog.json, index.html, .github/scripts/prerender.py, .github/scripts/chapters.py]
   workflow_dispatch:
+    inputs:
+      all:
+        description: "Rebuild the chapter pages of every book"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -19,17 +32,38 @@ concurrency:
 jobs:
   prerender:
     runs-on: ubuntu-latest
+    env:
+      R2: ${{ secrets.R2_ACCESS_KEY_ID != '' }}
+      R2_BUCKET: ${{ vars.R2_BUCKET || 'knyhozavr-chapters' }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      MD_CACHE: ${{ runner.temp }}/md-cache
+      OUT: ${{ runner.temp }}/chapters
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: cp sitemap.xml "$RUNNER_TEMP/sitemap.old.xml" 2>/dev/null || true  # for IndexNow: what changed
+      - name: "Keep the sitemaps from before (for IndexNow: what changed)"
+        run: mkdir -p "$RUNNER_TEMP/old" && cp sitemap*.xml "$RUNNER_TEMP/old/" 2>/dev/null || true
+      - uses: actions/cache@v4
+        if: env.R2 == 'true'
+        with:
+          path: ${{ runner.temp }}/md-cache
+          key: md-${{ hashFiles('catalog.json') }}
+          restore-keys: md-
+      - name: Chapter pages of new versions
+        if: env.R2 == 'true'
+        run: python .github/scripts/chapters.py --out "$OUT" ${{ inputs.all && '--all' || '' }}
+      - name: "Upload them to R2 (before the commit: the contents must not link to pages that are not there)"
+        if: env.R2 == 'true'
+        run: python .github/scripts/r2.py sync "$OUT"
       - run: python .github/scripts/prerender.py
       - name: Commit if changed
         id: commit
         run: |
-          git add -A  # index.html, sitemap.xml, robots.txt and the books' and authors' pages (made or removed)
+          git add -A  # index.html, sitemaps, robots.txt, the books' and authors' pages, chapters.json, the R2 state
           if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898828+github-actions[bot]@users.noreply.github.com"
@@ -41,4 +75,4 @@ jobs:
         if: steps.commit.outputs.pushed == '1'
         run: |
           sleep 90  # GitHub Pages publishes the push first: the new pages must be there when a crawler comes
-          python .github/scripts/indexnow.py "$RUNNER_TEMP/sitemap.old.xml" sitemap.xml
+          python .github/scripts/indexnow.py "$RUNNER_TEMP/old" .

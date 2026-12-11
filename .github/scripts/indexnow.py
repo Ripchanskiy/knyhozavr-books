@@ -1,8 +1,9 @@
 """Tell search engines (Bing, Yandex, Seznam, Naver… through IndexNow) which pages of the site are new or changed,
 so they come for them without waiting for their next visit. Google does not take part: it reads sitemap.xml.
 
-Usage: python .github/scripts/indexnow.py <old sitemap.xml> <new sitemap.xml>
-       (the prerender workflow keeps the sitemap from before its run and calls this after pushing)
+Usage: python .github/scripts/indexnow.py <old> <new>
+       each a sitemap file or a folder of them (sitemap.xml and the chapters' sitemap-chapters-N.xml): the prerender
+       workflow keeps the sitemaps from before its run and calls this after pushing
 The key is the <32 hex>.txt file in the repository root: public on purpose, it proves the site is ours.
 A failure is only reported: it must never fail the workflow.
 """
@@ -22,10 +23,15 @@ ENTRY = re.compile(r"<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>")
 
 
 def entries(path: str) -> dict[str, str]:
-    try:
-        return dict(ENTRY.findall(Path(path).read_text(encoding="utf-8")))
-    except OSError:
-        return {}
+    p = Path(path)
+    files = sorted(p.glob("sitemap*.xml")) if p.is_dir() else [p]
+    found: dict[str, str] = {}
+    for f in files:
+        try:
+            found.update(ENTRY.findall(f.read_text(encoding="utf-8")))
+        except OSError:
+            pass
+    return found
 
 
 def key() -> str | None:

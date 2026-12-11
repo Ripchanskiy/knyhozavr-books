@@ -1,0 +1,568 @@
+"""Every chapter of a book as a page of plain HTML, for people who read online and for crawlers and AI readers
+that never open an EPUB: /<author>/<book>/1/, /2/, …, and the book's table of contents in <book>/chapters.json.
+
+Every book of catalog.json whose release has an .md. The text is the book's .uk.md from its release
+(the version the site shows); it is cut where the EPUB's files were (the MD marks them "<!-- epub document N -->";
+Standard Ebooks keeps a chapter to a file). The imprint, colophon and copyright pages are left out; a page with
+little more than a heading ("Частина перша") goes with the chapter after it. Chapters are numbered in order: a
+version that adds or drops one moves the numbers after it.
+
+A book readers proofread on the site ("review": true in catalog.json, switched in the app; never a book read as a
+whole): beside each chapter, <n>/en.json gives the original of its paragraphs and their chunks in the app, from the
+release's <id>.uk.align.json (the app writes it on release; older releases have none, and their pages simply do
+without): selecting text on the page shows the paragraph in both languages and lets a reader note a mistake.
+
+Usage: python .github/scripts/chapters.py [--md-dir DIR] [--only ID,ID]   (from the repository root, after
+       prerender.py)
+       --md-dir: take <id>.uk.md (or <id>/<id>.uk.md) from DIR instead of downloading it (a local try)
+       --only:   only these books (a local try)
+Env:   SITE (default https://knyhozavr.org/), MD_CACHE (default .md-cache: downloaded MDs, by release tag)
+"""
+
+from __future__ import annotations
+
+import argparse
+import html
+import json
+import os
+import re
+import sys
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+from prerender import ROOT, SITE, between, book_url, rel_path, short_models  # noqa: E402
+
+CACHE = Path(os.environ.get("MD_CACHE") or ROOT / ".md-cache")
+DOC = re.compile(r"<!-- epub document \d+ -->")
+HEADING = re.compile(r"^(#{1,6})\s+(.+?)\s*#*$")
+SERVICE = re.compile(r"^(вихідні дані|колофон|перелік ілюстрацій)$|авторськ", re.I)  # not the book's text
+SHORT = 400  # characters of text: a part's title page, a dedication, goes with the next chapter
+MAIL = "hello@knyhozavr.org"
+REVIEW = "https://review.knyhozavr.org/"  # the app: a reader's note links to the chunk there
+STATE = ROOT / ".github" / "chapters-state.json"  # what R2 holds: {book id: {tag, rel, chapters, date, bytes}}
+SITEMAPS = "sitemap-chapters"  # sitemap-chapters-1.xml, -2.xml, …: chapter addresses (a sitemap takes 50 000)
+PER_SITEMAP = 40_000
+LIMIT = int(float(os.environ.get("R2_LIMIT_BYTES") or 9e9))  # R2's free 10 GB: a new book past this waits
+
+
+# ---------------------------------------------------------------- the MD, cut into chapters
+
+
+def blocks(text: str) -> list[str]:
+    text = re.sub(r"<!--.*?-->", "", text, flags=re.S)
+    return [b.strip() for b in re.split(r"\n\s*\n", text) if b.strip() and not re.fullmatch(r"!\[[^\]]*\]\([^)]*\)", b.strip())]
+
+
+def chapters(md: str) -> list[dict]:
+    """[{title, subtitle, part, blocks}] in order; blocks are MD blocks of the chapter, its own heading first."""
+    out: list[dict] = []
+    carry: list[str] = []  # a short page waiting for the next chapter
+    for doc in DOC.split(md)[1:]:
+        bs = blocks(doc)
+        if not bs:
+            continue
+        head = HEADING.match(bs[0])
+        title = head[2].strip() if head else ""
+        if title and SERVICE.search(title):
+            continue
+        if not head or len(" ".join(bs)) < SHORT:
+            carry += bs
+            continue
+        subtitle = ""
+        if len(bs) > 1 and not HEADING.match(bs[1]) and len(bs[1]) <= 90 and not re.search(r"[.!?…:;»”]$", bs[1]):
+            subtitle = bs[1]  # Standard Ebooks: "## I" and the chapter's title under it
+        part = next((HEADING.match(b)[2] for b in carry if HEADING.match(b)), "")
+        out.append({"title": title, "subtitle": subtitle, "part": part, "blocks": carry + bs})
+        carry = []
+    if carry and out:
+        out[-1]["blocks"] += carry
+    return out
+
+
+def inline(text: str) -> str:
+    t = html.escape(text, quote=False)
+    t = re.sub(r"\*\*(\S(?:.*?\S)?)\*\*", r"<strong>\1</strong>", t)
+    t = re.sub(r"(?<![\w*])\*(\S(?:.*?\S)?)\*(?![\w*])", r"<em>\1</em>", t)
+    t = re.sub(r"(?<![\w_])_(\S(?:.*?\S)?)_(?![\w_])", r"<em>\1</em>", t)
+    return t.replace("\n", "<br>\n")
+
+
+class Aligner:
+    """Finds each MD block's row in the release's paragraph map, walking forward: the map has the .md's
+    blocks in order, and a block it lacks (the thanks the release adds) is passed over."""
+
+    AHEAD = 300
+
+    def __init__(self, rows: list[dict] | None):
+        # a block with a blank line inside (a stanza under its number) is several blocks of the .md: each of them
+        # finds the same chunk and original
+        self.rows = [{**r, "uk": part} for r in rows or [] for part in r["uk"].split("\n\n") if part.strip()]
+        self.at = 0
+
+    def find(self, block: str) -> dict | None:
+        m = HEADING.match(block)
+        text = (m[2] if m else block).strip()
+        for i in range(self.at, min(self.at + self.AHEAD, len(self.rows))):
+            if self.rows[i]["uk"].strip() == text:
+                self.at = i + 1
+                return self.rows[i]
+        return None
+
+
+def render(ch: dict, align: Aligner | None = None, found: dict | None = None) -> str:
+    """The chapter's text as HTML; its own heading (and title line) are the page's <h1>, not repeated.
+    With `align`, `found` gets {paragraph number: {k, en}} for the paragraphs the map has."""
+    out, k = [], 0  # k numbers the paragraphs, so a report or a link can point at one: #p-12
+    own = next((i for i, b in enumerate(ch["blocks"]) if HEADING.match(b) and HEADING.match(b)[2] == ch["title"]), -1)
+    for i, b in enumerate(ch["blocks"]):
+        row = align.find(b) if align else None
+        if i == own or (ch["subtitle"] and i == own + 1 and b == ch["subtitle"]):
+            continue
+        if ch["part"] and HEADING.match(b) and HEADING.match(b)[2] == ch["part"]:
+            continue  # shown above the title
+        m = HEADING.match(b)
+        if m:
+            out.append(f"<h2>{inline(m[2])}</h2>")
+        elif b.startswith(">"):
+            k += 1
+            if row and found is not None:
+                found[k] = {"k": row["k"], "en": row["en"]}
+            out.append(f'<blockquote id="p-{k}">{inline(re.sub(r"^> ?", "", b, flags=re.M))}</blockquote>')
+        else:
+            k += 1
+            out.append(f'<p id="p-{k}">{inline(b)}</p>')
+        if row and found is not None and not m:
+            found[k] = {"k": row["k"], "en": row["en"]}
+    return "\n".join(out)
+
+
+def label(ch: dict) -> str:
+    return f"{ch['title']}. {ch['subtitle']}" if ch["subtitle"] else ch["title"]
+
+
+# ---------------------------------------------------------------- pages
+
+
+CSS = """
+:root { --bg:#f7f4ec; --panel:#fffdf8; --text:#22201b; --muted:#736d60; --line:#e3ddcf; --accent:#2f6b4f; color-scheme:light; }
+@media (prefers-color-scheme: dark) { :root { --bg:#161714; --panel:#1f201c; --text:#ebe7dc; --muted:#a39d8f; --line:#34352f; --accent:#7ccaa0; color-scheme:dark; } }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+a { color: var(--accent); }
+.wrap { max-width: 960px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 32px); }
+.top { display: flex; align-items: center; gap: 10px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+.top a.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font: 700 20px/1 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+.top img { border-radius: 8px; }
+.crumbs { margin: 18px 0 0; font-size: 14px; color: var(--muted); }
+.crumbs a { color: var(--muted); }
+.part { margin: 28px 0 0; color: var(--muted); font-size: 14px; text-transform: uppercase; letter-spacing: .06em; }
+h1 { margin: 10px 0 0; font: 700 34px/1.15 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+h1 small { display: block; margin-top: 8px; font-size: 22px; font-weight: 600; color: var(--muted); }
+.note { margin: 16px 0 0; padding: 10px 14px; font-size: 14px; color: var(--muted); background: var(--panel); border: 1px solid var(--line); border-radius: 10px; }
+.text { margin: 28px 0 0; font: 19px/1.7 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+.text p { margin: 0 0 .9em; }
+.text h2 { margin: 1.6em 0 .6em; font-size: 22px; }
+.text blockquote { margin: 0 0 .9em; padding-left: 16px; border-left: 3px solid var(--line); color: var(--muted); }
+.pager { display: flex; justify-content: space-between; gap: 12px; margin: 32px 0 0; padding: 16px 0; border-top: 1px solid var(--line); flex-wrap: wrap; }
+.pager a, .pager span { min-height: 44px; display: inline-flex; align-items: center; }
+.pager .off { color: var(--muted); }
+.foot { padding: 8px 0 48px; font-size: 14px; color: var(--muted); display: flex; gap: 8px 20px; flex-wrap: wrap; }
+@media (max-width: 560px) { h1 { font-size: 28px; } .text { font-size: 18px; } }
+.text [id^="p-"]:target { background: color-mix(in srgb, var(--accent) 16%, transparent); border-radius: 6px; }
+.report { position: absolute; z-index: 5; display: none; padding: 8px 14px; border: 0; border-radius: 999px; background: var(--accent); color: var(--bg); font: 600 14px/1.2 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; box-shadow: 0 4px 14px rgb(0 0 0 / .25); white-space: nowrap; cursor: pointer; }
+.sheet { position: fixed; inset: auto 0 0 0; z-index: 10; display: flex; justify-content: center; padding: 0 8px 8px; }
+.sheet[hidden], .basket[hidden] { display: none; }
+.sheet-in { width: min(900px, 100%); max-height: 70vh; overflow: auto; padding: 14px 16px; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 -6px 30px rgb(0 0 0 / .25); }
+.sheet-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 700px) { .pair { grid-template-columns: 1fr; gap: 6px; } }
+.pair small { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .05em; }
+.pair p { margin: 4px 0 0; font: 16px/1.55 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; max-height: 30vh; overflow: auto; }
+.pair .en { color: var(--muted); }
+.pair mark { background: color-mix(in srgb, var(--accent) 30%, transparent); color: inherit; border-radius: 3px; }
+.sheet textarea { width: 100%; margin: 12px 0 0; padding: 8px 10px; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; resize: vertical; }
+.sheet-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+.sheet button, .basket button { min-height: 40px; padding: 6px 14px; font: 600 14px/1.2 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 999px; cursor: pointer; }
+.sheet button.primary, .basket button.primary { color: var(--bg); background: var(--accent); border-color: var(--accent); }
+.sheet button.x, .basket button.x { min-height: 32px; padding: 2px 10px; border: 0; background: none; color: var(--muted); }
+.basket { position: fixed; right: 12px; bottom: 12px; z-index: 9; max-width: min(420px, calc(100vw - 24px)); }
+.basket-in { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 6px 24px rgb(0 0 0 / .2); }
+.basket summary { padding: 10px 16px; font-weight: 600; color: var(--accent); cursor: pointer; list-style: none; }
+.basket ol { margin: 0; padding: 0 12px 0 32px; max-height: 40vh; overflow: auto; font-size: 14px; }
+.basket li { display: flex; justify-content: space-between; gap: 8px; padding: 6px 0; border-top: 1px solid var(--line); }
+.basket li small { display: block; color: var(--muted); }
+.basket .sheet-actions { padding: 0 12px 12px; }
+.basket.flash .basket-in { animation: flash .6s; }
+@keyframes flash { 50% { transform: scale(1.06); } }
+"""
+
+# Select text in the chapter: a button opens a sheet with the paragraph in Ukrainian (the selection marked) and,
+# when en.json has it, in the original; a reader adds a note to a basket kept in the browser (localStorage) and
+# sends all the notes in one letter, like the comments of a review on GitHub. Each note links the paragraph on
+# the site and its chunk in the app.
+JS = r"""
+(() => {
+  const text = document.querySelector(".text"), base = document.getElementById("report-link");
+  if (!text || !base || !window.getSelection) return;
+  const MAIL = base.href.split("?")[0], REVIEW = "__REVIEW__", KEY = "knyhozavr-notes", MAX_URL = 7000;
+  const d = text.dataset, page = location.origin + location.pathname;
+  const el = (tag, attrs = {}, ...kids) => { const n = Object.assign(document.createElement(tag), attrs); n.append(...kids); return n; };
+  const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch { return []; } };
+  const save = (xs) => { localStorage.setItem(KEY, JSON.stringify(xs)); basket(); };
+  let en = null; // the chapter's originals, fetched at the first selection
+  const originals = () => en || (en = fetch("en.json").then((r) => (r.ok ? r.json() : {})).catch(() => ({})));
+
+  // the whole sentences the selection touches, so the note shows where the mistake is
+  const sentences = (range, block) => {
+    const all = block.textContent, pre = document.createRange();
+    pre.selectNodeContents(block); pre.setEnd(range.startContainer, range.startOffset);
+    const from = pre.toString().length, to = from + range.toString().length;
+    let a = from, b = to;
+    while (a > 0 && !/[.!?…]\s/.test(all.slice(a - 2, a))) a--;
+    while (b < all.length && !/[.!?…]/.test(all[b - 1] || "")) b++;
+    return { all, from, to, sentence: all.slice(a, b).trim().slice(0, 800) };
+  };
+
+  const pill = el("button", { type: "button", className: "report", textContent: "✎ Помилка?" });
+  document.body.append(pill);
+  let picked = null;
+  const hide = () => { pill.style.display = "none"; };
+  let timer;
+  document.addEventListener("selectionchange", () => {
+    clearTimeout(timer);
+    timer = setTimeout(() => {
+      const sel = getSelection();
+      if (!sel.rangeCount || sel.isCollapsed || !sel.toString().trim()) return hide();
+      const range = sel.getRangeAt(0);
+      const block = range.startContainer.parentElement?.closest("[id^='p-']");
+      if (!block || !text.contains(block)) return hide();
+      picked = { block, ...sentences(range, block), text: sel.toString().trim().replace(/\s+/g, " ").slice(0, 300) };
+      originals();
+      const r = range.getBoundingClientRect();
+      pill.style.display = "block";
+      const w = pill.offsetWidth, x = Math.min(Math.max(8, r.left + r.width / 2 - w / 2), innerWidth - w - 8);
+      pill.style.left = `${x + scrollX}px`;
+      pill.style.top = `${r.bottom + scrollY + 10}px`; // under the selection: phones put their own menu above it
+    }, 250);
+  });
+  pill.addEventListener("mousedown", (e) => e.preventDefault()); // keep the selection on a desktop
+  pill.addEventListener("click", () => picked && openSheet(picked));
+
+  // ---- the sheet: the paragraph in both languages and the note
+  const sheet = el("div", { className: "sheet", hidden: true, role: "dialog", ariaLabel: "Зауваження до перекладу" });
+  document.body.append(sheet);
+  const close = () => { sheet.hidden = true; };
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") close(); });
+
+  async function openSheet(p) {
+    hide();
+    const n = p.block.id.slice(2), orig = (await originals())[n];
+    const uk = el("p", { className: "uk" }, p.all.slice(0, p.from), el("mark", {}, p.all.slice(p.from, p.to)), p.all.slice(p.to));
+    const note = el("textarea", { rows: 2, placeholder: "Як має бути або що не так (необов'язково)" });
+    const item = () => ({
+      book: d.book, title: d.title, chapter: +d.chapter, label: d.label, p: +n, k: orig?.k || "",
+      url: `${page}#p-${n}`, sentence: p.sentence, picked: p.text, note: note.value.trim(), at: Date.now(),
+    });
+    const add = el("button", { type: "button", className: "primary", textContent: "＋ До листа" });
+    add.onclick = () => { save([...load(), item()]); getSelection().removeAllRanges(); close(); flash(); };
+    const now = el("button", { type: "button", textContent: "✉ Надіслати одразу" });
+    now.onclick = () => { location.href = letter([item()]).href; close(); };
+    const shut = el("button", { type: "button", className: "x", textContent: "✕", ariaLabel: "Закрити" });
+    shut.onclick = close;
+    sheet.replaceChildren(el("div", { className: "sheet-in" },
+      el("div", { className: "sheet-head" }, el("b", {}, `Абзац ${n}`), shut),
+      el("div", { className: "pair" },
+        el("div", {}, el("small", {}, "Переклад"), uk),
+        orig ? el("div", { lang: "en" }, el("small", {}, "Оригінал"), el("p", { className: "en" }, orig.en)) : ""),
+      note, el("div", { className: "sheet-actions" }, add, now)));
+    sheet.hidden = false;
+    note.focus({ preventScroll: true });
+  }
+
+  // ---- the letter: all the notes, as many as fit in a mailto link; the rest wait for the next one
+  function letter(all) {
+    const one = (x, i) => [
+      `${i + 1}. «${x.title}», ${x.label}, абзац ${x.p}`,
+      `   Речення: «${x.sentence}»`, `   Помилка: «${x.picked}»`,
+      x.note ? `   Як має бути: ${x.note}` : "", `   ${x.url}`,
+      x.k ? `   У застосунку: ${REVIEW}?book=${encodeURIComponent(x.book)}&chunk=${encodeURIComponent(x.k)}` : "",
+    ].filter(Boolean).join("\n");
+    let sent = [], href = "";
+    for (const x of all) {
+      const tryList = [...sent, x];
+      const books = [...new Set(tryList.map((y) => y.title))];
+      const subject = `Помилки в перекладі: ${books.join(", ")} (${tryList.length})`;
+      const body = tryList.map(one).join("\n\n") + "\n";
+      const h = `${MAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      if (h.length > MAX_URL && sent.length) break;
+      sent = tryList; href = h;
+    }
+    return { href, sent };
+  }
+
+  // ---- the basket: a button in the corner with the count
+  const bar = el("div", { className: "basket", hidden: true });
+  document.body.append(bar);
+  function basket() {
+    const xs = load();
+    bar.hidden = !xs.length;
+    if (!xs.length) return;
+    const list = el("ol", {}, ...xs.map((x, i) => el("li", {},
+      el("span", {}, `«${x.picked}»`, el("small", {}, ` ${x.title}, ${x.label}, абзац ${x.p}${x.note ? " · " + x.note : ""}`)),
+      Object.assign(el("button", { type: "button", className: "x", textContent: "✕", ariaLabel: "Прибрати" }),
+        { onclick: () => save(load().filter((_, j) => j !== i)) }))));
+    const send = el("button", { type: "button", className: "primary", textContent: "✉ Надіслати листом" });
+    send.onclick = () => {
+      const { href, sent } = letter(xs);
+      location.href = href;
+      const left = load().filter((x) => !sent.some((y) => y.at === x.at));
+      setTimeout(() => save(left), 500); // what did not fit goes in the next letter
+    };
+    const clear = el("button", { type: "button", textContent: "Очистити" });
+    clear.onclick = () => save([]);
+    const panel = el("details", { className: "basket-in", open: bar.querySelector("details")?.open || false },
+      el("summary", {}, `✉ Зауваження: ${xs.length}`), list,
+      el("div", { className: "sheet-actions" }, send, clear));
+    bar.replaceChildren(panel);
+  }
+  const flash = () => { bar.classList.remove("flash"); void bar.offsetWidth; bar.classList.add("flash"); };
+  addEventListener("storage", (e) => e.key === KEY && basket()); // notes added in another tab
+  basket();
+})();
+""".replace("__REVIEW__", REVIEW)
+
+
+def mailto(b: dict, ch: dict, n: int) -> str:
+    subject = f"Помилка: {b['title']}, розділ {n} ({label(ch)}), v{b.get('version', 1)}"
+    body = f"Сторінка: {book_url(b)}{n}/\n\nДе помилка (речення) і як має бути:\n"
+    return f"mailto:{MAIL}?subject={urllib.parse.quote(subject)}&body={urllib.parse.quote(body)}"
+
+
+def chapter_page(b: dict, chs: list[dict], n: int, body: str) -> str:
+    e = html.escape
+    ch = chs[n - 1]
+    base = f"/{rel_path(b)}/"
+    url = f"{book_url(b)}{n}/"
+    by = f" — {b['author']}" if b.get("author") else ""
+    title = f"«{b['title']}», {label(ch)}{by} українською | Книгозавр"
+    first = next((x for x in ch["blocks"] if not HEADING.match(x) and x != ch["subtitle"]), "")
+    desc = re.sub(r"\s+", " ", first)[:155].rstrip() + ("…" if len(first) > 155 else "")
+    epub = next((f for f in b.get("files", []) if f.get("ext") == "epub"), None)
+    status = ("вичитано людьми" if b.get("complete")
+              else f"машинний переклад ({short_models(b.get('models') or '') or 'мовна модель'}), вичитка триває")
+    prev = f'<a href="{base}{n - 1}/" rel="prev">← {e(label(chs[n - 2]))}</a>' if n > 1 else '<span class="off">← початок книжки</span>'
+    nxt = f'<a href="{base}{n + 1}/" rel="next">{e(label(chs[n]))} →</a>' if n < len(chs) else '<span class="off">кінець книжки</span>'
+    ld = {"@context": "https://schema.org", "@type": "Chapter", "name": label(ch), "position": n, "url": url,
+          "inLanguage": "uk", "isPartOf": {"@type": "Book", "name": b["title"], "url": book_url(b),
+                                            **({"author": {"@type": "Person", "name": b["author"]}} if b.get("author") else {})}}
+    crumbs = [f'<a href="/">Книгозавр</a>']
+    author_link = b.get("author_url")
+    if b.get("author"):
+        crumbs.append(f'<a href="{e(author_link)}">{e(b["author"])}</a>' if author_link else e(b["author"]))
+    crumbs.append(f'<a href="{base}">{e(b["title"])}</a>')
+    crumbs.append(f'<a href="{base}#chapters">зміст</a>')
+    return f"""<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(title)}</title>
+<meta name="description" content="{e(desc, quote=True)}">
+<link rel="canonical" href="{e(url)}">
+{f'<link rel="prev" href="{base}{n - 1}/">' if n > 1 else ''}{f'<link rel="next" href="{base}{n + 1}/">' if n < len(chs) else ''}
+<meta property="og:type" content="article">
+<meta property="og:title" content="{e(title, quote=True)}">
+<meta property="og:description" content="{e(desc, quote=True)}">
+<meta property="og:url" content="{e(url)}">
+{f'<meta property="og:image" content="{e(b["cover"])}">' if b.get("cover") else ''}
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/favicon.png">
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")}</script>
+<style>{CSS}</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a class="brand" href="/"><img src="/favicon.png" alt="" width="32" height="32">Книгозавр</a></header>
+<nav class="crumbs" aria-label="Де ви">{" › ".join(crumbs)}</nav>
+<main>
+{f'<p class="part">{e(ch["part"])}</p>' if ch["part"] else ''}
+<h1>{e(ch["title"])}{f"<small>{e(ch['subtitle'])}</small>" if ch["subtitle"] else ""}</h1>
+<p class="note">«{e(b["title"])}», розділ {n} з {len(chs)}. {e(status[:1].upper() + status[1:])}, версія {b.get("version", 1)}.
+{f'<a href="{e(epub["url"])}">Завантажити EPUB</a> ·' if epub else ''} <a id="report-link" href="{e(mailto(b, ch, n), quote=True)}">Знайшли помилку?</a>{" Виділіть її в тексті: зауваження можна зібрати й надіслати одним листом." if b.get("review") else ""}</p>
+<article class="text" lang="uk" data-book="{e(b["id"], quote=True)}" data-title="{e(b["title"], quote=True)}" data-chapter="{n}" data-label="{e(label(ch), quote=True)}">
+{body}
+</article>
+<nav class="pager" aria-label="Розділи">{prev}<a href="{base}#chapters">Зміст</a>{nxt}</nav>
+</main>
+<footer class="foot"><span>Переклад передано в суспільне надбання (CC0).</span><a href="mailto:{MAIL}">{MAIL}</a></footer>
+</div>
+{f"<script>{JS}</script>" if b.get("review") else ""}
+</body>
+</html>
+"""
+
+
+# ---------------------------------------------------------------- sources
+
+
+def md_text(b: dict, md_dir: Path | None) -> str | None:
+    if md_dir is not None:
+        for p in (md_dir / f"{b['id']}.uk.md", md_dir / b["id"] / f"{b['id']}.uk.md"):
+            if p.exists():
+                return p.read_text(encoding="utf-8")
+        return None
+    f = next((f for f in b.get("files", []) if f.get("ext") == "md"), None)
+    if not f:
+        return None
+    cached = CACHE / f"{b.get('tag') or b['id']}.md"
+    if not cached.exists():
+        CACHE.mkdir(parents=True, exist_ok=True)
+        req = urllib.request.Request(f["url"], headers={"User-Agent": "knyhozavr-chapters"})
+        with urllib.request.urlopen(req, timeout=120) as r:
+            cached.write_bytes(r.read())
+    return cached.read_text(encoding="utf-8")
+
+
+def align_rows(b: dict, md_dir: Path | None) -> list[dict] | None:
+    """The release's paragraph map, or None (a release from before the app wrote it)."""
+    name = f"{b['id']}.uk.align.json"
+    if md_dir is not None:
+        for p in (md_dir / name, md_dir / b["id"] / name):
+            if p.exists():
+                return json.loads(p.read_text(encoding="utf-8"))
+        return None
+    f = next((f for f in b.get("files", []) if f.get("ext") == "md"), None)
+    if not f or not f["url"].endswith(".md"):
+        return None
+    cached = CACHE / f"{b.get('tag') or b['id']}.align.json"
+    if not cached.exists():
+        url = f["url"][: -len(".md")] + ".align.json"  # <stem>.uk.md -> <stem>.uk.align.json, in the same release
+        req = urllib.request.Request(url, headers={"User-Agent": "knyhozavr-chapters"})
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                data = r.read()
+        except urllib.error.HTTPError as err:
+            if err.code == 404:
+                return None
+            raise
+        CACHE.mkdir(parents=True, exist_ok=True)
+        cached.write_bytes(data)
+    return json.loads(cached.read_text(encoding="utf-8"))
+
+
+def write_book(b: dict, chs: list[dict], rows: list[dict] | None, out: Path) -> tuple[int, int]:
+    """The chapter pages and en.json of one book under out/<rel>/ (whatever was there goes first);
+    returns (bytes written, paragraphs that have their original)."""
+    import shutil
+
+    folder = out / rel_path(b)
+    for d in folder.glob("[0-9]*"):  # the previous version's chapters (a version may have fewer)
+        if d.is_dir() and d.name.isdigit():
+            shutil.rmtree(d)
+    align = Aligner(rows) if rows and b.get("review") else None  # the originals only where readers proofread
+    size = mapped = 0
+    for n in range(1, len(chs) + 1):
+        found: dict = {}
+        body = render(chs[n - 1], align, found)
+        page = folder / str(n) / "index.html"
+        page.parent.mkdir(parents=True, exist_ok=True)
+        page.write_text(chapter_page(b, chs, n, body), encoding="utf-8")
+        size += page.stat().st_size
+        if found:
+            en = page.parent / "en.json"
+            en.write_text(json.dumps(found, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+            size += en.stat().st_size
+        mapped += len(found)
+    return size, mapped
+
+
+def write_sitemaps(state: dict) -> list[str]:
+    """sitemap-chapters-N.xml in the repository from the state (books not rebuilt this time included);
+    returns their names (robots.txt lists them; prerender.py writes it)."""
+    for old in ROOT.glob(f"{SITEMAPS}-*.xml"):
+        old.unlink()
+    urls = [(f"{SITE}{s['rel']}/{n}/", s.get("date", "")) for _, s in sorted(state.items())
+            for n in range(1, s["chapters"] + 1)]
+    names = []
+    for i in range(0, len(urls), PER_SITEMAP):
+        rows = "\n".join(f"  <url><loc>{html.escape(u)}</loc>{f'<lastmod>{d}</lastmod>' if d else ''}</url>"
+                         for u, d in urls[i:i + PER_SITEMAP])  # lastmod: the version's date, for IndexNow
+        name = f"{SITEMAPS}-{i // PER_SITEMAP + 1}.xml"
+        (ROOT / name).write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
+                                 '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                                 + rows + "\n</urlset>\n", encoding="utf-8")
+        names.append(name)
+    return names
+
+
+def main() -> None:
+    p = argparse.ArgumentParser()
+    p.add_argument("--md-dir", type=Path)
+    p.add_argument("--only", default="", help="only these books (a local try; the state is not written)")
+    p.add_argument("--out", type=Path, default=ROOT,
+                   help="where the chapter pages go (for R2); default: the site itself, for a local look")
+    p.add_argument("--all", action="store_true", help="rebuild every book, not only new versions")
+    a = p.parse_args()
+    only = {x for x in a.only.split(",") if x}
+    catalog = json.loads((ROOT / "catalog.json").read_text(encoding="utf-8"))
+    books = [b for b in catalog.get("books", []) if not only or b["id"] in only]
+    state = {} if only else (json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {})
+    ids = {b["id"] for b in books}
+    # books gone from the catalog, or whose address changed: their pages leave R2
+    removed = [s["rel"] for i, s in state.items() if i not in ids] if not only else []
+    for i in [i for i in state if i not in ids]:
+        state.pop(i)
+    changed: list[str] = []
+    for b in books:
+        m = re.match(r"([^/]+)/", rel_path(b))
+        b = {**b, "author_url": f"/{m[1]}/" if m and not rel_path(b).startswith("book/") else ""}
+        rel, was = rel_path(b), state.get(b["id"])
+        review = bool(b.get("review"))
+        if (was and was["tag"] == b.get("tag") and was["rel"] == rel and was.get("review", False) == review
+                and not a.all and (ROOT / rel / "chapters.json").exists()):
+            continue  # this version is in R2 already, as it is
+        md = md_text(b, a.md_dir)
+        chs = chapters(md) if md else []
+        if not chs:
+            print(f"  {b['id']}: no chapters ({'no MD' if not md else 'nothing to cut'})")
+            continue
+        rows = align_rows(b, a.md_dir) if review else None
+        used = sum(s.get("bytes", 0) for i, s in state.items() if i != b["id"])
+        size, mapped = write_book(b, chs, rows, a.out)
+        if used + size > LIMIT:
+            import shutil
+            shutil.rmtree(a.out / rel, ignore_errors=True) if a.out != ROOT else None
+            print(f"::warning::{b['id']}: R2 would hold {(used + size) / 1e9:.2f} GB, over the limit: not uploaded")
+            continue
+        if was and was["rel"] != rel:
+            removed.append(was["rel"])
+        toc = [{"n": n, "title": label(c), "part": c["part"]} for n, c in enumerate(chs, 1)]
+        (ROOT / rel).mkdir(parents=True, exist_ok=True)
+        (ROOT / rel / "chapters.json").write_text(json.dumps(toc, ensure_ascii=False), encoding="utf-8")
+        state[b["id"]] = {"tag": b.get("tag"), "rel": rel, "chapters": len(chs), "date": (b.get("date") or "")[:10],
+                          "bytes": size, "review": review}
+        changed.append(rel)
+        print(f"  {b['id']}: {len(chs)} chapters, {size / 1e6:.1f} MB"
+              + (f", reader review: {mapped} paragraphs with the original" if rows
+                 else ", reader review without the original (no paragraph map)" if review else ""))
+    for rel in removed:
+        f = ROOT / rel / "chapters.json"
+        if f.exists() and not any(s["rel"] == rel for s in state.values()):
+            f.unlink()
+    if not only:
+        STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+        write_sitemaps(state)
+    # for the upload: what to replace and what to delete in R2 (folders of chapter pages)
+    if a.out != ROOT:
+        (a.out / "changed.txt").write_text("".join(f"{r}\n" for r in changed), encoding="utf-8")
+        (a.out / "removed.txt").write_text("".join(f"{r}\n" for r in removed), encoding="utf-8")
+    total = sum(s.get("bytes", 0) for s in state.values())
+    print(f"{len(changed)} books built, {len(removed)} removed; R2 holds {len(state)} books, {total / 1e9:.2f} GB")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,11 @@
+# Serves the chapter pages from R2 at knyhozavr.org/<author>/<book>/<N>/; everything else goes on to GitHub Pages.
+# Deployed by .github/workflows/worker.yml (or by hand: cd worker && npx wrangler deploy).
+name = "knyhozavr-chapters"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = false
+routes = [{ pattern = "knyhozavr.org/*", zone_name = "knyhozavr.org" }]
+
+[[r2_buckets]]
+binding = "CHAPTERS"
+bucket_name = "knyhozavr-chapters"
