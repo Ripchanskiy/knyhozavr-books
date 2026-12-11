@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-11T20:01:14+00:00",
+ "generated_at": "2026-12-11T22:41:37+00:00",
  "books": [
+  {
+   "id": "charles-dickens-little-dorrit",
+   "version": 1,
+   "tag": "charles-dickens-little-dorrit-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/charles-dickens-little-dorrit-v1",
+   "date": "2026-12-11T22:41:37Z",
+   "title": "Маленька Дорріт",
+   "author": "Чарльз Дікенс",
+   "original": "Charles Dickens. Little Dorrit",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман",
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/charles-dickens/little-dorrit",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-dickens-little-dorrit-v1/charles-dickens-little-dorrit.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "charles-dickens-little-dorrit.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-dickens-little-dorrit-v1/charles-dickens-little-dorrit.uk.epub",
+     "size": 1338813
+    },
+    {
+     "ext": "md",
+     "name": "charles-dickens-little-dorrit.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-dickens-little-dorrit-v1/charles-dickens-little-dorrit.uk.md",
+     "size": 3209436
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Маленька Дорріт, як і багато інших романів Чарльза Дікенса, спочатку виходила окремими випусками протягом приблизно вісімнадцяти місяців, перш ніж з’явитися у вигляді книги в 1857 році.",
+    "Роман зосереджується на переживаннях головного героя Артура Кленгема, який провів близько двадцяти років у Китаї, допомагаючи батькові керувати там сімейним бізнесом. Після смерті батька Артур повертається додому, в Лондон. Мати зустрічає його без особливої радості. Вона холодна, зла жінка, яка виховала Артура в суворих релігійних рамках, зосереджуючись на каральних аспектах Старого Заповіту. Незважаючи на таке виховання, або, можливо, всупереч йому, Артур — добра, уважна людина. Його заінтриговує тендітна молода жінка, яку він зустрічає, коли вона працює неповний робочий день швачкою для його матері, яку мати називає просто «Маленька Дорріт». Артур відчуває якусь таємницю в тому, що його мати найняла Маленьку Дорріт, і починає розслідування.",
+    "У романі є кілька підсюжетів і безліч персонажів. Порівняно з деякими іншими творами Дікенса, «Маленька Дорріт» містить чимало інтриги та напруги. Також тут є сильні комедійні лінії, зокрема у вигляді вигаданого «Бюро Окружних Шляхів», єдиним завданням якого є «Як Не Треба Робити», і яке стоїть на заваді будь-якому покращенню британського життя. Дуже кумедними є й багатослівні промови Флори, жінки, в яку Артур був закоханий перед від’їздом до Китаю, але чию поверховість він тепер бачить надто добре.",
+    "«Маленька Дорріт» неодноразово екранізувалася, зокрема й у 2010 році компанією BBC у вигляді мінісеріалу, де Клер Фой зіграла Маленьку Дорріт, Метью Макфейден — Артура Кленгема, а Енді Серкіс — лиходія Ріго."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "charles-dickens-dombey-and-son",
    "version": 1,
