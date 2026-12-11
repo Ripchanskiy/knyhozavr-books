@@ -63,7 +63,24 @@ body {
 a { color: var(--accent); }
 .wrap { max-width: 1440px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 56px); } /* centred; texts keep their own measure */
 
-header { padding: 40px 0 24px; }
+header { padding: 40px 0 24px; position: relative; }
+/* the theme switch (auto -> light -> dark), the same key as on the chapter pages */
+.theme-btn { position: absolute; top: 40px; right: 0; display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 4px 12px; font: 500 14px/1 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--muted); background: var(--panel); border: 1px solid var(--line); border-radius: 999px; cursor: pointer; }
+.theme-btn:hover { color: var(--text); }
+.theme-btn .ic { font-size: 16px; }
+.lamp .glow { opacity: 0; transition: opacity .25s; }
+.lamp .shade { transition: fill .25s; }
+[data-mode="light"] .lamp { color: #c98d12; }
+[data-mode="light"] .lamp .shade { fill: color-mix(in srgb, #f2b630 45%, transparent); }
+[data-mode="light"] .lamp .glow { opacity: 1; }
+.lamp .cord { transform-box: view-box; transform-origin: 16.6px 11.4px; }
+.pull .lamp .cord { animation: lamp-pull .45s ease-out; }
+@keyframes lamp-pull { 0% { transform: translateY(0); } 30% { transform: translateY(3px); } 60% { transform: translateY(-1px); } 80% { transform: translateY(.5px); } 100% { transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { .pull .lamp .cord { animation: none; } }
+/* switching the theme: a slow cross-fade (View Transitions); elsewhere the colours fade */
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .7s; animation-timing-function: ease-in-out; }
+html.theme-fade, html.theme-fade * { transition: background-color .7s ease-in-out, color .7s ease-in-out, border-color .7s ease-in-out, fill .7s ease-in-out !important; }
+@media (max-width: 560px) { .theme-btn { top: 28px; } .theme-btn .tx { display: none; } }
 .brand { display: flex; align-items: center; gap: 14px; width: fit-content; color: inherit; text-decoration: none; }
 .brand:hover h1 { color: var(--accent); }
 .brand:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; border-radius: 8px; }
@@ -400,6 +417,7 @@ footer nav a:hover { color: var(--accent); }
 <body class="book-page">
 <div class="wrap">
   <header>
+    <button class="theme-btn" type="button" id="theme" title="Світла чи темна тема"><svg class="lamp ic" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="glow" d="M5 12.5l-1.6 1.3M19 12.5l1.6 1.3M12 13.2v1.4" /><path class="shade" d="M7.2 3h9.6l3 8.4H4.2z"/><path d="M12 11.4V20.5M8.5 20.5h7"/><g class="cord"><path d="M16.6 11.4v4.2"/><circle cx="16.6" cy="16.6" r="1" fill="currentColor"/></g></svg><span class="tx">Світла</span></button>
     <a class="brand" href="/" title="На головну">
       <img src="favicon.png" alt="" width="52" height="52">
       <h1>Книгозавр</h1>
@@ -1314,6 +1332,38 @@ async function loadFromApi() {
 }
 
 load();
+</script>
+<script>
+(() => {
+  const b = document.getElementById("theme");
+  // light or dark: until a reader picks one, the system's; a click picks the other one and keeps it for the whole site
+  const root = document.documentElement, KEY = "knyhozavr-theme";
+  const LABEL = { light: "Світла", dark: "Темна" };
+  const dark = matchMedia("(prefers-color-scheme: dark)");
+  const now = () => root.dataset.theme || (dark.matches ? "dark" : "light");
+  const show = () => { const m = now(); b.dataset.mode = m; b.querySelector(".tx").textContent = LABEL[m];
+    b.setAttribute("aria-label", "Тема: " + LABEL[m] + " (натисніть, щоб змінити)"); };
+  b.addEventListener("click", () => {
+    const next = now() === "dark" ? "light" : "dark";
+    b.classList.remove("pull"); void b.offsetWidth; b.classList.add("pull"); // the cord is pulled
+    const apply = () => { root.dataset.theme = next; show(); };
+    try { localStorage.setItem(KEY, next); } catch (_) {}
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return apply();
+    if (document.startViewTransition) { // the old theme dissolves into the new one, the whole page at once
+      setTimeout(() => document.startViewTransition(apply), 140);
+      return;
+    }
+    root.classList.add("theme-fade"); setTimeout(apply, 140); setTimeout(() => root.classList.remove("theme-fade"), 1000);
+  });
+  b.addEventListener("animationend", () => b.classList.remove("pull"));
+  dark.addEventListener("change", show); // the system switched (e.g. at sunset) and nothing is picked
+  // the button keeps one width whatever its label: measured once with the longest one
+  const fit = (btn, labels) => { const t = btn.querySelector(".tx"), was = t.textContent; let w = 0;
+    for (const l of labels) { t.textContent = l; w = Math.max(w, t.getBoundingClientRect().width); }
+    t.textContent = was; if (w) { t.style.minWidth = Math.ceil(w) + "px"; t.style.textAlign = "center"; } };
+  fit(b, Object.values(LABEL));
+  show();
+})();
 </script>
 </body>
 </html>
