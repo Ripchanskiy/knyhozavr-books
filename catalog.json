@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-11T03:03:29+00:00",
+ "generated_at": "2026-12-11T05:13:37+00:00",
  "books": [
+  {
+   "id": "apsley-cherry-garrard-the-worst-journey-in-the-w",
+   "version": 1,
+   "tag": "apsley-cherry-garrard-the-worst-journey-in-the-w-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/apsley-cherry-garrard-the-worst-journey-in-the-w-v1",
+   "date": "2026-12-11T05:13:37Z",
+   "title": "Найгірша подорож у світі",
+   "author": "Епслі Черрі-Гаррард",
+   "original": "Apsley Cherry-Garrard. The Worst Journey in the World",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/apsley-cherry-garrard/the-worst-journey-in-the-world",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/apsley-cherry-garrard-the-worst-journey-in-the-w-v1/apsley-cherry-garrard-the-worst-journey-in-the-w.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "apsley-cherry-garrard-the-worst-journey-in-the-w.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/apsley-cherry-garrard-the-worst-journey-in-the-w-v1/apsley-cherry-garrard-the-worst-journey-in-the-w.uk.epub",
+     "size": 3662027
+    },
+    {
+     "ext": "md",
+     "name": "apsley-cherry-garrard-the-worst-journey-in-the-w.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/apsley-cherry-garrard-the-worst-journey-in-the-w-v1/apsley-cherry-garrard-the-worst-journey-in-the-w.uk.md",
+     "size": 2320109
+    }
+   ],
+   "versions": 1,
+   "description": [
+    "У 1910 році відомий дослідник Роберт Фалкон Скотт очолив експедицію «Терра Нова» до Південного полюса. Експедиція була водночас науковою і пригодницькою: Скотт хотів першим досягти полюса.",
+    "Експедиція зіткнулася з труднощами від самого початку, і після того, як з’ясувалося, що їх випередила норвезька експедиція Руаля Амундсена, на загін спіткала остання трагедія: Скотт і його супутники загинули від антарктичного холоду на зворотному шляху до базового табору.",
+    "«Найгірша подорож у світі» — це автобіографічний опис одного з тих, хто вижив в експедиції, Апслі Черрі-Ґаррарда. Це унікальне поєднання захопливої наукової документалістики, пригодницького роману, а з включенням останніх записів зі щоденника Скотта — ще й жахливої історії. У «Подорожі» повсюди розкидані записи зі щоденників, ілюстрації та світлини, зроблені супутниками Черрі-Ґаррарда, що робить її захопливим вікном у велич і небезпеку Антарктики."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "anthony-trollope-the-vicar-of-bullhampton",
    "version": 1,
