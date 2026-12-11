@@ -77,6 +77,12 @@ header { padding: 40px 0 24px; position: relative; }
 .pull .lamp .cord { animation: lamp-pull .45s ease-out; }
 @keyframes lamp-pull { 0% { transform: translateY(0); } 30% { transform: translateY(3px); } 60% { transform: translateY(-1px); } 80% { transform: translateY(.5px); } 100% { transform: translateY(0); } }
 @media (prefers-reduced-motion: reduce) { .pull .lamp .cord { animation: none; } }
+/* while scrolling: a moment's button to the top (scrolling up) or the end (scrolling down) */
+.jump { position: fixed; right: 14px; bottom: calc(14px + env(safe-area-inset-bottom)); z-index: 8; width: 44px; height: 44px; display: grid; place-items: center; padding: 0; font: 600 20px/1 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--text); background: var(--panel); border: 1px solid var(--line); border-radius: 50%; box-shadow: 0 4px 14px rgb(0 0 0 / .2); cursor: pointer; opacity: 0; transform: translateY(8px); pointer-events: none; transition: opacity .25s, transform .25s; }
+.jump.on { opacity: .92; transform: none; pointer-events: auto; }
+.jump:hover { opacity: 1; color: var(--accent); }
+body:has(.basket:not([hidden])) .jump { bottom: calc(76px + env(safe-area-inset-bottom)); }  /* above the notes basket */
+@media (prefers-reduced-motion: reduce) { .jump { transition: none; } }
 /* switching the theme: a slow cross-fade (View Transitions); elsewhere the colours fade */
 ::view-transition-old(root), ::view-transition-new(root) { animation-duration: .7s; animation-timing-function: ease-in-out; }
 html.theme-fade, html.theme-fade * { transition: background-color .7s ease-in-out, color .7s ease-in-out, border-color .7s ease-in-out, fill .7s ease-in-out !important; }
@@ -363,7 +369,13 @@ footer nav a:hover { color: var(--accent); }
 .search { max-width: 640px; }
 
 @media (max-width: 560px) {
-  header { padding-top: 28px; }
+  header { padding-top: 28px; padding-bottom: 8px; }
+  /* phone: the list's controls closer together (Telegram button -> "Книжки" -> search -> sort -> genre -> books) */
+  #list-title { margin-top: 20px; margin-bottom: 8px; }
+  .search-row { gap: 8px; margin-bottom: 8px; }
+  .cats { margin-bottom: 12px; }
+  .found { margin: 0 0 8px; min-height: 0; }
+  .found:empty { display: none; }
   h1 { font-size: 28px; }
   /* phone: one book per row, cover on the left, text beside it, buttons under both */
   #books { grid-template-columns: minmax(0, 1fr); gap: 14px; }
@@ -832,6 +844,9 @@ function bookCard(b, q) {
     cover && coverImage(cover.url, `Обкладинка: ${last.title}`),
     bookInfo(b, q, true),
     fileButtons(last, true, ["epub"])); // in the list EPUB only; MD is on the book's own page
+  if (readable[b.id]) // its chapters are pages on the site: read without downloading
+    card.querySelector(".files").append(el("a", { class: "btn secondary", href: `/${bookPath(b)}/1/`,
+      "aria-label": `Читати онлайн: ${last.title}` }, "📖 Читати"));
   return card;
 }
 
@@ -1337,12 +1352,17 @@ function showError(message) {
     message, " Оновіть сторінку трохи згодом."));
 }
 
+// book id -> number of chapters online (chapters.py writes it with the chapter pages); {} if there is none yet
+let readable = {};
+
 async function load() {
+  const index = fetch("chapters-index.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
   try {
     // next to this page on GitHub Pages; no-cache: a new release shows up without waiting for the browser cache
     const res = await fetch("catalog.json", { cache: "no-cache" });
     if (res.ok) {
       const catalog = await res.json();
+      readable = await index;
       if (catalog.format === 1 && Array.isArray(catalog.books)) return render(fromCatalog(catalog));
     }
   } catch { /* no catalog yet (or a broken one): ask the GitHub API like before */ }
@@ -1370,6 +1390,32 @@ async function loadFromApi() {
 }
 
 load();
+</script>
+<script>
+(() => { // while scrolling: ↑ to the top when going up, ↓ to the end when going down; gone after a moment of stillness
+  const b = document.createElement("button");
+  b.type = "button"; b.className = "jump";
+  document.body.append(b);
+  let last = scrollY, dir = 0, timer = 0, held = false;
+  const hide = () => { if (!held) b.classList.remove("on"); };
+  addEventListener("scroll", () => {
+    const y = scrollY, d = Math.sign(y - last); last = y;
+    if (!d) return;
+    const room = document.documentElement.scrollHeight - innerHeight;
+    const far = d < 0 ? y > 600 : room - y > 600; // nothing to jump over near the top or the end
+    if (!far) { b.classList.remove("on"); return; }
+    if (d !== dir) { dir = d; b.textContent = d < 0 ? "↑" : "↓"; b.setAttribute("aria-label", d < 0 ? "На початок" : "У кінець"); }
+    b.classList.add("on");
+    clearTimeout(timer); timer = setTimeout(hide, 1500);
+  }, { passive: true });
+  b.addEventListener("pointerenter", () => { held = true; });
+  b.addEventListener("pointerleave", () => { held = false; clearTimeout(timer); timer = setTimeout(hide, 800); });
+  b.addEventListener("click", () => {
+    const smooth = matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+    scrollTo({ top: dir < 0 ? 0 : document.documentElement.scrollHeight, behavior: smooth });
+    b.classList.remove("on");
+  });
+})();
 </script>
 <script>
 (() => {
