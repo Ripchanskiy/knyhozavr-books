@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-11T11:52:44+00:00",
+ "generated_at": "2026-12-11T12:35:30+00:00",
  "books": [
+  {
+   "id": "charles-brockden-brown-wieland",
+   "version": 1,
+   "tag": "charles-brockden-brown-wieland-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/charles-brockden-brown-wieland-v1",
+   "date": "2026-12-11T12:35:29Z",
+   "title": "Вільянд",
+   "author": "Чарльз Брокден Браун",
+   "original": "Charles Brockden Brown. Wieland",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Жахи",
+    "Релігія"
+   ],
+   "source": "https://standardebooks.org/ebooks/charles-brockden-brown/wieland",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-brockden-brown-wieland-v1/charles-brockden-brown-wieland.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "charles-brockden-brown-wieland.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-brockden-brown-wieland-v1/charles-brockden-brown-wieland.uk.epub",
+     "size": 793015
+    },
+    {
+     "ext": "md",
+     "name": "charles-brockden-brown-wieland.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-brockden-brown-wieland-v1/charles-brockden-brown-wieland.uk.md",
+     "size": 785657
+    }
+   ],
+   "versions": 1,
+   "description": [
+    "«Віланд», перший роман Чарльза Брокдена Брауна, розгортається в роки, що настали після Франко-індіанської війни, на Пенсильванському прикордонні. Клара Віланд розповідає про досвід своєї згуртованої родини на їхньому віддаленому маєтку поблизу Філадельфії, де, в тіні дивної та нез’ясованої смерті батька, вони намагаються збудувати життя, сформоване однаковою мірою релігійною відданістю та раціоналізмом епохи Просвітництва. Їхній родинний спокій починає руйнуватися, коли члени родини стикаються з тривожними зустрічами з безтілесними голосами. Після прибуття Карвіна, мандрівного незнайомця з таємничим походженням і непевними мотивами, падіння родини в підозри, фанатизм і катастрофу прискорюється.",
+    "Опублікований у 1798 році, «Віланд» зазвичай вважається першим значним американським готичним романом. Браун спирався на традиції європейської готичної прози, але переніс свою історію в декорації ранньої Американської республіки. Він зосередився на темах релігійного фанатизму, психологічного розладу та суб’єктивності сенсорного сприйняття. Роман мав значний вплив на пізніших американських письменників, особливо Едгара Аллана По, і допоміг встановити багато елементів пізнішої психологічної літератури жахів."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "charles-beaumont-short-fiction",
    "version": 1,
