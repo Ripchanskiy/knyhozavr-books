@@ -148,7 +148,8 @@ def label(ch: dict) -> str:
 
 CSS = """
 :root { --bg:#f7f4ec; --panel:#fffdf8; --text:#22201b; --muted:#736d60; --line:#e3ddcf; --accent:#2f6b4f; color-scheme:light; }
-@media (prefers-color-scheme: dark) { :root { --bg:#161714; --panel:#1f201c; --text:#ebe7dc; --muted:#a39d8f; --line:#34352f; --accent:#7ccaa0; color-scheme:dark; } }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#161714; --panel:#1f201c; --text:#ebe7dc; --muted:#a39d8f; --line:#34352f; --accent:#7ccaa0; color-scheme:dark; } }
+:root[data-theme="dark"] { --bg:#161714; --panel:#1f201c; --text:#ebe7dc; --muted:#a39d8f; --line:#34352f; --accent:#7ccaa0; color-scheme:dark; }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
@@ -157,6 +158,27 @@ a { color: var(--accent); }
 .top { display: flex; align-items: center; gap: 10px; padding: 18px 0; border-bottom: 1px solid var(--line); }
 .top a.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font: 700 20px/1 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
 .top img { border-radius: 8px; }
+.tools { margin-left: auto; display: flex; gap: 6px; }
+.tools button { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 4px 12px; font: 500 14px/1 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--muted); background: var(--panel); border: 1px solid var(--line); border-radius: 999px; cursor: pointer; }
+.tools button:hover { color: var(--text); }
+.tools .ic { font-size: 16px; }
+@media (max-width: 520px) { .tools .tx { display: none; } }
+/* reading mode (the full-screen button): only the text and the pager */
+html.focus .top .brand, html.focus .crumbs, html.focus .note, html.focus .foot, html.focus .part { display: none; }
+html.focus .tools { position: fixed; top: 10px; right: 10px; z-index: 6; opacity: .35; transition: opacity .2s; }
+html.focus .tools:hover, html.focus .tools:focus-within { opacity: 1; }
+html.focus .top { padding: 0; border: 0; }
+html.focus main { padding-top: 24px; }
+html.focus body { background: var(--panel); }
+html.focus .wrap { max-width: 760px; }  /* a book's measure: ~70 characters a line */
+html.focus .text { font-size: 20.5px; }
+@media (max-width: 560px) {  /* a phone: no hover, so the buttons stay a plain row above the text, scrolling away */
+  html.focus .text { font-size: 19px; }
+  html.focus .tools { position: static; opacity: 1; }
+  html.focus .top { justify-content: flex-end; padding: 10px 0 0; }
+  html.focus main { padding-top: 4px; }
+}
+@media (hover: none) and (min-width: 561px) { html.focus .tools { opacity: .8; } }  /* a tablet: no hover either */
 .crumbs { margin: 18px 0 0; font-size: 14px; color: var(--muted); }
 .crumbs a { color: var(--muted); }
 .part { margin: 28px 0 0; color: var(--muted); font-size: 14px; text-transform: uppercase; letter-spacing: .06em; }
@@ -204,6 +226,57 @@ h1 small { display: block; margin-top: 8px; font-size: 22px; font-weight: 600; c
 # when en.json has it, in the original; a reader adds a note to a basket kept in the browser (localStorage) and
 # sends all the notes in one letter, like the comments of a review on GitHub. Each note links the paragraph on
 # the site and its chunk in the app.
+# Every chapter page: the theme switch (auto -> light -> dark, kept in localStorage under the key the site's own
+# pages read too) and the reading mode: only the text, on the whole screen where the browser allows it (an iPhone
+# does not for a page: there it is the reading mode alone).
+READER_JS = r"""
+(() => {
+  const root = document.documentElement, KEY = "knyhozavr-theme";
+  const THEMES = [["", "🌓", "Авто"], ["light", "☀️", "Світла"], ["dark", "🌙", "Темна"]];
+  const tb = document.getElementById("theme"), fb = document.getElementById("full");
+  const show = () => {
+    const [, ic, tx] = THEMES.find((t) => t[0] === (root.dataset.theme || "")) || THEMES[0];
+    tb.querySelector(".ic").textContent = ic; tb.querySelector(".tx").textContent = tx;
+  };
+  tb.addEventListener("click", () => {
+    const i = THEMES.findIndex((t) => t[0] === (root.dataset.theme || ""));
+    const next = THEMES[(i + 1) % THEMES.length][0];
+    if (next) root.dataset.theme = next; else delete root.dataset.theme;
+    try { next ? localStorage.setItem(KEY, next) : localStorage.removeItem(KEY); } catch (_) {}
+    show();
+  });
+  show();
+  // The reading mode stays on from chapter to chapter (this tab only). The browser leaves full screen on every
+  // page change and lets a page back in only on a click, so the next chapter opens in the reading mode alone.
+  const can = !!(root.requestFullscreen && document.fullscreenEnabled);
+  let leaving = false;
+  addEventListener("beforeunload", () => { leaving = true; });
+  document.addEventListener("click", (e) => { if (e.target.closest && e.target.closest("a[href]")) leaving = true; }, true);
+  const setFocus = (on) => {
+    root.classList.toggle("focus", on);
+    try { on ? sessionStorage.setItem("knyhozavr-focus", "1") : sessionStorage.removeItem("knyhozavr-focus"); } catch (_) {}
+    fb.querySelector(".ic").textContent = on ? "✕" : "⛶";
+    fb.querySelector(".tx").textContent = on ? "Вийти" : "На весь екран";
+  };
+  fb.addEventListener("click", () => {
+    const on = !root.classList.contains("focus");
+    setFocus(on);
+    if (can) { if (on) root.requestFullscreen().catch(() => {}); else if (document.fullscreenElement) document.exitFullscreen(); }
+  });
+  if (root.classList.contains("focus")) setFocus(true); // came on from the previous chapter: the button says "Вийти"
+  document.addEventListener("fullscreenchange", () => { if (!document.fullscreenElement && !leaving) setFocus(false); });
+  document.addEventListener("keydown", (e) => {
+    if (!root.classList.contains("focus") || e.altKey || e.ctrlKey || e.metaKey) return;
+    if (/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName) || e.target.isContentEditable) return;
+    if (e.key === "Escape" && !document.fullscreenElement) setFocus(false);
+    const a = e.key === "ArrowLeft" ? document.querySelector('.pager a[rel="prev"]')
+      : e.key === "ArrowRight" ? document.querySelector('.pager a[rel="next"]') : null;
+    if (a) { leaving = true; location.href = a.href; }
+  });
+})();
+"""
+
+
 JS = r"""
 (() => {
   const text = document.querySelector(".text"), base = document.getElementById("report-link");
@@ -372,6 +445,7 @@ def chapter_page(b: dict, chs: list[dict], n: int, body: str) -> str:
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc, quote=True)}">
+<script>try{{var r=document.documentElement,t=localStorage.getItem("knyhozavr-theme");if(t)r.dataset.theme=t;if(sessionStorage.getItem("knyhozavr-focus"))r.classList.add("focus")}}catch(_){{}}</script>
 <link rel="canonical" href="{e(url)}">
 {f'<link rel="prev" href="{base}{n - 1}/">' if n > 1 else ''}{f'<link rel="next" href="{base}{n + 1}/">' if n < len(chs) else ''}
 <meta property="og:type" content="article">
@@ -386,7 +460,7 @@ def chapter_page(b: dict, chs: list[dict], n: int, body: str) -> str:
 </head>
 <body>
 <div class="wrap">
-<header class="top"><a class="brand" href="/"><img src="/favicon.png" alt="" width="32" height="32">Книгозавр</a></header>
+<header class="top"><a class="brand" href="/"><img src="/favicon.png" alt="" width="32" height="32">Книгозавр</a><div class="tools"><button type="button" id="theme" title="Тема: авто, світла чи темна"><span class="ic">🌓</span><span class="tx">Авто</span></button><button type="button" id="full" title="Лише текст, на весь екран (Esc: вийти)"><span class="ic">⛶</span><span class="tx">На весь екран</span></button></div></header>
 <nav class="crumbs" aria-label="Де ви">{" › ".join(crumbs)}</nav>
 <main>
 {f'<p class="part">{e(ch["part"])}</p>' if ch["part"] else ''}
@@ -400,6 +474,7 @@ def chapter_page(b: dict, chs: list[dict], n: int, body: str) -> str:
 </main>
 <footer class="foot"><span>Переклад передано в суспільне надбання (CC0).</span><a href="mailto:{MAIL}">{MAIL}</a></footer>
 </div>
+<script>{READER_JS}</script>
 {f"<script>{JS}</script>" if b.get("review") else ""}
 </body>
 </html>
