@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-11T12:35:30+00:00",
+ "generated_at": "2026-12-11T12:37:58+00:00",
  "books": [
+  {
+   "id": "alexandre-dumas-twenty-years-after-estes-and-lau",
+   "version": 1,
+   "tag": "alexandre-dumas-twenty-years-after-estes-and-lau-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/alexandre-dumas-twenty-years-after-estes-and-lau-v1",
+   "date": "2026-12-11T12:37:57Z",
+   "title": "Двадцять років потому",
+   "author": "Олександр Дюма",
+   "original": "Alexandre Dumas. Twenty Years After",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/alexandre-dumas/twenty-years-after/estes-and-lauriat",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexandre-dumas-twenty-years-after-estes-and-lau-v1/alexandre-dumas-twenty-years-after-estes-and-lau.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "alexandre-dumas-twenty-years-after-estes-and-lau.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexandre-dumas-twenty-years-after-estes-and-lau-v1/alexandre-dumas-twenty-years-after-estes-and-lau.uk.epub",
+     "size": 1271260
+    },
+    {
+     "ext": "md",
+     "name": "alexandre-dumas-twenty-years-after-estes-and-lau.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexandre-dumas-twenty-years-after-estes-and-lau-v1/alexandre-dumas-twenty-years-after-estes-and-lau.uk.md",
+     "size": 2271516
+    }
+   ],
+   "versions": 1,
+   "description": [
+    "Через двадцять років після того, як Араміс, Атос, Портос і д’Артаньян розійшлися різними шляхами, новий кардинал, Мазаріні, просить д’Артаньяна знайти своїх трьох друзів і залучити їх на допомогу Мазаріні під час громадянської війни Фронди. Лише Портос погоджується, і четверо мушкетерів невдовзі опиняються по різні боки конфлікту. Це, звісно, не може тривати довго, і зрештою вони об’єднують зусилля в Англії, щоб спробувати врятувати Карла I від Кромвеля. По дорозі їх виявляють і переслідує син Міледі, їхньої диявольської жіночої супротивниці з «Трьох мушкетерів».",
+    "Хоча «Двадцять років потому» не такий відомий, як перша частина, він продовжує ту дотепність, чарівність, дружбу і, перш за все, пригоди, якими Дюма прославився у «Трьох мушкетерах»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "charles-brockden-brown-wieland",
    "version": 1,
