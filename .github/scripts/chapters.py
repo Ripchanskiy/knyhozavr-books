@@ -162,6 +162,18 @@ a { color: var(--accent); }
 .tools button { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 4px 12px; font: 500 14px/1 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--muted); background: var(--panel); border: 1px solid var(--line); border-radius: 999px; cursor: pointer; }
 .tools button:hover { color: var(--text); }
 .tools .ic { font-size: 16px; }
+.lamp .glow { opacity: 0; transition: opacity .25s; }
+.lamp .shade { transition: fill .25s; }
+[data-mode="light"] .lamp { color: #c98d12; }
+[data-mode="light"] .lamp .shade { fill: color-mix(in srgb, #f2b630 45%, transparent); }
+[data-mode="light"] .lamp .glow { opacity: 1; }
+.lamp .cord { transform-box: view-box; transform-origin: 16.6px 11.4px; }
+.pull .lamp .cord { animation: lamp-pull .45s ease-out; }
+@keyframes lamp-pull { 0% { transform: translateY(0); } 30% { transform: translateY(3px); } 60% { transform: translateY(-1px); } 80% { transform: translateY(.5px); } 100% { transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { .pull .lamp .cord { animation: none; } }
+/* switching the theme: a slow cross-fade (View Transitions); elsewhere the colours fade */
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .7s; animation-timing-function: ease-in-out; }
+html.theme-fade, html.theme-fade * { transition: background-color .7s ease-in-out, color .7s ease-in-out, border-color .7s ease-in-out, fill .7s ease-in-out !important; }
 @media (max-width: 520px) { .tools .tx { display: none; } }
 /* reading mode (the full-screen button): only the text and the pager */
 html.focus .top .brand, html.focus .crumbs, html.focus .note, html.focus .foot, html.focus .part { display: none; }
@@ -226,25 +238,39 @@ h1 small { display: block; margin-top: 8px; font-size: 22px; font-weight: 600; c
 # when en.json has it, in the original; a reader adds a note to a basket kept in the browser (localStorage) and
 # sends all the notes in one letter, like the comments of a review on GitHub. Each note links the paragraph on
 # the site and its chunk in the app.
-# Every chapter page: the theme switch (auto -> light -> dark, kept in localStorage under the key the site's own
+# Every chapter page: the theme switch (light or dark, kept in localStorage under the key the site's own
 # pages read too) and the reading mode: only the text, on the whole screen where the browser allows it (an iPhone
 # does not for a page: there it is the reading mode alone).
 READER_JS = r"""
 (() => {
-  const root = document.documentElement, KEY = "knyhozavr-theme";
-  const THEMES = [["", "🌓", "Авто"], ["light", "☀️", "Світла"], ["dark", "🌙", "Темна"]];
   const tb = document.getElementById("theme"), fb = document.getElementById("full");
-  const show = () => {
-    const [, ic, tx] = THEMES.find((t) => t[0] === (root.dataset.theme || "")) || THEMES[0];
-    tb.querySelector(".ic").textContent = ic; tb.querySelector(".tx").textContent = tx;
-  };
+  // light or dark: until a reader picks one, the system's; a click picks the other one and keeps it for the whole site
+  const root = document.documentElement, KEY = "knyhozavr-theme";
+  const LABEL = { light: "Світла", dark: "Темна" };
+  const dark = matchMedia("(prefers-color-scheme: dark)");
+  const now = () => root.dataset.theme || (dark.matches ? "dark" : "light");
+  const show = () => { const m = now(); tb.dataset.mode = m; tb.querySelector(".tx").textContent = LABEL[m];
+    tb.setAttribute("aria-label", "Тема: " + LABEL[m] + " (натисніть, щоб змінити)"); };
   tb.addEventListener("click", () => {
-    const i = THEMES.findIndex((t) => t[0] === (root.dataset.theme || ""));
-    const next = THEMES[(i + 1) % THEMES.length][0];
-    if (next) root.dataset.theme = next; else delete root.dataset.theme;
-    try { next ? localStorage.setItem(KEY, next) : localStorage.removeItem(KEY); } catch (_) {}
-    show();
+    const next = now() === "dark" ? "light" : "dark";
+    tb.classList.remove("pull"); void tb.offsetWidth; tb.classList.add("pull"); // the cord is pulled
+    const apply = () => { root.dataset.theme = next; show(); };
+    try { localStorage.setItem(KEY, next); } catch (_) {}
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return apply();
+    if (document.startViewTransition) { // the old theme dissolves into the new one, the whole page at once
+      setTimeout(() => document.startViewTransition(apply), 140);
+      return;
+    }
+    root.classList.add("theme-fade"); setTimeout(apply, 140); setTimeout(() => root.classList.remove("theme-fade"), 1000);
   });
+  tb.addEventListener("animationend", () => tb.classList.remove("pull"));
+  dark.addEventListener("change", show); // the system switched (e.g. at sunset) and nothing is picked
+  // the button keeps one width whatever its label: measured once with the longest one
+  const fit = (btn, labels) => { const t = btn.querySelector(".tx"), was = t.textContent; let w = 0;
+    for (const l of labels) { t.textContent = l; w = Math.max(w, t.getBoundingClientRect().width); }
+    t.textContent = was; if (w) { t.style.minWidth = Math.ceil(w) + "px"; t.style.textAlign = "center"; } };
+  fit(tb, Object.values(LABEL));
+  fit(fb, ["На весь екран", "Вийти"]);
   show();
   // The reading mode stays on from chapter to chapter (this tab only). The browser leaves full screen on every
   // page change and lets a page back in only on a click, so the next chapter opens in the reading mode alone.
@@ -460,7 +486,7 @@ def chapter_page(b: dict, chs: list[dict], n: int, body: str) -> str:
 </head>
 <body>
 <div class="wrap">
-<header class="top"><a class="brand" href="/"><img src="/favicon.png" alt="" width="32" height="32">Книгозавр</a><div class="tools"><button type="button" id="theme" title="Тема: авто, світла чи темна"><span class="ic">🌓</span><span class="tx">Авто</span></button><button type="button" id="full" title="Лише текст, на весь екран (Esc: вийти)"><span class="ic">⛶</span><span class="tx">На весь екран</span></button></div></header>
+<header class="top"><a class="brand" href="/"><img src="/favicon.png" alt="" width="32" height="32">Книгозавр</a><div class="tools"><button type="button" id="theme" title="Світла чи темна тема"><svg class="lamp ic" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="glow" d="M5 12.5l-1.6 1.3M19 12.5l1.6 1.3M12 13.2v1.4" /><path class="shade" d="M7.2 3h9.6l3 8.4H4.2z"/><path d="M12 11.4V20.5M8.5 20.5h7"/><g class="cord"><path d="M16.6 11.4v4.2"/><circle cx="16.6" cy="16.6" r="1" fill="currentColor"/></g></svg><span class="tx">Світла</span></button><button type="button" id="full" title="Лише текст, на весь екран (Esc: вийти)"><span class="ic">⛶</span><span class="tx">На весь екран</span></button></div></header>
 <nav class="crumbs" aria-label="Де ви">{" › ".join(crumbs)}</nav>
 <main>
 {f'<p class="part">{e(ch["part"])}</p>' if ch["part"] else ''}
