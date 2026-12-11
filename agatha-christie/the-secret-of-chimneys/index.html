@@ -128,9 +128,10 @@ h2 {
 .book-side > .page-files { flex-direction: row; flex-wrap: wrap; margin-top: 20px; }
 @media (max-width: 700px) { .read-hint { order: 4; } }
 .page-files .btn { flex: 0 1 160px; min-height: 40px; }
-/* "Читати онлайн": a line of its own, centred, a link rather than a button */
-.page-files .btn.read { flex: 1 1 100%; order: -1; justify-content: center; min-height: 0; padding: 4px 0; background: none; border: 0; box-shadow: none; color: var(--accent); font-size: 17px; }
-.page-files .btn.read:hover { background: none; text-decoration: underline; }
+/* "Читати онлайн": the main action, an accent button first in the row (its own line on phones) */
+.page-files .btn.read { flex: 0 1 220px; order: -1; justify-content: center; min-height: 40px; background: var(--accent); border-color: var(--accent); color: var(--accent-text); font-weight: 700; }
+.page-files .btn.read:hover { filter: brightness(1.08); text-decoration: none; }
+.page-files:has(.btn.read) .btn.primary { background: transparent; color: var(--accent); } /* with «Читати онлайн» the downloads step back: one accent button */
 #books.single:not(:has(.page-cover)) { grid-template-columns: minmax(0, 1fr); } /* no cover: the text alone */
 .book-about p { margin: 0 0 14px; font-size: 17px; line-height: 1.6; text-wrap: pretty; }
 /* a row of small cards: more by the author, or books of the same genre */
@@ -153,7 +154,7 @@ h2 {
   #books.single > .book { order: 2; align-self: center; width: min(400px, 100%); }
   #books.single > .book-side { display: contents; }
   .book-page-head { order: 1; } .book-about { order: 3; } .page-files { order: 4; } .toc { order: 5; } .more-books { order: 6; }
-  .book-side > .page-files { margin-top: 0; } .page-files .btn { flex: 1 1 0; }
+  .book-side > .page-files { margin-top: 0; } .page-files .btn { flex: 1 1 0; } .page-files .btn.read { flex: 1 1 100%; min-height: 44px; }
   .book-page-head h3 { font-size: 26px; }
   .book-side > .book-about, .book-side > .more-books { margin-top: 0; padding-top: 0; }
 }
