@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-11T06:19:30+00:00",
+ "generated_at": "2026-12-11T07:04:57+00:00",
  "books": [
+  {
+   "id": "booth-tarkington-the-turmoil",
+   "version": 1,
+   "tag": "booth-tarkington-the-turmoil-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/booth-tarkington-the-turmoil-v1",
+   "date": "2026-12-11T07:04:56Z",
+   "title": "Заворушення",
+   "author": "Бут Таркінгтон",
+   "original": "Booth Tarkington. The Turmoil",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/booth-tarkington/the-turmoil",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booth-tarkington-the-turmoil-v1/booth-tarkington-the-turmoil.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "booth-tarkington-the-turmoil.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booth-tarkington-the-turmoil-v1/booth-tarkington-the-turmoil.uk.epub",
+     "size": 1130453
+    },
+    {
+     "ext": "md",
+     "name": "booth-tarkington-the-turmoil.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booth-tarkington-the-turmoil-v1/booth-tarkington-the-turmoil.uk.md",
+     "size": 867693
+    }
+   ],
+   "versions": 1,
+   "description": [
+    "Біббс — мрійливий, чутливий син містера Шерідана, бізнесмена, що гризе сигари, більшого за життя, в Америці на зламі століть. Шерідан зробив свій статок на стрімкій індустріалізації, яка захоплювала маленькі містечка та міста Америки, але Біббс — названий так «переважно через брак уяви в його матері» — занадто хворобливий, щоб допомагати батькові в його невпинному прагненні до «Величі».",
+    "Родина Шеріданів переїжджає в будинок поруч із родиною Вертрісів, представників старої аристократії, чиї статки стрімко зменшилися в цю нову еру, спраглу до індустрії. Біббс швидко знаходить спільну мову з Мері, дочкою Вертрісів; але коли він намагається побудувати собі життя поета й письменника, подалі від безжального світу бізнесу, він мусить протистояти невпинному барабанному дробу грошей, зростання та Величі, що поглинули життя маленьких американських містечок.",
+    "«Заворушення» — це перша книга трилогії Таркінгтона «Зростання», серії, що досліджує руйнування традиційної Америки в маленьких містечках на користь індустріалізації, забруднення, автомобілів, перенаселення та передмість. Таркінгтон не приховує своєї думки з цього приводу: трилогія сповнена їдким димом, височенними будівлями, набитими людьми, галасом і смертельними аваріями, спричиненими зовсім новими автомобілями, жорстокими умовами праці та тугою за чистими, ясними, повільними, гідними днями минулого.",
+    "За книгою було знято два німі фільми з інтервалом у вісім років. Її продовження, «Чудові Емберсони», згодом отримало Пулітцерівську премію в 1919 році."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "catherine-louisa-pirkis-a-bride-of-a-summers-day",
    "version": 1,
