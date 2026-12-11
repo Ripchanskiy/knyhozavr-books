@@ -1479,6 +1479,14 @@
   "review": true,
   "tag": "charles-dickens-barnaby-rudge-v1"
  },
+ "charles-dickens-dombey-and-son": {
+  "bytes": 7462860,
+  "chapters": 64,
+  "date": "2026-12-11",
+  "rel": "charles-dickens/dombey-and-son",
+  "review": true,
+  "tag": "charles-dickens-dombey-and-son-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3950431,
   "chapters": 37,
