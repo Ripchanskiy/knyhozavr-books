@@ -177,20 +177,19 @@ html.theme-fade, html.theme-fade * { transition: background-color .7s ease-in-ou
 @media (max-width: 520px) { .tools .tx { display: none; } }
 /* reading mode (the full-screen button): only the text and the pager */
 html.focus .top .brand, html.focus .crumbs, html.focus .note, html.focus .foot, html.focus .part { display: none; }
-html.focus .tools { position: fixed; top: 10px; right: 10px; z-index: 6; opacity: .35; transition: opacity .2s; }
-html.focus .tools:hover, html.focus .tools:focus-within { opacity: 1; }
+html.focus .tools { position: fixed; top: max(10px, env(safe-area-inset-top)); right: 10px; z-index: 6; }  /* always there, never fading */
+html.focus .tools button { box-shadow: 0 2px 10px rgb(0 0 0 / .18); }
 html.focus .top { padding: 0; border: 0; }
 html.focus main { padding-top: 24px; }
 html.focus body { background: var(--panel); }
 html.focus .wrap { max-width: 760px; }  /* a book's measure: ~70 characters a line */
 html.focus .text { font-size: 20.5px; }
-@media (max-width: 560px) {  /* a phone: no hover, so the buttons stay a plain row above the text, scrolling away */
+@media (max-width: 560px) {  /* a phone: no hover, so the buttons (icons only) stay on screen, solid enough to see */
   html.focus .text { font-size: 19px; }
-  html.focus .tools { position: static; opacity: 1; }
-  html.focus .top { justify-content: flex-end; padding: 10px 0 0; }
-  html.focus main { padding-top: 4px; }
+  html.focus .tools { top: max(8px, env(safe-area-inset-top)); right: 8px; }
+  html.focus .tools button { min-height: 38px; min-width: 38px; justify-content: center; padding: 4px 10px; }
+  html.focus main { padding-top: 40px; }  /* the first lines start below the buttons */
 }
-@media (hover: none) and (min-width: 561px) { html.focus .tools { opacity: .8; } }  /* a tablet: no hover either */
 .crumbs { margin: 18px 0 0; font-size: 14px; color: var(--muted); }
 .crumbs a { color: var(--muted); }
 .part { margin: 28px 0 0; color: var(--muted); font-size: 14px; text-transform: uppercase; letter-spacing: .06em; }
@@ -210,19 +209,29 @@ h1 small { display: block; margin-top: 8px; font-size: 22px; font-weight: 600; c
 .report { position: absolute; z-index: 5; display: none; padding: 8px 14px; border: 0; border-radius: 999px; background: var(--accent); color: var(--bg); font: 600 14px/1.2 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; box-shadow: 0 4px 14px rgb(0 0 0 / .25); white-space: nowrap; cursor: pointer; }
 .sheet { position: fixed; inset: auto 0 0 0; z-index: 10; display: flex; justify-content: center; padding: 0 8px 8px; }
 .sheet[hidden], .basket[hidden] { display: none; }
-.sheet-in { width: min(900px, 100%); max-height: 70vh; overflow: auto; padding: 14px 16px; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 -6px 30px rgb(0 0 0 / .25); }
+/* while scrolling: a moment's button to the top (scrolling up) or the end (scrolling down) */
+.jump { position: fixed; right: 14px; bottom: calc(14px + env(safe-area-inset-bottom)); z-index: 8; width: 44px; height: 44px; display: grid; place-items: center; padding: 0; font: 600 20px/1 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--text); background: var(--panel); border: 1px solid var(--line); border-radius: 50%; box-shadow: 0 4px 14px rgb(0 0 0 / .2); cursor: pointer; opacity: 0; transform: translateY(8px); pointer-events: none; transition: opacity .25s, transform .25s; }
+.jump.on { opacity: .92; transform: none; pointer-events: auto; }
+.jump:hover { opacity: 1; color: var(--accent); }
+body:has(.basket:not([hidden])) .jump { bottom: calc(76px + env(safe-area-inset-bottom)); }  /* above the notes basket */
+@media (prefers-reduced-motion: reduce) { .jump { transition: none; } }
+/* the note sheet: the two paragraphs scroll, the note and its buttons always stay in view */
+.sheet-in { width: min(900px, 100%); max-height: min(70vh, 70dvh); display: flex; flex-direction: column; overflow: hidden; padding: 14px 16px; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 -6px 30px rgb(0 0 0 / .25); }
 .sheet-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
-.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.sheet-head, .sheet textarea, .sheet-actions { flex: none; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; flex: 1 1 auto; min-height: 60px; overflow: auto; overscroll-behavior: contain; }
 @media (max-width: 700px) { .pair { grid-template-columns: 1fr; gap: 6px; } }
 .pair small { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .05em; }
-.pair p { margin: 4px 0 0; font: 16px/1.55 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; max-height: 30vh; overflow: auto; }
+.pair p { margin: 4px 0 0; font: 16px/1.55 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
 .pair .en { color: var(--muted); }
 .pair mark { background: color-mix(in srgb, var(--accent) 30%, transparent); color: inherit; border-radius: 3px; }
-.sheet textarea { width: 100%; margin: 12px 0 0; padding: 8px 10px; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; resize: vertical; }
+.sheet textarea { width: 100%; margin: 12px 0 0; max-height: 25vh; padding: 8px 10px; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; resize: vertical; }
 .sheet-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
 .sheet button, .basket button { min-height: 40px; padding: 6px 14px; font: 600 14px/1.2 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 999px; cursor: pointer; }
 .sheet button.primary, .basket button.primary { color: var(--bg); background: var(--accent); border-color: var(--accent); }
 .sheet button.x, .basket button.x { min-height: 32px; padding: 2px 10px; border: 0; background: none; color: var(--muted); }
+.sheet button.close { width: 44px; height: 44px; min-height: 44px; padding: 0; margin: -6px -8px -6px 0; display: grid; place-items: center; font-size: 22px; line-height: 1; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 50%; }  /* easy to hit, also with a thumb */
+.sheet button.close:hover { color: var(--accent); border-color: var(--accent); }
 .basket { position: fixed; right: 12px; bottom: 12px; z-index: 9; max-width: min(420px, calc(100vw - 24px)); }
 .basket-in { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 6px 24px rgb(0 0 0 / .2); }
 .basket summary { padding: 10px 16px; font-weight: 600; color: var(--accent); cursor: pointer; list-style: none; }
@@ -242,6 +251,30 @@ h1 small { display: block; margin-top: 8px; font-size: 22px; font-weight: 600; c
 # pages read too) and the reading mode: only the text, on the whole screen where the browser allows it (an iPhone
 # does not for a page: there it is the reading mode alone).
 READER_JS = r"""
+(() => { // while scrolling: ↑ to the top when going up, ↓ to the end when going down; gone after a moment of stillness
+  const b = document.createElement("button");
+  b.type = "button"; b.className = "jump";
+  document.body.append(b);
+  let last = scrollY, dir = 0, timer = 0, held = false;
+  const hide = () => { if (!held) b.classList.remove("on"); };
+  addEventListener("scroll", () => {
+    const y = scrollY, d = Math.sign(y - last); last = y;
+    if (!d) return;
+    const room = document.documentElement.scrollHeight - innerHeight;
+    const far = d < 0 ? y > 600 : room - y > 600; // nothing to jump over near the top or the end
+    if (!far) { b.classList.remove("on"); return; }
+    if (d !== dir) { dir = d; b.textContent = d < 0 ? "↑" : "↓"; b.setAttribute("aria-label", d < 0 ? "На початок" : "У кінець"); }
+    b.classList.add("on");
+    clearTimeout(timer); timer = setTimeout(hide, 1500);
+  }, { passive: true });
+  b.addEventListener("pointerenter", () => { held = true; });
+  b.addEventListener("pointerleave", () => { held = false; clearTimeout(timer); timer = setTimeout(hide, 800); });
+  b.addEventListener("click", () => {
+    const smooth = matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+    scrollTo({ top: dir < 0 ? 0 : document.documentElement.scrollHeight, behavior: smooth });
+    b.classList.remove("on");
+  });
+})();
 (() => {
   const tb = document.getElementById("theme"), fb = document.getElementById("full");
   // light or dark: until a reader picks one, the system's; a click picks the other one and keeps it for the whole site
@@ -294,6 +327,7 @@ READER_JS = r"""
   document.addEventListener("keydown", (e) => {
     if (!root.classList.contains("focus") || e.altKey || e.ctrlKey || e.metaKey) return;
     if (/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName) || e.target.isContentEditable) return;
+    if (document.querySelector(".sheet:not([hidden])")) return; // Esc and the arrows belong to the open note first
     if (e.key === "Escape" && !document.fullscreenElement) setFocus(false);
     const a = e.key === "ArrowLeft" ? document.querySelector('.pager a[rel="prev"]')
       : e.key === "ArrowRight" ? document.querySelector('.pager a[rel="next"]') : null;
@@ -370,7 +404,7 @@ JS = r"""
     add.onclick = () => { save([...load(), item()]); getSelection().removeAllRanges(); close(); flash(); };
     const now = el("button", { type: "button", textContent: "✉ Надіслати одразу" });
     now.onclick = () => { location.href = letter([item()]).href; close(); };
-    const shut = el("button", { type: "button", className: "x", textContent: "✕", ariaLabel: "Закрити" });
+    const shut = el("button", { type: "button", className: "x close", textContent: "✕", ariaLabel: "Закрити", title: "Закрити (Esc)" });
     shut.onclick = close;
     sheet.replaceChildren(el("div", { className: "sheet-in" },
       el("div", { className: "sheet-head" }, el("b", {}, `Абзац ${n}`), shut),
@@ -660,6 +694,9 @@ def main() -> None:
             f.unlink()
     if not only:
         STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+        # for the home page's cards ("📖 Читати"): which books can be read online, without a request per book
+        (ROOT / "chapters-index.json").write_text(json.dumps(
+            {i: v.get("chapters", 0) for i, v in sorted(state.items())}, separators=(",", ":")) + "\n", encoding="utf-8")
         write_sitemaps(state)
     # for the upload: what to replace and what to delete in R2 (folders of chapter pages)
     if a.out != ROOT:
