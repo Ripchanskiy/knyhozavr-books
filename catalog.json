@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:56:37+00:00",
+ "generated_at": "2026-12-12T11:56:50+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -5297,7 +5297,7 @@
    "id": "andre-norton-star-born",
    "version": 1,
    "tag": "andre-norton-star-born-v1",
-   "fingerprint": "dc338a546b6a86cf",
+   "fingerprint": "ab412fff8fa06475",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/andre-norton-star-born-v1",
    "date": "2026-12-02T22:34:22Z",
    "title": "Зірконароджені",
@@ -5319,13 +5319,13 @@
      "ext": "epub",
      "name": "andre-norton-star-born.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-star-born-v1/andre-norton-star-born.uk.epub",
-     "size": 717302
+     "size": 717380
     },
     {
      "ext": "md",
      "name": "andre-norton-star-born.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-star-born-v1/andre-norton-star-born.uk.md",
-     "size": 603204
+     "size": 603249
     }
    ],
    "versions": 1,
