@@ -1835,6 +1835,15 @@
   "review": true,
   "tag": "christopher-morley-parnassus-on-wheels-v1"
  },
+ "clark-ashton-smith-short-fiction": {
+  "bytes": 1002944,
+  "chapters": 12,
+  "date": "2026-12-12",
+  "fingerprint": "507bdfcb7de25650",
+  "rel": "clark-ashton-smith/short-fiction",
+  "review": true,
+  "tag": "clark-ashton-smith-short-fiction-v1"
+ },
  "claude-mckay-banjo": {
   "bytes": 2215570,
   "chapters": 25,
@@ -1861,6 +1870,15 @@
   "rel": "confucius/analects",
   "review": true,
   "tag": "confucius-analects-james-legge-v1"
+ },
+ "cordwainer-smith-short-fiction": {
+  "bytes": 424268,
+  "chapters": 3,
+  "date": "2026-12-12",
+  "fingerprint": "a3103896e253a52c",
+  "rel": "cordwainer-smith/short-fiction",
+  "review": true,
+  "tag": "cordwainer-smith-short-fiction-v1"
  },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3977041,
