@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T06:18:23+00:00",
+ "generated_at": "2026-12-12T07:07:49+00:00",
  "books": [
+  {
+   "id": "charles-w-chesnutt-the-conjure-woman",
+   "version": 1,
+   "tag": "charles-w-chesnutt-the-conjure-woman-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/charles-w-chesnutt-the-conjure-woman-v1",
+   "date": "2026-12-12T07:07:48Z",
+   "title": "Чаклунка",
+   "author": "Чарльз В. Чеснат",
+   "original": "Charles W. Chesnutt. The Conjure Woman",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/charles-w-chesnutt/the-conjure-woman",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-w-chesnutt-the-conjure-woman-v1/charles-w-chesnutt-the-conjure-woman.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "charles-w-chesnutt-the-conjure-woman.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-w-chesnutt-the-conjure-woman-v1/charles-w-chesnutt-the-conjure-woman.uk.epub",
+     "size": 564694
+    },
+    {
+     "ext": "md",
+     "name": "charles-w-chesnutt-the-conjure-woman.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-w-chesnutt-the-conjure-woman-v1/charles-w-chesnutt-the-conjure-woman.uk.md",
+     "size": 497967
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Чаклунка» — це збірка фантастичних оповідей, які розповідає Юліус, колишній раб, про життя на сусідніх плантаціях до Громадянської війни. Кожна з них містить елемент магії, чи то виноградна лоза, що прирікає на загибель тих, хто з неї їсть, чи то чоловік, перетворений на дерево, щоб не бути розлученим зі своєю дружиною. Юліусова аудиторія, подружжя, яке щойно переїхало на Південь, щоб вирощувати виноград, слухає з сумішшю співчуття та недовіри. Вони сперечаються про те, чи правду говорить Юліус і чи є в цих історіях глибший сенс. Почергово гумористичні та тривожні, ці оповіді дають несподіваний погляд на реалії рабства.",
+    "Текст примітний тим, що передає вимову Юліуса. Хоча Юліус має деякі стереотипні риси простодушного старого раба, його часто вважають більш кмітливим і складним персонажем. Здається, він розповідає свої історії не лише для розваги слухачів, а й щоб обдурити їх на свою користь.",
+    "Багато з цих оповідань спочатку з’явилися в національних журналах, де здобули широке визнання, перш ніж були зібрані в окремий том у 1899 році. Видавництво не згадувало про расу Чарльза В. Честнатта, та й мало хто міг здогадатися про його африканське походження, спираючись на його зовнішність. Проте Честнатт пишався своєю афроамериканською ідентичністю та був видатним активістом за права чорношкірих. «Чаклунка», його перша книга, вважається важливим раннім твором афроамериканської літератури.",
+    "Це видання містить чотири додаткові історії про Юліуса, які з’являлися в журналах, але не були зібрані за життя Честнатта."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "charles-kingsley-hypatia",
    "version": 1,
