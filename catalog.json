@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T18:35:16+00:00",
+ "generated_at": "2026-12-12T19:07:59+00:00",
  "books": [
+  {
+   "id": "cordwainer-smith-short-fiction",
+   "version": 1,
+   "tag": "cordwainer-smith-short-fiction-v1",
+   "fingerprint": "a3103896e253a52c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/cordwainer-smith-short-fiction-v1",
+   "date": "2026-12-12T19:07:58Z",
+   "title": "Коротка проза",
+   "author": "Кордвейнер Сміт",
+   "original": "Cordwainer Smith. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика",
+    "Оповідання"
+   ],
+   "source": "https://standardebooks.org/ebooks/cordwainer-smith/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/cordwainer-smith-short-fiction-v1/cordwainer-smith-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "cordwainer-smith-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/cordwainer-smith-short-fiction-v1/cordwainer-smith-short-fiction.uk.epub",
+     "size": 778588
+    },
+    {
+     "ext": "md",
+     "name": "cordwainer-smith-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/cordwainer-smith-short-fiction-v1/cordwainer-smith-short-fiction.uk.md",
+     "size": 206436
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Кордвейнер Сміт був одним із псевдонімів Пола Майрона Ентоні Лайнбарґера, офіцера армії США, науковця з питань Східної Азії, однокласника Л. Рона Габбарда, радника та хрещеника Сунь Ятсена, а також експерта з психологічної війни. Його особистість залишалася таємницею до незадовго до його смерті.",
+    "Хоча його творчість була перервана відносно ранньою смертю, його оповідання, переважно про далеке майбутнє, що охоплює тисячоліття «Інструментальності Людства», були номіновані на дві премії «Г’юґо» та одну премію «Неб’юла». Премію «Кордвейнера Сміта за нове відкриття», що має на меті привернути увагу до авторів, які заслуговують на відновлення інтересу, названо на його честь."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "claude-mckay-home-to-harlem",
    "version": 1,
@@ -42,6 +86,50 @@
    "description": [
     "«Додому в Гарлем», перший опублікований роман ямайсько-американського письменника Клода Маккея, розповідає про життя Джейка, афроамериканського вантажника, який вступає до Американських експедиційних сил під час Першої світової війни, перш ніж дезертирувати та повернутися до Гарлема. Повернувшись, Джейк віддається всім чуттєвим насолодам, які може запропонувати Гарлем, зокрема серії сексуальних зв’язків.",
     "Через відверте зображення нічного життя Гарлема роман «Додому в Гарлем» отримав неоднозначну реакцію від інших афроамериканських авторів. Ленгстон Г’юз привітав його як книгу, «яка має подарувати друге дихання негритянській моді», тоді як В. Е. Б. Дюбуа заявив, що «після найбрудніших частин цієї гидоти мені нестерпно хочеться прийняти ванну». Він і досі залишається класичним романом епохи Гарлемського ренесансу."
+   ],
+   "description_lang": "uk"
+  },
+  {
+   "id": "clark-ashton-smith-short-fiction",
+   "version": 1,
+   "tag": "clark-ashton-smith-short-fiction-v1",
+   "fingerprint": "507bdfcb7de25650",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/clark-ashton-smith-short-fiction-v1",
+   "date": "2026-12-12T18:33:11Z",
+   "title": "Коротка проза",
+   "author": "Кларк Ештон Сміт",
+   "original": "Clark Ashton Smith. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/clark-ashton-smith/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/clark-ashton-smith-short-fiction-v1/clark-ashton-smith-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "clark-ashton-smith-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/clark-ashton-smith-short-fiction-v1/clark-ashton-smith-short-fiction.uk.epub",
+     "size": 738428
+    },
+    {
+     "ext": "md",
+     "name": "clark-ashton-smith-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/clark-ashton-smith-short-fiction-v1/clark-ashton-smith-short-fiction.uk.md",
+     "size": 405454
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Кларк Ештон Сміт розпочав свою літературну кар’єру як поет і автор художньої прози. Наприкінці 1920-х він почав писати фантастичні та науково-фантастичні оповідання для дешевих журналів; після його смерті багато його відомих жахливих історій було опубліковано як збірки, зробивши їх доступними для ширшої аудиторії та зрештою закріпивши за ними його славу.",
+    "Хоча на початку своєї кар’єри Сміт написав кілька більш реалістичних історій без жодних надприродних елементів, оповідання в цій збірці здебільшого належать до жанру дивної фантастики. «Кінець історії» розповідає про язичницькі сутності та вигадане місце Аверонь; «Залишений наодинці з Андромедою» описує, як головні герої досліджують незвідану планету. Сміт також писав художню літературу про демонів та інших незвичайних істот, як-от «Жахіття Йондо». Його часте листування з Г. Ф. Лавкрафтом призвело до літературної дружби, яка тривала до смерті останнього, і взаємний вплив очевидний у творчості кожного з них.",
+    "Оповідання, зібрані тут, — це ті, що, як відомо, перейшли у суспільне надбання в США, розташовані в порядку їх першої публікації."
    ],
    "description_lang": "uk"
   },
