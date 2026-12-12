@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T08:33:26+00:00",
+ "generated_at": "2026-12-12T08:52:51+00:00",
  "books": [
+  {
+   "id": "charles-robert-maturin-melmoth-the-wanderer",
+   "version": 1,
+   "tag": "charles-robert-maturin-melmoth-the-wanderer-v1",
+   "fingerprint": "58645b2664170286",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/charles-robert-maturin-melmoth-the-wanderer-v1",
+   "date": "2026-12-12T08:52:51Z",
+   "title": "Мельмот-блукач",
+   "author": "Чарлз Роберт Метьюрін",
+   "original": "Charles Robert Maturin. Melmoth the Wanderer",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Жахи"
+   ],
+   "source": "https://standardebooks.org/ebooks/charles-robert-maturin/melmoth-the-wanderer",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-robert-maturin-melmoth-the-wanderer-v1/charles-robert-maturin-melmoth-the-wanderer.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "charles-robert-maturin-melmoth-the-wanderer.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-robert-maturin-melmoth-the-wanderer-v1/charles-robert-maturin-melmoth-the-wanderer.uk.epub",
+     "size": 1128263
+    },
+    {
+     "ext": "md",
+     "name": "charles-robert-maturin-melmoth-the-wanderer.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-robert-maturin-melmoth-the-wanderer-v1/charles-robert-maturin-melmoth-the-wanderer.uk.md",
+     "size": 2328809
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Готичні романи XVIII та початку XIX століття часто зображують харизматичних лиходіїв і похмурих героїв на кшталт Байрона. Мельмот, таємничий головний герой, є і тим, і тим у цьому, найвідомішому творі Матуріна та одному з останніх класичних готичних романів.",
+    "«Мельмот-блукач» — повільно розгортаючася надприродна історія напруги та жаху, що стежить за грізним, позачасовим Блукачем крізь складну мережу історій в історіях, розказаних його потенційними жертвами та іншими, хто зустрівся на його неприродно довгому шляху. По дорозі оповіді переносять нас з Ірландії XIX століття на утопічні індійські острови, до романтичного замку в англійській провінції XVII століття, до Іспанії часів інквізиції, де людські жахи змагаються з надприродними.",
+    "Вплив Матуріна на сучасний роман жахів можна побачити в пізніших творах, як-от «Дракула», ще один роман, що стежить за своїм головним героєм по всій Європі, водночас вплітаючи оповіді різних оповідачів у портрет таємничої та жахливої постаті."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "charles-w-chesnutt-the-marrow-of-tradition",
    "version": 1,
