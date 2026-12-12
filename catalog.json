@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:53:26+00:00",
+ "generated_at": "2026-12-12T12:54:08+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -857,7 +857,7 @@
    "id": "catherine-louisa-pirkis-short-fiction",
    "version": 1,
    "tag": "catherine-louisa-pirkis-short-fiction-v1",
-   "fingerprint": "d2002429c7b9e593",
+   "fingerprint": "fc85b8ace5874bf0",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/catherine-louisa-pirkis-short-fiction-v1",
    "date": "2026-12-11T07:40:05Z",
    "title": "Коротка проза",
@@ -879,13 +879,13 @@
      "ext": "epub",
      "name": "catherine-louisa-pirkis-short-fiction.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/catherine-louisa-pirkis-short-fiction-v1/catherine-louisa-pirkis-short-fiction.uk.epub",
-     "size": 836553
+     "size": 836627
     },
     {
      "ext": "md",
      "name": "catherine-louisa-pirkis-short-fiction.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/catherine-louisa-pirkis-short-fiction-v1/catherine-louisa-pirkis-short-fiction.uk.md",
-     "size": 800478
+     "size": 800501
     }
    ],
    "versions": 1,
