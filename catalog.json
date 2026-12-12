@@ -1,48 +1,47 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T18:33:11+00:00",
+ "generated_at": "2026-12-12T18:35:16+00:00",
  "books": [
   {
-   "id": "clark-ashton-smith-short-fiction",
+   "id": "claude-mckay-home-to-harlem",
    "version": 1,
-   "tag": "clark-ashton-smith-short-fiction-v1",
-   "fingerprint": "507bdfcb7de25650",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/clark-ashton-smith-short-fiction-v1",
-   "date": "2026-12-12T18:33:11Z",
-   "title": "Коротка проза",
-   "author": "Кларк Ештон Сміт",
-   "original": "Clark Ashton Smith. Short Fiction",
+   "tag": "claude-mckay-home-to-harlem-v1",
+   "fingerprint": "d28d1e3636889614",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/claude-mckay-home-to-harlem-v1",
+   "date": "2026-12-12T18:35:16Z",
+   "title": "Додому в Гарлем",
+   "author": "Клод Маккей",
+   "original": "Claude McKay. Home to Harlem",
    "models": "MamayLM 27B",
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
    "thanks": "",
    "categories": [
-    "Фентезі"
+    "Художня проза"
    ],
-   "source": "https://standardebooks.org/ebooks/clark-ashton-smith/short-fiction",
+   "source": "https://standardebooks.org/ebooks/claude-mckay/home-to-harlem",
    "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/clark-ashton-smith-short-fiction-v1/clark-ashton-smith-short-fiction.uk.cover.jpg",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/claude-mckay-home-to-harlem-v1/claude-mckay-home-to-harlem.uk.cover.jpg",
    "files": [
     {
      "ext": "epub",
-     "name": "clark-ashton-smith-short-fiction.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/clark-ashton-smith-short-fiction-v1/clark-ashton-smith-short-fiction.uk.epub",
-     "size": 738428
+     "name": "claude-mckay-home-to-harlem.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/claude-mckay-home-to-harlem-v1/claude-mckay-home-to-harlem.uk.epub",
+     "size": 406874
     },
     {
      "ext": "md",
-     "name": "clark-ashton-smith-short-fiction.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/clark-ashton-smith-short-fiction-v1/clark-ashton-smith-short-fiction.uk.md",
-     "size": 405454
+     "name": "claude-mckay-home-to-harlem.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/claude-mckay-home-to-harlem-v1/claude-mckay-home-to-harlem.uk.md",
+     "size": 531881
     }
    ],
    "versions": 1,
    "review": true,
    "description": [
-    "Кларк Ештон Сміт розпочав свою літературну кар’єру як поет і автор художньої прози. Наприкінці 1920-х він почав писати фантастичні та науково-фантастичні оповідання для дешевих журналів; після його смерті багато його відомих жахливих історій було опубліковано як збірки, зробивши їх доступними для ширшої аудиторії та зрештою закріпивши за ними його славу.",
-    "Хоча на початку своєї кар’єри Сміт написав кілька більш реалістичних історій без жодних надприродних елементів, оповідання в цій збірці здебільшого належать до жанру дивної фантастики. «Кінець історії» розповідає про язичницькі сутності та вигадане місце Аверонь; «Залишений наодинці з Андромедою» описує, як головні герої досліджують незвідану планету. Сміт також писав художню літературу про демонів та інших незвичайних істот, як-от «Жахіття Йондо». Його часте листування з Г. Ф. Лавкрафтом призвело до літературної дружби, яка тривала до смерті останнього, і взаємний вплив очевидний у творчості кожного з них.",
-    "Оповідання, зібрані тут, — це ті, що, як відомо, перейшли у суспільне надбання в США, розташовані в порядку їх першої публікації."
+    "«Додому в Гарлем», перший опублікований роман ямайсько-американського письменника Клода Маккея, розповідає про життя Джейка, афроамериканського вантажника, який вступає до Американських експедиційних сил під час Першої світової війни, перш ніж дезертирувати та повернутися до Гарлема. Повернувшись, Джейк віддається всім чуттєвим насолодам, які може запропонувати Гарлем, зокрема серії сексуальних зв’язків.",
+    "Через відверте зображення нічного життя Гарлема роман «Додому в Гарлем» отримав неоднозначну реакцію від інших афроамериканських авторів. Ленгстон Г’юз привітав його як книгу, «яка має подарувати друге дихання негритянській моді», тоді як В. Е. Б. Дюбуа заявив, що «після найбрудніших частин цієї гидоти мені нестерпно хочеться прийняти ванну». Він і досі залишається класичним романом епохи Гарлемського ренесансу."
    ],
    "description_lang": "uk"
   },
