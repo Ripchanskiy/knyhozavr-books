@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T22:19:08+00:00",
+ "generated_at": "2026-12-12T22:29:57+00:00",
  "books": [
+  {
+   "id": "clara-reeve-the-old-english-baron",
+   "version": 1,
+   "tag": "clara-reeve-the-old-english-baron-v1",
+   "fingerprint": "f8bc8d97a648b926",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/clara-reeve-the-old-english-baron-v1",
+   "date": "2026-12-12T22:29:57Z",
+   "title": "Старий англійський барон",
+   "author": "Клара Рів",
+   "original": "Clara Reeve. The Old English Baron",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/clara-reeve/the-old-english-baron",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/clara-reeve-the-old-english-baron-v1/clara-reeve-the-old-english-baron.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "clara-reeve-the-old-english-baron.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/clara-reeve-the-old-english-baron-v1/clara-reeve-the-old-english-baron.uk.epub",
+     "size": 448643
+    },
+    {
+     "ext": "md",
+     "name": "clara-reeve-the-old-english-baron.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/clara-reeve-the-old-english-baron-v1/clara-reeve-the-old-english-baron.uk.md",
+     "size": 530786
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Староанглійський барон» починається з повернення сера Філіпа Гарклея до Англії після років служби за кордоном. Він дізнається, що його друг, лорд Артур Лавел, помер, а родинний замок продано барону Фіц-Овену. Серед дітей барона Гарклей звертає увагу на прийомного сина Едмунда, селянина з сусіднього села. Лицар одразу відчуває зв’язок із хлопчиком і пропонує всиновити його. Звідти й починається розповідь, що поєднує в собі пригоди, таємниці, романтику та надприродне, оповідаючи про трагічну долю родини Лавелів.",
+    "«Староанглійський барон» — впливовий ранній готичний роман. Він уперше був опублікований анонімно в 1777 році під назвою «Чемпіон чесноти», а через рік перевиданий під сучасною назвою та іменем автора, Ріва. Написаний як спадкоємець «Замку Отранто» Волпола, роман наслідує подібний сюжет. Він зберігає деякі притаманні жанру прийоми з привидами, але уникає більш фантастичних елементів свого духовного попередника, щоб досягти поставленої Рівом мети — «поєднати найпривабливіші та найцікавіші обставини стародавнього роману й сучасного роману»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "constance-holme-the-splendid-fairing",
    "version": 1,
