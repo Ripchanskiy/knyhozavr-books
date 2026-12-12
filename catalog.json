@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:29:45+00:00",
+ "generated_at": "2026-12-12T11:29:56+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -7328,7 +7328,7 @@
    "id": "walter-white-the-fire-in-the-flint",
    "version": 1,
    "tag": "walter-white-the-fire-in-the-flint-v1",
-   "fingerprint": "7ef832e3809ba771",
+   "fingerprint": "75166207b723bf65",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/walter-white-the-fire-in-the-flint-v1",
    "date": "2026-11-29T06:55:26Z",
    "title": "Вогонь у кремені",
@@ -7350,13 +7350,13 @@
      "ext": "epub",
      "name": "walter-white-the-fire-in-the-flint.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/walter-white-the-fire-in-the-flint-v1/walter-white-the-fire-in-the-flint.uk.epub",
-     "size": 830276
+     "size": 830398
     },
     {
      "ext": "md",
      "name": "walter-white-the-fire-in-the-flint.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/walter-white-the-fire-in-the-flint-v1/walter-white-the-fire-in-the-flint.uk.md",
-     "size": 705043
+     "size": 705139
     }
    ],
    "versions": 1,
