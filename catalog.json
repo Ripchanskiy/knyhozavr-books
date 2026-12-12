@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:37:45+00:00",
+ "generated_at": "2026-12-12T12:38:01+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -3319,7 +3319,7 @@
    "id": "august-strindberg-the-inferno-claud-field",
    "version": 1,
    "tag": "august-strindberg-the-inferno-claud-field-v1",
-   "fingerprint": "197c54de3977c62d",
+   "fingerprint": "433886d82bd78614",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/august-strindberg-the-inferno-claud-field-v1",
    "date": "2026-12-09T16:41:30Z",
    "title": "Пекло",
@@ -3342,13 +3342,13 @@
      "ext": "epub",
      "name": "august-strindberg-the-inferno-claud-field.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/august-strindberg-the-inferno-claud-field-v1/august-strindberg-the-inferno-claud-field.uk.epub",
-     "size": 524119
+     "size": 524164
     },
     {
      "ext": "md",
      "name": "august-strindberg-the-inferno-claud-field.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/august-strindberg-the-inferno-claud-field-v1/august-strindberg-the-inferno-claud-field.uk.md",
-     "size": 429087
+     "size": 429044
     }
    ],
    "versions": 1,
