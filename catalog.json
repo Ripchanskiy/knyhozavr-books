@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:58:45+00:00",
+ "generated_at": "2026-12-12T11:59:48+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -4950,7 +4950,7 @@
    "id": "ann-radcliffe-a-sicilian-romance",
    "version": 1,
    "tag": "ann-radcliffe-a-sicilian-romance-v1",
-   "fingerprint": "36c581d40f8391bc",
+   "fingerprint": "321ebab8ffa89400",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ann-radcliffe-a-sicilian-romance-v1",
    "date": "2026-12-03T05:28:50Z",
    "title": "Сицилійський роман",
@@ -4972,13 +4972,13 @@
      "ext": "epub",
      "name": "ann-radcliffe-a-sicilian-romance.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ann-radcliffe-a-sicilian-romance-v1/ann-radcliffe-a-sicilian-romance.uk.epub",
-     "size": 638786
+     "size": 638943
     },
     {
      "ext": "md",
      "name": "ann-radcliffe-a-sicilian-romance.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ann-radcliffe-a-sicilian-romance-v1/ann-radcliffe-a-sicilian-romance.uk.md",
-     "size": 653940
+     "size": 654077
     }
    ],
    "versions": 1,
