@@ -1,7 +1,54 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T23:08:53+00:00",
+ "generated_at": "2026-12-12T23:28:13+00:00",
  "books": [
+  {
+   "id": "cicely-hamilton-william-an-englishman",
+   "version": 1,
+   "tag": "cicely-hamilton-william-an-englishman-v1",
+   "fingerprint": "a7c4d826adb23076",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/cicely-hamilton-william-an-englishman-v1",
+   "date": "2026-12-12T23:28:13Z",
+   "title": "Вільям — англієць",
+   "author": "Сіселі Гамільтон",
+   "original": "Cicely Hamilton. William—An Englishman",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/cicely-hamilton/william-an-englishman",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/cicely-hamilton-william-an-englishman-v1/cicely-hamilton-william-an-englishman.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "cicely-hamilton-william-an-englishman.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/cicely-hamilton-william-an-englishman-v1/cicely-hamilton-william-an-englishman.uk.epub",
+     "size": 756771
+    },
+    {
+     "ext": "md",
+     "name": "cicely-hamilton-william-an-englishman.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/cicely-hamilton-william-an-englishman-v1/cicely-hamilton-william-an-englishman.uk.md",
+     "size": 602150
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Вільям Таллі — непримітний англійський клерк, який проводить своє буденне й добре впорядковане життя, роблячи те, що йому кажуть інші, і намагаючись відповідати їхнім очікуванням. Але коли його мати раптово помирає, Вільям нарешті вирішує взяти контроль над власним життям і відкрити своє призначення у світі.",
+    "Натхненний порадою колеги, Вільям поринає в політичний активізм і зрештою знайомиться з Ґрізельдою Воткінс, молодою суфражисткою. Вони закохуються одне в одного, одружуються і вирішують провести свій медовий місяць у бельгійських Арденнах влітку 1914 року, подалі від усього і всіх, кого вони знають в Англії.",
+    "З кожним днем дедалі ближче насувається похмура тінь Першої світової війни. Вільям і Ґрізельда, можливо, зазнавали ворожості та переслідувань, виступаючи за свої спільні переконання, але ніщо не могло їх підготувати до жахів війни в чужій країні.",
+    "Сіселі Гамільтон написала роман «Вільям — англієць», спираючись на власний досвід роботи в армійському шпиталі під час Великої війни. Цей твір є роздумами про наївність юності, безглузду жорстокість, породжену конфліктом, і незворотні зміни в житті звичайних людей, які потрапили під перехресний вогонь.",
+    "Вперше опублікований у 1919 році, роман «Вільям — англієць» примітний тим, що є сатиричною критикою, на яку вплинули наслідки Першої світової війни та піднесення нових соціальних і політичних рухів, таких як пацифізм і соціалізм.",
+    "Зрештою, роман став першим лауреатом премії Prix Femina—Vie Heureuse у 1920 році за те, що допоміг проілюструвати дух і характер Англії тогочасним французьким читачам."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "cicely-hamilton-theodore-savage",
    "version": 1,
