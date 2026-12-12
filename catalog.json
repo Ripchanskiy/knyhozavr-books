@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:52:31+00:00",
+ "generated_at": "2026-12-12T12:52:45+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -1210,7 +1210,7 @@
    "id": "carolyn-wells-the-clue",
    "version": 1,
    "tag": "carolyn-wells-the-clue-v1",
-   "fingerprint": "6f78b7a42ef096f7",
+   "fingerprint": "45c704d82e130f4a",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/carolyn-wells-the-clue-v1",
    "date": "2026-12-10T23:41:17Z",
    "title": "Зачіпка",
@@ -1232,13 +1232,13 @@
      "ext": "epub",
      "name": "carolyn-wells-the-clue.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/carolyn-wells-the-clue-v1/carolyn-wells-the-clue.uk.epub",
-     "size": 630273
+     "size": 630328
     },
     {
      "ext": "md",
      "name": "carolyn-wells-the-clue.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/carolyn-wells-the-clue-v1/carolyn-wells-the-clue.uk.md",
-     "size": 616077
+     "size": 616060
     }
    ],
    "versions": 1,
