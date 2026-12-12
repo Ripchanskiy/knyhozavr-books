@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:19:48+00:00",
+ "generated_at": "2026-12-12T12:20:02+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -1122,7 +1122,7 @@
    "id": "anthony-trollope-the-small-house-at-allington",
    "version": 1,
    "tag": "anthony-trollope-the-small-house-at-allington-v1",
-   "fingerprint": "4fb5d08ab281c72f",
+   "fingerprint": "f3ec0dac2e29508e",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-the-small-house-at-allington-v1",
    "date": "2026-12-11T02:36:48Z",
    "title": "Маленький будинок в Олінгтоні",
@@ -1144,13 +1144,13 @@
      "ext": "epub",
      "name": "anthony-trollope-the-small-house-at-allington.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-small-house-at-allington-v1/anthony-trollope-the-small-house-at-allington.uk.epub",
-     "size": 1156287
+     "size": 1156368
     },
     {
      "ext": "md",
      "name": "anthony-trollope-the-small-house-at-allington.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-small-house-at-allington-v1/anthony-trollope-the-small-house-at-allington.uk.md",
-     "size": 2266660
+     "size": 2266646
     }
    ],
    "versions": 1,
@@ -1955,7 +1955,7 @@
    "id": "anthony-trollope-the-prime-minister",
    "version": 1,
    "tag": "anthony-trollope-the-prime-minister-v1",
-   "fingerprint": "d5096c037bd3b646",
+   "fingerprint": "136be4152939dc20",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-the-prime-minister-v1",
    "date": "2026-12-10T13:58:43Z",
    "title": "Прем'єр-міністр",
@@ -1977,13 +1977,13 @@
      "ext": "epub",
      "name": "anthony-trollope-the-prime-minister.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-prime-minister-v1/anthony-trollope-the-prime-minister.uk.epub",
-     "size": 1434733
+     "size": 1434881
     },
     {
      "ext": "md",
      "name": "anthony-trollope-the-prime-minister.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-prime-minister-v1/anthony-trollope-the-prime-minister.uk.md",
-     "size": 2537745
+     "size": 2537664
     }
    ],
    "versions": 1,
