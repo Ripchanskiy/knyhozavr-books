@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:55:38+00:00",
+ "generated_at": "2026-12-12T12:55:56+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -683,7 +683,7 @@
    "id": "charles-brockden-brown-wieland",
    "version": 1,
    "tag": "charles-brockden-brown-wieland-v1",
-   "fingerprint": "7008965d9c8c2ad7",
+   "fingerprint": "72ffe3500c95c06d",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/charles-brockden-brown-wieland-v1",
    "date": "2026-12-11T12:35:29Z",
    "title": "Вільянд",
@@ -706,13 +706,13 @@
      "ext": "epub",
      "name": "charles-brockden-brown-wieland.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-brockden-brown-wieland-v1/charles-brockden-brown-wieland.uk.epub",
-     "size": 793015
+     "size": 793056
     },
     {
      "ext": "md",
      "name": "charles-brockden-brown-wieland.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-brockden-brown-wieland-v1/charles-brockden-brown-wieland.uk.md",
-     "size": 785657
+     "size": 785606
     }
    ],
    "versions": 1,
