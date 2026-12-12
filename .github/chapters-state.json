@@ -1808,6 +1808,15 @@
   "review": true,
   "tag": "christopher-marlowe-edward-ii-v1"
  },
+ "claude-mckay-banjo": {
+  "bytes": 2215570,
+  "chapters": 25,
+  "date": "2026-12-12",
+  "fingerprint": "6d6fd27df859ca15",
+  "rel": "claude-mckay/banjo",
+  "review": true,
+  "tag": "claude-mckay-banjo-v1"
+ },
  "confucius-analects-james-legge": {
   "bytes": 1026766,
   "chapters": 20,
