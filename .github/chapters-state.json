@@ -1503,6 +1503,14 @@
   "review": true,
   "tag": "charles-dickens-martin-chuzzlewit-v1"
  },
+ "charles-dickens-nicholas-nickleby": {
+  "bytes": 7200155,
+  "chapters": 67,
+  "date": "2026-12-12",
+  "rel": "charles-dickens/nicholas-nickleby",
+  "review": true,
+  "tag": "charles-dickens-nicholas-nickleby-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3950431,
   "chapters": 37,
