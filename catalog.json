@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T10:38:08+00:00",
+ "generated_at": "2026-12-12T10:47:40+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -8156,7 +8156,7 @@
    "id": "anonymous-beowulf-john-lesslie-hall",
    "version": 1,
    "tag": "anonymous-beowulf-john-lesslie-hall-v1",
-   "fingerprint": "c04253d23c6fb1cb",
+   "fingerprint": "da8628f012e4d584",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anonymous-beowulf-john-lesslie-hall-v1",
    "date": "2026-11-26T19:54:09Z",
    "title": "Беовульф",
@@ -8178,13 +8178,13 @@
      "ext": "epub",
      "name": "anonymous-beowulf-john-lesslie-hall.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anonymous-beowulf-john-lesslie-hall-v1/anonymous-beowulf-john-lesslie-hall.uk.epub",
-     "size": 408769
+     "size": 412499
     },
     {
      "ext": "md",
      "name": "anonymous-beowulf-john-lesslie-hall.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anonymous-beowulf-john-lesslie-hall-v1/anonymous-beowulf-john-lesslie-hall.uk.md",
-     "size": 268015
+     "size": 269227
     }
    ],
    "versions": 1,
