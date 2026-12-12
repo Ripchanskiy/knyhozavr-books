@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:18:51+00:00",
+ "generated_at": "2026-12-12T12:19:10+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -3934,7 +3934,7 @@
    "id": "anthony-trollope-short-fiction",
    "version": 1,
    "tag": "anthony-trollope-short-fiction-v1",
-   "fingerprint": "807f471ad0ee1b17",
+   "fingerprint": "116a82317f1eb0fd",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-short-fiction-v1",
    "date": "2026-12-09T08:19:49Z",
    "title": "Коротка проза",
@@ -3956,13 +3956,13 @@
      "ext": "epub",
      "name": "anthony-trollope-short-fiction.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-short-fiction-v1/anthony-trollope-short-fiction.uk.epub",
-     "size": 1934748
+     "size": 1934953
     },
     {
      "ext": "md",
      "name": "anthony-trollope-short-fiction.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-short-fiction-v1/anthony-trollope-short-fiction.uk.md",
-     "size": 4336833
+     "size": 4336792
     }
    ],
    "versions": 1,
