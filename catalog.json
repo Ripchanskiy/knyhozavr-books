@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T07:20:07+00:00",
+ "generated_at": "2026-12-12T07:55:00+00:00",
  "books": [
+  {
+   "id": "alexandre-dumas-the-vicomte-de-bragelonne-george",
+   "version": 1,
+   "tag": "alexandre-dumas-the-vicomte-de-bragelonne-george-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/alexandre-dumas-the-vicomte-de-bragelonne-george-v1",
+   "date": "2026-12-12T07:54:59Z",
+   "title": "Віконт де Бражелон",
+   "author": "Олександр Дюма",
+   "original": "Alexandre Dumas. The Vicomte de Bragelonne",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/alexandre-dumas/the-vicomte-de-bragelonne/george-routledge-and-co",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexandre-dumas-the-vicomte-de-bragelonne-george-v1/alexandre-dumas-the-vicomte-de-bragelonne-george.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "alexandre-dumas-the-vicomte-de-bragelonne-george.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexandre-dumas-the-vicomte-de-bragelonne-george-v1/alexandre-dumas-the-vicomte-de-bragelonne-george.uk.epub",
+     "size": 2751127
+    },
+    {
+     "ext": "md",
+     "name": "alexandre-dumas-the-vicomte-de-bragelonne-george.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexandre-dumas-the-vicomte-de-bragelonne-george-v1/alexandre-dumas-the-vicomte-de-bragelonne-george.uk.md",
+     "size": 6604296
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Останній і найдовший з трьох романів Дюма про д’Артаньяна, «Віконт де Бражелон», розповідає про чотирьох мушкетерів — Араміса, Атоса, Портоса і д’Артаньяна — в їхні пізніші роки, і вперше вони приховують один від одного таємниці, якими не діляться.",
+    "Людовік XIV уже дорослий, і регентство його матері добігло кінця. Д’Артаньян досі є його лейтенантом мушкетерів, Атос виховав свого сина Рауля (віконта де Бражелона, згаданого в назві) до повноліття, а Араміс і Портос залучені до таємниці, про яку не йдеться аж до середини роману. Тут є пригоди за участю Карла II Англійського, сина загиблого короля, якого мушкетери не змогли врятувати від Кромвеля у «Двадцяти роках потому», любовні історії з раннього двору Людовіка, інтриги за участю міністрів фінансів Людовіка і, зрештою, вигадане Дюма пояснення багатовікової таємниці щодо невпізнаного в’язня Бастилії.",
+    "Оригінальна французька публікація «Віконта де Бражелона» тривала три роки через обсяг твору. Англійські переклади зазвичай ділили на три, чотири, а іноді й на шість частин; у тритомних виданнях кожен том містив стільки ж слів, як і «Три мушкетери». Це видання подано в одному електронному файлі.",
+    "«Віконт де Бражелон» завершує одну з найвеличніших пригодницьких серій усіх часів. Як і «Три мушкетери», фінальна частина «Віконта де Бражелона» — «Людина в залізній масці» — була неодноразово адаптована для сцени, кіно, телебачення та анімації."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "charles-kingsley-the-water-babies",
    "version": 1,
