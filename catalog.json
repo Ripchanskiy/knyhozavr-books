@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T10:48:53+00:00",
+ "generated_at": "2026-12-12T10:49:06+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -7680,7 +7680,7 @@
    "id": "arthur-conan-doyle-sir-nigel",
    "version": 1,
    "tag": "arthur-conan-doyle-sir-nigel-v1",
-   "fingerprint": "2b38a2f72cc7787e",
+   "fingerprint": "9579a834dc9d58e4",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arthur-conan-doyle-sir-nigel-v1",
    "date": "2026-11-27T19:44:06Z",
    "title": "Сер Найджел",
@@ -7702,13 +7702,13 @@
      "ext": "epub",
      "name": "arthur-conan-doyle-sir-nigel.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-conan-doyle-sir-nigel-v1/arthur-conan-doyle-sir-nigel.uk.epub",
-     "size": 956471
+     "size": 956604
     },
     {
      "ext": "md",
      "name": "arthur-conan-doyle-sir-nigel.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-conan-doyle-sir-nigel-v1/arthur-conan-doyle-sir-nigel.uk.md",
-     "size": 1201149
+     "size": 1201261
     }
    ],
    "versions": 1,
