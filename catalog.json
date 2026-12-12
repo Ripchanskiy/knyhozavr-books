@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:40:40+00:00",
+ "generated_at": "2026-12-12T12:40:52+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -2352,7 +2352,7 @@
    "id": "augustine-of-hippo-the-city-of-god-marcus-dods-g",
    "version": 1,
    "tag": "augustine-of-hippo-the-city-of-god-marcus-dods-g-v1",
-   "fingerprint": "0b5ead8411d3c548",
+   "fingerprint": "659c47582b2daccd",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/augustine-of-hippo-the-city-of-god-marcus-dods-g-v1",
    "date": "2026-12-10T09:13:47Z",
    "title": "Місто Боже",
@@ -2374,13 +2374,13 @@
      "ext": "epub",
      "name": "augustine-of-hippo-the-city-of-god-marcus-dods-g.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/augustine-of-hippo-the-city-of-god-marcus-dods-g-v1/augustine-of-hippo-the-city-of-god-marcus-dods-g.uk.epub",
-     "size": 1771361
+     "size": 1771669
     },
     {
      "ext": "md",
      "name": "augustine-of-hippo-the-city-of-god-marcus-dods-g.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/augustine-of-hippo-the-city-of-god-marcus-dods-g-v1/augustine-of-hippo-the-city-of-god-marcus-dods-g.uk.md",
-     "size": 4077155
+     "size": 4077178
     }
    ],
    "versions": 1,
