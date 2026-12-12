@@ -324,10 +324,10 @@
   "tag": "alexander-berkman-the-bolshevik-myth-v1"
  },
  "alexander-hamilton-john-jay-james-madison-the-fe": {
-  "bytes": 5787296,
+  "bytes": 5787295,
   "chapters": 88,
   "date": "2026-12-02",
-  "fingerprint": "8607ba4b9bd0bf29",
+  "fingerprint": "bf819e9d837859d6",
   "rel": "book/alexander-hamilton-john-jay-james-madison-the-fe",
   "review": true,
   "tag": "alexander-hamilton-john-jay-james-madison-the-fe-v1"
@@ -336,7 +336,7 @@
   "bytes": 2479598,
   "chapters": 23,
   "date": "2026-12-02",
-  "fingerprint": "626a7464fa16a2fd",
+  "fingerprint": "b45866f4e0575b28",
   "rel": "alexander-mackenzie/journals",
   "review": true,
   "tag": "alexander-mackenzie-journals-v1"
@@ -396,19 +396,19 @@
   "tag": "algernon-blackwood-john-silence-stories-v1"
  },
  "algis-budrys-short-fiction": {
-  "bytes": 1398297,
+  "bytes": 1398426,
   "chapters": 10,
   "date": "2026-12-02",
-  "fingerprint": "2c51715152000497",
+  "fingerprint": "b5bf7be075287022",
   "rel": "algis-budrys/short-fiction",
   "review": true,
   "tag": "algis-budrys-short-fiction-v1"
  },
  "ambrose-bierce-can-such-things-be": {
-  "bytes": 2729688,
+  "bytes": 2729764,
   "chapters": 50,
   "date": "2026-12-02",
-  "fingerprint": "d1d9f7ffaa2cd9dd",
+  "fingerprint": "1e294f6d76d98b2c",
   "rel": "ambrose-bierce/can-such-things-be",
   "review": true,
   "tag": "ambrose-bierce-can-such-things-be-v1"
