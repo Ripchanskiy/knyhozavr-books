@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:55:23+00:00",
+ "generated_at": "2026-12-12T12:55:38+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -771,7 +771,7 @@
    "id": "charles-babbage-passages-from-the-life-of-a-phil",
    "version": 1,
    "tag": "charles-babbage-passages-from-the-life-of-a-phil-v1",
-   "fingerprint": "ecbc35affda08840",
+   "fingerprint": "9d7429e0fe1c283b",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/charles-babbage-passages-from-the-life-of-a-phil-v1",
    "date": "2026-12-11T11:16:04Z",
    "title": "З життя філософа",
@@ -793,13 +793,13 @@
      "ext": "epub",
      "name": "charles-babbage-passages-from-the-life-of-a-phil.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-babbage-passages-from-the-life-of-a-phil-v1/charles-babbage-passages-from-the-life-of-a-phil.uk.epub",
-     "size": 1521705
+     "size": 1521835
     },
     {
      "ext": "md",
      "name": "charles-babbage-passages-from-the-life-of-a-phil.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-babbage-passages-from-the-life-of-a-phil-v1/charles-babbage-passages-from-the-life-of-a-phil.uk.md",
-     "size": 1395410
+     "size": 1395424
     }
    ],
    "versions": 1,
