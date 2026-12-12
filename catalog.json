@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:38:19+00:00",
+ "generated_at": "2026-12-12T11:38:35+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -6449,7 +6449,7 @@
    "id": "anthony-trollope-the-way-we-live-now",
    "version": 1,
    "tag": "anthony-trollope-the-way-we-live-now-v1",
-   "fingerprint": "8ef5e23d00dcc2fa",
+   "fingerprint": "aa35fd7b96e5aa53",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-the-way-we-live-now-v1",
    "date": "2026-12-01T05:57:55Z",
    "title": "Як ми живемо тепер",
@@ -6472,13 +6472,13 @@
      "ext": "epub",
      "name": "anthony-trollope-the-way-we-live-now.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-way-we-live-now-v1/anthony-trollope-the-way-we-live-now.uk.epub",
-     "size": 1331112
+     "size": 1331357
     },
     {
      "ext": "md",
      "name": "anthony-trollope-the-way-we-live-now.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-way-we-live-now-v1/anthony-trollope-the-way-we-live-now.uk.md",
-     "size": 3167214
+     "size": 3167331
     }
    ],
    "versions": 1,
