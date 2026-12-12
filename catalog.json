@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:10:15+00:00",
+ "generated_at": "2026-12-12T12:10:29+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -4819,7 +4819,7 @@
    "id": "anna-katharine-green-hand-and-ring",
    "version": 1,
    "tag": "anna-katharine-green-hand-and-ring-v1",
-   "fingerprint": "8d1d7253944d5a7b",
+   "fingerprint": "21ab302ba2cd7e81",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anna-katharine-green-hand-and-ring-v1",
    "date": "2026-12-03T13:03:52Z",
    "title": "Рука і перстень",
@@ -4841,13 +4841,13 @@
      "ext": "epub",
      "name": "anna-katharine-green-hand-and-ring.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-katharine-green-hand-and-ring-v1/anna-katharine-green-hand-and-ring.uk.epub",
-     "size": 1114202
+     "size": 1114532
     },
     {
      "ext": "md",
      "name": "anna-katharine-green-hand-and-ring.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-katharine-green-hand-and-ring-v1/anna-katharine-green-hand-and-ring.uk.md",
-     "size": 1359315
+     "size": 1359186
     }
    ],
    "versions": 1,
