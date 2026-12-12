@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T09:54:31+00:00",
+ "generated_at": "2026-12-12T09:54:41+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -6177,7 +6177,7 @@
    "id": "alain-rene-lesage-gil-blas-tobias-smollett",
    "version": 1,
    "tag": "alain-rene-lesage-gil-blas-tobias-smollett-v1",
-   "fingerprint": "bbc81bfd7ecfb155",
+   "fingerprint": "9bab253a5fea6361",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/alain-rene-lesage-gil-blas-tobias-smollett-v1",
    "date": "2026-12-01T15:31:56Z",
    "title": "Хитромудрий Хіль Блас",
@@ -6199,13 +6199,13 @@
      "ext": "epub",
      "name": "alain-rene-lesage-gil-blas-tobias-smollett.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alain-rene-lesage-gil-blas-tobias-smollett-v1/alain-rene-lesage-gil-blas-tobias-smollett.uk.epub",
-     "size": 1493998
+     "size": 1494177
     },
     {
      "ext": "md",
      "name": "alain-rene-lesage-gil-blas-tobias-smollett.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alain-rene-lesage-gil-blas-tobias-smollett-v1/alain-rene-lesage-gil-blas-tobias-smollett.uk.md",
-     "size": 2904554
+     "size": 2904647
     }
    ],
    "versions": 1,
