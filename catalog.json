@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T15:26:54+00:00",
+ "generated_at": "2026-12-12T16:11:59+00:00",
  "books": [
+  {
+   "id": "confucius-analects-james-legge",
+   "version": 1,
+   "tag": "confucius-analects-james-legge-v1",
+   "fingerprint": "e0c4d7ce60525e07",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/confucius-analects-james-legge-v1",
+   "date": "2026-12-12T16:11:58Z",
+   "title": "Аналекти",
+   "author": "Конфуцій",
+   "original": "Confucius. Analects",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Філософія"
+   ],
+   "source": "https://standardebooks.org/ebooks/confucius/analects/james-legge",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/confucius-analects-james-legge-v1/confucius-analects-james-legge.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "confucius-analects-james-legge.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/confucius-analects-james-legge-v1/confucius-analects-james-legge.uk.epub",
+     "size": 542454
+    },
+    {
+     "ext": "md",
+     "name": "confucius-analects-james-legge.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/confucius-analects-james-legge-v1/confucius-analects-james-legge.uk.md",
+     "size": 263655
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Конфуцій — одна з найвпливовіших постатей у китайській філософії. Його вчення найповніше викладено в «Лунь Юй» — збірці висловлювань, афоризмів та ідей, упорядкованій його учнями після смерті.",
+    "Сучасні дослідження свідчать, що «Лунь Юй» створювався протягом двохсот років, між приблизно 476–221 роками до нашої ери, а найдавніші матеріальні свідчення датуються близько 300 роком до нашої ери. З часом він був визнаний одним із «Чотирьох книг» разом із «П’ятьма класичними творами», які разом утворюють основу конфуціанського канону; цей канон був фундаментом для Імператорських іспитів, китайської системи підготовки та відбору чиновників, яка залишалася в ужитку понад 1300 років, до початку XX століття. Відповідно, протягом понад двох тисячоліть це була одна з найчитаніших книг у Китаї.",
+    "Книга організована у вигляді серії розділів, кожен з яких загалом охоплює окрему тему, але без будь-якої особливої сюжетної лінії. Зміст широко варіюється — від висловлювань, приписуваних Конфуцію його учнями, до описів його повсякденного життя та звичок. Деякі науковці навіть вважають її першою книгою, яка будь-коли записувала життя важливої історичної постаті.",
+    "У ній Конфуцій роз’яснює, на чому зосереджені його вчення: на вихованні чеснот, шанобливості до батьків як основному принципі етичного життя, керівництві з чесністю та повазі до правил пристойності. Ці вчення стали базовими засадами конфуціанства.",
+    "Цей переклад Джеймса Легга, високошанованого шотландського вченого та знавця китайської культури, вперше був опублікований у 1861 році і, можливо, є першим перекладом «Лунь Юя» англійською мовою; він залишався популярним аж до середини XX століття."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "charlotte-bronte-shirley",
    "version": 1,
