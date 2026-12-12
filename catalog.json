@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:35:31+00:00",
+ "generated_at": "2026-12-12T11:35:54+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -6803,7 +6803,7 @@
    "id": "agatha-christie-the-mysterious-affair-at-styles",
    "version": 1,
    "tag": "agatha-christie-the-mysterious-affair-at-styles-v1",
-   "fingerprint": "655e4c53f9547d3e",
+   "fingerprint": "4fb9cf20e1e2ac7b",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/agatha-christie-the-mysterious-affair-at-styles-v1",
    "date": "2026-11-29T20:18:02Z",
    "title": "Таємнича справа в Стайлзі",
@@ -6825,13 +6825,13 @@
      "ext": "epub",
      "name": "agatha-christie-the-mysterious-affair-at-styles.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-mysterious-affair-at-styles-v1/agatha-christie-the-mysterious-affair-at-styles.uk.epub",
-     "size": 804295
+     "size": 804404
     },
     {
      "ext": "md",
      "name": "agatha-christie-the-mysterious-affair-at-styles.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-mysterious-affair-at-styles-v1/agatha-christie-the-mysterious-affair-at-styles.uk.md",
-     "size": 549446
+     "size": 549576
     }
    ],
    "versions": 1,
@@ -6846,7 +6846,7 @@
    "id": "agatha-christie-the-murder-on-the-links",
    "version": 1,
    "tag": "agatha-christie-the-murder-on-the-links-v1",
-   "fingerprint": "10826851500b8075",
+   "fingerprint": "015bedc12089d385",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/agatha-christie-the-murder-on-the-links-v1",
    "date": "2026-11-29T17:25:34Z",
    "title": "Вбивство на полі для гольфу",
@@ -6868,13 +6868,13 @@
      "ext": "epub",
      "name": "agatha-christie-the-murder-on-the-links.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-murder-on-the-links-v1/agatha-christie-the-murder-on-the-links.uk.epub",
-     "size": 607364
+     "size": 607463
     },
     {
      "ext": "md",
      "name": "agatha-christie-the-murder-on-the-links.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-murder-on-the-links-v1/agatha-christie-the-murder-on-the-links.uk.md",
-     "size": 611039
+     "size": 611129
     }
    ],
    "versions": 1,
@@ -6933,7 +6933,7 @@
    "id": "agatha-christie-the-man-in-the-brown-suit",
    "version": 1,
    "tag": "agatha-christie-the-man-in-the-brown-suit-v1",
-   "fingerprint": "d7e67b506120a4cb",
+   "fingerprint": "d8dc73995ffd88c7",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/agatha-christie-the-man-in-the-brown-suit-v1",
    "date": "2026-11-29T12:23:14Z",
    "title": "Чоловік у коричневому костюмі",
@@ -6956,13 +6956,13 @@
      "ext": "epub",
      "name": "agatha-christie-the-man-in-the-brown-suit.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-man-in-the-brown-suit-v1/agatha-christie-the-man-in-the-brown-suit.uk.epub",
-     "size": 721478
+     "size": 721624
     },
     {
      "ext": "md",
      "name": "agatha-christie-the-man-in-the-brown-suit.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-man-in-the-brown-suit-v1/agatha-christie-the-man-in-the-brown-suit.uk.md",
-     "size": 714144
+     "size": 714260
     }
    ],
    "versions": 1,
