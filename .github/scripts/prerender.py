@@ -47,7 +47,9 @@ def book_html(b: dict) -> str:
     if b.get("categories"):
         lines.append(f'<p class="pre-cats">{e(", ".join(b["categories"]))}</p>')
     status = ("Повністю вичитано" + (f": {', '.join(b['reviewers'])}" if b.get("reviewers") else "")
-              if b.get("complete") else f"Машинний переклад ({short_models(b.get('models') or '') or 'мовна модель'}), вичитка триває")
+              if b.get("complete") else "Машинний переклад " + (
+                  "моделлю " + re.sub(r"\s*\(([^()]+)\)", r" \1", short_models(b["models"])) if b.get("models")
+                  else "мовною моделлю") + ", люди його ще вичитують")
     lines.append(f'<p class="pre-status">{e(status)}. Версія {b.get("version", 1)}.</p>')
     files = ", ".join(f'<a href="{e(f["url"])}">{e(f["ext"].upper())}</a> ({size(f.get("size") or 0)})'
                       for f in b.get("files", []))
