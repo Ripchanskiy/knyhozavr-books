@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:57:02+00:00",
+ "generated_at": "2026-12-12T11:57:25+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -5212,7 +5212,7 @@
    "id": "andre-norton-storm-over-warlock",
    "version": 1,
    "tag": "andre-norton-storm-over-warlock-v1",
-   "fingerprint": "9b480827d281e5a3",
+   "fingerprint": "e9143e59848bef86",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/andre-norton-storm-over-warlock-v1",
    "date": "2026-12-03T00:29:25Z",
    "title": "Буря над Варлоком",
@@ -5234,13 +5234,13 @@
      "ext": "epub",
      "name": "andre-norton-storm-over-warlock.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-storm-over-warlock-v1/andre-norton-storm-over-warlock.uk.epub",
-     "size": 690564
+     "size": 690644
     },
     {
      "ext": "md",
      "name": "andre-norton-storm-over-warlock.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-storm-over-warlock-v1/andre-norton-storm-over-warlock.uk.md",
-     "size": 612072
+     "size": 612096
     }
    ],
    "versions": 1,
