@@ -306,19 +306,19 @@
   "tag": "aldous-huxley-point-counter-point-v1"
  },
  "aldous-huxley-those-barren-leaves": {
-  "bytes": 3201442,
+  "bytes": 3202052,
   "chapters": 42,
   "date": "2026-12-02",
-  "fingerprint": "844f56781eb65303",
+  "fingerprint": "11c6a959d79bc5a8",
   "rel": "aldous-huxley/those-barren-leaves",
   "review": true,
   "tag": "aldous-huxley-those-barren-leaves-v1"
  },
  "alexander-berkman-the-bolshevik-myth": {
-  "bytes": 2787139,
+  "bytes": 2787159,
   "chapters": 42,
   "date": "2026-12-02",
-  "fingerprint": "eae40810d9c88022",
+  "fingerprint": "3becf0ca577b673e",
   "rel": "alexander-berkman/the-bolshevik-myth",
   "review": true,
   "tag": "alexander-berkman-the-bolshevik-myth-v1"
