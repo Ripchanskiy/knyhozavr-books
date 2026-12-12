@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T09:46:01+00:00",
+ "generated_at": "2026-12-12T09:47:05+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -8026,7 +8026,7 @@
    "id": "adam-smith-the-wealth-of-nations",
    "version": 1,
    "tag": "adam-smith-the-wealth-of-nations-v1",
-   "fingerprint": "ec59d157ed4d83d9",
+   "fingerprint": "5b6cc9880c812441",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/adam-smith-the-wealth-of-nations-v1",
    "date": "2026-11-27T08:02:24Z",
    "title": "Багатство народів",
@@ -8046,13 +8046,13 @@
      "ext": "epub",
      "name": "adam-smith-the-wealth-of-nations.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/adam-smith-the-wealth-of-nations-v1/adam-smith-the-wealth-of-nations.uk.epub",
-     "size": 1534641
+     "size": 1534752
     },
     {
      "ext": "md",
      "name": "adam-smith-the-wealth-of-nations.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/adam-smith-the-wealth-of-nations-v1/adam-smith-the-wealth-of-nations.uk.md",
-     "size": 4182907
+     "size": 4183008
     }
    ],
    "versions": 1,
