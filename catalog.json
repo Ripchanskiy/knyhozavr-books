@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:58:11+00:00",
+ "generated_at": "2026-12-12T12:58:53+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -412,7 +412,7 @@
    "id": "charles-dickens-martin-chuzzlewit",
    "version": 1,
    "tag": "charles-dickens-martin-chuzzlewit-v1",
-   "fingerprint": "5e4c22009a35f6e0",
+   "fingerprint": "ed17cb45fb4b1169",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/charles-dickens-martin-chuzzlewit-v1",
    "date": "2026-12-12T02:24:09Z",
    "title": "Мартін Чезлвіт",
@@ -437,13 +437,13 @@
      "ext": "epub",
      "name": "charles-dickens-martin-chuzzlewit.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-dickens-martin-chuzzlewit-v1/charles-dickens-martin-chuzzlewit.uk.epub",
-     "size": 1317975
+     "size": 1318112
     },
     {
      "ext": "md",
      "name": "charles-dickens-martin-chuzzlewit.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-dickens-martin-chuzzlewit-v1/charles-dickens-martin-chuzzlewit.uk.md",
-     "size": 3191471
+     "size": 3191519
     }
    ],
    "versions": 1,
