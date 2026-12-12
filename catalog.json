@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:08:47+00:00",
+ "generated_at": "2026-12-12T12:10:15+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -5602,7 +5602,7 @@
    "id": "ameen-rihani-poetry",
    "version": 1,
    "tag": "ameen-rihani-poetry-v1",
-   "fingerprint": "62d4eaa059b8b53e",
+   "fingerprint": "16d8f7ceadd01877",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ameen-rihani-poetry-v1",
    "date": "2026-12-02T13:29:06Z",
    "title": "Поезія",
@@ -5624,13 +5624,13 @@
      "ext": "epub",
      "name": "ameen-rihani-poetry.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ameen-rihani-poetry-v1/ameen-rihani-poetry.uk.epub",
-     "size": 603535
+     "size": 604346
     },
     {
      "ext": "md",
      "name": "ameen-rihani-poetry.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ameen-rihani-poetry-v1/ameen-rihani-poetry.uk.md",
-     "size": 183546
+     "size": 182679
     }
    ],
    "versions": 1,
