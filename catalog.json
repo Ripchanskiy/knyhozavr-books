@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:51:22+00:00",
+ "generated_at": "2026-12-12T12:51:38+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -1517,7 +1517,7 @@
    "id": "carolyn-keene-the-bungalow-mystery",
    "version": 1,
    "tag": "carolyn-keene-the-bungalow-mystery-v1",
-   "fingerprint": "e0232f102a1b8056",
+   "fingerprint": "b372462ad805c7be",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/carolyn-keene-the-bungalow-mystery-v1",
    "date": "2026-12-10T20:13:32Z",
    "title": "Таємниця бунгало",
@@ -1539,13 +1539,13 @@
      "ext": "epub",
      "name": "carolyn-keene-the-bungalow-mystery.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/carolyn-keene-the-bungalow-mystery-v1/carolyn-keene-the-bungalow-mystery.uk.epub",
-     "size": 652237
+     "size": 652276
     },
     {
      "ext": "md",
      "name": "carolyn-keene-the-bungalow-mystery.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/carolyn-keene-the-bungalow-mystery-v1/carolyn-keene-the-bungalow-mystery.uk.md",
-     "size": 370865
+     "size": 370867
     }
    ],
    "versions": 1,
@@ -1605,7 +1605,7 @@
    "id": "calvin-coolidge-the-autobiography-of-calvin-cool",
    "version": 1,
    "tag": "calvin-coolidge-the-autobiography-of-calvin-cool-v1",
-   "fingerprint": "52dffb70e2195b85",
+   "fingerprint": "3e1132239d21bb4c",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/calvin-coolidge-the-autobiography-of-calvin-cool-v1",
    "date": "2026-12-10T18:38:26Z",
    "title": "Автобіографія Калвіна Куліджа",
@@ -1627,13 +1627,13 @@
      "ext": "epub",
      "name": "calvin-coolidge-the-autobiography-of-calvin-cool.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/calvin-coolidge-the-autobiography-of-calvin-cool-v1/calvin-coolidge-the-autobiography-of-calvin-cool.uk.epub",
-     "size": 4256795
+     "size": 4256830
     },
     {
      "ext": "md",
      "name": "calvin-coolidge-the-autobiography-of-calvin-cool.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/calvin-coolidge-the-autobiography-of-calvin-cool-v1/calvin-coolidge-the-autobiography-of-calvin-cool.uk.md",
-     "size": 444685
+     "size": 444680
     }
    ],
    "versions": 1,
