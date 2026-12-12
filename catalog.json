@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T10:02:23+00:00",
+ "generated_at": "2026-12-12T10:06:19+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -8199,7 +8199,7 @@
    "id": "anonymous-sir-gawain-and-the-green-knight-s-o-an",
    "version": 1,
    "tag": "anonymous-sir-gawain-and-the-green-knight-s-o-an-v1",
-   "fingerprint": "7c20d54bb5fc1ee7",
+   "fingerprint": "9ecfe26ba8984bc2",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anonymous-sir-gawain-and-the-green-knight-s-o-an-v1",
    "date": "2026-11-26T19:52:51Z",
    "title": "Сер Ґавейн і Зелений Лицар",
@@ -8221,13 +8221,13 @@
      "ext": "epub",
      "name": "anonymous-sir-gawain-and-the-green-knight-s-o-an.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anonymous-sir-gawain-and-the-green-knight-s-o-an-v1/anonymous-sir-gawain-and-the-green-knight-s-o-an.uk.epub",
-     "size": 650270
+     "size": 651781
     },
     {
      "ext": "md",
      "name": "anonymous-sir-gawain-and-the-green-knight-s-o-an.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anonymous-sir-gawain-and-the-green-knight-s-o-an-v1/anonymous-sir-gawain-and-the-green-knight-s-o-an.uk.md",
-     "size": 369495
+     "size": 370183
     }
    ],
    "versions": 1,
