@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T09:56:51+00:00",
+ "generated_at": "2026-12-12T09:57:12+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -8414,7 +8414,7 @@
    "id": "aeschylus-the-libation-bearers-gilbert-murray",
    "version": 1,
    "tag": "aeschylus-the-libation-bearers-gilbert-murray-v1",
-   "fingerprint": "79bdaa85c1ee23cb",
+   "fingerprint": "5889be69451acaae",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/aeschylus-the-libation-bearers-gilbert-murray-v1",
    "date": "2026-11-26T17:42:25Z",
    "title": "Жертвоприношення",
@@ -8436,13 +8436,13 @@
      "ext": "epub",
      "name": "aeschylus-the-libation-bearers-gilbert-murray.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aeschylus-the-libation-bearers-gilbert-murray-v1/aeschylus-the-libation-bearers-gilbert-murray.uk.epub",
-     "size": 441750
+     "size": 442557
     },
     {
      "ext": "md",
      "name": "aeschylus-the-libation-bearers-gilbert-murray.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aeschylus-the-libation-bearers-gilbert-murray-v1/aeschylus-the-libation-bearers-gilbert-murray.uk.md",
-     "size": 151868
+     "size": 152047
     }
    ],
    "versions": 1,
