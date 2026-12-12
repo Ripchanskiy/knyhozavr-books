@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:45:52+00:00",
+ "generated_at": "2026-12-12T11:46:14+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -5734,7 +5734,7 @@
    "id": "algis-budrys-short-fiction",
    "version": 1,
    "tag": "algis-budrys-short-fiction-v1",
-   "fingerprint": "2c51715152000497",
+   "fingerprint": "b5bf7be075287022",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/algis-budrys-short-fiction-v1",
    "date": "2026-12-02T08:31:12Z",
    "title": "Коротка проза",
@@ -5757,13 +5757,13 @@
      "ext": "epub",
      "name": "algis-budrys-short-fiction.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/algis-budrys-short-fiction-v1/algis-budrys-short-fiction.uk.epub",
-     "size": 710800
+     "size": 710948
     },
     {
      "ext": "md",
      "name": "algis-budrys-short-fiction.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/algis-budrys-short-fiction-v1/algis-budrys-short-fiction.uk.md",
-     "size": 652391
+     "size": 652453
     }
    ],
    "versions": 1,
