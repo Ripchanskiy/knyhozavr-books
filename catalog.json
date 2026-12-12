@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T09:54:41+00:00",
+ "generated_at": "2026-12-12T09:55:34+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -4776,7 +4776,7 @@
    "id": "alexandre-dumas-the-wolf-leader-alfred-allinson",
    "version": 2,
    "tag": "alexandre-dumas-the-wolf-leader-alfred-allinson-v2",
-   "fingerprint": "0a3c4bb506e708c8",
+   "fingerprint": "68b0935abb139a55",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/alexandre-dumas-the-wolf-leader-alfred-allinson-v2",
    "date": "2026-12-04T19:43:50Z",
    "title": "Ватажок вовків",
@@ -4798,13 +4798,13 @@
      "ext": "epub",
      "name": "alexandre-dumas-the-wolf-leader-alfred-allinson.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexandre-dumas-the-wolf-leader-alfred-allinson-v2/alexandre-dumas-the-wolf-leader-alfred-allinson.uk.epub",
-     "size": 726367
+     "size": 726400
     },
     {
      "ext": "md",
      "name": "alexandre-dumas-the-wolf-leader-alfred-allinson.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexandre-dumas-the-wolf-leader-alfred-allinson-v2/alexandre-dumas-the-wolf-leader-alfred-allinson.uk.md",
-     "size": 781295
+     "size": 781277
     }
    ],
    "versions": 2,
