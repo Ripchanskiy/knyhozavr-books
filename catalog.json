@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:51:56+00:00",
+ "generated_at": "2026-12-12T12:52:14+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -1255,7 +1255,7 @@
    "id": "carolyn-keene-the-mystery-at-lilac-inn",
    "version": 1,
    "tag": "carolyn-keene-the-mystery-at-lilac-inn-v1",
-   "fingerprint": "6c821b7a4a831674",
+   "fingerprint": "6d7ce3bc02efee5f",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/carolyn-keene-the-mystery-at-lilac-inn-v1",
    "date": "2026-12-10T21:58:25Z",
    "title": "Таємниця в готелі «Бузкова галявина»",
@@ -1277,13 +1277,13 @@
      "ext": "epub",
      "name": "carolyn-keene-the-mystery-at-lilac-inn.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/carolyn-keene-the-mystery-at-lilac-inn-v1/carolyn-keene-the-mystery-at-lilac-inn.uk.epub",
-     "size": 711596
+     "size": 711648
     },
     {
      "ext": "md",
      "name": "carolyn-keene-the-mystery-at-lilac-inn.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/carolyn-keene-the-mystery-at-lilac-inn-v1/carolyn-keene-the-mystery-at-lilac-inn.uk.md",
-     "size": 373158
+     "size": 373120
     }
    ],
    "versions": 1,
@@ -1341,7 +1341,7 @@
    "id": "carolyn-keene-the-secret-of-the-old-clock",
    "version": 1,
    "tag": "carolyn-keene-the-secret-of-the-old-clock-v1",
-   "fingerprint": "5655b1c90ea8d95a",
+   "fingerprint": "474e4b213bca516e",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/carolyn-keene-the-secret-of-the-old-clock-v1",
    "date": "2026-12-10T21:54:57Z",
    "title": "Таємниця старого годинника",
@@ -1363,13 +1363,13 @@
      "ext": "epub",
      "name": "carolyn-keene-the-secret-of-the-old-clock.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/carolyn-keene-the-secret-of-the-old-clock-v1/carolyn-keene-the-secret-of-the-old-clock.uk.epub",
-     "size": 511180
+     "size": 511228
     },
     {
      "ext": "md",
      "name": "carolyn-keene-the-secret-of-the-old-clock.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/carolyn-keene-the-secret-of-the-old-clock-v1/carolyn-keene-the-secret-of-the-old-clock.uk.md",
-     "size": 391713
+     "size": 391706
     }
    ],
    "versions": 1,
