@@ -1799,6 +1799,15 @@
   "review": true,
   "tag": "charlotte-m-yonge-the-clever-woman-of-the-family-v1"
  },
+ "charlotte-perkins-gilman-herland": {
+  "bytes": 1242583,
+  "chapters": 12,
+  "date": "2026-12-12",
+  "fingerprint": "ebe7549da9d9efec",
+  "rel": "charlotte-perkins-gilman/herland",
+  "review": true,
+  "tag": "charlotte-perkins-gilman-herland-v1"
+ },
  "christopher-marlowe-edward-ii": {
   "bytes": 620652,
   "chapters": 6,
