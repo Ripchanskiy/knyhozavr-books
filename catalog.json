@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:15:44+00:00",
+ "generated_at": "2026-12-12T12:16:00+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -4251,7 +4251,7 @@
    "id": "anthony-trollope-framley-parsonage",
    "version": 1,
    "tag": "anthony-trollope-framley-parsonage-v1",
-   "fingerprint": "55b871a2722d69be",
+   "fingerprint": "66f52ef04e7ac7f2",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-framley-parsonage-v1",
    "date": "2026-12-08T18:14:45Z",
    "title": "Фремлійська парафіяльна резиденція",
@@ -4273,13 +4273,13 @@
      "ext": "epub",
      "name": "anthony-trollope-framley-parsonage.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-framley-parsonage-v1/anthony-trollope-framley-parsonage.uk.epub",
-     "size": 928874
+     "size": 928945
     },
     {
      "ext": "md",
      "name": "anthony-trollope-framley-parsonage.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-framley-parsonage-v1/anthony-trollope-framley-parsonage.uk.md",
-     "size": 1881406
+     "size": 1881380
     }
    ],
    "versions": 1,
