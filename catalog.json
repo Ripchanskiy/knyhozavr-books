@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:56:13+00:00",
+ "generated_at": "2026-12-12T11:56:24+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -5385,7 +5385,7 @@
    "id": "andre-norton-ralestone-luck",
    "version": 1,
    "tag": "andre-norton-ralestone-luck-v1",
-   "fingerprint": "7ca74b71e5e1868c",
+   "fingerprint": "fe5f3d02239107c7",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/andre-norton-ralestone-luck-v1",
    "date": "2026-12-02T20:55:28Z",
    "title": "Ралестонська Доля",
@@ -5407,13 +5407,13 @@
      "ext": "epub",
      "name": "andre-norton-ralestone-luck.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-ralestone-luck-v1/andre-norton-ralestone-luck.uk.epub",
-     "size": 674371
+     "size": 674474
     },
     {
      "ext": "md",
      "name": "andre-norton-ralestone-luck.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-ralestone-luck-v1/andre-norton-ralestone-luck.uk.md",
-     "size": 573162
+     "size": 573281
     }
    ],
    "versions": 1,
