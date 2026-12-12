@@ -1495,6 +1495,14 @@
   "review": true,
   "tag": "charles-dickens-little-dorrit-v1"
  },
+ "charles-dickens-martin-chuzzlewit": {
+  "bytes": 6987633,
+  "chapters": 56,
+  "date": "2026-12-12",
+  "rel": "charles-dickens/martin-chuzzlewit",
+  "review": true,
+  "tag": "charles-dickens-martin-chuzzlewit-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3950431,
   "chapters": 37,
