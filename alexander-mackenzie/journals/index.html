@@ -353,6 +353,7 @@ footer .brand-mini { flex-basis: 100%; text-align: center; font-size: 13px; } /*
 .book-page .credits-thanks { display: inline; }
 .footer-credits a { color: inherit; }
 .mt-note b { color: var(--text); font-weight: 600; }
+.mt-note.gone { border-left: 3px solid var(--accent); }
 .mt-note { margin: 16px 0 0; padding: 10px 14px; font-size: 14px; color: var(--muted); background: var(--panel);
   border: 1px solid var(--line); border-radius: 10px; }
 .toc { margin: 28px 0 0; }
@@ -748,12 +749,19 @@ function authorUrl(slug) {
 function readRoute() {
   const old = new URLSearchParams(location.search).get("book");
   const path = location.pathname.replace(/^\/+|\/+$/g, "");
-  only = ""; author = "";
+  only = ""; author = ""; gone = 0;
   if (old && allBooks.some((b) => b.id === old)) {
     only = old;
     history.replaceState(null, "", bookUrl(allBooks.find((b) => b.id === old))); // show the new address
   } else if (path.includes("/")) {
     only = allBooks.find((b) => bookPath(b) === path)?.id || "";
+    // a chapter page that did not come (Worker over its daily limit, R2 down, not uploaded yet): Pages answers with
+    // this page, so show the book the chapter belongs to instead of the whole list
+    const ch = !only && path.match(/^(.+)\/(\d+)$/);
+    if (ch) {
+      only = allBooks.find((b) => bookPath(b) === ch[1])?.id || "";
+      if (only) gone = Number(ch[2]);
+    }
   } else if (path) {
     author = allBooks.some((b) => authorSlug(b) === path) ? path : "";
   }
@@ -867,6 +875,9 @@ function bookPage(one) {
   const left = cover ? [el("article", { class: "book page-cover", id: one.id }, coverImage(cover.url, `Обкладинка: ${v.title}`))] : [];
   const head = bookInfo(one, "");
   head.className = "book-page-head";
+  if (gone) head.append(el("p", { class: "mt-note gone", role: "status" },
+    el("b", {}, `Розділ ${gone} зараз не відкривається онлайн.`),
+    " Спробуйте трохи згодом або завантажте книжку в EPUB нижче."));
   if (!v.complete) head.append(el("p", { class: "mt-note" },
     el("b", {}, "Машинний переклад"),
     // "MamayLM (27B)" -> "MamayLM 27B", as on the chapter pages
@@ -1116,6 +1127,7 @@ window.addEventListener("resize", () => {
   show();
 });
 let only = "", author = ""; // one book's id / one author's slug, from the address once the books are loaded
+let gone = 0; // the chapter asked for that could not be opened (its book is shown instead)
 const baseTitle = "Книгозавр — класика українською: читати онлайн або EPUB"; // not document.title: a book's page has its own
 
 function showAll() {
