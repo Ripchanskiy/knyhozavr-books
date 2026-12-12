@@ -108,10 +108,10 @@
   "tag": "adam-smith-the-wealth-of-nations-v1"
  },
  "aeschylus-agamemnon-gilbert-murray": {
-  "bytes": 436770,
+  "bytes": 442129,
   "chapters": 3,
   "date": "2026-11-26",
-  "fingerprint": "2867d8c68c8d0b12",
+  "fingerprint": "5e6bdffaa1769417",
   "rel": "aeschylus/agamemnon",
   "review": true,
   "tag": "aeschylus-agamemnon-gilbert-murray-v1"
@@ -126,10 +126,10 @@
   "tag": "aeschylus-the-eumenides-gilbert-murray-v1"
  },
  "aeschylus-the-libation-bearers-gilbert-murray": {
-  "bytes": 309083,
+  "bytes": 313290,
   "chapters": 2,
   "date": "2026-11-26",
-  "fingerprint": "79bdaa85c1ee23cb",
+  "fingerprint": "5889be69451acaae",
   "rel": "aeschylus/the-libation-bearers",
   "review": true,
   "tag": "aeschylus-the-libation-bearers-gilbert-murray-v1"
@@ -360,19 +360,19 @@
   "tag": "alexandre-dumas-the-vicomte-de-bragelonne-george-v1"
  },
  "alexandre-dumas-the-wolf-leader-alfred-allinson": {
-  "bytes": 2074993,
+  "bytes": 2074992,
   "chapters": 25,
   "date": "2026-12-04",
-  "fingerprint": "0a3c4bb506e708c8",
+  "fingerprint": "68b0935abb139a55",
   "rel": "alexandre-dumas/the-wolf-leader",
   "review": true,
   "tag": "alexandre-dumas-the-wolf-leader-alfred-allinson-v2"
  },
  "alexandre-dumas-twenty-years-after-estes-and-lau": {
-  "bytes": 6767477,
+  "bytes": 6767485,
   "chapters": 91,
   "date": "2026-12-11",
-  "fingerprint": "e01eaa144de33a24",
+  "fingerprint": "2e015c6724e04dd1",
   "rel": "alexandre-dumas/twenty-years-after",
   "review": true,
   "tag": "alexandre-dumas-twenty-years-after-estes-and-lau-v1"
