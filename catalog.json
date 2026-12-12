@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T09:58:16+00:00",
+ "generated_at": "2026-12-12T09:58:29+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -7854,7 +7854,7 @@
    "id": "anne-bronte-the-tenant-of-wildfell-hall",
    "version": 1,
    "tag": "anne-bronte-the-tenant-of-wildfell-hall-v1",
-   "fingerprint": "c6f6c6cd4a204326",
+   "fingerprint": "631a71f43fbb904e",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anne-bronte-the-tenant-of-wildfell-hall-v1",
    "date": "2026-11-27T11:27:30Z",
    "title": "Мешканка Вайлфел-Голу",
@@ -7876,13 +7876,13 @@
      "ext": "epub",
      "name": "anne-bronte-the-tenant-of-wildfell-hall.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anne-bronte-the-tenant-of-wildfell-hall-v1/anne-bronte-the-tenant-of-wildfell-hall.uk.epub",
-     "size": 996513
+     "size": 996665
     },
     {
      "ext": "md",
      "name": "anne-bronte-the-tenant-of-wildfell-hall.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anne-bronte-the-tenant-of-wildfell-hall-v1/anne-bronte-the-tenant-of-wildfell-hall.uk.md",
-     "size": 1589460
+     "size": 1589518
     }
    ],
    "versions": 1,
