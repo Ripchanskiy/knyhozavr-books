@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:13:44+00:00",
+ "generated_at": "2026-12-12T12:13:59+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -4516,7 +4516,7 @@
    "id": "anthony-berkeley-the-layton-court-mystery",
    "version": 1,
    "tag": "anthony-berkeley-the-layton-court-mystery-v1",
-   "fingerprint": "1cbdd8bba2a1b3ef",
+   "fingerprint": "a9eaa29d68970fde",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-berkeley-the-layton-court-mystery-v1",
    "date": "2026-12-08T11:34:34Z",
    "title": "Таємниця маєтку Лейтон-Корт",
@@ -4538,13 +4538,13 @@
      "ext": "epub",
      "name": "anthony-berkeley-the-layton-court-mystery.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-berkeley-the-layton-court-mystery-v1/anthony-berkeley-the-layton-court-mystery.uk.epub",
-     "size": 635881
+     "size": 635984
     },
     {
      "ext": "md",
      "name": "anthony-berkeley-the-layton-court-mystery.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-berkeley-the-layton-court-mystery-v1/anthony-berkeley-the-layton-court-mystery.uk.md",
-     "size": 688959
+     "size": 688982
     }
    ],
    "versions": 1,
