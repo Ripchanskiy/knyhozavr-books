@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:20:12+00:00",
+ "generated_at": "2026-12-12T12:20:55+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -1077,7 +1077,7 @@
    "id": "anthony-trollope-the-vicar-of-bullhampton",
    "version": 1,
    "tag": "anthony-trollope-the-vicar-of-bullhampton-v1",
-   "fingerprint": "db54e8f14380dd15",
+   "fingerprint": "cd854d8b635b3e4f",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-the-vicar-of-bullhampton-v1",
    "date": "2026-12-11T03:03:29Z",
    "title": "Вікарій із Булгемптона",
@@ -1099,13 +1099,13 @@
      "ext": "epub",
      "name": "anthony-trollope-the-vicar-of-bullhampton.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-vicar-of-bullhampton-v1/anthony-trollope-the-vicar-of-bullhampton.uk.epub",
-     "size": 1031262
+     "size": 1031464
     },
     {
      "ext": "md",
      "name": "anthony-trollope-the-vicar-of-bullhampton.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-vicar-of-bullhampton-v1/anthony-trollope-the-vicar-of-bullhampton.uk.md",
-     "size": 1834036
+     "size": 1834062
     }
    ],
    "versions": 1,
