@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-11T22:41:37+00:00",
+ "generated_at": "2026-12-12T02:24:09+00:00",
  "books": [
+  {
+   "id": "charles-dickens-martin-chuzzlewit",
+   "version": 1,
+   "tag": "charles-dickens-martin-chuzzlewit-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/charles-dickens-martin-chuzzlewit-v1",
+   "date": "2026-12-12T02:24:09Z",
+   "title": "Мартін Чезлвіт",
+   "author": "Чарльз Дікенс",
+   "original": "Charles Dickens. Martin Chuzzlewit",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Гумор",
+    "Сатира",
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/charles-dickens/martin-chuzzlewit",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-dickens-martin-chuzzlewit-v1/charles-dickens-martin-chuzzlewit.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "charles-dickens-martin-chuzzlewit.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-dickens-martin-chuzzlewit-v1/charles-dickens-martin-chuzzlewit.uk.epub",
+     "size": 1317975
+    },
+    {
+     "ext": "md",
+     "name": "charles-dickens-martin-chuzzlewit.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-dickens-martin-chuzzlewit-v1/charles-dickens-martin-chuzzlewit.uk.md",
+     "size": 3191471
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Старий Мартін Чезлвіт — багатий чоловік, якого мучать проблеми зі здоров’ям. Він бачить у кожному навколо — родичах, друзях і незнайомцях — лише мисливців за його грошима. Він відгородився від суспільства, залишивши при собі лише молоду жінку, Мері, яку виростив як сироту. Він сказав їй, що вона не успадкує від нього нічого, щоб переконатися, що її служба — це щире служіння.",
+    "Молодий Мартін Чезлвіт, на честь якого й названо роман, — онук старого. Він любить свого діда й сам йому любий, аж поки молодий Мартін і Мері не закохуються одне в одного. Старий Мартін одразу ж відрікається від онука й виганяє його з дому. Молодий Мартін тоді наймається учнем до місцевого архітектора, де знайомиться з Томом Пінчем, колишнім студентом, який тепер є у архітектора за попихача.",
+    "Решта роману розповідає про пригоди молодого Мартіна й Тома та звичного для Дікенса розмаїтого гурту другорядних персонажів, як разом, так і окремо, зокрема про невдалу подорож молодого Мартіна до Сполучених Штатів. Ця подорож дає Дікенсу нагоду висміяти американські погляди, як він так часто висміював британські."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "charles-dickens-little-dorrit",
    "version": 1,
