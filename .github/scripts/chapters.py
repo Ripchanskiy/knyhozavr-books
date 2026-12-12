@@ -39,6 +39,7 @@ CACHE = Path(os.environ.get("MD_CACHE") or ROOT / ".md-cache")
 DOC = re.compile(r"<!-- epub document \d+ -->")
 HEADING = re.compile(r"^(#{1,6})\s+(.+?)\s*#*$")
 SERVICE = re.compile(r"^(вихідні дані|колофон|перелік ілюстрацій)$|авторськ", re.I)  # not the book's text
+EPIGRAPH_BLOCKS, EPIGRAPH_CHARS = 10, 1200  # a heading after at most this much (an epigraph) still opens the chapter
 SHORT = 400  # characters of text: a part's title page, a dedication, goes with the next chapter
 MAIL = "hello@knyhozavr.org"
 REVIEW = "https://review.knyhozavr.org/"  # the app: a reader's note links to the chunk there
@@ -64,16 +65,20 @@ def chapters(md: str) -> list[dict]:
         bs = blocks(doc)
         if not bs:
             continue
-        head = HEADING.match(bs[0])
+        # the chapter's heading: first, or after a short epigraph ("The Water-Babies" opens every chapter with one)
+        at = next((i for i, b in enumerate(bs[:EPIGRAPH_BLOCKS]) if HEADING.match(b)), -1)
+        if at > 0 and len(" ".join(bs[:at])) > EPIGRAPH_CHARS:
+            at = -1  # text before it: not an epigraph
+        head = HEADING.match(bs[at]) if at >= 0 else None
         title = head[2].strip() if head else ""
         if title and SERVICE.search(title):
             continue
         if not head or len(" ".join(bs)) < SHORT:
             carry += bs
             continue
-        subtitle = ""
-        if len(bs) > 1 and not HEADING.match(bs[1]) and len(bs[1]) <= 90 and not re.search(r"[.!?…:;»”]$", bs[1]):
-            subtitle = bs[1]  # Standard Ebooks: "## I" and the chapter's title under it
+        subtitle, nxt = "", at + 1
+        if len(bs) > nxt and not HEADING.match(bs[nxt]) and len(bs[nxt]) <= 90 and not re.search(r"[.!?…:;»”]$", bs[nxt]):
+            subtitle = bs[nxt]  # Standard Ebooks: "## I" and the chapter's title under it
         part = next((HEADING.match(b)[2] for b in carry if HEADING.match(b)), "")
         out.append({"title": title, "subtitle": subtitle, "part": part, "blocks": carry + bs})
         carry = []
