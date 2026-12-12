@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:23:46+00:00",
+ "generated_at": "2026-12-12T12:23:59+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -3583,7 +3583,7 @@
    "id": "arnold-bennett-the-grand-babylon-hotel",
    "version": 1,
    "tag": "arnold-bennett-the-grand-babylon-hotel-v1",
-   "fingerprint": "2c1e799cfe14ef10",
+   "fingerprint": "93fb5c4579736cb2",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arnold-bennett-the-grand-babylon-hotel-v1",
    "date": "2026-12-09T14:42:53Z",
    "title": "Гранд-готель «Вавилон»",
@@ -3605,13 +3605,13 @@
      "ext": "epub",
      "name": "arnold-bennett-the-grand-babylon-hotel.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arnold-bennett-the-grand-babylon-hotel-v1/arnold-bennett-the-grand-babylon-hotel.uk.epub",
-     "size": 691250
+     "size": 691308
     },
     {
      "ext": "md",
      "name": "arnold-bennett-the-grand-babylon-hotel.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arnold-bennett-the-grand-babylon-hotel-v1/arnold-bennett-the-grand-babylon-hotel.uk.md",
-     "size": 655244
+     "size": 655197
     }
    ],
    "versions": 1,
