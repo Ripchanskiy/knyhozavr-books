@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T10:47:40+00:00",
+ "generated_at": "2026-12-12T10:48:01+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -8112,7 +8112,7 @@
    "id": "anonymous-barlaam-and-ioasaph-george-ratcliffe-w",
    "version": 1,
    "tag": "anonymous-barlaam-and-ioasaph-george-ratcliffe-w-v1",
-   "fingerprint": "54d1c009e7a17474",
+   "fingerprint": "52e01c114b00a3da",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anonymous-barlaam-and-ioasaph-george-ratcliffe-w-v1",
    "date": "2026-11-26T20:26:11Z",
    "title": "Варлаам та Іоасаф",
@@ -8135,13 +8135,13 @@
      "ext": "epub",
      "name": "anonymous-barlaam-and-ioasaph-george-ratcliffe-w.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anonymous-barlaam-and-ioasaph-george-ratcliffe-w-v1/anonymous-barlaam-and-ioasaph-george-ratcliffe-w.uk.epub",
-     "size": 767367
+     "size": 767457
     },
     {
      "ext": "md",
      "name": "anonymous-barlaam-and-ioasaph-george-ratcliffe-w.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anonymous-barlaam-and-ioasaph-george-ratcliffe-w-v1/anonymous-barlaam-and-ioasaph-george-ratcliffe-w.uk.md",
-     "size": 757479
+     "size": 757585
     }
    ],
    "versions": 1,
