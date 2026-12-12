@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:55:21+00:00",
+ "generated_at": "2026-12-12T11:55:37+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -5472,7 +5472,7 @@
    "id": "andre-norton-key-out-of-time",
    "version": 1,
    "tag": "andre-norton-key-out-of-time-v1",
-   "fingerprint": "8eb27d44d1459811",
+   "fingerprint": "996d40b588fb0d9d",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/andre-norton-key-out-of-time-v1",
    "date": "2026-12-02T18:05:07Z",
    "title": "Ключ поза часом",
@@ -5495,13 +5495,13 @@
      "ext": "epub",
      "name": "andre-norton-key-out-of-time.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-key-out-of-time-v1/andre-norton-key-out-of-time.uk.epub",
-     "size": 669889
+     "size": 669998
     },
     {
      "ext": "md",
      "name": "andre-norton-key-out-of-time.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-key-out-of-time-v1/andre-norton-key-out-of-time.uk.md",
-     "size": 557662
+     "size": 557752
     }
    ],
    "versions": 1,
