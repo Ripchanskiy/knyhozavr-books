@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:48:23+00:00",
+ "generated_at": "2026-12-12T12:48:38+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -1912,7 +1912,7 @@
    "id": "booth-tarkington-alice-adams",
    "version": 1,
    "tag": "booth-tarkington-alice-adams-v1",
-   "fingerprint": "b30cca694d70f67d",
+   "fingerprint": "c89fc1442b13dc8d",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/booth-tarkington-alice-adams-v1",
    "date": "2026-12-10T15:20:48Z",
    "title": "Аліса Адамс",
@@ -1934,13 +1934,13 @@
      "ext": "epub",
      "name": "booth-tarkington-alice-adams.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booth-tarkington-alice-adams-v1/booth-tarkington-alice-adams.uk.epub",
-     "size": 887501
+     "size": 887613
     },
     {
      "ext": "md",
      "name": "booth-tarkington-alice-adams.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booth-tarkington-alice-adams-v1/booth-tarkington-alice-adams.uk.md",
-     "size": 824764
+     "size": 824703
     }
    ],
    "versions": 1,
