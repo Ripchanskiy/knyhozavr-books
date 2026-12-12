@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:35:12+00:00",
+ "generated_at": "2026-12-12T11:35:31+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -6890,7 +6890,7 @@
    "id": "agatha-christie-the-murder-of-roger-ackroyd",
    "version": 1,
    "tag": "agatha-christie-the-murder-of-roger-ackroyd-v1",
-   "fingerprint": "4b7e3033936663b5",
+   "fingerprint": "5b3466599cbf4947",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/agatha-christie-the-murder-of-roger-ackroyd-v1",
    "date": "2026-11-29T15:38:57Z",
    "title": "Вбивство Роджера Екройда",
@@ -6912,13 +6912,13 @@
      "ext": "epub",
      "name": "agatha-christie-the-murder-of-roger-ackroyd.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-murder-of-roger-ackroyd-v1/agatha-christie-the-murder-of-roger-ackroyd.uk.epub",
-     "size": 956717
+     "size": 956831
     },
     {
      "ext": "md",
      "name": "agatha-christie-the-murder-of-roger-ackroyd.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-murder-of-roger-ackroyd-v1/agatha-christie-the-murder-of-roger-ackroyd.uk.md",
-     "size": 672240
+     "size": 672359
     }
    ],
    "versions": 1,
