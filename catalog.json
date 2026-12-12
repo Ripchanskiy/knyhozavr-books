@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:23:12+00:00",
+ "generated_at": "2026-12-12T12:23:46+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -3626,7 +3626,7 @@
    "id": "arnold-bennett-riceyman-steps",
    "version": 1,
    "tag": "arnold-bennett-riceyman-steps-v1",
-   "fingerprint": "f317e3a92a536a16",
+   "fingerprint": "50f0ecc93c65a1ff",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arnold-bennett-riceyman-steps-v1",
    "date": "2026-12-09T14:16:10Z",
    "title": "Райсманові сходинки",
@@ -3648,13 +3648,13 @@
      "ext": "epub",
      "name": "arnold-bennett-riceyman-steps.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arnold-bennett-riceyman-steps-v1/arnold-bennett-riceyman-steps.uk.epub",
-     "size": 886483
+     "size": 886520
     },
     {
      "ext": "md",
      "name": "arnold-bennett-riceyman-steps.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arnold-bennett-riceyman-steps-v1/arnold-bennett-riceyman-steps.uk.md",
-     "size": 932114
+     "size": 932064
     }
    ],
    "versions": 1,
