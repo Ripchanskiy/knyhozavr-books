@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:51:38+00:00",
+ "generated_at": "2026-12-12T12:51:56+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -1298,7 +1298,7 @@
    "id": "carolyn-keene-the-hidden-staircase",
    "version": 1,
    "tag": "carolyn-keene-the-hidden-staircase-v1",
-   "fingerprint": "73362b5609ceb02a",
+   "fingerprint": "2e9afa0c5795e8de",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/carolyn-keene-the-hidden-staircase-v1",
    "date": "2026-12-10T21:57:00Z",
    "title": "Сховані сходи",
@@ -1320,13 +1320,13 @@
      "ext": "epub",
      "name": "carolyn-keene-the-hidden-staircase.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/carolyn-keene-the-hidden-staircase-v1/carolyn-keene-the-hidden-staircase.uk.epub",
-     "size": 708866
+     "size": 708885
     },
     {
      "ext": "md",
      "name": "carolyn-keene-the-hidden-staircase.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/carolyn-keene-the-hidden-staircase-v1/carolyn-keene-the-hidden-staircase.uk.md",
-     "size": 374056
+     "size": 373984
     }
    ],
    "versions": 1,
