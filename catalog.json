@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:58:53+00:00",
+ "generated_at": "2026-12-12T12:59:06+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -367,7 +367,7 @@
    "id": "charles-dickens-nicholas-nickleby",
    "version": 1,
    "tag": "charles-dickens-nicholas-nickleby-v1",
-   "fingerprint": "23a01680e26bd7d1",
+   "fingerprint": "c022a53e87a338e1",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/charles-dickens-nicholas-nickleby-v1",
    "date": "2026-12-12T03:14:13Z",
    "title": "Ніколас Нікльбі",
@@ -389,13 +389,13 @@
      "ext": "epub",
      "name": "charles-dickens-nicholas-nickleby.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-dickens-nicholas-nickleby-v1/charles-dickens-nicholas-nickleby.uk.epub",
-     "size": 1356391
+     "size": 1356457
     },
     {
      "ext": "md",
      "name": "charles-dickens-nicholas-nickleby.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-dickens-nicholas-nickleby-v1/charles-dickens-nicholas-nickleby.uk.md",
-     "size": 3117597
+     "size": 3117621
     }
    ],
    "versions": 1,
