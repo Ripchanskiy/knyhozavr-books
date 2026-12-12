@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:49:37+00:00",
+ "generated_at": "2026-12-12T12:49:52+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -1823,7 +1823,7 @@
    "id": "c-e-montague-disenchantment",
    "version": 1,
    "tag": "c-e-montague-disenchantment-v1",
-   "fingerprint": "51f7c95fb7d2351e",
+   "fingerprint": "f3e1f41391e86b14",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/c-e-montague-disenchantment-v1",
    "date": "2026-12-10T15:55:21Z",
    "title": "Розчарування",
@@ -1845,13 +1845,13 @@
      "ext": "epub",
      "name": "c-e-montague-disenchantment.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-e-montague-disenchantment-v1/c-e-montague-disenchantment.uk.epub",
-     "size": 543536
+     "size": 543620
     },
     {
      "ext": "md",
      "name": "c-e-montague-disenchantment.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-e-montague-disenchantment-v1/c-e-montague-disenchantment.uk.md",
-     "size": 604418
+     "size": 604385
     }
    ],
    "versions": 1,
