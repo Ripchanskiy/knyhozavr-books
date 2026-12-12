@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:56:24+00:00",
+ "generated_at": "2026-12-12T11:56:37+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -5341,7 +5341,7 @@
    "id": "andre-norton-short-fiction",
    "version": 1,
    "tag": "andre-norton-short-fiction-v1",
-   "fingerprint": "fd04b6159711ae52",
+   "fingerprint": "9133a76d8dfb7573",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/andre-norton-short-fiction-v1",
    "date": "2026-12-02T21:31:29Z",
    "title": "Коротка проза",
@@ -5364,13 +5364,13 @@
      "ext": "epub",
      "name": "andre-norton-short-fiction.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-short-fiction-v1/andre-norton-short-fiction.uk.epub",
-     "size": 646100
+     "size": 646170
     },
     {
      "ext": "md",
      "name": "andre-norton-short-fiction.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-short-fiction-v1/andre-norton-short-fiction.uk.md",
-     "size": 234112
+     "size": 234200
     }
    ],
    "versions": 1,
