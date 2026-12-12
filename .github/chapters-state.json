@@ -1826,6 +1826,15 @@
   "review": true,
   "tag": "christopher-marlowe-edward-ii-v1"
  },
+ "christopher-marlowe-the-jew-of-malta": {
+  "bytes": 644416,
+  "chapters": 8,
+  "date": "2026-12-12",
+  "fingerprint": "757a260b9d070253",
+  "rel": "christopher-marlowe/the-jew-of-malta",
+  "review": true,
+  "tag": "christopher-marlowe-the-jew-of-malta-v1"
+ },
  "christopher-morley-parnassus-on-wheels": {
   "bytes": 1019521,
   "chapters": 16,
