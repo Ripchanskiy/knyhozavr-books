@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:54:08+00:00",
+ "generated_at": "2026-12-12T12:54:24+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -814,7 +814,7 @@
    "id": "catherine-louisa-pirkis-the-experiences-of-loved",
    "version": 1,
    "tag": "catherine-louisa-pirkis-the-experiences-of-loved-v1",
-   "fingerprint": "205bcba4d4d8d0cf",
+   "fingerprint": "c4c9db306a996fb6",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/catherine-louisa-pirkis-the-experiences-of-loved-v1",
    "date": "2026-12-11T08:44:37Z",
    "title": "Пригоди Леведей Брук, жінки-детектива",
@@ -836,13 +836,13 @@
      "ext": "epub",
      "name": "catherine-louisa-pirkis-the-experiences-of-loved.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/catherine-louisa-pirkis-the-experiences-of-loved-v1/catherine-louisa-pirkis-the-experiences-of-loved.uk.epub",
-     "size": 922393
+     "size": 922430
     },
     {
      "ext": "md",
      "name": "catherine-louisa-pirkis-the-experiences-of-loved.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/catherine-louisa-pirkis-the-experiences-of-loved-v1/catherine-louisa-pirkis-the-experiences-of-loved.uk.md",
-     "size": 595844
+     "size": 595799
     }
    ],
    "versions": 1,
