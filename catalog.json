@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:57:25+00:00",
+ "generated_at": "2026-12-12T11:57:44+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -5167,7 +5167,7 @@
    "id": "andre-norton-the-defiant-agents",
    "version": 1,
    "tag": "andre-norton-the-defiant-agents-v1",
-   "fingerprint": "3ac1e0d6ec9db04a",
+   "fingerprint": "fc609207c7c1052f",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/andre-norton-the-defiant-agents-v1",
    "date": "2026-12-03T01:42:48Z",
    "title": "Агенти-бунтівники",
@@ -5190,13 +5190,13 @@
      "ext": "epub",
      "name": "andre-norton-the-defiant-agents.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-the-defiant-agents-v1/andre-norton-the-defiant-agents.uk.epub",
-     "size": 857569
+     "size": 857651
     },
     {
      "ext": "md",
      "name": "andre-norton-the-defiant-agents.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-the-defiant-agents-v1/andre-norton-the-defiant-agents.uk.md",
-     "size": 564319
+     "size": 564378
     }
    ],
    "versions": 1,
