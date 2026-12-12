@@ -1790,6 +1790,15 @@
   "review": true,
   "tag": "charlotte-bronte-villette-v1"
  },
+ "confucius-analects-james-legge": {
+  "bytes": 1026766,
+  "chapters": 20,
+  "date": "2026-12-12",
+  "fingerprint": "e0c4d7ce60525e07",
+  "rel": "confucius/analects",
+  "review": true,
+  "tag": "confucius-analects-james-legge-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3977041,
   "chapters": 37,
