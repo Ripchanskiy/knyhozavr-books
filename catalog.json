@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T03:14:13+00:00",
+ "generated_at": "2026-12-12T06:03:59+00:00",
  "books": [
+  {
+   "id": "charles-dickens-the-old-curiosity-shop",
+   "version": 1,
+   "tag": "charles-dickens-the-old-curiosity-shop-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/charles-dickens-the-old-curiosity-shop-v1",
+   "date": "2026-12-12T06:03:58Z",
+   "title": "Старовинна крамниця дивовиж",
+   "author": "Чарльз Дікенс",
+   "original": "Charles Dickens. The Old Curiosity Shop",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/charles-dickens/the-old-curiosity-shop",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-dickens-the-old-curiosity-shop-v1/charles-dickens-the-old-curiosity-shop.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "charles-dickens-the-old-curiosity-shop.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-dickens-the-old-curiosity-shop-v1/charles-dickens-the-old-curiosity-shop.uk.epub",
+     "size": 1133866
+    },
+    {
+     "ext": "md",
+     "name": "charles-dickens-the-old-curiosity-shop.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-dickens-the-old-curiosity-shop-v1/charles-dickens-the-old-curiosity-shop.uk.md",
+     "size": 2052479
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Нелл і її дідусь животіють у маленькій крамничці дивовиж у Лондоні. Попри їхні скрутні обставини, їхнє життя щасливе, адже вони піклуються одне про одного. Але дідусь Нелл приховує таємницю, яка загрожує їхньому існуванню. Коли цю таємницю розкриває лихвар Даніель Квілп, їхнє життя перевертається з ніг на голову, і вони змушені пробиратися через незнайомі місця серед незнайомих людей.",
+    "Спочатку Чарльз Дікенс задумав Нелл і її дідуся для оповідання лише з кількох розділів. Але коли його новий щотижневий журнал не дуже добре продавався через відсутність тривалої сюжетної лінії, він розтягнув ці кілька розділів у розлогу розповідь, яка зрештою зайняла десять місяців. Попри шалений тиск щотижневих термінів, остаточна історія стала його другим за популярністю романом за його життя.",
+    "Дікенс відомий своєю здатністю створювати незабутніх персонажів, і «Крамниця старожитностей» зокрема переповнена колоритними постатями з усіх верств вікторіанського суспільства. Кіт Наблз, Річард Свівелер, місіс Джарлі, Саллі Брас і, звісно, нескінченно жорстокий Квілп відіграють свою роль в історії про маленьку Нелл і її дідуся."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "charles-dickens-nicholas-nickleby",
    "version": 1,
