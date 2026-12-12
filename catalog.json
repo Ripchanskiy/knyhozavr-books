@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:55:56+00:00",
+ "generated_at": "2026-12-12T12:56:25+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -2127,7 +2127,7 @@
    "id": "beatrix-potter-short-fiction",
    "version": 1,
    "tag": "beatrix-potter-short-fiction-v1",
-   "fingerprint": "6c39439ca9d62462",
+   "fingerprint": "e48064628dc4e420",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/beatrix-potter-short-fiction-v1",
    "date": "2026-12-10T12:41:10Z",
    "title": "Коротка проза",
