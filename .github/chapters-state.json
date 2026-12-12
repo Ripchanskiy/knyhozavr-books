@@ -1817,6 +1817,15 @@
   "review": true,
   "tag": "christopher-marlowe-edward-ii-v1"
  },
+ "christopher-morley-parnassus-on-wheels": {
+  "bytes": 1019521,
+  "chapters": 16,
+  "date": "2026-12-12",
+  "fingerprint": "da67db118e25d3f7",
+  "rel": "christopher-morley/parnassus-on-wheels",
+  "review": true,
+  "tag": "christopher-morley-parnassus-on-wheels-v1"
+ },
  "claude-mckay-banjo": {
   "bytes": 2215570,
   "chapters": 25,
