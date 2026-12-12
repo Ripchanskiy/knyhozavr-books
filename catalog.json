@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:42:14+00:00",
+ "generated_at": "2026-12-12T12:42:30+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -2839,7 +2839,7 @@
    "id": "baroness-orczy-the-elusive-pimpernel",
    "version": 1,
    "tag": "baroness-orczy-the-elusive-pimpernel-v1",
-   "fingerprint": "2c894a63469149b3",
+   "fingerprint": "1e32c2a3c4d0dc95",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/baroness-orczy-the-elusive-pimpernel-v1",
    "date": "2026-12-09T21:32:35Z",
    "title": "Елюзивний Пампернікель",
@@ -2862,13 +2862,13 @@
      "ext": "epub",
      "name": "baroness-orczy-the-elusive-pimpernel.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-elusive-pimpernel-v1/baroness-orczy-the-elusive-pimpernel.uk.epub",
-     "size": 596826
+     "size": 596877
     },
     {
      "ext": "md",
      "name": "baroness-orczy-the-elusive-pimpernel.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-elusive-pimpernel-v1/baroness-orczy-the-elusive-pimpernel.uk.md",
-     "size": 813182
+     "size": 813158
     }
    ],
    "versions": 1,
