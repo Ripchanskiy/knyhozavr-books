@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:45:00+00:00",
+ "generated_at": "2026-12-12T11:45:39+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -5777,7 +5777,7 @@
    "id": "alexander-mackenzie-journals",
    "version": 1,
    "tag": "alexander-mackenzie-journals-v1",
-   "fingerprint": "626a7464fa16a2fd",
+   "fingerprint": "b45866f4e0575b28",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/alexander-mackenzie-journals-v1",
    "date": "2026-12-02T06:45:09Z",
    "title": "Щоденники",
@@ -5799,13 +5799,13 @@
      "ext": "epub",
      "name": "alexander-mackenzie-journals.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexander-mackenzie-journals-v1/alexander-mackenzie-journals.uk.epub",
-     "size": 1367885
+     "size": 1367957
     },
     {
      "ext": "md",
      "name": "alexander-mackenzie-journals.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexander-mackenzie-journals-v1/alexander-mackenzie-journals.uk.md",
-     "size": 1117220
+     "size": 1117281
     }
    ],
    "versions": 1,
