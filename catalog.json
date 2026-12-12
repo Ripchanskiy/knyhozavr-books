@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:40:52+00:00",
+ "generated_at": "2026-12-12T12:41:10+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -2532,7 +2532,7 @@
    "id": "baroness-orczy-el-dorado",
    "version": 1,
    "tag": "baroness-orczy-el-dorado-v1",
-   "fingerprint": "649482bca39f88cb",
+   "fingerprint": "bb2f3ac8d1913dd7",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/baroness-orczy-el-dorado-v1",
    "date": "2026-12-10T04:34:20Z",
    "title": "Ельдорадо",
@@ -2555,13 +2555,13 @@
      "ext": "epub",
      "name": "baroness-orczy-el-dorado.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-el-dorado-v1/baroness-orczy-el-dorado.uk.epub",
-     "size": 928314
+     "size": 928366
     },
     {
      "ext": "md",
      "name": "baroness-orczy-el-dorado.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-el-dorado-v1/baroness-orczy-el-dorado.uk.md",
-     "size": 1153444
+     "size": 1153433
     }
    ],
    "versions": 1,
