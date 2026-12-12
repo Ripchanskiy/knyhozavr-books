@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T09:43:49+00:00",
+ "generated_at": "2026-12-12T09:44:05+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -8849,7 +8849,7 @@
    "id": "a-p-herbert-the-house-by-the-river",
    "version": 1,
    "tag": "a-p-herbert-the-house-by-the-river-v1",
-   "fingerprint": "0e1708edf5941c2c",
+   "fingerprint": "c333573b7e2b3366",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/a-p-herbert-the-house-by-the-river-v1",
    "date": "2026-11-26T11:34:58Z",
    "title": "Дім над річкою",
@@ -8871,13 +8871,13 @@
      "ext": "epub",
      "name": "a-p-herbert-the-house-by-the-river.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/a-p-herbert-the-house-by-the-river-v1/a-p-herbert-the-house-by-the-river.uk.epub",
-     "size": 751244
+     "size": 751332
     },
     {
      "ext": "md",
      "name": "a-p-herbert-the-house-by-the-river.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/a-p-herbert-the-house-by-the-river-v1/a-p-herbert-the-house-by-the-river.uk.md",
-     "size": 621682
+     "size": 621756
     }
    ],
    "versions": 1,
@@ -8892,7 +8892,7 @@
    "id": "a-e-w-mason-the-prisoner-in-the-opal",
    "version": 1,
    "tag": "a-e-w-mason-the-prisoner-in-the-opal-v1",
-   "fingerprint": "d6cabc9c3dfd3c36",
+   "fingerprint": "0149a27109c24224",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/a-e-w-mason-the-prisoner-in-the-opal-v1",
    "date": "2026-11-26T11:34:20Z",
    "title": "В’язень в опалі",
@@ -8914,13 +8914,13 @@
      "ext": "epub",
      "name": "a-e-w-mason-the-prisoner-in-the-opal.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/a-e-w-mason-the-prisoner-in-the-opal-v1/a-e-w-mason-the-prisoner-in-the-opal.uk.epub",
-     "size": 1009782
+     "size": 1009896
     },
     {
      "ext": "md",
      "name": "a-e-w-mason-the-prisoner-in-the-opal.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/a-e-w-mason-the-prisoner-in-the-opal-v1/a-e-w-mason-the-prisoner-in-the-opal.uk.md",
-     "size": 954199
+     "size": 954298
     }
    ],
    "versions": 1,
