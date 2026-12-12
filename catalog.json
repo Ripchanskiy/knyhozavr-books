@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:14:13+00:00",
+ "generated_at": "2026-12-12T12:14:25+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -4427,7 +4427,7 @@
    "id": "anthony-hope-the-prisoner-of-zenda",
    "version": 1,
    "tag": "anthony-hope-the-prisoner-of-zenda-v1",
-   "fingerprint": "d97fe53cf977cdd2",
+   "fingerprint": "049c2e3659f341db",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-hope-the-prisoner-of-zenda-v1",
    "date": "2026-12-08T13:24:40Z",
    "title": "В’язень Зенди",
@@ -4449,13 +4449,13 @@
      "ext": "epub",
      "name": "anthony-hope-the-prisoner-of-zenda.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-hope-the-prisoner-of-zenda-v1/anthony-hope-the-prisoner-of-zenda.uk.epub",
-     "size": 644989
+     "size": 645032
     },
     {
      "ext": "md",
      "name": "anthony-hope-the-prisoner-of-zenda.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-hope-the-prisoner-of-zenda-v1/anthony-hope-the-prisoner-of-zenda.uk.md",
-     "size": 510835
+     "size": 510811
     }
    ],
    "versions": 1,
