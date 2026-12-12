@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:34:01+00:00",
+ "generated_at": "2026-12-12T11:34:22+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -6538,7 +6538,7 @@
    "id": "ben-jonson-the-alchemist",
    "version": 1,
    "tag": "ben-jonson-the-alchemist-v1",
-   "fingerprint": "b370a7c9756ec5bb",
+   "fingerprint": "080155a5be051b88",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ben-jonson-the-alchemist-v1",
    "date": "2026-11-30T16:33:07Z",
    "title": "Алхімік",
@@ -6561,13 +6561,13 @@
      "ext": "epub",
      "name": "ben-jonson-the-alchemist.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ben-jonson-the-alchemist-v1/ben-jonson-the-alchemist.uk.epub",
-     "size": 779348
+     "size": 782124
     },
     {
      "ext": "md",
      "name": "ben-jonson-the-alchemist.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ben-jonson-the-alchemist-v1/ben-jonson-the-alchemist.uk.md",
-     "size": 307506
+     "size": 308364
     }
    ],
    "versions": 1,
@@ -7286,7 +7286,7 @@
    "id": "voltairine-de-cleyre-short-fiction",
    "version": 1,
    "tag": "voltairine-de-cleyre-short-fiction-v1",
-   "fingerprint": "f53f3334c9473cdd",
+   "fingerprint": "bb80e84a657a8f9a",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/voltairine-de-cleyre-short-fiction-v1",
    "date": "2026-11-29T06:55:52Z",
    "title": "Коротка проза",
@@ -7308,13 +7308,13 @@
      "ext": "epub",
      "name": "voltairine-de-cleyre-short-fiction.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/voltairine-de-cleyre-short-fiction-v1/voltairine-de-cleyre-short-fiction.uk.epub",
-     "size": 521380
+     "size": 521447
     },
     {
      "ext": "md",
      "name": "voltairine-de-cleyre-short-fiction.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/voltairine-de-cleyre-short-fiction-v1/voltairine-de-cleyre-short-fiction.uk.md",
-     "size": 253442
+     "size": 253523
     }
    ],
    "versions": 1,
