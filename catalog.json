@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T08:52:51+00:00",
+ "generated_at": "2026-12-12T09:43:15+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -8761,7 +8761,7 @@
    "id": "a-e-w-mason-at-the-villa-rose",
    "version": 1,
    "tag": "a-e-w-mason-at-the-villa-rose-v1",
-   "fingerprint": "575be2181e08a8b5",
+   "fingerprint": "3ba0a1a5509733e7",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/a-e-w-mason-at-the-villa-rose-v1",
    "date": "2026-11-26T11:47:20Z",
    "title": "У віллі «Роза»",
@@ -8783,13 +8783,13 @@
      "ext": "epub",
      "name": "a-e-w-mason-at-the-villa-rose.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/a-e-w-mason-at-the-villa-rose-v1/a-e-w-mason-at-the-villa-rose.uk.epub",
-     "size": 536475
+     "size": 536576
     },
     {
      "ext": "md",
      "name": "a-e-w-mason-at-the-villa-rose.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/a-e-w-mason-at-the-villa-rose-v1/a-e-w-mason-at-the-villa-rose.uk.md",
-     "size": 676320
+     "size": 676406
     }
    ],
    "versions": 1,
