@@ -46,7 +46,12 @@ REVIEW = "https://review.knyhozavr.org/"  # the app: a reader's note links to th
 STATE = ROOT / ".github" / "chapters-state.json"  # what R2 holds: {book id: {tag, rel, chapters, date, bytes}}
 SITEMAPS = "sitemap-chapters"  # sitemap-chapters-1.xml, -2.xml, …: chapter addresses (a sitemap takes 50 000)
 PER_SITEMAP = 40_000
-LIMIT = int(float(os.environ.get("R2_LIMIT_BYTES") or 9e9))  # R2's free 10 GB: a new book past this waits
+LIMIT = int(float(os.environ.get("R2_LIMIT_BYTES") or 9e9))
+# Cloudflare Web Analytics, the same snippet as the site's other pages: taken from index.html, so the token lives in
+# one place (it is public: every page carries it). Without it people who read online were not counted at all.
+_BEACON = re.search(r"<script[^>]*static\.cloudflareinsights\.com/beacon[^>]*></script>",
+                    (Path(__file__).resolve().parents[2] / "index.html").read_text(encoding="utf-8"))
+BEACON = _BEACON[0] if _BEACON else ""  # R2's free 10 GB: a new book past this waits
 
 
 # ---------------------------------------------------------------- the MD, cut into chapters
@@ -542,6 +547,7 @@ def chapter_page(b: dict, chs: list[dict], n: int, body: str) -> str:
 <link rel="icon" type="image/png" href="/favicon.png">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")}</script>
 <style>{CSS}</style>
+{BEACON}
 </head>
 <body>
 <div class="wrap">
