@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:54:40+00:00",
+ "generated_at": "2026-12-12T11:55:21+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -5516,7 +5516,7 @@
    "id": "anatole-france-penguin-island-a-w-evans",
    "version": 1,
    "tag": "anatole-france-penguin-island-a-w-evans-v1",
-   "fingerprint": "681ba37d3d50448e",
+   "fingerprint": "364feeafa9ca6725",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anatole-france-penguin-island-a-w-evans-v1",
    "date": "2026-12-02T15:47:18Z",
    "title": "Острів Пінгвінів",
@@ -5538,13 +5538,13 @@
      "ext": "epub",
      "name": "anatole-france-penguin-island-a-w-evans.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anatole-france-penguin-island-a-w-evans-v1/anatole-france-penguin-island-a-w-evans.uk.epub",
-     "size": 780581
+     "size": 780754
     },
     {
      "ext": "md",
      "name": "anatole-france-penguin-island-a-w-evans.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anatole-france-penguin-island-a-w-evans-v1/anatole-france-penguin-island-a-w-evans.uk.md",
-     "size": 807541
+     "size": 807655
     }
    ],
    "versions": 1,
