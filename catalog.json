@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:42:30+00:00",
+ "generated_at": "2026-12-12T12:42:46+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -2795,7 +2795,7 @@
    "id": "baroness-orczy-the-first-sir-percy",
    "version": 1,
    "tag": "baroness-orczy-the-first-sir-percy-v1",
-   "fingerprint": "68583fd2333e83fb",
+   "fingerprint": "c0797c90813ca1da",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/baroness-orczy-the-first-sir-percy-v1",
    "date": "2026-12-09T22:54:38Z",
    "title": "Перший сер Персі",
@@ -2818,13 +2818,13 @@
      "ext": "epub",
      "name": "baroness-orczy-the-first-sir-percy.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-first-sir-percy-v1/baroness-orczy-the-first-sir-percy.uk.epub",
-     "size": 718367
+     "size": 718405
     },
     {
      "ext": "md",
      "name": "baroness-orczy-the-first-sir-percy.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-first-sir-percy-v1/baroness-orczy-the-first-sir-percy.uk.md",
-     "size": 881734
+     "size": 881738
     }
    ],
    "versions": 1,
@@ -2839,7 +2839,7 @@
    "id": "baroness-orczy-the-elusive-pimpernel",
    "version": 1,
    "tag": "baroness-orczy-the-elusive-pimpernel-v1",
-   "fingerprint": "1e32c2a3c4d0dc95",
+   "fingerprint": "2c894a63469149b3",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/baroness-orczy-the-elusive-pimpernel-v1",
    "date": "2026-12-09T21:32:35Z",
    "title": "Елюзивний Пампернікель",
