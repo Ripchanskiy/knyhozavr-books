@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T09:43:15+00:00",
+ "generated_at": "2026-12-12T09:43:34+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -8979,7 +8979,7 @@
    "id": "a-a-milne-the-red-house-mystery",
    "version": 1,
    "tag": "a-a-milne-the-red-house-mystery-v1",
-   "fingerprint": "4b3cf152c1fc9a5e",
+   "fingerprint": "e1cde1688154540b",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/a-a-milne-the-red-house-mystery-v1",
    "date": "2026-11-26T08:59:21Z",
    "title": "Таємниця Червоного будинку",
@@ -9001,13 +9001,13 @@
      "ext": "epub",
      "name": "a-a-milne-the-red-house-mystery.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/a-a-milne-the-red-house-mystery-v1/a-a-milne-the-red-house-mystery.uk.epub",
-     "size": 673190
+     "size": 673267
     },
     {
      "ext": "md",
      "name": "a-a-milne-the-red-house-mystery.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/a-a-milne-the-red-house-mystery-v1/a-a-milne-the-red-house-mystery.uk.md",
-     "size": 566603
+     "size": 566639
     }
    ],
    "versions": 1,
