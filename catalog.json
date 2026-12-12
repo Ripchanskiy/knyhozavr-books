@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:12:01+00:00",
+ "generated_at": "2026-12-12T12:13:44+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -4690,13 +4690,13 @@
    "id": "anna-katharine-green-the-sword-of-damocles",
    "version": 1,
    "tag": "anna-katharine-green-the-sword-of-damocles-v1",
-   "fingerprint": "644b306a1ead9517",
+   "fingerprint": "b8a84119273db976",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anna-katharine-green-the-sword-of-damocles-v1",
    "date": "2026-12-08T03:52:17Z",
    "title": "Меч Дамоклів",
    "author": "Енна Кетрін Ґрін",
    "original": "Anna Katharine Green. The Sword of Damocles",
-   "models": "MamayLM 12B",
+   "models": "MamayLM 12B, MamayLM 27B",
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
@@ -4712,13 +4712,13 @@
      "ext": "epub",
      "name": "anna-katharine-green-the-sword-of-damocles.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-katharine-green-the-sword-of-damocles-v1/anna-katharine-green-the-sword-of-damocles.uk.epub",
-     "size": 1095390
+     "size": 1095550
     },
     {
      "ext": "md",
      "name": "anna-katharine-green-the-sword-of-damocles.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-katharine-green-the-sword-of-damocles-v1/anna-katharine-green-the-sword-of-damocles.uk.md",
-     "size": 1316874
+     "size": 1316257
     }
    ],
    "versions": 1,
