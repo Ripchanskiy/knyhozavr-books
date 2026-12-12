@@ -225,37 +225,37 @@
   "tag": "agatha-christie-the-mysterious-affair-at-styles-v1"
  },
  "agatha-christie-the-mystery-of-the-blue-train": {
-  "bytes": 2266845,
+  "bytes": 2266837,
   "chapters": 36,
   "date": "2026-11-30",
-  "fingerprint": "f6cc505feb9b7f6e",
+  "fingerprint": "ede495049e10ce79",
   "rel": "agatha-christie/the-mystery-of-the-blue-train",
   "review": true,
   "tag": "agatha-christie-the-mystery-of-the-blue-train-v1"
  },
  "agatha-christie-the-secret-adversary": {
-  "bytes": 2143338,
+  "bytes": 2143377,
   "chapters": 29,
   "date": "2026-11-30",
-  "fingerprint": "a277d2b8beb575ad",
+  "fingerprint": "29099936af2b7f2c",
   "rel": "agatha-christie/the-secret-adversary",
   "review": true,
   "tag": "agatha-christie-the-secret-adversary-v1"
  },
  "agatha-christie-the-secret-of-chimneys": {
-  "bytes": 2213771,
+  "bytes": 2213772,
   "chapters": 31,
   "date": "2026-11-30",
-  "fingerprint": "61ca2d587499317b",
+  "fingerprint": "b914d085d0f41955",
   "rel": "agatha-christie/the-secret-of-chimneys",
   "review": true,
   "tag": "agatha-christie-the-secret-of-chimneys-v1"
  },
  "agatha-christie-the-seven-dials-mystery": {
-  "bytes": 2161310,
+  "bytes": 2161312,
   "chapters": 34,
   "date": "2026-11-30",
-  "fingerprint": "33dbe6df601c096e",
+  "fingerprint": "8a38cd924a15a9e6",
   "rel": "agatha-christie/the-seven-dials-mystery",
   "review": true,
   "tag": "agatha-christie-the-seven-dials-mystery-v1"
@@ -1836,10 +1836,10 @@
   "tag": "william-hope-hodgson-the-night-land-v1"
  },
  "william-james-the-varieties-of-religious-experie": {
-  "bytes": 3466492,
+  "bytes": 3466693,
   "chapters": 17,
   "date": "2026-12-01",
-  "fingerprint": "e8a3a486d0127249",
+  "fingerprint": "4ec4999444eef38d",
   "rel": "william-james/the-varieties-of-religious-experience",
   "review": true,
   "tag": "william-james-the-varieties-of-religious-experie-v1"
