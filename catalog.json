@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:44:23+00:00",
+ "generated_at": "2026-12-12T12:46:27+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -2222,7 +2222,7 @@
    "id": "bertrand-russell-roads-to-freedom",
    "version": 1,
    "tag": "bertrand-russell-roads-to-freedom-v1",
-   "fingerprint": "e3cdd91de463eb50",
+   "fingerprint": "29e37f0e78b5c87b",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/bertrand-russell-roads-to-freedom-v1",
    "date": "2026-12-10T12:18:15Z",
    "title": "Шляхи до свободи",
@@ -2244,13 +2244,13 @@
      "ext": "epub",
      "name": "bertrand-russell-roads-to-freedom.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/bertrand-russell-roads-to-freedom-v1/bertrand-russell-roads-to-freedom.uk.epub",
-     "size": 750088
+     "size": 750131
     },
     {
      "ext": "md",
      "name": "bertrand-russell-roads-to-freedom.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/bertrand-russell-roads-to-freedom-v1/bertrand-russell-roads-to-freedom.uk.md",
-     "size": 546824
+     "size": 546772
     }
    ],
    "versions": 1,
