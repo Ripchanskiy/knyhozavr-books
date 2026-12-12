@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:20:55+00:00",
+ "generated_at": "2026-12-12T12:22:28+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -1055,13 +1055,7 @@
      "ext": "epub",
      "name": "apsley-cherry-garrard-the-worst-journey-in-the-w.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/apsley-cherry-garrard-the-worst-journey-in-the-w-v1/apsley-cherry-garrard-the-worst-journey-in-the-w.uk.epub",
-     "size": 3662027
-    },
-    {
-     "ext": "md",
-     "name": "apsley-cherry-garrard-the-worst-journey-in-the-w.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/apsley-cherry-garrard-the-worst-journey-in-the-w-v1/apsley-cherry-garrard-the-worst-journey-in-the-w.uk.md",
-     "size": 2320109
+     "size": 3662171
     }
    ],
    "versions": 1,
@@ -3850,7 +3844,7 @@
    "id": "archibald-alexander-a-day-at-a-time",
    "version": 1,
    "tag": "archibald-alexander-a-day-at-a-time-v1",
-   "fingerprint": "10a9573d0128dd88",
+   "fingerprint": "ed7079128ebd93e6",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/archibald-alexander-a-day-at-a-time-v1",
    "date": "2026-12-09T10:42:57Z",
    "title": "День за днем",
@@ -3870,13 +3864,13 @@
      "ext": "epub",
      "name": "archibald-alexander-a-day-at-a-time.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/archibald-alexander-a-day-at-a-time-v1/archibald-alexander-a-day-at-a-time.uk.epub",
-     "size": 562735
+     "size": 562903
     },
     {
      "ext": "md",
      "name": "archibald-alexander-a-day-at-a-time.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/archibald-alexander-a-day-at-a-time-v1/archibald-alexander-a-day-at-a-time.uk.md",
-     "size": 365348
+     "size": 365289
     }
    ],
    "versions": 1,
