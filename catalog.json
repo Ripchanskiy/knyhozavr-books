@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T10:06:19+00:00",
+ "generated_at": "2026-12-12T10:38:08+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -7940,7 +7940,7 @@
    "id": "alfred-lord-tennyson-idylls-of-the-king",
    "version": 1,
    "tag": "alfred-lord-tennyson-idylls-of-the-king-v1",
-   "fingerprint": "b741c2f5bf9b414d",
+   "fingerprint": "c1af641e931cc1e5",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/alfred-lord-tennyson-idylls-of-the-king-v1",
    "date": "2026-11-27T08:15:43Z",
    "title": "Ідилії Короля",
@@ -7963,13 +7963,13 @@
      "ext": "epub",
      "name": "alfred-lord-tennyson-idylls-of-the-king.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alfred-lord-tennyson-idylls-of-the-king-v1/alfred-lord-tennyson-idylls-of-the-king.uk.epub",
-     "size": 911211
+     "size": 919324
     },
     {
      "ext": "md",
      "name": "alfred-lord-tennyson-idylls-of-the-king.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alfred-lord-tennyson-idylls-of-the-king-v1/alfred-lord-tennyson-idylls-of-the-king.uk.md",
-     "size": 825341
+     "size": 823993
     }
    ],
    "versions": 1,
