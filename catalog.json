@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:19:24+00:00",
+ "generated_at": "2026-12-12T12:19:48+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -2308,7 +2308,7 @@
    "id": "anthony-trollope-the-last-chronicle-of-barset",
    "version": 1,
    "tag": "anthony-trollope-the-last-chronicle-of-barset-v1",
-   "fingerprint": "0b19fe0a6e4270a6",
+   "fingerprint": "b80af802cce0decc",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-the-last-chronicle-of-barset-v1",
    "date": "2026-12-10T10:51:50Z",
    "title": "Останній літопис Барсета",
@@ -2330,13 +2330,13 @@
      "ext": "epub",
      "name": "anthony-trollope-the-last-chronicle-of-barset.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-last-chronicle-of-barset-v1/anthony-trollope-the-last-chronicle-of-barset.uk.epub",
-     "size": 1430275
+     "size": 1430442
     },
     {
      "ext": "md",
      "name": "anthony-trollope-the-last-chronicle-of-barset.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-last-chronicle-of-barset-v1/anthony-trollope-the-last-chronicle-of-barset.uk.md",
-     "size": 3050165
+     "size": 3050107
     }
    ],
    "versions": 1,
