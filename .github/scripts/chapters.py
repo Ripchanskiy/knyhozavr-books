@@ -80,7 +80,8 @@ def chapters(md: str) -> list[dict]:
         if len(bs) > nxt and not HEADING.match(bs[nxt]) and len(bs[nxt]) <= 90 and not re.search(r"[.!?…:;»”]$", bs[nxt]):
             subtitle = bs[nxt]  # Standard Ebooks: "## I" and the chapter's title under it
         part = next((HEADING.match(b)[2] for b in carry if HEADING.match(b)), "")
-        out.append({"title": title, "subtitle": subtitle, "part": part, "blocks": carry + bs})
+        out.append({"title": title, "subtitle": subtitle, "part": part, "blocks": carry + bs,
+                    "epigraph": (len(carry), len(carry) + max(at, 0))})  # blocks [from, to): the motto above the heading
         carry = []
     if carry and out:
         out[-1]["blocks"] += carry
@@ -122,6 +123,7 @@ def render(ch: dict, align: Aligner | None = None, found: dict | None = None) ->
     With `align`, `found` gets {paragraph number: {k, en}} for the paragraphs the map has."""
     out, k = [], 0  # k numbers the paragraphs, so a report or a link can point at one: #p-12
     own = next((i for i, b in enumerate(ch["blocks"]) if HEADING.match(b) and HEADING.match(b)[2] == ch["title"]), -1)
+    epi, ep = False, ch.get("epigraph", (0, 0))  # inside the epigraph: a motto set above the chapter's heading
     for i, b in enumerate(ch["blocks"]):
         row = align.find(b) if align else None
         if i == own or (ch["subtitle"] and i == own + 1 and b == ch["subtitle"]):
@@ -129,6 +131,10 @@ def render(ch: dict, align: Aligner | None = None, found: dict | None = None) ->
         if ch["part"] and HEADING.match(b) and HEADING.match(b)[2] == ch["part"]:
             continue  # shown above the title
         m = HEADING.match(b)
+        want = ep[0] <= i < ep[1] and not m
+        if want != epi:
+            out.append('<div class="epigraph">' if want else "</div>")
+            epi = want
         if m:
             out.append(f"<h2>{inline(m[2])}</h2>")
         elif b.startswith(">"):
@@ -138,9 +144,16 @@ def render(ch: dict, align: Aligner | None = None, found: dict | None = None) ->
             out.append(f'<blockquote id="p-{k}">{inline(re.sub(r"^> ?", "", b, flags=re.M))}</blockquote>')
         else:
             k += 1
-            out.append(f'<p id="p-{k}">{inline(b)}</p>')
+            cls = ""
+            if epi and re.fullmatch(r"[⋮…*· ]+", b):
+                cls = ' class="gap"'  # lines left out of the quoted poem
+            elif epi and i + 1 == ep[1] and len(b) <= 80 and not re.search(r"[.!?…:;,]$", b) and not b.startswith(("«", "„", '"')):
+                cls = ' class="by"'  # the quote's author: "Вордсворт"
+            out.append(f'<p id="p-{k}"{cls}>{inline(b)}</p>')
         if row and found is not None and not m:
             found[k] = {"k": row["k"], "en": row["en"]}
+    if epi:
+        out.append("</div>")
     return "\n".join(out)
 
 
@@ -205,6 +218,11 @@ h1 small { display: block; margin-top: 8px; font-size: 22px; font-weight: 600; c
 .text p { margin: 0 0 .9em; }
 .text h2 { margin: 1.6em 0 .6em; font-size: 22px; }
 .text blockquote { margin: 0 0 .9em; padding-left: 16px; border-left: 3px solid var(--line); color: var(--muted); }
+.epigraph { margin: 0 0 2em auto; max-width: 30em; padding-left: 1.2em; font-size: .9em; font-style: italic; color: var(--muted); border-left: 2px solid var(--line); }
+.epigraph p { margin: 0 0 .6em; }
+.epigraph .by { font-style: normal; font-variant: small-caps; letter-spacing: .03em; text-align: right; margin-bottom: 1.2em; }
+.epigraph .by::before { content: "— "; }
+.epigraph .gap { text-align: center; font-style: normal; }
 .pager { display: flex; justify-content: space-between; gap: 12px; margin: 32px 0 0; padding: 16px 0; border-top: 1px solid var(--line); flex-wrap: wrap; }
 .pager a, .pager span { min-height: 44px; display: inline-flex; align-items: center; }
 .pager .off { color: var(--muted); }
