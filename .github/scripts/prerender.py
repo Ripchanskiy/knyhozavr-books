@@ -1,4 +1,4 @@
-"""Put the book list into index.html as plain HTML, and write sitemap.xml and robots.txt.
+"""Put the book list into index.html as plain HTML, and write sitemap.xml, robots.txt and llms.txt.
 
 The page draws its books with JavaScript from catalog.json. Search engines and AI readers (Google's AI answers,
 ChatGPT, link previews) often do not run JavaScript, so they saw only "Завантаження…". Now the same list is in the
@@ -251,6 +251,52 @@ def sitemap(books: list[dict], updated: str) -> str:
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + rows + "\n</urlset>\n")
 
 
+def llms_txt(books: list[dict], updated: str) -> str:
+    """llms.txt (llmstxt.org): what the site is and every book with its address, in Markdown, for AI assistants
+    that read one file instead of crawling the site. Written from catalog.json, so it is never out of date."""
+    chapters = ROOT / "chapters-index.json"
+    online = json.loads(chapters.read_text(encoding="utf-8")) if chapters.exists() else {}
+    authors = sorted(by_author(books).values(), key=lambda bs: (bs[0].get("author") or "").casefold())
+    lines = [
+        "# Книгозавр",
+        "",
+        "> Безкоштовна бібліотека світової класики українською: книжки в суспільному надбанні (переважно зі",
+        "> Standard Ebooks), перекладені мовною моделлю MamayLM і вичитувані людьми. Читати онлайн по розділах або",
+        "> завантажити EPUB і Markdown, без реєстрації й реклами.",
+        "",
+        "Free Ukrainian translations of public-domain classics: read online by chapter or download EPUB/Markdown.",
+        "",
+        f"- Книжок: {len(books)}, авторів: {len(authors)}; оновлено {updated}.",
+        "- Переклад машинний (MamayLM, модель для української від INSAIT). Біля кожної книжки сказано, чи її вже",
+        "  повністю вичитали люди; кожна нова версія містить схвалені правки.",
+        "- Оригінали в суспільному надбанні; переклади вільні (CC0), їх можна читати, копіювати й поширювати.",
+        "- Адреси: книжка `/<автор>/<книжка>/`, розділ `/<автор>/<книжка>/<номер>/`, автор `/<автор>/`.",
+        "",
+        "## Головне",
+        "",
+        f"- [Усі книжки]({SITE}): пошук за назвою, автором і жанром",
+        f"- [Каталог у JSON]({SITE}catalog.json): назва, автор, оригінал, жанри, версія, файли кожної книжки",
+        f"- [Нові книжки в Telegram](https://t.me/knyhozavr)",
+        "- Помилка в перекладі чи питання: hello@knyhozavr.org",
+        "",
+        "## Книжки за авторами",
+    ]
+    groups = [(f"[{bs[0].get('author')}]({SITE}{author_slug(bs[0])}/)", bs) for bs in authors]
+    rest = [b for b in books if not author_slug(b)]  # book/<id>/: no author page
+    if rest:
+        groups.append(("Анонімні твори й книжки кількох авторів", rest))
+    for head, theirs in groups:
+        lines += ["", f"### {head}", ""]
+        for b in sorted(theirs, key=lambda b: b["title"].casefold()):
+            bits = [f"оригінал: {b['original']}"] if b.get("original") else []
+            bits += [", ".join(b["categories"]).lower()] if b.get("categories") else []
+            if b["id"] in online:
+                bits.append(f"читати онлайн: {online[b['id']]} розд.")
+            bits.append("вичитано людьми" if b.get("complete") else "машинний переклад")
+            lines.append(f"- [{b['title']}]({book_url(b)}): {'; '.join(bits)}")
+    return "\n".join(lines) + "\n"
+
+
 def short_models(models: str) -> str:
     """As index.html's shortModels: "MamayLM 27B" -> "MamayLM (27B)", both sizes -> "MamayLM (27B, 12B)"."""
     sizes: dict[str, list[str]] = {}
@@ -294,6 +340,7 @@ def main() -> None:
     maps = ["sitemap.xml"] + sorted(p.name for p in ROOT.glob("sitemap-chapters-*.xml"))  # chapters.py writes those
     (ROOT / "robots.txt").write_text("User-agent: *\nAllow: /\n\n" + "".join(f"Sitemap: {SITE}{m}\n" for m in maps),
                                      encoding="utf-8")
+    (ROOT / "llms.txt").write_text(llms_txt(books, updated), encoding="utf-8")
     print(f"prerendered {len(books)} books, {made} pages of books and authors")
 
 
