@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:40:08+00:00",
+ "generated_at": "2026-12-12T12:40:18+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -3275,7 +3275,7 @@
    "id": "arthur-ransome-racundras-first-cruise",
    "version": 1,
    "tag": "arthur-ransome-racundras-first-cruise-v1",
-   "fingerprint": "a20e597cc79e8b6d",
+   "fingerprint": "7002a0c5d0a8aac1",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arthur-ransome-racundras-first-cruise-v1",
    "date": "2026-12-09T16:48:53Z",
    "title": "Перший круїз «Ракундри»",
@@ -3297,13 +3297,13 @@
      "ext": "epub",
      "name": "arthur-ransome-racundras-first-cruise.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-ransome-racundras-first-cruise-v1/arthur-ransome-racundras-first-cruise.uk.epub",
-     "size": 20160904
+     "size": 20160951
     },
     {
      "ext": "md",
      "name": "arthur-ransome-racundras-first-cruise.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-ransome-racundras-first-cruise-v1/arthur-ransome-racundras-first-cruise.uk.md",
-     "size": 522350
+     "size": 522323
     }
    ],
    "versions": 1,
