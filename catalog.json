@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T09:57:12+00:00",
+ "generated_at": "2026-12-12T09:57:24+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -94,7 +94,7 @@
    "id": "alexandre-dumas-the-vicomte-de-bragelonne-george",
    "version": 1,
    "tag": "alexandre-dumas-the-vicomte-de-bragelonne-george-v1",
-   "fingerprint": "369b5cf365a7c8a5",
+   "fingerprint": "141d6d76154781e3",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/alexandre-dumas-the-vicomte-de-bragelonne-george-v1",
    "date": "2026-12-12T07:54:59Z",
    "title": "Віконт де Бражелон",
@@ -117,13 +117,13 @@
      "ext": "epub",
      "name": "alexandre-dumas-the-vicomte-de-bragelonne-george.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexandre-dumas-the-vicomte-de-bragelonne-george-v1/alexandre-dumas-the-vicomte-de-bragelonne-george.uk.epub",
-     "size": 2751127
+     "size": 2751420
     },
     {
      "ext": "md",
      "name": "alexandre-dumas-the-vicomte-de-bragelonne-george.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexandre-dumas-the-vicomte-de-bragelonne-george-v1/alexandre-dumas-the-vicomte-de-bragelonne-george.uk.md",
-     "size": 6604296
+     "size": 6604339
     }
    ],
    "versions": 1,
@@ -7898,7 +7898,7 @@
    "id": "algernon-blackwood-john-silence-stories",
    "version": 1,
    "tag": "algernon-blackwood-john-silence-stories-v1",
-   "fingerprint": "8d15bd34d7a83fd4",
+   "fingerprint": "4d761b7444113622",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/algernon-blackwood-john-silence-stories-v1",
    "date": "2026-11-27T08:29:58Z",
    "title": "Оповіді про Джона Сайленса",
@@ -7920,13 +7920,13 @@
      "ext": "epub",
      "name": "algernon-blackwood-john-silence-stories.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/algernon-blackwood-john-silence-stories-v1/algernon-blackwood-john-silence-stories.uk.epub",
-     "size": 900520
+     "size": 900622
     },
     {
      "ext": "md",
      "name": "algernon-blackwood-john-silence-stories.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/algernon-blackwood-john-silence-stories-v1/algernon-blackwood-john-silence-stories.uk.md",
-     "size": 1097048
+     "size": 1097172
     }
    ],
    "versions": 1,
