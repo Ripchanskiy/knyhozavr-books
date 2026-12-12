@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:41:59+00:00",
+ "generated_at": "2026-12-12T12:42:14+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -2925,7 +2925,7 @@
    "id": "baroness-orczy-sir-percy-hits-back",
    "version": 1,
    "tag": "baroness-orczy-sir-percy-hits-back-v1",
-   "fingerprint": "cc39f422efa9c7e9",
+   "fingerprint": "4581fb1a8e559cfa",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/baroness-orczy-sir-percy-hits-back-v1",
    "date": "2026-12-09T21:12:22Z",
    "title": "Сер Персі завдає удару у відповідь",
@@ -2948,13 +2948,13 @@
      "ext": "epub",
      "name": "baroness-orczy-sir-percy-hits-back.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-sir-percy-hits-back-v1/baroness-orczy-sir-percy-hits-back.uk.epub",
-     "size": 728470
+     "size": 728506
     },
     {
      "ext": "md",
      "name": "baroness-orczy-sir-percy-hits-back.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-sir-percy-hits-back-v1/baroness-orczy-sir-percy-hits-back.uk.md",
-     "size": 837004
+     "size": 836989
     }
    ],
    "versions": 1,
