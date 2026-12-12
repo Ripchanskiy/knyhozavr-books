@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T06:03:59+00:00",
+ "generated_at": "2026-12-12T06:08:04+00:00",
  "books": [
+  {
+   "id": "charles-dickens-our-mutual-friend",
+   "version": 1,
+   "tag": "charles-dickens-our-mutual-friend-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/charles-dickens-our-mutual-friend-v1",
+   "date": "2026-12-12T06:08:04Z",
+   "title": "Наш спільний друг",
+   "author": "Чарлз Дікенс",
+   "original": "Charles Dickens. Our Mutual Friend",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман",
+    "Сатира"
+   ],
+   "source": "https://standardebooks.org/ebooks/charles-dickens/our-mutual-friend",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-dickens-our-mutual-friend-v1/charles-dickens-our-mutual-friend.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "charles-dickens-our-mutual-friend.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-dickens-our-mutual-friend-v1/charles-dickens-our-mutual-friend.uk.epub",
+     "size": 1498399
+    },
+    {
+     "ext": "md",
+     "name": "charles-dickens-our-mutual-friend.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-dickens-our-mutual-friend-v1/charles-dickens-our-mutual-friend.uk.md",
+     "size": 3094930
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Наш спільний друг» — останній роман Чарльза Дікенса, що публікувався частинами з 1864 по 1865 рік. Як і багато інших творів Дікенса, він порушує соціальні проблеми, як-от ставлення до бідних і знедолених, але пом’якшує ці серйозні теми гумором і сатирою.",
+    "Роман починається з вилову тіла потопельника з Темзи — тіла, яке ідентифікують як тіло Джона Гармона, спадкоємця величезного статку його батька. Те, що відбувається з цим статком і з іншими людьми, названими в заповіті, становить значну частину складного сюжету.",
+    "Хоча «Наш спільний друг» не мав особливої популярності на час публікації, його критична репутація покращилася в пізніші роки. Його було екранізовано в кількох німих фільмах, але його обсяг і складність сюжету роблять його більш придатним для багатосерійних телевізійних постановок, яких було створено декілька успішних."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "charles-dickens-the-old-curiosity-shop",
    "version": 1,
