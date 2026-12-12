@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:08:24+00:00",
+ "generated_at": "2026-12-12T12:08:47+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -4906,7 +4906,7 @@
    "id": "ann-radcliffe-the-mysteries-of-udolpho",
    "version": 1,
    "tag": "ann-radcliffe-the-mysteries-of-udolpho-v1",
-   "fingerprint": "d8ec13fc641784a3",
+   "fingerprint": "a2576f171ceb7728",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ann-radcliffe-the-mysteries-of-udolpho-v1",
    "date": "2026-12-03T08:47:29Z",
    "title": "Таємниці Удольфо",
@@ -4928,13 +4928,13 @@
      "ext": "epub",
      "name": "ann-radcliffe-the-mysteries-of-udolpho.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ann-radcliffe-the-mysteries-of-udolpho-v1/ann-radcliffe-the-mysteries-of-udolpho.uk.epub",
-     "size": 1385351
+     "size": 1386057
     },
     {
      "ext": "md",
      "name": "ann-radcliffe-the-mysteries-of-udolpho.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ann-radcliffe-the-mysteries-of-udolpho-v1/ann-radcliffe-the-mysteries-of-udolpho.uk.md",
-     "size": 2772033
+     "size": 2771492
     }
    ],
    "versions": 1,
