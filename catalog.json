@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T18:27:08+00:00",
+ "generated_at": "2026-12-12T18:33:11+00:00",
  "books": [
+  {
+   "id": "clark-ashton-smith-short-fiction",
+   "version": 1,
+   "tag": "clark-ashton-smith-short-fiction-v1",
+   "fingerprint": "507bdfcb7de25650",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/clark-ashton-smith-short-fiction-v1",
+   "date": "2026-12-12T18:33:11Z",
+   "title": "Коротка проза",
+   "author": "Кларк Ештон Сміт",
+   "original": "Clark Ashton Smith. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/clark-ashton-smith/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/clark-ashton-smith-short-fiction-v1/clark-ashton-smith-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "clark-ashton-smith-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/clark-ashton-smith-short-fiction-v1/clark-ashton-smith-short-fiction.uk.epub",
+     "size": 738428
+    },
+    {
+     "ext": "md",
+     "name": "clark-ashton-smith-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/clark-ashton-smith-short-fiction-v1/clark-ashton-smith-short-fiction.uk.md",
+     "size": 405454
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Кларк Ештон Сміт розпочав свою літературну кар’єру як поет і автор художньої прози. Наприкінці 1920-х він почав писати фантастичні та науково-фантастичні оповідання для дешевих журналів; після його смерті багато його відомих жахливих історій було опубліковано як збірки, зробивши їх доступними для ширшої аудиторії та зрештою закріпивши за ними його славу.",
+    "Хоча на початку своєї кар’єри Сміт написав кілька більш реалістичних історій без жодних надприродних елементів, оповідання в цій збірці здебільшого належать до жанру дивної фантастики. «Кінець історії» розповідає про язичницькі сутності та вигадане місце Аверонь; «Залишений наодинці з Андромедою» описує, як головні герої досліджують незвідану планету. Сміт також писав художню літературу про демонів та інших незвичайних істот, як-от «Жахіття Йондо». Його часте листування з Г. Ф. Лавкрафтом призвело до літературної дружби, яка тривала до смерті останнього, і взаємний вплив очевидний у творчості кожного з них.",
+    "Оповідання, зібрані тут, — це ті, що, як відомо, перейшли у суспільне надбання в США, розташовані в порядку їх першої публікації."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "charlotte-perkins-gilman-moving-the-mountain",
    "version": 1,
