@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:57:44+00:00",
+ "generated_at": "2026-12-12T11:58:00+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -5123,7 +5123,7 @@
    "id": "andre-norton-the-time-traders",
    "version": 1,
    "tag": "andre-norton-the-time-traders-v1",
-   "fingerprint": "9a8e403061565a24",
+   "fingerprint": "1181901a7e1d9471",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/andre-norton-the-time-traders-v1",
    "date": "2026-12-03T02:49:37Z",
    "title": "Торговці часом",
@@ -5146,13 +5146,13 @@
      "ext": "epub",
      "name": "andre-norton-the-time-traders.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-the-time-traders-v1/andre-norton-the-time-traders.uk.epub",
-     "size": 604655
+     "size": 604750
     },
     {
      "ext": "md",
      "name": "andre-norton-the-time-traders.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-the-time-traders-v1/andre-norton-the-time-traders.uk.md",
-     "size": 614102
+     "size": 614179
     }
    ],
    "versions": 1,
