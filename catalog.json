@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T02:24:09+00:00",
+ "generated_at": "2026-12-12T03:14:13+00:00",
  "books": [
+  {
+   "id": "charles-dickens-nicholas-nickleby",
+   "version": 1,
+   "tag": "charles-dickens-nicholas-nickleby-v1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/charles-dickens-nicholas-nickleby-v1",
+   "date": "2026-12-12T03:14:13Z",
+   "title": "Ніколас Нікльбі",
+   "author": "Чарлз Дікенс",
+   "original": "Charles Dickens. Nicholas Nickleby",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/charles-dickens/nicholas-nickleby",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-dickens-nicholas-nickleby-v1/charles-dickens-nicholas-nickleby.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "charles-dickens-nicholas-nickleby.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-dickens-nicholas-nickleby-v1/charles-dickens-nicholas-nickleby.uk.epub",
+     "size": 1356391
+    },
+    {
+     "ext": "md",
+     "name": "charles-dickens-nicholas-nickleby.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-dickens-nicholas-nickleby-v1/charles-dickens-nicholas-nickleby.uk.md",
+     "size": 3117597
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Життя й пригоди Ніколаса Ніклбі розповідають про однойменного героя та його сестру Кейт після смерті їхнього батька, яка залишає їх і їхню матір без засобів до існування та залежними від підтримки їхнього дядька Ральфа Ніклбі. Останній — холодна, черства людина, чий єдиний інтерес полягає в накопиченні грошей і впливу, і який не має жодного співчуття до становища дружини та дітей свого брата. Хоча він дуже багатий, Ральф пропонує їм майже нічого, окрім як влаштовує Ніколаса та Кейт на принизливі роботи, а їхній матері дозволяє жити в майже зруйнованому будинку, що йому належить. Ця зневага згодом переростає в чисту ненависть з боку Ральфа після того, як Ніколас зриває деякі його плани. Чи зможуть Ніколас і Кейт зрештою звільнитися від згубного впливу Ральфа та досягти успіху в житті?",
+    "Важливим другорядним персонажем є Смайк, хлопець років вісімнадцяти, з яким Ніколас зустрічається в Дотбойз-Голл, йоркширській школі, де Ніколас працює помічником учителя. Смайка за роки знущань і напівголодного існування під орудою директора школи містера Сквірса зведено до жалюгідного стану. Ніколас, зглянувшись над хлопцем, зрештою покидає школу разом зі Смайком, який стає його постійним супутником і другом у їхніх подальших пригодах.",
+    "«Ніколас Ніклбі» був третім романом, написаним Чарльзом Дікенсом. Як і його два попередні романи, він спочатку публікувався в серійній формі, виходячи в «Bentley’s Miscellany» протягом дев’ятнадцяти щомісячних випусків з 1838 по 1839 рік.",
+    "«Ніколас Ніклбі» — один із найпопулярніших романів Дікенса, сповнений різноманітних цікавих і кумедних персонажів та подій."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "charles-dickens-martin-chuzzlewit",
    "version": 1,
