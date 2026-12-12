@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:44:05+00:00",
+ "generated_at": "2026-12-12T12:44:23+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -2575,7 +2575,7 @@
    "id": "baroness-orczy-the-triumph-of-the-scarlet-pimper",
    "version": 1,
    "tag": "baroness-orczy-the-triumph-of-the-scarlet-pimper-v1",
-   "fingerprint": "a1b0282fda5df177",
+   "fingerprint": "ea163b61218d014c",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/baroness-orczy-the-triumph-of-the-scarlet-pimper-v1",
    "date": "2026-12-10T01:59:13Z",
    "title": "Тріумф Багряного Пімпернела",
@@ -2598,13 +2598,13 @@
      "ext": "epub",
      "name": "baroness-orczy-the-triumph-of-the-scarlet-pimper.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-triumph-of-the-scarlet-pimper-v1/baroness-orczy-the-triumph-of-the-scarlet-pimper.uk.epub",
-     "size": 738300
+     "size": 738339
     },
     {
      "ext": "md",
      "name": "baroness-orczy-the-triumph-of-the-scarlet-pimper.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-triumph-of-the-scarlet-pimper-v1/baroness-orczy-the-triumph-of-the-scarlet-pimper.uk.md",
-     "size": 881837
+     "size": 881820
     }
    ],
    "versions": 1,
