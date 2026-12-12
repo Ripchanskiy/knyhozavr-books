@@ -117,10 +117,10 @@
   "tag": "aeschylus-agamemnon-gilbert-murray-v1"
  },
  "aeschylus-the-eumenides-gilbert-murray": {
-  "bytes": 306363,
+  "bytes": 309884,
   "chapters": 2,
   "date": "2026-11-26",
-  "fingerprint": "0c9acd365e442b79",
+  "fingerprint": "4757b1eaf58d7f18",
   "rel": "aeschylus/the-eumenides",
   "review": true,
   "tag": "aeschylus-the-eumenides-gilbert-murray-v1"
@@ -138,7 +138,7 @@
   "bytes": 607394,
   "chapters": 2,
   "date": "2026-11-26",
-  "fingerprint": "9dbb350c511fcf72",
+  "fingerprint": "4c23991233ddd809",
   "rel": "aesop/fables",
   "review": true,
   "tag": "aesop-fables-v-s-vernon-jones-v1"
@@ -261,10 +261,10 @@
   "tag": "agatha-christie-the-seven-dials-mystery-v1"
  },
  "akutagawa-ryunosuke-short-fiction-various-transl": {
-  "bytes": 1050734,
+  "bytes": 1050678,
   "chapters": 15,
   "date": "2026-11-27",
-  "fingerprint": "74033890f8a08a30",
+  "fingerprint": "5f1b3ed190070867",
   "rel": "akutagawa-ryunosuke/short-fiction",
   "review": true,
   "tag": "akutagawa-ryunosuke-short-fiction-various-transl-v1"
