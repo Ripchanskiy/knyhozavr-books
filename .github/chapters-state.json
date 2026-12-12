@@ -1898,6 +1898,15 @@
   "review": true,
   "tag": "confucius-analects-james-legge-v1"
  },
+ "constance-holme-the-splendid-fairing": {
+  "bytes": 1652836,
+  "chapters": 21,
+  "date": "2026-12-12",
+  "fingerprint": "d7741f1910c55cae",
+  "rel": "constance-holme/the-splendid-fairing",
+  "review": true,
+  "tag": "constance-holme-the-splendid-fairing-v1"
+ },
  "cordwainer-smith-short-fiction": {
   "bytes": 424268,
   "chapters": 3,
