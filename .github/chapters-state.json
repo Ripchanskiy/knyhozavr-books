@@ -441,28 +441,28 @@
   "tag": "ameen-rihani-poetry-v1"
  },
  "ameen-rihani-the-book-of-khalid": {
-  "bytes": 2372359,
+  "bytes": 2372642,
   "chapters": 34,
   "date": "2026-12-02",
-  "fingerprint": "ce2b635366caae4e",
+  "fingerprint": "117e7ceace9b89ea",
   "rel": "ameen-rihani/the-book-of-khalid",
   "review": true,
   "tag": "ameen-rihani-the-book-of-khalid-v1"
  },
  "anatole-france-penguin-island-a-w-evans": {
-  "bytes": 3146639,
+  "bytes": 3146778,
   "chapters": 62,
   "date": "2026-12-02",
-  "fingerprint": "681ba37d3d50448e",
+  "fingerprint": "364feeafa9ca6725",
   "rel": "anatole-france/penguin-island",
   "review": true,
   "tag": "anatole-france-penguin-island-a-w-evans-v1"
  },
  "andre-norton-key-out-of-time": {
-  "bytes": 1445090,
+  "bytes": 1445111,
   "chapters": 18,
   "date": "2026-12-02",
-  "fingerprint": "8eb27d44d1459811",
+  "fingerprint": "996d40b588fb0d9d",
   "rel": "andre-norton/key-out-of-time",
   "review": true,
   "tag": "andre-norton-key-out-of-time-v1"
