@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T20:19:26+00:00",
+ "generated_at": "2026-12-12T21:19:56+00:00",
  "books": [
+  {
+   "id": "christopher-marlowe-the-jew-of-malta",
+   "version": 1,
+   "tag": "christopher-marlowe-the-jew-of-malta-v1",
+   "fingerprint": "757a260b9d070253",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/christopher-marlowe-the-jew-of-malta-v1",
+   "date": "2026-12-12T21:19:56Z",
+   "title": "Єврей з Мальти",
+   "author": "Крістофер Марло",
+   "original": "Christopher Marlowe. The Jew of Malta",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Драма"
+   ],
+   "source": "https://standardebooks.org/ebooks/christopher-marlowe/the-jew-of-malta",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/christopher-marlowe-the-jew-of-malta-v1/christopher-marlowe-the-jew-of-malta.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "christopher-marlowe-the-jew-of-malta.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/christopher-marlowe-the-jew-of-malta-v1/christopher-marlowe-the-jew-of-malta.uk.epub",
+     "size": 456919
+    },
+    {
+     "ext": "md",
+     "name": "christopher-marlowe-the-jew-of-malta.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/christopher-marlowe-the-jew-of-malta-v1/christopher-marlowe-the-jew-of-malta.uk.md",
+     "size": 211350
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Крістофер Марло написав «Єврея з Мальти» на піку своєї кар’єри, і п’єса залишалася популярною аж до закриття театрів в Англії парламентом у 1642 році. Багато хто критикував її за зображення єлизаветинського антисемітизму, але інші стверджують, що Марло критикує юдаїзм, іслам і християнство однаково за їхнє лицемірство. Ця дискусія щодо антисемітизму триває й досі, переходячи на Шекспірівського «Венеційського купця», який було написано приблизно через десять років і який дехто вважає безпосередньо під впливом «Єврея з Мальти».",
+    "П’єса зосереджується на багатому єврейському купці на ім’я Барабас, який живе на острові Мальта. Коли губернатор острова позбавляє Барабаса всього його багатства, щоб заплатити за вторгнення турків, Барабас плете інтриги та будує плани помсти, вбиваючи всіх, хто стає на його шляху, і зрештою налаштовує іспанських християн проти османських мусульман у спробі покарати їх усіх.",
+    "Учені сперечаються щодо авторства п’єси, припускаючи, що другу половину написав інший автор. Хоча відомо, що п’єсу ставили ще в 1594 році, найдавніше збережене друковане видання датується 1633 роком і містить пролог та епілог, написані іншим драматургом для запланованої постановки."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "christopher-morley-the-haunted-bookshop",
    "version": 1,
