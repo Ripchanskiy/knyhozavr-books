@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:34:37+00:00",
+ "generated_at": "2026-12-12T11:34:57+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -7197,7 +7197,7 @@
    "id": "agatha-christie-partners-in-crime",
    "version": 1,
    "tag": "agatha-christie-partners-in-crime-v1",
-   "fingerprint": "a2300254341b65e0",
+   "fingerprint": "8e790ac1ff05d7ff",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/agatha-christie-partners-in-crime-v1",
    "date": "2026-11-29T06:57:02Z",
    "title": "Партнери у злочині",
@@ -7219,13 +7219,13 @@
      "ext": "epub",
      "name": "agatha-christie-partners-in-crime.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-partners-in-crime-v1/agatha-christie-partners-in-crime.uk.epub",
-     "size": 577264
+     "size": 577360
     },
     {
      "ext": "md",
      "name": "agatha-christie-partners-in-crime.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-partners-in-crime-v1/agatha-christie-partners-in-crime.uk.md",
-     "size": 670192
+     "size": 670265
     }
    ],
    "versions": 1,
@@ -7371,7 +7371,7 @@
    "id": "agatha-christie-the-murder-at-the-vicarage",
    "version": 1,
    "tag": "agatha-christie-the-murder-at-the-vicarage-v1",
-   "fingerprint": "78cbb5183a8808b2",
+   "fingerprint": "bed8a25ac37361d2",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/agatha-christie-the-murder-at-the-vicarage-v1",
    "date": "2026-11-29T06:54:57Z",
    "title": "Вбивство у вікаріатстві",
@@ -7393,13 +7393,13 @@
      "ext": "epub",
      "name": "agatha-christie-the-murder-at-the-vicarage.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-murder-at-the-vicarage-v1/agatha-christie-the-murder-at-the-vicarage.uk.epub",
-     "size": 972230
+     "size": 972353
     },
     {
      "ext": "md",
      "name": "agatha-christie-the-murder-at-the-vicarage.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-murder-at-the-vicarage-v1/agatha-christie-the-murder-at-the-vicarage.uk.md",
-     "size": 673007
+     "size": 673124
     }
    ],
    "versions": 1,
