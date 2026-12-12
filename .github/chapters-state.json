@@ -1772,6 +1772,15 @@
   "review": true,
   "tag": "charles-w-chesnutt-the-marrow-of-tradition-v1"
  },
+ "charlotte-bronte-villette": {
+  "bytes": 4465298,
+  "chapters": 43,
+  "date": "2026-12-12",
+  "fingerprint": "8a905e8d05407f5e",
+  "rel": "charlotte-bronte/villette",
+  "review": true,
+  "tag": "charlotte-bronte-villette-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3977041,
   "chapters": 37,
