@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T16:13:18+00:00",
+ "generated_at": "2026-12-12T17:12:45+00:00",
  "books": [
+  {
+   "id": "christopher-marlowe-edward-ii",
+   "version": 1,
+   "tag": "christopher-marlowe-edward-ii-v1",
+   "fingerprint": "c5d34c1d44f485ba",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/christopher-marlowe-edward-ii-v1",
+   "date": "2026-12-12T17:12:45Z",
+   "title": "Едвард II",
+   "author": "Крістофер Марло",
+   "original": "Christopher Marlowe. Edward II",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Драма"
+   ],
+   "source": "https://standardebooks.org/ebooks/christopher-marlowe/edward-ii",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/christopher-marlowe-edward-ii-v1/christopher-marlowe-edward-ii.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "christopher-marlowe-edward-ii.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/christopher-marlowe-edward-ii-v1/christopher-marlowe-edward-ii.uk.epub",
+     "size": 402926
+    },
+    {
+     "ext": "md",
+     "name": "christopher-marlowe-edward-ii.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/christopher-marlowe-edward-ii-v1/christopher-marlowe-edward-ii.uk.md",
+     "size": 245733
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Едвард II – одна з найдавніших англійських історичних драм. Розповідь починається наприкінці правління Едварда, коли його двір стурбований і обурений його майже незбагненно близькими стосунками зі шляхтичем Ґавестоном. Ґавестон щойно повернувся з вигнання, на превеликий жаль двору Едварда. Він не народився шляхтичем, але володіє величезними багатствами та титулами, якими його обдарував Едвард, а також його майже повною увагою; і коли Едвард починає зневажати власну дружину на користь товариства Ґавестона, решта шляхти одразу вимагає його вигнання з Англії. Едвард змушений неохоче підкоритися, але вже пізно, адже колеса змови вже в русі.",
+    "Марло зображує стосунки Едварда та Ґавестона як відверто гомосексуальні, і теми та події п’єси обертаються навколо їхньої стосунків, що мають характер табу. Але п’єса також зосереджується на соціальному статусі: шляхтичі, здається, так само ображені тим, що Ґавестон, простолюдин, отримує від Едварда блага, якими наділені шляхтичі, як і гомоеротичними стосунками пари.",
+    "П’єса заснована на матеріалах із «Хронік» Голіншеда, тієї ж історичної книги, яку Шекспір використав як джерело для багатьох своїх власних історичних драм. Марло досить точно дотримувався історії, незважаючи на деякі прикраси; внаслідок цього п’єса викликала інтерес і регулярно ставилася аж до сімнадцятого століття, з частими поновленнями відтоді."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "charlotte-m-yonge-the-clever-woman-of-the-family",
    "version": 1,
