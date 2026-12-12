@@ -1799,6 +1799,15 @@
   "review": true,
   "tag": "charlotte-m-yonge-the-clever-woman-of-the-family-v1"
  },
+ "christopher-marlowe-edward-ii": {
+  "bytes": 620652,
+  "chapters": 6,
+  "date": "2026-12-12",
+  "fingerprint": "c5d34c1d44f485ba",
+  "rel": "christopher-marlowe/edward-ii",
+  "review": true,
+  "tag": "christopher-marlowe-edward-ii-v1"
+ },
  "confucius-analects-james-legge": {
   "bytes": 1026766,
   "chapters": 20,
