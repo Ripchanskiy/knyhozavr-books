@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:50:56+00:00",
+ "generated_at": "2026-12-12T12:51:12+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -1428,7 +1428,7 @@
    "id": "carey-rockwell-stand-by-for-mars",
    "version": 1,
    "tag": "carey-rockwell-stand-by-for-mars-v1",
-   "fingerprint": "d44f389a76091a27",
+   "fingerprint": "3afae6219017f9aa",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/carey-rockwell-stand-by-for-mars-v1",
    "date": "2026-12-10T20:33:24Z",
    "title": "Готуємось до Марса!",
@@ -1452,13 +1452,13 @@
      "ext": "epub",
      "name": "carey-rockwell-stand-by-for-mars.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/carey-rockwell-stand-by-for-mars-v1/carey-rockwell-stand-by-for-mars.uk.epub",
-     "size": 494440
+     "size": 494520
     },
     {
      "ext": "md",
      "name": "carey-rockwell-stand-by-for-mars.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/carey-rockwell-stand-by-for-mars-v1/carey-rockwell-stand-by-for-mars.uk.md",
-     "size": 581579
+     "size": 581529
     }
    ],
    "versions": 1,
@@ -1560,7 +1560,7 @@
    "id": "camille-flammarion-omega-j-b-walker",
    "version": 1,
    "tag": "camille-flammarion-omega-j-b-walker-v1",
-   "fingerprint": "0a935a6c0c0da426",
+   "fingerprint": "785fcb496b938a68",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/camille-flammarion-omega-j-b-walker-v1",
    "date": "2026-12-10T18:45:42Z",
    "title": "Омега",
@@ -1582,13 +1582,13 @@
      "ext": "epub",
      "name": "camille-flammarion-omega-j-b-walker.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/camille-flammarion-omega-j-b-walker-v1/camille-flammarion-omega-j-b-walker.uk.epub",
-     "size": 1132872
+     "size": 1132905
     },
     {
      "ext": "md",
      "name": "camille-flammarion-omega-j-b-walker.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/camille-flammarion-omega-j-b-walker-v1/camille-flammarion-omega-j-b-walker.uk.md",
-     "size": 536484
+     "size": 536461
     }
    ],
    "versions": 1,
