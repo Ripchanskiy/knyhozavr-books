@@ -669,7 +669,7 @@
   "bytes": 2475931,
   "chapters": 43,
   "date": "2026-11-26",
-  "fingerprint": "54d1c009e7a17474",
+  "fingerprint": "52e01c114b00a3da",
   "rel": "anonymous/barlaam-and-ioasaph",
   "review": true,
   "tag": "anonymous-barlaam-and-ioasaph-george-ratcliffe-w-v1"
@@ -1038,16 +1038,16 @@
   "bytes": 2628070,
   "chapters": 17,
   "date": "2026-11-27",
-  "fingerprint": "5c6753bc10df835e",
+  "fingerprint": "c5e5ea111723c9a2",
   "rel": "arthur-conan-doyle/brigadier-gerard-stories",
   "review": true,
   "tag": "arthur-conan-doyle-brigadier-gerard-stories-v1"
  },
  "arthur-conan-doyle-sir-nigel": {
-  "bytes": 2814973,
+  "bytes": 2815138,
   "chapters": 28,
   "date": "2026-11-27",
-  "fingerprint": "2b38a2f72cc7787e",
+  "fingerprint": "9579a834dc9d58e4",
   "rel": "arthur-conan-doyle/sir-nigel",
   "review": true,
   "tag": "arthur-conan-doyle-sir-nigel-v1"
@@ -1056,25 +1056,25 @@
   "bytes": 827052,
   "chapters": 7,
   "date": "2026-11-27",
-  "fingerprint": "22f8b6d6ca212f5b",
+  "fingerprint": "9be7c4cf1f295147",
   "rel": "arthur-conan-doyle/the-maracot-deep",
   "review": true,
   "tag": "arthur-conan-doyle-the-maracot-deep-v1"
  },
  "arthur-conan-doyle-the-white-company": {
-  "bytes": 3404278,
+  "bytes": 3404556,
   "chapters": 38,
   "date": "2026-11-28",
-  "fingerprint": "a12a970503e802a7",
+  "fingerprint": "a3d217c889bbe57d",
   "rel": "arthur-conan-doyle/the-white-company",
   "review": true,
   "tag": "arthur-conan-doyle-the-white-company-v1"
  },
  "arthur-machen-the-hill-of-dreams": {
-  "bytes": 1264642,
+  "bytes": 1264645,
   "chapters": 8,
   "date": "2026-11-28",
-  "fingerprint": "7fff27961f6b1520",
+  "fingerprint": "82b244cabbbb776b",
   "rel": "arthur-machen/the-hill-of-dreams",
   "review": true,
   "tag": "arthur-machen-the-hill-of-dreams-v1"
