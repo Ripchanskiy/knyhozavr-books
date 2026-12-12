@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T09:44:19+00:00",
+ "generated_at": "2026-12-12T09:44:34+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -8716,7 +8716,7 @@
    "id": "ada-elizabeth-chesterton-in-darkest-london",
    "version": 1,
    "tag": "ada-elizabeth-chesterton-in-darkest-london-v1",
-   "fingerprint": "2e118be15f98d0d9",
+   "fingerprint": "3ee6c241eb766dba",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ada-elizabeth-chesterton-in-darkest-london-v1",
    "date": "2026-11-26T13:36:56Z",
    "title": "У найтемнішому Лондоні",
@@ -8738,13 +8738,13 @@
      "ext": "epub",
      "name": "ada-elizabeth-chesterton-in-darkest-london.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ada-elizabeth-chesterton-in-darkest-london-v1/ada-elizabeth-chesterton-in-darkest-london.uk.epub",
-     "size": 588393
+     "size": 588497
     },
     {
      "ext": "md",
      "name": "ada-elizabeth-chesterton-in-darkest-london.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ada-elizabeth-chesterton-in-darkest-london-v1/ada-elizabeth-chesterton-in-darkest-london.uk.md",
-     "size": 535780
+     "size": 535903
     }
    ],
    "versions": 1,
