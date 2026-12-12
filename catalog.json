@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:46:55+00:00",
+ "generated_at": "2026-12-12T11:51:57+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -6356,7 +6356,7 @@
    "id": "ambrose-bierce-the-devils-dictionary",
    "version": 1,
    "tag": "ambrose-bierce-the-devils-dictionary-v1",
-   "fingerprint": "493172468aec2f37",
+   "fingerprint": "2ba38fcbf7433f39",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ambrose-bierce-the-devils-dictionary-v1",
    "date": "2026-12-01T09:04:33Z",
    "title": "Словник Диявола",
@@ -6378,13 +6378,13 @@
      "ext": "epub",
      "name": "ambrose-bierce-the-devils-dictionary.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ambrose-bierce-the-devils-dictionary-v1/ambrose-bierce-the-devils-dictionary.uk.epub",
-     "size": 663903
+     "size": 664935
     },
     {
      "ext": "md",
      "name": "ambrose-bierce-the-devils-dictionary.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ambrose-bierce-the-devils-dictionary-v1/ambrose-bierce-the-devils-dictionary.uk.md",
-     "size": 624922
+     "size": 623682
     }
    ],
    "versions": 1,
