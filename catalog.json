@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:50:17+00:00",
+ "generated_at": "2026-12-12T12:50:41+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -1651,7 +1651,7 @@
    "id": "c-s-forester-payment-deferred",
    "version": 1,
    "tag": "c-s-forester-payment-deferred-v1",
-   "fingerprint": "1072103c8db56f47",
+   "fingerprint": "1904cefcb9ac738d",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/c-s-forester-payment-deferred-v1",
    "date": "2026-12-10T18:10:55Z",
    "title": "Відтермінована оплата",
@@ -1673,13 +1673,13 @@
      "ext": "epub",
      "name": "c-s-forester-payment-deferred.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-s-forester-payment-deferred-v1/c-s-forester-payment-deferred.uk.epub",
-     "size": 772584
+     "size": 772628
     },
     {
      "ext": "md",
      "name": "c-s-forester-payment-deferred.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-s-forester-payment-deferred-v1/c-s-forester-payment-deferred.uk.md",
-     "size": 567817
+     "size": 567802
     }
    ],
    "versions": 1,
