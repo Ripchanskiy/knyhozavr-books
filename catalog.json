@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:24:38+00:00",
+ "generated_at": "2026-12-12T12:24:56+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -2264,7 +2264,7 @@
    "id": "arnold-bennett-the-old-wives-tale",
    "version": 1,
    "tag": "arnold-bennett-the-old-wives-tale-v1",
-   "fingerprint": "e2c7087c4030f7f1",
+   "fingerprint": "b6e579dd237eb2af",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arnold-bennett-the-old-wives-tale-v1",
    "date": "2026-12-10T11:50:37Z",
    "title": "Оповідь старих дружин",
@@ -2286,13 +2286,13 @@
      "ext": "epub",
      "name": "arnold-bennett-the-old-wives-tale.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arnold-bennett-the-old-wives-tale-v1/arnold-bennett-the-old-wives-tale.uk.epub",
-     "size": 1161317
+     "size": 1161425
     },
     {
      "ext": "md",
      "name": "arnold-bennett-the-old-wives-tale.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arnold-bennett-the-old-wives-tale-v1/arnold-bennett-the-old-wives-tale.uk.md",
-     "size": 2125013
+     "size": 2124950
     }
    ],
    "versions": 1,
@@ -3496,7 +3496,7 @@
    "id": "arthur-machen-the-three-impostors",
    "version": 1,
    "tag": "arthur-machen-the-three-impostors-v1",
-   "fingerprint": "ffdc47e4d55583d3",
+   "fingerprint": "1415e628aea6af52",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arthur-machen-the-three-impostors-v1",
    "date": "2026-12-09T14:57:15Z",
    "title": "Три самозванці",
@@ -3518,13 +3518,13 @@
      "ext": "epub",
      "name": "arthur-machen-the-three-impostors.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-machen-the-three-impostors-v1/arthur-machen-the-three-impostors.uk.epub",
-     "size": 607972
+     "size": 608019
     },
     {
      "ext": "md",
      "name": "arthur-machen-the-three-impostors.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-machen-the-three-impostors-v1/arthur-machen-the-three-impostors.uk.md",
-     "size": 541726
+     "size": 541685
     }
    ],
    "versions": 1,
