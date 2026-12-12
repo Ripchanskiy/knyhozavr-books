@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:27:50+00:00",
+ "generated_at": "2026-12-12T11:28:04+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -7109,7 +7109,7 @@
    "id": "benito-perez-galdos-trafalgar-clara-bell",
    "version": 1,
    "tag": "benito-perez-galdos-trafalgar-clara-bell-v1",
-   "fingerprint": "e1949e9aefd46b2a",
+   "fingerprint": "b57e627d3d24447e",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/benito-perez-galdos-trafalgar-clara-bell-v1",
    "date": "2026-11-29T06:57:54Z",
    "title": "Трафальгар",
@@ -7131,13 +7131,13 @@
      "ext": "epub",
      "name": "benito-perez-galdos-trafalgar-clara-bell.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/benito-perez-galdos-trafalgar-clara-bell-v1/benito-perez-galdos-trafalgar-clara-bell.uk.epub",
-     "size": 801029
+     "size": 801102
     },
     {
      "ext": "md",
      "name": "benito-perez-galdos-trafalgar-clara-bell.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/benito-perez-galdos-trafalgar-clara-bell-v1/benito-perez-galdos-trafalgar-clara-bell.uk.md",
-     "size": 525259
+     "size": 525306
     }
    ],
    "versions": 1,
