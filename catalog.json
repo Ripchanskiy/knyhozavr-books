@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:41:10+00:00",
+ "generated_at": "2026-12-12T12:41:23+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -2968,7 +2968,7 @@
    "id": "baroness-orczy-i-will-repay",
    "version": 1,
    "tag": "baroness-orczy-i-will-repay-v1",
-   "fingerprint": "adafcb1f00edd804",
+   "fingerprint": "9ca10b51db942787",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/baroness-orczy-i-will-repay-v1",
    "date": "2026-12-09T19:44:58Z",
    "title": "Я відплачу",
@@ -2990,13 +2990,13 @@
      "ext": "epub",
      "name": "baroness-orczy-i-will-repay.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-i-will-repay-v1/baroness-orczy-i-will-repay.uk.epub",
-     "size": 603777
+     "size": 603806
     },
     {
      "ext": "md",
      "name": "baroness-orczy-i-will-repay.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-i-will-repay-v1/baroness-orczy-i-will-repay.uk.md",
-     "size": 621151
+     "size": 621063
     }
    ],
    "versions": 1,
