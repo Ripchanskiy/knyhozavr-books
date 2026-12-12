@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:57:45+00:00",
+ "generated_at": "2026-12-12T12:58:11+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -459,7 +459,7 @@
    "id": "charles-dickens-little-dorrit",
    "version": 1,
    "tag": "charles-dickens-little-dorrit-v1",
-   "fingerprint": "7f404ceb47b8096c",
+   "fingerprint": "b6c34830b60bd8ee",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/charles-dickens-little-dorrit-v1",
    "date": "2026-12-11T22:41:37Z",
    "title": "Маленька Дорріт",
@@ -482,13 +482,13 @@
      "ext": "epub",
      "name": "charles-dickens-little-dorrit.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-dickens-little-dorrit-v1/charles-dickens-little-dorrit.uk.epub",
-     "size": 1338813
+     "size": 1338967
     },
     {
      "ext": "md",
      "name": "charles-dickens-little-dorrit.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-dickens-little-dorrit-v1/charles-dickens-little-dorrit.uk.md",
-     "size": 3209436
+     "size": 3209377
     }
    ],
    "versions": 1,
