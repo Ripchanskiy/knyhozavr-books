@@ -153,10 +153,10 @@
   "tag": "agatha-christie-giants-bread-v1"
  },
  "agatha-christie-partners-in-crime": {
-  "bytes": 1678937,
+  "bytes": 1678959,
   "chapters": 17,
   "date": "2026-11-29",
-  "fingerprint": "a2300254341b65e0",
+  "fingerprint": "8e790ac1ff05d7ff",
   "rel": "agatha-christie/partners-in-crime",
   "review": true,
   "tag": "agatha-christie-partners-in-crime-v1"
@@ -165,7 +165,7 @@
   "bytes": 1211034,
   "chapters": 11,
   "date": "2026-11-29",
-  "fingerprint": "400c82e3a49175c7",
+  "fingerprint": "dee324eba5940ea1",
   "rel": "agatha-christie/poirot-investigates",
   "review": true,
   "tag": "agatha-christie-poirot-investigates-v1"
@@ -174,52 +174,52 @@
   "bytes": 1444391,
   "chapters": 18,
   "date": "2026-11-29",
-  "fingerprint": "b4912fce05a697f0",
+  "fingerprint": "216b34493c999d84",
   "rel": "agatha-christie/the-big-four",
   "review": true,
   "tag": "agatha-christie-the-big-four-v1"
  },
  "agatha-christie-the-man-in-the-brown-suit": {
-  "bytes": 2315311,
+  "bytes": 2315378,
   "chapters": 37,
   "date": "2026-11-29",
-  "fingerprint": "d7e67b506120a4cb",
+  "fingerprint": "d8dc73995ffd88c7",
   "rel": "agatha-christie/the-man-in-the-brown-suit",
   "review": true,
   "tag": "agatha-christie-the-man-in-the-brown-suit-v1"
  },
  "agatha-christie-the-murder-at-the-vicarage": {
-  "bytes": 2132687,
+  "bytes": 2132728,
   "chapters": 32,
   "date": "2026-11-29",
-  "fingerprint": "78cbb5183a8808b2",
+  "fingerprint": "bed8a25ac37361d2",
   "rel": "agatha-christie/the-murder-at-the-vicarage",
   "review": true,
   "tag": "agatha-christie-the-murder-at-the-vicarage-v1"
  },
  "agatha-christie-the-murder-of-roger-ackroyd": {
-  "bytes": 1979697,
+  "bytes": 1979702,
   "chapters": 27,
   "date": "2026-11-29",
-  "fingerprint": "4b7e3033936663b5",
+  "fingerprint": "5b3466599cbf4947",
   "rel": "agatha-christie/the-murder-of-roger-ackroyd",
   "review": true,
   "tag": "agatha-christie-the-murder-of-roger-ackroyd-v1"
  },
  "agatha-christie-the-murder-on-the-links": {
-  "bytes": 1904099,
+  "bytes": 1904104,
   "chapters": 28,
   "date": "2026-11-29",
-  "fingerprint": "10826851500b8075",
+  "fingerprint": "015bedc12089d385",
   "rel": "agatha-christie/the-murder-on-the-links",
   "review": true,
   "tag": "agatha-christie-the-murder-on-the-links-v1"
  },
  "agatha-christie-the-mysterious-affair-at-styles": {
-  "bytes": 1391328,
+  "bytes": 1391333,
   "chapters": 14,
   "date": "2026-11-29",
-  "fingerprint": "655e4c53f9547d3e",
+  "fingerprint": "4fb9cf20e1e2ac7b",
   "rel": "agatha-christie/the-mysterious-affair-at-styles",
   "review": true,
   "tag": "agatha-christie-the-mysterious-affair-at-styles-v1"
@@ -1323,10 +1323,10 @@
   "tag": "beatrix-potter-short-fiction-v1"
  },
  "ben-jonson-the-alchemist": {
-  "bytes": 854396,
+  "bytes": 867159,
   "chapters": 8,
   "date": "2026-11-30",
-  "fingerprint": "b370a7c9756ec5bb",
+  "fingerprint": "080155a5be051b88",
   "rel": "ben-jonson/the-alchemist",
   "review": true,
   "tag": "ben-jonson-the-alchemist-v1"
@@ -1785,7 +1785,7 @@
   "bytes": 780251,
   "chapters": 13,
   "date": "2026-11-29",
-  "fingerprint": "f53f3334c9473cdd",
+  "fingerprint": "bb80e84a657a8f9a",
   "rel": "voltairine-de-cleyre/short-fiction",
   "review": true,
   "tag": "voltairine-de-cleyre-short-fiction-v1"
