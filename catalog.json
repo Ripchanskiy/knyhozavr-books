@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T21:19:56+00:00",
+ "generated_at": "2026-12-12T21:25:36+00:00",
  "books": [
+  {
+   "id": "clifford-d-simak-short-fiction",
+   "version": 1,
+   "tag": "clifford-d-simak-short-fiction-v1",
+   "fingerprint": "1335182064351a39",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/clifford-d-simak-short-fiction-v1",
+   "date": "2026-12-12T21:25:35Z",
+   "title": "Коротка проза",
+   "author": "Кліффорд Д. Сімак",
+   "original": "Clifford D. Simak. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика",
+    "Оповідання"
+   ],
+   "source": "https://standardebooks.org/ebooks/clifford-d-simak/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/clifford-d-simak-short-fiction-v1/clifford-d-simak-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "clifford-d-simak-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/clifford-d-simak-short-fiction-v1/clifford-d-simak-short-fiction.uk.epub",
+     "size": 615180
+    },
+    {
+     "ext": "md",
+     "name": "clifford-d-simak-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/clifford-d-simak-short-fiction-v1/clifford-d-simak-short-fiction.uk.md",
+     "size": 889508
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Кліффорд Д. Сімак, знаний автор наукової фантастики, написав понад 125 оповідань. Вони часто зосереджуються на людському масштабі більше, ніж на масштабі космічної опери, і нерідко позначені відтінком жаху. До цієї збірки увійшли історії про подорожі в часі, ненадійні сприйняття та труднощі застосування людського розуміння до різних форм життя.",
+    "Оповідання в цій збірці — це ті, що наразі відомі як такі, що перейшли в суспільне надбання США, і розташовані в порядку публікації."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "christopher-marlowe-the-jew-of-malta",
    "version": 1,
