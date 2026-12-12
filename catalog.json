@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:16:16+00:00",
+ "generated_at": "2026-12-12T12:16:35+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -4160,7 +4160,7 @@
    "id": "anthony-trollope-phineas-finn",
    "version": 1,
    "tag": "anthony-trollope-phineas-finn-v1",
-   "fingerprint": "38b6a43e09664daf",
+   "fingerprint": "84c4daf05d503fbd",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-phineas-finn-v1",
    "date": "2026-12-08T22:51:39Z",
    "title": "Фінеас Фінн",
@@ -4182,13 +4182,13 @@
      "ext": "epub",
      "name": "anthony-trollope-phineas-finn.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-phineas-finn-v1/anthony-trollope-phineas-finn.uk.epub",
-     "size": 1138030
+     "size": 1138152
     },
     {
      "ext": "md",
      "name": "anthony-trollope-phineas-finn.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-phineas-finn-v1/anthony-trollope-phineas-finn.uk.md",
-     "size": 2362367
+     "size": 2362330
     }
    ],
    "versions": 1,
