@@ -213,7 +213,8 @@ html.focus .text { font-size: 20.5px; }
 .part { margin: 28px 0 0; color: var(--muted); font-size: 14px; text-transform: uppercase; letter-spacing: .06em; }
 h1 { margin: 10px 0 0; font: 700 34px/1.15 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
 h1 small { display: block; margin-top: 8px; font-size: 22px; font-weight: 600; color: var(--muted); }
-.note { margin: 16px 0 0; padding: 10px 14px; font-size: 14px; color: var(--muted); background: var(--panel); border: 1px solid var(--line); border-radius: 10px; }
+.note { margin: 16px 0 0; padding: 10px 14px; font-size: 14px; line-height: 1.6; color: var(--muted); background: var(--panel); border: 1px solid var(--line); border-radius: 10px; }
+.note b { color: var(--text); font-weight: 600; } .note .where { white-space: nowrap; opacity: .8; }
 .text { margin: 28px 0 0; font: 19px/1.7 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
 .text p { margin: 0 0 .9em; }
 .text h2 { margin: 1.6em 0 .6em; font-size: 22px; }
@@ -508,8 +509,9 @@ def chapter_page(b: dict, chs: list[dict], n: int, body: str) -> str:
     first = next((x for x in ch["blocks"] if not HEADING.match(x) and x != ch["subtitle"]), "")
     desc = re.sub(r"\s+", " ", first)[:155].rstrip() + ("…" if len(first) > 155 else "")
     epub = next((f for f in b.get("files", []) if f.get("ext") == "epub"), None)
-    status = ("вичитано людьми" if b.get("complete")
-              else f"машинний переклад ({short_models(b.get('models') or '') or 'мовна модель'}), вичитка триває")
+    model = re.sub(r"\s*\(([^()]+)\)", r" \1", short_models(b.get("models") or ""))  # "MamayLM (27B)" -> "MamayLM 27B"
+    status = ("<b>Переклад вичитали люди.</b>" if b.get("complete")
+              else f"<b>Машинний переклад</b> {'моделлю ' + e(model) if model else 'мовною моделлю'}, люди його ще вичитують.")
     prev = f'<a href="{base}{n - 1}/" rel="prev">← {e(label(chs[n - 2]))}</a>' if n > 1 else '<span class="off">← початок книжки</span>'
     nxt = f'<a href="{base}{n + 1}/" rel="next">{e(label(chs[n]))} →</a>' if n < len(chs) else '<span class="off">кінець книжки</span>'
     ld = {"@context": "https://schema.org", "@type": "Chapter", "name": label(ch), "position": n, "url": url,
@@ -548,8 +550,8 @@ def chapter_page(b: dict, chs: list[dict], n: int, body: str) -> str:
 <main>
 {f'<p class="part">{e(ch["part"])}</p>' if ch["part"] else ''}
 <h1>{e(ch["title"])}{f"<small>{e(ch['subtitle'])}</small>" if ch["subtitle"] else ""}</h1>
-<p class="note">«{e(b["title"])}», розділ {n} з {len(chs)}. {e(status[:1].upper() + status[1:])}, версія {b.get("version", 1)}.
-{f'<a href="{e(epub["url"])}">Завантажити EPUB</a> ·' if epub else ''} <a id="report-link" href="{e(mailto(b, ch, n), quote=True)}">Знайшли помилку?</a>{" Виділіть її в тексті: зауваження можна зібрати й надіслати одним листом." if b.get("review") else ""}</p>
+<p class="note">{status} <span class="where">Розділ {n} з {len(chs)} · версія {b.get("version", 1)}</span><br>
+{f'<a href="{e(epub["url"])}">Завантажити EPUB</a> · ' if epub else ''}<a id="report-link" href="{e(mailto(b, ch, n), quote=True)}">Знайшли помилку?</a>{" Виділіть її в тексті, і зауваження можна буде надіслати одним листом." if b.get("review") else ""}</p>
 <article class="text" lang="uk" data-book="{e(b["id"], quote=True)}" data-title="{e(b["title"], quote=True)}" data-chapter="{n}" data-label="{e(label(ch), quote=True)}">
 {body}
 </article>
@@ -567,6 +569,13 @@ def chapter_page(b: dict, chs: list[dict], n: int, body: str) -> str:
 # ---------------------------------------------------------------- sources
 
 
+def stamp(b: dict) -> str:
+    """The version's files: its tag, and its fingerprint when the app updated a release in place (same tag,
+    new files: a fix such as verse lines). Names the downloaded copies, so an updated release is downloaded again."""
+    tag = b.get("tag") or b["id"]
+    return f"{tag}-{b['fingerprint']}" if b.get("fingerprint") else tag
+
+
 def md_text(b: dict, md_dir: Path | None) -> str | None:
     if md_dir is not None:
         for p in (md_dir / f"{b['id']}.uk.md", md_dir / b["id"] / f"{b['id']}.uk.md"):
@@ -576,7 +585,7 @@ def md_text(b: dict, md_dir: Path | None) -> str | None:
     f = next((f for f in b.get("files", []) if f.get("ext") == "md"), None)
     if not f:
         return None
-    cached = CACHE / f"{b.get('tag') or b['id']}.md"
+    cached = CACHE / f"{stamp(b)}.md"
     if not cached.exists():
         CACHE.mkdir(parents=True, exist_ok=True)
         req = urllib.request.Request(f["url"], headers={"User-Agent": "knyhozavr-chapters"})
@@ -600,7 +609,7 @@ def align_rows(b: dict, md_dir: Path | None) -> list[dict] | None:
     f = next((f for f in b.get("files", []) if f.get("ext") == "md"), None)
     if not f or not f["url"].endswith(".md"):
         return None
-    cached = CACHE / f"{b.get('tag') or b['id']}.align.json"
+    cached = CACHE / f"{stamp(b)}.align.json"
     if not cached.exists():
         url = f["url"][: -len(".md")] + ".align.json"  # <stem>.uk.md -> <stem>.uk.align.json, in the same release
         req = urllib.request.Request(url, headers={"User-Agent": "knyhozavr-chapters"})
@@ -684,9 +693,12 @@ def main() -> None:
         b = {**b, "author_url": f"/{m[1]}/" if m and not rel_path(b).startswith("book/") else ""}
         rel, was = rel_path(b), state.get(b["id"])
         review = bool(b.get("review"))
-        if (was and was["tag"] == b.get("tag") and was["rel"] == rel and was.get("review", False) == review
-                and not a.all and (ROOT / rel / "chapters.json").exists()):
-            continue  # this version is in R2 already, as it is
+        fp = b.get("fingerprint") or ""
+        if was is not None and "fingerprint" not in was:
+            was["fingerprint"] = fp  # built before fingerprints were recorded: as it is now
+        if (was and was["tag"] == b.get("tag") and was["fingerprint"] == fp and was["rel"] == rel
+                and was.get("review", False) == review and not a.all and (ROOT / rel / "chapters.json").exists()):
+            continue  # this version is in R2 already, as it is (an updated release has a new fingerprint)
         md = md_text(b, a.md_dir)
         chs = chapters(md) if md else []
         if not chs:
@@ -706,7 +718,7 @@ def main() -> None:
         (ROOT / rel).mkdir(parents=True, exist_ok=True)
         (ROOT / rel / "chapters.json").write_text(json.dumps(toc, ensure_ascii=False), encoding="utf-8")
         state[b["id"]] = {"tag": b.get("tag"), "rel": rel, "chapters": len(chs), "date": (b.get("date") or "")[:10],
-                          "bytes": size, "review": review}
+                          "bytes": size, "review": review, "fingerprint": fp}
         changed.append(rel)
         print(f"  {b['id']}: {len(chs)} chapters, {size / 1e6:.1f} MB"
               + (f", reader review: {mapped} paragraphs with the original" if rows
