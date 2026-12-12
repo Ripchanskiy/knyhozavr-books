@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:38:46+00:00",
+ "generated_at": "2026-12-12T11:39:06+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -6267,7 +6267,7 @@
    "id": "henry-adams-the-education-of-henry-adams",
    "version": 1,
    "tag": "henry-adams-the-education-of-henry-adams-v1",
-   "fingerprint": "08ba5c335a0ad091",
+   "fingerprint": "1c764ff496eb2da9",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/henry-adams-the-education-of-henry-adams-v1",
    "date": "2026-12-01T11:35:12Z",
    "title": "Освіта Генрі Адамса",
@@ -6289,13 +6289,13 @@
      "ext": "epub",
      "name": "henry-adams-the-education-of-henry-adams.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-adams-the-education-of-henry-adams-v1/henry-adams-the-education-of-henry-adams.uk.epub",
-     "size": 1052488
+     "size": 1052649
     },
     {
      "ext": "md",
      "name": "henry-adams-the-education-of-henry-adams.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-adams-the-education-of-henry-adams-v1/henry-adams-the-education-of-henry-adams.uk.md",
-     "size": 1835736
+     "size": 1835788
     }
    ],
    "versions": 1,
