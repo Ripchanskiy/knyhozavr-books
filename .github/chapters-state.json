@@ -282,25 +282,25 @@
   "bytes": 1595159,
   "chapters": 14,
   "date": "2026-12-01",
-  "fingerprint": "8c495a3c4030a390",
+  "fingerprint": "5d6001a4a444c3dc",
   "rel": "alan-sullivan/the-jade-god",
   "review": true,
   "tag": "alan-sullivan-the-jade-god-v1"
  },
  "aldous-huxley-antic-hay": {
-  "bytes": 2102539,
+  "bytes": 2102746,
   "chapters": 22,
   "date": "2026-12-01",
-  "fingerprint": "138c3b50ad2dedcf",
+  "fingerprint": "79844efd25979d9d",
   "rel": "aldous-huxley/antic-hay",
   "review": true,
   "tag": "aldous-huxley-antic-hay-v1"
  },
  "aldous-huxley-point-counter-point": {
-  "bytes": 3949014,
+  "bytes": 3949073,
   "chapters": 37,
   "date": "2026-12-02",
-  "fingerprint": "5f8a8330ac654710",
+  "fingerprint": "7a74a9026f62caa7",
   "rel": "aldous-huxley/point-counter-point",
   "review": true,
   "tag": "aldous-huxley-point-counter-point-v1"
@@ -1827,10 +1827,10 @@
   "tag": "walter-white-the-fire-in-the-flint-v1"
  },
  "william-hope-hodgson-the-night-land": {
-  "bytes": 3160164,
+  "bytes": 3160202,
   "chapters": 18,
   "date": "2026-12-01",
-  "fingerprint": "4bca14b600f509d5",
+  "fingerprint": "fb5e4afe0f07e343",
   "rel": "william-hope-hodgson/the-night-land",
   "review": true,
   "tag": "william-hope-hodgson-the-night-land-v1"
