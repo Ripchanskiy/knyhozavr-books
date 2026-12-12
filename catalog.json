@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T13:14:09+00:00",
+ "generated_at": "2026-12-12T13:35:19+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -5638,7 +5638,7 @@
    "id": "ambrose-bierce-poetry",
    "version": 1,
    "tag": "ambrose-bierce-poetry-v1",
-   "fingerprint": "5a290c892f08fd87",
+   "fingerprint": "aaf0259151282107",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ambrose-bierce-poetry-v1",
    "date": "2026-12-02T13:01:59Z",
    "title": "Поезія",
@@ -5660,13 +5660,13 @@
      "ext": "epub",
      "name": "ambrose-bierce-poetry.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ambrose-bierce-poetry-v1/ambrose-bierce-poetry.uk.epub",
-     "size": 811820
+     "size": 816375
     },
     {
      "ext": "md",
      "name": "ambrose-bierce-poetry.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ambrose-bierce-poetry-v1/ambrose-bierce-poetry.uk.md",
-     "size": 1215547
+     "size": 1210992
     }
    ],
    "versions": 1,
