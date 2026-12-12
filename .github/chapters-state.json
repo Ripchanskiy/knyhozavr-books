@@ -1853,6 +1853,15 @@
   "review": true,
   "tag": "christopher-morley-the-haunted-bookshop-v1"
  },
+ "clara-reeve-the-old-english-baron": {
+  "bytes": 977292,
+  "chapters": 3,
+  "date": "2026-12-12",
+  "fingerprint": "f8bc8d97a648b926",
+  "rel": "clara-reeve/the-old-english-baron",
+  "review": true,
+  "tag": "clara-reeve-the-old-english-baron-v1"
+ },
  "clark-ashton-smith-short-fiction": {
   "bytes": 1002944,
   "chapters": 12,
