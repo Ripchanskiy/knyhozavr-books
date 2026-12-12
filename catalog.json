@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T09:56:19+00:00",
+ "generated_at": "2026-12-12T09:56:51+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -8498,7 +8498,7 @@
    "id": "aeschylus-agamemnon-gilbert-murray",
    "version": 1,
    "tag": "aeschylus-agamemnon-gilbert-murray-v1",
-   "fingerprint": "2867d8c68c8d0b12",
+   "fingerprint": "5e6bdffaa1769417",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/aeschylus-agamemnon-gilbert-murray-v1",
    "date": "2026-11-26T16:34:17Z",
    "title": "Агамемнон",
@@ -8520,13 +8520,13 @@
      "ext": "epub",
      "name": "aeschylus-agamemnon-gilbert-murray.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aeschylus-agamemnon-gilbert-murray-v1/aeschylus-agamemnon-gilbert-murray.uk.epub",
-     "size": 503049
+     "size": 503961
     },
     {
      "ext": "md",
      "name": "aeschylus-agamemnon-gilbert-murray.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aeschylus-agamemnon-gilbert-murray-v1/aeschylus-agamemnon-gilbert-murray.uk.md",
-     "size": 213230
+     "size": 212310
     }
    ],
    "versions": 1,
