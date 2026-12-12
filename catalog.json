@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T13:02:57+00:00",
+ "generated_at": "2026-12-12T13:03:24+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -140,7 +140,7 @@
    "id": "charles-kingsley-the-water-babies",
    "version": 1,
    "tag": "charles-kingsley-the-water-babies-v1",
-   "fingerprint": "5923f75095a6cc83",
+   "fingerprint": "11e78cbfa6204db0",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/charles-kingsley-the-water-babies-v1",
    "date": "2026-12-12T07:20:06Z",
    "title": "Водяні малюки",
@@ -187,7 +187,7 @@
    "id": "charles-w-chesnutt-the-conjure-woman",
    "version": 1,
    "tag": "charles-w-chesnutt-the-conjure-woman-v1",
-   "fingerprint": "120ae1cf9e8ce4be",
+   "fingerprint": "3d588178a5d07a69",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/charles-w-chesnutt-the-conjure-woman-v1",
    "date": "2026-12-12T07:07:48Z",
    "title": "Чаклунка",
@@ -209,13 +209,13 @@
      "ext": "epub",
      "name": "charles-w-chesnutt-the-conjure-woman.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-w-chesnutt-the-conjure-woman-v1/charles-w-chesnutt-the-conjure-woman.uk.epub",
-     "size": 564694
+     "size": 564805
     },
     {
      "ext": "md",
      "name": "charles-w-chesnutt-the-conjure-woman.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-w-chesnutt-the-conjure-woman-v1/charles-w-chesnutt-the-conjure-woman.uk.md",
-     "size": 497967
+     "size": 498028
     }
    ],
    "versions": 1,
@@ -1160,7 +1160,7 @@
    "id": "carolyn-wells-the-gold-bag",
    "version": 1,
    "tag": "carolyn-wells-the-gold-bag-v1",
-   "fingerprint": "a93f757a697baa6c",
+   "fingerprint": "48433a383ab9f2dc",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/carolyn-wells-the-gold-bag-v1",
    "date": "2026-12-10T23:46:14Z",
    "title": "Золотий мішок",
