@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:39:06+00:00",
+ "generated_at": "2026-12-12T11:39:20+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -6222,7 +6222,7 @@
    "id": "anthony-trollope-the-warden",
    "version": 1,
    "tag": "anthony-trollope-the-warden-v1",
-   "fingerprint": "44e0b44a0442dbcb",
+   "fingerprint": "d027bff465f44f91",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-the-warden-v1",
    "date": "2026-12-01T12:33:52Z",
    "title": "Вартовий",
@@ -6244,13 +6244,13 @@
      "ext": "epub",
      "name": "anthony-trollope-the-warden.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-warden-v1/anthony-trollope-the-warden.uk.epub",
-     "size": 943746
+     "size": 943858
     },
     {
      "ext": "md",
      "name": "anthony-trollope-the-warden.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-warden-v1/anthony-trollope-the-warden.uk.md",
-     "size": 691105
+     "size": 691172
     }
    ],
    "versions": 1,
