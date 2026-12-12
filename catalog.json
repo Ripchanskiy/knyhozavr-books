@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:49:16+00:00",
+ "generated_at": "2026-12-12T12:49:37+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -1781,7 +1781,7 @@
    "id": "c-h-spurgeon-the-art-of-illustration",
    "version": 1,
    "tag": "c-h-spurgeon-the-art-of-illustration-v1",
-   "fingerprint": "1c37e1cf3318a333",
+   "fingerprint": "7da439cbb73b85ee",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/c-h-spurgeon-the-art-of-illustration-v1",
    "date": "2026-12-10T16:16:44Z",
    "title": "Мистецтво ілюстрації",
@@ -1803,13 +1803,13 @@
      "ext": "epub",
      "name": "c-h-spurgeon-the-art-of-illustration.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-h-spurgeon-the-art-of-illustration-v1/c-h-spurgeon-the-art-of-illustration.uk.epub",
-     "size": 649382
+     "size": 649459
     },
     {
      "ext": "md",
      "name": "c-h-spurgeon-the-art-of-illustration.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-h-spurgeon-the-art-of-illustration-v1/c-h-spurgeon-the-art-of-illustration.uk.md",
-     "size": 432736
+     "size": 432727
     }
    ],
    "versions": 1,
