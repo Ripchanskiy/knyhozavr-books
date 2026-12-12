@@ -819,10 +819,10 @@
   "tag": "anthony-trollope-harry-heathcote-of-gangoil-v1"
  },
  "anthony-trollope-orley-farm": {
-  "bytes": 7002238,
+  "bytes": 7014518,
   "chapters": 80,
   "date": "2026-12-08",
-  "fingerprint": "874300267087c40e",
+  "fingerprint": "8cd8302ca19bd3ab",
   "rel": "anthony-trollope/orley-farm",
   "review": true,
   "tag": "anthony-trollope-orley-farm-v1"
@@ -837,64 +837,64 @@
   "tag": "anthony-trollope-phineas-finn-v1"
  },
  "anthony-trollope-phineas-redux": {
-  "bytes": 6297319,
+  "bytes": 6309596,
   "chapters": 80,
   "date": "2026-12-09",
-  "fingerprint": "625a9f6c13a197f1",
+  "fingerprint": "878793512d1a0874",
   "rel": "anthony-trollope/phineas-redux",
   "review": true,
   "tag": "anthony-trollope-phineas-redux-v1"
  },
  "anthony-trollope-rachel-ray": {
-  "bytes": 3037821,
+  "bytes": 3042440,
   "chapters": 30,
   "date": "2026-12-09",
-  "fingerprint": "b66d1ae77140e9b1",
+  "fingerprint": "8fa1af57361c912c",
   "rel": "anthony-trollope/rachel-ray",
   "review": true,
   "tag": "anthony-trollope-rachel-ray-v1"
  },
  "anthony-trollope-short-fiction": {
-  "bytes": 8509313,
+  "bytes": 8515715,
   "chapters": 41,
   "date": "2026-12-09",
-  "fingerprint": "807f471ad0ee1b17",
+  "fingerprint": "116a82317f1eb0fd",
   "rel": "anthony-trollope/short-fiction",
   "review": true,
   "tag": "anthony-trollope-short-fiction-v1"
  },
  "anthony-trollope-the-american-senator": {
-  "bytes": 5490594,
+  "bytes": 5502950,
   "chapters": 80,
   "date": "2026-12-09",
-  "fingerprint": "59d6b68aeb3542b7",
+  "fingerprint": "5fb74fa23304e81f",
   "rel": "anthony-trollope/the-american-senator",
   "review": true,
   "tag": "anthony-trollope-the-american-senator-v1"
  },
  "anthony-trollope-the-claverings": {
-  "bytes": 4488897,
+  "bytes": 4496241,
   "chapters": 48,
   "date": "2026-12-09",
-  "fingerprint": "98aec59057df38ab",
+  "fingerprint": "8cc337719a464930",
   "rel": "anthony-trollope/the-claverings",
   "review": true,
   "tag": "anthony-trollope-the-claverings-v1"
  },
  "anthony-trollope-the-dukes-children": {
-  "bytes": 5740614,
+  "bytes": 5752936,
   "chapters": 80,
   "date": "2026-12-09",
-  "fingerprint": "b9300882a5990a30",
+  "fingerprint": "ec33064be7d8e22c",
   "rel": "anthony-trollope/the-dukes-children",
   "review": true,
   "tag": "anthony-trollope-the-dukes-children-v1"
  },
  "anthony-trollope-the-eustace-diamonds": {
-  "bytes": 6451383,
+  "bytes": 6463688,
   "chapters": 80,
   "date": "2026-12-09",
-  "fingerprint": "d443d48430cd3a03",
+  "fingerprint": "3b84dab72d0b96e2",
   "rel": "anthony-trollope/the-eustace-diamonds",
   "review": true,
   "tag": "anthony-trollope-the-eustace-diamonds-v1"
