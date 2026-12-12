@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:43:07+00:00",
+ "generated_at": "2026-12-12T12:43:20+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -2752,7 +2752,7 @@
    "id": "baroness-orczy-the-league-of-the-scarlet-pimpern",
    "version": 1,
    "tag": "baroness-orczy-the-league-of-the-scarlet-pimpern-v1",
-   "fingerprint": "d8e73c7f8fbd0715",
+   "fingerprint": "57d717baf3d5e462",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/baroness-orczy-the-league-of-the-scarlet-pimpern-v1",
    "date": "2026-12-09T23:02:37Z",
    "title": "Ліга Червоної Півонії",
@@ -2775,13 +2775,13 @@
      "ext": "epub",
      "name": "baroness-orczy-the-league-of-the-scarlet-pimpern.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-league-of-the-scarlet-pimpern-v1/baroness-orczy-the-league-of-the-scarlet-pimpern.uk.epub",
-     "size": 800776
+     "size": 800819
     },
     {
      "ext": "md",
      "name": "baroness-orczy-the-league-of-the-scarlet-pimpern.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-league-of-the-scarlet-pimpern-v1/baroness-orczy-the-league-of-the-scarlet-pimpern.uk.md",
-     "size": 713769
+     "size": 713743
     }
    ],
    "versions": 1,
