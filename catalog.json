@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T10:49:06+00:00",
+ "generated_at": "2026-12-12T10:49:57+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -7547,7 +7547,7 @@
    "id": "arthur-machen-the-hill-of-dreams",
    "version": 1,
    "tag": "arthur-machen-the-hill-of-dreams-v1",
-   "fingerprint": "7fff27961f6b1520",
+   "fingerprint": "82b244cabbbb776b",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arthur-machen-the-hill-of-dreams-v1",
    "date": "2026-11-28T17:57:10Z",
    "title": "Пагорб мрій",
@@ -7569,13 +7569,13 @@
      "ext": "epub",
      "name": "arthur-machen-the-hill-of-dreams.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-machen-the-hill-of-dreams-v1/arthur-machen-the-hill-of-dreams.uk.epub",
-     "size": 521911
+     "size": 521980
     },
     {
      "ext": "md",
      "name": "arthur-machen-the-hill-of-dreams.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-machen-the-hill-of-dreams-v1/arthur-machen-the-hill-of-dreams.uk.md",
-     "size": 643837
+     "size": 643905
     }
    ],
    "versions": 1,
@@ -7608,20 +7608,7 @@
    "source": "https://standardebooks.org/ebooks/arthur-conan-doyle/the-white-company",
    "notes": "",
    "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-conan-doyle-the-white-company-v1/arthur-conan-doyle-the-white-company.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "arthur-conan-doyle-the-white-company.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-conan-doyle-the-white-company-v1/arthur-conan-doyle-the-white-company.uk.epub",
-     "size": 881033
-    },
-    {
-     "ext": "md",
-     "name": "arthur-conan-doyle-the-white-company.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-conan-doyle-the-white-company-v1/arthur-conan-doyle-the-white-company.uk.md",
-     "size": 1372669
-    }
-   ],
+   "files": [],
    "versions": 1,
    "review": true,
    "description": [
