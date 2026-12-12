@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T17:26:24+00:00",
+ "generated_at": "2026-12-12T18:03:38+00:00",
  "books": [
+  {
+   "id": "christopher-morley-parnassus-on-wheels",
+   "version": 1,
+   "tag": "christopher-morley-parnassus-on-wheels-v1",
+   "fingerprint": "da67db118e25d3f7",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/christopher-morley-parnassus-on-wheels-v1",
+   "date": "2026-12-12T18:03:38Z",
+   "title": "Парнас на колесах",
+   "author": "Крістофер Морлі",
+   "original": "Christopher Morley. Parnassus on Wheels",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/christopher-morley/parnassus-on-wheels",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/christopher-morley-parnassus-on-wheels-v1/christopher-morley-parnassus-on-wheels.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "christopher-morley-parnassus-on-wheels.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/christopher-morley-parnassus-on-wheels-v1/christopher-morley-parnassus-on-wheels.uk.epub",
+     "size": 786008
+    },
+    {
+     "ext": "md",
+     "name": "christopher-morley-parnassus-on-wheels.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/christopher-morley-parnassus-on-wheels-v1/christopher-morley-parnassus-on-wheels.uk.md",
+     "size": 338687
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Парнас на колесах» — перший роман Крістофера Морлі, а також перший з двох, написаних від імені жінки, другим з яких є «Крамниця з привидами», продовження цієї книги. Натхненням для «Парнасу на колесах» став роман Девіда Ґрейсона (псевдонім Рея Стеннарда Бейкера) під назвою «Дружня дорога», і книжка починається з листа Морлі до Ґрейсона. Слово «Парнас» у назві відсилає до «гори Парнас», оселі муз у грецькій міфології.",
+    "Головна героїня — тридцятидев’ятирічна Гелен Макґілл, яка живе на фермі, що належить її братові Ендрю. «Парнас» у книжці — це великий фургон, запряжений кіньми, що належить Роджеру Міффліну, з якого він купує та продає книжки, подорожуючи сільською місцевістю Нової Англії. Міффлін прибуває на ферму Макґіллів, шукаючи когось, хто б зацікавився шляхетною справою поширення літератури серед простого люду, і хотів би викупити цей бізнес. Спочатку Гелен неприємно вражена містером Міффліном, але раптом вирішує, що втеча від жахливої ферми — і нестерпного брата Ендрю — саме те, що їй потрібно. Вона купує «Парнас» і вирушає в пригоду, на яку так сподівалася."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "charlotte-perkins-gilman-herland",
    "version": 1,
