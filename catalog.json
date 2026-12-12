@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T09:58:29+00:00",
+ "generated_at": "2026-12-12T10:02:01+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -8286,7 +8286,7 @@
    "id": "anonymous-the-pearl-sophie-jewett",
    "version": 1,
    "tag": "anonymous-the-pearl-sophie-jewett-v1",
-   "fingerprint": "3524195c75fb81da",
+   "fingerprint": "b5ea5fc7c89482b3",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anonymous-the-pearl-sophie-jewett-v1",
    "date": "2026-11-26T18:54:04Z",
    "title": "Перлина",
@@ -8309,13 +8309,13 @@
      "ext": "epub",
      "name": "anonymous-the-pearl-sophie-jewett.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anonymous-the-pearl-sophie-jewett-v1/anonymous-the-pearl-sophie-jewett.uk.epub",
-     "size": 593908
+     "size": 594667
     },
     {
      "ext": "md",
      "name": "anonymous-the-pearl-sophie-jewett.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anonymous-the-pearl-sophie-jewett-v1/anonymous-the-pearl-sophie-jewett.uk.md",
-     "size": 110141
+     "size": 109504
     }
    ],
    "versions": 1,
