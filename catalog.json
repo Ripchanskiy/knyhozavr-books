@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T09:53:18+00:00",
+ "generated_at": "2026-12-12T09:54:31+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -7811,7 +7811,7 @@
    "id": "alexandre-dumas-the-black-tulip-p-f-collier-and",
    "version": 1,
    "tag": "alexandre-dumas-the-black-tulip-p-f-collier-and-v1",
-   "fingerprint": "bfb9ad58b0080481",
+   "fingerprint": "d54bb1291a9d15bd",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/alexandre-dumas-the-black-tulip-p-f-collier-and-v1",
    "date": "2026-11-27T13:53:08Z",
    "title": "Чорний тюльпан",
@@ -7833,13 +7833,13 @@
      "ext": "epub",
      "name": "alexandre-dumas-the-black-tulip-p-f-collier-and.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexandre-dumas-the-black-tulip-p-f-collier-and-v1/alexandre-dumas-the-black-tulip-p-f-collier-and.uk.epub",
-     "size": 783365
+     "size": 783462
     },
     {
      "ext": "md",
      "name": "alexandre-dumas-the-black-tulip-p-f-collier-and.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexandre-dumas-the-black-tulip-p-f-collier-and-v1/alexandre-dumas-the-black-tulip-p-f-collier-and.uk.md",
-     "size": 672139
+     "size": 672220
     }
    ],
    "versions": 1,
