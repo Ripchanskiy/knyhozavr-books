@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T09:45:05+00:00",
+ "generated_at": "2026-12-12T09:45:19+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -8540,7 +8540,7 @@
    "id": "adam-smith-the-theory-of-moral-sentiments",
    "version": 1,
    "tag": "adam-smith-the-theory-of-moral-sentiments-v1",
-   "fingerprint": "a69768eb995b7d37",
+   "fingerprint": "a58ba7ca3041cbb3",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/adam-smith-the-theory-of-moral-sentiments-v1",
    "date": "2026-11-26T15:31:37Z",
    "title": "Теорія моральних почуттів",
@@ -8562,13 +8562,13 @@
      "ext": "epub",
      "name": "adam-smith-the-theory-of-moral-sentiments.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/adam-smith-the-theory-of-moral-sentiments-v1/adam-smith-the-theory-of-moral-sentiments.uk.epub",
-     "size": 944575
+     "size": 944665
     },
     {
      "ext": "md",
      "name": "adam-smith-the-theory-of-moral-sentiments.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/adam-smith-the-theory-of-moral-sentiments-v1/adam-smith-the-theory-of-moral-sentiments.uk.md",
-     "size": 1574749
+     "size": 1574831
     }
    ],
    "versions": 1,
