@@ -1476,10 +1476,10 @@
   "tag": "c-j-cutcliffe-hyne-the-lost-continent-v1"
  },
  "c-kay-scott-blind-mice": {
-  "bytes": 2755756,
+  "bytes": 2761313,
   "chapters": 36,
   "date": "2026-12-10",
-  "fingerprint": "6b1bb5dad5db09a4",
+  "fingerprint": "7bcf224731b1d2d0",
   "rel": "c-kay-scott/blind-mice",
   "review": true,
   "tag": "c-kay-scott-blind-mice-v1"
@@ -1494,10 +1494,10 @@
   "tag": "c-s-forester-brown-on-resolution-v1"
  },
  "c-s-forester-payment-deferred": {
-  "bytes": 1394661,
+  "bytes": 1397131,
   "chapters": 16,
   "date": "2026-12-10",
-  "fingerprint": "1072103c8db56f47",
+  "fingerprint": "1904cefcb9ac738d",
   "rel": "c-s-forester/payment-deferred",
   "review": true,
   "tag": "c-s-forester-payment-deferred-v1"
@@ -1512,19 +1512,19 @@
   "tag": "c-s-lewis-poetry-v1"
  },
  "calvin-coolidge-the-autobiography-of-calvin-cool": {
-  "bytes": 913252,
+  "bytes": 914323,
   "chapters": 7,
   "date": "2026-12-10",
-  "fingerprint": "52dffb70e2195b85",
+  "fingerprint": "3e1132239d21bb4c",
   "rel": "calvin-coolidge/the-autobiography-of-calvin-coolidge",
   "review": true,
   "tag": "calvin-coolidge-the-autobiography-of-calvin-cool-v1"
  },
  "camille-flammarion-omega-j-b-walker": {
-  "bytes": 1308104,
+  "bytes": 1310402,
   "chapters": 15,
   "date": "2026-12-10",
-  "fingerprint": "0a935a6c0c0da426",
+  "fingerprint": "785fcb496b938a68",
   "rel": "camille-flammarion/omega",
   "review": true,
   "tag": "camille-flammarion-omega-j-b-walker-v1"
@@ -1539,46 +1539,46 @@
   "tag": "captain-charles-johnson-a-general-history-of-the-v1"
  },
  "carey-rockwell-stand-by-for-mars": {
-  "bytes": 1628236,
+  "bytes": 1631598,
   "chapters": 22,
   "date": "2026-12-10",
-  "fingerprint": "d44f389a76091a27",
+  "fingerprint": "3afae6219017f9aa",
   "rel": "carey-rockwell/stand-by-for-mars",
   "review": true,
   "tag": "carey-rockwell-stand-by-for-mars-v1"
  },
  "carolyn-keene-the-bungalow-mystery": {
-  "bytes": 1376380,
+  "bytes": 1380205,
   "chapters": 25,
   "date": "2026-12-10",
-  "fingerprint": "e0232f102a1b8056",
+  "fingerprint": "b372462ad805c7be",
   "rel": "carolyn-keene/the-bungalow-mystery",
   "review": true,
   "tag": "carolyn-keene-the-bungalow-mystery-v1"
  },
  "carolyn-keene-the-hidden-staircase": {
-  "bytes": 1379297,
+  "bytes": 1383122,
   "chapters": 25,
   "date": "2026-12-10",
-  "fingerprint": "73362b5609ceb02a",
+  "fingerprint": "2e9afa0c5795e8de",
   "rel": "carolyn-keene/the-hidden-staircase",
   "review": true,
   "tag": "carolyn-keene-the-hidden-staircase-v1"
  },
  "carolyn-keene-the-mystery-at-lilac-inn": {
-  "bytes": 1387580,
+  "bytes": 1391410,
   "chapters": 25,
   "date": "2026-12-10",
-  "fingerprint": "6c821b7a4a831674",
+  "fingerprint": "6d7ce3bc02efee5f",
   "rel": "carolyn-keene/the-mystery-at-lilac-inn",
   "review": true,
   "tag": "carolyn-keene-the-mystery-at-lilac-inn-v1"
  },
  "carolyn-keene-the-secret-of-the-old-clock": {
-  "bytes": 1410439,
+  "bytes": 1414264,
   "chapters": 25,
   "date": "2026-12-10",
-  "fingerprint": "5655b1c90ea8d95a",
+  "fingerprint": "474e4b213bca516e",
   "rel": "carolyn-keene/the-secret-of-the-old-clock",
   "review": true,
   "tag": "carolyn-keene-the-secret-of-the-old-clock-v1"
