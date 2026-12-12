@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:17:18+00:00",
+ "generated_at": "2026-12-12T12:18:08+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -4026,7 +4026,7 @@
    "id": "anthony-trollope-the-american-senator",
    "version": 1,
    "tag": "anthony-trollope-the-american-senator-v1",
-   "fingerprint": "59d6b68aeb3542b7",
+   "fingerprint": "5fb74fa23304e81f",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-the-american-senator-v1",
    "date": "2026-12-09T04:48:19Z",
    "title": "Американський сенатор",
@@ -4048,13 +4048,13 @@
      "ext": "epub",
      "name": "anthony-trollope-the-american-senator.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-american-senator-v1/anthony-trollope-the-american-senator.uk.epub",
-     "size": 1005631
+     "size": 1005783
     },
     {
      "ext": "md",
      "name": "anthony-trollope-the-american-senator.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-american-senator-v1/anthony-trollope-the-american-senator.uk.md",
-     "size": 1866580
+     "size": 1866541
     }
    ],
    "versions": 1,
