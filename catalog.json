@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T16:11:59+00:00",
+ "generated_at": "2026-12-12T16:13:18+00:00",
  "books": [
+  {
+   "id": "charlotte-m-yonge-the-clever-woman-of-the-family",
+   "version": 1,
+   "tag": "charlotte-m-yonge-the-clever-woman-of-the-family-v1",
+   "fingerprint": "45c71b9efc543952",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/charlotte-m-yonge-the-clever-woman-of-the-family-v1",
+   "date": "2026-12-12T16:13:18Z",
+   "title": "Розумна жінка в родині",
+   "author": "Шарлотта М. Йонґ",
+   "original": "Charlotte M. Yonge. The Clever Woman of the Family",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/charlotte-m-yonge/the-clever-woman-of-the-family",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charlotte-m-yonge-the-clever-woman-of-the-family-v1/charlotte-m-yonge-the-clever-woman-of-the-family.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "charlotte-m-yonge-the-clever-woman-of-the-family.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charlotte-m-yonge-the-clever-woman-of-the-family-v1/charlotte-m-yonge-the-clever-woman-of-the-family.uk.epub",
+     "size": 1108421
+    },
+    {
+     "ext": "md",
+     "name": "charlotte-m-yonge-the-clever-woman-of-the-family.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charlotte-m-yonge-the-clever-woman-of-the-family-v1/charlotte-m-yonge-the-clever-woman-of-the-family.uk.md",
+     "size": 1755299
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Незадоволена суворими гендерними ролями у своїй маленькій приморській громаді, Рейчел Кертіс прагне використати свій розум, щоб знайти своє призначення в житті. Намагаючись зробити світ кращим для жінок, вона поринає в інтелектуальні баталії, пише гострі статті та мріє звільнити пригноблених жінок від мереживоплетіння й шлюбу. Її антиподами є леді Темпл, вдова з цілою армією малих дітей, і міс Вільямс, молода жінка, понівечена та знівечена жахливою аварією в юності. Прагнучи втілити свої мрії в життя, Рейчел зіткнеться з тим, що її розум буде оскаржено, випробувано та перевірено в її маленькій громаді, змушуючи її замислитися: чи справді вона найрозумніша жінка в родині?"
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "confucius-analects-james-legge",
    "version": 1,
