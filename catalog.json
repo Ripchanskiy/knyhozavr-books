@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:22:56+00:00",
+ "generated_at": "2026-12-12T12:23:12+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -3670,7 +3670,7 @@
    "id": "arnold-bennett-anna-of-the-five-towns",
    "version": 1,
    "tag": "arnold-bennett-anna-of-the-five-towns-v1",
-   "fingerprint": "17622c157ae9df83",
+   "fingerprint": "ec9e625f048a2fa7",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arnold-bennett-anna-of-the-five-towns-v1",
    "date": "2026-12-09T13:07:04Z",
    "title": "Анна з П’яти Містечок",
@@ -3692,13 +3692,13 @@
      "ext": "epub",
      "name": "arnold-bennett-anna-of-the-five-towns.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arnold-bennett-anna-of-the-five-towns-v1/arnold-bennett-anna-of-the-five-towns.uk.epub",
-     "size": 674404
+     "size": 674490
     },
     {
      "ext": "md",
      "name": "arnold-bennett-anna-of-the-five-towns.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arnold-bennett-anna-of-the-five-towns-v1/arnold-bennett-anna-of-the-five-towns.uk.md",
-     "size": 740978
+     "size": 741004
     }
    ],
    "versions": 1,
