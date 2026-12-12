@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:29:56+00:00",
+ "generated_at": "2026-12-12T11:30:08+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -7066,7 +7066,7 @@
    "id": "wallace-thurman-the-blacker-the-berry",
    "version": 1,
    "tag": "wallace-thurman-the-blacker-the-berry-v1",
-   "fingerprint": "5b99ee7e715bd3d0",
+   "fingerprint": "59b43d53494f8058",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/wallace-thurman-the-blacker-the-berry-v1",
    "date": "2026-11-29T06:58:16Z",
    "title": "Чим чорніша ягода",
@@ -7088,13 +7088,13 @@
      "ext": "epub",
      "name": "wallace-thurman-the-blacker-the-berry.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/wallace-thurman-the-blacker-the-berry-v1/wallace-thurman-the-blacker-the-berry.uk.epub",
-     "size": 384801
+     "size": 384898
     },
     {
      "ext": "md",
      "name": "wallace-thurman-the-blacker-the-berry.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/wallace-thurman-the-blacker-the-berry-v1/wallace-thurman-the-blacker-the-berry.uk.md",
-     "size": 536924
+     "size": 536986
     }
    ],
    "versions": 1,
