@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:42:34+00:00",
+ "generated_at": "2026-12-12T11:44:34+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -5908,7 +5908,7 @@
    "id": "aldous-huxley-those-barren-leaves",
    "version": 1,
    "tag": "aldous-huxley-those-barren-leaves-v1",
-   "fingerprint": "844f56781eb65303",
+   "fingerprint": "11c6a959d79bc5a8",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/aldous-huxley-those-barren-leaves-v1",
    "date": "2026-12-02T02:35:12Z",
    "title": "Ті безплідні листки",
@@ -5930,13 +5930,13 @@
      "ext": "epub",
      "name": "aldous-huxley-those-barren-leaves.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aldous-huxley-those-barren-leaves-v1/aldous-huxley-those-barren-leaves.uk.epub",
-     "size": 1062242
+     "size": 1062498
     },
     {
      "ext": "md",
      "name": "aldous-huxley-those-barren-leaves.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aldous-huxley-those-barren-leaves-v1/aldous-huxley-those-barren-leaves.uk.md",
-     "size": 1205449
+     "size": 1205437
     }
    ],
    "versions": 1,
