@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:53:13+00:00",
+ "generated_at": "2026-12-12T12:53:26+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -984,7 +984,7 @@
    "id": "catherine-louisa-pirkis-a-bride-of-a-summers-day",
    "version": 1,
    "tag": "catherine-louisa-pirkis-a-bride-of-a-summers-day-v1",
-   "fingerprint": "94ea0448e1b01af8",
+   "fingerprint": "cd4f1eae228419a6",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/catherine-louisa-pirkis-a-bride-of-a-summers-day-v1",
    "date": "2026-12-11T06:19:30Z",
    "title": "Наречена літнього дня",
@@ -1006,13 +1006,13 @@
      "ext": "epub",
      "name": "catherine-louisa-pirkis-a-bride-of-a-summers-day.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/catherine-louisa-pirkis-a-bride-of-a-summers-day-v1/catherine-louisa-pirkis-a-bride-of-a-summers-day.uk.epub",
-     "size": 785183
+     "size": 785228
     },
     {
      "ext": "md",
      "name": "catherine-louisa-pirkis-a-bride-of-a-summers-day.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/catherine-louisa-pirkis-a-bride-of-a-summers-day-v1/catherine-louisa-pirkis-a-bride-of-a-summers-day.uk.md",
-     "size": 447382
+     "size": 447374
     }
    ],
    "versions": 1,
