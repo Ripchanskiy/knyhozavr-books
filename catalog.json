@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T13:00:39+00:00",
+ "generated_at": "2026-12-12T13:01:37+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -232,7 +232,7 @@
    "id": "charles-kingsley-hypatia",
    "version": 1,
    "tag": "charles-kingsley-hypatia-v1",
-   "fingerprint": "078add9f9083be15",
+   "fingerprint": "029bfb21aeb412e1",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/charles-kingsley-hypatia-v1",
    "date": "2026-12-12T06:18:23Z",
    "title": "Гіпатія",
@@ -254,13 +254,13 @@
      "ext": "epub",
      "name": "charles-kingsley-hypatia.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-kingsley-hypatia-v1/charles-kingsley-hypatia.uk.epub",
-     "size": 950296
+     "size": 950501
     },
     {
      "ext": "md",
      "name": "charles-kingsley-hypatia.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-kingsley-hypatia-v1/charles-kingsley-hypatia.uk.md",
-     "size": 1605068
+     "size": 1605100
     }
    ],
    "versions": 1,
