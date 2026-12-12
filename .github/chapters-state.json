@@ -1314,10 +1314,10 @@
   "tag": "baroness-orczy-the-triumph-of-the-scarlet-pimper-v1"
  },
  "beatrix-potter-short-fiction": {
-  "bytes": 1107419,
+  "bytes": 1110720,
   "chapters": 20,
   "date": "2026-12-10",
-  "fingerprint": "6c39439ca9d62462",
+  "fingerprint": "e48064628dc4e420",
   "rel": "beatrix-potter/short-fiction",
   "review": true,
   "tag": "beatrix-potter-short-fiction-v1"
@@ -1629,46 +1629,46 @@
   "tag": "catherine-louisa-pirkis-the-experiences-of-loved-v1"
  },
  "charles-babbage-passages-from-the-life-of-a-phil": {
-  "bytes": 3541463,
+  "bytes": 3547911,
   "chapters": 41,
   "date": "2026-12-11",
-  "fingerprint": "ecbc35affda08840",
+  "fingerprint": "9d7429e0fe1c283b",
   "rel": "charles-babbage/passages-from-the-life-of-a-philosopher",
   "review": true,
   "tag": "charles-babbage-passages-from-the-life-of-a-phil-v1"
  },
  "charles-beaumont-short-fiction": {
-  "bytes": 323027,
+  "bytes": 323491,
   "chapters": 3,
   "date": "2026-12-11",
-  "fingerprint": "c3fdd0068cb78164",
+  "fingerprint": "8519554b48eab75d",
   "rel": "charles-beaumont/short-fiction",
   "review": true,
   "tag": "charles-beaumont-short-fiction-v1"
  },
  "charles-brockden-brown-wieland": {
-  "bytes": 2124326,
+  "bytes": 2128771,
   "chapters": 29,
   "date": "2026-12-11",
-  "fingerprint": "7008965d9c8c2ad7",
+  "fingerprint": "72ffe3500c95c06d",
   "rel": "charles-brockden-brown/wieland",
   "review": true,
   "tag": "charles-brockden-brown-wieland-v1"
  },
  "charles-darwin-the-origin-of-species": {
-  "bytes": 3840022,
+  "bytes": 3842929,
   "chapters": 19,
   "date": "2026-12-11",
-  "fingerprint": "cc89a72571db1eca",
+  "fingerprint": "339fc257ce660262",
   "rel": "charles-darwin/the-origin-of-species",
   "review": true,
   "tag": "charles-darwin-the-origin-of-species-v1"
  },
  "charles-dickens-barnaby-rudge": {
-  "bytes": 6428000,
+  "bytes": 6440699,
   "chapters": 83,
   "date": "2026-12-11",
-  "fingerprint": "36e7ee9d26a5a34f",
+  "fingerprint": "ae71d43b4a4c0982",
   "rel": "charles-dickens/barnaby-rudge",
   "review": true,
   "tag": "charles-dickens-barnaby-rudge-v1"
