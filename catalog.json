@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:23:59+00:00",
+ "generated_at": "2026-12-12T12:24:38+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -3539,7 +3539,7 @@
    "id": "arthur-b-reeve-craig-kennedy-stories",
    "version": 1,
    "tag": "arthur-b-reeve-craig-kennedy-stories-v1",
-   "fingerprint": "7d3177f951d45fd5",
+   "fingerprint": "d872ac10327800cf",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arthur-b-reeve-craig-kennedy-stories-v1",
    "date": "2026-12-09T14:49:12Z",
    "title": "Оповідання про Крейга Кеннеді",
@@ -3561,13 +3561,13 @@
      "ext": "epub",
      "name": "arthur-b-reeve-craig-kennedy-stories.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-b-reeve-craig-kennedy-stories-v1/arthur-b-reeve-craig-kennedy-stories.uk.epub",
-     "size": 578209
+     "size": 578286
     },
     {
      "ext": "md",
      "name": "arthur-b-reeve-craig-kennedy-stories.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-b-reeve-craig-kennedy-stories-v1/arthur-b-reeve-craig-kennedy-stories.uk.md",
-     "size": 864654
+     "size": 864625
     }
    ],
    "versions": 1,
