@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:53:44+00:00",
+ "generated_at": "2026-12-12T11:54:40+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -5559,7 +5559,7 @@
    "id": "ameen-rihani-the-book-of-khalid",
    "version": 1,
    "tag": "ameen-rihani-the-book-of-khalid-v1",
-   "fingerprint": "ce2b635366caae4e",
+   "fingerprint": "117e7ceace9b89ea",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ameen-rihani-the-book-of-khalid-v1",
    "date": "2026-12-02T14:21:08Z",
    "title": "Книга Халіда",
@@ -5581,13 +5581,13 @@
      "ext": "epub",
      "name": "ameen-rihani-the-book-of-khalid.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ameen-rihani-the-book-of-khalid-v1/ameen-rihani-the-book-of-khalid.uk.epub",
-     "size": 695748
+     "size": 695915
     },
     {
      "ext": "md",
      "name": "ameen-rihani-the-book-of-khalid.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ameen-rihani-the-book-of-khalid-v1/ameen-rihani-the-book-of-khalid.uk.md",
-     "size": 858548
+     "size": 858593
     }
    ],
    "versions": 1,
