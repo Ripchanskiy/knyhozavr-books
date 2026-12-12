@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:25:12+00:00",
+ "generated_at": "2026-12-12T12:30:24+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -3451,7 +3451,7 @@
    "id": "arthur-quiller-couch-on-the-art-of-reading",
    "version": 1,
    "tag": "arthur-quiller-couch-on-the-art-of-reading-v1",
-   "fingerprint": "90fd1b866d5daf5e",
+   "fingerprint": "713e02a8bacf7e5a",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arthur-quiller-couch-on-the-art-of-reading-v1",
    "date": "2026-12-09T15:36:47Z",
    "title": "Про мистецтво читання",
@@ -3473,13 +3473,13 @@
      "ext": "epub",
      "name": "arthur-quiller-couch-on-the-art-of-reading.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-quiller-couch-on-the-art-of-reading-v1/arthur-quiller-couch-on-the-art-of-reading.uk.epub",
-     "size": 526808
+     "size": 527558
     },
     {
      "ext": "md",
      "name": "arthur-quiller-couch-on-the-art-of-reading.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-quiller-couch-on-the-art-of-reading-v1/arthur-quiller-couch-on-the-art-of-reading.uk.md",
-     "size": 623614
+     "size": 624009
     }
    ],
    "versions": 1,
