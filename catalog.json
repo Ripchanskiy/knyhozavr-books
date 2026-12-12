@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T13:03:24+00:00",
+ "generated_at": "2026-12-12T13:14:09+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -140,7 +140,7 @@
    "id": "charles-kingsley-the-water-babies",
    "version": 1,
    "tag": "charles-kingsley-the-water-babies-v1",
-   "fingerprint": "11e78cbfa6204db0",
+   "fingerprint": "5923f75095a6cc83",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/charles-kingsley-the-water-babies-v1",
    "date": "2026-12-12T07:20:06Z",
    "title": "Водяні малюки",
@@ -1688,7 +1688,7 @@
    "id": "c-s-lewis-poetry",
    "version": 1,
    "tag": "c-s-lewis-poetry-v1",
-   "fingerprint": "0518f7f1910b18fe",
+   "fingerprint": "188549eb467334e7",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/c-s-lewis-poetry-v1",
    "date": "2026-12-10T18:08:50Z",
    "title": "Поезія",
@@ -1711,13 +1711,13 @@
      "ext": "epub",
      "name": "c-s-lewis-poetry.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-s-lewis-poetry-v1/c-s-lewis-poetry.uk.epub",
-     "size": 422081
+     "size": 425442
     },
     {
      "ext": "md",
      "name": "c-s-lewis-poetry.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-s-lewis-poetry-v1/c-s-lewis-poetry.uk.md",
-     "size": 263342
+     "size": 262795
     }
    ],
    "versions": 1,
