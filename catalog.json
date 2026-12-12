@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:38:35+00:00",
+ "generated_at": "2026-12-12T11:38:46+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -6403,7 +6403,7 @@
    "id": "anthony-trollope-barchester-towers",
    "version": 1,
    "tag": "anthony-trollope-barchester-towers-v1",
-   "fingerprint": "4465d1201514c3ed",
+   "fingerprint": "b2e49f047d917641",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-barchester-towers-v1",
    "date": "2026-12-01T08:47:57Z",
    "title": "Вежі Барчестера",
@@ -6425,13 +6425,13 @@
      "ext": "epub",
      "name": "anthony-trollope-barchester-towers.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-barchester-towers-v1/anthony-trollope-barchester-towers.uk.epub",
-     "size": 1017063
+     "size": 1017203
     },
     {
      "ext": "md",
      "name": "anthony-trollope-barchester-towers.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-barchester-towers-v1/anthony-trollope-barchester-towers.uk.md",
-     "size": 1850825
+     "size": 1850907
     }
    ],
    "versions": 1,
