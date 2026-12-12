@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T13:00:16+00:00",
+ "generated_at": "2026-12-12T13:00:39+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -323,7 +323,7 @@
    "id": "charles-dickens-the-old-curiosity-shop",
    "version": 1,
    "tag": "charles-dickens-the-old-curiosity-shop-v1",
-   "fingerprint": "72d92eebca1e73a5",
+   "fingerprint": "63edfbe9b5c241eb",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/charles-dickens-the-old-curiosity-shop-v1",
    "date": "2026-12-12T06:03:58Z",
    "title": "Старовинна крамниця дивовиж",
@@ -345,13 +345,13 @@
      "ext": "epub",
      "name": "charles-dickens-the-old-curiosity-shop.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-dickens-the-old-curiosity-shop-v1/charles-dickens-the-old-curiosity-shop.uk.epub",
-     "size": 1133866
+     "size": 1133952
     },
     {
      "ext": "md",
      "name": "charles-dickens-the-old-curiosity-shop.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-dickens-the-old-curiosity-shop-v1/charles-dickens-the-old-curiosity-shop.uk.md",
-     "size": 2052479
+     "size": 2052439
     }
    ],
    "versions": 1,
