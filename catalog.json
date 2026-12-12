@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:46:54+00:00",
+ "generated_at": "2026-12-12T12:47:48+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -2044,7 +2044,7 @@
    "id": "black-hawk-the-autobiography-of-ma-ka-tai-me-she",
    "version": 1,
    "tag": "black-hawk-the-autobiography-of-ma-ka-tai-me-she-v1",
-   "fingerprint": "c53fcf2868487e37",
+   "fingerprint": "0af648c25d9f9758",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/black-hawk-the-autobiography-of-ma-ka-tai-me-she-v1",
    "date": "2026-12-10T13:20:06Z",
    "title": "Автобіографія Ма-Ка-Та-Ме-Ше-Кіа-Кіака, або Чорного Яструба",
@@ -2066,13 +2066,13 @@
      "ext": "epub",
      "name": "black-hawk-the-autobiography-of-ma-ka-tai-me-she.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/black-hawk-the-autobiography-of-ma-ka-tai-me-she-v1/black-hawk-the-autobiography-of-ma-ka-tai-me-she.uk.epub",
-     "size": 744571
+     "size": 744608
     },
     {
      "ext": "md",
      "name": "black-hawk-the-autobiography-of-ma-ka-tai-me-she.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/black-hawk-the-autobiography-of-ma-ka-tai-me-she-v1/black-hawk-the-autobiography-of-ma-ka-tai-me-she.uk.md",
-     "size": 615627
+     "size": 615568
     }
    ],
    "versions": 1,
