@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:40:48+00:00",
+ "generated_at": "2026-12-12T11:41:02+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -6084,7 +6084,7 @@
    "id": "william-hope-hodgson-the-night-land",
    "version": 1,
    "tag": "william-hope-hodgson-the-night-land-v1",
-   "fingerprint": "4bca14b600f509d5",
+   "fingerprint": "fb5e4afe0f07e343",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/william-hope-hodgson-the-night-land-v1",
    "date": "2026-12-01T18:22:32Z",
    "title": "Нічна Земля",
@@ -6106,13 +6106,13 @@
      "ext": "epub",
      "name": "william-hope-hodgson-the-night-land.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-hope-hodgson-the-night-land-v1/william-hope-hodgson-the-night-land.uk.epub",
-     "size": 726240
+     "size": 726346
     },
     {
      "ext": "md",
      "name": "william-hope-hodgson-the-night-land.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-hope-hodgson-the-night-land-v1/william-hope-hodgson-the-night-land.uk.md",
-     "size": 1563139
+     "size": 1563166
     }
    ],
    "versions": 1,
