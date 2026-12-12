@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:46:39+00:00",
+ "generated_at": "2026-12-12T12:46:54+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -2178,7 +2178,7 @@
    "id": "bertrand-russell-the-problems-of-philosophy",
    "version": 1,
    "tag": "bertrand-russell-the-problems-of-philosophy-v1",
-   "fingerprint": "951604fbd399a411",
+   "fingerprint": "45d70fded3c06c9c",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/bertrand-russell-the-problems-of-philosophy-v1",
    "date": "2026-12-10T12:38:44Z",
    "title": "Проблеми філософії",
@@ -2200,13 +2200,13 @@
      "ext": "epub",
      "name": "bertrand-russell-the-problems-of-philosophy.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/bertrand-russell-the-problems-of-philosophy-v1/bertrand-russell-the-problems-of-philosophy.uk.epub",
-     "size": 608286
+     "size": 608316
     },
     {
      "ext": "md",
      "name": "bertrand-russell-the-problems-of-philosophy.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/bertrand-russell-the-problems-of-philosophy-v1/bertrand-russell-the-problems-of-philosophy.uk.md",
-     "size": 428554
+     "size": 428492
     }
    ],
    "versions": 1,
