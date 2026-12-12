@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T18:03:38+00:00",
+ "generated_at": "2026-12-12T18:27:08+00:00",
  "books": [
+  {
+   "id": "charlotte-perkins-gilman-moving-the-mountain",
+   "version": 1,
+   "tag": "charlotte-perkins-gilman-moving-the-mountain-v1",
+   "fingerprint": "32baf41f92d549f2",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/charlotte-perkins-gilman-moving-the-mountain-v1",
+   "date": "2026-12-12T18:27:07Z",
+   "title": "Зрушити гору",
+   "author": "Шарлотта Перкінс Ґілман",
+   "original": "Charlotte Perkins Gilman. Moving the Mountain",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/charlotte-perkins-gilman/moving-the-mountain",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charlotte-perkins-gilman-moving-the-mountain-v1/charlotte-perkins-gilman-moving-the-mountain.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "charlotte-perkins-gilman-moving-the-mountain.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charlotte-perkins-gilman-moving-the-mountain-v1/charlotte-perkins-gilman-moving-the-mountain.uk.epub",
+     "size": 716174
+    },
+    {
+     "ext": "md",
+     "name": "charlotte-perkins-gilman-moving-the-mountain.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charlotte-perkins-gilman-moving-the-mountain-v1/charlotte-perkins-gilman-moving-the-mountain.uk.md",
+     "size": 504018
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Джон, чоловік, який провів останні тридцять років у Тибеті, оговтуючись від травми голови та абсолютно не усвідомлюючи свого оточення, повертається до тями й повертається додому, щоб виявити, що суспільство швидко й докорінно змінилося. Світ, який він знав, став феміністичною утопією, де громадянські права, ефективність і якість мають найвище значення. Мешканці роблять усе можливе, щоб пояснити Джону — якого вони вважають соціологічним динозавром — усі суспільні зміни, що відбулися за останні тридцять років, а також вказують на всі недоліки системи, яку вони залишили позаду. Виробництво та харчування повністю перероблені, робота — суцільне задоволення для кожного працівника, а бідність — поняття, яке існує лише в підручниках.",
+    "Опублікована 1911 року, «Пересуваючи гору» є чудовим прикладом утопічної літератури та втіленням принципів суспільних змін, які Шарлотта Перкінс Ґілман окреслила у праці «Жінки та економіка». Ідучи слідами Г. Дж. Веллса та інших ранніх письменників-фантастів, Перкінс описує світ унікальний і дивний, проте водночас у багатьох аспектах дивно знайомий сучасному читачеві. Цей твір є першою частиною її тематично пов’язаної утопічної трилогії."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "christopher-morley-parnassus-on-wheels",
    "version": 1,
