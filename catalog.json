@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:50:06+00:00",
+ "generated_at": "2026-12-12T12:50:17+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -1474,7 +1474,7 @@
    "id": "c-kay-scott-blind-mice",
    "version": 1,
    "tag": "c-kay-scott-blind-mice-v1",
-   "fingerprint": "6b1bb5dad5db09a4",
+   "fingerprint": "7bcf224731b1d2d0",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/c-kay-scott-blind-mice-v1",
    "date": "2026-12-10T20:30:15Z",
    "title": "Сліпі миші",
@@ -1496,13 +1496,13 @@
      "ext": "epub",
      "name": "c-kay-scott-blind-mice.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-kay-scott-blind-mice-v1/c-kay-scott-blind-mice.uk.epub",
-     "size": 860037
+     "size": 860063
     },
     {
      "ext": "md",
      "name": "c-kay-scott-blind-mice.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-kay-scott-blind-mice-v1/c-kay-scott-blind-mice.uk.md",
-     "size": 964825
+     "size": 964750
     }
    ],
    "versions": 1,
