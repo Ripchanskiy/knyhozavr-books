@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T22:53:24+00:00",
+ "generated_at": "2026-12-12T23:08:53+00:00",
  "books": [
+  {
+   "id": "cicely-hamilton-theodore-savage",
+   "version": 1,
+   "tag": "cicely-hamilton-theodore-savage-v1",
+   "fingerprint": "a8995921e838ccd3",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/cicely-hamilton-theodore-savage-v1",
+   "date": "2026-12-12T23:08:52Z",
+   "title": "Теодор Саваж",
+   "author": "Сіселі Гамільтон",
+   "original": "Cicely Hamilton. Theodore Savage",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/cicely-hamilton/theodore-savage",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/cicely-hamilton-theodore-savage-v1/cicely-hamilton-theodore-savage.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "cicely-hamilton-theodore-savage.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/cicely-hamilton-theodore-savage-v1/cicely-hamilton-theodore-savage.uk.epub",
+     "size": 688582
+    },
+    {
+     "ext": "md",
+     "name": "cicely-hamilton-theodore-savage.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/cicely-hamilton-theodore-savage-v1/cicely-hamilton-theodore-savage.uk.md",
+     "size": 614555
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Теодор Саваж починається з головного героя, офісного працівника, який насолоджується комфортним життям і чекає на весілля. Ходять чутки про майбутню війну; люди в захваті, впевнені у своїй правоті. Коли війна нарешті починається, Саважа відкликають, щоб він керував розподілом продовольства. Але незабаром настає катастрофа, оскільки на країну обрушується тотальна війна. Пристосовуючись до важкого нового життя, де людина бореться проти людини за дедалі мізерніші ресурси, Саваж дивується, чи повернеться він колись до свого колишнього життя.",
+    "Сіселі Гамільтон написала «Теодора Саважа» невдовзі після Першої світової війни, пам’ятаючи про жахливі руйнування, спричинені її отруйними газами та механізованою зброєю. Вона стверджує, що людство приречене стати рабом речей, які воно створює, і що прогрес знань стане його загибеллю.",
+    "Один рецензент вважав, що в історії бракує деталей і правдоподібності, і йому здалося надто неймовірним, що весь світ зануриться в примітивний стан, і ніхто не продовжуватиме нести смолоскип знань. Інший рецензент поставив під сумнів твердження, що за науковими знаннями неминуче настає катастрофа в нескінченному циклі. Але з художньої точки зору роман вважався винахідливим і дотепним, незважаючи на його тематику, яка була досить похмурою для світу, що все ще оговтувався від Великої війни."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "christopher-marlowe-the-tragical-history-of-doct",
    "version": 1,
