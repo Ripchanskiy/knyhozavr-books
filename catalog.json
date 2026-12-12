@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:38:01+00:00",
+ "generated_at": "2026-12-12T12:38:28+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -3056,7 +3056,7 @@
    "id": "august-strindberg-the-red-room-ellie-schleussner",
    "version": 1,
    "tag": "august-strindberg-the-red-room-ellie-schleussner-v1",
-   "fingerprint": "c252c0679770c724",
+   "fingerprint": "4abff51dbb6a5779",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/august-strindberg-the-red-room-ellie-schleussner-v1",
    "date": "2026-12-09T19:11:28Z",
    "title": "Червона кімната",
@@ -3078,13 +3078,13 @@
      "ext": "epub",
      "name": "august-strindberg-the-red-room-ellie-schleussner.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/august-strindberg-the-red-room-ellie-schleussner-v1/august-strindberg-the-red-room-ellie-schleussner.uk.epub",
-     "size": 804023
+     "size": 804033
     },
     {
      "ext": "md",
      "name": "august-strindberg-the-red-room-ellie-schleussner.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/august-strindberg-the-red-room-ellie-schleussner-v1/august-strindberg-the-red-room-ellie-schleussner.uk.md",
-     "size": 934852
+     "size": 934785
     }
    ],
    "versions": 1,
