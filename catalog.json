@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T09:50:13+00:00",
+ "generated_at": "2026-12-12T09:52:41+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -8456,7 +8456,7 @@
    "id": "aeschylus-the-eumenides-gilbert-murray",
    "version": 1,
    "tag": "aeschylus-the-eumenides-gilbert-murray-v1",
-   "fingerprint": "0c9acd365e442b79",
+   "fingerprint": "4757b1eaf58d7f18",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/aeschylus-the-eumenides-gilbert-murray-v1",
    "date": "2026-11-26T16:52:49Z",
    "title": "Євменіди",
@@ -8478,13 +8478,13 @@
      "ext": "epub",
      "name": "aeschylus-the-eumenides-gilbert-murray.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aeschylus-the-eumenides-gilbert-murray-v1/aeschylus-the-eumenides-gilbert-murray.uk.epub",
-     "size": 478899
+     "size": 479446
     },
     {
      "ext": "md",
      "name": "aeschylus-the-eumenides-gilbert-murray.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aeschylus-the-eumenides-gilbert-murray-v1/aeschylus-the-eumenides-gilbert-murray.uk.md",
-     "size": 152810
+     "size": 152308
     }
    ],
    "versions": 1,
