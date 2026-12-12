@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:11:36+00:00",
+ "generated_at": "2026-12-12T12:12:01+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -4647,13 +4647,13 @@
    "id": "anne-bronte-agnes-grey",
    "version": 1,
    "tag": "anne-bronte-agnes-grey-v1",
-   "fingerprint": "3b7c4d86cf42c440",
+   "fingerprint": "99c086cfa3626405",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anne-bronte-agnes-grey-v1",
    "date": "2026-12-08T06:58:39Z",
    "title": "Аґнес Ґрей",
    "author": "Енн Бронте",
    "original": "Anne Brontë. Agnes Grey",
-   "models": "MamayLM 12B",
+   "models": "MamayLM 12B, MamayLM 27B",
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
@@ -4669,13 +4669,13 @@
      "ext": "epub",
      "name": "anne-bronte-agnes-grey.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anne-bronte-agnes-grey-v1/anne-bronte-agnes-grey.uk.epub",
-     "size": 698729
+     "size": 698798
     },
     {
      "ext": "md",
      "name": "anne-bronte-agnes-grey.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anne-bronte-agnes-grey-v1/anne-bronte-agnes-grey.uk.md",
-     "size": 652169
+     "size": 652107
     }
    ],
    "versions": 1,
