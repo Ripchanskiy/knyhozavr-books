@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:41:23+00:00",
+ "generated_at": "2026-12-12T12:41:41+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -3011,7 +3011,7 @@
    "id": "baroness-orczy-lord-tonys-wife",
    "version": 1,
    "tag": "baroness-orczy-lord-tonys-wife-v1",
-   "fingerprint": "ac5f1c05f730b58b",
+   "fingerprint": "e5ba6a2f6e71dcfa",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/baroness-orczy-lord-tonys-wife-v1",
    "date": "2026-12-09T19:42:07Z",
    "title": "Дружина лорда Тоні",
@@ -3034,13 +3034,13 @@
      "ext": "epub",
      "name": "baroness-orczy-lord-tonys-wife.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-lord-tonys-wife-v1/baroness-orczy-lord-tonys-wife.uk.epub",
-     "size": 711457
+     "size": 711501
     },
     {
      "ext": "md",
      "name": "baroness-orczy-lord-tonys-wife.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-lord-tonys-wife-v1/baroness-orczy-lord-tonys-wife.uk.md",
-     "size": 845094
+     "size": 845062
     }
    ],
    "versions": 1,
