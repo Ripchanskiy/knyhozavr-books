@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:15:13+00:00",
+ "generated_at": "2026-12-12T12:15:28+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -4297,7 +4297,7 @@
    "id": "anthony-trollope-harry-heathcote-of-gangoil",
    "version": 1,
    "tag": "anthony-trollope-harry-heathcote-of-gangoil-v1",
-   "fingerprint": "19d2a750f08ae29d",
+   "fingerprint": "6f5bcbe9075cc037",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-harry-heathcote-of-gangoil-v1",
    "date": "2026-12-08T15:38:09Z",
    "title": "Гаррі Гіткот із «Ґанґойл»",
@@ -4319,13 +4319,13 @@
      "ext": "epub",
      "name": "anthony-trollope-harry-heathcote-of-gangoil.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-harry-heathcote-of-gangoil-v1/anthony-trollope-harry-heathcote-of-gangoil.uk.epub",
-     "size": 637101
+     "size": 637149
     },
     {
      "ext": "md",
      "name": "anthony-trollope-harry-heathcote-of-gangoil.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-harry-heathcote-of-gangoil-v1/anthony-trollope-harry-heathcote-of-gangoil.uk.md",
-     "size": 370590
+     "size": 370569
     }
    ],
    "versions": 1,
