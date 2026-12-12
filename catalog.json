@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:46:14+00:00",
+ "generated_at": "2026-12-12T11:46:55+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -5688,7 +5688,7 @@
    "id": "ambrose-bierce-can-such-things-be",
    "version": 1,
    "tag": "ambrose-bierce-can-such-things-be-v1",
-   "fingerprint": "d1d9f7ffaa2cd9dd",
+   "fingerprint": "1e294f6d76d98b2c",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ambrose-bierce-can-such-things-be-v1",
    "date": "2026-12-02T09:39:42Z",
    "title": "Чи може таке бути?",
@@ -5710,13 +5710,13 @@
      "ext": "epub",
      "name": "ambrose-bierce-can-such-things-be.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ambrose-bierce-can-such-things-be-v1/ambrose-bierce-can-such-things-be.uk.epub",
-     "size": 647173
+     "size": 647328
     },
     {
      "ext": "md",
      "name": "ambrose-bierce-can-such-things-be.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ambrose-bierce-can-such-things-be-v1/ambrose-bierce-can-such-things-be.uk.md",
-     "size": 774968
+     "size": 775002
     }
    ],
    "versions": 1,
