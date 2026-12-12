@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T22:29:57+00:00",
+ "generated_at": "2026-12-12T22:53:24+00:00",
  "books": [
+  {
+   "id": "christopher-marlowe-the-tragical-history-of-doct",
+   "version": 1,
+   "tag": "christopher-marlowe-the-tragical-history-of-doct-v1",
+   "fingerprint": "628814d54968277f",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/christopher-marlowe-the-tragical-history-of-doct-v1",
+   "date": "2026-12-12T22:53:24Z",
+   "title": "Трагічна історія доктора Фауста",
+   "author": "Крістофер Марло",
+   "original": "Christopher Marlowe. The Tragical History of Doctor Faustus",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі",
+    "Драма"
+   ],
+   "source": "https://standardebooks.org/ebooks/christopher-marlowe/the-tragical-history-of-doctor-faustus",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/christopher-marlowe-the-tragical-history-of-doct-v1/christopher-marlowe-the-tragical-history-of-doct.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "christopher-marlowe-the-tragical-history-of-doct.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/christopher-marlowe-the-tragical-history-of-doct-v1/christopher-marlowe-the-tragical-history-of-doct.uk.epub",
+     "size": 517786
+    },
+    {
+     "ext": "md",
+     "name": "christopher-marlowe-the-tragical-history-of-doct.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/christopher-marlowe-the-tragical-history-of-doct-v1/christopher-marlowe-the-tragical-history-of-doct.uk.md",
+     "size": 152704
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Трагічна історія доктора Фауста», класична інтерпретація легенди про доктора Фауста Крістофера Марло, вперше була поставлена в Лондоні трупою «Адміралів» приблизно 1592 року. Вважається, що це перша драматизація цієї класичної історії, де Фауст, німецький вчений, продає свою душу Люциферові в обмін на магічні сили та владу над демоном Мефістофелем. Спочатку Фауст прагне розширити свої знання про всесвіт, але незабаром розуміє, що угода з дияволом приносить мало задоволення. Дуже скоро термін дії контракту закінчується, і Фауст стикається з перспективою вічного прокляття.",
+    "Існує два основні варіанти цієї п’єси: один, заснований на виданні 1604 року (текст А), та довший, відредагований варіант, опублікований 1616 року (текст Б). Це видання базується на виданні 1893 року Гевелока Елліса тексту 1604 року (текст А наразі вважається багатьма вченими найближчим до оригіналу Марло).",
+    "«Доктор Фауст» часто вважається найвидатнішим твором Марло. П’єса спирається на традицію середньовічної мораліте, але виявляє більше співчуття до заблукалого героя, ніж її попередники в елизаветинській драмі, і навіть наважується ставити під сумнів загальноприйняті християнські догми. Це остання п’єса, написана Марло перед його смертю в таверні Дептфорда."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "clara-reeve-the-old-english-baron",
    "version": 1,
