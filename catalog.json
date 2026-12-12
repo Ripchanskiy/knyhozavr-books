@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:52:45+00:00",
+ "generated_at": "2026-12-12T12:53:00+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -967,13 +967,7 @@
      "ext": "epub",
      "name": "booth-tarkington-the-turmoil.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booth-tarkington-the-turmoil-v1/booth-tarkington-the-turmoil.uk.epub",
-     "size": 1130453
-    },
-    {
-     "ext": "md",
-     "name": "booth-tarkington-the-turmoil.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booth-tarkington-the-turmoil-v1/booth-tarkington-the-turmoil.uk.md",
-     "size": 867693
+     "size": 1130564
     }
    ],
    "versions": 1,
@@ -1188,13 +1182,13 @@
      "ext": "epub",
      "name": "carolyn-wells-the-gold-bag.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/carolyn-wells-the-gold-bag-v1/carolyn-wells-the-gold-bag.uk.epub",
-     "size": 563380
+     "size": 563424
     },
     {
      "ext": "md",
      "name": "carolyn-wells-the-gold-bag.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/carolyn-wells-the-gold-bag-v1/carolyn-wells-the-gold-bag.uk.md",
-     "size": 638516
+     "size": 638505
     }
    ],
    "versions": 1,
@@ -2155,13 +2149,13 @@
      "ext": "epub",
      "name": "beatrix-potter-short-fiction.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/beatrix-potter-short-fiction-v1/beatrix-potter-short-fiction.uk.epub",
-     "size": 50669867
+     "size": 50670051
     },
     {
      "ext": "md",
      "name": "beatrix-potter-short-fiction.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/beatrix-potter-short-fiction-v1/beatrix-potter-short-fiction.uk.md",
-     "size": 474163
+     "size": 474022
     }
    ],
    "versions": 1,
@@ -2839,7 +2833,7 @@
    "id": "baroness-orczy-the-elusive-pimpernel",
    "version": 1,
    "tag": "baroness-orczy-the-elusive-pimpernel-v1",
-   "fingerprint": "2c894a63469149b3",
+   "fingerprint": "1e32c2a3c4d0dc95",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/baroness-orczy-the-elusive-pimpernel-v1",
    "date": "2026-12-09T21:32:35Z",
    "title": "Елюзивний Пампернікель",
