@@ -1511,6 +1511,14 @@
   "review": true,
   "tag": "charles-dickens-nicholas-nickleby-v1"
  },
+ "charles-dickens-the-old-curiosity-shop": {
+  "bytes": 5566063,
+  "chapters": 74,
+  "date": "2026-12-12",
+  "rel": "charles-dickens/the-old-curiosity-shop",
+  "review": true,
+  "tag": "charles-dickens-the-old-curiosity-shop-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3950431,
   "chapters": 37,
