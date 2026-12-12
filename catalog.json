@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T17:13:17+00:00",
+ "generated_at": "2026-12-12T17:26:24+00:00",
  "books": [
+  {
+   "id": "charlotte-perkins-gilman-herland",
+   "version": 1,
+   "tag": "charlotte-perkins-gilman-herland-v1",
+   "fingerprint": "ebe7549da9d9efec",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/charlotte-perkins-gilman-herland-v1",
+   "date": "2026-12-12T17:26:24Z",
+   "title": "Герландія",
+   "author": "Шарлотта Перкінс Ґілман",
+   "original": "Charlotte Perkins Gilman. Herland",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/charlotte-perkins-gilman/herland",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charlotte-perkins-gilman-herland-v1/charlotte-perkins-gilman-herland.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "charlotte-perkins-gilman-herland.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charlotte-perkins-gilman-herland-v1/charlotte-perkins-gilman-herland.uk.epub",
+     "size": 1023031
+    },
+    {
+     "ext": "md",
+     "name": "charlotte-perkins-gilman-herland.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charlotte-perkins-gilman-herland-v1/charlotte-perkins-gilman-herland.uk.md",
+     "size": 540342
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Троє чоловіків-дослідників вирушили на пошуки легендарної землі, де живуть лише жінки, і на свій подив з’ясували, що легенди правдиві. Ця країна, захована в горах, — феміністична утопія. Там немає чоловіків, ані війни, бідності чи злочинності. Мешканки живуть за рахунок їжі з культивованих лісів, підтримують бездоганний стан своїх будинків і доріг та розмножуються нестатевим шляхом через партеногенез. Хоча головні герої — чоловіки, їхня роль полягає в тому, щоб показати нам, як їхні уявлення про суспільство та жіночність дотепно перевертаються з ніг на голову.",
+    "Шарлотта Перкінс Ґілман була відвертою активісткою та суфражисткою, найбільш відомою сьогодні завдяки своєму оповіданню «Жовті шпалери». Як письменниця, вона була надзвичайно плідною. Вона заснувала журнал «The Forerunner», щомісячне видання, для якого особисто писала кожну статтю, оповідання та вірш. Оскільки вона вирішила не розміщувати рекламу, витрати на друк журналу покривала сама. На відміну від багатьох жіночих видань того часу, Ґілман виступала за рівні права та розширення соціальних ролей для жінок.",
+    "Вперше опублікований частинами в журналі «The Forerunner» у 1915 році, «Герланд» не був перевиданий як окремий твір аж до десятиліть потому. Це друга частина утопічної трилогії Ґілман, до якої також входять «Пересування гори» та «З нею в нашій країні»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "claude-mckay-banjo",
    "version": 1,
