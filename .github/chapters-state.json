@@ -432,10 +432,10 @@
   "tag": "ambrose-bierce-the-devils-dictionary-v1"
  },
  "ameen-rihani-poetry": {
-  "bytes": 383955,
+  "bytes": 392994,
   "chapters": 3,
   "date": "2026-12-02",
-  "fingerprint": "62d4eaa059b8b53e",
+  "fingerprint": "16d8f7ceadd01877",
   "rel": "ameen-rihani/poetry",
   "review": true,
   "tag": "ameen-rihani-poetry-v1"
@@ -576,10 +576,10 @@
   "tag": "ann-radcliffe-a-sicilian-romance-v1"
  },
  "ann-radcliffe-the-mysteries-of-udolpho": {
-  "bytes": 6249650,
+  "bytes": 6260416,
   "chapters": 57,
   "date": "2026-12-03",
-  "fingerprint": "d8ec13fc641784a3",
+  "fingerprint": "a2576f171ceb7728",
   "rel": "ann-radcliffe/the-mysteries-of-udolpho",
   "review": true,
   "tag": "ann-radcliffe-the-mysteries-of-udolpho-v1"
