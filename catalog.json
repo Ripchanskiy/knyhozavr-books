@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:56:50+00:00",
+ "generated_at": "2026-12-12T11:57:02+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -5254,7 +5254,7 @@
    "id": "andre-norton-star-hunter",
    "version": 1,
    "tag": "andre-norton-star-hunter-v1",
-   "fingerprint": "5221c6541c1b0335",
+   "fingerprint": "df858095af8c06ac",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/andre-norton-star-hunter-v1",
    "date": "2026-12-02T23:23:58Z",
    "title": "Мисливець на зірки",
@@ -5276,13 +5276,13 @@
      "ext": "epub",
      "name": "andre-norton-star-hunter.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-star-hunter-v1/andre-norton-star-hunter.uk.epub",
-     "size": 1044966
+     "size": 1045060
     },
     {
      "ext": "md",
      "name": "andre-norton-star-hunter.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-star-hunter-v1/andre-norton-star-hunter.uk.md",
-     "size": 339043
+     "size": 339096
     }
    ],
    "versions": 1,
