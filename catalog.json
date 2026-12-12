@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:54:24+00:00",
+ "generated_at": "2026-12-12T12:55:23+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -727,7 +727,7 @@
    "id": "charles-beaumont-short-fiction",
    "version": 1,
    "tag": "charles-beaumont-short-fiction-v1",
-   "fingerprint": "c3fdd0068cb78164",
+   "fingerprint": "8519554b48eab75d",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/charles-beaumont-short-fiction-v1",
    "date": "2026-12-11T11:52:44Z",
    "title": "Коротка проза",
@@ -750,13 +750,13 @@
      "ext": "epub",
      "name": "charles-beaumont-short-fiction.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-beaumont-short-fiction-v1/charles-beaumont-short-fiction.uk.epub",
-     "size": 563442
+     "size": 563490
     },
     {
      "ext": "md",
      "name": "charles-beaumont-short-fiction.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-beaumont-short-fiction-v1/charles-beaumont-short-fiction.uk.md",
-     "size": 138972
+     "size": 138961
     }
    ],
    "versions": 1,
