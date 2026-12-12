@@ -1808,6 +1808,15 @@
   "review": true,
   "tag": "charlotte-perkins-gilman-herland-v1"
  },
+ "charlotte-perkins-gilman-moving-the-mountain": {
+  "bytes": 1214216,
+  "chapters": 13,
+  "date": "2026-12-12",
+  "fingerprint": "32baf41f92d549f2",
+  "rel": "charlotte-perkins-gilman/moving-the-mountain",
+  "review": true,
+  "tag": "charlotte-perkins-gilman-moving-the-mountain-v1"
+ },
  "christopher-marlowe-edward-ii": {
   "bytes": 620652,
   "chapters": 6,
