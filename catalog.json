@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T09:52:41+00:00",
+ "generated_at": "2026-12-12T09:52:58+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -8373,7 +8373,7 @@
    "id": "aesop-fables-v-s-vernon-jones",
    "version": 1,
    "tag": "aesop-fables-v-s-vernon-jones-v1",
-   "fingerprint": "9dbb350c511fcf72",
+   "fingerprint": "4c23991233ddd809",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/aesop-fables-v-s-vernon-jones-v1",
    "date": "2026-11-26T17:48:43Z",
    "title": "Байки",
@@ -8393,13 +8393,13 @@
      "ext": "epub",
      "name": "aesop-fables-v-s-vernon-jones.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aesop-fables-v-s-vernon-jones-v1/aesop-fables-v-s-vernon-jones.uk.epub",
-     "size": 519545
+     "size": 519658
     },
     {
      "ext": "md",
      "name": "aesop-fables-v-s-vernon-jones.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aesop-fables-v-s-vernon-jones-v1/aesop-fables-v-s-vernon-jones.uk.md",
-     "size": 338888
+     "size": 339000
     }
    ],
    "versions": 1,
