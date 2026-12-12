@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:10:41+00:00",
+ "generated_at": "2026-12-12T12:11:36+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -4603,13 +4603,13 @@
    "id": "anna-katharine-green-the-leavenworth-case",
    "version": 1,
    "tag": "anna-katharine-green-the-leavenworth-case-v1",
-   "fingerprint": "73064ed494c60d7f",
+   "fingerprint": "2e1826730aa8d577",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anna-katharine-green-the-leavenworth-case-v1",
    "date": "2026-12-08T08:36:04Z",
    "title": "Справа Лівенворта",
    "author": "Ганна Катерина Ґрін",
    "original": "Anna Katharine Green. The Leavenworth Case",
-   "models": "MamayLM 12B",
+   "models": "MamayLM 12B, MamayLM 27B",
    "reviewed": 0,
    "complete": false,
    "reviewers": [],
@@ -4625,13 +4625,13 @@
      "ext": "epub",
      "name": "anna-katharine-green-the-leavenworth-case.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-katharine-green-the-leavenworth-case-v1/anna-katharine-green-the-leavenworth-case.uk.epub",
-     "size": 869905
+     "size": 870230
     },
     {
      "ext": "md",
      "name": "anna-katharine-green-the-leavenworth-case.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-katharine-green-the-leavenworth-case-v1/anna-katharine-green-the-leavenworth-case.uk.md",
-     "size": 1043251
+     "size": 1043312
     }
    ],
    "versions": 1,
