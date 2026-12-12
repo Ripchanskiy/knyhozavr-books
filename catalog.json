@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T10:48:01+00:00",
+ "generated_at": "2026-12-12T10:48:36+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -7724,7 +7724,7 @@
    "id": "arthur-conan-doyle-brigadier-gerard-stories",
    "version": 1,
    "tag": "arthur-conan-doyle-brigadier-gerard-stories-v1",
-   "fingerprint": "5c6753bc10df835e",
+   "fingerprint": "c5e5ea111723c9a2",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arthur-conan-doyle-brigadier-gerard-stories-v1",
    "date": "2026-11-27T17:18:19Z",
    "title": "Оповідання про бригадира Жерара",
@@ -7746,13 +7746,13 @@
      "ext": "epub",
      "name": "arthur-conan-doyle-brigadier-gerard-stories.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-conan-doyle-brigadier-gerard-stories-v1/arthur-conan-doyle-brigadier-gerard-stories.uk.epub",
-     "size": 966658
+     "size": 966758
     },
     {
      "ext": "md",
      "name": "arthur-conan-doyle-brigadier-gerard-stories.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-conan-doyle-brigadier-gerard-stories-v1/arthur-conan-doyle-brigadier-gerard-stories.uk.md",
-     "size": 1269675
+     "size": 1269782
     }
    ],
    "versions": 1,
