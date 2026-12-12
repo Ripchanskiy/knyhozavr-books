@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:36:31+00:00",
+ "generated_at": "2026-12-12T12:37:34+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -3231,7 +3231,7 @@
    "id": "arthur-w-pinero-the-second-mrs-tanqueray",
    "version": 1,
    "tag": "arthur-w-pinero-the-second-mrs-tanqueray-v1",
-   "fingerprint": "d0d26b3ebeeefffa",
+   "fingerprint": "93d80abc296e32b7",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arthur-w-pinero-the-second-mrs-tanqueray-v1",
    "date": "2026-12-09T16:50:14Z",
    "title": "Друга місіс Тенкерей",
@@ -3253,13 +3253,13 @@
      "ext": "epub",
      "name": "arthur-w-pinero-the-second-mrs-tanqueray.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-w-pinero-the-second-mrs-tanqueray-v1/arthur-w-pinero-the-second-mrs-tanqueray.uk.epub",
-     "size": 755973
+     "size": 756000
     },
     {
      "ext": "md",
      "name": "arthur-w-pinero-the-second-mrs-tanqueray.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-w-pinero-the-second-mrs-tanqueray-v1/arthur-w-pinero-the-second-mrs-tanqueray.uk.md",
-     "size": 236413
+     "size": 236420
     }
    ],
    "versions": 1,
