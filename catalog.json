@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:10:29+00:00",
+ "generated_at": "2026-12-12T12:10:41+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -4733,7 +4733,7 @@
    "id": "anna-katharine-green-that-affair-next-door",
    "version": 1,
    "tag": "anna-katharine-green-that-affair-next-door-v1",
-   "fingerprint": "4ae4e5a894fa3faf",
+   "fingerprint": "c7d96eaf9f5681de",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anna-katharine-green-that-affair-next-door-v1",
    "date": "2026-12-07T16:01:40Z",
    "title": "Та справа по сусідству",
@@ -4755,7 +4755,7 @@
      "ext": "epub",
      "name": "anna-katharine-green-that-affair-next-door.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-katharine-green-that-affair-next-door-v1/anna-katharine-green-that-affair-next-door.uk.epub",
-     "size": 807571
+     "size": 807626
     },
     {
      "ext": "md",
