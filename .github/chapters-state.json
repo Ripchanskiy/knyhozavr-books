@@ -1862,6 +1862,15 @@
   "review": true,
   "tag": "christopher-morley-the-haunted-bookshop-v1"
  },
+ "cicely-hamilton-theodore-savage": {
+  "bytes": 1653920,
+  "chapters": 23,
+  "date": "2026-12-12",
+  "fingerprint": "a8995921e838ccd3",
+  "rel": "cicely-hamilton/theodore-savage",
+  "review": true,
+  "tag": "cicely-hamilton-theodore-savage-v1"
+ },
  "clara-reeve-the-old-english-baron": {
   "bytes": 977292,
   "chapters": 3,
