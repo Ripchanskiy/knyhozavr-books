@@ -471,16 +471,16 @@
   "bytes": 1511025,
   "chapters": 18,
   "date": "2026-12-02",
-  "fingerprint": "8ccc9c3ac819bb95",
+  "fingerprint": "a7d44ddcbf16626f",
   "rel": "andre-norton/plague-ship",
   "review": true,
   "tag": "andre-norton-plague-ship-v1"
  },
  "andre-norton-ralestone-luck": {
-  "bytes": 1503467,
+  "bytes": 1503551,
   "chapters": 18,
   "date": "2026-12-02",
-  "fingerprint": "7ca74b71e5e1868c",
+  "fingerprint": "fe5f3d02239107c7",
   "rel": "andre-norton/ralestone-luck",
   "review": true,
   "tag": "andre-norton-ralestone-luck-v1"
@@ -489,7 +489,7 @@
   "bytes": 472950,
   "chapters": 3,
   "date": "2026-12-02",
-  "fingerprint": "fd04b6159711ae52",
+  "fingerprint": "9133a76d8dfb7573",
   "rel": "andre-norton/short-fiction",
   "review": true,
   "tag": "andre-norton-short-fiction-v1"
@@ -498,7 +498,7 @@
   "bytes": 1507351,
   "chapters": 18,
   "date": "2026-12-02",
-  "fingerprint": "dc338a546b6a86cf",
+  "fingerprint": "ab412fff8fa06475",
   "rel": "andre-norton/star-born",
   "review": true,
   "tag": "andre-norton-star-born-v1"
@@ -507,25 +507,25 @@
   "bytes": 931121,
   "chapters": 13,
   "date": "2026-12-02",
-  "fingerprint": "5221c6541c1b0335",
+  "fingerprint": "df858095af8c06ac",
   "rel": "andre-norton/star-hunter",
   "review": true,
   "tag": "andre-norton-star-hunter-v1"
  },
  "andre-norton-storm-over-warlock": {
-  "bytes": 1523567,
+  "bytes": 1523575,
   "chapters": 18,
   "date": "2026-12-03",
-  "fingerprint": "9b480827d281e5a3",
+  "fingerprint": "e9143e59848bef86",
   "rel": "andre-norton/storm-over-warlock",
   "review": true,
   "tag": "andre-norton-storm-over-warlock-v1"
  },
  "andre-norton-the-defiant-agents": {
-  "bytes": 1454158,
+  "bytes": 1454183,
   "chapters": 18,
   "date": "2026-12-03",
-  "fingerprint": "3ac1e0d6ec9db04a",
+  "fingerprint": "fc609207c7c1052f",
   "rel": "andre-norton/the-defiant-agents",
   "review": true,
   "tag": "andre-norton-the-defiant-agents-v1"
@@ -534,7 +534,7 @@
   "bytes": 1525866,
   "chapters": 18,
   "date": "2026-12-03",
-  "fingerprint": "9a8e403061565a24",
+  "fingerprint": "1181901a7e1d9471",
   "rel": "andre-norton/the-time-traders",
   "review": true,
   "tag": "andre-norton-the-time-traders-v1"
