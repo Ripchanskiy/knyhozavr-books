@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:51:57+00:00",
+ "generated_at": "2026-12-12T11:53:44+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -6312,7 +6312,7 @@
    "id": "anonymous-the-nibelungenlied-alice-horton",
    "version": 1,
    "tag": "anonymous-the-nibelungenlied-alice-horton-v1",
-   "fingerprint": "2ddc7cb3d523ecad",
+   "fingerprint": "52d26308e890ddd1",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anonymous-the-nibelungenlied-alice-horton-v1",
    "date": "2026-12-01T09:05:32Z",
    "title": "Пісня про Нібелунгів",
@@ -6334,13 +6334,13 @@
      "ext": "epub",
      "name": "anonymous-the-nibelungenlied-alice-horton.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anonymous-the-nibelungenlied-alice-horton-v1/anonymous-the-nibelungenlied-alice-horton.uk.epub",
-     "size": 687071
+     "size": 692677
     },
     {
      "ext": "md",
      "name": "anonymous-the-nibelungenlied-alice-horton.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anonymous-the-nibelungenlied-alice-horton-v1/anonymous-the-nibelungenlied-alice-horton.uk.md",
-     "size": 931868
+     "size": 942019
     }
    ],
    "versions": 1,
