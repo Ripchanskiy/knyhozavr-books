@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:38:51+00:00",
+ "generated_at": "2026-12-12T12:40:08+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -3143,7 +3143,7 @@
    "id": "banjo-paterson-an-outback-marriage",
    "version": 1,
    "tag": "banjo-paterson-an-outback-marriage-v1",
-   "fingerprint": "9b0b65f5320c91a9",
+   "fingerprint": "b42861403727770f",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/banjo-paterson-an-outback-marriage-v1",
    "date": "2026-12-09T18:03:12Z",
    "title": "Шлюб в австралійській глибинці",
@@ -3165,13 +3165,13 @@
      "ext": "epub",
      "name": "banjo-paterson-an-outback-marriage.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/banjo-paterson-an-outback-marriage-v1/banjo-paterson-an-outback-marriage.uk.epub",
-     "size": 749732
+     "size": 749747
     },
     {
      "ext": "md",
      "name": "banjo-paterson-an-outback-marriage.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/banjo-paterson-an-outback-marriage-v1/banjo-paterson-an-outback-marriage.uk.md",
-     "size": 637979
+     "size": 637887
     }
    ],
    "versions": 1,
