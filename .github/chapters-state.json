@@ -1332,10 +1332,10 @@
   "tag": "ben-jonson-the-alchemist-v1"
  },
  "benito-perez-galdos-saragossa-minna-caroline-smi": {
-  "bytes": 1967911,
+  "bytes": 1967897,
   "chapters": 31,
   "date": "2026-11-28",
-  "fingerprint": "d77170133a46a0cb",
+  "fingerprint": "fca9dc41666dab73",
   "rel": "benito-perez-galdos/saragossa",
   "review": true,
   "tag": "benito-perez-galdos-saragossa-minna-caroline-smi-v1"
@@ -1344,7 +1344,7 @@
   "bytes": 1334521,
   "chapters": 17,
   "date": "2026-11-29",
-  "fingerprint": "e1949e9aefd46b2a",
+  "fingerprint": "b57e627d3d24447e",
   "rel": "benito-perez-galdos/trafalgar",
   "review": true,
   "tag": "benito-perez-galdos-trafalgar-clara-bell-v1"
@@ -1353,7 +1353,7 @@
   "bytes": 4662982,
   "chapters": 73,
   "date": "2026-11-30",
-  "fingerprint": "0d5807128294db4c",
+  "fingerprint": "910769d8b6adbc17",
   "rel": "benjamin-disraeli/sybil",
   "review": true,
   "tag": "benjamin-disraeli-sybil-v1"
