@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:42:46+00:00",
+ "generated_at": "2026-12-12T12:43:07+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -2708,7 +2708,7 @@
    "id": "baroness-orczy-the-laughing-cavalier",
    "version": 1,
    "tag": "baroness-orczy-the-laughing-cavalier-v1",
-   "fingerprint": "29a3ccb3831c48a2",
+   "fingerprint": "214a5a1eaaae4b6a",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/baroness-orczy-the-laughing-cavalier-v1",
    "date": "2026-12-10T00:06:02Z",
    "title": "Сміхотливий кавалер",
@@ -2731,13 +2731,13 @@
      "ext": "epub",
      "name": "baroness-orczy-the-laughing-cavalier.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-laughing-cavalier-v1/baroness-orczy-the-laughing-cavalier.uk.epub",
-     "size": 984652
+     "size": 984676
     },
     {
      "ext": "md",
      "name": "baroness-orczy-the-laughing-cavalier.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-laughing-cavalier-v1/baroness-orczy-the-laughing-cavalier.uk.md",
-     "size": 1197605
+     "size": 1197558
     }
    ],
    "versions": 1,
