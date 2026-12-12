@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:56:25+00:00",
+ "generated_at": "2026-12-12T12:56:41+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -594,7 +594,7 @@
    "id": "charles-darwin-the-origin-of-species",
    "version": 1,
    "tag": "charles-darwin-the-origin-of-species-v1",
-   "fingerprint": "cc89a72571db1eca",
+   "fingerprint": "339fc257ce660262",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/charles-darwin-the-origin-of-species-v1",
    "date": "2026-12-11T13:40:27Z",
    "title": "Походження видів",
@@ -616,13 +616,13 @@
      "ext": "epub",
      "name": "charles-darwin-the-origin-of-species.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-darwin-the-origin-of-species-v1/charles-darwin-the-origin-of-species.uk.epub",
-     "size": 1084942
+     "size": 1084992
     },
     {
      "ext": "md",
      "name": "charles-darwin-the-origin-of-species.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-darwin-the-origin-of-species-v1/charles-darwin-the-origin-of-species.uk.md",
-     "size": 2038409
+     "size": 2038379
     }
    ],
    "versions": 1,
