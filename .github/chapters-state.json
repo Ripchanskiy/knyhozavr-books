@@ -1527,6 +1527,14 @@
   "review": true,
   "tag": "charles-dickens-the-old-curiosity-shop-v1"
  },
+ "charles-kingsley-hypatia": {
+  "bytes": 3619208,
+  "chapters": 33,
+  "date": "2026-12-12",
+  "rel": "charles-kingsley/hypatia",
+  "review": true,
+  "tag": "charles-kingsley-hypatia-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3950431,
   "chapters": 37,
