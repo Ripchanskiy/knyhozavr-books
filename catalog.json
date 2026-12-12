@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T19:07:59+00:00",
+ "generated_at": "2026-12-12T20:19:26+00:00",
  "books": [
+  {
+   "id": "christopher-morley-the-haunted-bookshop",
+   "version": 1,
+   "tag": "christopher-morley-the-haunted-bookshop-v1",
+   "fingerprint": "9ee303efd087fb3e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/christopher-morley-the-haunted-bookshop-v1",
+   "date": "2026-12-12T20:19:26Z",
+   "title": "Крамниця з привидами",
+   "author": "Крістофер Морлі",
+   "original": "Christopher Morley. The Haunted Bookshop",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/christopher-morley/the-haunted-bookshop",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/christopher-morley-the-haunted-bookshop-v1/christopher-morley-the-haunted-bookshop.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "christopher-morley-the-haunted-bookshop.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/christopher-morley-the-haunted-bookshop-v1/christopher-morley-the-haunted-bookshop.uk.epub",
+     "size": 665603
+    },
+    {
+     "ext": "md",
+     "name": "christopher-morley-the-haunted-bookshop.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/christopher-morley-the-haunted-bookshop-v1/christopher-morley-the-haunted-bookshop.uk.md",
+     "size": 607615
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Ця крамниця зачарована», — написано на вивісці книгарні; не привидом людини з минулого, а привидами всієї великої літератури, які переслідують усі бібліотеки та книгарні.",
+    "Власник книгарні настільки захоплений своїми книжками, що не помічає дивних речей, які відбуваються в його крамниці. Лише молодому рекламному агенту, який шукає нових клієнтів, і доньці багатого замовника, яку відправили заробляти собі на життя в книгарні, вдається розкрити змову, що зароджується серед книжкових полиць.",
+    "«Зачарована книгарня» — це лагідна детективна історія, сповнена чудових літературних алюзій. Дія відбувається після Першої світової війни, перед Паризькою мирною конференцією, в часи, коли оголошення про втрачені та знайдені речі були місцем, де можна було знайти важливу інформацію."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "cordwainer-smith-short-fiction",
    "version": 1,
