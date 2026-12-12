@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:37:34+00:00",
+ "generated_at": "2026-12-12T12:37:45+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -2397,7 +2397,7 @@
    "id": "arthur-ransome-swallows-and-amazons",
    "version": 1,
    "tag": "arthur-ransome-swallows-and-amazons-v1",
-   "fingerprint": "034d804e821355df",
+   "fingerprint": "fa0ac6ab04b9d7cb",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arthur-ransome-swallows-and-amazons-v1",
    "date": "2026-12-10T07:42:18Z",
    "title": "Ластівки та Амазонки",
@@ -2420,13 +2420,13 @@
      "ext": "epub",
      "name": "arthur-ransome-swallows-and-amazons.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-ransome-swallows-and-amazons-v1/arthur-ransome-swallows-and-amazons.uk.epub",
-     "size": 1260480
+     "size": 1260558
     },
     {
      "ext": "md",
      "name": "arthur-ransome-swallows-and-amazons.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-ransome-swallows-and-amazons-v1/arthur-ransome-swallows-and-amazons.uk.md",
-     "size": 923676
+     "size": 923647
     }
    ],
    "versions": 1,
