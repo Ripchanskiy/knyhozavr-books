@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:59:06+00:00",
+ "generated_at": "2026-12-12T13:00:16+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -278,7 +278,7 @@
    "id": "charles-dickens-our-mutual-friend",
    "version": 1,
    "tag": "charles-dickens-our-mutual-friend-v1",
-   "fingerprint": "eedc63d35910fb7a",
+   "fingerprint": "9245357d28fdcbf9",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/charles-dickens-our-mutual-friend-v1",
    "date": "2026-12-12T06:08:04Z",
    "title": "Наш спільний друг",
@@ -301,13 +301,13 @@
      "ext": "epub",
      "name": "charles-dickens-our-mutual-friend.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-dickens-our-mutual-friend-v1/charles-dickens-our-mutual-friend.uk.epub",
-     "size": 1498399
+     "size": 1498612
     },
     {
      "ext": "md",
      "name": "charles-dickens-our-mutual-friend.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-dickens-our-mutual-friend-v1/charles-dickens-our-mutual-friend.uk.md",
-     "size": 3094930
+     "size": 3094841
     }
    ],
    "versions": 1,
