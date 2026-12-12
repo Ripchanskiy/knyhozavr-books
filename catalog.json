@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T23:28:13+00:00",
+ "generated_at": "2026-12-12T23:42:56+00:00",
  "books": [
+  {
+   "id": "charlotte-perkins-gilman-women-and-economics",
+   "version": 1,
+   "tag": "charlotte-perkins-gilman-women-and-economics-v1",
+   "fingerprint": "1ab249358403302f",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/charlotte-perkins-gilman-women-and-economics-v1",
+   "date": "2026-12-12T23:42:55Z",
+   "title": "Жінки та економіка",
+   "author": "Шарлотта Перкінс Ґілман",
+   "original": "Charlotte Perkins Gilman. Women and Economics",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [],
+   "source": "https://standardebooks.org/ebooks/charlotte-perkins-gilman/women-and-economics",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charlotte-perkins-gilman-women-and-economics-v1/charlotte-perkins-gilman-women-and-economics.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "charlotte-perkins-gilman-women-and-economics.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charlotte-perkins-gilman-women-and-economics-v1/charlotte-perkins-gilman-women-and-economics.uk.epub",
+     "size": 767942
+    },
+    {
+     "ext": "md",
+     "name": "charlotte-perkins-gilman-women-and-economics.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charlotte-perkins-gilman-women-and-economics-v1/charlotte-perkins-gilman-women-and-economics.uk.md",
+     "size": 765645
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Шарлотта Перкінс Ґілман, найбільш відома своїм оповіданням «Жовті шпалери», написала «Жінки та економіка» 1898 року, в час, коли ролі жінок у суспільстві вже зазнавали радикальних змін: жінки масово вступали до лав робочої сили, рух суфражисток агітував за виборче право, а молоді жінки шукали нового визначення свого місця в житті, відмінного від ролі дружини чи матері.",
+    "У книжці стверджується, що людина — єдиний вид, у якому самка залежить від самця для свого виживання, і що цей устрій має змінитися, аби людство й надалі успішно розвивалося. Ґілман виступає за еволюцію шлюбу, сім’ї, домашнього життя та того, що вона називає сексоекономічними відносинами між чоловіками й жінками.",
+    "Хоча вона була затребуваною як лекторка та письменниця, «Жінки та економіка» стала першою книгою, в якій вона узагальнила свої погляди. Як феміністичний текст, вона важлива не стільки завдяки своїй глибині чи закликам до прав жінок, скільки завдяки застосуванню соціального дарвінізму, що проповідує теорію про неминучу еволюцію ролей, які відіграють жінки, та про те, що розподіл праці за статевою ознакою породжує спотворених людей обох статей. Її популярності також сприяла доступність — як зауважив один із її критиків: «вона не викликає глибоких душевних відгуків… але її можна цитувати та запам’ятати її основні положення».",
+    "З розвитком суфражизму та занепадом першої хвилі фемінізму ідеї Ґілман дещо призабулися. Але з відродженням фемінізму в 1960-х роках її творчість знову відкрили, і інтерес до цієї новаторської феміністки, яка відіграла важливу роль у формуванні громадської думки, поширенні радикальних ідей та заохоченні жінок (і чоловіків) до зміни їхнього мислення про гендерні ролі, знову зріс."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "cicely-hamilton-william-an-englishman",
    "version": 1,
