@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:17:05+00:00",
+ "generated_at": "2026-12-12T12:17:18+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -4071,7 +4071,7 @@
    "id": "anthony-trollope-phineas-redux",
    "version": 1,
    "tag": "anthony-trollope-phineas-redux-v1",
-   "fingerprint": "625a9f6c13a197f1",
+   "fingerprint": "878793512d1a0874",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-phineas-redux-v1",
    "date": "2026-12-09T01:15:04Z",
    "title": "Фінеас Редьюкс",
@@ -4093,13 +4093,13 @@
      "ext": "epub",
      "name": "anthony-trollope-phineas-redux.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-phineas-redux-v1/anthony-trollope-phineas-redux.uk.epub",
-     "size": 1316352
+     "size": 1316449
     },
     {
      "ext": "md",
      "name": "anthony-trollope-phineas-redux.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-phineas-redux-v1/anthony-trollope-phineas-redux.uk.md",
-     "size": 2373124
+     "size": 2373094
     }
    ],
    "versions": 1,
