@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T09:43:34+00:00",
+ "generated_at": "2026-12-12T09:43:49+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -8804,7 +8804,7 @@
    "id": "a-e-w-mason-the-four-feathers",
    "version": 1,
    "tag": "a-e-w-mason-the-four-feathers-v1",
-   "fingerprint": "f0eb4f6138b5b710",
+   "fingerprint": "6493e89217bb67d6",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/a-e-w-mason-the-four-feathers-v1",
    "date": "2026-11-26T11:46:44Z",
    "title": "Чотири пера",
@@ -8827,13 +8827,13 @@
      "ext": "epub",
      "name": "a-e-w-mason-the-four-feathers.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/a-e-w-mason-the-four-feathers-v1/a-e-w-mason-the-four-feathers.uk.epub",
-     "size": 773134
+     "size": 773232
     },
     {
      "ext": "md",
      "name": "a-e-w-mason-the-four-feathers.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/a-e-w-mason-the-four-feathers-v1/a-e-w-mason-the-four-feathers.uk.md",
-     "size": 977244
+     "size": 977331
     }
    ],
    "versions": 1,
@@ -8935,7 +8935,7 @@
    "id": "a-e-w-mason-the-house-of-the-arrow",
    "version": 1,
    "tag": "a-e-w-mason-the-house-of-the-arrow-v1",
-   "fingerprint": "160768dadfbad5a6",
+   "fingerprint": "ef21df328d3c7c0b",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/a-e-w-mason-the-house-of-the-arrow-v1",
    "date": "2026-11-26T09:54:33Z",
    "title": "Дім Стріли",
@@ -8957,13 +8957,13 @@
      "ext": "epub",
      "name": "a-e-w-mason-the-house-of-the-arrow.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/a-e-w-mason-the-house-of-the-arrow-v1/a-e-w-mason-the-house-of-the-arrow.uk.epub",
-     "size": 779674
+     "size": 779758
     },
     {
      "ext": "md",
      "name": "a-e-w-mason-the-house-of-the-arrow.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/a-e-w-mason-the-house-of-the-arrow-v1/a-e-w-mason-the-house-of-the-arrow.uk.md",
-     "size": 886262
+     "size": 886326
     }
    ],
    "versions": 1,
