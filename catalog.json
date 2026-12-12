@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:22:28+00:00",
+ "generated_at": "2026-12-12T12:22:42+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -1033,7 +1033,7 @@
    "id": "apsley-cherry-garrard-the-worst-journey-in-the-w",
    "version": 1,
    "tag": "apsley-cherry-garrard-the-worst-journey-in-the-w-v1",
-   "fingerprint": "1a2e995e36f7885f",
+   "fingerprint": "528a93bfa7e1aeee",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/apsley-cherry-garrard-the-worst-journey-in-the-w-v1",
    "date": "2026-12-11T05:13:37Z",
    "title": "Найгірша подорож у світі",
@@ -1056,6 +1056,12 @@
      "name": "apsley-cherry-garrard-the-worst-journey-in-the-w.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/apsley-cherry-garrard-the-worst-journey-in-the-w-v1/apsley-cherry-garrard-the-worst-journey-in-the-w.uk.epub",
      "size": 3662171
+    },
+    {
+     "ext": "md",
+     "name": "apsley-cherry-garrard-the-worst-journey-in-the-w.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/apsley-cherry-garrard-the-worst-journey-in-the-w-v1/apsley-cherry-garrard-the-worst-journey-in-the-w.uk.md",
+     "size": 2320001
     }
    ],
    "versions": 1,
@@ -3798,7 +3804,7 @@
    "id": "aristophanes-the-birds-the-athenian-society",
    "version": 1,
    "tag": "aristophanes-the-birds-the-athenian-society-v1",
-   "fingerprint": "f341465cd5afe3b4",
+   "fingerprint": "4b7bdc8727969069",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/aristophanes-the-birds-the-athenian-society-v1",
    "date": "2026-12-09T11:34:23Z",
    "title": "Птахи",
@@ -3822,13 +3828,13 @@
      "ext": "epub",
      "name": "aristophanes-the-birds-the-athenian-society.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aristophanes-the-birds-the-athenian-society-v1/aristophanes-the-birds-the-athenian-society.uk.epub",
-     "size": 621806
+     "size": 621814
     },
     {
      "ext": "md",
      "name": "aristophanes-the-birds-the-athenian-society.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aristophanes-the-birds-the-athenian-society-v1/aristophanes-the-birds-the-athenian-society.uk.md",
-     "size": 204136
+     "size": 204106
     }
    ],
    "versions": 1,
