@@ -9,7 +9,7 @@ export default {
     const url = new URL(request.url);
     if (request.method !== "GET" && request.method !== "HEAD") return fetch(request);
     if (/^\/.+\/\d+$/.test(url.pathname)) {
-      const probe = await env.CHAPTERS.head(`${url.pathname.slice(1)}/index.html`);
+      const probe = await env.CHAPTERS.head(`${url.pathname.slice(1)}/index.html`).catch(() => null);
       if (probe) return Response.redirect(`${url.origin}${url.pathname}/${url.search}`, 301);
       return fetch(request);
     }
@@ -19,7 +19,9 @@ export default {
     const cache = caches.default;
     const hit = await cache.match(request);
     if (hit) return hit;
-    const obj = await env.CHAPTERS.get(key);
+    // R2 down: as if the page were not there, so Pages answers (its 404) instead of Cloudflare's "Worker threw
+    // exception"; the rest of the site never comes here
+    const obj = await env.CHAPTERS.get(key).catch(() => null);
     if (!obj) return fetch(request); // e.g. a book whose slug is a number: its page is on Pages
     const res = new Response(request.method === "HEAD" ? null : obj.body, {
       headers: {
