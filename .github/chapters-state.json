@@ -1817,6 +1817,15 @@
   "review": true,
   "tag": "charlotte-perkins-gilman-moving-the-mountain-v1"
  },
+ "charlotte-perkins-gilman-women-and-economics": {
+  "bytes": 1704156,
+  "chapters": 17,
+  "date": "2026-12-12",
+  "fingerprint": "1ab249358403302f",
+  "rel": "charlotte-perkins-gilman/women-and-economics",
+  "review": true,
+  "tag": "charlotte-perkins-gilman-women-and-economics-v1"
+ },
  "christopher-marlowe-edward-ii": {
   "bytes": 620652,
   "chapters": 6,
