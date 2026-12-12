@@ -3,7 +3,7 @@
   "bytes": 1638921,
   "chapters": 22,
   "date": "2026-11-26",
-  "fingerprint": "4b3cf152c1fc9a5e",
+  "fingerprint": "e1cde1688154540b",
   "rel": "a-a-milne/the-red-house-mystery",
   "review": true,
   "tag": "a-a-milne-the-red-house-mystery-v1"
@@ -12,16 +12,16 @@
   "bytes": 1764374,
   "chapters": 21,
   "date": "2026-11-26",
-  "fingerprint": "575be2181e08a8b5",
+  "fingerprint": "3ba0a1a5509733e7",
   "rel": "a-e-w-mason/at-the-villa-rose",
   "review": true,
   "tag": "a-e-w-mason-at-the-villa-rose-v1"
  },
  "a-e-w-mason-the-four-feathers": {
-  "bytes": 2636311,
+  "bytes": 2636355,
   "chapters": 34,
   "date": "2026-11-26",
-  "fingerprint": "f0eb4f6138b5b710",
+  "fingerprint": "6493e89217bb67d6",
   "rel": "a-e-w-mason/the-four-feathers",
   "review": true,
   "tag": "a-e-w-mason-the-four-feathers-v1"
@@ -30,43 +30,43 @@
   "bytes": 2281847,
   "chapters": 26,
   "date": "2026-11-26",
-  "fingerprint": "160768dadfbad5a6",
+  "fingerprint": "ef21df328d3c7c0b",
   "rel": "a-e-w-mason/the-house-of-the-arrow",
   "review": true,
   "tag": "a-e-w-mason-the-house-of-the-arrow-v1"
  },
  "a-e-w-mason-the-prisoner-in-the-opal": {
-  "bytes": 2466337,
+  "bytes": 2466349,
   "chapters": 29,
   "date": "2026-11-26",
-  "fingerprint": "d6cabc9c3dfd3c36",
+  "fingerprint": "0149a27109c24224",
   "rel": "a-e-w-mason/the-prisoner-in-the-opal",
   "review": true,
   "tag": "a-e-w-mason-the-prisoner-in-the-opal-v1"
  },
  "a-merritt-the-moon-pool": {
-  "bytes": 2711387,
+  "bytes": 2711448,
   "chapters": 37,
   "date": "2026-11-26",
-  "fingerprint": "56bc274c7634fc3e",
+  "fingerprint": "59f3c0c1bf4945db",
   "rel": "a-merritt/the-moon-pool",
   "review": true,
   "tag": "a-merritt-the-moon-pool-v1"
  },
  "a-p-herbert-the-house-by-the-river": {
-  "bytes": 1526486,
+  "bytes": 1526488,
   "chapters": 18,
   "date": "2026-11-26",
-  "fingerprint": "0e1708edf5941c2c",
+  "fingerprint": "c333573b7e2b3366",
   "rel": "a-p-herbert/the-house-by-the-river",
   "review": true,
   "tag": "a-p-herbert-the-house-by-the-river-v1"
  },
  "a-w-tozer-the-pursuit-of-god": {
-  "bytes": 784821,
+  "bytes": 784922,
   "chapters": 12,
   "date": "2026-11-26",
-  "fingerprint": "d9582e2665215df0",
+  "fingerprint": "cc26930ab0f8b59c",
   "rel": "a-w-tozer/the-pursuit-of-god",
   "review": true,
   "tag": "a-w-tozer-the-pursuit-of-god-v1"
@@ -81,19 +81,19 @@
   "tag": "abu-al-ala-al-maarri-the-luzumiyat-ameen-rihani-v1"
  },
  "ada-elizabeth-chesterton-in-darkest-london": {
-  "bytes": 1406328,
+  "bytes": 1406472,
   "chapters": 18,
   "date": "2026-11-26",
-  "fingerprint": "2e118be15f98d0d9",
+  "fingerprint": "3ee6c241eb766dba",
   "rel": "ada-elizabeth-chesterton/in-darkest-london",
   "review": true,
   "tag": "ada-elizabeth-chesterton-in-darkest-london-v1"
  },
  "adam-smith-the-theory-of-moral-sentiments": {
-  "bytes": 4268113,
+  "bytes": 4268147,
   "chapters": 58,
   "date": "2026-11-26",
-  "fingerprint": "a69768eb995b7d37",
+  "fingerprint": "a58ba7ca3041cbb3",
   "rel": "adam-smith/the-theory-of-moral-sentiments",
   "review": true,
   "tag": "adam-smith-the-theory-of-moral-sentiments-v1"
@@ -144,10 +144,10 @@
   "tag": "aesop-fables-v-s-vernon-jones-v1"
  },
  "agatha-christie-giants-bread": {
-  "bytes": 2570961,
+  "bytes": 2571043,
   "chapters": 29,
   "date": "2026-11-27",
-  "fingerprint": "903ef7497fa47751",
+  "fingerprint": "530903956c7a4c35",
   "rel": "agatha-christie/giants-bread",
   "review": true,
   "tag": "agatha-christie-giants-bread-v1"
