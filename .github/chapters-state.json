@@ -1790,6 +1790,15 @@
   "review": true,
   "tag": "charlotte-bronte-villette-v1"
  },
+ "charlotte-m-yonge-the-clever-woman-of-the-family": {
+  "bytes": 3817755,
+  "chapters": 30,
+  "date": "2026-12-12",
+  "fingerprint": "45c71b9efc543952",
+  "rel": "charlotte-m-yonge/the-clever-woman-of-the-family",
+  "review": true,
+  "tag": "charlotte-m-yonge-the-clever-woman-of-the-family-v1"
+ },
  "confucius-analects-james-legge": {
   "bytes": 1026766,
   "chapters": 20,
