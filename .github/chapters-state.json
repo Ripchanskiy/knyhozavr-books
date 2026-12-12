@@ -1503,10 +1503,10 @@
   "tag": "c-s-forester-payment-deferred-v1"
  },
  "c-s-lewis-poetry": {
-  "bytes": 1854900,
+  "bytes": 1874847,
   "chapters": 50,
   "date": "2026-12-10",
-  "fingerprint": "0518f7f1910b18fe",
+  "fingerprint": "188549eb467334e7",
   "rel": "c-s-lewis/poetry",
   "review": true,
   "tag": "c-s-lewis-poetry-v1"
@@ -1737,10 +1737,10 @@
   "tag": "charles-kingsley-hypatia-v1"
  },
  "charles-kingsley-the-water-babies": {
-  "bytes": 1298308,
+  "bytes": 1300277,
   "chapters": 9,
   "date": "2026-12-12",
-  "fingerprint": "11e78cbfa6204db0",
+  "fingerprint": "5923f75095a6cc83",
   "rel": "charles-kingsley/the-water-babies",
   "review": true,
   "tag": "charles-kingsley-the-water-babies-v1"
