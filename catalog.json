@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:55:37+00:00",
+ "generated_at": "2026-12-12T11:56:13+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -5429,7 +5429,7 @@
    "id": "andre-norton-plague-ship",
    "version": 1,
    "tag": "andre-norton-plague-ship-v1",
-   "fingerprint": "8ccc9c3ac819bb95",
+   "fingerprint": "a7d44ddcbf16626f",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/andre-norton-plague-ship-v1",
    "date": "2026-12-02T19:15:41Z",
    "title": "Корабель-моровиця",
@@ -5451,13 +5451,13 @@
      "ext": "epub",
      "name": "andre-norton-plague-ship.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-plague-ship-v1/andre-norton-plague-ship.uk.epub",
-     "size": 618593
+     "size": 618679
     },
     {
      "ext": "md",
      "name": "andre-norton-plague-ship.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-plague-ship-v1/andre-norton-plague-ship.uk.md",
-     "size": 603247
+     "size": 603317
     }
    ],
    "versions": 1,
