@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:40:18+00:00",
+ "generated_at": "2026-12-12T12:40:40+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -3099,7 +3099,7 @@
    "id": "barbara-newhall-follett-the-house-without-window",
    "version": 1,
    "tag": "barbara-newhall-follett-the-house-without-window-v1",
-   "fingerprint": "99de207103390d2f",
+   "fingerprint": "4223f1c3a86b199b",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/barbara-newhall-follett-the-house-without-window-v1",
    "date": "2026-12-09T18:04:32Z",
    "title": "Дім без вікон",
@@ -3121,13 +3121,13 @@
      "ext": "epub",
      "name": "barbara-newhall-follett-the-house-without-window.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/barbara-newhall-follett-the-house-without-window-v1/barbara-newhall-follett-the-house-without-window.uk.epub",
-     "size": 787571
+     "size": 787645
     },
     {
      "ext": "md",
      "name": "barbara-newhall-follett-the-house-without-window.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/barbara-newhall-follett-the-house-without-window-v1/barbara-newhall-follett-the-house-without-window.uk.md",
-     "size": 338966
+     "size": 338919
     }
    ],
    "versions": 1,
