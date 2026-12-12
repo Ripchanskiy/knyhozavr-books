@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T13:35:19+00:00",
+ "generated_at": "2026-12-12T15:22:44+00:00",
  "books": [
+  {
+   "id": "charlotte-bronte-villette",
+   "version": 1,
+   "tag": "charlotte-bronte-villette-v1",
+   "fingerprint": "8a905e8d05407f5e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/charlotte-bronte-villette-v1",
+   "date": "2026-12-12T15:22:44Z",
+   "title": "Віллетт",
+   "author": "Шарлотта Бронте",
+   "original": "Charlotte Brontë. Villette",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман",
+    "Мемуари"
+   ],
+   "source": "https://standardebooks.org/ebooks/charlotte-bronte/villette",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charlotte-bronte-villette-v1/charlotte-bronte-villette.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "charlotte-bronte-villette.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charlotte-bronte-villette-v1/charlotte-bronte-villette.uk.epub",
+     "size": 921829
+    },
+    {
+     "ext": "md",
+     "name": "charlotte-bronte-villette.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charlotte-bronte-villette-v1/charlotte-bronte-villette.uk.md",
+     "size": 1948556
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Останній роман Шарлотти Бронте «Віллетт» вважається найбільш близьким до її власного досвіду викладання в пансіоні в Брюсселі, місті, яке стало прообразом вигаданого містечка Віллетт. У романі, вперше опублікованому 1853 року, ми стежимо за головною героїнею Люсі Сноу, відколи їй чотирнадцять і вона живе з хрещеною матір’ю в сільській Англії, через її сімейні трагедії та від’їзд до містечка Віллетт, де вона знаходить роботу у французькій школі-інтернаті. Люди з її минулого з’являються знову в драматичний спосіб, вона зав’язує нові знайомства і дізнається історії та секрети людей навколо неї. Протягом усього цього читач стає свідком думок, почуттів і шляху самопізнання Люсі."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
    "version": 1,
