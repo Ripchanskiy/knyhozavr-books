@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T21:25:36+00:00",
+ "generated_at": "2026-12-12T22:19:08+00:00",
  "books": [
+  {
+   "id": "constance-holme-the-splendid-fairing",
+   "version": 1,
+   "tag": "constance-holme-the-splendid-fairing-v1",
+   "fingerprint": "d7741f1910c55cae",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/constance-holme-the-splendid-fairing-v1",
+   "date": "2026-12-12T22:19:07Z",
+   "title": "Чудовий подарунок",
+   "author": "Констанс Голм",
+   "original": "Constance Holme. The Splendid Fairing",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/constance-holme/the-splendid-fairing",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/constance-holme-the-splendid-fairing-v1/constance-holme-the-splendid-fairing.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "constance-holme-the-splendid-fairing.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/constance-holme-the-splendid-fairing-v1/constance-holme-the-splendid-fairing.uk.epub",
+     "size": 660148
+    },
+    {
+     "ext": "md",
+     "name": "constance-holme-the-splendid-fairing.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/constance-holme-the-splendid-fairing-v1/constance-holme-the-splendid-fairing.uk.md",
+     "size": 637699
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У сільській англійській громаді Блайндбек літні Саймон і Сара Торнвейт уявляють, що чекає на них у майбутньому після чергових випробувань долею: необхідності покинути ферму, яка забезпечувала їм більш-менш комфортне життя, поступової втрати зору Сарою та фінансових труднощів, які здаються нездоланними.",
+    "У романі «Чудова ярмаркова виставка» Констанс Голм подає психологічний портрет життя літніх людей на початку XX століття, розмірковуючи про фізичні та емоційні проблеми, які виникають зі старістю, відчуття самотності й смутку, спричинені розлукою з рідними, негативний вплив родинних чвар, а також про те, як юнацьке кохання може призвести або до довічного союзу, або до образ, злості та заздрості.",
+    "Неохоча подорож подружжя до сусіднього містечка Вітем і чутки, які починають ширитися після їхнього приїзду, дають читачеві змогу зазирнути в історію стосунків Торнвейтів із мешканцями Блайндбека, а також у їхні непрості взаємини з заможнішим братом Саймона Віллом і його дружиною Елізою. І Саймон, і Сара мають моменти самоаналізу, які протиставляють їхнє теперішнє існування ностальгійним спогадам про їхнє молоде життя.",
+    "З розвитком сюжету Саймон, Сара та Еліза розмірковують про Джорджі та Джима, своїх синів, які покинули Блайндбек двадцять років тому. Наближення повернення Джорджі додому лише поглиблює таємницю щодо долі кузенів Торнвейтів і того, чи досягли вони своїх цілей — знайти багатство та краще майбутнє."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "clifford-d-simak-short-fiction",
    "version": 1,
