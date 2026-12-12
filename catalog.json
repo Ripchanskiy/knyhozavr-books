@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:16:35+00:00",
+ "generated_at": "2026-12-12T12:16:50+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -4116,7 +4116,7 @@
    "id": "anthony-trollope-rachel-ray",
    "version": 1,
    "tag": "anthony-trollope-rachel-ray-v1",
-   "fingerprint": "b66d1ae77140e9b1",
+   "fingerprint": "8fa1af57361c912c",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-rachel-ray-v1",
    "date": "2026-12-09T01:13:15Z",
    "title": "Рейчел Рей",
@@ -4138,13 +4138,13 @@
      "ext": "epub",
      "name": "anthony-trollope-rachel-ray.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-rachel-ray-v1/anthony-trollope-rachel-ray.uk.epub",
-     "size": 943782
+     "size": 943874
     },
     {
      "ext": "md",
      "name": "anthony-trollope-rachel-ray.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-rachel-ray-v1/anthony-trollope-rachel-ray.uk.md",
-     "size": 1281025
+     "size": 1281032
     }
    ],
    "versions": 1,
