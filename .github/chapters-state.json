@@ -756,10 +756,10 @@
   "tag": "anthony-hope-the-prisoner-of-zenda-v1"
  },
  "anthony-trollope-barchester-towers": {
-  "bytes": 4631644,
+  "bytes": 4631689,
   "chapters": 53,
   "date": "2026-12-01",
-  "fingerprint": "4465d1201514c3ed",
+  "fingerprint": "b2e49f047d917641",
   "rel": "anthony-trollope/barchester-towers",
   "review": true,
   "tag": "anthony-trollope-barchester-towers-v1"
@@ -936,19 +936,19 @@
   "tag": "anthony-trollope-the-vicar-of-bullhampton-v1"
  },
  "anthony-trollope-the-warden": {
-  "bytes": 1734208,
+  "bytes": 1734245,
   "chapters": 21,
   "date": "2026-12-01",
-  "fingerprint": "44e0b44a0442dbcb",
+  "fingerprint": "d027bff465f44f91",
   "rel": "anthony-trollope/the-warden",
   "review": true,
   "tag": "anthony-trollope-the-warden-v1"
  },
  "anthony-trollope-the-way-we-live-now": {
-  "bytes": 8256939,
+  "bytes": 8256959,
   "chapters": 100,
   "date": "2026-12-01",
-  "fingerprint": "8ef5e23d00dcc2fa",
+  "fingerprint": "aa35fd7b96e5aa53",
   "rel": "anthony-trollope/the-way-we-live-now",
   "review": true,
   "tag": "anthony-trollope-the-way-we-live-now-v1"
@@ -1773,10 +1773,10 @@
   "tag": "charles-w-chesnutt-the-marrow-of-tradition-v1"
  },
  "henry-adams-the-education-of-henry-adams": {
-  "bytes": 3971354,
+  "bytes": 3971380,
   "chapters": 37,
   "date": "2026-12-01",
-  "fingerprint": "08ba5c335a0ad091",
+  "fingerprint": "1c764ff496eb2da9",
   "rel": "henry-adams/the-education-of-henry-adams",
   "review": true,
   "tag": "henry-adams-the-education-of-henry-adams-v1"
@@ -1809,10 +1809,10 @@
   "tag": "wallace-thurman-the-blacker-the-berry-v1"
  },
  "walter-pater-marius-the-epicurean": {
-  "bytes": 2535685,
+  "bytes": 2535850,
   "chapters": 29,
   "date": "2026-12-01",
-  "fingerprint": "90f1b733beeb6ef3",
+  "fingerprint": "ec6f7e4c90d3b8bc",
   "rel": "walter-pater/marius-the-epicurean",
   "review": true,
   "tag": "walter-pater-marius-the-epicurean-v1"
