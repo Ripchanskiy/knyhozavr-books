@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:41:41+00:00",
+ "generated_at": "2026-12-12T12:41:59+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -2882,7 +2882,7 @@
    "id": "baroness-orczy-pimpernel-and-rosemary",
    "version": 1,
    "tag": "baroness-orczy-pimpernel-and-rosemary-v1",
-   "fingerprint": "79d4cf31620ba9e5",
+   "fingerprint": "d8be4a8aa3d45e14",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/baroness-orczy-pimpernel-and-rosemary-v1",
    "date": "2026-12-09T21:20:10Z",
    "title": "Пімпернель і розмарин",
@@ -2904,13 +2904,13 @@
      "ext": "epub",
      "name": "baroness-orczy-pimpernel-and-rosemary.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-pimpernel-and-rosemary-v1/baroness-orczy-pimpernel-and-rosemary.uk.epub",
-     "size": 840262
+     "size": 840298
     },
     {
      "ext": "md",
      "name": "baroness-orczy-pimpernel-and-rosemary.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-pimpernel-and-rosemary-v1/baroness-orczy-pimpernel-and-rosemary.uk.md",
-     "size": 1016736
+     "size": 1016698
     }
    ],
    "versions": 1,
