@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T09:52:58+00:00",
+ "generated_at": "2026-12-12T09:53:18+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -7984,7 +7984,7 @@
    "id": "akutagawa-ryunosuke-short-fiction-various-transl",
    "version": 1,
    "tag": "akutagawa-ryunosuke-short-fiction-various-transl-v1",
-   "fingerprint": "74033890f8a08a30",
+   "fingerprint": "5f1b3ed190070867",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/akutagawa-ryunosuke-short-fiction-various-transl-v1",
    "date": "2026-11-27T08:03:17Z",
    "title": "Коротка проза",
@@ -8006,13 +8006,13 @@
      "ext": "epub",
      "name": "akutagawa-ryunosuke-short-fiction-various-transl.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/akutagawa-ryunosuke-short-fiction-various-transl-v1/akutagawa-ryunosuke-short-fiction-various-transl.uk.epub",
-     "size": 545722
+     "size": 545800
     },
     {
      "ext": "md",
      "name": "akutagawa-ryunosuke-short-fiction-various-transl.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/akutagawa-ryunosuke-short-fiction-various-transl-v1/akutagawa-ryunosuke-short-fiction-various-transl.uk.md",
-     "size": 371113
+     "size": 371154
     }
    ],
    "versions": 1,
