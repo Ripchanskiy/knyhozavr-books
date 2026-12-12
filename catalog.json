@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:56:41+00:00",
+ "generated_at": "2026-12-12T12:57:02+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -549,7 +549,7 @@
    "id": "charles-dickens-barnaby-rudge",
    "version": 1,
    "tag": "charles-dickens-barnaby-rudge-v1",
-   "fingerprint": "36e7ee9d26a5a34f",
+   "fingerprint": "ae71d43b4a4c0982",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/charles-dickens-barnaby-rudge-v1",
    "date": "2026-12-11T16:43:12Z",
    "title": "Барнабі Радж",
@@ -572,13 +572,13 @@
      "ext": "epub",
      "name": "charles-dickens-barnaby-rudge.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-dickens-barnaby-rudge-v1/charles-dickens-barnaby-rudge.uk.epub",
-     "size": 1234624
+     "size": 1234673
     },
     {
      "ext": "md",
      "name": "charles-dickens-barnaby-rudge.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-dickens-barnaby-rudge-v1/charles-dickens-barnaby-rudge.uk.md",
-     "size": 2405179
+     "size": 2405156
     }
    ],
    "versions": 1,
