@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:28:42+00:00",
+ "generated_at": "2026-12-12T11:29:45+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -7241,7 +7241,7 @@
    "id": "captain-charles-johnson-a-general-history-of-the",
    "version": 1,
    "tag": "captain-charles-johnson-a-general-history-of-the-v1",
-   "fingerprint": "a3cf4f53b94184eb",
+   "fingerprint": "333a68aacc0493b7",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/captain-charles-johnson-a-general-history-of-the-v1",
    "date": "2026-11-29T06:56:34Z",
    "title": "Загальна історія піратів",
@@ -7263,13 +7263,13 @@
      "ext": "epub",
      "name": "captain-charles-johnson-a-general-history-of-the.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/captain-charles-johnson-a-general-history-of-the-v1/captain-charles-johnson-a-general-history-of-the.uk.epub",
-     "size": 1127642
+     "size": 1127765
     },
     {
      "ext": "md",
      "name": "captain-charles-johnson-a-general-history-of-the.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/captain-charles-johnson-a-general-history-of-the-v1/captain-charles-johnson-a-general-history-of-the.uk.md",
-     "size": 1215643
+     "size": 1215754
     }
    ],
    "versions": 1,
@@ -7415,7 +7415,7 @@
    "id": "benjamin-franklin-the-autobiography-of-benjamin",
    "version": 1,
    "tag": "benjamin-franklin-the-autobiography-of-benjamin-v1",
-   "fingerprint": "cce977783c402a91",
+   "fingerprint": "863df28b04bad3db",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/benjamin-franklin-the-autobiography-of-benjamin-v1",
    "date": "2026-11-29T06:54:29Z",
    "title": "Автобіографія Бенджаміна Франкліна",
@@ -7437,13 +7437,13 @@
      "ext": "epub",
      "name": "benjamin-franklin-the-autobiography-of-benjamin.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/benjamin-franklin-the-autobiography-of-benjamin-v1/benjamin-franklin-the-autobiography-of-benjamin.uk.epub",
-     "size": 650268
+     "size": 650404
     },
     {
      "ext": "md",
      "name": "benjamin-franklin-the-autobiography-of-benjamin.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/benjamin-franklin-the-autobiography-of-benjamin-v1/benjamin-franklin-the-autobiography-of-benjamin.uk.md",
-     "size": 673865
+     "size": 673841
     }
    ],
    "versions": 1,
