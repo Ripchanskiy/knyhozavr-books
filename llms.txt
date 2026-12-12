@@ -6,7 +6,7 @@
 
 Free Ukrainian translations of public-domain classics: read online by chapter or download EPUB/Markdown.
 
-- Книжок: 219, авторів: 99; оновлено 2026-12-12.
+- Книжок: 220, авторів: 100; оновлено 2026-12-12.
 - Переклад машинний (MamayLM, модель для української від INSAIT). Біля кожної книжки сказано, чи її вже
   повністю вичитали люди; кожна нова версія містить схвалені правки.
 - Оригінали в суспільному надбанні; переклади вільні (CC0), їх можна читати, копіювати й поширювати.
@@ -414,6 +414,10 @@ Free Ukrainian translations of public-domain classics: read online by chapter or
 
 - [Банджо](https://knyhozavr.org/claude-mckay/banjo/): оригінал: Claude McKay. Banjo; художня проза; читати онлайн: 25 розд.; машинний переклад
 - [Додому в Гарлем](https://knyhozavr.org/claude-mckay/home-to-harlem/): оригінал: Claude McKay. Home to Harlem; художня проза; читати онлайн: 21 розд.; машинний переклад
+
+### [Кліффорд Д. Сімак](https://knyhozavr.org/clifford-d-simak/)
+
+- [Коротка проза](https://knyhozavr.org/clifford-d-simak/short-fiction/): оригінал: Clifford D. Simak. Short Fiction; наукова фантастика, оповідання; читати онлайн: 10 розд.; машинний переклад
 
 ### [Конфуцій](https://knyhozavr.org/confucius/)
 

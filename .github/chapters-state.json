@@ -1880,6 +1880,15 @@
   "review": true,
   "tag": "claude-mckay-home-to-harlem-v1"
  },
+ "clifford-d-simak-short-fiction": {
+  "bytes": 1844352,
+  "chapters": 10,
+  "date": "2026-12-12",
+  "fingerprint": "1335182064351a39",
+  "rel": "clifford-d-simak/short-fiction",
+  "review": true,
+  "tag": "clifford-d-simak-short-fiction-v1"
+ },
  "confucius-analects-james-legge": {
   "bytes": 1026766,
   "chapters": 20,
