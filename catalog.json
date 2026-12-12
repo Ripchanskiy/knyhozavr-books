@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:44:34+00:00",
+ "generated_at": "2026-12-12T11:45:00+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -5864,7 +5864,7 @@
    "id": "alexander-berkman-the-bolshevik-myth",
    "version": 1,
    "tag": "alexander-berkman-the-bolshevik-myth-v1",
-   "fingerprint": "eae40810d9c88022",
+   "fingerprint": "3becf0ca577b673e",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/alexander-berkman-the-bolshevik-myth-v1",
    "date": "2026-12-02T04:05:39Z",
    "title": "Більшовицький міф",
@@ -5886,13 +5886,13 @@
      "ext": "epub",
      "name": "alexander-berkman-the-bolshevik-myth.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexander-berkman-the-bolshevik-myth-v1/alexander-berkman-the-bolshevik-myth.uk.epub",
-     "size": 651741
+     "size": 651845
     },
     {
      "ext": "md",
      "name": "alexander-berkman-the-bolshevik-myth.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexander-berkman-the-bolshevik-myth-v1/alexander-berkman-the-bolshevik-myth.uk.md",
-     "size": 946617
+     "size": 946720
     }
    ],
    "versions": 1,
