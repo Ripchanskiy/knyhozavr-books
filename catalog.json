@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:41:46+00:00",
+ "generated_at": "2026-12-12T11:42:34+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -5953,7 +5953,7 @@
    "id": "aldous-huxley-point-counter-point",
    "version": 1,
    "tag": "aldous-huxley-point-counter-point-v1",
-   "fingerprint": "5f8a8330ac654710",
+   "fingerprint": "7a74a9026f62caa7",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/aldous-huxley-point-counter-point-v1",
    "date": "2026-12-02T00:49:14Z",
    "title": "Точка — протиточка",
@@ -5975,13 +5975,13 @@
      "ext": "epub",
      "name": "aldous-huxley-point-counter-point.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aldous-huxley-point-counter-point-v1/aldous-huxley-point-counter-point.uk.epub",
-     "size": 1136772
+     "size": 1136944
     },
     {
      "ext": "md",
      "name": "aldous-huxley-point-counter-point.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aldous-huxley-point-counter-point-v1/aldous-huxley-point-counter-point.uk.md",
-     "size": 1728021
+     "size": 1728092
     }
    ],
    "versions": 1,
