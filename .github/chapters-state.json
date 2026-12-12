@@ -1835,6 +1835,15 @@
   "review": true,
   "tag": "christopher-morley-parnassus-on-wheels-v1"
  },
+ "clark-ashton-smith-short-fiction": {
+  "bytes": 1002944,
+  "chapters": 12,
+  "date": "2026-12-12",
+  "fingerprint": "507bdfcb7de25650",
+  "rel": "clark-ashton-smith/short-fiction",
+  "review": true,
+  "tag": "clark-ashton-smith-short-fiction-v1"
+ },
  "claude-mckay-banjo": {
   "bytes": 2215570,
   "chapters": 25,
