@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:30:08+00:00",
+ "generated_at": "2026-12-12T11:34:01+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -7154,7 +7154,7 @@
    "id": "w-e-b-du-bois-darkwater",
    "version": 1,
    "tag": "w-e-b-du-bois-darkwater-v1",
-   "fingerprint": "82a1ef9ac6e30bc7",
+   "fingerprint": "665f5aa0d3e13c6a",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/w-e-b-du-bois-darkwater-v1",
    "date": "2026-11-29T06:57:27Z",
    "title": "Темні води",
@@ -7176,13 +7176,13 @@
      "ext": "epub",
      "name": "w-e-b-du-bois-darkwater.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/w-e-b-du-bois-darkwater-v1/w-e-b-du-bois-darkwater.uk.epub",
-     "size": 780085
+     "size": 780429
     },
     {
      "ext": "md",
      "name": "w-e-b-du-bois-darkwater.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/w-e-b-du-bois-darkwater-v1/w-e-b-du-bois-darkwater.uk.md",
-     "size": 696933
+     "size": 697000
     }
    ],
    "versions": 1,
