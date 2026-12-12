@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T09:55:34+00:00",
+ "generated_at": "2026-12-12T09:56:19+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -639,7 +639,7 @@
    "id": "alexandre-dumas-twenty-years-after-estes-and-lau",
    "version": 1,
    "tag": "alexandre-dumas-twenty-years-after-estes-and-lau-v1",
-   "fingerprint": "e01eaa144de33a24",
+   "fingerprint": "2e015c6724e04dd1",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/alexandre-dumas-twenty-years-after-estes-and-lau-v1",
    "date": "2026-12-11T12:37:57Z",
    "title": "Двадцять років потому",
@@ -662,13 +662,13 @@
      "ext": "epub",
      "name": "alexandre-dumas-twenty-years-after-estes-and-lau.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexandre-dumas-twenty-years-after-estes-and-lau-v1/alexandre-dumas-twenty-years-after-estes-and-lau.uk.epub",
-     "size": 1271260
+     "size": 1271323
     },
     {
      "ext": "md",
      "name": "alexandre-dumas-twenty-years-after-estes-and-lau.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexandre-dumas-twenty-years-after-estes-and-lau-v1/alexandre-dumas-twenty-years-after-estes-and-lau.uk.md",
-     "size": 2271516
+     "size": 2271455
     }
    ],
    "versions": 1,
