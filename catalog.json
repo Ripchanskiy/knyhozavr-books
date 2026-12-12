@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:48:38+00:00",
+ "generated_at": "2026-12-12T12:48:56+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -1867,7 +1867,7 @@
    "id": "booth-tarkington-national-avenue",
    "version": 1,
    "tag": "booth-tarkington-national-avenue-v1",
-   "fingerprint": "4975f2393d006108",
+   "fingerprint": "0e8b00bb8db375e7",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/booth-tarkington-national-avenue-v1",
    "date": "2026-12-10T15:27:04Z",
    "title": "Національний проспект",
@@ -1889,13 +1889,13 @@
      "ext": "epub",
      "name": "booth-tarkington-national-avenue.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booth-tarkington-national-avenue-v1/booth-tarkington-national-avenue.uk.epub",
-     "size": 924118
+     "size": 924146
     },
     {
      "ext": "md",
      "name": "booth-tarkington-national-avenue.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booth-tarkington-national-avenue-v1/booth-tarkington-national-avenue.uk.md",
-     "size": 960995
+     "size": 960950
     }
    ],
    "versions": 1,
