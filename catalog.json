@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:48:56+00:00",
+ "generated_at": "2026-12-12T12:49:16+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -1384,7 +1384,7 @@
    "id": "booth-tarkington-the-magnificent-ambersons",
    "version": 2,
    "tag": "booth-tarkington-the-magnificent-ambersons-v2",
-   "fingerprint": "00e3eb0238287e61",
+   "fingerprint": "4b94468d69428c9f",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/booth-tarkington-the-magnificent-ambersons-v2",
    "date": "2026-12-10T20:51:30Z",
    "title": "Чудові Емберсони",
@@ -1406,13 +1406,13 @@
      "ext": "epub",
      "name": "booth-tarkington-the-magnificent-ambersons.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booth-tarkington-the-magnificent-ambersons-v2/booth-tarkington-the-magnificent-ambersons.uk.epub",
-     "size": 787358
+     "size": 787431
     },
     {
      "ext": "md",
      "name": "booth-tarkington-the-magnificent-ambersons.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booth-tarkington-the-magnificent-ambersons-v2/booth-tarkington-the-magnificent-ambersons.uk.md",
-     "size": 986814
+     "size": 986783
     }
    ],
    "versions": 2,
