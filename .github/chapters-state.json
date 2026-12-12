@@ -351,10 +351,10 @@
   "tag": "alexandre-dumas-the-black-tulip-p-f-collier-and-v1"
  },
  "alexandre-dumas-the-vicomte-de-bragelonne-george": {
-  "bytes": 19833413,
+  "bytes": 19833473,
   "chapters": 272,
   "date": "2026-12-12",
-  "fingerprint": "369b5cf365a7c8a5",
+  "fingerprint": "141d6d76154781e3",
   "rel": "alexandre-dumas/the-vicomte-de-bragelonne",
   "review": true,
   "tag": "alexandre-dumas-the-vicomte-de-bragelonne-george-v1"
@@ -387,10 +387,10 @@
   "tag": "alfred-lord-tennyson-idylls-of-the-king-v1"
  },
  "algernon-blackwood-john-silence-stories": {
-  "bytes": 2001884,
+  "bytes": 2001870,
   "chapters": 6,
   "date": "2026-11-27",
-  "fingerprint": "8d15bd34d7a83fd4",
+  "fingerprint": "4d761b7444113622",
   "rel": "algernon-blackwood/john-silence-stories",
   "review": true,
   "tag": "algernon-blackwood-john-silence-stories-v1"
@@ -585,10 +585,10 @@
   "tag": "ann-radcliffe-the-mysteries-of-udolpho-v1"
  },
  "anna-julia-cooper-a-voice-from-the-south": {
-  "bytes": 1338145,
+  "bytes": 1338625,
   "chapters": 12,
   "date": "2026-11-26",
-  "fingerprint": "cec9864709dd7919",
+  "fingerprint": "7fcb1221f2a317dd",
   "rel": "anna-julia-cooper/a-voice-from-the-south",
   "review": true,
   "tag": "anna-julia-cooper-a-voice-from-the-south-v1"
@@ -648,10 +648,10 @@
   "tag": "anne-bronte-agnes-grey-v1"
  },
  "anne-bronte-the-tenant-of-wildfell-hall": {
-  "bytes": 4209254,
+  "bytes": 4209343,
   "chapters": 54,
   "date": "2026-11-27",
-  "fingerprint": "c6f6c6cd4a204326",
+  "fingerprint": "631a71f43fbb904e",
   "rel": "anne-bronte/the-tenant-of-wildfell-hall",
   "review": true,
   "tag": "anne-bronte-the-tenant-of-wildfell-hall-v1"
