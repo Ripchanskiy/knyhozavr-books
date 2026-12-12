@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:18:21+00:00",
+ "generated_at": "2026-12-12T12:18:51+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -3713,7 +3713,7 @@
    "id": "anthony-trollope-the-dukes-children",
    "version": 1,
    "tag": "anthony-trollope-the-dukes-children-v1",
-   "fingerprint": "b9300882a5990a30",
+   "fingerprint": "ec33064be7d8e22c",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-the-dukes-children-v1",
    "date": "2026-12-09T13:00:00Z",
    "title": "Діти герцога",
@@ -3735,13 +3735,13 @@
      "ext": "epub",
      "name": "anthony-trollope-the-dukes-children.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-dukes-children-v1/anthony-trollope-the-dukes-children.uk.epub",
-     "size": 1092076
+     "size": 1092203
     },
     {
      "ext": "md",
      "name": "anthony-trollope-the-dukes-children.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-dukes-children-v1/anthony-trollope-the-dukes-children.uk.md",
-     "size": 1998458
+     "size": 1998434
     }
    ],
    "versions": 1,
