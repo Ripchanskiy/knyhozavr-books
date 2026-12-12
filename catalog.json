@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T13:01:37+00:00",
+ "generated_at": "2026-12-12T13:02:57+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -140,7 +140,7 @@
    "id": "charles-kingsley-the-water-babies",
    "version": 1,
    "tag": "charles-kingsley-the-water-babies-v1",
-   "fingerprint": "11e78cbfa6204db0",
+   "fingerprint": "5923f75095a6cc83",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/charles-kingsley-the-water-babies-v1",
    "date": "2026-12-12T07:20:06Z",
    "title": "Водяні малюки",
@@ -163,13 +163,13 @@
      "ext": "epub",
      "name": "charles-kingsley-the-water-babies.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-kingsley-the-water-babies-v1/charles-kingsley-the-water-babies.uk.epub",
-     "size": 649125
+     "size": 649403
     },
     {
      "ext": "md",
      "name": "charles-kingsley-the-water-babies.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-kingsley-the-water-babies-v1/charles-kingsley-the-water-babies.uk.md",
-     "size": 623223
+     "size": 623248
     }
    ],
    "versions": 1,
