@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:58:30+00:00",
+ "generated_at": "2026-12-12T11:58:45+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -4993,7 +4993,7 @@
    "id": "anita-loos-gentlemen-prefer-blondes",
    "version": 1,
    "tag": "anita-loos-gentlemen-prefer-blondes-v1",
-   "fingerprint": "0e31dc58ac9a78ae",
+   "fingerprint": "15df6f429d3c51f1",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anita-loos-gentlemen-prefer-blondes-v1",
    "date": "2026-12-03T04:53:06Z",
    "title": "Джентльмени віддають перевагу блондинкам",
@@ -5015,13 +5015,13 @@
      "ext": "epub",
      "name": "anita-loos-gentlemen-prefer-blondes.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anita-loos-gentlemen-prefer-blondes-v1/anita-loos-gentlemen-prefer-blondes.uk.epub",
-     "size": 686528
+     "size": 686619
     },
     {
      "ext": "md",
      "name": "anita-loos-gentlemen-prefer-blondes.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anita-loos-gentlemen-prefer-blondes-v1/anita-loos-gentlemen-prefer-blondes.uk.md",
-     "size": 338541
+     "size": 338619
     }
    ],
    "versions": 1,
