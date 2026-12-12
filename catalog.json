@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:57:02+00:00",
+ "generated_at": "2026-12-12T12:57:45+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -505,7 +505,7 @@
    "id": "charles-dickens-dombey-and-son",
    "version": 1,
    "tag": "charles-dickens-dombey-and-son-v1",
-   "fingerprint": "2860a5c302163b4b",
+   "fingerprint": "33e8144f4d1bc287",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/charles-dickens-dombey-and-son-v1",
    "date": "2026-12-11T20:01:14Z",
    "title": "Домбі і син",
@@ -527,13 +527,13 @@
      "ext": "epub",
      "name": "charles-dickens-dombey-and-son.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-dickens-dombey-and-son-v1/charles-dickens-dombey-and-son.uk.epub",
-     "size": 1366063
+     "size": 1366126
     },
     {
      "ext": "md",
      "name": "charles-dickens-dombey-and-son.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-dickens-dombey-and-son-v1/charles-dickens-dombey-and-son.uk.md",
-     "size": 3339177
+     "size": 3339057
     }
    ],
    "versions": 1,
