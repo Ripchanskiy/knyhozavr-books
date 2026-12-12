@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:35:54+00:00",
+ "generated_at": "2026-12-12T11:36:11+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -6626,7 +6626,7 @@
    "id": "agatha-christie-the-secret-of-chimneys",
    "version": 1,
    "tag": "agatha-christie-the-secret-of-chimneys-v1",
-   "fingerprint": "61ca2d587499317b",
+   "fingerprint": "b914d085d0f41955",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/agatha-christie-the-secret-of-chimneys-v1",
    "date": "2026-11-30T07:15:00Z",
    "title": "Таємниця Чимніз",
@@ -6648,13 +6648,13 @@
      "ext": "epub",
      "name": "agatha-christie-the-secret-of-chimneys.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-secret-of-chimneys-v1/agatha-christie-the-secret-of-chimneys.uk.epub",
-     "size": 689928
+     "size": 689993
     },
     {
      "ext": "md",
      "name": "agatha-christie-the-secret-of-chimneys.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-secret-of-chimneys-v1/agatha-christie-the-secret-of-chimneys.uk.md",
-     "size": 731307
+     "size": 731384
     }
    ],
    "versions": 1,
@@ -6714,7 +6714,7 @@
    "id": "agatha-christie-the-secret-adversary",
    "version": 1,
    "tag": "agatha-christie-the-secret-adversary-v1",
-   "fingerprint": "a277d2b8beb575ad",
+   "fingerprint": "29099936af2b7f2c",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/agatha-christie-the-secret-adversary-v1",
    "date": "2026-11-30T07:13:56Z",
    "title": "Таємний ворог",
@@ -6736,13 +6736,13 @@
      "ext": "epub",
      "name": "agatha-christie-the-secret-adversary.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-secret-adversary-v1/agatha-christie-the-secret-adversary.uk.epub",
-     "size": 748862
+     "size": 748952
     },
     {
      "ext": "md",
      "name": "agatha-christie-the-secret-adversary.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-secret-adversary-v1/agatha-christie-the-secret-adversary.uk.md",
-     "size": 735987
+     "size": 736036
     }
    ],
    "versions": 1,
@@ -6758,7 +6758,7 @@
    "id": "agatha-christie-the-mystery-of-the-blue-train",
    "version": 1,
    "tag": "agatha-christie-the-mystery-of-the-blue-train-v1",
-   "fingerprint": "f6cc505feb9b7f6e",
+   "fingerprint": "ede495049e10ce79",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/agatha-christie-the-mystery-of-the-blue-train-v1",
    "date": "2026-11-30T07:11:10Z",
    "title": "Загадка «Блакитного експреса»",
@@ -6781,13 +6781,13 @@
      "ext": "epub",
      "name": "agatha-christie-the-mystery-of-the-blue-train.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-mystery-of-the-blue-train-v1/agatha-christie-the-mystery-of-the-blue-train.uk.epub",
-     "size": 978864
+     "size": 978988
     },
     {
      "ext": "md",
      "name": "agatha-christie-the-mystery-of-the-blue-train.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-mystery-of-the-blue-train-v1/agatha-christie-the-mystery-of-the-blue-train.uk.md",
-     "size": 673665
+     "size": 673760
     }
    ],
    "versions": 1,
