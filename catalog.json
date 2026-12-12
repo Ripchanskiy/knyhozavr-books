@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:15:28+00:00",
+ "generated_at": "2026-12-12T12:15:44+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -2442,7 +2442,7 @@
    "id": "anthony-trollope-doctor-thorne",
    "version": 1,
    "tag": "anthony-trollope-doctor-thorne-v1",
-   "fingerprint": "2f38e0aed7bc45ab",
+   "fingerprint": "fa8df9655aff8d46",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-doctor-thorne-v1",
    "date": "2026-12-10T04:52:10Z",
    "title": "Доктор Торн",
@@ -2464,13 +2464,13 @@
      "ext": "epub",
      "name": "anthony-trollope-doctor-thorne.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-doctor-thorne-v1/anthony-trollope-doctor-thorne.uk.epub",
-     "size": 891134
+     "size": 891255
     },
     {
      "ext": "md",
      "name": "anthony-trollope-doctor-thorne.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-doctor-thorne-v1/anthony-trollope-doctor-thorne.uk.md",
-     "size": 1978076
+     "size": 1978090
     }
    ],
    "versions": 1,
@@ -2487,7 +2487,7 @@
    "id": "anthony-trollope-can-you-forgive-her",
    "version": 1,
    "tag": "anthony-trollope-can-you-forgive-her-v1",
-   "fingerprint": "a1532c3bc3567b93",
+   "fingerprint": "01c70481dd5b5616",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-can-you-forgive-her-v1",
    "date": "2026-12-10T04:45:22Z",
    "title": "Чи можна їй пробачити?",
@@ -2509,13 +2509,13 @@
      "ext": "epub",
      "name": "anthony-trollope-can-you-forgive-her.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-can-you-forgive-her-v1/anthony-trollope-can-you-forgive-her.uk.epub",
-     "size": 1219053
+     "size": 1219164
     },
     {
      "ext": "md",
      "name": "anthony-trollope-can-you-forgive-her.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-can-you-forgive-her-v1/anthony-trollope-can-you-forgive-her.uk.md",
-     "size": 2832825
+     "size": 2832820
     }
    ],
    "versions": 1,
