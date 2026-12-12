@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:27:35+00:00",
+ "generated_at": "2026-12-12T11:27:50+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -7460,7 +7460,7 @@
    "id": "benito-perez-galdos-saragossa-minna-caroline-smi",
    "version": 1,
    "tag": "benito-perez-galdos-saragossa-minna-caroline-smi-v1",
-   "fingerprint": "d77170133a46a0cb",
+   "fingerprint": "fca9dc41666dab73",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/benito-perez-galdos-saragossa-minna-caroline-smi-v1",
    "date": "2026-11-28T19:32:37Z",
    "title": "Сарагоса",
@@ -7482,13 +7482,13 @@
      "ext": "epub",
      "name": "benito-perez-galdos-saragossa-minna-caroline-smi.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/benito-perez-galdos-saragossa-minna-caroline-smi-v1/benito-perez-galdos-saragossa-minna-caroline-smi.uk.epub",
-     "size": 765045
+     "size": 765157
     },
     {
      "ext": "md",
      "name": "benito-perez-galdos-saragossa-minna-caroline-smi.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/benito-perez-galdos-saragossa-minna-caroline-smi-v1/benito-perez-galdos-saragossa-minna-caroline-smi.uk.md",
-     "size": 645367
+     "size": 645429
     }
    ],
    "versions": 1,
