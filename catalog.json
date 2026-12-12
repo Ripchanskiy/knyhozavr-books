@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T10:50:08+00:00",
+ "generated_at": "2026-12-12T10:51:31+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -7503,7 +7503,7 @@
    "id": "arthur-machen-the-secret-glory",
    "version": 1,
    "tag": "arthur-machen-the-secret-glory-v1",
-   "fingerprint": "96eefee4944a19e1",
+   "fingerprint": "74e2d9ad9e798d4c",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arthur-machen-the-secret-glory-v1",
    "date": "2026-11-28T18:40:22Z",
    "title": "Таємна слава",
@@ -7525,13 +7525,13 @@
      "ext": "epub",
      "name": "arthur-machen-the-secret-glory.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-machen-the-secret-glory-v1/arthur-machen-the-secret-glory.uk.epub",
-     "size": 780647
+     "size": 780925
     },
     {
      "ext": "md",
      "name": "arthur-machen-the-secret-glory.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-machen-the-secret-glory-v1/arthur-machen-the-secret-glory.uk.md",
-     "size": 614620
+     "size": 614805
     }
    ],
    "versions": 1,
