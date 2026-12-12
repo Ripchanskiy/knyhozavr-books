@@ -1125,10 +1125,10 @@
   "tag": "arthur-quiller-couch-the-splendid-spur-v1"
  },
  "arthur-ransome-racundras-first-cruise": {
-  "bytes": 1670221,
+  "bytes": 1674659,
   "chapters": 29,
   "date": "2026-12-09",
-  "fingerprint": "a20e597cc79e8b6d",
+  "fingerprint": "7002a0c5d0a8aac1",
   "rel": "arthur-ransome/racundras-first-cruise",
   "review": true,
   "tag": "arthur-ransome-racundras-first-cruise-v1"
@@ -1179,37 +1179,37 @@
   "tag": "auguste-comte-a-general-view-of-positivism-j-h-b-v1"
  },
  "augustine-of-hippo-the-city-of-god-marcus-dods-g": {
-  "bytes": 7541471,
+  "bytes": 7545977,
   "chapters": 27,
   "date": "2026-12-10",
-  "fingerprint": "0b5ead8411d3c548",
+  "fingerprint": "659c47582b2daccd",
   "rel": "augustine-of-hippo/the-city-of-god",
   "review": true,
   "tag": "augustine-of-hippo-the-city-of-god-marcus-dods-g-v1"
  },
  "banjo-paterson-an-outback-marriage": {
-  "bytes": 1911454,
+  "bytes": 1915890,
   "chapters": 29,
   "date": "2026-12-09",
-  "fingerprint": "9b0b65f5320c91a9",
+  "fingerprint": "b42861403727770f",
   "rel": "banjo-paterson/an-outback-marriage",
   "review": true,
   "tag": "banjo-paterson-an-outback-marriage-v1"
  },
  "barbara-newhall-follett-the-house-without-window": {
-  "bytes": 662096,
+  "bytes": 662787,
   "chapters": 4,
   "date": "2026-12-09",
-  "fingerprint": "99de207103390d2f",
+  "fingerprint": "4223f1c3a86b199b",
   "rel": "barbara-newhall-follett/the-house-without-windows",
   "review": true,
   "tag": "barbara-newhall-follett-the-house-without-window-v1"
  },
  "baroness-orczy-el-dorado": {
-  "bytes": 3401699,
+  "bytes": 3409353,
   "chapters": 50,
   "date": "2026-12-10",
-  "fingerprint": "649482bca39f88cb",
+  "fingerprint": "bb2f3ac8d1913dd7",
   "rel": "baroness-orczy/el-dorado",
   "review": true,
   "tag": "baroness-orczy-el-dorado-v1"
