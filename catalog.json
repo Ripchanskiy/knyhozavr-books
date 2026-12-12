@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:14:42+00:00",
+ "generated_at": "2026-12-12T12:14:58+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -4384,7 +4384,7 @@
    "id": "anthony-trollope-cousin-henry",
    "version": 1,
    "tag": "anthony-trollope-cousin-henry-v1",
-   "fingerprint": "a568250af0e0d790",
+   "fingerprint": "85eea7e53e1c3bb9",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-cousin-henry-v1",
    "date": "2026-12-08T14:35:38Z",
    "title": "Кузен Генрі",
@@ -4406,13 +4406,13 @@
      "ext": "epub",
      "name": "anthony-trollope-cousin-henry.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-cousin-henry-v1/anthony-trollope-cousin-henry.uk.epub",
-     "size": 648695
+     "size": 648733
     },
     {
      "ext": "md",
      "name": "anthony-trollope-cousin-henry.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-cousin-henry-v1/anthony-trollope-cousin-henry.uk.md",
-     "size": 624693
+     "size": 624661
     }
    ],
    "versions": 1,
