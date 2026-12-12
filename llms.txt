@@ -1,0 +1,500 @@
+# Книгозавр
+
+> Безкоштовна бібліотека світової класики українською: книжки в суспільному надбанні (переважно зі
+> Standard Ebooks), перекладені мовною моделлю MamayLM і вичитувані людьми. Читати онлайн по розділах або
+> завантажити EPUB і Markdown, без реєстрації й реклами.
+
+Free Ukrainian translations of public-domain classics: read online by chapter or download EPUB/Markdown.
+
+- Книжок: 205, авторів: 90; оновлено 2026-12-12.
+- Переклад машинний (MamayLM, модель для української від INSAIT). Біля кожної книжки сказано, чи її вже
+  повністю вичитали люди; кожна нова версія містить схвалені правки.
+- Оригінали в суспільному надбанні; переклади вільні (CC0), їх можна читати, копіювати й поширювати.
+- Адреси: книжка `/<автор>/<книжка>/`, розділ `/<автор>/<книжка>/<номер>/`, автор `/<автор>/`.
+
+## Головне
+
+- [Усі книжки](https://knyhozavr.org/): пошук за назвою, автором і жанром
+- [Каталог у JSON](https://knyhozavr.org/catalog.json): назва, автор, оригінал, жанри, версія, файли кожної книжки
+- [Нові книжки в Telegram](https://t.me/knyhozavr)
+- Помилка в перекладі чи питання: hello@knyhozavr.org
+
+## Книжки за авторами
+
+### [А. А. Мілн](https://knyhozavr.org/a-a-milne/)
+
+- [Таємниця Червоного будинку](https://knyhozavr.org/a-a-milne/the-red-house-mystery/): оригінал: A. A. Milne. The Red House Mystery; детектив; читати онлайн: 22 розд.; машинний переклад
+
+### [А. Е. В. Мейсон](https://knyhozavr.org/a-e-w-mason/)
+
+- [В’язень в опалі](https://knyhozavr.org/a-e-w-mason/the-prisoner-in-the-opal/): оригінал: A. E. W. Mason. The Prisoner in the Opal; детектив; читати онлайн: 29 розд.; машинний переклад
+- [Дім Стріли](https://knyhozavr.org/a-e-w-mason/the-house-of-the-arrow/): оригінал: A. E. W. Mason. The House of the Arrow; детектив; читати онлайн: 26 розд.; машинний переклад
+- [У віллі «Роза»](https://knyhozavr.org/a-e-w-mason/at-the-villa-rose/): оригінал: A. E. W. Mason. At the Villa Rose; детектив; читати онлайн: 21 розд.; машинний переклад
+- [Чотири пера](https://knyhozavr.org/a-e-w-mason/the-four-feathers/): оригінал: A. E. W. Mason. The Four Feathers; пригоди, любовний роман; читати онлайн: 34 розд.; машинний переклад
+
+### [А. Мерріт](https://knyhozavr.org/a-merritt/)
+
+- [Місячна заплава](https://knyhozavr.org/a-merritt/the-moon-pool/): оригінал: A. Merritt. The Moon Pool; наукова фантастика; читати онлайн: 37 розд.; машинний переклад
+
+### [А. П. Герберт](https://knyhozavr.org/a-p-herbert/)
+
+- [Дім над річкою](https://knyhozavr.org/a-p-herbert/the-house-by-the-river/): оригінал: A. P. Herbert. The House by the River; художня проза; читати онлайн: 18 розд.; машинний переклад
+
+### [Абу-ль-Аля аль-Мааррі](https://knyhozavr.org/abu-al-ala-al-maarri/)
+
+- [Лузуміяти](https://knyhozavr.org/abu-al-ala-al-maarri/the-luzumiyat/): оригінал: Abu al-ʻAlaʼ al-Maʻarri. The Luzumiyat; поезія; читати онлайн: 4 розд.; машинний переклад
+
+### [Августин Блаженний](https://knyhozavr.org/augustine-of-hippo/)
+
+- [Місто Боже](https://knyhozavr.org/augustine-of-hippo/the-city-of-god/): оригінал: Augustine of Hippo. The City of God; релігія; читати онлайн: 27 розд.; машинний переклад
+
+### [Ада Елізабет Честертон](https://knyhozavr.org/ada-elizabeth-chesterton/)
+
+- [У найтемнішому Лондоні](https://knyhozavr.org/ada-elizabeth-chesterton/in-darkest-london/): оригінал: Ada Elizabeth Chesterton. In Darkest London; нон-фікшн; читати онлайн: 18 розд.; машинний переклад
+
+### [Адам Сміт](https://knyhozavr.org/adam-smith/)
+
+- [Багатство народів](https://knyhozavr.org/adam-smith/the-wealth-of-nations/): оригінал: Adam Smith. The Wealth of Nations; читати онлайн: 41 розд.; машинний переклад
+- [Теорія моральних почуттів](https://knyhozavr.org/adam-smith/the-theory-of-moral-sentiments/): оригінал: Adam Smith. The Theory of Moral Sentiments; філософія; читати онлайн: 58 розд.; машинний переклад
+
+### [Акутаґава Рюноске](https://knyhozavr.org/akutagawa-ryunosuke/)
+
+- [Коротка проза](https://knyhozavr.org/akutagawa-ryunosuke/short-fiction/): оригінал: Akutagawa Ryūnosuke. Short Fiction; оповідання; читати онлайн: 15 розд.; машинний переклад
+
+### [Алан Салліван](https://knyhozavr.org/alan-sullivan/)
+
+- [Нефритовий бог](https://knyhozavr.org/alan-sullivan/the-jade-god/): оригінал: Alan Sullivan. The Jade God; детектив; читати онлайн: 14 розд.; машинний переклад
+
+### [Алгіс Будриc](https://knyhozavr.org/algis-budrys/)
+
+- [Коротка проза](https://knyhozavr.org/algis-budrys/short-fiction/): оригінал: Algis Budrys. Short Fiction; наукова фантастика, оповідання; читати онлайн: 10 розд.; машинний переклад
+
+### [Алджернон Блеквуд](https://knyhozavr.org/algernon-blackwood/)
+
+- [Оповіді про Джона Сайленса](https://knyhozavr.org/algernon-blackwood/john-silence-stories/): оригінал: Algernon Blackwood. John Silence Stories; жахи; читати онлайн: 6 розд.; машинний переклад
+
+### [Ален-Рене Лесаж](https://knyhozavr.org/alain-rene-lesage/)
+
+- [Хитромудрий Хіль Блас](https://knyhozavr.org/alain-rene-lesage/gil-blas/): оригінал: Alain-René Lesage. Gil Blas; пригоди; читати онлайн: 136 розд.; машинний переклад
+
+### [Альфред, лорд Теннісон](https://knyhozavr.org/alfred-lord-tennyson/)
+
+- [Ідилії Короля](https://knyhozavr.org/alfred-lord-tennyson/idylls-of-the-king/): оригінал: Alfred, Lord Tennyson. Idylls of the King; любовний роман, поезія; читати онлайн: 14 розд.; машинний переклад
+
+### [Амброз Бірс](https://knyhozavr.org/ambrose-bierce/)
+
+- [Поезія](https://knyhozavr.org/ambrose-bierce/poetry/): оригінал: Ambrose Bierce. Poetry; поезія; читати онлайн: 10 розд.; машинний переклад
+- [Словник Диявола](https://knyhozavr.org/ambrose-bierce/the-devils-dictionary/): оригінал: Ambrose Bierce. The Devil’s Dictionary; гумор; читати онлайн: 27 розд.; машинний переклад
+- [Чи може таке бути?](https://knyhozavr.org/ambrose-bierce/can-such-things-be/): оригінал: Ambrose Bierce. Can Such Things Be?; оповідання; читати онлайн: 50 розд.; машинний переклад
+
+### [Амін Ріхані](https://knyhozavr.org/ameen-rihani/)
+
+- [Книга Халіда](https://knyhozavr.org/ameen-rihani/the-book-of-khalid/): оригінал: Ameen Rihani. The Book of Khalid; художня проза; читати онлайн: 34 розд.; машинний переклад
+- [Поезія](https://knyhozavr.org/ameen-rihani/poetry/): оригінал: Ameen Rihani. Poetry; поезія; читати онлайн: 3 розд.; машинний переклад
+
+### [Анатоль Франс](https://knyhozavr.org/anatole-france/)
+
+- [Острів Пінгвінів](https://knyhozavr.org/anatole-france/penguin-island/): оригінал: Anatole France. Penguin Island; сатира; читати онлайн: 62 розд.; машинний переклад
+
+### [Анджела Бразіл](https://knyhozavr.org/angela-brazil/)
+
+- [Популярна школярка](https://knyhozavr.org/angela-brazil/a-popular-schoolgirl/): оригінал: Angela Brazil. A Popular Schoolgirl; художня проза; читати онлайн: 21 розд.; машинний переклад
+
+### [Андре Нортон](https://knyhozavr.org/andre-norton/)
+
+- [Агенти-бунтівники](https://knyhozavr.org/andre-norton/the-defiant-agents/): оригінал: Andre Norton. The Defiant Agents; наукова фантастика, подорожі; читати онлайн: 18 розд.; машинний переклад
+- [Буря над Варлоком](https://knyhozavr.org/andre-norton/storm-over-warlock/): оригінал: Andre Norton. Storm Over Warlock; наукова фантастика; читати онлайн: 18 розд.; машинний переклад
+- [Зірконароджені](https://knyhozavr.org/andre-norton/star-born/): оригінал: Andre Norton. Star Born; наукова фантастика; читати онлайн: 18 розд.; машинний переклад
+- [Ключ поза часом](https://knyhozavr.org/andre-norton/key-out-of-time/): оригінал: Andre Norton. Key Out of Time; наукова фантастика, подорожі; читати онлайн: 18 розд.; машинний переклад
+- [Корабель-моровиця](https://knyhozavr.org/andre-norton/plague-ship/): оригінал: Andre Norton. Plague Ship; наукова фантастика; читати онлайн: 18 розд.; машинний переклад
+- [Коротка проза](https://knyhozavr.org/andre-norton/short-fiction/): оригінал: Andre Norton. Short Fiction; наукова фантастика, оповідання; читати онлайн: 3 розд.; машинний переклад
+- [Мисливець на зірки](https://knyhozavr.org/andre-norton/star-hunter/): оригінал: Andre Norton. Star Hunter; наукова фантастика; читати онлайн: 13 розд.; машинний переклад
+- [Планета Вуду](https://knyhozavr.org/andre-norton/voodoo-planet/): оригінал: Andre Norton. Voodoo Planet; наукова фантастика; читати онлайн: 8 розд.; машинний переклад
+- [Ралестонська Доля](https://knyhozavr.org/andre-norton/ralestone-luck/): оригінал: Andre Norton. Ralestone Luck; художня проза; читати онлайн: 18 розд.; машинний переклад
+- [Торговці часом](https://knyhozavr.org/andre-norton/the-time-traders/): оригінал: Andre Norton. The Time Traders; наукова фантастика, подорожі; читати онлайн: 18 розд.; машинний переклад
+
+### [Анна Бронте](https://knyhozavr.org/anne-bronte/)
+
+- [Аґнес Ґрей](https://knyhozavr.org/anne-bronte/agnes-grey/): оригінал: Anne Brontë. Agnes Grey; мемуари; читати онлайн: 25 розд.; машинний переклад
+- [Мешканка Вайлфел-Голу](https://knyhozavr.org/anne-bronte/the-tenant-of-wildfell-hall/): оригінал: Anne Brontë. The Tenant of Wildfell Hall; художня проза; читати онлайн: 54 розд.; машинний переклад
+
+### [Анна Джулія Купер](https://knyhozavr.org/anna-julia-cooper/)
+
+- [Голос із Півдня](https://knyhozavr.org/anna-julia-cooper/a-voice-from-the-south/): оригінал: Anna Julia Cooper. A Voice from the South; нон-фікшн; читати онлайн: 12 розд.; машинний переклад
+
+### [Анна Кетрін Ґрін](https://knyhozavr.org/anna-katharine-green/)
+
+- [Дивне зникнення](https://knyhozavr.org/anna-katharine-green/a-strange-disappearance/): оригінал: Anna Katharine Green. A Strange Disappearance; детектив; читати онлайн: 20 розд.; машинний переклад
+- [Меч Дамоклів](https://knyhozavr.org/anna-katharine-green/the-sword-of-damocles/): оригінал: Anna Katharine Green. The Sword of Damocles; детектив; читати онлайн: 46 розд.; машинний переклад
+- [Рука і перстень](https://knyhozavr.org/anna-katharine-green/hand-and-ring/): оригінал: Anna Katharine Green. Hand and Ring; детектив; читати онлайн: 45 розд.; машинний переклад
+- [Справа Лівенворта](https://knyhozavr.org/anna-katharine-green/the-leavenworth-case/): оригінал: Anna Katharine Green. The Leavenworth Case; детектив; читати онлайн: 40 розд.; машинний переклад
+- [Та справа по сусідству](https://knyhozavr.org/anna-katharine-green/that-affair-next-door/): оригінал: Anna Katharine Green. That Affair Next Door; детектив; читати онлайн: 43 розд.; машинний переклад
+
+### [Аніта Лус](https://knyhozavr.org/anita-loos/)
+
+- [Джентльмени віддають перевагу блондинкам](https://knyhozavr.org/anita-loos/gentlemen-prefer-blondes/): оригінал: Anita Loos. Gentlemen Prefer Blondes; гумор; читати онлайн: 6 розд.; машинний переклад
+
+### [Аполлоній Родоський](https://knyhozavr.org/apollonius-of-rhodes/)
+
+- [Аргонавтика](https://knyhozavr.org/apollonius-of-rhodes/the-argonautica/): оригінал: Apollonius of Rhodes. The Argonautica; поезія; читати онлайн: 5 розд.; машинний переклад
+
+### [Арнольд Беннет](https://knyhozavr.org/arnold-bennett/)
+
+- [Анна з П’яти Містечок](https://knyhozavr.org/arnold-bennett/anna-of-the-five-towns/): оригінал: Arnold Bennett. Anna of the Five Towns; художня проза; читати онлайн: 15 розд.; машинний переклад
+- [Гранд-готель «Вавилон»](https://knyhozavr.org/arnold-bennett/the-grand-babylon-hotel/): оригінал: Arnold Bennett. The Grand Babylon Hotel; художня проза; читати онлайн: 30 розд.; машинний переклад
+- [Оповідь старих дружин](https://knyhozavr.org/arnold-bennett/the-old-wives-tale/): оригінал: Arnold Bennett. The Old Wives’ Tale; художня проза; читати онлайн: 28 розд.; машинний переклад
+- [Райсманові сходинки](https://knyhozavr.org/arnold-bennett/riceyman-steps/): оригінал: Arnold Bennett. Riceyman Steps; художня проза; читати онлайн: 49 розд.; машинний переклад
+
+### [Артур Б. Рів](https://knyhozavr.org/arthur-b-reeve/)
+
+- [Оповідання про Крейга Кеннеді](https://knyhozavr.org/arthur-b-reeve/craig-kennedy-stories/): оригінал: Arthur B. Reeve. Craig Kennedy Stories; детектив; читати онлайн: 13 розд.; машинний переклад
+
+### [Артур В. Пінеро](https://knyhozavr.org/arthur-w-pinero/)
+
+- [Друга місіс Тенкерей](https://knyhozavr.org/arthur-w-pinero/the-second-mrs-tanqueray/): оригінал: Arthur W. Pinero. The Second Mrs. Tanqueray; драма; читати онлайн: 5 розд.; машинний переклад
+
+### [Артур Квіллер-Кауч](https://knyhozavr.org/arthur-quiller-couch/)
+
+- [Про мистецтво писати](https://knyhozavr.org/arthur-quiller-couch/on-the-art-of-writing/): оригінал: Arthur Quiller-Couch. On the Art of Writing; нон-фікшн; читати онлайн: 14 розд.; машинний переклад
+- [Про мистецтво читання](https://knyhozavr.org/arthur-quiller-couch/on-the-art-of-reading/): оригінал: Arthur Quiller-Couch. On the Art of Reading; нон-фікшн; читати онлайн: 14 розд.; машинний переклад
+- [Чудовий шпорець](https://knyhozavr.org/arthur-quiller-couch/the-splendid-spur/): оригінал: Arthur Quiller-Couch. The Splendid Spur; художня проза; читати онлайн: 20 розд.; машинний переклад
+
+### [Артур Конан Дойл](https://knyhozavr.org/arthur-conan-doyle/)
+
+- [Безодня Маракота](https://knyhozavr.org/arthur-conan-doyle/the-maracot-deep/): оригінал: Arthur Conan Doyle. The Maracot Deep; пригоди, наукова фантастика; читати онлайн: 7 розд.; машинний переклад
+- [Біла рота](https://knyhozavr.org/arthur-conan-doyle/the-white-company/): оригінал: Arthur Conan Doyle. The White Company; історичний роман; читати онлайн: 38 розд.; машинний переклад
+- [Оповідання про бригадира Жерара](https://knyhozavr.org/arthur-conan-doyle/brigadier-gerard-stories/): оригінал: Arthur Conan Doyle. Brigadier Gerard Stories; пригоди; читати онлайн: 17 розд.; машинний переклад
+- [Сер Найджел](https://knyhozavr.org/arthur-conan-doyle/sir-nigel/): оригінал: Arthur Conan Doyle. Sir Nigel; історичний роман; читати онлайн: 28 розд.; машинний переклад
+
+### [Артур Мекен](https://knyhozavr.org/arthur-machen/)
+
+- [Пагорб мрій](https://knyhozavr.org/arthur-machen/the-hill-of-dreams/): оригінал: Arthur Machen. The Hill of Dreams; художня проза; читати онлайн: 8 розд.; машинний переклад
+- [Таємна слава](https://knyhozavr.org/arthur-machen/the-secret-glory/): оригінал: Arthur Machen. The Secret Glory; художня проза; читати онлайн: 7 розд.; машинний переклад
+- [Три самозванці](https://knyhozavr.org/arthur-machen/the-three-impostors/): оригінал: Arthur Machen. The Three Impostors; жахи; читати онлайн: 9 розд.; машинний переклад
+
+### [Артур Ренсом](https://knyhozavr.org/arthur-ransome/)
+
+- [Ластівки та Амазонки](https://knyhozavr.org/arthur-ransome/swallows-and-amazons/): оригінал: Arthur Ransome. Swallows and Amazons; пригоди, дитяча література; читати онлайн: 31 розд.; машинний переклад
+- [Перший круїз «Ракундри»](https://knyhozavr.org/arthur-ransome/racundras-first-cruise/): оригінал: Arthur Ransome. Racundra’s First Cruise; подорожі; читати онлайн: 29 розд.; машинний переклад
+
+### [Арчібальд Александер](https://knyhozavr.org/archibald-alexander/)
+
+- [День за днем](https://knyhozavr.org/archibald-alexander/a-day-at-a-time/): оригінал: Archibald Alexander. A Day at a Time; читати онлайн: 29 розд.; машинний переклад
+
+### [Арістофан](https://knyhozavr.org/aristophanes/)
+
+- [Птахи](https://knyhozavr.org/aristophanes/the-birds/): оригінал: Aristophanes. The Birds; гумор, драма, релігія; читати онлайн: 2 розд.; машинний переклад
+
+### [Аґата Крісті](https://knyhozavr.org/agatha-christie/)
+
+- [Вбивство на полі для гольфу](https://knyhozavr.org/agatha-christie/the-murder-on-the-links/): оригінал: Agatha Christie. The Murder on the Links; детектив; читати онлайн: 28 розд.; машинний переклад
+- [Вбивство Роджера Екройда](https://knyhozavr.org/agatha-christie/the-murder-of-roger-ackroyd/): оригінал: Agatha Christie. The Murder of Roger Ackroyd; детектив; читати онлайн: 27 розд.; машинний переклад
+- [Вбивство у вікаріатстві](https://knyhozavr.org/agatha-christie/the-murder-at-the-vicarage/): оригінал: Agatha Christie. The Murder at the Vicarage; детектив; читати онлайн: 32 розд.; машинний переклад
+- [Велика четвірка](https://knyhozavr.org/agatha-christie/the-big-four/): оригінал: Agatha Christie. The Big Four; детектив; читати онлайн: 18 розд.; машинний переклад
+- [Загадка «Блакитного експреса»](https://knyhozavr.org/agatha-christie/the-mystery-of-the-blue-train/): оригінал: Agatha Christie. The Mystery of the Blue Train; детектив, подорожі; читати онлайн: 36 розд.; машинний переклад
+- [Партнери у злочині](https://knyhozavr.org/agatha-christie/partners-in-crime/): оригінал: Agatha Christie. Partners in Crime; детектив; читати онлайн: 17 розд.; машинний переклад
+- [Пуаро розслідує](https://knyhozavr.org/agatha-christie/poirot-investigates/): оригінал: Agatha Christie. Poirot Investigates; детектив; читати онлайн: 11 розд.; машинний переклад
+- [Таємний ворог](https://knyhozavr.org/agatha-christie/the-secret-adversary/): оригінал: Agatha Christie. The Secret Adversary; детектив; читати онлайн: 29 розд.; машинний переклад
+- [Таємниця Семи Циферблатів](https://knyhozavr.org/agatha-christie/the-seven-dials-mystery/): оригінал: Agatha Christie. The Seven Dials Mystery; художня проза; читати онлайн: 34 розд.; машинний переклад
+- [Таємниця Чимніз](https://knyhozavr.org/agatha-christie/the-secret-of-chimneys/): оригінал: Agatha Christie. The Secret of Chimneys; детектив; читати онлайн: 31 розд.; машинний переклад
+- [Таємнича справа в Стайлзі](https://knyhozavr.org/agatha-christie/the-mysterious-affair-at-styles/): оригінал: Agatha Christie. The Mysterious Affair at Styles; детектив; читати онлайн: 14 розд.; машинний переклад
+- [Хліб велетня](https://knyhozavr.org/agatha-christie/giants-bread/): оригінал: Agatha Christie. Giant’s Bread; художня проза; читати онлайн: 29 розд.; машинний переклад
+- [Чоловік у коричневому костюмі](https://knyhozavr.org/agatha-christie/the-man-in-the-brown-suit/): оригінал: Agatha Christie. The Man in the Brown Suit; детектив, пригоди; читати онлайн: 37 розд.; машинний переклад
+
+### [Банжо Патерсон](https://knyhozavr.org/banjo-paterson/)
+
+- [Шлюб в австралійській глибинці](https://knyhozavr.org/banjo-paterson/an-outback-marriage/): оригінал: Banjo Paterson. An Outback Marriage; художня проза; читати онлайн: 29 розд.; машинний переклад
+
+### [Барбара Ньюхолл Фоллетт](https://knyhozavr.org/barbara-newhall-follett/)
+
+- [Дім без вікон](https://knyhozavr.org/barbara-newhall-follett/the-house-without-windows/): оригінал: Barbara Newhall Follett. The House Without Windows; дитяча література; читати онлайн: 4 розд.; машинний переклад
+
+### [Баронеса Орці](https://knyhozavr.org/baroness-orczy/)
+
+- [Багряний Пімпернель](https://knyhozavr.org/baroness-orczy/the-scarlet-pimpernel/): оригінал: Baroness Orczy. The Scarlet Pimpernel; пригоди, історичний роман; читати онлайн: 31 розд.; машинний переклад
+- [Дружина лорда Тоні](https://knyhozavr.org/baroness-orczy/lord-tonys-wife/): оригінал: Baroness Orczy. Lord Tony’s Wife; пригоди, історичний роман; читати онлайн: 20 розд.; машинний переклад
+- [Ельдорадо](https://knyhozavr.org/baroness-orczy/el-dorado/): оригінал: Baroness Orczy. El Dorado; пригоди, історичний роман; читати онлайн: 50 розд.; машинний переклад
+- [Елюзивний Пампернікель](https://knyhozavr.org/baroness-orczy/the-elusive-pimpernel/): оригінал: Baroness Orczy. The Elusive Pimpernel; пригоди, історичний роман; читати онлайн: 35 розд.; машинний переклад
+- [Ліга Червоної Півонії](https://knyhozavr.org/baroness-orczy/the-league-of-the-scarlet-pimpernel/): оригінал: Baroness Orczy. The League of the Scarlet Pimpernel; пригоди, історичний роман; читати онлайн: 11 розд.; машинний переклад
+- [Перший сер Персі](https://knyhozavr.org/baroness-orczy/the-first-sir-percy/): оригінал: Baroness Orczy. The First Sir Percy; пригоди, історичний роман; читати онлайн: 17 розд.; машинний переклад
+- [Пімпернель і розмарин](https://knyhozavr.org/baroness-orczy/pimpernel-and-rosemary/): оригінал: Baroness Orczy. Pimpernel and Rosemary; пригоди; читати онлайн: 49 розд.; машинний переклад
+- [Сер Персі завдає удару у відповідь](https://knyhozavr.org/baroness-orczy/sir-percy-hits-back/): оригінал: Baroness Orczy. Sir Percy Hits Back; пригоди, історичний роман; читати онлайн: 39 розд.; машинний переклад
+- [Сміхотливий кавалер](https://knyhozavr.org/baroness-orczy/the-laughing-cavalier/): оригінал: Baroness Orczy. The Laughing Cavalier; пригоди, історичний роман; читати онлайн: 47 розд.; машинний переклад
+- [Старий у кутку](https://knyhozavr.org/baroness-orczy/the-old-man-in-the-corner/): оригінал: Baroness Orczy. The Old Man in the Corner; детектив; читати онлайн: 36 розд.; машинний переклад
+- [Тріумф Багряного Пімпернела](https://knyhozavr.org/baroness-orczy/the-triumph-of-the-scarlet-pimpernel/): оригінал: Baroness Orczy. The Triumph of the Scarlet Pimpernel; пригоди, історичний роман; читати онлайн: 34 розд.; машинний переклад
+- [Я відплачу](https://knyhozavr.org/baroness-orczy/i-will-repay/): оригінал: Baroness Orczy. I Will Repay; художня проза; читати онлайн: 31 розд.; машинний переклад
+
+### [Беатрікс Поттер](https://knyhozavr.org/beatrix-potter/)
+
+- [Коротка проза](https://knyhozavr.org/beatrix-potter/short-fiction/): оригінал: Beatrix Potter. Short Fiction; дитяча література; читати онлайн: 20 розд.; машинний переклад
+
+### [Бен Джонсон](https://knyhozavr.org/ben-jonson/)
+
+- [Алхімік](https://knyhozavr.org/ben-jonson/the-alchemist/): оригінал: Ben Jonson. The Alchemist; гумор, драма; читати онлайн: 8 розд.; машинний переклад
+
+### [Бенджамін Дізраелі](https://knyhozavr.org/benjamin-disraeli/)
+
+- [Сибіл](https://knyhozavr.org/benjamin-disraeli/sybil/): оригінал: Benjamin Disraeli. Sybil; любовний роман; читати онлайн: 73 розд.; машинний переклад
+
+### [Бенджамін Франклін](https://knyhozavr.org/benjamin-franklin/)
+
+- [Автобіографія Бенджаміна Франкліна](https://knyhozavr.org/benjamin-franklin/the-autobiography-of-benjamin-franklin/): оригінал: Benjamin Franklin. The Autobiography of Benjamin Franklin; біографія; читати онлайн: 21 розд.; машинний переклад
+
+### [Беніто Перес Ґальдос](https://knyhozavr.org/benito-perez-galdos/)
+
+- [Сарагоса](https://knyhozavr.org/benito-perez-galdos/saragossa/): оригінал: Benito Pérez Galdós. Saragossa; історичний роман; читати онлайн: 31 розд.; машинний переклад
+- [Трафальгар](https://knyhozavr.org/benito-perez-galdos/trafalgar/): оригінал: Benito Pérez Galdós. Trafalgar; художня проза; читати онлайн: 17 розд.; машинний переклад
+
+### [Бертран Рассел](https://knyhozavr.org/bertrand-russell/)
+
+- [Практика і теорія більшовизму](https://knyhozavr.org/bertrand-russell/the-practice-and-theory-of-bolshevism/): оригінал: Bertrand Russell. The Practice and Theory of Bolshevism; нон-фікшн; читати онлайн: 18 розд.; машинний переклад
+- [Проблеми філософії](https://knyhozavr.org/bertrand-russell/the-problems-of-philosophy/): оригінал: Bertrand Russell. The Problems of Philosophy; філософія; читати онлайн: 18 розд.; машинний переклад
+- [Шляхи до свободи](https://knyhozavr.org/bertrand-russell/roads-to-freedom/): оригінал: Bertrand Russell. Roads to Freedom; нон-фікшн; читати онлайн: 11 розд.; машинний переклад
+
+### [Букер Т. Вашингтон](https://knyhozavr.org/booker-t-washington/)
+
+- [Від рабства до свободи](https://knyhozavr.org/booker-t-washington/up-from-slavery/): оригінал: Booker T. Washington. Up from Slavery; біографія; читати онлайн: 19 розд.; машинний переклад
+
+### [Бут Таркінгтон](https://knyhozavr.org/booth-tarkington/)
+
+- [Аліса Адамс](https://knyhozavr.org/booth-tarkington/alice-adams/): оригінал: Booth Tarkington. Alice Adams; художня проза; читати онлайн: 25 розд.; машинний переклад
+- [Заворушення](https://knyhozavr.org/booth-tarkington/the-turmoil/): оригінал: Booth Tarkington. The Turmoil; дитяча література; читати онлайн: 33 розд.; машинний переклад
+- [Національний проспект](https://knyhozavr.org/booth-tarkington/national-avenue/): оригінал: Booth Tarkington. National Avenue; художня проза; читати онлайн: 31 розд.; машинний переклад
+- [Чудові Емберсони](https://knyhozavr.org/booth-tarkington/the-magnificent-ambersons/): оригінал: Booth Tarkington. The Magnificent Ambersons; драма; читати онлайн: 35 розд.; машинний переклад
+
+### [В. Е. Б. Дюбуа](https://knyhozavr.org/w-e-b-du-bois/)
+
+- [Темні води](https://knyhozavr.org/w-e-b-du-bois/darkwater/): оригінал: W. E. B. Du Bois. Darkwater; нон-фікшн; читати онлайн: 12 розд.; машинний переклад
+
+### [Воллес Термен](https://knyhozavr.org/wallace-thurman/)
+
+- [Чим чорніша ягода](https://knyhozavr.org/wallace-thurman/the-blacker-the-berry/): оригінал: Wallace Thurman. The Blacker the Berry; художня проза; читати онлайн: 5 розд.; машинний переклад
+
+### [Волтарін де Клер](https://knyhozavr.org/voltairine-de-cleyre/)
+
+- [Коротка проза](https://knyhozavr.org/voltairine-de-cleyre/short-fiction/): оригінал: Voltairine de Cleyre. Short Fiction; художня проза; читати онлайн: 13 розд.; машинний переклад
+
+### [Волтер Вайт](https://knyhozavr.org/walter-white/)
+
+- [Вогонь у кремені](https://knyhozavr.org/walter-white/the-fire-in-the-flint/): оригінал: Walter White. The Fire in the Flint; художня проза; читати онлайн: 23 розд.; машинний переклад
+
+### [Волтер Пейтер](https://knyhozavr.org/walter-pater/)
+
+- [Марій-епікуреєць](https://knyhozavr.org/walter-pater/marius-the-epicurean/): оригінал: Walter Pater. Marius the Epicurean; історичний роман, релігія; читати онлайн: 29 розд.; машинний переклад
+
+### [Вільям Гоуп Годжсон](https://knyhozavr.org/william-hope-hodgson/)
+
+- [Нічна Земля](https://knyhozavr.org/william-hope-hodgson/the-night-land/): оригінал: William Hope Hodgson. The Night Land; наукова фантастика; читати онлайн: 18 розд.; машинний переклад
+
+### [Вільям Джеймс](https://knyhozavr.org/william-james/)
+
+- [Різновиди релігійного досвіду](https://knyhozavr.org/william-james/the-varieties-of-religious-experience/): оригінал: William James. The Varieties of Religious Experience; філософія, релігія; читати онлайн: 17 розд.; машинний переклад
+
+### [Генрі Адамс](https://knyhozavr.org/henry-adams/)
+
+- [Освіта Генрі Адамса](https://knyhozavr.org/henry-adams/the-education-of-henry-adams/): оригінал: Henry Adams. The Education of Henry Adams; біографія; читати онлайн: 37 розд.; машинний переклад
+
+### [Е. В. Тозер](https://knyhozavr.org/a-w-tozer/)
+
+- [У пошуках Бога](https://knyhozavr.org/a-w-tozer/the-pursuit-of-god/): оригінал: A. W. Tozer. The Pursuit of God; релігія; читати онлайн: 12 розд.; машинний переклад
+
+### [Езоп](https://knyhozavr.org/aesop/)
+
+- [Байки](https://knyhozavr.org/aesop/fables/): оригінал: Aesop. Fables; читати онлайн: 2 розд.; машинний переклад
+
+### [Енн Перріш](https://knyhozavr.org/anne-parrish/)
+
+- [Вічний неодружений](https://knyhozavr.org/anne-parrish/the-perennial-bachelor/): оригінал: Anne Parrish. The Perennial Bachelor; любовний роман; читати онлайн: 33 розд.; машинний переклад
+
+### [Енн Редкліф](https://knyhozavr.org/ann-radcliffe/)
+
+- [Сицилійський роман](https://knyhozavr.org/ann-radcliffe/a-sicilian-romance/): оригінал: Ann Radcliffe. A Sicilian Romance; художня проза; читати онлайн: 17 розд.; машинний переклад
+- [Таємниці Удольфо](https://knyhozavr.org/ann-radcliffe/the-mysteries-of-udolpho/): оригінал: Ann Radcliffe. The Mysteries of Udolpho; жахи; читати онлайн: 57 розд.; машинний переклад
+
+### [Ентоні Берклі](https://knyhozavr.org/anthony-berkeley/)
+
+- [Справа отруєних шоколадок](https://knyhozavr.org/anthony-berkeley/the-poisoned-chocolates-case/): оригінал: Anthony Berkeley. The Poisoned Chocolates Case; детектив; читати онлайн: 18 розд.; машинний переклад
+- [Таємниця маєтку Лейтон-Корт](https://knyhozavr.org/anthony-berkeley/the-layton-court-mystery/): оригінал: Anthony Berkeley. The Layton Court Mystery; детектив; читати онлайн: 28 розд.; машинний переклад
+
+### [Ентоні Гоуп](https://knyhozavr.org/anthony-hope/)
+
+- [В’язень Зенди](https://knyhozavr.org/anthony-hope/the-prisoner-of-zenda/): оригінал: Anthony Hope. The Prisoner of Zenda; пригоди; читати онлайн: 22 розд.; машинний переклад
+
+### [Ентоні Троллоп](https://knyhozavr.org/anthony-trollope/)
+
+- [Американський сенатор](https://knyhozavr.org/anthony-trollope/the-american-senator/): оригінал: Anthony Trollope. The American Senator; художня проза; читати онлайн: 80 розд.; машинний переклад
+- [Вартовий](https://knyhozavr.org/anthony-trollope/the-warden/): оригінал: Anthony Trollope. The Warden; сатира; читати онлайн: 21 розд.; машинний переклад
+- [Вежі Барчестера](https://knyhozavr.org/anthony-trollope/barchester-towers/): оригінал: Anthony Trollope. Barchester Towers; художня проза; читати онлайн: 53 розд.; машинний переклад
+- [Вікарій із Булгемптона](https://knyhozavr.org/anthony-trollope/the-vicar-of-bullhampton/): оригінал: Anthony Trollope. The Vicar of Bullhampton; художня проза; читати онлайн: 74 розд.; машинний переклад
+- [Гаррі Гіткот із «Ґанґойл»](https://knyhozavr.org/anthony-trollope/harry-heathcote-of-gangoil/): оригінал: Anthony Trollope. Harry Heathcote of Gangoil; художня проза; читати онлайн: 12 розд.; машинний переклад
+- [Доктор Торн](https://knyhozavr.org/anthony-trollope/doctor-thorne/): оригінал: Anthony Trollope. Doctor Thorne; любовний роман; читати онлайн: 47 розд.; машинний переклад
+- [Діаманти Юстаса](https://knyhozavr.org/anthony-trollope/the-eustace-diamonds/): оригінал: Anthony Trollope. The Eustace Diamonds; сатира; читати онлайн: 80 розд.; машинний переклад
+- [Діти герцога](https://knyhozavr.org/anthony-trollope/the-dukes-children/): оригінал: Anthony Trollope. The Duke’s Children; художня проза; читати онлайн: 80 розд.; машинний переклад
+- [Клаверінги](https://knyhozavr.org/anthony-trollope/the-claverings/): оригінал: Anthony Trollope. The Claverings; любовний роман; читати онлайн: 48 розд.; машинний переклад
+- [Коротка проза](https://knyhozavr.org/anthony-trollope/short-fiction/): оригінал: Anthony Trollope. Short Fiction; художня проза; читати онлайн: 41 розд.; машинний переклад
+- [Кузен Генрі](https://knyhozavr.org/anthony-trollope/cousin-henry/): оригінал: Anthony Trollope. Cousin Henry; художня проза; читати онлайн: 24 розд.; машинний переклад
+- [Маленький будинок в Олінгтоні](https://knyhozavr.org/anthony-trollope/the-small-house-at-allington/): оригінал: Anthony Trollope. The Small House at Allington; художня проза; читати онлайн: 60 розд.; машинний переклад
+- [Орлі-Фарм](https://knyhozavr.org/anthony-trollope/orley-farm/): оригінал: Anthony Trollope. Orley Farm; художня проза; читати онлайн: 80 розд.; машинний переклад
+- [Останній літопис Барсета](https://knyhozavr.org/anthony-trollope/the-last-chronicle-of-barset/): оригінал: Anthony Trollope. The Last Chronicle of Barset; любовний роман; читати онлайн: 84 розд.; машинний переклад
+- [Прем'єр-міністр](https://knyhozavr.org/anthony-trollope/the-prime-minister/): оригінал: Anthony Trollope. The Prime Minister; художня проза; читати онлайн: 80 розд.; машинний переклад
+- [Рейчел Рей](https://knyhozavr.org/anthony-trollope/rachel-ray/): оригінал: Anthony Trollope. Rachel Ray; любовний роман; читати онлайн: 30 розд.; машинний переклад
+- [Фремлійська парафіяльна резиденція](https://knyhozavr.org/anthony-trollope/framley-parsonage/): оригінал: Anthony Trollope. Framley Parsonage; художня проза; читати онлайн: 48 розд.; машинний переклад
+- [Фінеас Редьюкс](https://knyhozavr.org/anthony-trollope/phineas-redux/): оригінал: Anthony Trollope. Phineas Redux; детектив; читати онлайн: 80 розд.; машинний переклад
+- [Фінеас Фінн](https://knyhozavr.org/anthony-trollope/phineas-finn/): оригінал: Anthony Trollope. Phineas Finn; художня проза; читати онлайн: 76 розд.; машинний переклад
+- [Чи можна їй пробачити?](https://knyhozavr.org/anthony-trollope/can-you-forgive-her/): оригінал: Anthony Trollope. Can You Forgive Her?; любовний роман; читати онлайн: 80 розд.; машинний переклад
+- [Школа доктора Вортла](https://knyhozavr.org/anthony-trollope/dr-wortles-school/): оригінал: Anthony Trollope. Dr. Wortle’s School; художня проза; читати онлайн: 24 розд.; машинний переклад
+- [Як ми живемо тепер](https://knyhozavr.org/anthony-trollope/the-way-we-live-now/): оригінал: Anthony Trollope. The Way We Live Now; детектив, сатира; читати онлайн: 100 розд.; машинний переклад
+
+### [Епслі Черрі-Гаррард](https://knyhozavr.org/apsley-cherry-garrard/)
+
+- [Найгірша подорож у світі](https://knyhozavr.org/apsley-cherry-garrard/the-worst-journey-in-the-world/): оригінал: Apsley Cherry-Garrard. The Worst Journey in the World; подорожі; читати онлайн: 23 розд.; машинний переклад
+
+### [Есхіл](https://knyhozavr.org/aeschylus/)
+
+- [Агамемнон](https://knyhozavr.org/aeschylus/agamemnon/): оригінал: Aeschylus. Agamemnon; драма; читати онлайн: 3 розд.; машинний переклад
+- [Жертвоприношення](https://knyhozavr.org/aeschylus/the-libation-bearers/): оригінал: Aeschylus. The Libation Bearers; драма; читати онлайн: 2 розд.; машинний переклад
+- [Євменіди](https://knyhozavr.org/aeschylus/the-eumenides/): оригінал: Aeschylus. The Eumenides; драма; читати онлайн: 2 розд.; машинний переклад
+
+### [К. Е. Монтеґ’ю](https://knyhozavr.org/c-e-montague/)
+
+- [Розчарування](https://knyhozavr.org/c-e-montague/disenchantment/): оригінал: C. E. Montague. Disenchantment; нон-фікшн; читати онлайн: 16 розд.; машинний переклад
+
+### [К. Кей Скотт](https://knyhozavr.org/c-kay-scott/)
+
+- [Сліпі миші](https://knyhozavr.org/c-kay-scott/blind-mice/): оригінал: C. Kay Scott. Blind Mice; художня проза; читати онлайн: 36 розд.; машинний переклад
+
+### [К. С. Льюїс](https://knyhozavr.org/c-s-lewis/)
+
+- [Поезія](https://knyhozavr.org/c-s-lewis/poetry/): оригінал: C. S. Lewis. Poetry; поезія, релігія; читати онлайн: 50 розд.; машинний переклад
+
+### [К. С. Форестер](https://knyhozavr.org/c-s-forester/)
+
+- [Браун про рішучість](https://knyhozavr.org/c-s-forester/brown-on-resolution/): оригінал: C. S. Forester. Brown on Resolution; пригоди; читати онлайн: 21 розд.; машинний переклад
+- [Відтермінована оплата](https://knyhozavr.org/c-s-forester/payment-deferred/): оригінал: C. S. Forester. Payment Deferred; детектив; читати онлайн: 16 розд.; машинний переклад
+
+### [Калвін Кулідж](https://knyhozavr.org/calvin-coolidge/)
+
+- [Автобіографія Калвіна Куліджа](https://knyhozavr.org/calvin-coolidge/the-autobiography-of-calvin-coolidge/): оригінал: Calvin Coolidge. The Autobiography of Calvin Coolidge; біографія; читати онлайн: 7 розд.; машинний переклад
+
+### [Каміль Фламмаріон](https://knyhozavr.org/camille-flammarion/)
+
+- [Омега](https://knyhozavr.org/camille-flammarion/omega/): оригінал: Camille Flammarion. Omega; наукова фантастика; читати онлайн: 15 розд.; машинний переклад
+
+### [Капітан Чарльз Джонсон](https://knyhozavr.org/captain-charles-johnson/)
+
+- [Загальна історія піратів](https://knyhozavr.org/captain-charles-johnson/a-general-history-of-the-pirates/): оригінал: Captain Charles Johnson. A General History of the Pirates; пригоди; читати онлайн: 22 розд.; машинний переклад
+
+### [Керолайн Веллс](https://knyhozavr.org/carolyn-wells/)
+
+- [Зачіпка](https://knyhozavr.org/carolyn-wells/the-clue/): оригінал: Carolyn Wells. The Clue; детектив; читати онлайн: 24 розд.; машинний переклад
+- [Золотий мішок](https://knyhozavr.org/carolyn-wells/the-gold-bag/): оригінал: Carolyn Wells. The Gold Bag; детектив; читати онлайн: 21 розд.; машинний переклад
+
+### [Керолайн Кін](https://knyhozavr.org/carolyn-keene/)
+
+- [Сховані сходи](https://knyhozavr.org/carolyn-keene/the-hidden-staircase/): оригінал: Carolyn Keene. The Hidden Staircase; детектив; читати онлайн: 25 розд.; машинний переклад
+- [Таємниця бунгало](https://knyhozavr.org/carolyn-keene/the-bungalow-mystery/): оригінал: Carolyn Keene. The Bungalow Mystery; детектив; читати онлайн: 25 розд.; машинний переклад
+- [Таємниця в готелі «Бузкова галявина»](https://knyhozavr.org/carolyn-keene/the-mystery-at-lilac-inn/): оригінал: Carolyn Keene. The Mystery at Lilac Inn; детектив; читати онлайн: 25 розд.; машинний переклад
+- [Таємниця старого годинника](https://knyhozavr.org/carolyn-keene/the-secret-of-the-old-clock/): оригінал: Carolyn Keene. The Secret of the Old Clock; детектив; читати онлайн: 25 розд.; машинний переклад
+
+### [Кері Роквелл](https://knyhozavr.org/carey-rockwell/)
+
+- [Готуємось до Марса!](https://knyhozavr.org/carey-rockwell/stand-by-for-mars/): оригінал: Carey Rockwell. Stand by for Mars!; пригоди, наукова фантастика, дитяча література; читати онлайн: 22 розд.; машинний переклад
+
+### [Кетрін Луїза Піркіс](https://knyhozavr.org/catherine-louisa-pirkis/)
+
+- [Коротка проза](https://knyhozavr.org/catherine-louisa-pirkis/short-fiction/): оригінал: Catherine Louisa Pirkis. Short Fiction; детектив; читати онлайн: 6 розд.; машинний переклад
+- [Наречена літнього дня](https://knyhozavr.org/catherine-louisa-pirkis/a-bride-of-a-summers-day/): оригінал: Catherine Louisa Pirkis. A Bride of a Summer’s Day; детектив; читати онлайн: 24 розд.; машинний переклад
+- [Пригоди Леведей Брук, жінки-детектива](https://knyhozavr.org/catherine-louisa-pirkis/the-experiences-of-loveday-brooke-lady-detective/): оригінал: Catherine Louisa Pirkis. The Experiences of Loveday Brooke, Lady Detective; детектив; читати онлайн: 7 розд.; машинний переклад
+
+### [Олдос Гакслі](https://knyhozavr.org/aldous-huxley/)
+
+- [Точка — протиточка](https://knyhozavr.org/aldous-huxley/point-counter-point/): оригінал: Aldous Huxley. Point Counter Point; художня проза; читати онлайн: 37 розд.; машинний переклад
+- [Ті безплідні листки](https://knyhozavr.org/aldous-huxley/those-barren-leaves/): оригінал: Aldous Huxley. Those Barren Leaves; художня проза; читати онлайн: 42 розд.; машинний переклад
+- [Шалений танок](https://knyhozavr.org/aldous-huxley/antic-hay/): оригінал: Aldous Huxley. Antic Hay; гумор, сатира; читати онлайн: 22 розд.; машинний переклад
+
+### [Олександр Беркман](https://knyhozavr.org/alexander-berkman/)
+
+- [Більшовицький міф](https://knyhozavr.org/alexander-berkman/the-bolshevik-myth/): оригінал: Alexander Berkman. The Bolshevik Myth; подорожі; читати онлайн: 42 розд.; машинний переклад
+
+### [Олександр Дюма](https://knyhozavr.org/alexandre-dumas/)
+
+- [Ватажок вовків](https://knyhozavr.org/alexandre-dumas/the-wolf-leader/): оригінал: Alexandre Dumas. The Wolf-Leader; художня проза; читати онлайн: 25 розд.; машинний переклад
+- [Віконт де Бражелон](https://knyhozavr.org/alexandre-dumas/the-vicomte-de-bragelonne/): оригінал: Alexandre Dumas. The Vicomte de Bragelonne; пригоди, історичний роман; читати онлайн: 272 розд.; машинний переклад
+- [Двадцять років потому](https://knyhozavr.org/alexandre-dumas/twenty-years-after/): оригінал: Alexandre Dumas. Twenty Years After; пригоди, історичний роман; читати онлайн: 91 розд.; машинний переклад
+- [Чорний тюльпан](https://knyhozavr.org/alexandre-dumas/the-black-tulip/): оригінал: Alexandre Dumas. The Black Tulip; художня проза; читати онлайн: 33 розд.; машинний переклад
+
+### [Олександр Маккензі](https://knyhozavr.org/alexander-mackenzie/)
+
+- [Щоденники](https://knyhozavr.org/alexander-mackenzie/journals/): оригінал: Alexander Mackenzie. Journals; подорожі; читати онлайн: 23 розд.; машинний переклад
+
+### [Оґюст Конт](https://knyhozavr.org/auguste-comte/)
+
+- [Загальний огляд позитивізму](https://knyhozavr.org/auguste-comte/a-general-view-of-positivism/): оригінал: Auguste Comte. A General View of Positivism; філософія; читати онлайн: 9 розд.; машинний переклад
+
+### [Серпень Стріндберг](https://knyhozavr.org/august-strindberg/)
+
+- [Пекло](https://knyhozavr.org/august-strindberg/the-inferno/): оригінал: August Strindberg. The Inferno; біографія, мемуари; читати онлайн: 18 розд.; машинний переклад
+- [Червона кімната](https://knyhozavr.org/august-strindberg/the-red-room/): оригінал: August Strindberg. The Red Room; художня проза; читати онлайн: 30 розд.; машинний переклад
+
+### [Сі Джей Каткліф Гайн](https://knyhozavr.org/c-j-cutcliffe-hyne/)
+
+- [Загублений континент](https://knyhozavr.org/c-j-cutcliffe-hyne/the-lost-continent/): оригінал: C. J. Cutcliffe Hyne. The Lost Continent; наукова фантастика, фентезі; читати онлайн: 22 розд.; машинний переклад
+
+### [Ч. Г. Сперджен](https://knyhozavr.org/c-h-spurgeon/)
+
+- [Мистецтво ілюстрації](https://knyhozavr.org/c-h-spurgeon/the-art-of-illustration/): оригінал: C. H. Spurgeon. The Art of Illustration; нон-фікшн; читати онлайн: 6 розд.; машинний переклад
+
+### [Чарлз Беббідж](https://knyhozavr.org/charles-babbage/)
+
+- [З життя філософа](https://knyhozavr.org/charles-babbage/passages-from-the-life-of-a-philosopher/): оригінал: Charles Babbage. Passages from the Life of a Philosopher; біографія; читати онлайн: 41 розд.; машинний переклад
+
+### [Чарлз Дікенс](https://knyhozavr.org/charles-dickens/)
+
+- [Барнабі Радж](https://knyhozavr.org/charles-dickens/barnaby-rudge/): оригінал: Charles Dickens. Barnaby Rudge; детектив, історичний роман; читати онлайн: 83 розд.; машинний переклад
+- [Домбі і син](https://knyhozavr.org/charles-dickens/dombey-and-son/): оригінал: Charles Dickens. Dombey and Son; художня проза; читати онлайн: 64 розд.; машинний переклад
+- [Маленька Дорріт](https://knyhozavr.org/charles-dickens/little-dorrit/): оригінал: Charles Dickens. Little Dorrit; любовний роман, дитяча література; читати онлайн: 71 розд.; машинний переклад
+- [Мартін Чезлвіт](https://knyhozavr.org/charles-dickens/martin-chuzzlewit/): оригінал: Charles Dickens. Martin Chuzzlewit; пригоди, гумор, сатира, подорожі; читати онлайн: 56 розд.; машинний переклад
+- [Наш спільний друг](https://knyhozavr.org/charles-dickens/our-mutual-friend/): оригінал: Charles Dickens. Our Mutual Friend; любовний роман, сатира; читати онлайн: 68 розд.; машинний переклад
+- [Ніколас Нікльбі](https://knyhozavr.org/charles-dickens/nicholas-nickleby/): оригінал: Charles Dickens. Nicholas Nickleby; художня проза; читати онлайн: 67 розд.; машинний переклад
+- [Старовинна крамниця дивовиж](https://knyhozavr.org/charles-dickens/the-old-curiosity-shop/): оригінал: Charles Dickens. The Old Curiosity Shop; художня проза; читати онлайн: 74 розд.; машинний переклад
+
+### [Чарлз Роберт Метьюрін](https://knyhozavr.org/charles-robert-maturin/)
+
+- [Мельмот-блукач](https://knyhozavr.org/charles-robert-maturin/melmoth-the-wanderer/): оригінал: Charles Robert Maturin. Melmoth the Wanderer; жахи; читати онлайн: 41 розд.; машинний переклад
+
+### [Чарльз Бомон](https://knyhozavr.org/charles-beaumont/)
+
+- [Коротка проза](https://knyhozavr.org/charles-beaumont/short-fiction/): оригінал: Charles Beaumont. Short Fiction; наукова фантастика, оповідання; читати онлайн: 3 розд.; машинний переклад
+
+### [Чарльз Брокден Браун](https://knyhozavr.org/charles-brockden-brown/)
+
+- [Вільянд](https://knyhozavr.org/charles-brockden-brown/wieland/): оригінал: Charles Brockden Brown. Wieland; жахи, релігія; читати онлайн: 29 розд.; машинний переклад
+
+### [Чарльз В. Чеснат](https://knyhozavr.org/charles-w-chesnutt/)
+
+- [Серцевина традиції](https://knyhozavr.org/charles-w-chesnutt/the-marrow-of-tradition/): оригінал: Charles W. Chesnutt. The Marrow of Tradition; історичний роман; читати онлайн: 37 розд.; машинний переклад
+- [Чаклунка](https://knyhozavr.org/charles-w-chesnutt/the-conjure-woman/): оригінал: Charles W. Chesnutt. The Conjure Woman; художня проза; читати онлайн: 11 розд.; машинний переклад
+
+### [Чарльз Дарвін](https://knyhozavr.org/charles-darwin/)
+
+- [Походження видів](https://knyhozavr.org/charles-darwin/the-origin-of-species/): оригінал: Charles Darwin. The Origin of Species; нон-фікшн; читати онлайн: 19 розд.; машинний переклад
+
+### [Чарльз Кінгслі](https://knyhozavr.org/charles-kingsley/)
+
+- [Водяні малюки](https://knyhozavr.org/charles-kingsley/the-water-babies/): оригінал: Charles Kingsley. The Water-Babies; фентезі, дитяча література; читати онлайн: 9 розд.; машинний переклад
+- [Гіпатія](https://knyhozavr.org/charles-kingsley/hypatia/): оригінал: Charles Kingsley. Hypatia; історичний роман; читати онлайн: 33 розд.; машинний переклад
+
+### [Чорний Яструб](https://knyhozavr.org/black-hawk/)
+
+- [Автобіографія Ма-Ка-Та-Ме-Ше-Кіа-Кіака, або Чорного Яструба](https://knyhozavr.org/black-hawk/the-autobiography-of-ma-ka-tai-me-she-kia-kiak-or-black-hawk/): оригінал: Black Hawk. The Autobiography of Ma-Ka-Tai-Me-She-Kia-Kiak, or Black Hawk; біографія; читати онлайн: 13 розд.; машинний переклад
+
+### Анонімні твори й книжки кількох авторів
+
+- [Беовульф](https://knyhozavr.org/anonymous/beowulf/): оригінал: Anonymous. Beowulf; поезія; читати онлайн: 46 розд.; машинний переклад
+- [Варлаам та Іоасаф](https://knyhozavr.org/anonymous/barlaam-and-ioasaph/): оригінал: Anonymous. Barlaam and Ioasaph; любовний роман, релігія; читати онлайн: 43 розд.; машинний переклад
+- [Життя Ласарільйо де Тормеса](https://knyhozavr.org/anonymous/the-life-of-lazarillo-de-tormes/): оригінал: Anonymous. The Life of Lazarillo de Tormes; художня проза; читати онлайн: 11 розд.; машинний переклад
+- [Перлина](https://knyhozavr.org/anonymous/the-pearl/): оригінал: Anonymous. The Pearl; поезія, релігія; читати онлайн: 21 розд.; машинний переклад
+- [Пісня про Нібелунгів](https://knyhozavr.org/anonymous/the-nibelungenlied/): оригінал: Anonymous. The Nibelungenlied; поезія; читати онлайн: 40 розд.; машинний переклад
+- [Сер Ґавейн і Зелений Лицар](https://knyhozavr.org/anonymous/sir-gawain-and-the-green-knight/): оригінал: Anonymous. Sir Gawain and the Green Knight; любовний роман; читати онлайн: 8 розд.; машинний переклад
+- [Федераліст](https://knyhozavr.org/book/alexander-hamilton-john-jay-james-madison-the-fe/): оригінал: Alexander Hamilton, John Jay, James Madison. The Federalist Papers; нон-фікшн; читати онлайн: 88 розд.; машинний переклад
+- [Ґудрун](https://knyhozavr.org/anonymous/gudrun/): оригінал: Anonymous. Gudrun; поезія; читати онлайн: 35 розд.; машинний переклад
