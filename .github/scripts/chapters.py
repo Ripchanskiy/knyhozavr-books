@@ -128,8 +128,8 @@ def render(ch: dict, align: Aligner | None = None, found: dict | None = None) ->
         row = align.find(b) if align else None
         if i == own or (ch["subtitle"] and i == own + 1 and b == ch["subtitle"]):
             continue
-        if ch["part"] and HEADING.match(b) and HEADING.match(b)[2] == ch["part"]:
-            continue  # shown above the title
+        if HEADING.match(b) and HEADING.match(b)[2] in {ch["part"], ch.get("book_title")} - {"", None}:
+            continue  # the part is shown above the title; the book's own title (a title page) not at all
         m = HEADING.match(b)
         want = ep[0] <= i < ep[1] and not m
         if want != epi:
@@ -569,6 +569,20 @@ def chapter_page(b: dict, chs: list[dict], n: int, body: str) -> str:
 # ---------------------------------------------------------------- sources
 
 
+def _same_title(a: str, b: str) -> bool:
+    plain = lambda t: re.sub(r"[\W_]+", " ", t).strip().casefold()  # noqa: E731
+    return bool(a) and plain(a) == plain(b)
+
+
+def drop_book_title(chs: list[dict], title: str) -> list[dict]:
+    """A "part" that is the book's own title (its title page came before the first chapter) says nothing above a
+    chapter or in the contents: dropped there, and its heading is kept out of the text as before."""
+    for c in chs:
+        if _same_title(c["part"], title):
+            c["book_title"], c["part"] = c["part"], ""
+    return chs
+
+
 def stamp(b: dict) -> str:
     """The version's files: its tag, and its fingerprint when the app updated a release in place (same tag,
     new files: a fix such as verse lines). Names the downloaded copies, so an updated release is downloaded again."""
@@ -700,7 +714,7 @@ def main() -> None:
                 and was.get("review", False) == review and not a.all and (ROOT / rel / "chapters.json").exists()):
             continue  # this version is in R2 already, as it is (an updated release has a new fingerprint)
         md = md_text(b, a.md_dir)
-        chs = chapters(md) if md else []
+        chs = drop_book_title(chapters(md) if md else [], b.get("title") or "")
         if not chs:
             print(f"  {b['id']}: no chapters ({'no MD' if not md else 'nothing to cut'})")
             continue
