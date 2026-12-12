@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:36:11+00:00",
+ "generated_at": "2026-12-12T11:36:24+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -6670,7 +6670,7 @@
    "id": "agatha-christie-the-seven-dials-mystery",
    "version": 1,
    "tag": "agatha-christie-the-seven-dials-mystery-v1",
-   "fingerprint": "33dbe6df601c096e",
+   "fingerprint": "8a38cd924a15a9e6",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/agatha-christie-the-seven-dials-mystery-v1",
    "date": "2026-11-30T07:14:30Z",
    "title": "Таємниця Семи Циферблатів",
@@ -6692,13 +6692,13 @@
      "ext": "epub",
      "name": "agatha-christie-the-seven-dials-mystery.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-seven-dials-mystery-v1/agatha-christie-the-seven-dials-mystery.uk.epub",
-     "size": 820338
+     "size": 820443
     },
     {
      "ext": "md",
      "name": "agatha-christie-the-seven-dials-mystery.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-seven-dials-mystery-v1/agatha-christie-the-seven-dials-mystery.uk.md",
-     "size": 651345
+     "size": 651447
     }
    ],
    "versions": 1,
