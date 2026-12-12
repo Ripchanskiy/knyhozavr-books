@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:59:48+00:00",
+ "generated_at": "2026-12-12T12:08:24+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -4863,7 +4863,7 @@
    "id": "anna-katharine-green-a-strange-disappearance",
    "version": 1,
    "tag": "anna-katharine-green-a-strange-disappearance-v1",
-   "fingerprint": "775f80a4a3c97141",
+   "fingerprint": "69203ab02542c38f",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anna-katharine-green-a-strange-disappearance-v1",
    "date": "2026-12-03T09:40:07Z",
    "title": "Дивне зникнення",
@@ -4885,13 +4885,13 @@
      "ext": "epub",
      "name": "anna-katharine-green-a-strange-disappearance.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-katharine-green-a-strange-disappearance-v1/anna-katharine-green-a-strange-disappearance.uk.epub",
-     "size": 660968
+     "size": 661086
     },
     {
      "ext": "md",
      "name": "anna-katharine-green-a-strange-disappearance.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-katharine-green-a-strange-disappearance-v1/anna-katharine-green-a-strange-disappearance.uk.md",
-     "size": 480488
+     "size": 480637
     }
    ],
    "versions": 1,
