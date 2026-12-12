@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T10:48:36+00:00",
+ "generated_at": "2026-12-12T10:48:53+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -7635,7 +7635,7 @@
    "id": "arthur-conan-doyle-the-maracot-deep",
    "version": 1,
    "tag": "arthur-conan-doyle-the-maracot-deep-v1",
-   "fingerprint": "22f8b6d6ca212f5b",
+   "fingerprint": "9be7c4cf1f295147",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arthur-conan-doyle-the-maracot-deep-v1",
    "date": "2026-11-27T19:47:45Z",
    "title": "Безодня Маракота",
@@ -7658,13 +7658,13 @@
      "ext": "epub",
      "name": "arthur-conan-doyle-the-maracot-deep.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-conan-doyle-the-maracot-deep-v1/arthur-conan-doyle-the-maracot-deep.uk.epub",
-     "size": 558157
+     "size": 558267
     },
     {
      "ext": "md",
      "name": "arthur-conan-doyle-the-maracot-deep.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-conan-doyle-the-maracot-deep-v1/arthur-conan-doyle-the-maracot-deep.uk.md",
-     "size": 387327
+     "size": 387447
     }
    ],
    "versions": 1,
