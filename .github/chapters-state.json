@@ -1359,10 +1359,10 @@
   "tag": "benjamin-disraeli-sybil-v1"
  },
  "benjamin-franklin-the-autobiography-of-benjamin": {
-  "bytes": 1704821,
+  "bytes": 1704963,
   "chapters": 21,
   "date": "2026-11-29",
-  "fingerprint": "cce977783c402a91",
+  "fingerprint": "863df28b04bad3db",
   "rel": "benjamin-franklin/the-autobiography-of-benjamin-franklin",
   "review": true,
   "tag": "benjamin-franklin-the-autobiography-of-benjamin-v1"
@@ -1530,10 +1530,10 @@
   "tag": "camille-flammarion-omega-j-b-walker-v1"
  },
  "captain-charles-johnson-a-general-history-of-the": {
-  "bytes": 2641558,
+  "bytes": 2641539,
   "chapters": 22,
   "date": "2026-11-29",
-  "fingerprint": "a3cf4f53b94184eb",
+  "fingerprint": "333a68aacc0493b7",
   "rel": "captain-charles-johnson/a-general-history-of-the-pirates",
   "review": true,
   "tag": "captain-charles-johnson-a-general-history-of-the-v1"
@@ -1800,10 +1800,10 @@
   "tag": "w-e-b-du-bois-darkwater-v1"
  },
  "wallace-thurman-the-blacker-the-berry": {
-  "bytes": 1020707,
+  "bytes": 1020718,
   "chapters": 5,
   "date": "2026-11-29",
-  "fingerprint": "5b99ee7e715bd3d0",
+  "fingerprint": "59b43d53494f8058",
   "rel": "wallace-thurman/the-blacker-the-berry",
   "review": true,
   "tag": "wallace-thurman-the-blacker-the-berry-v1"
@@ -1818,10 +1818,10 @@
   "tag": "walter-pater-marius-the-epicurean-v1"
  },
  "walter-white-the-fire-in-the-flint": {
-  "bytes": 1813150,
+  "bytes": 1813160,
   "chapters": 23,
   "date": "2026-11-29",
-  "fingerprint": "7ef832e3809ba771",
+  "fingerprint": "75166207b723bf65",
   "rel": "walter-white/the-fire-in-the-flint",
   "review": true,
   "tag": "walter-white-the-fire-in-the-flint-v1"
