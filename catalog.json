@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T10:51:31+00:00",
+ "generated_at": "2026-12-12T11:27:35+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -7768,7 +7768,7 @@
    "id": "anonymous-gudrun-mary-pickering-nichols",
    "version": 1,
    "tag": "anonymous-gudrun-mary-pickering-nichols-v1",
-   "fingerprint": "bbbeb318184a7dd3",
+   "fingerprint": "8ae16af8a0cd869d",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anonymous-gudrun-mary-pickering-nichols-v1",
    "date": "2026-11-27T15:49:40Z",
    "title": "Ґудрун",
@@ -7790,13 +7790,13 @@
      "ext": "epub",
      "name": "anonymous-gudrun-mary-pickering-nichols.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anonymous-gudrun-mary-pickering-nichols-v1/anonymous-gudrun-mary-pickering-nichols.uk.epub",
-     "size": 646137
+     "size": 649744
     },
     {
      "ext": "md",
      "name": "anonymous-gudrun-mary-pickering-nichols.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anonymous-gudrun-mary-pickering-nichols-v1/anonymous-gudrun-mary-pickering-nichols.uk.md",
-     "size": 774181
+     "size": 775747
     }
    ],
    "versions": 1,
