@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:48:01+00:00",
+ "generated_at": "2026-12-12T12:48:23+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -2000,7 +2000,7 @@
    "id": "booker-t-washington-up-from-slavery",
    "version": 1,
    "tag": "booker-t-washington-up-from-slavery-v1",
-   "fingerprint": "5af9b122b81fed72",
+   "fingerprint": "de6d7999722dd764",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/booker-t-washington-up-from-slavery-v1",
    "date": "2026-12-10T13:34:37Z",
    "title": "Від рабства до свободи",
@@ -2022,13 +2022,13 @@
      "ext": "epub",
      "name": "booker-t-washington-up-from-slavery.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booker-t-washington-up-from-slavery-v1/booker-t-washington-up-from-slavery.uk.epub",
-     "size": 699884
+     "size": 699931
     },
     {
      "ext": "md",
      "name": "booker-t-washington-up-from-slavery.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booker-t-washington-up-from-slavery-v1/booker-t-washington-up-from-slavery.uk.md",
-     "size": 704814
+     "size": 704797
     }
    ],
    "versions": 1,
