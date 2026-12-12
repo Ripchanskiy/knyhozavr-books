@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:37:11+00:00",
+ "generated_at": "2026-12-12T11:37:28+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -6494,7 +6494,7 @@
    "id": "william-james-the-varieties-of-religious-experie",
    "version": 1,
    "tag": "william-james-the-varieties-of-religious-experie-v1",
-   "fingerprint": "e8a3a486d0127249",
+   "fingerprint": "4ec4999444eef38d",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/william-james-the-varieties-of-religious-experie-v1",
    "date": "2026-12-01T00:33:49Z",
    "title": "Різновиди релігійного досвіду",
@@ -6517,13 +6517,13 @@
      "ext": "epub",
      "name": "william-james-the-varieties-of-religious-experie.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-james-the-varieties-of-religious-experie-v1/william-james-the-varieties-of-religious-experie.uk.epub",
-     "size": 1056663
+     "size": 1056847
     },
     {
      "ext": "md",
      "name": "william-james-the-varieties-of-religious-experie.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-james-the-varieties-of-religious-experie-v1/william-james-the-varieties-of-religious-experie.uk.md",
-     "size": 1820447
+     "size": 1820538
     }
    ],
    "versions": 1,
