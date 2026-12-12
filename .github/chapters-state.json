@@ -1745,6 +1745,15 @@
   "review": true,
   "tag": "charles-kingsley-the-water-babies-v1"
  },
+ "charles-robert-maturin-melmoth-the-wanderer": {
+  "bytes": 5000731,
+  "chapters": 41,
+  "date": "2026-12-12",
+  "fingerprint": "58645b2664170286",
+  "rel": "charles-robert-maturin/melmoth-the-wanderer",
+  "review": true,
+  "tag": "charles-robert-maturin-melmoth-the-wanderer-v1"
+ },
  "charles-w-chesnutt-the-conjure-woman": {
   "bytes": 1158325,
   "chapters": 11,
