@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:41:02+00:00",
+ "generated_at": "2026-12-12T11:41:46+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -5997,7 +5997,7 @@
    "id": "aldous-huxley-antic-hay",
    "version": 1,
    "tag": "aldous-huxley-antic-hay-v1",
-   "fingerprint": "138c3b50ad2dedcf",
+   "fingerprint": "79844efd25979d9d",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/aldous-huxley-antic-hay-v1",
    "date": "2026-12-01T21:51:02Z",
    "title": "Шалений танок",
@@ -6020,13 +6020,13 @@
      "ext": "epub",
      "name": "aldous-huxley-antic-hay.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aldous-huxley-antic-hay-v1/aldous-huxley-antic-hay.uk.epub",
-     "size": 727644
+     "size": 727825
     },
     {
      "ext": "md",
      "name": "aldous-huxley-antic-hay.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aldous-huxley-antic-hay-v1/aldous-huxley-antic-hay.uk.md",
-     "size": 875925
+     "size": 876013
     }
    ],
    "versions": 1,
