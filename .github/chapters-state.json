@@ -1772,6 +1772,15 @@
   "review": true,
   "tag": "charles-w-chesnutt-the-marrow-of-tradition-v1"
  },
+ "charlotte-bronte-shirley": {
+  "bytes": 4669562,
+  "chapters": 38,
+  "date": "2026-12-12",
+  "fingerprint": "70f3d3b9359924be",
+  "rel": "charlotte-bronte/shirley",
+  "review": true,
+  "tag": "charlotte-bronte-shirley-v1"
+ },
  "charlotte-bronte-villette": {
   "bytes": 4465298,
   "chapters": 43,
