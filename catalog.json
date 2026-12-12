@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T17:12:45+00:00",
+ "generated_at": "2026-12-12T17:13:17+00:00",
  "books": [
+  {
+   "id": "claude-mckay-banjo",
+   "version": 1,
+   "tag": "claude-mckay-banjo-v1",
+   "fingerprint": "6d6fd27df859ca15",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/claude-mckay-banjo-v1",
+   "date": "2026-12-12T17:13:17Z",
+   "title": "Банджо",
+   "author": "Клод Маккей",
+   "original": "Claude McKay. Banjo",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/claude-mckay/banjo",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/claude-mckay-banjo-v1/claude-mckay-banjo.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "claude-mckay-banjo.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/claude-mckay-banjo-v1/claude-mckay-banjo.uk.epub",
+     "size": 511311
+    },
+    {
+     "ext": "md",
+     "name": "claude-mckay-banjo.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/claude-mckay-banjo-v1/claude-mckay-banjo.uk.md",
+     "size": 898175
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Банжо», другий роман Клода Маккея, розповідає про гурт пляжних волоцюг, що складається з представників африканської діаспори, які живуть як бродяги в Марселі. Їхнім фактичним лідером є титульний Банжо, незворушний афроамериканський музикант і ветеран Першої світової війни, який прагне перетворити гурт пляжних хлопців на оркестр. Роман також розповідає про Рея, письменника-інтелектуала з Гаїті, який вперше з’явився в першому романі Маккея «Додому в Гарлем». Складений із серії віньєток, «Банжо» досліджує теми панафриканізму та транснаціональної расової ідентичності у своєму зображенні міжнародного чорношкірого прекаріату."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "christopher-marlowe-edward-ii",
    "version": 1,
