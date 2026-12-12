@@ -1674,37 +1674,37 @@
   "tag": "charles-dickens-barnaby-rudge-v1"
  },
  "charles-dickens-dombey-and-son": {
-  "bytes": 7500132,
+  "bytes": 7509895,
   "chapters": 64,
   "date": "2026-12-11",
-  "fingerprint": "2860a5c302163b4b",
+  "fingerprint": "33e8144f4d1bc287",
   "rel": "charles-dickens/dombey-and-son",
   "review": true,
   "tag": "charles-dickens-dombey-and-son-v1"
  },
  "charles-dickens-little-dorrit": {
-  "bytes": 7460369,
+  "bytes": 7471369,
   "chapters": 71,
   "date": "2026-12-11",
-  "fingerprint": "7f404ceb47b8096c",
+  "fingerprint": "b6c34830b60bd8ee",
   "rel": "charles-dickens/little-dorrit",
   "review": true,
   "tag": "charles-dickens-little-dorrit-v1"
  },
  "charles-dickens-martin-chuzzlewit": {
-  "bytes": 7019842,
+  "bytes": 7028572,
   "chapters": 56,
   "date": "2026-12-12",
-  "fingerprint": "5e4c22009a35f6e0",
+  "fingerprint": "ed17cb45fb4b1169",
   "rel": "charles-dickens/martin-chuzzlewit",
   "review": true,
   "tag": "charles-dickens-martin-chuzzlewit-v1"
  },
  "charles-dickens-nicholas-nickleby": {
-  "bytes": 7238564,
+  "bytes": 7248852,
   "chapters": 67,
   "date": "2026-12-12",
-  "fingerprint": "23a01680e26bd7d1",
+  "fingerprint": "c022a53e87a338e1",
   "rel": "charles-dickens/nicholas-nickleby",
   "review": true,
   "tag": "charles-dickens-nicholas-nickleby-v1"
