@@ -1511,6 +1511,14 @@
   "review": true,
   "tag": "charles-dickens-nicholas-nickleby-v1"
  },
+ "charles-dickens-our-mutual-friend": {
+  "bytes": 7253791,
+  "chapters": 68,
+  "date": "2026-12-12",
+  "rel": "charles-dickens/our-mutual-friend",
+  "review": true,
+  "tag": "charles-dickens-our-mutual-friend-v1"
+ },
  "charles-dickens-the-old-curiosity-shop": {
   "bytes": 5566063,
   "chapters": 74,
