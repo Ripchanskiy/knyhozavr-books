@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:43:20+00:00",
+ "generated_at": "2026-12-12T12:43:44+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -2665,7 +2665,7 @@
    "id": "baroness-orczy-the-old-man-in-the-corner",
    "version": 1,
    "tag": "baroness-orczy-the-old-man-in-the-corner-v1",
-   "fingerprint": "7cd1026bc40e221f",
+   "fingerprint": "8bbabc1b7f0ac053",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/baroness-orczy-the-old-man-in-the-corner-v1",
    "date": "2026-12-10T00:07:26Z",
    "title": "Старий у кутку",
@@ -2687,13 +2687,13 @@
      "ext": "epub",
      "name": "baroness-orczy-the-old-man-in-the-corner.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-old-man-in-the-corner-v1/baroness-orczy-the-old-man-in-the-corner.uk.epub",
-     "size": 1256062
+     "size": 1256118
     },
     {
      "ext": "md",
      "name": "baroness-orczy-the-old-man-in-the-corner.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-old-man-in-the-corner-v1/baroness-orczy-the-old-man-in-the-corner.uk.md",
-     "size": 682820
+     "size": 682791
     }
    ],
    "versions": 1,
