@@ -1835,6 +1835,15 @@
   "review": true,
   "tag": "christopher-marlowe-the-jew-of-malta-v1"
  },
+ "christopher-marlowe-the-tragical-history-of-doct": {
+  "bytes": 793651,
+  "chapters": 18,
+  "date": "2026-12-12",
+  "fingerprint": "628814d54968277f",
+  "rel": "christopher-marlowe/the-tragical-history-of-doctor-faustus",
+  "review": true,
+  "tag": "christopher-marlowe-the-tragical-history-of-doct-v1"
+ },
  "christopher-morley-parnassus-on-wheels": {
   "bytes": 1019521,
   "chapters": 16,
