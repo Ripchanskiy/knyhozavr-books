@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:14:58+00:00",
+ "generated_at": "2026-12-12T12:15:13+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -4341,7 +4341,7 @@
    "id": "anthony-trollope-dr-wortles-school",
    "version": 1,
    "tag": "anthony-trollope-dr-wortles-school-v1",
-   "fingerprint": "44ee0b5f2e6ae1cf",
+   "fingerprint": "f99fbe44401eec7a",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-dr-wortles-school-v1",
    "date": "2026-12-08T14:49:55Z",
    "title": "Школа доктора Вортла",
@@ -4363,13 +4363,13 @@
      "ext": "epub",
      "name": "anthony-trollope-dr-wortles-school.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-dr-wortles-school-v1/anthony-trollope-dr-wortles-school.uk.epub",
-     "size": 751212
+     "size": 751261
     },
     {
      "ext": "md",
      "name": "anthony-trollope-dr-wortles-school.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-dr-wortles-school-v1/anthony-trollope-dr-wortles-school.uk.md",
-     "size": 678096
+     "size": 678044
     }
    ],
    "versions": 1,
