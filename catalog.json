@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:38:28+00:00",
+ "generated_at": "2026-12-12T12:38:51+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -3186,7 +3186,7 @@
    "id": "auguste-comte-a-general-view-of-positivism-j-h-b",
    "version": 1,
    "tag": "auguste-comte-a-general-view-of-positivism-j-h-b-v1",
-   "fingerprint": "30ab907e63d45a78",
+   "fingerprint": "e390e7e69df2514e",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/auguste-comte-a-general-view-of-positivism-j-h-b-v1",
    "date": "2026-12-09T17:36:42Z",
    "title": "Загальний огляд позитивізму",
@@ -3208,13 +3208,13 @@
      "ext": "epub",
      "name": "auguste-comte-a-general-view-of-positivism-j-h-b.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/auguste-comte-a-general-view-of-positivism-j-h-b-v1/auguste-comte-a-general-view-of-positivism-j-h-b.uk.epub",
-     "size": 815877
+     "size": 815933
     },
     {
      "ext": "md",
      "name": "auguste-comte-a-general-view-of-positivism-j-h-b.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/auguste-comte-a-general-view-of-positivism-j-h-b-v1/auguste-comte-a-general-view-of-positivism-j-h-b.uk.md",
-     "size": 1363967
+     "size": 1363964
     }
    ],
    "versions": 1,
