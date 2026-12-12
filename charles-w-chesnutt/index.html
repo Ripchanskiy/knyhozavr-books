@@ -352,6 +352,7 @@ footer .brand-mini { flex-basis: 100%; text-align: center; font-size: 13px; } /*
 .credits-thanks { display: none; } /* the home page thanks INSAIT and Standard Ebooks in a card of its own */
 .book-page .credits-thanks { display: inline; }
 .footer-credits a { color: inherit; }
+.mt-note b { color: var(--text); font-weight: 600; }
 .mt-note { margin: 16px 0 0; padding: 10px 14px; font-size: 14px; color: var(--muted); background: var(--panel);
   border: 1px solid var(--line); border-radius: 10px; }
 .toc { margin: 28px 0 0; }
@@ -500,7 +501,7 @@ footer nav a:hover { color: var(--accent); }
 <p class="pre-author"><a href="/charles-w-chesnutt/">Чарльз В. Чеснат</a></p>
 <p class="pre-original" lang="en">Оригінал: Charles W. Chesnutt. The Marrow of Tradition</p>
 <p class="pre-cats">Історичний роман</p>
-<p class="pre-status">Машинний переклад (MamayLM (27B)), вичитка триває. Версія 1.</p>
+<p class="pre-status">Машинний переклад моделлю MamayLM 27B, люди його ще вичитують. Версія 1.</p>
 <p>Завантажити: <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-w-chesnutt-the-marrow-of-tradition-v1/charles-w-chesnutt-the-marrow-of-tradition.uk.epub">EPUB</a> (822 КБ), <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-w-chesnutt-the-marrow-of-tradition-v1/charles-w-chesnutt-the-marrow-of-tradition.uk.md">MD</a> (859 КБ)</p>
 </article>
 <article class="pre-book" lang="uk">
@@ -508,7 +509,7 @@ footer nav a:hover { color: var(--accent); }
 <p class="pre-author"><a href="/charles-w-chesnutt/">Чарльз В. Чеснат</a></p>
 <p class="pre-original" lang="en">Оригінал: Charles W. Chesnutt. The Conjure Woman</p>
 <p class="pre-cats">Художня проза</p>
-<p class="pre-status">Машинний переклад (MamayLM (27B)), вичитка триває. Версія 1.</p>
+<p class="pre-status">Машинний переклад моделлю MamayLM 27B, люди його ще вичитують. Версія 1.</p>
 <p>Завантажити: <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-w-chesnutt-the-conjure-woman-v1/charles-w-chesnutt-the-conjure-woman.uk.epub">EPUB</a> (565 КБ), <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/charles-w-chesnutt-the-conjure-woman-v1/charles-w-chesnutt-the-conjure-woman.uk.md">MD</a> (498 КБ)</p>
 </article>
 <!-- /prerender:books -->
@@ -849,7 +850,9 @@ function bookPage(one) {
   const head = bookInfo(one, "");
   head.className = "book-page-head";
   if (!v.complete) head.append(el("p", { class: "mt-note" },
-    `Машинний переклад${v.models ? ` (${shortModels(v.models)})` : ""}${v.reviewed ? "" : ", ще не вичитаний людьми"}. `,
+    el("b", {}, "Машинний переклад"),
+    // "MamayLM (27B)" -> "MamayLM 27B", as on the chapter pages
+    `${v.models ? ` моделлю ${shortModels(v.models).replace(/\s*\(([^()]+)\)/g, " $1")}` : " мовною моделлю"}, люди його ще вичитують. `,
     "Трапляються помилки й неоковирні фрази: знайшли таку — напишіть на ",
     el("a", { href: "mailto:hello@knyhozavr.org?subject=" + encodeURIComponent(`Помилка: ${v.title}`) }, "hello@knyhozavr.org"), "."));
   const files = fileButtons(v, true);

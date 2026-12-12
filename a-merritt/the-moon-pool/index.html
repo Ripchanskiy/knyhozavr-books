@@ -352,6 +352,7 @@ footer .brand-mini { flex-basis: 100%; text-align: center; font-size: 13px; } /*
 .credits-thanks { display: none; } /* the home page thanks INSAIT and Standard Ebooks in a card of its own */
 .book-page .credits-thanks { display: inline; }
 .footer-credits a { color: inherit; }
+.mt-note b { color: var(--text); font-weight: 600; }
 .mt-note { margin: 16px 0 0; padding: 10px 14px; font-size: 14px; color: var(--muted); background: var(--panel);
   border: 1px solid var(--line); border-radius: 10px; }
 .toc { margin: 28px 0 0; }
@@ -500,7 +501,7 @@ footer nav a:hover { color: var(--accent); }
 <p class="pre-author"><a href="/a-merritt/">А. Мерріт</a></p>
 <p class="pre-original" lang="en">Оригінал: A. Merritt. The Moon Pool</p>
 <p class="pre-cats">Наукова фантастика</p>
-<p class="pre-status">Машинний переклад (MamayLM (27B)), вичитка триває. Версія 1.</p>
+<p class="pre-status">Машинний переклад моделлю MamayLM 27B, люди його ще вичитують. Версія 1.</p>
 <p>Завантажити: <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/a-merritt-the-moon-pool-v1/a-merritt-the-moon-pool.uk.epub">EPUB</a> (645 КБ), <a href="https://github.com/Ripchanskiy/knyhozavr-books/releases/download/a-merritt-the-moon-pool-v1/a-merritt-the-moon-pool.uk.md">MD</a> (986 КБ)</p>
 </article>
 <nav class="pre-toc" id="chapters" aria-label="Зміст"><h2>Зміст</h2>
@@ -881,7 +882,9 @@ function bookPage(one) {
   const head = bookInfo(one, "");
   head.className = "book-page-head";
   if (!v.complete) head.append(el("p", { class: "mt-note" },
-    `Машинний переклад${v.models ? ` (${shortModels(v.models)})` : ""}${v.reviewed ? "" : ", ще не вичитаний людьми"}. `,
+    el("b", {}, "Машинний переклад"),
+    // "MamayLM (27B)" -> "MamayLM 27B", as on the chapter pages
+    `${v.models ? ` моделлю ${shortModels(v.models).replace(/\s*\(([^()]+)\)/g, " $1")}` : " мовною моделлю"}, люди його ще вичитують. `,
     "Трапляються помилки й неоковирні фрази: знайшли таку — напишіть на ",
     el("a", { href: "mailto:hello@knyhozavr.org?subject=" + encodeURIComponent(`Помилка: ${v.title}`) }, "hello@knyhozavr.org"), "."));
   const files = fileButtons(v, true);
