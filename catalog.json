@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:45:39+00:00",
+ "generated_at": "2026-12-12T11:45:52+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -5820,7 +5820,7 @@
    "id": "alexander-hamilton-john-jay-james-madison-the-fe",
    "version": 1,
    "tag": "alexander-hamilton-john-jay-james-madison-the-fe-v1",
-   "fingerprint": "8607ba4b9bd0bf29",
+   "fingerprint": "bf819e9d837859d6",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/alexander-hamilton-john-jay-james-madison-the-fe-v1",
    "date": "2026-12-02T05:46:00Z",
    "title": "Федераліст",
@@ -5842,13 +5842,13 @@
      "ext": "epub",
      "name": "alexander-hamilton-john-jay-james-madison-the-fe.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexander-hamilton-john-jay-james-madison-the-fe-v1/alexander-hamilton-john-jay-james-madison-the-fe.uk.epub",
-     "size": 1229518
+     "size": 1229643
     },
     {
      "ext": "md",
      "name": "alexander-hamilton-john-jay-james-madison-the-fe.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexander-hamilton-john-jay-james-madison-the-fe-v1/alexander-hamilton-john-jay-james-madison-the-fe.uk.md",
-     "size": 1932873
+     "size": 1933024
     }
    ],
    "versions": 1,
