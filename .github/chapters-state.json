@@ -1710,28 +1710,28 @@
   "tag": "charles-dickens-nicholas-nickleby-v1"
  },
  "charles-dickens-our-mutual-friend": {
-  "bytes": 7292619,
+  "bytes": 7303308,
   "chapters": 68,
   "date": "2026-12-12",
-  "fingerprint": "eedc63d35910fb7a",
+  "fingerprint": "9245357d28fdcbf9",
   "rel": "charles-dickens/our-mutual-friend",
   "review": true,
   "tag": "charles-dickens-our-mutual-friend-v1"
  },
  "charles-dickens-the-old-curiosity-shop": {
-  "bytes": 5606765,
+  "bytes": 5618114,
   "chapters": 74,
   "date": "2026-12-12",
-  "fingerprint": "72d92eebca1e73a5",
+  "fingerprint": "63edfbe9b5c241eb",
   "rel": "charles-dickens/the-old-curiosity-shop",
   "review": true,
   "tag": "charles-dickens-the-old-curiosity-shop-v1"
  },
  "charles-kingsley-hypatia": {
-  "bytes": 3638611,
+  "bytes": 3644563,
   "chapters": 33,
   "date": "2026-12-12",
-  "fingerprint": "078add9f9083be15",
+  "fingerprint": "029bfb21aeb412e1",
   "rel": "charles-kingsley/hypatia",
   "review": true,
   "tag": "charles-kingsley-hypatia-v1"
