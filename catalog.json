@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:40:14+00:00",
+ "generated_at": "2026-12-12T11:40:48+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -6041,7 +6041,7 @@
    "id": "alan-sullivan-the-jade-god",
    "version": 1,
    "tag": "alan-sullivan-the-jade-god-v1",
-   "fingerprint": "8c495a3c4030a390",
+   "fingerprint": "5d6001a4a444c3dc",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/alan-sullivan-the-jade-god-v1",
    "date": "2026-12-01T20:07:33Z",
    "title": "Нефритовий бог",
@@ -6063,13 +6063,13 @@
      "ext": "epub",
      "name": "alan-sullivan-the-jade-god.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alan-sullivan-the-jade-god-v1/alan-sullivan-the-jade-god.uk.epub",
-     "size": 591562
+     "size": 591650
     },
     {
      "ext": "md",
      "name": "alan-sullivan-the-jade-god.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alan-sullivan-the-jade-god-v1/alan-sullivan-the-jade-god.uk.md",
-     "size": 701520
+     "size": 701567
     }
    ],
    "versions": 1,
