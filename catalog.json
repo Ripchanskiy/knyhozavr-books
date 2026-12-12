@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:14:25+00:00",
+ "generated_at": "2026-12-12T12:14:42+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -4560,7 +4560,7 @@
    "id": "anne-parrish-the-perennial-bachelor",
    "version": 1,
    "tag": "anne-parrish-the-perennial-bachelor-v1",
-   "fingerprint": "9d2fb77182be731e",
+   "fingerprint": "d942fa7e91e5db65",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anne-parrish-the-perennial-bachelor-v1",
    "date": "2026-12-08T09:31:19Z",
    "title": "Вічний неодружений",
@@ -4582,13 +4582,13 @@
      "ext": "epub",
      "name": "anne-parrish-the-perennial-bachelor.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anne-parrish-the-perennial-bachelor-v1/anne-parrish-the-perennial-bachelor.uk.epub",
-     "size": 648575
+     "size": 648861
     },
     {
      "ext": "md",
      "name": "anne-parrish-the-perennial-bachelor.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anne-parrish-the-perennial-bachelor-v1/anne-parrish-the-perennial-bachelor.uk.md",
-     "size": 727367
+     "size": 727240
     }
    ],
    "versions": 1,
