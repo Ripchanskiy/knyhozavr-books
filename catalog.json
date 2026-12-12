@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T11:39:20+00:00",
+ "generated_at": "2026-12-12T11:40:14+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -6130,7 +6130,7 @@
    "id": "walter-pater-marius-the-epicurean",
    "version": 1,
    "tag": "walter-pater-marius-the-epicurean-v1",
-   "fingerprint": "90f1b733beeb6ef3",
+   "fingerprint": "ec6f7e4c90d3b8bc",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/walter-pater-marius-the-epicurean-v1",
    "date": "2026-12-01T16:22:50Z",
    "title": "Марій-епікуреєць",
@@ -6153,13 +6153,13 @@
      "ext": "epub",
      "name": "walter-pater-marius-the-epicurean.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/walter-pater-marius-the-epicurean-v1/walter-pater-marius-the-epicurean.uk.epub",
-     "size": 780619
+     "size": 780809
     },
     {
      "ext": "md",
      "name": "walter-pater-marius-the-epicurean.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/walter-pater-marius-the-epicurean-v1/walter-pater-marius-the-epicurean.uk.md",
-     "size": 1056123
+     "size": 1056179
     }
    ],
    "versions": 1,
