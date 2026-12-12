@@ -900,37 +900,37 @@
   "tag": "anthony-trollope-the-eustace-diamonds-v1"
  },
  "anthony-trollope-the-last-chronicle-of-barset": {
-  "bytes": 7674978,
+  "bytes": 7687832,
   "chapters": 84,
   "date": "2026-12-10",
-  "fingerprint": "0b19fe0a6e4270a6",
+  "fingerprint": "b80af802cce0decc",
   "rel": "anthony-trollope/the-last-chronicle-of-barset",
   "review": true,
   "tag": "anthony-trollope-the-last-chronicle-of-barset-v1"
  },
  "anthony-trollope-the-prime-minister": {
-  "bytes": 6626757,
+  "bytes": 6639051,
   "chapters": 80,
   "date": "2026-12-10",
-  "fingerprint": "d5096c037bd3b646",
+  "fingerprint": "136be4152939dc20",
   "rel": "anthony-trollope/the-prime-minister",
   "review": true,
   "tag": "anthony-trollope-the-prime-minister-v1"
  },
  "anthony-trollope-the-small-house-at-allington": {
-  "bytes": 5647272,
+  "bytes": 5656457,
   "chapters": 60,
   "date": "2026-12-11",
-  "fingerprint": "4fb5d08ab281c72f",
+  "fingerprint": "f3ec0dac2e29508e",
   "rel": "anthony-trollope/the-small-house-at-allington",
   "review": true,
   "tag": "anthony-trollope-the-small-house-at-allington-v1"
  },
  "anthony-trollope-the-vicar-of-bullhampton": {
-  "bytes": 5272696,
+  "bytes": 5284803,
   "chapters": 74,
   "date": "2026-12-11",
-  "fingerprint": "db54e8f14380dd15",
+  "fingerprint": "cd854d8b635b3e4f",
   "rel": "anthony-trollope/the-vicar-of-bullhampton",
   "review": true,
   "tag": "anthony-trollope-the-vicar-of-bullhampton-v1"
