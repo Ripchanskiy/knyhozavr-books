@@ -414,10 +414,10 @@
   "tag": "ambrose-bierce-can-such-things-be-v1"
  },
  "ambrose-bierce-poetry": {
-  "bytes": 2340327,
+  "bytes": 2391686,
   "chapters": 10,
   "date": "2026-12-02",
-  "fingerprint": "5a290c892f08fd87",
+  "fingerprint": "aaf0259151282107",
   "rel": "ambrose-bierce/poetry",
   "review": true,
   "tag": "ambrose-bierce-poetry-v1"
