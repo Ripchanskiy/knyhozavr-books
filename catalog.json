@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:19:10+00:00",
+ "generated_at": "2026-12-12T12:19:24+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -3758,7 +3758,7 @@
    "id": "anthony-trollope-the-eustace-diamonds",
    "version": 1,
    "tag": "anthony-trollope-the-eustace-diamonds-v1",
-   "fingerprint": "d443d48430cd3a03",
+   "fingerprint": "3b84dab72d0b96e2",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-the-eustace-diamonds-v1",
    "date": "2026-12-09T12:31:10Z",
    "title": "Діаманти Юстаса",
@@ -3780,13 +3780,13 @@
      "ext": "epub",
      "name": "anthony-trollope-the-eustace-diamonds.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-eustace-diamonds-v1/anthony-trollope-the-eustace-diamonds.uk.epub",
-     "size": 1183245
+     "size": 1183384
     },
     {
      "ext": "md",
      "name": "anthony-trollope-the-eustace-diamonds.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-eustace-diamonds-v1/anthony-trollope-the-eustace-diamonds.uk.md",
-     "size": 2450285
+     "size": 2450265
     }
    ],
    "versions": 1,
