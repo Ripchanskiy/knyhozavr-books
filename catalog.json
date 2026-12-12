@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T12:30:24+00:00",
+ "generated_at": "2026-12-12T12:35:16+00:00",
  "books": [
   {
    "id": "charles-robert-maturin-melmoth-the-wanderer",
@@ -3406,7 +3406,7 @@
    "id": "arthur-quiller-couch-on-the-art-of-writing",
    "version": 1,
    "tag": "arthur-quiller-couch-on-the-art-of-writing-v1",
-   "fingerprint": "07cbfbb4ec15df24",
+   "fingerprint": "884d4d56ac461f1e",
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arthur-quiller-couch-on-the-art-of-writing-v1",
    "date": "2026-12-09T15:38:43Z",
    "title": "Про мистецтво писати",
@@ -3428,13 +3428,13 @@
      "ext": "epub",
      "name": "arthur-quiller-couch-on-the-art-of-writing.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-quiller-couch-on-the-art-of-writing-v1/arthur-quiller-couch-on-the-art-of-writing.uk.epub",
-     "size": 844910
+     "size": 845367
     },
     {
      "ext": "md",
      "name": "arthur-quiller-couch-on-the-art-of-writing.uk.md",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-quiller-couch-on-the-art-of-writing-v1/arthur-quiller-couch-on-the-art-of-writing.uk.md",
-     "size": 646017
+     "size": 645554
     }
    ],
    "versions": 1,
