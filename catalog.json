@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-13T22:07:42+00:00",
+ "generated_at": "2026-12-13T22:57:44+00:00",
  "books": [
+  {
+   "id": "dorothy-m-richardson-backwater",
+   "version": 1,
+   "tag": "dorothy-m-richardson-backwater-v1",
+   "fingerprint": "1eb34a220ade325b",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/dorothy-m-richardson-backwater-v1",
+   "date": "2026-12-13T22:57:44Z",
+   "title": "Затока",
+   "author": "Дороті М. Річардсон",
+   "original": "Dorothy M. Richardson. Backwater",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Мемуари"
+   ],
+   "source": "https://standardebooks.org/ebooks/dorothy-m-richardson/backwater",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-m-richardson-backwater-v1/dorothy-m-richardson-backwater.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "dorothy-m-richardson-backwater.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-m-richardson-backwater-v1/dorothy-m-richardson-backwater.uk.epub",
+     "size": 638573
+    },
+    {
+     "ext": "md",
+     "name": "dorothy-m-richardson-backwater.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-m-richardson-backwater-v1/dorothy-m-richardson-backwater.uk.md",
+     "size": 538444
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Заводь — другий том у новаторській автобіографічній серії романів «Паломництво» Дороті М. Річардсон.",
+    "Повернувшись із Німеччини після подій першого роману «Гостроверхі дахи», вісімнадцятирічна Міріам Гендерсон влаштовується вчителькою в приміську школу Північного Лондона. Там вона мусить давати собі раду зі своїми сумнівами та страхами щодо власного майбутнього, водночас долаючи зміни та труднощі у власній родині."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "dorothy-l-sayers-unnatural-death",
    "version": 1,
