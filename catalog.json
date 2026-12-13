@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-13T12:43:25+00:00",
+ "generated_at": "2026-12-13T14:05:00+00:00",
  "books": [
+  {
+   "id": "denis-diderot-the-indiscreet-jewels-r-freeman",
+   "version": 1,
+   "tag": "denis-diderot-the-indiscreet-jewels-r-freeman-v1",
+   "fingerprint": "d41a419e2c802316",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/denis-diderot-the-indiscreet-jewels-r-freeman-v1",
+   "date": "2026-12-13T14:05:00Z",
+   "title": "Нерозсудливі коштовності",
+   "author": "Дені Дідро",
+   "original": "Denis Diderot. The Indiscreet Jewels",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/denis-diderot/the-indiscreet-jewels/r-freeman",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/denis-diderot-the-indiscreet-jewels-r-freeman-v1/denis-diderot-the-indiscreet-jewels-r-freeman.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "denis-diderot-the-indiscreet-jewels-r-freeman.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/denis-diderot-the-indiscreet-jewels-r-freeman-v1/denis-diderot-the-indiscreet-jewels-r-freeman.uk.epub",
+     "size": 792767
+    },
+    {
+     "ext": "md",
+     "name": "denis-diderot-the-indiscreet-jewels-r-freeman.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/denis-diderot-the-indiscreet-jewels-r-freeman-v1/denis-diderot-the-indiscreet-jewels-r-freeman.uk.md",
+     "size": 753708
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Манґоґул, султан Конго (і алегорія на Людовіка XV), дедалі більше нудиться при дворі, а його улюблена наложниця, Мірзоза, вичерпала всі галантні оповіді про життя двору та міста, щоб його розважити. Її порада звернутися до джина Кукуфи за способом почути нові історії призводить до того, що він отримує магічне кільце, яке не тільки робить його невидимим, але й змушує будь-яку жіночу вагіну розкривати свою любовну історію, незалежно від бажання жінки.",
+    "Протягом тридцяти «випробувань» Манґоґулу деякий час вдається розважати себе, водночас сіючи хаос при дворі. Його постійне використання кільця виявляє скандальні та захопливі сексуальні пригоди придворних, піддаючи їх сатиричному аналізу їхніх вад і бажань. У переплетінні зі скандалом ці одкровення також спонукають до філософських дискусій і роздумів про людство та релігію, а також до театральної та літературної критики.",
+    "«Нерозсудливі коштовності» написані в стилі «Софи» Кребійона-сина; співчутливе ставлення до Мірзози мало заручитися підтримкою мадам де Помпадур, тодішньої улюбленої наложниці Людовіка XV, для енциклопедичного проєкту Дідро."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "david-park-barnitz-the-book-of-jade",
    "version": 1,
