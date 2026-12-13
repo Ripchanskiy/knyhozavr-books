@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-13T06:32:52+00:00",
+ "generated_at": "2026-12-13T07:03:36+00:00",
  "books": [
+  {
+   "id": "daniel-defoe-moll-flanders",
+   "version": 1,
+   "tag": "daniel-defoe-moll-flanders-v1",
+   "fingerprint": "8149411eb1fc87be",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/daniel-defoe-moll-flanders-v1",
+   "date": "2026-12-13T07:03:36Z",
+   "title": "Молль Флендерс",
+   "author": "Даніель Дефо",
+   "original": "Daniel Defoe. Moll Flanders",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/daniel-defoe/moll-flanders",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/daniel-defoe-moll-flanders-v1/daniel-defoe-moll-flanders.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "daniel-defoe-moll-flanders.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/daniel-defoe-moll-flanders-v1/daniel-defoe-moll-flanders.uk.epub",
+     "size": 869757
+    },
+    {
+     "ext": "md",
+     "name": "daniel-defoe-moll-flanders.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/daniel-defoe-moll-flanders-v1/daniel-defoe-moll-flanders.uk.md",
+     "size": 1214339
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Після успіху «Робінзона Крузо» та його продовжень Данієль Дефо опублікував «Молль Флендерс» у 1722 році. Це епізодичний, пікарескний роман, який розповідає про довге життя Молль, сповнене нещасть. Він має журналістський, простий стиль, з невигадливим, прозаїчним мовленням, що природно перетікає з історії в історію.",
+    "Роман написаний як нібито автобіографія, що охоплює життя оповідачки. Як молода сирота, що живе в бідності, Молль стверджує, що хоче стати «леді», коли виросте, не зовсім розуміючи, що означає цей термін. Вона прагне просто незалежності та життя, вільного від рабства. У дорослому віці вона намагається досягти цього двома способами. Спочатку вона намагається забезпечити собі стабільність, вийшовши заміж за багатого чоловіка, а після кількох невдач і зменшення можливостей — вдається до злодійства. У своїх взаєминах Молль виявляється кмітливою, спритною та швидкою на ногах. Подорожуючи туди-сюди між Англією та американськими колоніями, роман пропонує погляд на різні суспільства через призму різноманітних занять.",
+    "Молль — енергійна жіноча героїня, справжня індивідуалістка. Хоча вона й отримує певну допомогу, здебільшого вона сама по собі в ризикованих ситуаціях. Вона часто покладається на маскування та обман інших, але завжди щира з читачем і розповідає нам, що саме думає, включно з почуттям провини та каяттям."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "daniel-defoe-a-journal-of-the-plague-year",
    "version": 1,
