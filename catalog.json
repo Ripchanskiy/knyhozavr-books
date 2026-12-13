@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-13T01:36:22+00:00",
+ "generated_at": "2026-12-13T03:21:33+00:00",
  "books": [
+  {
+   "id": "d-h-lawrence-the-lost-girl",
+   "version": 1,
+   "tag": "d-h-lawrence-the-lost-girl-v1",
+   "fingerprint": "c653855beba9da82",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/d-h-lawrence-the-lost-girl-v1",
+   "date": "2026-12-13T03:21:33Z",
+   "title": "Загублена дівчинка",
+   "author": "Д. Г. Лоуренс",
+   "original": "D. H. Lawrence. The Lost Girl",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/d-h-lawrence/the-lost-girl",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/d-h-lawrence-the-lost-girl-v1/d-h-lawrence-the-lost-girl.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "d-h-lawrence-the-lost-girl.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/d-h-lawrence-the-lost-girl-v1/d-h-lawrence-the-lost-girl.uk.epub",
+     "size": 1072930
+    },
+    {
+     "ext": "md",
+     "name": "d-h-lawrence-the-lost-girl.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/d-h-lawrence-the-lost-girl-v1/d-h-lawrence-the-lost-girl.uk.md",
+     "size": 1363208
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Алвіна Гаутон — єдина донька Джеймса Гаутона, купця з англійського Мідлендсу, чия ділова хватка виявляється недостатньою, щоб забезпечити процвітання його родини. Алвіна має незалежний характер і намагається вписатися в навколишнє суспільство — жоден із доступних чоловіків не викликає в неї зацікавлення, і вона починає навчатися на акушерку більше з почуття обов’язку, ніж за покликанням.",
+    "Оскільки справи батька й далі йдуть кепсько, він вирішує відкрити театр, де Алвіна допомагає, граючи на піаніно. Приїжджає мандрівна трупа міжнародних артистів, і Алвіна невдовзі закохується в одного з них, італійця на ім’я Чіччо.",
+    "З наближенням Першої світової війни Алвіна відчуває потяг до сільської Італії, щоб жити зі своїм коханим. Але після того, як вона прожила все життя як безцільна, вільнодумна та нестримна душа, чи зможе вона пристосуватися до очікувань суспільства, міцно вкоріненого в минулому?",
+    "Як і багато романів Д. Г. Лоуренса, «Загублена дівчина» побудована на реалістичному зображенні життя та суспільства англійського Мідлендсу. Попри сучасні оцінки, які відносять його до менш значущих творів письменника, у 1920 році він отримав літературну премію імені Джеймса Тейта Блека."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "compton-mackenzie-sinister-street",
    "version": 1,
