@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-13T16:22:51+00:00",
+ "generated_at": "2026-12-13T17:03:30+00:00",
  "books": [
+  {
+   "id": "dorothy-canfield-fisher-understood-betsy",
+   "version": 1,
+   "tag": "dorothy-canfield-fisher-understood-betsy-v1",
+   "fingerprint": "e65390bc2ea636f5",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/dorothy-canfield-fisher-understood-betsy-v1",
+   "date": "2026-12-13T17:03:29Z",
+   "title": "Зрозуміла Бетсі",
+   "author": "Дороті Кенфілд Фішер",
+   "original": "Dorothy Canfield Fisher. Understood Betsy",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/dorothy-canfield-fisher/understood-betsy",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-canfield-fisher-understood-betsy-v1/dorothy-canfield-fisher-understood-betsy.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "dorothy-canfield-fisher-understood-betsy.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-canfield-fisher-understood-betsy-v1/dorothy-canfield-fisher-understood-betsy.uk.epub",
+     "size": 551355
+    },
+    {
+     "ext": "md",
+     "name": "dorothy-canfield-fisher-understood-betsy.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-canfield-fisher-understood-betsy-v1/dorothy-canfield-fisher-understood-betsy.uk.md",
+     "size": 446610
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Дев’ятирічна сирота Елізабет Енн вела закрите життя відтоді, як її удочерили тітка Гаррієт і тітка Френсіс. Їхня надмірна опіка ніколи не дозволяла Елізабет Енн повноцінно пережити дитинство або знайти спільну мову з однолітками.",
+    "Коли тітка Гаррієт занедужує, тітка Френсіс не може доглядати і за матір’ю, і за своєю юною племінницею, тому вона змушена відправити Елізабет Енн жити до кузенів її покійної матері на ферму в сільській місцевості Вермонту.",
+    "Ця різка зміна середовища дає юній дівчинці можливість відкрити, хто вона є насправді, і сформувати власне бачення життя, залишивши позаду тендітну та боязку вдачу Елізабет Енн, щоб перетворитися на здорову, горду та впевнену в собі Бетсі з Вермонту.",
+    "Дороті Кенфілд Фішер надихнулася своїм досвідом роботи в освіті та вірою в методику Монтессорі, щоб написати цю історію про дитину, яка здатна рости у власному темпі, пристосовуватися до нових обставин і розкрити свій потенціал завдяки практичній діяльності, водночас розвиваючи впевненість у собі та особистий ентузіазм до пізнання світу навколо."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "diogenes-laertius-the-lives-and-opinions-of-emin",
    "version": 1,
