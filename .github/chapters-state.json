@@ -2249,6 +2249,15 @@
   "review": true,
   "tag": "dorothy-l-sayers-unnatural-death-v1"
  },
+ "dorothy-l-sayers-whose-body": {
+  "bytes": 1392220,
+  "chapters": 14,
+  "date": "2026-12-13",
+  "fingerprint": "3ed7657ba4e7a301",
+  "rel": "dorothy-l-sayers/whose-body",
+  "review": true,
+  "tag": "dorothy-l-sayers-whose-body-v1"
+ },
  "dorothy-m-richardson-backwater": {
   "bytes": 1178909,
   "chapters": 10,
