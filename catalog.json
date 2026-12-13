@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-13T21:54:22+00:00",
+ "generated_at": "2026-12-13T22:07:42+00:00",
  "books": [
+  {
+   "id": "dorothy-l-sayers-unnatural-death",
+   "version": 1,
+   "tag": "dorothy-l-sayers-unnatural-death-v1",
+   "fingerprint": "2f849829ee55d2d6",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/dorothy-l-sayers-unnatural-death-v1",
+   "date": "2026-12-13T22:07:41Z",
+   "title": "Неприродна смерть",
+   "author": "Дороті Л. Сейєрс",
+   "original": "Dorothy L. Sayers. Unnatural Death",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/dorothy-l-sayers/unnatural-death",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-l-sayers-unnatural-death-v1/dorothy-l-sayers-unnatural-death.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "dorothy-l-sayers-unnatural-death.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-l-sayers-unnatural-death-v1/dorothy-l-sayers-unnatural-death.uk.epub",
+     "size": 786896
+    },
+    {
+     "ext": "md",
+     "name": "dorothy-l-sayers-unnatural-death.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-l-sayers-unnatural-death-v1/dorothy-l-sayers-unnatural-death.uk.md",
+     "size": 788234
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Неприродна смерть, опублікована 1927 року, — третій роман, написаний Дороті Л. Сейерс, головним героєм якого є її аристократичний детектив лорд Пітер Вімзі.",
+    "Розповідь починається з розмови в ресторані між Вімзі, його другом детективом-інспектором Чарльзом Паркером і лікарем, який розповідає їм про ситуацію, в яку він потрапив: літня пані, що страждала від повільно прогресуючого раку, раптово й несподівано померла без очевидної безпосередньої причини смерті. Вона померла без заповіту, але її праплемінниця, з якою вона жила, мала успадкувати значний маєток. Запідозривши щось недобре, лікар зажадав розтину, який не виявив нічого незвичайного, але викликав таку місцеву ворожість, що він змушений був покинути практику. Вімзі, відчувши таємницю, вирішує розслідувати — але його розслідування провокує серію смертельних подій.",
+    "Однією з приємних особливостей книги є поява нового персонажа — міс Олександри Клімсон, середніх років незаміжньої жінки, яку Вімзі наймає як агента для розслідування, і чиї захопливі звіти про плітки, які вона збирає в місті, дуже кумедні.",
+    "«Неприродна смерть» примітна тим, що містить один чітко виражений персонаж-лесбійку — рішення, незвичне для детективної літератури того часу, — і дуже співчутливим ставленням Вімзі до темношкірого персонажа (хоча образливі расистські терміни щодо нього вживаються іншими в книзі).",
+    "За книгою було створено радіоадаптацію для BBC у 1975 році."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "dorothy-l-sayers-the-unpleasantness-at-the-bello",
    "version": 1,
