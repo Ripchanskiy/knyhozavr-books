@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-13T10:22:45+00:00",
+ "generated_at": "2026-12-13T10:39:07+00:00",
  "books": [
+  {
+   "id": "david-garnett-lady-into-fox",
+   "version": 1,
+   "tag": "david-garnett-lady-into-fox-v1",
+   "fingerprint": "0fdf11ea0b7e3228",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/david-garnett-lady-into-fox-v1",
+   "date": "2026-12-13T10:39:07Z",
+   "title": "Леді-Лисиця",
+   "author": "Девід Ґарнет",
+   "original": "David Garnett. Lady Into Fox",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/david-garnett/lady-into-fox",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/david-garnett-lady-into-fox-v1/david-garnett-lady-into-fox.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "david-garnett-lady-into-fox.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/david-garnett-lady-into-fox-v1/david-garnett-lady-into-fox.uk.epub",
+     "size": 418158
+    },
+    {
+     "ext": "md",
+     "name": "david-garnett-lady-into-fox.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/david-garnett-lady-into-fox-v1/david-garnett-lady-into-fox.uk.md",
+     "size": 223650
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Новоодружена пара неквапливо прогулюється лісом в Англії, коли раптом жінка несподівано перетворюється на лисицю. Згорьований чоловік робить усе можливе, щоб доглянути за своєю перетвореною дружиною після цієї дивовижної зміни.",
+    "Це неймовірна передумова повісті «Леді в лисицю». Окрім загадкового перетворення жінки, цей короткий твір є цілком реалістичним, що відносить його до категорії сучасної фентезі або магічного реалізму.",
+    "Книга, опублікована 1922 року, швидко привернула увагу та схвалення критиків. Вона отримала як премію імені Джеймса Тейта Блека, так і премію Готорндена, а письменниця Ребекка Вест включила її до списку «найкращих творів уяви» 1920-х років поряд з «Орландо» Вірджинії Вулф.",
+    "1939 року балетмейстерка Андре Говард створила балет «Леді в лисицю» на музику, засновану на фортепіанних п’єсах Артура Онеґґера. Виконаний балетною трупою «Рамбер», він, очевидно, мав успіх.",
+    "1960 року французький письменник, який використовував псевдонім «Веркур», написав роман «Сильва», безпосередньо натхненний романом Гарнетта, в якому відбувається зворотна трансформація: лисиця, що тікає від полювання, перетворюється на голу молоду жінку, яку прихистив і доглядає власник сусіднього маєтку. Цей роман, перекладений англійською, був номінований на премію «Г’юго» за найкращий роман на Всесвітній конвенції наукової фантастики 1963 року."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "dashiell-hammett-the-dain-curse",
    "version": 1,
