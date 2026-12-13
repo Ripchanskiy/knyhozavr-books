@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-12T23:42:56+00:00",
+ "generated_at": "2026-12-13T01:36:22+00:00",
  "books": [
+  {
+   "id": "compton-mackenzie-sinister-street",
+   "version": 1,
+   "tag": "compton-mackenzie-sinister-street-v1",
+   "fingerprint": "e81ce3fa6280b05f",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/compton-mackenzie-sinister-street-v1",
+   "date": "2026-12-13T01:36:21Z",
+   "title": "Зловісна вулиця",
+   "author": "Комптон Маккензі",
+   "original": "Compton Mackenzie. Sinister Street",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/compton-mackenzie/sinister-street",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/compton-mackenzie-sinister-street-v1/compton-mackenzie-sinister-street.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "compton-mackenzie-sinister-street.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/compton-mackenzie-sinister-street-v1/compton-mackenzie-sinister-street.uk.epub",
+     "size": 1430148
+    },
+    {
+     "ext": "md",
+     "name": "compton-mackenzie-sinister-street.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/compton-mackenzie-sinister-street-v1/compton-mackenzie-sinister-street.uk.md",
+     "size": 3398365
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Майкл Фейн прибуває до тонкого червоного будинку на Карлінгтон-роуд до своєї нової родини: Няні, Кухарки, служниці Енні, молодшої сестри Стелли та зрідка Матері. Звідси роман стежить за наступними двадцятьма роками його життя, коли він намагається знайти своє місце у вищих ешелонах едвардіанського суспільства, через підготовчу школу, навчання в Оксфорді та його вихід у широкий світ. Обстановка багата на деталі епохи, а зображені персонажі яскраві та більш нюансовані у своїх діях і розповідях, ніж це може здатися на перший погляд.",
+    "«Похмура вулиця» мала негайний критичний успіх після публікації, хоча й не без певних побоювань щодо її відкритості в обговоренні менш благопристойних сцен, і була улюбленою книгою Джорджа Орвелла та Джона Бетьємана. Комптон Маккензі навчався як у школі Святого Якова, так і в коледжі Святої Марії в Оксфорді, і роман принаймні частково є автобіографічним, але водночас був відзначений як точне зображення цього досвіду; Макс Бірбом сказав: «Немає книги про Оксфорд, подібної до цієї. Вона дає вам справжній досвід Оксфорда». Хоча спочатку була опублікована у двох томах (у 1913 та 1914 роках) з комерційних міркувань, обидва вони складають єдиний роман і були знову об’єднані для цього видання."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "charlotte-perkins-gilman-women-and-economics",
    "version": 1,
