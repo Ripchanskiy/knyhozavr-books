@@ -2051,6 +2051,15 @@
   "review": true,
   "tag": "daphne-du-maurier-short-fiction-v1"
  },
+ "dashiell-hammett-continental-op-stories": {
+  "bytes": 5946102,
+  "chapters": 28,
+  "date": "2026-12-13",
+  "fingerprint": "fe11a3f79a1a4aa1",
+  "rel": "dashiell-hammett/continental-op-stories",
+  "review": true,
+  "tag": "dashiell-hammett-continental-op-stories-v1"
+ },
  "dashiell-hammett-red-harvest": {
   "bytes": 1814592,
   "chapters": 27,
