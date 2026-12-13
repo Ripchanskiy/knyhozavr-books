@@ -2141,6 +2141,15 @@
   "review": true,
   "tag": "denis-diderot-the-indiscreet-jewels-r-freeman-v1"
  },
+ "diogenes-laertius-the-lives-and-opinions-of-emin": {
+  "bytes": 3184076,
+  "chapters": 12,
+  "date": "2026-12-13",
+  "fingerprint": "1516c4ddc5c8a800",
+  "rel": "diogenes-laertius/the-lives-and-opinions-of-eminent-philosophers",
+  "review": true,
+  "tag": "diogenes-laertius-the-lives-and-opinions-of-emin-v1"
+ },
  "dornford-yates-blind-corner": {
   "bytes": 1344396,
   "chapters": 9,
