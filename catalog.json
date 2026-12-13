@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-13T16:05:45+00:00",
+ "generated_at": "2026-12-13T16:15:29+00:00",
  "books": [
+  {
+   "id": "dashiell-hammett-continental-op-stories",
+   "version": 1,
+   "tag": "dashiell-hammett-continental-op-stories-v1",
+   "fingerprint": "fe11a3f79a1a4aa1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/dashiell-hammett-continental-op-stories-v1",
+   "date": "2026-12-13T16:15:29Z",
+   "title": "Оповідання про Континентального Опа",
+   "author": "Дашієл Гемет",
+   "original": "Dashiell Hammett. Continental Op Stories",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/dashiell-hammett/continental-op-stories",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dashiell-hammett-continental-op-stories-v1/dashiell-hammett-continental-op-stories.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "dashiell-hammett-continental-op-stories.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dashiell-hammett-continental-op-stories-v1/dashiell-hammett-continental-op-stories.uk.epub",
+     "size": 1192333
+    },
+    {
+     "ext": "md",
+     "name": "dashiell-hammett-continental-op-stories.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dashiell-hammett-continental-op-stories-v1/dashiell-hammett-continental-op-stories.uk.md",
+     "size": 2929287
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Ще до Сема Спейда, ще до Ніка Чарльза, був безіменний оперативник у Континентальному детективному агентстві: Континентальний Оп. Саме Континентальний Оп, через серію з двадцяти восьми оповідань і двох романів, написаних у середині та наприкінці 1920-х років, закріпив за Дешілом Гемметом репутацію одного з найвидатніших авторів детективів століття.",
+    "Континентальний Оп був нижчий за середній зріст і вищий за середню вагу, але він охоче й здатен вплутуватися в бійки з будь-якими покидьками, яких зустрічає під час своїх завдань. Ті завдання часто здаються нешкідливими на перший погляд, але швидко набувають зловісного характеру. Хоча Оп базується в Сан-Франциско, його завдання відправляють його по всій Каліфорнії («Золота підкова», «Потрошіння Куфіньяля»), до Аризони («Коркоскрю») і навіть на Балкани («Ця королівська справа»). Оп досягає успіху в тому, що вислуховує клієнта, свідка чи злочинця та виявляє невідповідності й прогалини в їхніх свідченнях — невідповідності й прогалини, яких читачі рідко помічають, поки на них не вкаже Оп.",
+    "Оповідання про Континентального Опа, за двома винятками, спочатку з’явилися в журналі «Блек Маск», пульп-журналі, заснованому в 1920 році, який також дав старт кар’єрі Реймонда Чандлера, Ерла Стенлі Гарднера та інших легендарних авторів детективів."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "dornford-yates-blind-corner",
    "version": 1,
