@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-13T03:21:33+00:00",
+ "generated_at": "2026-12-13T05:05:17+00:00",
  "books": [
+  {
+   "id": "d-h-lawrence-sons-and-lovers",
+   "version": 1,
+   "tag": "d-h-lawrence-sons-and-lovers-v1",
+   "fingerprint": "fd45f65ddb895704",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/d-h-lawrence-sons-and-lovers-v1",
+   "date": "2026-12-13T05:05:17Z",
+   "title": "Сини та коханки",
+   "author": "Д. Г. Лоуренс",
+   "original": "D. H. Lawrence. Sons and Lovers",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Мемуари"
+   ],
+   "source": "https://standardebooks.org/ebooks/d-h-lawrence/sons-and-lovers",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/d-h-lawrence-sons-and-lovers-v1/d-h-lawrence-sons-and-lovers.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "d-h-lawrence-sons-and-lovers.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/d-h-lawrence-sons-and-lovers-v1/d-h-lawrence-sons-and-lovers.uk.epub",
+     "size": 1127971
+    },
+    {
+     "ext": "md",
+     "name": "d-h-lawrence-sons-and-lovers.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/d-h-lawrence-sons-and-lovers-v1/d-h-lawrence-sons-and-lovers.uk.md",
+     "size": 1569421
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Сини та коханці», історія про робітничу Англію, є третім романом Д. Г. Лоуренса. Він пройшов через кілька редакцій і мав назву «Пол Морел» аж до фінальної версії, перед тим як був опублікований і зустрів байдужу реакцію сучасних критиків. Нині сучасні критики вважають його шедевром Д. Г. Лоуренса, а Modern Library поставив його на дев’яте місце у своєму списку «100 найкращих англомовних романів XX століття».",
+    "Роман розповідає про родину Морелів, яка живе у шахтарському містечку і очолюється пристрасним, але невихованим шахтарем. Його дружина, родом із вишуканої родини, пригнічена невихованістю Морела і знаходить радість життя у своїх дітях. Коли діти дорослішають і починають жити власним життям, вони борються проти емоційного виснаження, яке на них чинить мати.",
+    "«Сини та коханці» були написані в період життя Лоуренса, коли його власна мати була при смерті. Дослідження едипового інстинкту, відверте зображення нещасть і насильства в робітничій сім’ї, а також точне й колоритне відтворення ноттінгемського діалекту роблять цей роман захопливим вікном у життя людей, про яких нечасто писали у тогочасній художній літературі."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "d-h-lawrence-the-lost-girl",
    "version": 1,
