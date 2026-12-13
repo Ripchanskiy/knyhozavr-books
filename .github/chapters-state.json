@@ -2249,6 +2249,15 @@
   "review": true,
   "tag": "dorothy-l-sayers-unnatural-death-v1"
  },
+ "dorothy-m-richardson-backwater": {
+  "bytes": 1178909,
+  "chapters": 10,
+  "date": "2026-12-13",
+  "fingerprint": "1eb34a220ade325b",
+  "rel": "dorothy-m-richardson/backwater",
+  "review": true,
+  "tag": "dorothy-m-richardson-backwater-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3994579,
   "chapters": 37,
