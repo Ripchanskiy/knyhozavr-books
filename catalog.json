@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-13T20:17:46+00:00",
+ "generated_at": "2026-12-13T21:16:13+00:00",
  "books": [
+  {
+   "id": "dorothy-l-sayers-clouds-of-witness",
+   "version": 1,
+   "tag": "dorothy-l-sayers-clouds-of-witness-v1",
+   "fingerprint": "e2b16a1182974e3d",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/dorothy-l-sayers-clouds-of-witness-v1",
+   "date": "2026-12-13T21:16:13Z",
+   "title": "Хмари свідків",
+   "author": "Дороті Л. Сейєрс",
+   "original": "Dorothy L. Sayers. Clouds of Witness",
+   "models": "MamayLM 27B",
+   "reviewed": 1,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/dorothy-l-sayers/clouds-of-witness",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-l-sayers-clouds-of-witness-v1/dorothy-l-sayers-clouds-of-witness.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "dorothy-l-sayers-clouds-of-witness.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-l-sayers-clouds-of-witness-v1/dorothy-l-sayers-clouds-of-witness.uk.epub",
+     "size": 741632
+    },
+    {
+     "ext": "md",
+     "name": "dorothy-l-sayers-clouds-of-witness.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-l-sayers-clouds-of-witness-v1/dorothy-l-sayers-clouds-of-witness.uk.md",
+     "size": 820659
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Хмари свідків, опубліковані Дороті Л. Сейерс у 1926 році, є другим її романом, головним героєм якого є лорд Пітер Вімзі, заможний аристократ, що захоплюється детективною роботою як хобі.",
+    "У цій книзі здібності Вімзі набувають безпосереднього й особистого значення, коли його брата Джеральда, герцога Денверського, заарештовують за звинуваченням у вбивстві. Його звинувачують у тому, що він у нападі гніву застрелив нареченого сестри, Деніса Кеткарта, після того, як дізнався, що Кеткарт був людиною, яка заробляла на життя шахрайством у картах. У герцога немає правдоподібного алібі на час смерті Кеткарта, і він відмовляється пояснити, де був. Вімзі одразу ж береться до роботи, щоб розплутати справу та виправдати свого брата.",
+    "Однією з цікавих особливостей історії є те, що герцога, як пера королівства, мають судити перед іншими перами в Палаті лордів. Іншою є переліт через Атлантику, здійснений Вімзі для отримання важливих доказів, — за рік до того, як Чарльз Ліндберг уперше здійснив цю подорож у реальності.",
+    "«Хмари свідків» було екранізовано у вигляді телевізійного мінісеріалу для BBC у 1972 році."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "dorothy-l-sayers-lord-peter-views-the-body",
    "version": 1,
