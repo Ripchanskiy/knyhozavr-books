@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-13T05:51:33+00:00",
+ "generated_at": "2026-12-13T06:32:52+00:00",
  "books": [
+  {
+   "id": "daniel-defoe-a-journal-of-the-plague-year",
+   "version": 1,
+   "tag": "daniel-defoe-a-journal-of-the-plague-year-v1",
+   "fingerprint": "2c25db26375e77d5",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/daniel-defoe-a-journal-of-the-plague-year-v1",
+   "date": "2026-12-13T06:32:52Z",
+   "title": "Щоденник року чуми",
+   "author": "Даніель Дефо",
+   "original": "Daniel Defoe. A Journal of the Plague Year",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/daniel-defoe/a-journal-of-the-plague-year",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/daniel-defoe-a-journal-of-the-plague-year-v1/daniel-defoe-a-journal-of-the-plague-year.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "daniel-defoe-a-journal-of-the-plague-year.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/daniel-defoe-a-journal-of-the-plague-year-v1/daniel-defoe-a-journal-of-the-plague-year.uk.epub",
+     "size": 877229
+    },
+    {
+     "ext": "md",
+     "name": "daniel-defoe-a-journal-of-the-plague-year.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/daniel-defoe-a-journal-of-the-plague-year-v1/daniel-defoe-a-journal-of-the-plague-year.uk.md",
+     "size": 855512
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Чума — це хвороба, яка має довгу й трагічну історію, що супроводжує розвиток людства та виникнення густонаселених міст. «Щоденник року чуми» — це розповідь від першої особи про останній великий спалах чуми в Лондоні 1665 року, який лише за 18 місяців забрав життя близько 100 тисяч людей.",
+    "Хоча «Щоденник року чуми» написаний від першої особи Даніелем Дефо, під час спалаху йому було лише п’ять років. Ініціали «Г. Ф.» наприкінці твору свідчать про те, що «Щоденник» ґрунтується на розповідях дядька Дефо, Генрі Фо.",
+    "Цей надзвичайно захопливий короткий роман цікавий не лише як історичний документ, а й своїм описом того, як люди реагували на смертельну хворобу, яку вони розуміли як заразну, але від якої не було ліків. Дефо висміює шарлатанів-лікарів, які вбивали більше людей, ніж рятували, а потім самі ставали жертвами чуми. Він розповідає про те, як люди зверталися до релігії; про тих, кого смерть навколо зводила з розуму, і вони шаленіли на вулицях; про тих, хто тікав у село, і про тих, хто забарикадовувався у своїх домівках. Способи, якими люди реагували в 1665 році, цілком могли б бути такими самими, якби люди реагували сьогодні на таємничий, смертельний і надзвичайно заразний спалах."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "daisy-ashford-the-young-visiters",
    "version": 1,
