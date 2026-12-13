@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-13T10:39:07+00:00",
+ "generated_at": "2026-12-13T11:20:29+00:00",
  "books": [
+  {
+   "id": "dashiell-hammett-the-maltese-falcon",
+   "version": 1,
+   "tag": "dashiell-hammett-the-maltese-falcon-v1",
+   "fingerprint": "f5777038de8c9112",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/dashiell-hammett-the-maltese-falcon-v1",
+   "date": "2026-12-13T11:20:29Z",
+   "title": "Мальтійський сокіл",
+   "author": "Дашієл Гаммет",
+   "original": "Dashiell Hammett. The Maltese Falcon",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/dashiell-hammett/the-maltese-falcon",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dashiell-hammett-the-maltese-falcon-v1/dashiell-hammett-the-maltese-falcon.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "dashiell-hammett-the-maltese-falcon.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dashiell-hammett-the-maltese-falcon-v1/dashiell-hammett-the-maltese-falcon.uk.epub",
+     "size": 1086751
+    },
+    {
+     "ext": "md",
+     "name": "dashiell-hammett-the-maltese-falcon.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dashiell-hammett-the-maltese-falcon-v1/dashiell-hammett-the-maltese-falcon.uk.md",
+     "size": 656826
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Сем Спейд і його партнер Майлз — приватні детективи у Сан-Франциско. Коли до їхнього офісу заходить таємнича міс Вандерлі з проханням вистежити чоловіка, який утік з її сестрою, Сем опиняється втягнутим у складну мережу насильства, жадібності та обману, що обертається навколо загадкового артефакту — мальтійського сокола.",
+    "«Мальтійський сокіл» — перлина «крутого» детективного жанру, один з його найвідоміших творів. Гемет пише напружений і лаконічний сюжет, у якому жоден персонаж, навіть герой чи поліція, не може вважатися «хорошим».",
+    "Вперше він був опублікований частинами в журналі Black Mask у 1929 році, а потім відредагований для видання у вигляді роману в 1930-му. Роман було екранізовано кілька разів, зокрема у фільмі 1941 року з Гамфрі Богартом у головній ролі, де його втілення Сема Спейда стало основним архетипом для всіх майбутніх детективів у стилі нуар."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "david-garnett-lady-into-fox",
    "version": 1,
