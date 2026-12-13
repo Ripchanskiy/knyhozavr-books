@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-13T23:13:15+00:00",
+ "generated_at": "2026-12-13T23:39:48+00:00",
  "books": [
+  {
+   "id": "dorothy-m-richardson-honeycomb",
+   "version": 1,
+   "tag": "dorothy-m-richardson-honeycomb-v1",
+   "fingerprint": "f476bba62af60ef8",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/dorothy-m-richardson-honeycomb-v1",
+   "date": "2026-12-13T23:39:48Z",
+   "title": "Стільники",
+   "author": "Дороті М. Річардсон",
+   "original": "Dorothy M. Richardson. Honeycomb",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Мемуари"
+   ],
+   "source": "https://standardebooks.org/ebooks/dorothy-m-richardson/honeycomb",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-m-richardson-honeycomb-v1/dorothy-m-richardson-honeycomb.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "dorothy-m-richardson-honeycomb.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-m-richardson-honeycomb-v1/dorothy-m-richardson-honeycomb.uk.epub",
+     "size": 863271
+    },
+    {
+     "ext": "md",
+     "name": "dorothy-m-richardson-honeycomb.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-m-richardson-honeycomb-v1/dorothy-m-richardson-honeycomb.uk.md",
+     "size": 497296
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Стільники» — третій том у новаторській серії напівавтобіографічних романів Дороті М. Річардсон «Паломництво».",
+    "Міріам Гендерсон, після того як попрацювала вчителькою в німецькій школі в першому романі «Гостроверхі дахи» та в лондонській приміській школі в другому, «Затон», знайшла місце гувернанткою у заможній англійській родині. З позиції сторонньої спостерігачки вона стежить за життям багатих жінок, які живуть і відвідують цей дім.",
+    "Водночас, після падіння її батька, родина Міріам стикається з викликами та змінами, зокрема з одруженням її сестер, що залишає Міріам із тіснішими стосунками та новим розумінням її матері."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "dorothy-m-richardson-deadlock",
    "version": 1,
