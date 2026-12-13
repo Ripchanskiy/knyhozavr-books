@@ -701,8 +701,11 @@ def main() -> None:
     p.add_argument("--out", type=Path, default=ROOT,
                    help="where the chapter pages go (for R2); default: the site itself, for a local look")
     p.add_argument("--all", action="store_true", help="rebuild every book, not only new versions")
+    p.add_argument("--book", default="", help="rebuild these books (ids, comma-separated) whatever changed; "
+                   "the state is written, unlike --only")
     a = p.parse_args()
     only = {x for x in a.only.split(",") if x}
+    force = {x.strip() for x in a.book.split(",") if x.strip()}
     catalog = json.loads((ROOT / "catalog.json").read_text(encoding="utf-8"))
     books = [b for b in catalog.get("books", []) if not only or b["id"] in only]
     state = {} if only else (json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {})
@@ -721,7 +724,7 @@ def main() -> None:
         if was is not None and "fingerprint" not in was:
             was["fingerprint"] = fp  # built before fingerprints were recorded: as it is now
         if (was and was["tag"] == b.get("tag") and was["fingerprint"] == fp and was["rel"] == rel
-                and was.get("review", False) == review and not a.all and (ROOT / rel / "chapters.json").exists()):
+                and was.get("review", False) == review and not a.all and b["id"] not in force and (ROOT / rel / "chapters.json").exists()):
             continue  # this version is in R2 already, as it is (an updated release has a new fingerprint)
         md = md_text(b, a.md_dir)
         chs = drop_book_title(chapters(md) if md else [], b.get("title") or "")

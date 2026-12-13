@@ -21,6 +21,10 @@ on:
         description: "Rebuild the chapter pages of every book"
         type: boolean
         default: false
+      book:
+        description: "Rebuild the chapter pages of this book (its id), whatever changed"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -57,7 +61,9 @@ jobs:
           restore-keys: md-
       - name: Chapter pages of new versions
         if: env.R2 == 'true'
-        run: python .github/scripts/chapters.py --out "$OUT" ${{ inputs.all && '--all' || '' }}
+        env:
+          BOOK: ${{ inputs.book }}  # through env, not into the script: the text comes from whoever runs it
+        run: python .github/scripts/chapters.py --out "$OUT" ${{ inputs.all && '--all' || '' }} ${BOOK:+--book "$BOOK"}
       - name: "Upload them to R2 (before the commit: the contents must not link to pages that are not there)"
         if: env.R2 == 'true'
         run: python .github/scripts/r2.py sync "$OUT"
