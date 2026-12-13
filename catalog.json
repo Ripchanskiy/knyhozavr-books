@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-13T23:39:48+00:00",
+ "generated_at": "2026-12-13T23:49:19+00:00",
  "books": [
+  {
+   "id": "dorothy-m-richardson-interim",
+   "version": 1,
+   "tag": "dorothy-m-richardson-interim-v1",
+   "fingerprint": "82ec318781214adf",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/dorothy-m-richardson-interim-v1",
+   "date": "2026-12-13T23:49:19Z",
+   "title": "Тимчасово",
+   "author": "Дороті М. Річардсон",
+   "original": "Dorothy M. Richardson. Interim",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Мемуари"
+   ],
+   "source": "https://standardebooks.org/ebooks/dorothy-m-richardson/interim",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-m-richardson-interim-v1/dorothy-m-richardson-interim.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "dorothy-m-richardson-interim.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-m-richardson-interim-v1/dorothy-m-richardson-interim.uk.epub",
+     "size": 660461
+    },
+    {
+     "ext": "md",
+     "name": "dorothy-m-richardson-interim.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-m-richardson-interim-v1/dorothy-m-richardson-interim.uk.md",
+     "size": 586016
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Інтермедія» — п’ята частина новаторської серії напівавтобіографічних романів «Паломництво» Дороті М. Річардсон.",
+    "Після років невдалих спроб і трагедій Міріам Гендерсон, головна героїня серії, вперше в дорослому житті відчуває певну стабільність, працюючи асистенткою стоматолога та живучи самостійно в лондонському пансіоні. Опановуючи соціальні тонкощі незалежного життя, вона дозволяє собі більше зблизитися з родиною своєї господині, стати частиною спільноти пансіону — особливо з групою канадських лікарів, — і відчути себе справжньою лондонкою.",
+    "«Інтермедія» спочатку друкувалася частинами в журналі «The Little Review» разом з уривками з «Улісса». Це історія, в якій «нічого не відбувається» — Річардсон відкидала всі сюжети як «льодяники для дітей», — але яка створює яскравий та інтимний портрет свідомості молодої письменниці й оживляє світ, що її сформував."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "dorothy-m-richardson-honeycomb",
    "version": 1,
