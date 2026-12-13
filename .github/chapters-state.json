@@ -2132,6 +2132,15 @@
   "review": true,
   "tag": "denis-diderot-the-indiscreet-jewels-r-freeman-v1"
  },
+ "dornford-yates-blind-corner": {
+  "bytes": 1344396,
+  "chapters": 9,
+  "date": "2026-12-13",
+  "fingerprint": "da4ad26412ae6141",
+  "rel": "dornford-yates/blind-corner",
+  "review": true,
+  "tag": "dornford-yates-blind-corner-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3994579,
   "chapters": 37,
