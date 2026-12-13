@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-13T09:22:57+00:00",
+ "generated_at": "2026-12-13T10:22:45+00:00",
  "books": [
+  {
+   "id": "dashiell-hammett-the-dain-curse",
+   "version": 1,
+   "tag": "dashiell-hammett-the-dain-curse-v1",
+   "fingerprint": "58275b031cc6a31e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/dashiell-hammett-the-dain-curse-v1",
+   "date": "2026-12-13T10:22:45Z",
+   "title": "Прокляття Дейнів",
+   "author": "Дашієл Гемет",
+   "original": "Dashiell Hammett. The Dain Curse",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/dashiell-hammett/the-dain-curse",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dashiell-hammett-the-dain-curse-v1/dashiell-hammett-the-dain-curse.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "dashiell-hammett-the-dain-curse.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dashiell-hammett-the-dain-curse-v1/dashiell-hammett-the-dain-curse.uk.epub",
+     "size": 890459
+    },
+    {
+     "ext": "md",
+     "name": "dashiell-hammett-the-dain-curse.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dashiell-hammett-the-dain-curse-v1/dashiell-hammett-the-dain-curse.uk.md",
+     "size": 666850
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Діамант, що виблискує в траві перед вхідними дверима родини Легеттів, стає першою зачіпкою у справі про пограбування, і виводить нашого оповідача на слід загадкового ватажка, чиї плани завжди на крок попереду. Та чи доводиться йому мати справу з вибухами, сектами, автомобільними перегонами, чи навіть із прокляттям родини Дейнів, наш бувалий приватний детектив залишається спокійним і зібраним, невпинно наближаючись до істини.",
+    "Безіменний оповідач «Прокляття Дейнів» (відомий сьогодні під прізвиськом Континентальний Оп) — детектив, що народився на сторінках журналу Black Mask у 1923 році. Це видання, що побачило світ у 1929-му, є збіркою чотирьох раніше опублікованих у серіях взаємопов’язаних оповідань, і вийшло після «Червоного жнива» у напружений рік для Дашіела Гаммета."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "dashiell-hammett-red-harvest",
    "version": 1,
