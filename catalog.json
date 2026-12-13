@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-13T07:03:36+00:00",
+ "generated_at": "2026-12-13T07:07:33+00:00",
  "books": [
+  {
+   "id": "daphne-du-maurier-short-fiction",
+   "version": 1,
+   "tag": "daphne-du-maurier-short-fiction-v1",
+   "fingerprint": "d76199f0e7454278",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/daphne-du-maurier-short-fiction-v1",
+   "date": "2026-12-13T07:07:33Z",
+   "title": "Коротка проза",
+   "author": "Дафна дю Мор’є",
+   "original": "Daphne du Maurier. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/daphne-du-maurier/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/daphne-du-maurier-short-fiction-v1/daphne-du-maurier-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "daphne-du-maurier-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/daphne-du-maurier-short-fiction-v1/daphne-du-maurier-short-fiction.uk.epub",
+     "size": 330181
+    },
+    {
+     "ext": "md",
+     "name": "daphne-du-maurier-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/daphne-du-maurier-short-fiction-v1/daphne-du-maurier-short-fiction.uk.md",
+     "size": 190220
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Дафна дю Мор’є, одна з найвидатніших англійських романісток двадцятого століття, була також талановитою авторкою оповідань. Як і її романи, її оповідання можуть бути водночас і гумористичними, і похмурими, часто з відкритим фіналом. Багато з них побудовані навколо психологічних тем і мають персонажів, які мають труднощі з чітким висловлюванням своїх думок.",
+    "Деякі з її пізніших оповідань були екранізовані, найвідомішим з яких є «Птахи» Альфреда Гічкока. Останнім часом її оповідання отримали високу оцінку від американського автора жахів Стівена Кінга. Тут зібрані всі оповідання дю Мор’є, які, як відомо, перебувають у суспільному надбанні, розташовані за датою першої публікації."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "daniel-defoe-moll-flanders",
    "version": 1,
