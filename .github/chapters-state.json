@@ -2051,6 +2051,15 @@
   "review": true,
   "tag": "daphne-du-maurier-short-fiction-v1"
  },
+ "dashiell-hammett-red-harvest": {
+  "bytes": 1814592,
+  "chapters": 27,
+  "date": "2026-12-13",
+  "fingerprint": "609a04dbc24a1d29",
+  "rel": "dashiell-hammett/red-harvest",
+  "review": true,
+  "tag": "dashiell-hammett-red-harvest-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3994579,
   "chapters": 37,
