@@ -2159,6 +2159,15 @@
   "review": true,
   "tag": "dornford-yates-blind-corner-v1"
  },
+ "dornford-yates-perishable-goods": {
+  "bytes": 1299722,
+  "chapters": 9,
+  "date": "2026-12-13",
+  "fingerprint": "f2a9edff5304bf9c",
+  "rel": "dornford-yates/perishable-goods",
+  "review": true,
+  "tag": "dornford-yates-perishable-goods-v1"
+ },
  "dorothy-canfield-fisher-the-homemaker": {
   "bytes": 1748099,
   "chapters": 22,
