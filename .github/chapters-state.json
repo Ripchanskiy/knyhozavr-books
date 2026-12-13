@@ -2069,6 +2069,15 @@
   "review": true,
   "tag": "dashiell-hammett-the-dain-curse-v1"
  },
+ "david-garnett-lady-into-fox": {
+  "bytes": 383937,
+  "chapters": 1,
+  "date": "2026-12-13",
+  "fingerprint": "0fdf11ea0b7e3228",
+  "rel": "david-garnett/lady-into-fox",
+  "review": true,
+  "tag": "david-garnett-lady-into-fox-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3994579,
   "chapters": 37,
