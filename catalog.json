@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-13T23:05:01+00:00",
+ "generated_at": "2026-12-13T23:13:15+00:00",
  "books": [
+  {
+   "id": "dorothy-m-richardson-deadlock",
+   "version": 1,
+   "tag": "dorothy-m-richardson-deadlock-v1",
+   "fingerprint": "df0699203f08a764",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/dorothy-m-richardson-deadlock-v1",
+   "date": "2026-12-13T23:13:15Z",
+   "title": "Безвихідь",
+   "author": "Дороті М. Річардсон",
+   "original": "Dorothy M. Richardson. Deadlock",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Мемуари"
+   ],
+   "source": "https://standardebooks.org/ebooks/dorothy-m-richardson/deadlock",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-m-richardson-deadlock-v1/dorothy-m-richardson-deadlock.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "dorothy-m-richardson-deadlock.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-m-richardson-deadlock-v1/dorothy-m-richardson-deadlock.uk.epub",
+     "size": 708706
+    },
+    {
+     "ext": "md",
+     "name": "dorothy-m-richardson-deadlock.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-m-richardson-deadlock-v1/dorothy-m-richardson-deadlock.uk.md",
+     "size": 797420
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Безвихідь» — це шостий «том-розділ» новаторського напівавтобіографічного циклу Дороті М. Річардсон «Паломництво».",
+    "Михайло Шатов, молодий російський інтелектуал, який досліджує Англію, прибуває до пансіону, де вже давно мешкає головна героїня циклу Міріам Гендерсон. Він наймає Міріам як репетиторку англійської, і вони швидко впізнають одне в одному споріднені душі, розмовляючи допізна про філософію та літературу. Михайло спонукає Міріам перекладати французькі твори, що стає важливим кроком на її шляху до письменства."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "dorothy-l-sayers-whose-body",
    "version": 1,
