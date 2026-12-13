@@ -95,8 +95,9 @@ def chapters(md: str) -> list[dict]:
             carry += bs
             continue
         subtitle, nxt = "", at + 1
-        if len(bs) > nxt and not HEADING.match(bs[nxt]) and len(bs[nxt]) <= 90 and not re.search(r"[.!?…:;»”]$", bs[nxt]):
-            subtitle = bs[nxt]  # Standard Ebooks: "## I" and the chapter's title under it
+        if (len(bs) > nxt and not HEADING.match(bs[nxt]) and len(bs[nxt]) <= 90 and "↩" not in bs[nxt]
+                and not re.search(r"[.!?…:;»”]$", bs[nxt])):
+            subtitle = bs[nxt]  # Standard Ebooks: "## I" and the chapter's title under it; not a note's back-link
         part = next((HEADING.match(b)[2] for b in carry if HEADING.match(b)), "")
         out.append({"title": title, "subtitle": subtitle, "part": part, "blocks": carry + bs,
                     "epigraph": (len(carry), len(carry) + max(at, 0))})  # blocks [from, to): the motto above the heading

@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Долучитися до вичитки | Книгозавр</title>
+<meta name="description" content="Як працює вичитка в Книгозаврі: модель перекладає класику, люди читають переклад абзац за абзацем і виправляють помилки, а книжка виходить новою версією з подякою.">
+<link rel="canonical" href="https://knyhozavr.org/vychytka/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/favicon.png">
+<script>try{var t=localStorage.getItem("knyhozavr-theme");if(t)document.documentElement.dataset.theme=t}catch(_){}</script>
+<style>
+:root {
+  --bg: #f7f4ec; --panel: #fffdf8; --text: #22201b; --muted: #736d60; --line: #e3ddcf;
+  --accent: #2f6b4f; --accent-text: #ffffff; --accent-soft: #e2efe6; color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #161714; --panel: #1f201c; --text: #ebe7dc; --muted: #a39d8f; --line: #34352f;
+    --accent: #7ccaa0; --accent-text: #0f1a14; --accent-soft: #1d3127; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #161714; --panel: #1f201c; --text: #ebe7dc; --muted: #a39d8f; --line: #34352f;
+  --accent: #7ccaa0; --accent-text: #0f1a14; --accent-soft: #1d3127; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+a { color: var(--accent); }
+.wrap { max-width: 1440px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 56px) 64px; } /* as on the home page */
+/* the home page's header */
+header { padding: 40px 0 24px; position: relative; }
+/* the theme switch (auto -> light -> dark), the same key as on the chapter pages */
+.theme-btn { position: absolute; top: 40px; right: 0; display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 4px 12px; font: 500 14px/1 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--muted); background: var(--panel); border: 1px solid var(--line); border-radius: 999px; cursor: pointer; }
+.theme-btn:hover { color: var(--text); }
+.theme-btn .ic { font-size: 16px; }
+.lamp .glow { opacity: 0; transition: opacity .25s; }
+.lamp .shade { transition: fill .25s; }
+[data-mode="light"] .lamp { color: #c98d12; }
+[data-mode="light"] .lamp .shade { fill: color-mix(in srgb, #f2b630 45%, transparent); }
+[data-mode="light"] .lamp .glow { opacity: 1; }
+.lamp .cord { transform-box: view-box; transform-origin: 16.6px 11.4px; }
+.pull .lamp .cord { animation: lamp-pull .45s ease-out; }
+@keyframes lamp-pull { 0% { transform: translateY(0); } 30% { transform: translateY(3px); } 60% { transform: translateY(-1px); } 80% { transform: translateY(.5px); } 100% { transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { .pull .lamp .cord { animation: none; } }
+/* while scrolling: a moment's button to the top (scrolling up) or the end (scrolling down) */
+.jump { position: fixed; right: 14px; bottom: calc(14px + env(safe-area-inset-bottom)); z-index: 8; width: 44px; height: 44px; display: grid; place-items: center; padding: 0; font: 600 20px/1 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--text); background: var(--panel); border: 1px solid var(--line); border-radius: 50%; box-shadow: 0 4px 14px rgb(0 0 0 / .2); cursor: pointer; opacity: 0; transform: translateY(8px); pointer-events: none; transition: opacity .25s, transform .25s; }
+.jump.on { opacity: .92; transform: none; pointer-events: auto; }
+.jump:hover { opacity: 1; color: var(--accent); }
+body:has(.basket:not([hidden])) .jump { bottom: calc(76px + env(safe-area-inset-bottom)); }  /* above the notes basket */
+@media (prefers-reduced-motion: reduce) { .jump { transition: none; } }
+/* switching the theme: a slow cross-fade (View Transitions); elsewhere the colours fade */
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .7s; animation-timing-function: ease-in-out; }
+html.theme-fade, html.theme-fade * { transition: background-color .7s ease-in-out, color .7s ease-in-out, border-color .7s ease-in-out, fill .7s ease-in-out !important; }
+@media (max-width: 560px) { .theme-btn { top: 28px; } .theme-btn .tx { display: none; } }
+.brand { display: flex; align-items: center; gap: 14px; width: fit-content; color: inherit; text-decoration: none; }
+.brand:hover h1 { color: var(--accent); }
+.brand:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; border-radius: 8px; }
+.brand img { width: 52px; height: 52px; border-radius: 12px; flex: none; }
+h1 {
+  margin: 0; font: 700 34px/1.1 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  letter-spacing: -.01em;
+}
+.intro { margin-top: 24px; }
+.tagline { margin: 0; font: 600 28px/1.25 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+.lead { margin: 12px 0 0; max-width: 68ch; color: var(--muted); font-size: 17px; line-height: 1.55; text-wrap: pretty; }
+@media (max-width: 860px) { .tagline { font-size: 22px; } }
+.serif { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+.back { display: inline-block; margin-top: 16px; font-size: 15px; }
+.hero { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 40px; align-items: center; margin: 24px 0 8px; }
+.hero h2 { margin: 0 0 12px; font: 700 clamp(30px, 4vw, 44px)/1.12 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+.hero .lead { margin: 0; max-width: 60ch; }
+.flow { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
+.flow li { padding: 14px 16px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; font-size: 15px; line-height: 1.45; color: var(--muted); }
+.flow b { display: block; margin-bottom: 4px; font: 600 17px/1.3 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; color: var(--text); }
+.note { margin: 32px 0 8px; padding: 14px 18px; background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 10px; }
+.step { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 40px; align-items: center; padding: 40px 0; border-top: 1px solid var(--line); }
+.step:first-of-type { border-top: 0; }
+.step h3 { margin: 0 0 10px; font: 700 26px/1.2 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+.step p { margin: 0 0 10px; color: var(--muted); text-wrap: pretty; }
+.num { display: inline-grid; place-items: center; width: 32px; height: 32px; margin-bottom: 12px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); font: 700 16px/1 system-ui, sans-serif; }
+figure { margin: 0; }
+figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 12px; cursor: zoom-in; box-shadow: 0 6px 24px rgb(0 0 0 / .12); }
+figcaption { margin-top: 8px; font-size: 14px; color: var(--muted); }
+.figs { display: grid; gap: 24px; }
+.step.thanks p b { color: var(--text); }
+.imprint { margin: 0; padding: 18px 22px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; font: 17px/1.6 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+.imprint mark { padding: 0 3px; border-radius: 4px; background: var(--accent-soft); color: var(--text); }
+.imprint .src { display: block; margin-top: 8px; font: 14px/1.4 system-ui, sans-serif; color: var(--muted); }
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 8px; }
+.result { padding: 40px 0; border-top: 1px solid var(--line); }
+.result h3 { margin: 0 0 10px; font: 700 26px/1.2 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+.result > p { max-width: 70ch; margin: 0 0 16px; color: var(--muted); }
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.card { padding: 24px; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; }
+.card.cta { background: var(--accent-soft); border-color: transparent; }
+.card h3 { margin: 0 0 8px; font: 700 24px/1.2 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+.card p { margin: 0 0 12px; color: var(--muted); }
+.btn { display: inline-block; padding: 10px 18px; border-radius: 10px; background: var(--accent); color: var(--accent-text); font-weight: 600; text-decoration: none; }
+dialog.zoom { max-width: 100vw; max-height: 100vh; width: 100vw; height: 100vh; margin: 0; padding: 16px; border: 0; background: rgb(0 0 0 / .88); cursor: zoom-out; }
+dialog.zoom[open] { display: grid; place-items: center; }
+dialog.zoom img { display: block; max-width: 100%; max-height: calc(100vh - 32px); object-fit: contain; border-radius: 8px; }
+@media (max-width: 860px) {
+  .hero, .step, .pair, .cards { grid-template-columns: 1fr; gap: 20px; }
+  .step { padding: 28px 0; }
+}
+@media (max-width: 480px) { .flow { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <button class="theme-btn" type="button" id="theme" title="Світла чи темна тема"><svg class="lamp ic" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="glow" d="M5 12.5l-1.6 1.3M19 12.5l1.6 1.3M12 13.2v1.4" /><path class="shade" d="M7.2 3h9.6l3 8.4H4.2z"/><path d="M12 11.4V20.5M8.5 20.5h7"/><g class="cord"><path d="M16.6 11.4v4.2"/><circle cx="16.6" cy="16.6" r="1" fill="currentColor"/></g></svg><span class="tx">Світла</span></button>
+    <a class="brand" href="/" title="На головну">
+      <img src="/favicon.png" alt="" width="52" height="52">
+      <h1>Книгозавр</h1>
+    </a>
+    <a class="back" href="/">← Усі книжки</a>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h2>Долучитися до вичитки</h2>
+      <p class="lead">Книжки на Книгозаврі перекладає мовна модель MamayLM. Перекладає вона добре, але не без помилок:
+        може сплутати рід, буквально перекласти ідіому чи написати одне ім'я двома способами. Ловлять такі помилки
+        люди. Нижче на прикладі показуємо, як це відбувається.</p>
+    </div>
+    <ol class="flow">
+      <li><b>🤖 Модель перекладає</b>книжку абзац за абзацем, від початку до кінця.</li>
+      <li><b>👀 Люди читають</b>оригінал і переклад поруч і пропонують правки.</li>
+      <li><b>✅ Редактор схвалює</b>правки, і вони потрапляють у книжку.</li>
+      <li><b>📚 Нова версія</b>виходить на сайт з іменами тих, хто вичитував.</li>
+    </ol>
+  </section>
+
+  <p class="note">Для прикладу ми взяли два розділи з роману Крістофера Морлі «Парнас на колесах», про мандрівну
+    книгарню на возі. Вичитував їх Лис Микита: персонаж вигаданий, а помилки, які він знайшов, справжні.</p>
+
+  <section class="step">
+    <div>
+      <span class="num">1</span>
+      <h3>Модель перекладає</h3>
+      <p>Спершу книжку перекладає MamayLM, абзац за абзацем. У застосунку видно, докуди вона дійшла: зверху
+        вже перекладені абзаци, нижче жовті «не перекладено».</p>
+      <p>Вичитувати можна не чекаючи кінця: готові абзаци вже відкриті для правок.</p>
+    </div>
+    <figure><img src="img/translating.jpg" alt="Список абзаців книжки: зверху перекладені, нижче ще не перекладені" width="1440" height="708" loading="lazy">
+      <figcaption>Модель саме перекладає «The Homemaker» Дороті Кенфілд Фішер.</figcaption></figure>
+  </section>
+
+  <section class="step">
+    <div>
+      <span class="num">2</span>
+      <h3>Беремо книжку</h3>
+      <p>У застосунку для вичитки видно всі перекладені книжки. Обираєте ту, що до душі, і натискаєте «Взяти»: тепер
+        інші знають, що книжку вже читають.</p>
+    </div>
+    <figure><img src="img/take.jpg" alt="Картка книжки в застосунку: переклад готовий, кнопка «Вичитую»" width="1440" height="112" loading="lazy">
+      <figcaption>Книжку перекладено, Лис Микита її взяв.</figcaption></figure>
+  </section>
+
+  <section class="step">
+    <div>
+      <span class="num">3</span>
+      <h3>Читаємо й виправляємо</h3>
+      <p>Ліворуч оригінал, праворуч переклад. Прочитаний абзац позначаєте галочкою. Якщо щось не так, тиснете
+        «правка», виправляєте текст і коротко пояснюєте чому.</p>
+      <p>Тут оповідачка книжки жінка, а модель кілька разів написала про неї в чоловічому роді: «я стояв і дивився».
+        Таке модель пропускає, а людина помічає одразу.</p>
+    </div>
+    <div class="figs">
+    <figure><img src="img/reading.jpg" alt="Абзаци в процесі вичитки: два позначені зеленою галочкою, решта ще ні; на двох висить правка" width="1440" height="636" loading="lazy">
+      <figcaption>Зелена галочка: абзац прочитано. «пропозицій: 1»: на абзаці правка, чекає на редактора.</figcaption></figure>
+    <figure><img src="img/edit.jpg" alt="Правка абзацу: «стояв і дивився» виправлено на «стояла й дивилася», з коментарем" width="1440" height="280" loading="lazy">
+      <figcaption>Правка з коментарем для редактора.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="step">
+    <div>
+      <span class="num">4</span>
+      <h3>Пропонуємо термін у глосарій</h3>
+      <p>Імена й терміни мають звучати однаково в усій книжці. Модель писала прізвище героїні то «Макґілл», то
+        «Макгілл». Лис Микита запропонував правильний варіант у глосарій.</p>
+      <p>Застосунок одразу показав, що прізвище трапляється у 8 абзацах і в 6 з них написане інакше. За глосарієм
+        модель перекладатиме книжку надалі.</p>
+    </div>
+    <figure><img src="img/term.jpg" alt="Форма терміна: McGill → Макґілл, з приміткою для моделі" width="1440" height="265" loading="lazy">
+      <figcaption>Термін, примітка для моделі й коментар для редактора.</figcaption></figure>
+  </section>
+
+  <section class="step">
+    <div>
+      <span class="num">5</span>
+      <h3>Редактор схвалює</h3>
+      <p>Кожну правку переглядає редактор: бачить, що саме змінилося, і схвалює або відхиляє. Коли всі абзаци
+        прочитані, він підтверджує вичитку.</p>
+    </div>
+    <figure><img src="img/approve.jpg" alt="Список правок для редактора: зміни підсвічено, кнопки «Схвалити» і «Відхилити»" width="1440" height="663" loading="lazy">
+      <figcaption>Вичитка 100%, правки чекають на редактора.</figcaption></figure>
+  </section>
+
+  <section class="result">
+    <span class="num">6</span>
+    <h3>Нова версія на сайті</h3>
+    <p>Після схвалення книжка виходить новою версією: з виправленим текстом, позначкою «вичитано повністю» і подякою
+      тим, хто вичитував.</p>
+    <div class="pair">
+      <figure><img src="img/site-book.jpg" alt="Сторінка книжки на сайті: «вичитано повністю», «Вичитали: Лис Микита» і подяка" width="1440" height="786" loading="lazy">
+        <figcaption>Сторінка книжки: хто вичитував і подяка.</figcaption></figure>
+      <figure><img src="img/site-chapter.jpg" alt="Розділ на сайті з позначкою «Переклад вичитали люди» і вже виправленим текстом" width="1440" height="786" loading="lazy">
+        <figcaption>Розділ: переклад уже з правками.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="step thanks">
+    <div>
+      <span class="num">♥</span>
+      <h3>Подяка тим, хто вичитував</h3>
+      <p>Подяку додаємо, коли книжку повністю вичитано й вона виходить новою версією.</p>
+      <p><b>На сайті.</b> На сторінці книжки поруч із назвою пишемо «Вичитали» та імена, а повністю вичитана книжка
+        отримує позначку «вичитано повністю».</p>
+      <p><b>У самій книжці.</b> У вихідних даних EPUB і MD є речення про переклад, і в ньому названо тих, хто
+        вичитував. Тож ім'я лишається в книжці, хоч би де її читали.</p>
+      <p><b>Окрема подяка.</b> Редактор може дописати свій абзац подяки людині, кафедрі чи філфаку. Він теж буде
+        і на сайті, і в книжці.</p>
+      <p>Ваше ім'я чи нік з'явиться в книжці й на сайті лише з вашої згоди.</p>
+    </div>
+    <div class="figs">
+      <figure><img src="img/credits.jpg" alt="Сторінка книжки: «Вичитали: Лис Микита», подяка Лісовій академії словесності і позначка «вичитано повністю»" width="930" height="300" loading="lazy">
+        <figcaption>Сторінка книжки на сайті.</figcaption></figure>
+      <blockquote class="imprint"><mark>Дякуємо Лісовій академії словесності: її студенти-перекладознавці допомогли
+        з вичиткою.</mark><br><br>Цей український переклад зроблено машинно й повністю вичитано людьми в проєкті
+        Книгозавр (knyhozavr.org). <mark>Вичитували: Лис Микита.</mark>
+        <span class="src">Вихідні дані в EPUB і MD цієї книжки</span></blockquote>
+    </div>
+  </section>
+
+  <section class="cards">
+    <div class="card">
+      <h3>Не маєте часу на цілу книжку?</h3>
+      <p>І не треба. Вичитка в нас краудсорсингова: кожен бере стільки, скільки може, хоч один розділ, хоч кілька
+        абзаців. Одну книжку можуть вичитувати кілька людей одночасно, і з таких шматочків складається вся.</p>
+    </div>
+    <div class="card">
+      <h3>Помітили помилку, поки читали?</h3>
+      <p>Виділіть її в тексті розділу й натисніть «✎ Помилка?». Зауваження можна надіслати одним листом, ми внесемо
+        його в наступну версію.</p>
+    </div>
+    <div class="card cta">
+      <h3>Хочете вичитувати?</h3>
+      <p>Напишіть нам, і ми дамо доступ до застосунку. Знати англійську бажано, але для багатьох помилок досить
+        доброго чуття мови.</p>
+      <a class="btn" href="mailto:hello@knyhozavr.org?subject=%D0%92%D0%B8%D1%87%D0%B8%D1%82%D0%BA%D0%B0">Написати на hello@knyhozavr.org</a>
+    </div>
+  </section>
+</div>
+<dialog class="zoom" aria-label="Скріншот на весь екран"><img alt=""></dialog>
+<script>
+(() => {
+  const b = document.getElementById("theme");
+  // light or dark: until a reader picks one, the system's; a click picks the other one and keeps it for the whole site
+  const root = document.documentElement, KEY = "knyhozavr-theme";
+  const LABEL = { light: "Світла", dark: "Темна" };
+  const dark = matchMedia("(prefers-color-scheme: dark)");
+  const now = () => root.dataset.theme || (dark.matches ? "dark" : "light");
+  const show = () => { const m = now(); b.dataset.mode = m; b.querySelector(".tx").textContent = LABEL[m];
+    b.setAttribute("aria-label", "Тема: " + LABEL[m] + " (натисніть, щоб змінити)"); };
+  b.addEventListener("click", () => {
+    const next = now() === "dark" ? "light" : "dark";
+    b.classList.remove("pull"); void b.offsetWidth; b.classList.add("pull"); // the cord is pulled
+    const apply = () => { root.dataset.theme = next; show(); };
+    try { localStorage.setItem(KEY, next); } catch (_) {}
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return apply();
+    if (document.startViewTransition) { // the old theme dissolves into the new one, the whole page at once
+      setTimeout(() => document.startViewTransition(apply), 140);
+      return;
+    }
+    root.classList.add("theme-fade"); setTimeout(apply, 140); setTimeout(() => root.classList.remove("theme-fade"), 1000);
+  });
+  b.addEventListener("animationend", () => b.classList.remove("pull"));
+  dark.addEventListener("change", show); // the system switched (e.g. at sunset) and nothing is picked
+  // the button keeps one width whatever its label: measured once with the longest one
+  const fit = (btn, labels) => { const t = btn.querySelector(".tx"), was = t.textContent; let w = 0;
+    for (const l of labels) { t.textContent = l; w = Math.max(w, t.getBoundingClientRect().width); }
+    t.textContent = was; if (w) { t.style.minWidth = Math.ceil(w) + "px"; t.style.textAlign = "center"; } };
+  fit(b, Object.values(LABEL));
+  show();
+})();
+</script>
+<script>
+/* a screenshot opens full screen on click; a click or Esc closes it */
+const zoom = document.querySelector("dialog.zoom"), big = zoom.querySelector("img");
+for (const img of document.querySelectorAll("figure img")) {
+  img.addEventListener("click", () => { big.src = img.src; big.alt = img.alt; zoom.showModal(); });
+}
+zoom.addEventListener("click", () => zoom.close());
+</script>
+</body>
+</html>
