@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-13T23:49:19+00:00",
+ "generated_at": "2026-12-13T23:51:03+00:00",
  "books": [
+  {
+   "id": "dorothy-m-richardson-oberland",
+   "version": 1,
+   "tag": "dorothy-m-richardson-oberland-v1",
+   "fingerprint": "fa93d193b9a2e08d",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/dorothy-m-richardson-oberland-v1",
+   "date": "2026-12-13T23:51:03Z",
+   "title": "Оберланд",
+   "author": "Дороті М. Річардсон",
+   "original": "Dorothy M. Richardson. Oberland",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Мемуари"
+   ],
+   "source": "https://standardebooks.org/ebooks/dorothy-m-richardson/oberland",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-m-richardson-oberland-v1/dorothy-m-richardson-oberland.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "dorothy-m-richardson-oberland.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-m-richardson-oberland-v1/dorothy-m-richardson-oberland.uk.epub",
+     "size": 586327
+    },
+    {
+     "ext": "md",
+     "name": "dorothy-m-richardson-oberland.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-m-richardson-oberland-v1/dorothy-m-richardson-oberland.uk.md",
+     "size": 424816
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Оберланд — дев’ятий «том-розділ» новаторського напівавтобіографічного циклу Дороті М. Річардсон «Паломництво».",
+    "Головна героїня циклу Міріам Гендерсон проводить два тижні в готелі «Альпеншток», курорті в регіоні Бернське Оберланд Швейцарії, переважно в товаристві інших англійських гостей. Вечорами вона спостерігає, як виникають стосунки в цих тимчасових групах. Удень вона досліджує чітку красу альпійського пейзажу та віддається зимовим видам спорту, а щоденний схід сонця над Альпами стає повноцінним персонажем.",
+    "На написання цієї книги Річардсон надихнула поїздка 1904 року до Адельбодена, Швейцарія, яку їй влаштував її роботодавець, доктор Дж. Г. Бедкок, як винагороду."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "dorothy-m-richardson-interim",
    "version": 1,
