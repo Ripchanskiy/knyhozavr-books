@@ -2105,6 +2105,15 @@
   "review": true,
   "tag": "david-hume-an-enquiry-concerning-human-understan-v1"
  },
+ "david-park-barnitz-the-book-of-jade": {
+  "bytes": 353307,
+  "chapters": 4,
+  "date": "2026-12-13",
+  "fingerprint": "afe84912050fc1f6",
+  "rel": "david-park-barnitz/the-book-of-jade",
+  "review": true,
+  "tag": "david-park-barnitz-the-book-of-jade-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3994579,
   "chapters": 37,
