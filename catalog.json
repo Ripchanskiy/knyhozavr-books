@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-13T17:03:30+00:00",
+ "generated_at": "2026-12-13T17:21:13+00:00",
  "books": [
+  {
+   "id": "dorothy-canfield-fisher-the-homemaker",
+   "version": 1,
+   "tag": "dorothy-canfield-fisher-the-homemaker-v1",
+   "fingerprint": "71b19e66c5d60a8d",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/dorothy-canfield-fisher-the-homemaker-v1",
+   "date": "2026-12-13T17:21:13Z",
+   "title": "Домогосподарка",
+   "author": "Дороті Кенфілд Фішер",
+   "original": "Dorothy Canfield Fisher. The Homemaker",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/dorothy-canfield-fisher/the-homemaker",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-canfield-fisher-the-homemaker-v1/dorothy-canfield-fisher-the-homemaker.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "dorothy-canfield-fisher-the-homemaker.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-canfield-fisher-the-homemaker-v1/dorothy-canfield-fisher-the-homemaker.uk.epub",
+     "size": 783913
+    },
+    {
+     "ext": "md",
+     "name": "dorothy-canfield-fisher-the-homemaker.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-canfield-fisher-the-homemaker-v1/dorothy-canfield-fisher-the-homemaker.uk.md",
+     "size": 667217
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Допомога у вихованні трьох дітей, поки її чоловік ходить на роботу в місцевий універмаг, далася взнаки Евангелін Кнапп, адже вона не може не почуватися нещасною, попри всі старання виконувати роль матері та домогосподарки. Тим часом її чоловік Лестер, який працює на монотонній бухгалтерській роботі, що лише віддаляє його від родини, поділяє схожі почуття.",
+    "Невдовзі нещасний випадок призводить до великих змін у їхньому житті: Евангелін стає годувальницею родини, а Лестер доглядає за хворим сином Генрі, боязкою донькою Гелен і юним та імпульсивним Стівеном.",
+    "У романі «Домогосподарка» Дороті Кенфілд Фішер розповідає історію особистого відкриття та зворушливих стосунків, що виникають між членами родини перед лицем непередбачених негараздів. Цей твір — розповідь, пронизана критикою стереотипів, гендерних ролей і того, як прагнення справити враження на сторонніх може виявитися шкідливим. Вперше опублікований у 1924 році, він був добре сприйнятий і одразу став бестселером."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "dorothy-canfield-fisher-understood-betsy",
    "version": 1,
