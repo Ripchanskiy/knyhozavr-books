@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-13T12:21:46+00:00",
+ "generated_at": "2026-12-13T12:43:25+00:00",
  "books": [
+  {
+   "id": "david-park-barnitz-the-book-of-jade",
+   "version": 1,
+   "tag": "david-park-barnitz-the-book-of-jade-v1",
+   "fingerprint": "afe84912050fc1f6",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/david-park-barnitz-the-book-of-jade-v1",
+   "date": "2026-12-13T12:43:25Z",
+   "title": "Книга Нефритова",
+   "author": "Девід Парк Барніц",
+   "original": "David Park Barnitz. The Book of Jade",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Поезія"
+   ],
+   "source": "https://standardebooks.org/ebooks/david-park-barnitz/the-book-of-jade",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/david-park-barnitz-the-book-of-jade-v1/david-park-barnitz-the-book-of-jade.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "david-park-barnitz-the-book-of-jade.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/david-park-barnitz-the-book-of-jade-v1/david-park-barnitz-the-book-of-jade.uk.epub",
+     "size": 525032
+    },
+    {
+     "ext": "md",
+     "name": "david-park-barnitz-the-book-of-jade.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/david-park-barnitz-the-book-of-jade-v1/david-park-barnitz-the-book-of-jade.uk.md",
+     "size": 129940
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Будь-хто, хто прочитає «Книгу з нефриту», швидко помітить декілька речей: автор цієї збірки віршів має песимістичний, людиноненависницький погляд на життя, а його одержимості схиляються до макабричного, особливо зосереджуючись на темах смерті, темряви, могил, трупів і туги за спочинком серед черв’яків. Збірка представляє світ, де Бога зображено як дурня, інших людей як ідіотів, а долю померлих як щось, чого варто заздрити. Звісно, не легке для читання чтиво!",
+    "Хоча «Книга з нефриту» спочатку була опублікована анонімно, читачам не знадобилося багато часу, щоб дізнатися ім’я її автора, коли в некролозі Девіда Парка Барніца, молодого сходознавця, який помер лише через кілька тижнів після виходу книги, було визнано цей факт. Хоча якість твору дещо нерівномірна, він здобув захоплення таких постатей, як Г. Ф. Лавкрафт, Дональд Вандрай і Кларк Ештон Сміт, міцно закріпивши за собою місце в каноні декадентської літератури.",
+    "Це видання містить усі вірші з оригінального видання 1901 року, а також вірш «Потойбічне життя», який було опубліковано в журналі Overland Monthly."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "david-hume-a-treatise-of-human-nature",
    "version": 1,
