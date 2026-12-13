@@ -2087,6 +2087,15 @@
   "review": true,
   "tag": "david-garnett-lady-into-fox-v1"
  },
+ "david-hume-an-enquiry-concerning-human-understan": {
+  "bytes": 1259008,
+  "chapters": 13,
+  "date": "2026-12-13",
+  "fingerprint": "351fce90f10ddbb8",
+  "rel": "david-hume/an-enquiry-concerning-human-understanding",
+  "review": true,
+  "tag": "david-hume-an-enquiry-concerning-human-understan-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3994579,
   "chapters": 37,
