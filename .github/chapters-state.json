@@ -2267,6 +2267,15 @@
   "review": true,
   "tag": "dorothy-m-richardson-backwater-v1"
  },
+ "dorothy-m-richardson-deadlock": {
+  "bytes": 1672241,
+  "chapters": 13,
+  "date": "2026-12-13",
+  "fingerprint": "df0699203f08a764",
+  "rel": "dorothy-m-richardson/deadlock",
+  "review": true,
+  "tag": "dorothy-m-richardson-deadlock-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3994579,
   "chapters": 37,
