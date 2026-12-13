@@ -2195,6 +2195,15 @@
   "review": true,
   "tag": "dorothy-day-the-eleventh-virgin-v1"
  },
+ "dorothy-l-sayers-clouds-of-witness": {
+  "bytes": 2026192,
+  "chapters": 21,
+  "date": "2026-12-13",
+  "fingerprint": "e2b16a1182974e3d",
+  "rel": "dorothy-l-sayers/clouds-of-witness",
+  "review": true,
+  "tag": "dorothy-l-sayers-clouds-of-witness-v1"
+ },
  "dorothy-l-sayers-lord-peter-views-the-body": {
   "bytes": 1916390,
   "chapters": 12,
