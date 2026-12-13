@@ -1970,6 +1970,15 @@
   "review": true,
   "tag": "cordwainer-smith-short-fiction-v1"
  },
+ "d-h-lawrence-the-lost-girl": {
+  "bytes": 2789157,
+  "chapters": 16,
+  "date": "2026-12-13",
+  "fingerprint": "c653855beba9da82",
+  "rel": "d-h-lawrence/the-lost-girl",
+  "review": true,
+  "tag": "d-h-lawrence-the-lost-girl-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3977041,
   "chapters": 37,
