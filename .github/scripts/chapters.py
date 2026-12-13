@@ -413,6 +413,9 @@ JS = r"""
   });
   pill.addEventListener("mousedown", (e) => e.preventDefault()); // keep the selection on a desktop
   pill.addEventListener("click", () => picked && openSheet(picked));
+  // On a phone the first tap would only drop the selection and its menu, and the click came with the second one:
+  // the touch itself opens the note, and holding it back keeps the selection (and no click follows).
+  pill.addEventListener("touchstart", (e) => { e.preventDefault(); if (picked) openSheet(picked, true); }, { passive: false });
 
   // ---- the sheet: the paragraph in both languages and the note
   const sheet = el("div", { className: "sheet", hidden: true, role: "dialog", ariaLabel: "Зауваження до перекладу" });
@@ -420,7 +423,7 @@ JS = r"""
   const close = () => { sheet.hidden = true; };
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") close(); });
 
-  async function openSheet(p) {
+  async function openSheet(p, touch = false) {
     hide();
     const n = p.block.id.slice(2), orig = (await originals())[n];
     const uk = el("p", { className: "uk" }, p.all.slice(0, p.from), el("mark", {}, p.all.slice(p.from, p.to)), p.all.slice(p.to));
@@ -442,7 +445,8 @@ JS = r"""
         orig ? el("div", { lang: "en" }, el("small", {}, "Оригінал"), el("p", { className: "en" }, orig.en)) : ""),
       note, el("div", { className: "sheet-actions" }, add, now)));
     sheet.hidden = false;
-    note.focus({ preventScroll: true });
+    // not on a phone: the keyboard would take half the screen before the reader even saw the original
+    if (!touch) note.focus({ preventScroll: true });
   }
 
   // ---- the letter: all the notes, as many as fit in a mailto link; the rest wait for the next one
