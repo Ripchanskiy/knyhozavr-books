@@ -2231,6 +2231,15 @@
   "review": true,
   "tag": "dorothy-l-sayers-strong-poison-v1"
  },
+ "dorothy-l-sayers-the-unpleasantness-at-the-bello": {
+  "bytes": 1949527,
+  "chapters": 24,
+  "date": "2026-12-13",
+  "fingerprint": "9b64f8f97558f177",
+  "rel": "dorothy-l-sayers/the-unpleasantness-at-the-bellona-club",
+  "review": true,
+  "tag": "dorothy-l-sayers-the-unpleasantness-at-the-bello-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3994579,
   "chapters": 37,
