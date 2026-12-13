@@ -2276,6 +2276,15 @@
   "review": true,
   "tag": "dorothy-m-richardson-deadlock-v1"
  },
+ "dorothy-m-richardson-honeycomb": {
+  "bytes": 1122729,
+  "chapters": 11,
+  "date": "2026-12-13",
+  "fingerprint": "f476bba62af60ef8",
+  "rel": "dorothy-m-richardson/honeycomb",
+  "review": true,
+  "tag": "dorothy-m-richardson-honeycomb-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3994579,
   "chapters": 37,
