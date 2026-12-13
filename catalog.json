@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-13T19:36:32+00:00",
+ "generated_at": "2026-12-13T20:17:46+00:00",
  "books": [
+  {
+   "id": "dorothy-l-sayers-lord-peter-views-the-body",
+   "version": 1,
+   "tag": "dorothy-l-sayers-lord-peter-views-the-body-v1",
+   "fingerprint": "da01b771e00cee70",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/dorothy-l-sayers-lord-peter-views-the-body-v1",
+   "date": "2026-12-13T20:17:45Z",
+   "title": "Лорд Пітер оглядає тіло",
+   "author": "Дороті Л. Сейєрс",
+   "original": "Dorothy L. Sayers. Lord Peter Views the Body",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/dorothy-l-sayers/lord-peter-views-the-body",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-l-sayers-lord-peter-views-the-body-v1/dorothy-l-sayers-lord-peter-views-the-body.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "dorothy-l-sayers-lord-peter-views-the-body.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-l-sayers-lord-peter-views-the-body-v1/dorothy-l-sayers-lord-peter-views-the-body.uk.epub",
+     "size": 1585384
+    },
+    {
+     "ext": "md",
+     "name": "dorothy-l-sayers-lord-peter-views-the-body.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-l-sayers-lord-peter-views-the-body-v1/dorothy-l-sayers-lord-peter-views-the-body.uk.md",
+     "size": 904712
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Огляд тіла лордом Пітером» – перша збірка коротких оповідань Дороті Л. Сейерс за участю аристократичного сищика лорда Пітера Вімзі. Персонаж Вімзі набув такої популярності, що Сейерс почала писати про нього короткі оповідання, які потім публікувалися в журналах, як-от Pearson’s.",
+    "До цієї збірки увійшли дванадцять оповідань про таємниці, такі різні, як наслідки кількох дивних заповітів, до небезпечного розпаду таємного товариства."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "dorothy-l-sayers-robert-eustace-the-documents-in",
    "version": 1,
