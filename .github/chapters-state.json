@@ -2222,6 +2222,15 @@
   "review": true,
   "tag": "dorothy-l-sayers-robert-eustace-the-documents-in-v1"
  },
+ "dorothy-l-sayers-strong-poison": {
+  "bytes": 1961593,
+  "chapters": 23,
+  "date": "2026-12-13",
+  "fingerprint": "cad8cde81e693dea",
+  "rel": "dorothy-l-sayers/strong-poison",
+  "review": true,
+  "tag": "dorothy-l-sayers-strong-poison-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3994579,
   "chapters": 37,
