@@ -2024,6 +2024,15 @@
   "review": true,
   "tag": "daniel-defoe-a-journal-of-the-plague-year-v1"
  },
+ "daniel-defoe-moll-flanders": {
+  "bytes": 2000091,
+  "chapters": 1,
+  "date": "2026-12-13",
+  "fingerprint": "8149411eb1fc87be",
+  "rel": "daniel-defoe/moll-flanders",
+  "review": true,
+  "tag": "daniel-defoe-moll-flanders-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3977041,
   "chapters": 37,
