@@ -2105,6 +2105,15 @@
   "review": true,
   "tag": "david-hume-an-enquiry-concerning-human-understan-v1"
  },
+ "david-lindsay-a-voyage-to-arcturus": {
+  "bytes": 2188369,
+  "chapters": 21,
+  "date": "2026-12-13",
+  "fingerprint": "ebff7d8936472006",
+  "rel": "david-lindsay/a-voyage-to-arcturus",
+  "review": true,
+  "tag": "david-lindsay-a-voyage-to-arcturus-v1"
+ },
  "david-park-barnitz-the-book-of-jade": {
   "bytes": 353307,
   "chapters": 4,
