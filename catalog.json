@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-13T21:36:06+00:00",
+ "generated_at": "2026-12-13T21:54:22+00:00",
  "books": [
+  {
+   "id": "dorothy-l-sayers-the-unpleasantness-at-the-bello",
+   "version": 1,
+   "tag": "dorothy-l-sayers-the-unpleasantness-at-the-bello-v1",
+   "fingerprint": "9b64f8f97558f177",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/dorothy-l-sayers-the-unpleasantness-at-the-bello-v1",
+   "date": "2026-12-13T21:54:22Z",
+   "title": "Неприємність у клубі «Беллона»",
+   "author": "Дороті Л. Сейєрс",
+   "original": "Dorothy L. Sayers. The Unpleasantness at the Bellona Club",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/dorothy-l-sayers/the-unpleasantness-at-the-bellona-club",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-l-sayers-the-unpleasantness-at-the-bello-v1/dorothy-l-sayers-the-unpleasantness-at-the-bello.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "dorothy-l-sayers-the-unpleasantness-at-the-bello.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-l-sayers-the-unpleasantness-at-the-bello-v1/dorothy-l-sayers-the-unpleasantness-at-the-bello.uk.epub",
+     "size": 722375
+    },
+    {
+     "ext": "md",
+     "name": "dorothy-l-sayers-the-unpleasantness-at-the-bello.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-l-sayers-the-unpleasantness-at-the-bello-v1/dorothy-l-sayers-the-unpleasantness-at-the-bello.uk.md",
+     "size": 696949
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Неприємність у клубі «Беллона», опублікована 1928 року, є четвертим романом Дороті Л. Сейерс у її серії детективних історій за участю її аристократичного детектива лорда Пітера Вімзі.",
+    "На початку роману Вімзі перебуває в елітному клубі «Беллона» перед вечерею з нагоди Дня перемир’я, коли в кріслі тихо помирає дуже старий чоловік, генерал Фентімен. Після смерті старого, яка, здається, настала природним шляхом, виникає питання про точний час його смерті через суперечку щодо заповіту багатої сестри Фентімена. Вімзі доручають спробувати встановити цей факт, і його розслідування невдовзі призводить до багатьох заплутаних ускладнень.",
+    "Неприємність у клубі «Беллона» принаймні один відомий критик вважав найкращим із ранніх творів Сейерс. 1973 року за ним було знято телевізійний мінісеріал компанією B.B.C."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "dorothy-l-sayers-strong-poison",
    "version": 1,
