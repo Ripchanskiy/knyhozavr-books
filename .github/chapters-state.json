@@ -2114,6 +2114,15 @@
   "review": true,
   "tag": "david-park-barnitz-the-book-of-jade-v1"
  },
+ "denis-diderot-the-indiscreet-jewels-r-freeman": {
+  "bytes": 2811151,
+  "chapters": 52,
+  "date": "2026-12-13",
+  "fingerprint": "d41a419e2c802316",
+  "rel": "denis-diderot/the-indiscreet-jewels",
+  "review": true,
+  "tag": "denis-diderot-the-indiscreet-jewels-r-freeman-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3994579,
   "chapters": 37,
