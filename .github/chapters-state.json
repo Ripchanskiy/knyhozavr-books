@@ -1934,6 +1934,15 @@
   "review": true,
   "tag": "clifford-d-simak-short-fiction-v1"
  },
+ "compton-mackenzie-sinister-street": {
+  "bytes": 7430282,
+  "chapters": 58,
+  "date": "2026-12-13",
+  "fingerprint": "e81ce3fa6280b05f",
+  "rel": "compton-mackenzie/sinister-street",
+  "review": true,
+  "tag": "compton-mackenzie-sinister-street-v1"
+ },
  "confucius-analects-james-legge": {
   "bytes": 1026766,
   "chapters": 20,
