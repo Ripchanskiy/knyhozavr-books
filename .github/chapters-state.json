@@ -1970,6 +1970,15 @@
   "review": true,
   "tag": "cordwainer-smith-short-fiction-v1"
  },
+ "d-h-lawrence-sons-and-lovers": {
+  "bytes": 3193514,
+  "chapters": 15,
+  "date": "2026-12-13",
+  "fingerprint": "fd45f65ddb895704",
+  "rel": "d-h-lawrence/sons-and-lovers",
+  "review": true,
+  "tag": "d-h-lawrence-sons-and-lovers-v1"
+ },
  "d-h-lawrence-the-lost-girl": {
   "bytes": 2789157,
   "chapters": 16,
