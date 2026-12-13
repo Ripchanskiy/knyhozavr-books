@@ -2186,6 +2186,15 @@
   "review": true,
   "tag": "dorothy-canfield-fisher-understood-betsy-v1"
  },
+ "dorothy-day-the-eleventh-virgin": {
+  "bytes": 1497294,
+  "chapters": 13,
+  "date": "2026-12-13",
+  "fingerprint": "0f13e3703c258351",
+  "rel": "dorothy-day/the-eleventh-virgin",
+  "review": true,
+  "tag": "dorothy-day-the-eleventh-virgin-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3994579,
   "chapters": 37,
