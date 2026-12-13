@@ -1988,6 +1988,15 @@
   "review": true,
   "tag": "d-h-lawrence-the-lost-girl-v1"
  },
+ "d-l-moody-the-way-to-god-and-how-to-find-it": {
+  "bytes": 884263,
+  "chapters": 10,
+  "date": "2026-12-13",
+  "fingerprint": "492c9bb07991c2b5",
+  "rel": "d-l-moody/the-way-to-god-and-how-to-find-it",
+  "review": true,
+  "tag": "d-l-moody-the-way-to-god-and-how-to-find-it-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3977041,
   "chapters": 37,
