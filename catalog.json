@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-13T16:15:29+00:00",
+ "generated_at": "2026-12-13T16:22:51+00:00",
  "books": [
+  {
+   "id": "diogenes-laertius-the-lives-and-opinions-of-emin",
+   "version": 1,
+   "tag": "diogenes-laertius-the-lives-and-opinions-of-emin-v1",
+   "fingerprint": "1516c4ddc5c8a800",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/diogenes-laertius-the-lives-and-opinions-of-emin-v1",
+   "date": "2026-12-13T16:22:51Z",
+   "title": "Життя і погляди видатних філософів",
+   "author": "Діоген Лаертський",
+   "original": "Diogenes Laërtius. The Lives and Opinions of Eminent Philosophers",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія",
+    "Філософія"
+   ],
+   "source": "https://standardebooks.org/ebooks/diogenes-laertius/the-lives-and-opinions-of-eminent-philosophers/c-d-yonge",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/diogenes-laertius-the-lives-and-opinions-of-emin-v1/diogenes-laertius-the-lives-and-opinions-of-emin.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "diogenes-laertius-the-lives-and-opinions-of-emin.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/diogenes-laertius-the-lives-and-opinions-of-emin-v1/diogenes-laertius-the-lives-and-opinions-of-emin.uk.epub",
+     "size": 922240
+    },
+    {
+     "ext": "md",
+     "name": "diogenes-laertius-the-lives-and-opinions-of-emin.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/diogenes-laertius-the-lives-and-opinions-of-emin-v1/diogenes-laertius-the-lives-and-opinions-of-emin.uk.md",
+     "size": 1673054
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Ці стислі біографії понад вісімдесяти філософів Давньої Греції зібрав Діоген Лаертський на початку третього століття. Він спирався на різноманітні джерела, які згодом було втрачено. Завдяки цьому його біографії стали неоціненним джерелом інформації про розвиток давньогрецької філософії та давньогрецької культури загалом. Більшість того, що ми знаємо про життя та інакше втрачені вчення Зенона Стоїка і Діогена Кініка, наприклад, походить із того, що Діоген Лаертський зберіг у цій книзі. Сумуючи за тим, що ми ще втратили, Монтень написав: «Мені дуже шкода, що ми не маємо дюжини Лаертських».",
+    "Палючі романи, дошкульний гумор, злостиві колючості, ніжні прояви людяності, заздрісні чвари, жахливі каламбури, софістичні парадокси, обмани на смертному одрі, підробки та політичні інтриги… поки філософи Давньої Греції розвивали свої дивовижні та проникливі філософії, вони також вели дивні й різноманітні життя — часом втілюючи свої принципи на практиці, а часом, здавалося, зневажаючи будь-які принципи.",
+    "Діоген Лаертський зібрав якомога більше біографічної інформації про цих давніх мудреців і намагався відсіяти суперечливі свідчення, щоб знайти правдиву історію. Він ділиться з нами анекдотами, дотепними зауваженнями та біографічними деталями, які розкривають людей, що стоять за філософіями, і часто додає короткий вірш власного твору, який саркастично коментує, як помер кожен філософ."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "dashiell-hammett-continental-op-stories",
    "version": 1,
