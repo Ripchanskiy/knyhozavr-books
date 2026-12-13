@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-13T17:51:11+00:00",
+ "generated_at": "2026-12-13T18:12:44+00:00",
  "books": [
+  {
+   "id": "dorothy-day-the-eleventh-virgin",
+   "version": 1,
+   "tag": "dorothy-day-the-eleventh-virgin-v1",
+   "fingerprint": "0f13e3703c258351",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/dorothy-day-the-eleventh-virgin-v1",
+   "date": "2026-12-13T18:12:44Z",
+   "title": "Одинадцята діва",
+   "author": "Дороті Дей",
+   "original": "Dorothy Day. The Eleventh Virgin",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/dorothy-day/the-eleventh-virgin",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-day-the-eleventh-virgin-v1/dorothy-day-the-eleventh-virgin.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "dorothy-day-the-eleventh-virgin.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-day-the-eleventh-virgin-v1/dorothy-day-the-eleventh-virgin.uk.epub",
+     "size": 885300
+    },
+    {
+     "ext": "md",
+     "name": "dorothy-day-the-eleventh-virgin.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-day-the-eleventh-virgin-v1/dorothy-day-the-eleventh-virgin.uk.md",
+     "size": 677330
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Хоча Дороті Дей сьогодні найбільше відома своєю релігійною миротворчою діяльністю та роллю у заснуванні католицького робітничого руху, вона провела богемну юність на Нижньому Вест-Сайді Нью-Йорка наприкінці 1910-х і на початку 1920-х років. Як редакторка радикальних соціалістичних видань, таких як The Liberator і The Masses, Дей брала участь у кількох лівих рухах, а також у протесті «мовчазних вартових» 1917 року за виборче право для жінок перед Білим домом.",
+    "«Одинадцята діва» — це напівавтобіографічний роман, розказаний очима Джун Генредді, молодої радикальної журналістки, чиє вигадане життя тісно перегукується з життєвим досвідом самої Дей, включно з її остаточним розчаруванням у богемному способі життя. Хоча згодом Дей зневажливо відгукувалася про цей твір як про «дуже погану книжку», «Одинадцята діва» передає яскраву картину радикальної контркультури Нью-Йорка початку XX століття та проливає світло на юнацькі пригоди жінки, яку згодом Папа Франциск у своїй історичній промові перед Конгресом у 2015 році похвалив за її мрію про «соціальну справедливість і права людини»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "dornford-yates-perishable-goods",
    "version": 1,
