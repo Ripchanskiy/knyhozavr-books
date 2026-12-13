@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-13T14:05:00+00:00",
+ "generated_at": "2026-12-13T14:42:18+00:00",
  "books": [
+  {
+   "id": "david-lindsay-a-voyage-to-arcturus",
+   "version": 1,
+   "tag": "david-lindsay-a-voyage-to-arcturus-v1",
+   "fingerprint": "ebff7d8936472006",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/david-lindsay-a-voyage-to-arcturus-v1",
+   "date": "2026-12-13T14:42:18Z",
+   "title": "Подорож до Арктура",
+   "author": "Девід Ліндсей",
+   "original": "David Lindsay. A Voyage to Arcturus",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/david-lindsay/a-voyage-to-arcturus",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/david-lindsay-a-voyage-to-arcturus-v1/david-lindsay-a-voyage-to-arcturus.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "david-lindsay-a-voyage-to-arcturus.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/david-lindsay-a-voyage-to-arcturus-v1/david-lindsay-a-voyage-to-arcturus.uk.epub",
+     "size": 885921
+    },
+    {
+     "ext": "md",
+     "name": "david-lindsay-a-voyage-to-arcturus.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/david-lindsay-a-voyage-to-arcturus-v1/david-lindsay-a-voyage-to-arcturus.uk.md",
+     "size": 899343
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Почувши назву «Подорож до Арктура», можна уявити собі астронавта, який пристібається в ракеті та вирушає в космос на захопливу пригоду. Але ніщо не може бути далі від того, чим насправді є ця книжка.",
+    "«Подорож» насправді є захопливою, химерною, приголомшливою та такою, що спонукає до роздумів, своєрідною «Подорожжю пілігрима», підживленою кислотою: філософською алегорією, розказаною через призму психоделічної, гендерно-змінюючої подорожі на чужу планету.",
+    "Після жахливого спіритичного сеансу головному героєві, Маскуллу, пропонують шанс на пригоду в іншому світі. Він погоджується, і читач слідує за ним його кривавим шляхом через землі, що представляють різні філософії та способи життя, коли він шукає божество цього світу, Суртура. Чи, може, Кристалмена?",
+    "«Подорож» містить фантастику, яка випереджає свій час, і її важко класифікувати як наукову фантастику чи фентезі; можна навіть сказати, що до цієї книги краще підходити як до філософського твору, ніж до прямолінійного оповідання. Це не книга для читача, який шукає просту художню літературу, а скоріше для читача, який прагне вдумливого, уявного та цілком несподіваного дослідження філософії та життя.",
+    "На десятиліття випередивши свій час, «Подорож» отримала схвалення від сучасників, таких як К. С. Льюїс і Дж. Р. Р. Толкін, а також від сучасних авторів, як-от Клайв Баркер та Алан Мур. Багато сучасних критиків вважають її шедевром літератури XX століття та твором недооціненого генія. Через століття вона має значну кількість шанувальників, надихнувши фільми, п’єси, альбоми та навіть опери, а також сучасне продовження від відомого літературного критика Гарольда Блума — єдиний художній твір, який він коли-небудь написав."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "denis-diderot-the-indiscreet-jewels-r-freeman",
    "version": 1,
