@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-13T21:16:13+00:00",
+ "generated_at": "2026-12-13T21:36:06+00:00",
  "books": [
+  {
+   "id": "dorothy-l-sayers-strong-poison",
+   "version": 1,
+   "tag": "dorothy-l-sayers-strong-poison-v1",
+   "fingerprint": "cad8cde81e693dea",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/dorothy-l-sayers-strong-poison-v1",
+   "date": "2026-12-13T21:36:06Z",
+   "title": "Сильна отрута",
+   "author": "Дороті Л. Сейєрс",
+   "original": "Dorothy L. Sayers. Strong Poison",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/dorothy-l-sayers/strong-poison",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-l-sayers-strong-poison-v1/dorothy-l-sayers-strong-poison.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "dorothy-l-sayers-strong-poison.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-l-sayers-strong-poison-v1/dorothy-l-sayers-strong-poison.uk.epub",
+     "size": 722860
+    },
+    {
+     "ext": "md",
+     "name": "dorothy-l-sayers-strong-poison.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-l-sayers-strong-poison-v1/dorothy-l-sayers-strong-poison.uk.md",
+     "size": 748691
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Лорд Пітер Вімзі, джентльмен-детектив, закоханий. На жаль, у жінку, яку ледь не засудили за вбивство.",
+    "Письменниця-криміналістка Гаррієт Вейн постала перед судом за вбивство свого колишнього коханого, письменника з радикальними поглядами на вільне кохання й атеїзм, який, здається, не дотримувався проголошених ним переконань. Він помер від отруєння миш’яком. Відомо, що Гаррієт сварилася з ним; вона бачила його в ніч отруєння; і щойно написала рукопис, де описує, як легко отруїти людину миш’яком. Лорд Пітер вірить у її невинність, але має лише кілька тижнів, щоб знайти справжнього винуватця, перш ніж її засудять і повісять.",
+    "У цьому, шостому романі про лорда Пітера Вімзі, Дороті Л. Сейєрс пропонує гумористичний погляд на англійську аристократію, прихильників вільного кохання, написання та видання детективних романів, а також на фальшивий спіритичний сеанс. Сейєрс створила образ жертви вбивства на основі свого колишнього коханого, додавши автобіографічного забарвлення історії. Вперше опублікований у 1930 році, роман неодноразово екранізувався та ставився на радіо."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "dorothy-l-sayers-clouds-of-witness",
    "version": 1,
