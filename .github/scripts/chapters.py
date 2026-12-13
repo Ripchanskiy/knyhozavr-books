@@ -78,6 +78,19 @@ def chapters(md: str) -> list[dict]:
         title = head[2].strip() if head else ""
         if title and SERVICE.search(title):
             continue
+        if not head and len(" ".join(bs)) >= SHORT:
+            # text without a heading of its own: a play or a journal in one file after its title page ("Птахи",
+            # "Щоденник року чуми") is a chapter under that title; with no title page it goes on the chapter before
+            # it. Carried on, it went into the next heading's chapter: the whole book became "Примітки".
+            heads = [HEADING.match(b) for b in carry if HEADING.match(b)]
+            if heads or not out:
+                title = heads[-1][2].strip() if heads else ""
+                out.append({"title": title, "subtitle": "", "part": "", "blocks": carry + bs,
+                            "epigraph": (len(carry), len(carry))})
+            else:
+                out[-1]["blocks"] += carry + bs
+            carry = []
+            continue
         if not head or len(" ".join(bs)) < SHORT:
             carry += bs
             continue
