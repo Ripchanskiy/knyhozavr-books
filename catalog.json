@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-13T07:07:33+00:00",
+ "generated_at": "2026-12-13T08:34:06+00:00",
  "books": [
+  {
+   "id": "d-h-lawrence-women-in-love",
+   "version": 1,
+   "tag": "d-h-lawrence-women-in-love-v1",
+   "fingerprint": "39f636d85ccf258f",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/d-h-lawrence-women-in-love-v1",
+   "date": "2026-12-13T08:34:06Z",
+   "title": "Жінки закохані",
+   "author": "Д. Г. Лоуренс",
+   "original": "D. H. Lawrence. Women in Love",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/d-h-lawrence/women-in-love",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/d-h-lawrence-women-in-love-v1/d-h-lawrence-women-in-love.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "d-h-lawrence-women-in-love.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/d-h-lawrence-women-in-love-v1/d-h-lawrence-women-in-love.uk.epub",
+     "size": 1007068
+    },
+    {
+     "ext": "md",
+     "name": "d-h-lawrence-women-in-love.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/d-h-lawrence-women-in-love-v1/d-h-lawrence-women-in-love.uk.md",
+     "size": 1801138
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Жінки закохані» — глибоке дослідження стосунків, сексуальності та суспільних умовностей в Англії початку XX століття. Дія роману, що розгортається на тлі Першої світової війни, розповідає про життя двох сестер, Урсули та Ґудрун Бранґвен, які шукають кохання, пристрасть та незалежність. Урсула, вчителька, прагне глибшого зв’язку, ніж дозволяють суспільні очікування, а Ґудрун, художниця, тяжіє до пристрасних і бурхливих стосунків. Зав’язавши романи з Рупертом Біркіним та Джеральдом Крічем, двома чоловіками з різних соціальних прошарків, роман заглиблюється в складнощі людських емоцій та боротьбу за справжню близькість у світі, позначеному суспільними обмеженнями та емоційним пригніченням.",
+    "«Жінки закохані» вийшли друком як продовження скандального роману Лоуренса «Веселка», хоча вони задумувалися як одна книга. Оскільки «Веселку» заборонили у Великій Британії на одинадцять років, роман спочатку видали в США лише для передплатників, після багаторічних зволікань. Британське видавництво Лоуренса відмовилося публікувати цей твір, і британським читачам довелося чекати понад рік, поки він нарешті вийшов у світ в Англії."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "daphne-du-maurier-short-fiction",
    "version": 1,
