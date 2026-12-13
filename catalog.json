@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-13T11:20:29+00:00",
+ "generated_at": "2026-12-13T11:55:50+00:00",
  "books": [
+  {
+   "id": "david-hume-an-enquiry-concerning-human-understan",
+   "version": 1,
+   "tag": "david-hume-an-enquiry-concerning-human-understan-v1",
+   "fingerprint": "351fce90f10ddbb8",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/david-hume-an-enquiry-concerning-human-understan-v1",
+   "date": "2026-12-13T11:55:50Z",
+   "title": "Дослідження про людське розуміння",
+   "author": "Девід Юм",
+   "original": "David Hume. An Enquiry Concerning Human Understanding",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Філософія"
+   ],
+   "source": "https://standardebooks.org/ebooks/david-hume/an-enquiry-concerning-human-understanding",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/david-hume-an-enquiry-concerning-human-understan-v1/david-hume-an-enquiry-concerning-human-understan.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "david-hume-an-enquiry-concerning-human-understan.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/david-hume-an-enquiry-concerning-human-understan-v1/david-hume-an-enquiry-concerning-human-understan.uk.epub",
+     "size": 731484
+    },
+    {
+     "ext": "md",
+     "name": "david-hume-an-enquiry-concerning-human-understan.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/david-hume-an-enquiry-concerning-human-understan-v1/david-hume-an-enquiry-concerning-human-understan.uk.md",
+     "size": 542742
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Фундаментальний текст емпіризму та скептицизму, «Дослідження про людське розуміння» всебічно розглядає природу людського пізнання, межі людського знання та роль розуму в розумінні світу. Г’юм стверджує, що наше розуміння світу ґрунтується на звичаї, звичці та досвіді, а не на чистому розумі чи вродженому знанні. Він ставить під сумнів поняття причинності, індукції та зв’язків між причиною та наслідком, стверджуючи, що наше розуміння цих взаємозв’язків базується на ймовірності та звичаї. Цей твір закладає підвалини сучасної філософії, наголошуючи на важливості емпіричних доказів і ролі людської психології у формуванні наших переконань та розуміння реальності."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "dashiell-hammett-the-maltese-falcon",
    "version": 1,
