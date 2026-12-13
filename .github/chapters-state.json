@@ -2060,6 +2060,15 @@
   "review": true,
   "tag": "dashiell-hammett-red-harvest-v1"
  },
+ "dashiell-hammett-the-dain-curse": {
+  "bytes": 1808224,
+  "chapters": 23,
+  "date": "2026-12-13",
+  "fingerprint": "58275b031cc6a31e",
+  "rel": "dashiell-hammett/the-dain-curse",
+  "review": true,
+  "tag": "dashiell-hammett-the-dain-curse-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3994579,
   "chapters": 37,
