@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-13T22:57:44+00:00",
+ "generated_at": "2026-12-13T23:05:01+00:00",
  "books": [
+  {
+   "id": "dorothy-l-sayers-whose-body",
+   "version": 1,
+   "tag": "dorothy-l-sayers-whose-body-v1",
+   "fingerprint": "3ed7657ba4e7a301",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/dorothy-l-sayers-whose-body-v1",
+   "date": "2026-12-13T23:05:01Z",
+   "title": "Чиє тіло?",
+   "author": "Дороті Л. Сейєрс",
+   "original": "Dorothy L. Sayers. Whose Body?",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/dorothy-l-sayers/whose-body",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-l-sayers-whose-body-v1/dorothy-l-sayers-whose-body.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "dorothy-l-sayers-whose-body.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-l-sayers-whose-body-v1/dorothy-l-sayers-whose-body.uk.epub",
+     "size": 587457
+    },
+    {
+     "ext": "md",
+     "name": "dorothy-l-sayers-whose-body.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-l-sayers-whose-body-v1/dorothy-l-sayers-whose-body.uk.md",
+     "size": 579157
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Чиє тіло?», опублікований 1923 року, — це перший із довгої та дуже популярної серії детективних романів, написаних Дороті Л. Сейерс і головним героєм яких є її аристократичний детектив лорд Пітер Вімзі.",
+    "У цьому романі ми знайомимося з Вімзі, його незворушним і багатогранним дворецьким Бантером та його близьким другом Чарльзом Паркером зі Скотланд-Ярду, коли вони об’єднуються, щоб розслідувати надзвичайно загадковий випадок: голе тіло чоловіка, з золотими окулярами-моноклюм, було виявлено у ванні спантеличеного мешканця квартири в Баттерсі. У книзі чимало гумору, ретельно збалансованого з похмурою реальністю вбивства.",
+    "«Чиє тіло?» було добре сприйняте після першої публікації та заклало основу для успішної кар’єри Сейерс як романістки. Загалом вона написала одинадцять романів про Вімзі, а також кілька оповідань із цими персонажами. Проте, здається, сама вона вважала, що її переклад «Божественної комедії» Данте є її найвидатнішим літературним твором."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "dorothy-m-richardson-backwater",
    "version": 1,
