@@ -2240,6 +2240,15 @@
   "review": true,
   "tag": "dorothy-l-sayers-the-unpleasantness-at-the-bello-v1"
  },
+ "dorothy-l-sayers-unnatural-death": {
+  "bytes": 2011682,
+  "chapters": 23,
+  "date": "2026-12-13",
+  "fingerprint": "2f849829ee55d2d6",
+  "rel": "dorothy-l-sayers/unnatural-death",
+  "review": true,
+  "tag": "dorothy-l-sayers-unnatural-death-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3994579,
   "chapters": 37,
