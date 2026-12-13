@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-13T14:42:18+00:00",
+ "generated_at": "2026-12-13T16:05:45+00:00",
  "books": [
+  {
+   "id": "dornford-yates-blind-corner",
+   "version": 1,
+   "tag": "dornford-yates-blind-corner-v1",
+   "fingerprint": "da4ad26412ae6141",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/dornford-yates-blind-corner-v1",
+   "date": "2026-12-13T16:05:45Z",
+   "title": "Сліпий поворот",
+   "author": "Дорнфорд Єйтс",
+   "original": "Dornford Yates. Blind Corner",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди"
+   ],
+   "source": "https://standardebooks.org/ebooks/dornford-yates/blind-corner",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dornford-yates-blind-corner-v1/dornford-yates-blind-corner.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "dornford-yates-blind-corner.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dornford-yates-blind-corner-v1/dornford-yates-blind-corner.uk.epub",
+     "size": 933161
+    },
+    {
+     "ext": "md",
+     "name": "dornford-yates-blind-corner.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dornford-yates-blind-corner-v1/dornford-yates-blind-corner.uk.md",
+     "size": 643215
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Повертаючись до Англії з тривалої відпустки у Франції, молодий Річард Чандос зупиняє свій автомобіль на узбіччі, щоб пообідати та трохи подрімати після їжі. Незабаром він прокидається від підвищених голосів, що лунають з іншого боку узбіччя; суперечка переростає у постріл, і Чандос тікає з місця події з собакою вмираючого чоловіка та таємничим посланням. За кілька тижнів Чандос і його нашвидкуруч зібрана команда знову ступають на європейський континент, маючи на меті знайти скарб, захований майже два століття тому. Єдина проблема: злочинне угруповання, до якого входить і таємничий убивця, не відстає.",
+    "Дорнфорд Єйтс уже був відомим автором легких гумористичних оповідань на початку 1920-х, але вирішив спробувати себе у написанні трилерів з «Сліпим кутом», який став першою книгою в довготривалій серії про Річарда Чандоса. Йдучи стилістичними слідами Річарда Ганнея Бучана, Чандос — заможний герой, який має достатньо коштів, щоб забезпечити все необхідне для досягнення своїх цілей. Справді, іноді здається, що його мало чим можна відрізнити від суперників у боротьбі за скарб, окрім почуття справедливості та небажання стріляти першим."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "david-lindsay-a-voyage-to-arcturus",
    "version": 1,
