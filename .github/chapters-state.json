@@ -1988,6 +1988,15 @@
   "review": true,
   "tag": "d-h-lawrence-the-lost-girl-v1"
  },
+ "d-h-lawrence-the-rainbow": {
+  "bytes": 3497167,
+  "chapters": 16,
+  "date": "2026-12-13",
+  "fingerprint": "d2b2917e861bb6fc",
+  "rel": "d-h-lawrence/the-rainbow",
+  "review": true,
+  "tag": "d-h-lawrence-the-rainbow-v1"
+ },
  "d-l-moody-the-way-to-god-and-how-to-find-it": {
   "bytes": 884263,
   "chapters": 10,
