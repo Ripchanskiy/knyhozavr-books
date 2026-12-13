@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-13T17:21:13+00:00",
+ "generated_at": "2026-12-13T17:51:11+00:00",
  "books": [
+  {
+   "id": "dornford-yates-perishable-goods",
+   "version": 1,
+   "tag": "dornford-yates-perishable-goods-v1",
+   "fingerprint": "f2a9edff5304bf9c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/dornford-yates-perishable-goods-v1",
+   "date": "2026-12-13T17:51:11Z",
+   "title": "Швидкопсувні товари",
+   "author": "Дорнфорд Єйтс",
+   "original": "Dornford Yates. Perishable Goods",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди"
+   ],
+   "source": "https://standardebooks.org/ebooks/dornford-yates/perishable-goods",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dornford-yates-perishable-goods-v1/dornford-yates-perishable-goods.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "dornford-yates-perishable-goods.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dornford-yates-perishable-goods-v1/dornford-yates-perishable-goods.uk.epub",
+     "size": 681979
+    },
+    {
+     "ext": "md",
+     "name": "dornford-yates-perishable-goods.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dornford-yates-perishable-goods-v1/dornford-yates-perishable-goods.uk.md",
+     "size": 603946
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Джонатан Менсел, керівник експедиції «Сліпий кут», став жертвою пограбування; але з його сейфа не взяли жодних грошей — лише пачку листів. Проте злодії знали, що саме шукають: листи були від дружини близького друга, і Менсел непокоїться, що їхній зміст міг викрити його слабкість перед ворогами. І справді, коли вона зникає під час кінної прогулянки, перебуваючи на відпочинку в Австрії, а потім надходить вимога викупу в пів мільйона фунтів стерлінгів, стає очевидно, хто за цим стоїть. Наступного дня Менсел разом із друзями та вірним собакою повертається на «Роллс-Ройсі» й мчить Європою з рятувальною місією.",
+    "У «Швидкопсувних товарах», дія яких відбувається через шість місяців після подій «Сліпого кута», ми знову бачимо новоспеченого багатія та професійно бездіяльного Річарда Чендоса й друзів, які знову протистоять неперевершеній Роуз Нобл. Дорнфорд Єйтс, окрилений успіхом свого першого роману про Чендоса, знову зводить тих самих персонажів разом, але цього разу героїв мотивує не гроші, а кохання. Багато тих самих тем знову відвідуються: боротьба проти могутнього ворога, відчайдушні втечі з неможливих ситуацій і, звісно, великі маєтки Австрії, які майже є персонажами самі по собі."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "dorothy-canfield-fisher-the-homemaker",
    "version": 1,
