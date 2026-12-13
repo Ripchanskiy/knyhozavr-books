@@ -2069,6 +2069,15 @@
   "review": true,
   "tag": "dashiell-hammett-the-dain-curse-v1"
  },
+ "dashiell-hammett-the-maltese-falcon": {
+  "bytes": 1720338,
+  "chapters": 20,
+  "date": "2026-12-13",
+  "fingerprint": "f5777038de8c9112",
+  "rel": "dashiell-hammett/the-maltese-falcon",
+  "review": true,
+  "tag": "dashiell-hammett-the-maltese-falcon-v1"
+ },
  "david-garnett-lady-into-fox": {
   "bytes": 383937,
   "chapters": 1,
