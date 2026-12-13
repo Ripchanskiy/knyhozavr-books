@@ -1997,6 +1997,15 @@
   "review": true,
   "tag": "d-h-lawrence-the-rainbow-v1"
  },
+ "d-h-lawrence-women-in-love": {
+  "bytes": 4013923,
+  "chapters": 31,
+  "date": "2026-12-13",
+  "fingerprint": "39f636d85ccf258f",
+  "rel": "d-h-lawrence/women-in-love",
+  "review": true,
+  "tag": "d-h-lawrence-women-in-love-v1"
+ },
  "d-l-moody-the-way-to-god-and-how-to-find-it": {
   "bytes": 889003,
   "chapters": 10,
