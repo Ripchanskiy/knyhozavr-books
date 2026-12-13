@@ -2033,6 +2033,15 @@
   "review": true,
   "tag": "daniel-defoe-moll-flanders-v1"
  },
+ "daphne-du-maurier-short-fiction": {
+  "bytes": 519034,
+  "chapters": 7,
+  "date": "2026-12-13",
+  "fingerprint": "d76199f0e7454278",
+  "rel": "daphne-du-maurier/short-fiction",
+  "review": true,
+  "tag": "daphne-du-maurier-short-fiction-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3977041,
   "chapters": 37,
