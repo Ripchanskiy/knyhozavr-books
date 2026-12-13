@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-13T08:34:06+00:00",
+ "generated_at": "2026-12-13T09:22:57+00:00",
  "books": [
+  {
+   "id": "dashiell-hammett-red-harvest",
+   "version": 1,
+   "tag": "dashiell-hammett-red-harvest-v1",
+   "fingerprint": "609a04dbc24a1d29",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/dashiell-hammett-red-harvest-v1",
+   "date": "2026-12-13T09:22:57Z",
+   "title": "Червоний жнива",
+   "author": "Дашієл Гемет",
+   "original": "Dashiell Hammett. Red Harvest",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/dashiell-hammett/red-harvest",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dashiell-hammett-red-harvest-v1/dashiell-hammett-red-harvest.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "dashiell-hammett-red-harvest.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dashiell-hammett-red-harvest-v1/dashiell-hammett-red-harvest.uk.epub",
+     "size": 685421
+    },
+    {
+     "ext": "md",
+     "name": "dashiell-hammett-red-harvest.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dashiell-hammett-red-harvest-v1/dashiell-hammett-red-harvest.uk.md",
+     "size": 581716
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Континентальний Оп, безіменний детектив, що полюбляє випити та швидко стріляє, прибуває до Персонвіля, який його мешканці називають «Отруєнним містом», у відповідь на прохання місцевого газетного видавця Дональда Вілссона. Але щойно Оп прибуває, Вілссона холоднокровно вбивають. Оп починає розслідувати вбивство, але потрапляє в глибоку мережу влади, корупції та брехні, що лежить в основі цього суворого та жорстокого містечка.",
+    "«Червоний жнива» вперше було опубліковано як серію оповідань у журналі Black Mask, перш ніж Геммет переписав їх і зв’язав разом, щоб створити цю новелізацію. Тому це перший роман, у якому фігурує Континентальний Оп, більший за життя персонаж, що згодом став прототипом для кожного жорсткого, емоційно пригніченого, капелюхоносного детектива, який коли-небудь з’являвся в медіа.",
+    "Вплив роману був широко визнаний: журнал Time включив його до списку 100 найкращих романів з 1923 по 2005 рік, а письменники протягом століття продовжують розвивати стереотип, створений Континентальним Опом."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "d-h-lawrence-women-in-love",
    "version": 1,
