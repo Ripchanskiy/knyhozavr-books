@@ -2294,6 +2294,15 @@
   "review": true,
   "tag": "dorothy-m-richardson-interim-v1"
  },
+ "dorothy-m-richardson-oberland": {
+  "bytes": 973420,
+  "chapters": 10,
+  "date": "2026-12-13",
+  "fingerprint": "fa93d193b9a2e08d",
+  "rel": "dorothy-m-richardson/oberland",
+  "review": true,
+  "tag": "dorothy-m-richardson-oberland-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3994579,
   "chapters": 37,
