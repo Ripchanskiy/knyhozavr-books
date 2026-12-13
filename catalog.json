@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-13T05:05:17+00:00",
+ "generated_at": "2026-12-13T05:29:13+00:00",
  "books": [
+  {
+   "id": "d-l-moody-the-way-to-god-and-how-to-find-it",
+   "version": 1,
+   "tag": "d-l-moody-the-way-to-god-and-how-to-find-it-v1",
+   "fingerprint": "492c9bb07991c2b5",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/d-l-moody-the-way-to-god-and-how-to-find-it-v1",
+   "date": "2026-12-13T05:29:13Z",
+   "title": "Шлях до Бога і як його знайти",
+   "author": "Д. Л. Муді",
+   "original": "D. L. Moody. The Way to God and How to Find It",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/d-l-moody/the-way-to-god-and-how-to-find-it",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/d-l-moody-the-way-to-god-and-how-to-find-it-v1/d-l-moody-the-way-to-god-and-how-to-find-it.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "d-l-moody-the-way-to-god-and-how-to-find-it.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/d-l-moody-the-way-to-god-and-how-to-find-it-v1/d-l-moody-the-way-to-god-and-how-to-find-it.uk.epub",
+     "size": 732114
+    },
+    {
+     "ext": "md",
+     "name": "d-l-moody-the-way-to-god-and-how-to-find-it.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/d-l-moody-the-way-to-god-and-how-to-find-it-v1/d-l-moody-the-way-to-god-and-how-to-find-it.uk.md",
+     "size": 369390
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Д. Л. Муді був американським проповідником та євангелістом, чия діяльність в урбаністичному відродженському русі кінця XIX століття зробила його одним із найпопулярніших англомовних проповідників у світі. Як і багато його книг, «Шлях до Бога і як його знайти» було написано з євангелізаційною метою — представити християнство, як його розумів Муді, якомога ширшій аудиторії. Використовуючи просту мову, зрозумілу не лише освіченій еліті, а й пересічній людині, Муді створив твір релігійної літератури, який був незвично доступним для своєї епохи.",
+    "«Шлях до Бога і як його знайти» — це збірка проповідей, виголошених Муді під час його подорожей світом, які разом утворюють дорожню карту для розуміння християнства згідно з теологічною перспективою Муді. Більша частина книги зосереджена на тому, як невіруючий може стати християнином, наводячи приклади зі Святого Письма та пов’язуючи їх зі знайомими прикладами й анекдотами, щоб текст залишався доступним. Останній розділ звернений до «відступників», або християн, які більше не активно живуть своєю вірою, і про те, як вони можуть знову відкрити шлях до Бога.",
+    "Теологія, викладена Муді в цій книзі, є відверто неконфесійною за своєю природою, спираючись на конкретні приклади в Біблії для підтвердження своїх положень, а не на історію чи традиції будь-якої окремої церкви чи деномінації — філософія, яка мала значний вплив на американське євангельське християнство."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "d-h-lawrence-sons-and-lovers",
    "version": 1,
