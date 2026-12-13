@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-13T05:32:05+00:00",
+ "generated_at": "2026-12-13T05:51:33+00:00",
  "books": [
+  {
+   "id": "daisy-ashford-the-young-visiters",
+   "version": 1,
+   "tag": "daisy-ashford-the-young-visiters-v1",
+   "fingerprint": "01d5240968de053b",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/daisy-ashford-the-young-visiters-v1",
+   "date": "2026-12-13T05:51:33Z",
+   "title": "Юні відвідувачі",
+   "author": "Дейзі Ешфорд",
+   "original": "Daisy Ashford. The Young Visiters",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман",
+    "Гумор",
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/daisy-ashford/the-young-visiters",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/daisy-ashford-the-young-visiters-v1/daisy-ashford-the-young-visiters.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "daisy-ashford-the-young-visiters.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/daisy-ashford-the-young-visiters-v1/daisy-ashford-the-young-visiters.uk.epub",
+     "size": 509423
+    },
+    {
+     "ext": "md",
+     "name": "daisy-ashford-the-young-visiters.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/daisy-ashford-the-young-visiters-v1/daisy-ashford-the-young-visiters.uk.md",
+     "size": 154304
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Дейзі Ешфорд було лише дев’ять років, коли вона написала (точніше, олівцем накреслила) «Молоді візитери» у своєму зошиті. Вже дорослою вона знайшла рукопис разом з іншими дитячими творами та показала їх своїм літературним друзям, щоб ті посміялися. Їм так сподобалось, що вони передавали їх по колу. Несподіваним результатом стала видавнича угода, а передмову до книги написав Дж. М. Баррі, творець Пітера Пена. Книга була настільки дотепною, що дехто припустив, ніби Баррі сам її написав як витончений розіграш.",
+    "«Героєм» оповіді є Альфред Солтіна, ввічливий, але незграбний чоловік, який сподівається перейняти звичаї еліти. Він закоханий у молодшу жінку, Етель, але невдовзі між ним і його другом Бернардом виникає любовний трикутник. Персонажі відвідують «сумшузні» бали, зупиняються в розкішних «компартментах» і носять вишукані «ґет апи», все це відтворено в оригінальному дитячому правописі Ешфорд. Оповідь читається як пастиш вищого світу і навіть як пародія на вікторіанський роман.",
+    "«Молоді візитери» були опубліковані 1919 року і лише за цей рік були перевидані вісімнадцять разів. За ними були створені п’єса, мюзикл і кілька кіноадаптацій. Інші дитячі твори Ешфорд були опубліковані пізніше, зокрема короткий роман «Дочка ката», який вона вважала своїм найкращим твором. Вже дорослою вона не продовжувала писати."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "d-h-lawrence-the-rainbow",
    "version": 1,
