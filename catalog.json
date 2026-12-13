@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-13T18:12:44+00:00",
+ "generated_at": "2026-12-13T19:36:32+00:00",
  "books": [
+  {
+   "id": "dorothy-l-sayers-robert-eustace-the-documents-in",
+   "version": 1,
+   "tag": "dorothy-l-sayers-robert-eustace-the-documents-in-v1",
+   "fingerprint": "2ae9b4d292fd2726",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/dorothy-l-sayers-robert-eustace-the-documents-in-v1",
+   "date": "2026-12-13T19:36:32Z",
+   "title": "Документи у справі",
+   "author": "Дороті Л. Сейерс, Роберт Юстейс",
+   "original": "Dorothy L. Sayers, Robert Eustace. The Documents in the Case",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/dorothy-l-sayers_robert-eustace/the-documents-in-the-case",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-l-sayers-robert-eustace-the-documents-in-v1/dorothy-l-sayers-robert-eustace-the-documents-in.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "dorothy-l-sayers-robert-eustace-the-documents-in.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-l-sayers-robert-eustace-the-documents-in-v1/dorothy-l-sayers-robert-eustace-the-documents-in.uk.epub",
+     "size": 721942
+    },
+    {
+     "ext": "md",
+     "name": "dorothy-l-sayers-robert-eustace-the-documents-in.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-l-sayers-robert-eustace-the-documents-in-v1/dorothy-l-sayers-robert-eustace-the-documents-in.uk.md",
+     "size": 733528
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У домі Джорджа Гаррісона та його молодої дружини з’являються нові пожильці — письменник і художник, які, втім, по-різному впливають на домашню прислугу Гаррісонів. Син містера Гаррісона від першого шлюбу, інженер, що працює в Центральній Африці, отримує листи від батька (також інженера і самоука-кулінара), які набувають нового значення після трагічного випадку.",
+    "На час зародження ідеї «Документів у справі» Дороті Сейєрс уже здобула славу як авторка романів про лорда Пітера Вімзі. Навесні 1928 року вона познайомилася з доктором Юстейсом Бартоном, лікарем, який уже написав декілька медичних детективів під псевдонімом «Роберт Юстейс». Бартон запропонував наукову ідею для сюжету і запропонував їм співпрацю. З огляду на власний інтерес до науки та її перетину з філософськими питаннями і життям віри, Сейєрс з ентузіазмом підтримала цю пропозицію.",
+    "Форма цієї книги є відходом від звичного для Сейєрс. Епістолярний роман — дуже давній жанр, але він зобов’язав Сейєрс до незвичної, проте потенційно творчої форми. Перший з «документів» датується приблизно часом, коли почалася їхня співпраця, тож часова лінія сюжету не надто відрізняється від «реального часу» їхнього писання. Науковий елемент — важливий внесок Бартона — відіграє центральну роль в історії. Разом Сейєрс і Бартон проводили хімічні експерименти, щоб забезпечити достовірність цього елементу сюжету.",
+    "Попри ентузіазм Сейєрс щодо концепції та співпраці, вона залишилася з жалем через кінцевий результат, не в останню чергу через заперечення, висловлені щодо науки, на якій ґрунтувалося розв’язання. Наприкінці 1932 року доктор Бартон зміг розвіяти ці сумніви, і їхнє рішення було виправдане. Тим часом епістолярна форма надає нового виміру спробам читача розгадати таємницю, а потужне опрацювання Сейєрс великих тем натякає на траєкторію до деяких її пізніших робіт."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "dorothy-day-the-eleventh-virgin",
    "version": 1,
