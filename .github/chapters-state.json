@@ -2285,6 +2285,15 @@
   "review": true,
   "tag": "dorothy-m-richardson-honeycomb-v1"
  },
+ "dorothy-m-richardson-interim": {
+  "bytes": 1254896,
+  "chapters": 11,
+  "date": "2026-12-13",
+  "fingerprint": "82ec318781214adf",
+  "rel": "dorothy-m-richardson/interim",
+  "review": true,
+  "tag": "dorothy-m-richardson-interim-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3994579,
   "chapters": 37,
