@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T14:59:40+00:00",
+ "generated_at": "2026-12-14T15:22:46+00:00",
  "books": [
+  {
+   "id": "e-nesbit-the-story-of-the-treasure-seekers",
+   "version": 1,
+   "tag": "e-nesbit-the-story-of-the-treasure-seekers-v1",
+   "fingerprint": "a984732908452f50",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/e-nesbit-the-story-of-the-treasure-seekers-v1",
+   "date": "2026-12-14T15:22:46Z",
+   "title": "Історія шукачів скарбів",
+   "author": "Е. Несбіт",
+   "original": "E. Nesbit. The Story of the Treasure Seekers",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/e-nesbit/the-story-of-the-treasure-seekers",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-nesbit-the-story-of-the-treasure-seekers-v1/e-nesbit-the-story-of-the-treasure-seekers.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "e-nesbit-the-story-of-the-treasure-seekers.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-nesbit-the-story-of-the-treasure-seekers-v1/e-nesbit-the-story-of-the-treasure-seekers.uk.epub",
+     "size": 630970
+    },
+    {
+     "ext": "md",
+     "name": "e-nesbit-the-story-of-the-treasure-seekers.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-nesbit-the-story-of-the-treasure-seekers-v1/e-nesbit-the-story-of-the-treasure-seekers.uk.md",
+     "size": 485157
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Це історія про шістьох дітей Бестаблів: Дору, Освальда, Дікі, Еліс, Ноеля та маленького Горація Октавіуса, якого всі кличуть Г. О. Через трагічну смерть матері та втечу ділового партнера батька з грошима, стародавній і найшляхетніший дім Бестаблів, як люблять називати його діти, занепав. Щоб відновити родинне багатство, кмітливі брати та сестри вирушають на пошуки скарбів; але чи то копають золото в саду, чи то намагаються відкрити бізнес із хересом, їхні пошуки скарбів завжди призводять до неприємностей.",
+    "«Історія шукачів скарбів» був першим дитячим романом, написаним Едіт Несбіт, і сьогодні він є одним із найвідоміших її творів. Історії про дітей Бестаблів вперше публікувалися між 1894 та 1899 роками в різних періодичних виданнях. Для однотомного видання 1899 року порядок історій було змінено, а кілька з них зазнали значного переписування. Цей та її пізніші романи надихнули багатьох пізніших письменників англійської дитячої літератури, серед них К. С. Льюїса, який згадує дітей Бестаблів у «Племіннику чаклуна».",
+    "«Історія шукачів скарбів» породила два продовження: «Хочухи» у 1901 році та «Нові шукачі скарбів» у 1904 році."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "e-nesbit-the-story-of-the-amulet",
    "version": 1,
