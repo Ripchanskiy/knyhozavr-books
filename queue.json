@@ -1,0 +1,178 @@
+{
+ "format": 1,
+ "every": 60,
+ "running": [
+  {
+   "id": "e-m-forster-howards-end",
+   "title": "Howards End",
+   "author": "E. M. Forster",
+   "percent": 0
+  },
+  {
+   "id": "e-m-forster-where-angels-fear-to-tread",
+   "title": "Where Angels Fear to Tread",
+   "author": "E. M. Forster",
+   "percent": 62
+  },
+  {
+   "id": "e-nesbit-beautiful-stories-from-shakespeare",
+   "title": "Beautiful Stories from Shakespeare",
+   "author": "E. Nesbit",
+   "percent": 2
+  }
+ ],
+ "next": [
+  {
+   "id": "e-nesbit-five-children-and-it",
+   "title": "Five Children and It",
+   "author": "E. Nesbit"
+  },
+  {
+   "id": "e-nesbit-hardings-luck",
+   "title": "Harding’s Luck",
+   "author": "E. Nesbit"
+  },
+  {
+   "id": "e-nesbit-the-enchanted-castle",
+   "title": "The Enchanted Castle",
+   "author": "E. Nesbit"
+  },
+  {
+   "id": "e-nesbit-the-house-of-arden",
+   "title": "The House of Arden",
+   "author": "E. Nesbit"
+  },
+  {
+   "id": "e-nesbit-the-magic-city",
+   "title": "The Magic City",
+   "author": "E. Nesbit"
+  },
+  {
+   "id": "e-nesbit-the-phoenix-and-the-carpet",
+   "title": "The Phoenix and the Carpet",
+   "author": "E. Nesbit"
+  },
+  {
+   "id": "e-nesbit-the-railway-children",
+   "title": "The Railway Children",
+   "author": "E. Nesbit"
+  },
+  {
+   "id": "e-nesbit-the-story-of-the-amulet",
+   "title": "The Story of the Amulet",
+   "author": "E. Nesbit"
+  },
+  {
+   "id": "e-nesbit-the-story-of-the-treasure-seekers",
+   "title": "The Story of the Treasure Seekers",
+   "author": "E. Nesbit"
+  },
+  {
+   "id": "e-nesbit-wet-magic",
+   "title": "Wet Magic",
+   "author": "E. Nesbit"
+  },
+  {
+   "id": "e-pauline-johnson-legends-of-vancouver",
+   "title": "Legends of Vancouver",
+   "author": "E. Pauline Johnson"
+  },
+  {
+   "id": "e-phillips-oppenheim-the-great-impersonation",
+   "title": "The Great Impersonation",
+   "author": "E. Phillips Oppenheim"
+  },
+  {
+   "id": "e-r-eddison-styrbiorn-the-strong",
+   "title": "Styrbiorn the Strong",
+   "author": "E. R. Eddison"
+  },
+  {
+   "id": "e-r-eddison-the-worm-ouroboros",
+   "title": "The Worm Ouroboros",
+   "author": "E. R. Eddison"
+  },
+  {
+   "id": "e-w-hornung-a-thief-in-the-night",
+   "title": "A Thief in the Night",
+   "author": "E. W. Hornung"
+  },
+  {
+   "id": "e-w-hornung-the-amateur-cracksman",
+   "title": "The Amateur Cracksman",
+   "author": "E. W. Hornung"
+  },
+  {
+   "id": "e-w-hornung-the-black-mask",
+   "title": "The Black Mask",
+   "author": "E. W. Hornung"
+  },
+  {
+   "id": "earl-derr-biggers-behind-that-curtain",
+   "title": "Behind That Curtain",
+   "author": "Earl Derr Biggers"
+  },
+  {
+   "id": "earl-derr-biggers-the-chinese-parrot",
+   "title": "The Chinese Parrot",
+   "author": "Earl Derr Biggers"
+  },
+  {
+   "id": "earl-derr-biggers-the-house-without-a-key",
+   "title": "The House Without a Key",
+   "author": "Earl Derr Biggers"
+  },
+  {
+   "id": "edgar-lee-masters-spoon-river-anthology",
+   "title": "Spoon River Anthology",
+   "author": "Edgar Lee Masters"
+  },
+  {
+   "id": "edgar-rice-burroughs-a-fighting-man-of-mars",
+   "title": "A Fighting Man of Mars",
+   "author": "Edgar Rice Burroughs"
+  },
+  {
+   "id": "edgar-rice-burroughs-a-princess-of-mars",
+   "title": "A Princess of Mars",
+   "author": "Edgar Rice Burroughs"
+  },
+  {
+   "id": "edgar-rice-burroughs-at-the-earths-core",
+   "title": "At the Earth’s Core",
+   "author": "Edgar Rice Burroughs"
+  },
+  {
+   "id": "edgar-rice-burroughs-beyond-thirty",
+   "title": "Beyond Thirty",
+   "author": "Edgar Rice Burroughs"
+  },
+  {
+   "id": "edgar-rice-burroughs-jungle-tales-of-tarzan",
+   "title": "Jungle Tales of Tarzan",
+   "author": "Edgar Rice Burroughs"
+  },
+  {
+   "id": "edgar-rice-burroughs-pellucidar",
+   "title": "Pellucidar",
+   "author": "Edgar Rice Burroughs"
+  },
+  {
+   "id": "edgar-rice-burroughs-pirates-of-venus",
+   "title": "Pirates of Venus",
+   "author": "Edgar Rice Burroughs"
+  },
+  {
+   "id": "edgar-rice-burroughs-tarzan-and-the-ant-men",
+   "title": "Tarzan and the Ant Men",
+   "author": "Edgar Rice Burroughs"
+  },
+  {
+   "id": "edgar-rice-burroughs-tarzan-and-the-golden-lion",
+   "title": "Tarzan and the Golden Lion",
+   "author": "Edgar Rice Burroughs"
+  }
+ ],
+ "waiting": 72,
+ "generated_at": "2026-12-14T08:20:13+00:00"
+}
