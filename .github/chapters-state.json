@@ -2501,6 +2501,24 @@
   "review": true,
   "tag": "e-nesbit-the-enchanted-castle-v1"
  },
+ "e-nesbit-the-house-of-arden": {
+  "bytes": 1638407,
+  "chapters": 14,
+  "date": "2026-12-14",
+  "fingerprint": "0cb05080a60b65d9",
+  "rel": "e-nesbit/the-house-of-arden",
+  "review": true,
+  "tag": "e-nesbit-the-house-of-arden-v1"
+ },
+ "e-nesbit-the-magic-city": {
+  "bytes": 1352078,
+  "chapters": 12,
+  "date": "2026-12-14",
+  "fingerprint": "893bfe691cf28037",
+  "rel": "e-nesbit/the-magic-city",
+  "review": true,
+  "tag": "e-nesbit-the-magic-city-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
