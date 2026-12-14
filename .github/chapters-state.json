@@ -2384,6 +2384,15 @@
   "review": true,
   "tag": "e-e-smith-triplanetary-v1"
  },
+ "e-f-knight-the-cruise-of-the-alerte": {
+  "bytes": 1787022,
+  "chapters": 22,
+  "date": "2026-12-14",
+  "fingerprint": "f6ef8411bb338439",
+  "rel": "e-f-knight/the-cruise-of-the-alerte",
+  "review": true,
+  "tag": "e-f-knight-the-cruise-of-the-alerte-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3994579,
   "chapters": 37,
