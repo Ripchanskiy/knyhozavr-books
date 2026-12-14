@@ -2672,6 +2672,15 @@
   "review": true,
   "tag": "edgar-rice-burroughs-a-princess-of-mars-v1"
  },
+ "edgar-rice-burroughs-at-the-earths-core": {
+  "bytes": 1291953,
+  "chapters": 16,
+  "date": "2026-12-14",
+  "fingerprint": "4863d8d10b0c9618",
+  "rel": "edgar-rice-burroughs/at-the-earths-core",
+  "review": true,
+  "tag": "edgar-rice-burroughs-at-the-earths-core-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
