@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T10:02:05+00:00",
+ "generated_at": "2026-12-14T10:03:24+00:00",
  "books": [
+  {
+   "id": "e-nesbit-beautiful-stories-from-shakespeare",
+   "version": 1,
+   "tag": "e-nesbit-beautiful-stories-from-shakespeare-v1",
+   "fingerprint": "6cbf27d9e7b2cbe4",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/e-nesbit-beautiful-stories-from-shakespeare-v1",
+   "date": "2026-12-14T10:03:24Z",
+   "title": "Прекрасні історії з Шекспіра",
+   "author": "Е. Несбіт",
+   "original": "E. Nesbit. Beautiful Stories from Shakespeare",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/e-nesbit/beautiful-stories-from-shakespeare",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-nesbit-beautiful-stories-from-shakespeare-v1/e-nesbit-beautiful-stories-from-shakespeare.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "e-nesbit-beautiful-stories-from-shakespeare.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-nesbit-beautiful-stories-from-shakespeare-v1/e-nesbit-beautiful-stories-from-shakespeare.uk.epub",
+     "size": 742075
+    },
+    {
+     "ext": "md",
+     "name": "e-nesbit-beautiful-stories-from-shakespeare.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-nesbit-beautiful-stories-from-shakespeare-v1/e-nesbit-beautiful-stories-from-shakespeare.uk.md",
+     "size": 412940
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Дві молоді пари, загублені в зачарованому лісі, стають пішаками в суперечках між сварячимися феями. Маг і його дочка розважають відвідувачів, яких він навмисно занапастив на своєму зачарованому острові. Король нерівномірно ділить свої землі між трьома доньками, залежно від того, як добре вони йому догоджають. Пророцтво відьом штовхає шотландського генерала на трагічний шлях.",
+    "«Прекрасні історії з Шекспіра» — це збірка переказів двадцяти п’єс Вільяма Шекспіра, зроблених відомою дитячою письменницею Е. Несбіт. Кожна п’єса зведена до її основної сюжетної лінії та розказана простою мовою, зрозумілою дітям. Хоча деякі цитати з Шекспіра збережено, акцент робиться на історіях, а не на мові. До збірки увійшли тринадцять комедій і сім трагедій, але жодної з історичних драм.",
+    "До 1907 року Несбіт була вже відомою завдяки дитячим романам, таким як «П’ятеро дітей і Воно» та «Діти залізниці». Ця збірка є розширеною версією видання 1897 року «Шекспір для дітей», яке переказувало дванадцять цих п’єс. Вона продовжує традицію прозових переказів для дітей, започатковану Чарльзом та Мері Лембами у їхніх «Казках із Шекспіра» 1807 року."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "e-nesbit-five-children-and-it",
    "version": 1,
