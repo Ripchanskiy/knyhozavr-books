@@ -2636,6 +2636,15 @@
   "review": true,
   "tag": "earl-derr-biggers-behind-that-curtain-v1"
  },
+ "earl-derr-biggers-the-house-without-a-key": {
+  "bytes": 2214838,
+  "chapters": 23,
+  "date": "2026-12-14",
+  "fingerprint": "bcdc3f907487903e",
+  "rel": "earl-derr-biggers/the-house-without-a-key",
+  "review": true,
+  "tag": "earl-derr-biggers-the-house-without-a-key-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
