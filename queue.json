@@ -6,19 +6,19 @@
    "id": "e-phillips-oppenheim-the-great-impersonation",
    "title": "The Great Impersonation",
    "author": "E. Phillips Oppenheim",
-   "percent": 40
+   "percent": 90
   },
   {
    "id": "e-r-eddison-the-worm-ouroboros",
    "title": "The Worm Ouroboros",
    "author": "E. R. Eddison",
-   "percent": 18
+   "percent": 63
   },
   {
    "id": "e-w-hornung-a-thief-in-the-night",
    "title": "A Thief in the Night",
    "author": "E. W. Hornung",
-   "percent": 1
+   "percent": 95
   }
  ],
  "next": [
@@ -174,5 +174,5 @@
   }
  ],
  "waiting": 56,
- "generated_at": "2026-12-14T16:12:31+00:00"
+ "generated_at": "2026-12-14T17:15:26+00:00"
 }
