@@ -281,6 +281,18 @@ button.btn { font: inherit; font-weight: 600; }
 .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-text); }
 .chip.more { background: transparent; border-color: var(--accent); color: var(--accent); font-weight: 600; }
 .chip.more:hover { background: var(--panel); }
+/* every author, by surname, folded behind the "Автори" button in the genres' row */
+.authors-box { margin: 0 0 20px; padding: 18px 20px; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; scroll-margin-top: 16px; }
+.letters { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; }
+.letters button { min-width: 34px; min-height: 34px; padding: 4px 8px; font: 600 14px/1 system-ui, sans-serif; color: var(--accent); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; cursor: pointer; }
+.letters button:hover { border-color: var(--accent); }
+.author-cols { columns: 4 220px; column-gap: 32px; }
+.author-cols h4 { margin: 14px 0 4px; font: 700 20px/1.2 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; color: var(--accent); break-after: avoid; scroll-margin-top: 16px; }
+.author-cols h4:first-child { margin-top: 0; }
+.author-cols p { margin: 0; padding: 3px 0; break-inside: avoid; font-size: 15px; }
+.author-cols p a { color: var(--text); text-decoration: none; }
+.author-cols p a:hover { color: var(--accent); text-decoration: underline; }
+.author-cols small { color: var(--muted); }
 .more-intro {
   display: none; font: inherit; font-size: 15px; font-weight: 600; color: var(--accent); background: none; border: 0;
   padding: 10px 0; min-height: 44px; cursor: pointer; text-decoration: underline; text-underline-offset: 3px;
@@ -410,6 +422,10 @@ footer nav a:hover { color: var(--accent); }
   .cat-toggle[aria-expanded="true"] { border-color: var(--accent); }
   .cat-toggle:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
   .cat-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 8px; }
+  .cats .authors-toggle { margin-top: 8px; }
+  .authors-box { padding: 14px 16px; }
+  .author-cols { columns: 1; }
+  .authors-box .letters { display: none; } /* phone: the letters took a screen of their own; the list scrolls */
   .cat-list .chip { width: 100%; border-radius: 10px; text-align: left; padding: 8px 12px; }
   .search-row .search { flex-basis: 100%; }
   .sort { margin-left: 0; width: 100%; }
@@ -448,6 +464,7 @@ footer nav a:hover { color: var(--accent); }
         <div class="actions">
           <a class="btn secondary tg" hidden data-tg target="_blank" rel="noopener"><svg class="tg-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#229ED9"/><path fill="#fff" transform="translate(2.6 3.2) scale(.78)" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>Нові книжки в Telegram</a>
           <a class="btn secondary" href="/join/">🤝 Долучитися до вичитки</a>
+          <a class="btn secondary" href="/progress/">📈 Що перекладаємо</a>
           <button class="btn secondary" type="button" disabled title="Незабаром: українська класика в суспільному надбанні англійською, для читачів у всьому світі">🇬🇧 Українська класика англійською</button>
         </div>
       </div>
@@ -457,6 +474,7 @@ footer nav a:hover { color: var(--accent); }
           <p><a href="https://insait.ai/insait-launches-the-first-ai-chat-in-ukrainian-for-more-than-40-million-users/" target="_blank" rel="noopener">MamayLM</a> від інституту INSAIT — мовна модель, створена спеціально для української. Вона передає
             не лише зміст, а й стиль, тож навіть художній текст звучить живо, а не як дослівний машинний переклад.</p>
           <p>Та це не професійний літературний переклад: трапляються помилки й неоковирні фрази.</p>
+          <p>Тому на сторінці кожної книжки видно, яка модель її переклала і чи її вже вичитали люди.</p>
         </div>
         <div>
           <h3><span aria-hidden="true">📚</span> Що тут є</h3>
@@ -464,11 +482,14 @@ footer nav a:hover { color: var(--accent); }
             Оригінали переважно зі Standard Ebooks.</p>
           <p>EPUB і MD, без реєстрації й реклами. Переклади в суспільному надбанні: читайте, діліться,
             використовуйте як завгодно.</p>
+          <p><a href="/progress/">Що перекладаємо зараз і що на черзі</a>. Бракує якоїсь книжки? <a href="/progress/#suggest">Запропонуйте її</a>.</p>
         </div>
         <div>
           <h3><span aria-hidden="true">✍️</span> Вичитка</h3>
           <p>Люди читають переклад абзац за абзацем і виправляють помилки, редактор схвалює правки, і книжка
             виходить новою версією.</p>
+          <p>Цілу книжку брати не обов'язково: можна вичитати хоч один розділ. А помилку, помічену під час читання,
+            виділіть у тексті й натисніть «✎ Помилка?».</p>
           <p id="join-note"><a href="/join/">Як це працює, на прикладі</a>. Хочете вичитувати? Напишіть на <a href="mailto:hello@knyhozavr.org?subject=%D0%92%D0%BE%D0%BB%D0%BE%D0%BD%D1%82%D0%B5%D1%80%D1%81%D1%82%D0%B2%D0%BE%20%D0%B2%20%D0%9A%D0%BD%D0%B8%D0%B3%D0%BE%D0%B7%D0%B0%D0%B2%D1%80%D1%96">hello@knyhozavr.org</a>.</p>
         </div>
       </div>
@@ -491,6 +512,7 @@ footer nav a:hover { color: var(--accent); }
       </div>
     </div>
     <div class="cats" id="cats" role="group" aria-label="Категорії" hidden></div>
+    <section class="authors-box" id="authors" aria-label="Усі автори" hidden></section>
     <p class="found" id="found" aria-live="polite"></p>
     <ul class="who" id="who" aria-label="Автори" hidden></ul>
     <div id="books">
@@ -811,7 +833,7 @@ function readRoute() {
 }
 
 function openAuthor(slug) {
-  only = ""; author = slug;
+  only = ""; author = slug; authorsOpen = false;
   document.getElementById("q").value = "";
   category = "";
   history.pushState(null, "", authorUrl(slug));
@@ -1009,10 +1031,13 @@ function tier(v) {
 function render(books) {
   allBooks = [...books].sort((a, b) => tier(a.versions[0]) - tier(b.versions[0])
     || b.versions[0].date - a.versions[0].date);
+  authorIndex = null; // the books changed: the authors' list is made anew when shown
+  document.getElementById("authors").replaceChildren();
   readRoute();
   renderCategories();
   document.getElementById("search-box").hidden = allBooks.length < 2; // nothing to search among 0–1 books
   show();
+  if (location.hash === "#authors") requestAnimationFrame(() => document.getElementById("authors").scrollIntoView());
 }
 
 function show() {
@@ -1034,6 +1059,7 @@ function show() {
   const narrow = Boolean(author || only);
   document.getElementById("search-box").hidden = narrow || allBooks.length < 2;
   document.getElementById("cats").hidden = narrow || Number(document.getElementById("cats").dataset.genres) < 2;
+  syncAuthors();
   document.getElementById("list-title").textContent = "Книжки";
   document.getElementById("list-title").classList.remove("named");
   document.getElementById("sort-box").hidden = narrow || allBooks.length < 2;
@@ -1295,7 +1321,8 @@ function renderCategories() {
     });
     const list = catsOpen ? el("div", { class: "cat-list", id: "cat-list" },
       chip("", `Усі · ${allBooks.length}`), ...sorted.map(([c, n]) => chip(c, `${c} · ${n}`))) : null;
-    return box.replaceChildren(toggle, ...(list ? [list] : []));
+    box.replaceChildren(toggle, ...(list ? [list] : []), authorsToggle(true));
+    return syncAuthors();
   }
   // folded: the biggest genres only (and the chosen one, wherever it is); the rest behind "+N"
   const top = TOP_CATS;
@@ -1312,8 +1339,77 @@ function renderCategories() {
     renderCategories();
     box.querySelector(".more")?.focus(); // the button is made anew: keep the keyboard on it
   });
-  box.replaceChildren(chip("", "Усі"), ...shown.map(([c, n]) => chip(c, `${c} · ${n}`)), ...(more ? [more] : []));
+  box.replaceChildren(chip("", "Усі"), ...shown.map(([c, n]) => chip(c, `${c} · ${n}`)), ...(more ? [more] : []),
+    authorsToggle(false));
+  syncAuthors();
 }
+
+// ---- every author, folded by default: the button in the genres' row opens the list (/#authors opens it at once)
+let authorsOpen = location.hash === "#authors";
+let authorIndex = null; // built once, when first opened
+
+/** [{name, slug, n}] by surname; slug "" = no page of their own (not a Standard Ebooks book); no anonymous books */
+function buildAuthorIndex() {
+  const by = new Map();
+  for (const b of allBooks) {
+    const v = b.versions[0], raw = (v.author || "").trim(), se = SE_EBOOK.exec(v.source || "")?.[1] || "";
+    if (!raw || NO_AUTHOR.has(se) || /^анонім/i.test(raw)) continue; // anonymous books and collections: not listed
+    const slug = authorSlug(b), name = (slug && raw.includes(",") ? raw.split(",")[0] : raw).trim();
+    const key = slug || "name:" + name;
+    const a = by.get(key) || { name, slug, n: 0 };
+    a.n++;
+    if (!raw.includes(",")) a.name = raw; // the name as on their own books
+    by.set(key, a);
+  }
+  const pages = new Map([...by.values()].filter((a) => a.slug).map((a) => [a.name, a]));
+  for (const [key, a] of by) if (!a.slug && pages.has(a.name)) { pages.get(a.name).n += a.n; by.delete(key); }
+  const list = [...by.values()].sort((a, b) => surnameFirst(a.name).localeCompare(surnameFirst(b.name), "uk"));
+  return { list };
+}
+// "Агата Крісті" -> "Крісті Агата"; several authors: by the first
+function surnameFirst(name) {
+  const parts = name.split(",")[0].replace(/\(.*?\)/g, "").trim().split(/\s+/);
+  return parts.length > 1 ? [parts.at(-1), ...parts.slice(0, -1)].join(" ") : name;
+}
+
+function authorsToggle(phone) {
+  const count = (authorIndex ||= buildAuthorIndex()).list.length;
+  const t = phone
+    ? el("button", { type: "button", class: "cat-toggle authors-toggle", "aria-expanded": String(authorsOpen), "aria-controls": "authors" },
+        el("span", {}, "Автори: ", el("strong", {}, String(count))), el("span", { "aria-hidden": "true" }, authorsOpen ? "▴" : "▾"))
+    : el("button", { type: "button", class: "chip more authors-toggle", "aria-expanded": String(authorsOpen), "aria-controls": "authors",
+        title: authorsOpen ? "Сховати список авторів" : "Усі автори за абеткою" }, `Автори · ${count} ${authorsOpen ? "▴" : "▾"}`);
+  t.addEventListener("click", () => {
+    authorsOpen = !authorsOpen;
+    renderCategories();
+    document.querySelector("#cats .authors-toggle")?.focus(); // the button is made anew: keep the keyboard on it
+  });
+  return t;
+}
+
+/** Show the list when it is open and the genres' row is there (not on a book's or an author's own page). */
+function syncAuthors() {
+  const box = document.getElementById("authors");
+  box.hidden = !authorsOpen || document.getElementById("cats").hidden;
+  if (box.hidden || box.childElementCount) return;
+  const { list } = authorIndex ||= buildAuthorIndex();
+  const groups = new Map();
+  for (const a of list) {
+    const l = surnameFirst(a.name)[0]?.toUpperCase() || "#";
+    groups.set(l, [...(groups.get(l) || []), a]);
+  }
+  const cols = el("div", { class: "author-cols" }, ...[...groups].flatMap(([l, as]) => [
+    el("h4", { "data-letter": l }, l),
+    ...as.map((a) => el("p", {}, a.slug ? authorLink(a.slug, a.name) : a.name, " ", el("small", {}, `· ${a.n}`)))]));
+  const letters = el("div", { class: "letters", role: "group", "aria-label": "Перша літера прізвища" },
+    ...[...groups.keys()].map((l) => {
+      const b = el("button", { type: "button" }, l);
+      b.addEventListener("click", () => cols.querySelector(`h4[data-letter="${l}"]`)?.scrollIntoView({ behavior: "smooth" }));
+      return b;
+    }));
+  box.replaceChildren(letters, cols);
+}
+
 const TOP_CATS = 6; // genres shown before "+N" (a phone has its own list, see renderCategories)
 const PHONE = matchMedia("(max-width: 560px)");
 PHONE.addEventListener("change", () => allBooks.length && renderCategories());
