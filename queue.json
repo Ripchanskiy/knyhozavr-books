@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "edgar-rice-burroughs-pirates-of-venus",
-   "title": "Pirates of Venus",
-   "author": "Edgar Rice Burroughs",
-   "percent": 90
-  },
-  {
    "id": "edgar-rice-burroughs-tarzan-and-the-ant-men",
    "title": "Tarzan and the Ant Men",
    "author": "Edgar Rice Burroughs",
-   "percent": 51
+   "percent": 59
   },
   {
    "id": "edgar-rice-burroughs-tarzan-and-the-golden-lion",
    "title": "Tarzan and the Golden Lion",
    "author": "Edgar Rice Burroughs",
+   "percent": 9
+  },
+  {
+   "id": "edgar-rice-burroughs-tarzan-and-the-jewels-of-op",
+   "title": "Tarzan and the Jewels of Opar",
+   "author": "Edgar Rice Burroughs",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "edgar-rice-burroughs-tarzan-and-the-jewels-of-op",
-   "title": "Tarzan and the Jewels of Opar",
-   "author": "Edgar Rice Burroughs"
-  },
   {
    "id": "edgar-rice-burroughs-tarzan-lord-of-the-jungle",
    "title": "Tarzan, Lord of the Jungle",
@@ -171,8 +166,13 @@
    "id": "edgar-wallace-the-clue-of-the-twisted-candle",
    "title": "The Clue of the Twisted Candle",
    "author": "Edgar Wallace"
+  },
+  {
+   "id": "edgar-wallace-the-council-of-justice",
+   "title": "The Council of Justice",
+   "author": "Edgar Wallace"
   }
  ],
- "waiting": 41,
- "generated_at": "2026-12-14T23:48:11+00:00"
+ "waiting": 40,
+ "generated_at": "2026-12-14T23:54:34+00:00"
 }
