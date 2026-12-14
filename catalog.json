@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T05:52:55+00:00",
+ "generated_at": "2026-12-14T06:18:00+00:00",
  "books": [
+  {
+   "id": "e-m-forster-aspects-of-the-novel",
+   "version": 1,
+   "tag": "e-m-forster-aspects-of-the-novel-v1",
+   "fingerprint": "620dc17092d4330f",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/e-m-forster-aspects-of-the-novel-v1",
+   "date": "2026-12-14T06:17:59Z",
+   "title": "Аспекти роману",
+   "author": "Е. М. Форстер",
+   "original": "E. M. Forster. Aspects of the Novel",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/e-m-forster/aspects-of-the-novel",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-m-forster-aspects-of-the-novel-v1/e-m-forster-aspects-of-the-novel.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "e-m-forster-aspects-of-the-novel.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-m-forster-aspects-of-the-novel-v1/e-m-forster-aspects-of-the-novel.uk.epub",
+     "size": 823062
+    },
+    {
+     "ext": "md",
+     "name": "e-m-forster-aspects-of-the-novel.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-m-forster-aspects-of-the-novel-v1/e-m-forster-aspects-of-the-novel.uk.md",
+     "size": 449344
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Мене дратує, коли люди сміються з мене за те, що я люблю «Швейцарську родину Робінзонів», і я сподіваюся, що я роздратував декого з вас через Скотта!» Той, хто намагається аналізувати й оцінювати романи, неминуче ризикує засмутити тих, чиї літературні смаки відрізняються. Е. М. Форстер у своїх Кларківських лекціях 1927 року прийняв цей виклик у своєму особистому, але водночас знаковому, описі англійського роману.",
+    "Попереднє десятиліття ознаменувалося низкою важливих внесків у літературну критику роману, і Форстер у своїх лекціях полемізує з багатьма з них. Проте більшість із них було забуто, тоді як «Аспекти роману» Форстера й досі видаються, а нове видання з передмовою Френка Кермода з’явилося ще у 2005 році. Тривала привабливість зумовлена не лише витонченою прозою Форстера, ні його захопливим, розмовним тоном, ні навіть гострими судженнями про відомі книги та сучасних авторів. Натомість, ця праця виявилася знаковою завдяки вибору «аспектів» Форстером, а також чіткості та переконливості його аналізу.",
+    "Сучасні рецензії та відгуки на його опубліковані лекції здебільшого засуджували його ідеї як обмежені його власною практикою провідного романіста. Зі спливом часу новіші критики визнають, як саме оповідь Форстера про роман сформувала розвиток його вивчення у XX столітті й далі. Наближаючись до свого сторіччя, «Аспекти роману» посідає міцне місце як класика літературної критики."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "e-f-benson-ghost-stories",
    "version": 1,
