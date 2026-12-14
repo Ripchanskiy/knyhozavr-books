@@ -108,6 +108,15 @@ dialog.zoom img { display: block; max-width: 100%; max-height: calc(100vh - 32px
   .step { padding: 28px 0; }
 }
 @media (max-width: 480px) { .flow { grid-template-columns: 1fr; } }
+/* the home page's footer, with links to the other pages */
+footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 24px; margin-top: 32px; padding: 20px 0 48px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+footer .credits { flex-basis: 100%; margin: 0; font-size: 13px; line-height: 1.6; }
+footer .credits a { color: inherit; }
+footer nav { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+footer nav a { display: inline-flex; align-items: center; gap: 5px; min-height: 44px; color: var(--muted); }
+footer nav a:hover, footer nav a[aria-current] { color: var(--accent); }
+footer .brand-mini { flex-basis: 100%; text-align: center; font-size: 13px; }
+@media (max-width: 560px) { footer { flex-direction: column; align-items: flex-start; } footer .brand-mini { align-self: stretch; } }
 </style>
 </head>
 <body>
@@ -257,6 +266,23 @@ dialog.zoom img { display: block; max-width: 100%; max-height: calc(100vh - 32px
       <a class="btn" href="mailto:hello@knyhozavr.org?subject=%D0%92%D0%B8%D1%87%D0%B8%D1%82%D0%BA%D0%B0">Написати на hello@knyhozavr.org</a>
     </div>
   </section>
+  <footer>
+    <p class="credits">Переклад зроблено відкритою мовною моделлю MamayLM від
+      <a href="https://insait.ai/" target="_blank" rel="noopener">INSAIT</a>; оригінали з
+      <a href="https://standardebooks.org/" target="_blank" rel="noopener">Standard Ebooks</a>. Переклади передано в суспільне надбання
+      (<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.uk" target="_blank" rel="noopener">CC0</a>):
+      їх можна вільно копіювати, змінювати й поширювати.</p>
+    <nav aria-label="Сторінки">
+      <a href="/">Усі книжки</a>
+      <a href="/progress/">Що перекладаємо</a>
+      <a href="/join/" aria-current="page">Долучитися до вичитки</a>
+    </nav>
+    <nav aria-label="Контакти">
+      <a href="https://t.me/knyhozavr" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#229ED9"/><path fill="#fff" transform="translate(2.6 3.2) scale(.78)" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>Telegram</a>
+      <a href="mailto:hello@knyhozavr.org?subject=%D0%9A%D0%BD%D0%B8%D0%B3%D0%BE%D0%B7%D0%B0%D0%B2%D1%80">hello@knyhozavr.org</a>
+    </nav>
+    <span class="brand-mini">Книгозавр · 2026</span>
+  </footer>
 </div>
 <dialog class="zoom" aria-label="Скріншот на весь екран"><img alt=""></dialog>
 <script>

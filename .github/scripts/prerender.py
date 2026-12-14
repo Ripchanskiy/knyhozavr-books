@@ -243,6 +243,8 @@ def write_pages(page: str, books: list[dict]) -> int:
 
 def sitemap(books: list[dict], updated: str) -> str:
     urls = [(SITE, updated)]
+    # the site's own pages beside the books (hand-written, in this repo): how to proofread, what is translated now
+    urls += [(f"{SITE}{page}/", updated) for page in ("join", "progress") if (ROOT / page / "index.html").exists()]
     for slug, theirs in by_author(books).items():
         urls.append((f"{SITE}{slug}/", max((b.get("date") or updated)[:10] for b in theirs)))
     urls += [(book_url(b), (b.get("date") or updated)[:10]) for b in books]

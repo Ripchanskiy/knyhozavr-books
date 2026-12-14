@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Як росте бібліотека | Книгозавр</title>
+<meta name="description" content="Скільки книжок уже перекладено українською, що модель перекладає зараз і що на черзі. Усі автори Книгозавра за абеткою. Запропонуйте книжку для перекладу.">
+<link rel="canonical" href="https://knyhozavr.org/progress/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/favicon.png">
+<script>try{var t=localStorage.getItem("knyhozavr-theme");if(t)document.documentElement.dataset.theme=t}catch(_){}</script>
+<style>
+:root {
+  --bg: #f7f4ec; --panel: #fffdf8; --text: #22201b; --muted: #736d60; --line: #e3ddcf;
+  --accent: #2f6b4f; --accent-text: #ffffff; --accent-soft: #e2efe6; color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #161714; --panel: #1f201c; --text: #ebe7dc; --muted: #a39d8f; --line: #34352f;
+    --accent: #7ccaa0; --accent-text: #0f1a14; --accent-soft: #1d3127; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #161714; --panel: #1f201c; --text: #ebe7dc; --muted: #a39d8f; --line: #34352f;
+  --accent: #7ccaa0; --accent-text: #0f1a14; --accent-soft: #1d3127; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+a { color: var(--accent); }
+.wrap { max-width: 1440px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 56px) 64px; } /* as on the home page */
+/* the home page's header */
+header { padding: 40px 0 24px; position: relative; }
+/* the theme switch (auto -> light -> dark), the same key as on the chapter pages */
+.theme-btn { position: absolute; top: 40px; right: 0; display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 4px 12px; font: 500 14px/1 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--muted); background: var(--panel); border: 1px solid var(--line); border-radius: 999px; cursor: pointer; }
+.theme-btn:hover { color: var(--text); }
+.theme-btn .ic { font-size: 16px; }
+.lamp .glow { opacity: 0; transition: opacity .25s; }
+.lamp .shade { transition: fill .25s; }
+[data-mode="light"] .lamp { color: #c98d12; }
+[data-mode="light"] .lamp .shade { fill: color-mix(in srgb, #f2b630 45%, transparent); }
+[data-mode="light"] .lamp .glow { opacity: 1; }
+.lamp .cord { transform-box: view-box; transform-origin: 16.6px 11.4px; }
+.pull .lamp .cord { animation: lamp-pull .45s ease-out; }
+@keyframes lamp-pull { 0% { transform: translateY(0); } 30% { transform: translateY(3px); } 60% { transform: translateY(-1px); } 80% { transform: translateY(.5px); } 100% { transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { .pull .lamp .cord { animation: none; } }
+/* while scrolling: a moment's button to the top (scrolling up) or the end (scrolling down) */
+.jump { position: fixed; right: 14px; bottom: calc(14px + env(safe-area-inset-bottom)); z-index: 8; width: 44px; height: 44px; display: grid; place-items: center; padding: 0; font: 600 20px/1 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--text); background: var(--panel); border: 1px solid var(--line); border-radius: 50%; box-shadow: 0 4px 14px rgb(0 0 0 / .2); cursor: pointer; opacity: 0; transform: translateY(8px); pointer-events: none; transition: opacity .25s, transform .25s; }
+.jump.on { opacity: .92; transform: none; pointer-events: auto; }
+.jump:hover { opacity: 1; color: var(--accent); }
+body:has(.basket:not([hidden])) .jump { bottom: calc(76px + env(safe-area-inset-bottom)); }  /* above the notes basket */
+@media (prefers-reduced-motion: reduce) { .jump { transition: none; } }
+/* switching the theme: a slow cross-fade (View Transitions); elsewhere the colours fade */
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .7s; animation-timing-function: ease-in-out; }
+html.theme-fade, html.theme-fade * { transition: background-color .7s ease-in-out, color .7s ease-in-out, border-color .7s ease-in-out, fill .7s ease-in-out !important; }
+@media (max-width: 560px) { .theme-btn { top: 28px; } .theme-btn .tx { display: none; } }
+.brand { display: flex; align-items: center; gap: 14px; width: fit-content; color: inherit; text-decoration: none; }
+.brand:hover h1 { color: var(--accent); }
+.brand:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; border-radius: 8px; }
+.brand img { width: 52px; height: 52px; border-radius: 12px; flex: none; }
+h1 {
+  margin: 0; font: 700 34px/1.1 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  letter-spacing: -.01em;
+}
+.intro { margin-top: 24px; }
+.tagline { margin: 0; font: 600 28px/1.25 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+.lead { margin: 12px 0 0; max-width: 68ch; color: var(--muted); font-size: 17px; line-height: 1.55; text-wrap: pretty; }
+@media (max-width: 860px) { .tagline { font-size: 22px; } }
+/* phone: the same header as the home page */
+@media (max-width: 560px) { header { padding-top: 28px; padding-bottom: 8px; } h1 { font-size: 28px; } }
+
+.serif { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+.back { display: inline-block; margin-top: 16px; font-size: 15px; }
+h2.title { margin: 24px 0 10px; font: 700 clamp(30px, 4vw, 44px)/1.12 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+.lead { margin: 0; max-width: 68ch; color: var(--muted); font-size: 17px; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 16px; margin: 28px 0 8px; padding: 0; list-style: none; }
+.stats li { padding: 18px 20px; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; color: var(--muted); font-size: 15px; }
+.stats a { display: block; color: inherit; text-decoration: none; }
+.stats a:hover { color: var(--accent); }
+.stats b { display: block; color: var(--text); font: 700 clamp(30px, 3.4vw, 40px)/1.1 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+.callout { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; margin: 16px 0 8px; padding: 16px 20px; background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 12px; color: var(--muted); }
+.callout > span { flex: 1 1 420px; text-wrap: pretty; }
+.callout .line { display: block; } /* its own line: not a few words left over from the first one */
+.callout b { color: var(--text); }
+section { padding: 36px 0; scroll-margin-top: 8px; border-top: 1px solid var(--line); }
+section:first-of-type { border-top: 0; }
+h3 { margin: 0 0 6px; font: 700 26px/1.2 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+.sub { margin: 0 0 18px; color: var(--muted); font-size: 15px; }
+.cols { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 40px; }
+.now { display: grid; gap: 12px; }
+.job { padding: 16px 18px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
+.job .t { font: 600 18px/1.3 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+.job .a { color: var(--muted); font-size: 14px; }
+.bar { height: 8px; margin-top: 12px; border-radius: 99px; background: var(--line); overflow: hidden; }
+.bar i { display: block; height: 100%; border-radius: 99px; background: var(--accent); }
+.pc { margin-top: 6px; font-size: 13px; color: var(--muted); }
+ol.queue { margin: 0; padding: 0; list-style: none; counter-reset: q; columns: 2; column-gap: 32px; }
+ol.queue li { counter-increment: q; break-inside: avoid; display: flex; gap: 10px; padding: 7px 0; border-bottom: 1px solid var(--line); font-size: 15px; line-height: 1.35; }
+ol.queue li::before { content: counter(q); flex: none; width: 26px; color: var(--muted); font-variant-numeric: tabular-nums; text-align: right; }
+ol.queue .a { display: block; color: var(--muted); font-size: 13px; }
+.show-all { display: none; margin-top: 12px; padding: 8px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); color: var(--accent); font: 600 15px/1 system-ui, sans-serif; cursor: pointer; }
+.more { margin: 12px 0 0; color: var(--muted); font-size: 14px; }
+.empty { color: var(--muted); }
+.recent { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 20px; margin: 0; padding: 0; list-style: none; }
+.recent a { display: block; color: inherit; text-decoration: none; }
+.recent img, .recent .nocover { display: block; width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); background: var(--panel); box-shadow: 0 4px 14px rgb(0 0 0 / .1); }
+.recent .nocover { display: grid; place-items: center; padding: 12px; text-align: center; font: 600 15px/1.3 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; color: var(--muted); }
+.recent .t { margin-top: 8px; font: 600 15px/1.3 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+.recent a:hover .t { color: var(--accent); }
+.recent .a, .recent .d { color: var(--muted); font-size: 13px; }
+.suggest { padding: 28px; background: var(--accent-soft); border-radius: 16px; }
+.suggest-head { max-width: 90ch; margin-bottom: 20px; }
+.suggest h3 { margin-bottom: 8px; }
+.suggest-head p { margin: 0; color: var(--muted); }
+/* one row: title, author, link; then the comment, then the button */
+form { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 3fr) minmax(0, 5fr); gap: 14px 16px; align-items: end; }
+form .note { grid-column: 1 / -1; }
+form .send { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
+label { display: grid; gap: 6px; font-weight: 600; font-size: 15px; }
+label small { font-weight: 400; color: var(--muted); }
+input { width: 100%; padding: 10px 12px; font: 16px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--text); background: var(--panel); border: 1px solid var(--line); border-radius: 10px; }
+input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.btn { justify-self: start; padding: 11px 20px; border: 0; border-radius: 10px; background: var(--accent); color: var(--accent-text); font: 600 16px/1 system-ui, sans-serif; cursor: pointer; text-decoration: none; }
+.check { grid-column: 1 / -1; margin: -4px 0 0; padding: 10px 14px; border-radius: 10px; background: var(--panel); font-size: 15px; }
+.hint { margin: 0; font-size: 13px; color: var(--muted); }
+@media (max-width: 860px) {
+  .cols { grid-template-columns: 1fr; gap: 24px; }
+  form { grid-template-columns: 1fr 1fr; }
+  form .wide { grid-column: 1 / -1; }
+  .recent { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .recent li:nth-child(n+9) { display: none; } /* two rows of four */
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stats li:last-child:nth-child(odd) { grid-column: 1 / -1; } /* five cards: the last one across */
+}
+@media (max-width: 560px) {
+  section { padding: 28px 0; }
+  ol.queue { columns: 1; }
+  ol.queue:not(.all) li:nth-child(n+11) { display: none; } /* phone: the first ten, the rest on a tap */
+  .show-all:not([hidden]) { display: inline-block; }
+  .recent { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .recent li:nth-child(n+7) { display: none; } /* phone: two rows of three */
+  .recent .t { font-size: 14px; }
+  form { grid-template-columns: 1fr; }
+  .suggest { padding: 20px; }
+  }
+/* the home page's footer, with links to the other pages */
+footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 24px; margin-top: 32px; padding: 20px 0 48px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+footer .credits { flex-basis: 100%; margin: 0; font-size: 13px; line-height: 1.6; }
+footer .credits a { color: inherit; }
+footer nav { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+footer nav a { display: inline-flex; align-items: center; gap: 5px; min-height: 44px; color: var(--muted); }
+footer nav a:hover, footer nav a[aria-current] { color: var(--accent); }
+footer .brand-mini { flex-basis: 100%; text-align: center; font-size: 13px; }
+@media (max-width: 560px) { footer { flex-direction: column; align-items: flex-start; } footer .brand-mini { align-self: stretch; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <button class="theme-btn" type="button" id="theme" title="Світла чи темна тема"><svg class="lamp ic" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="glow" d="M5 12.5l-1.6 1.3M19 12.5l1.6 1.3M12 13.2v1.4" /><path class="shade" d="M7.2 3h9.6l3 8.4H4.2z"/><path d="M12 11.4V20.5M8.5 20.5h7"/><g class="cord"><path d="M16.6 11.4v4.2"/><circle cx="16.6" cy="16.6" r="1" fill="currentColor"/></g></svg><span class="tx">Світла</span></button>
+    <a class="brand" href="/" title="На головну">
+      <img src="/favicon.png" alt="" width="52" height="52">
+      <h1>Книгозавр</h1>
+    </a>
+    <a class="back" href="/">← Усі книжки</a>
+  </header>
+
+  <h2 class="title">Як росте бібліотека</h2>
+  <p class="lead">Що вже перекладено, що модель перекладає зараз і що на черзі. А якщо бракує книжки, яку хочете прочитати українською, запропонуйте її.</p>
+  <ul class="stats" id="stats" aria-live="polite">
+    <li><b>…</b>книжок перекладено</li><li><b>…</b>авторів</li><li><b>…</b>додано за тиждень</li><li><b>…</b>у черзі на переклад</li>
+  </ul>
+  <p class="callout"><span><b>Шукаємо вичитувачів.</b> Модель перекладає швидше, ніж люди встигають прочитати: майже всі
+    книжки ще чекають на вичитку. <span class="line">Можна взяти хоч один розділ.</span></span>
+    <a class="btn" href="/join/">Як долучитися →</a></p>
+
+  <section>
+    <div class="cols">
+      <div>
+        <h3>Зараз перекладається</h3>
+        <p class="sub" id="updated">Модель перекладає абзац за абзацем.</p>
+        <div class="now" id="now"><p class="empty">Завантаження…</p></div>
+      </div>
+      <div>
+        <h3>Далі в черзі</h3>
+        <p class="sub">У такому порядку, назви поки в оригіналі.</p>
+        <ol class="queue" id="queue"></ol>
+        <button class="show-all" id="show-all" type="button" hidden></button>
+        <p class="more" id="more"></p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h3>Нещодавно додані</h3>
+    <p class="sub"><a href="/">Усі книжки →</a></p>
+    <ul class="recent" id="recent"></ul>
+  </section>
+
+  <section id="suggest">
+    <div class="suggest">
+      <div class="suggest-head">
+        <h3>Запропонувати книжку</h3>
+        <p>Бракує книжки, яку хочете прочитати українською? Книжки зі <a href="https://standardebooks.org/">Standard
+          Ebooks</a> пропонувати не треба: ми й так перекладемо майже всі, яких ще немає українською або немає у вільному
+          доступі у вільному форматі. Пропонуйте те, чого там немає, але що в суспільному надбанні (здебільшого автор
+          помер понад 70 років тому), наприклад з <a href="https://www.gutenberg.org/">Project Gutenberg</a>.</p>
+      </div>
+      <form id="suggest-form">
+        <label><span>Назва книжки</span><input name="title" required autocomplete="off" placeholder="Назва в оригіналі"></label>
+        <label><span>Автор</span><input name="author" autocomplete="off" placeholder="Ім'я автора"></label>
+        <label class="wide"><span>Посилання на оригінал <small>(лише книжки в суспільному надбанні)</small></span>
+          <input name="link" type="url" required inputmode="url" placeholder="https://www.gutenberg.org/ebooks/…"></label>
+        <p class="check" id="link-check" hidden></p>
+        <p class="check" id="title-check" hidden></p>
+        <label class="note"><span>Коментар <small>(необов'язково)</small></span><input name="note" autocomplete="off" placeholder="Чому варто перекласти"></label>
+        <div class="send">
+          <button class="btn" type="submit">Надіслати пропозицію</button>
+          <p class="hint">Відкриється ваша пошта з готовим листом на hello@knyhozavr.org: лишиться натиснути «Надіслати».</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p class="credits">Переклад зроблено відкритою мовною моделлю MamayLM від
+      <a href="https://insait.ai/" target="_blank" rel="noopener">INSAIT</a>; оригінали з
+      <a href="https://standardebooks.org/" target="_blank" rel="noopener">Standard Ebooks</a>. Переклади передано в суспільне надбання
+      (<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.uk" target="_blank" rel="noopener">CC0</a>):
+      їх можна вільно копіювати, змінювати й поширювати.</p>
+    <nav aria-label="Сторінки">
+      <a href="/">Усі книжки</a>
+      <a href="/progress/" aria-current="page">Що перекладаємо</a>
+      <a href="/join/">Долучитися до вичитки</a>
+    </nav>
+    <nav aria-label="Контакти">
+      <a href="https://t.me/knyhozavr" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#229ED9"/><path fill="#fff" transform="translate(2.6 3.2) scale(.78)" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>Telegram</a>
+      <a href="mailto:hello@knyhozavr.org?subject=%D0%9A%D0%BD%D0%B8%D0%B3%D0%BE%D0%B7%D0%B0%D0%B2%D1%80">hello@knyhozavr.org</a>
+    </nav>
+    <span class="brand-mini">Книгозавр · 2026</span>
+  </footer>
+</div>
+
+<script>
+(() => {
+  const b = document.getElementById("theme");
+  // light or dark: until a reader picks one, the system's; a click picks the other one and keeps it for the whole site
+  const root = document.documentElement, KEY = "knyhozavr-theme";
+  const LABEL = { light: "Світла", dark: "Темна" };
+  const dark = matchMedia("(prefers-color-scheme: dark)");
+  const now = () => root.dataset.theme || (dark.matches ? "dark" : "light");
+  const show = () => { const m = now(); b.dataset.mode = m; b.querySelector(".tx").textContent = LABEL[m];
+    b.setAttribute("aria-label", "Тема: " + LABEL[m] + " (натисніть, щоб змінити)"); };
+  b.addEventListener("click", () => {
+    const next = now() === "dark" ? "light" : "dark";
+    b.classList.remove("pull"); void b.offsetWidth; b.classList.add("pull"); // the cord is pulled
+    const apply = () => { root.dataset.theme = next; show(); };
+    try { localStorage.setItem(KEY, next); } catch (_) {}
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return apply();
+    if (document.startViewTransition) { // the old theme dissolves into the new one, the whole page at once
+      setTimeout(() => document.startViewTransition(apply), 140);
+      return;
+    }
+    root.classList.add("theme-fade"); setTimeout(apply, 140); setTimeout(() => root.classList.remove("theme-fade"), 1000);
+  });
+  b.addEventListener("animationend", () => b.classList.remove("pull"));
+  dark.addEventListener("change", show); // the system switched (e.g. at sunset) and nothing is picked
+  // the button keeps one width whatever its label: measured once with the longest one
+  const fit = (btn, labels) => { const t = btn.querySelector(".tx"), was = t.textContent; let w = 0;
+    for (const l of labels) { t.textContent = l; w = Math.max(w, t.getBoundingClientRect().width); }
+    t.textContent = was; if (w) { t.style.minWidth = Math.ceil(w) + "px"; t.style.textAlign = "center"; } };
+  fit(b, Object.values(LABEL));
+  show();
+})();
+</script>
+<script>
+const RECENT = 12;
+const SE_EBOOK = /^https?:\/\/(?:www\.)?standardebooks\.org\/ebooks\/([a-z0-9-]+)\/([a-z0-9-]+)/;
+const NO_AUTHOR = new Set(["anonymous", "various-authors"]); // not one person: no author page (as on the home page)
+const $ = (id) => document.getElementById(id);
+const el = (tag, attrs = {}, ...kids) => {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) if (v != null) e.setAttribute(k, v);
+  e.append(...kids.filter((k) => k != null && k !== false));
+  return e;
+};
+const n = (x) => x.toLocaleString("uk-UA");
+const plural = (x, one, few, many) => {
+  const m10 = x % 10, m100 = x % 100;
+  return m10 === 1 && m100 !== 11 ? one : m10 >= 2 && m10 <= 4 && (m100 < 10 || m100 >= 20) ? few : many;
+};
+const bookPath = (b) => { const m = SE_EBOOK.exec(b.source || ""); return m ? `/${m[1]}/${m[2]}/` : `/book/${b.id}/`; };
+const date = (s) => new Date(s).toLocaleDateString("uk-UA", { day: "numeric", month: "long" });
+
+function stats(books, authors, queue) {
+  const done = books.filter((b) => b.complete).length;
+  const week = books.filter((b) => Date.now() - new Date(b.date) < 7 * 864e5).length;
+  const q = queue ? queue.running.length + queue.waiting : null;
+  const items = [[books.length, plural(books.length, "книжку перекладено", "книжки перекладено", "книжок перекладено")],
+                 [authors, plural(authors, "автор", "автори", "авторів")],
+                 [week, "додано за тиждень"],
+                 [q, "у черзі на переклад"]];
+  if (done) items.splice(2, 0, [done, "вичитано повністю"]); // shown once there is one
+  const authorsLabel = items[1][1]; // that card opens the list of every author on the home page
+  $("stats").replaceChildren(...items.map(([v, t]) => {
+    const num = el("b", {}, v == null ? "—" : n(v));
+    return el("li", {}, ...(t === authorsLabel
+      ? [el("a", { href: "/#authors", title: "Усі автори за абеткою" }, num, `${t} →`)] : [num, t]));
+  }));
+}
+
+function recent(books) {
+  const list = [...books].sort((a, b) => (b.date || "").localeCompare(a.date || "")).slice(0, RECENT);
+  $("recent").replaceChildren(...list.map((b) => el("li", {}, el("a", { href: bookPath(b) },
+    b.cover ? el("img", { src: b.cover, alt: "", loading: "lazy", width: 300, height: 450 }) : el("span", { class: "nocover" }, b.title),
+    el("div", { class: "t" }, b.title), el("div", { class: "a" }, b.author), el("div", { class: "d" }, date(b.date))))));
+}
+
+// how many authors: one per Standard Ebooks author page, else per name; anonymous books and collections are not one
+function authors(books) {
+  const keys = new Set();
+  for (const b of books) {
+    const slug = SE_EBOOK.exec(b.source || "")?.[1] || "";
+    if (NO_AUTHOR.has(slug) || /^анонім/i.test(b.author || "") || !b.author) continue;
+    keys.add(slug || "name:" + b.author.trim());
+  }
+  return keys.size;
+}
+
+
+function queue(q) {
+  if (!q) {
+    $("now").replaceChildren(el("p", { class: "empty" }, "Не вдалося завантажити чергу. Спробуйте пізніше."));
+    return;
+  }
+  $("now").replaceChildren(...(q.running.length ? q.running.map((j) => el("div", { class: "job" },
+    el("div", { class: "t" }, j.title), el("div", { class: "a" }, j.author),
+    el("div", { class: "bar", role: "progressbar", "aria-valuenow": j.percent, "aria-valuemin": 0, "aria-valuemax": 100 },
+      el("i", { style: `width:${Math.max(2, j.percent)}%` })),
+    el("div", { class: "pc" }, `перекладено ${j.percent}%`))) : [el("p", { class: "empty" }, "Зараз модель відпочиває.")]));
+  $("queue").replaceChildren(...q.next.map((j) => el("li", {}, el("span", {}, j.title, el("span", { class: "a" }, j.author)))));
+  const hidden = q.next.length - 10;
+  if (hidden > 0) {
+    const btn = $("show-all");
+    btn.hidden = false;
+    btn.textContent = `Показати ще ${hidden}`;
+    btn.onclick = () => { $("queue").classList.add("all"); btn.hidden = true; };
+  }
+  const rest = q.waiting - q.next.length;
+  $("more").textContent = !q.waiting ? "Черга порожня: саме час запропонувати книжку." : rest > 0 ? `І ще ${n(rest)} ${plural(rest, "книжка", "книжки", "книжок")}.` : "";
+  if (q.generated_at) {
+    // Kyiv time, said so: readers abroad would otherwise take it for their own
+    const at = new Date(q.generated_at).toLocaleString("uk-UA", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Kyiv" });
+    const m = q.every || 60, how = m === 30 ? "щопівгодини" : m === 60 ? "щогодини" : m < 60 ? `кожні ${m} хв` : `кожні ${m / 60} год`;
+    $("updated").textContent = `Оновлено ${at} за київським часом. Оновлюється ${how} і щойно виходить нова книжка.`;
+  }
+}
+
+const json = (url) => fetch(url, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+Promise.all([json("/catalog.json"), json("/queue.json")]).then(([cat, q]) => {
+  const books = (cat && cat.books) || [];
+  catalogBooks = books;
+  recent(books);
+  const count = authors(books);
+  stats(books, count, q);
+  queue(q);
+  queued = q ? [...q.running, ...q.next] : [];
+  // the lists came after the browser jumped to #suggest or a letter: what they added pushed the target down
+  const target = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+  if (target) requestAnimationFrame(() => target.scrollIntoView());
+});
+
+// no duplicates: a book already on the site, or one from Standard Ebooks (translated anyway), is not suggested
+let catalogBooks = [];
+const norm = (u) => u.trim().toLowerCase().replace(/^https?:\/\/(www\.)?/, "").replace(/[?#].*$/, "").replace(/\/+$/, "");
+function checkLink() {
+  const input = $("suggest-form").elements.link, box = $("link-check"), url = norm(input.value);
+  const have = url && catalogBooks.find((b) => b.source && (norm(b.source) === url || url.startsWith(norm(b.source) + "/")));
+  let msg = "";
+  if (have) {
+    box.replaceChildren("Ця книжка вже є на сайті: ", el("a", { href: bookPath(have) }, have.title), ".");
+    msg = "Ця книжка вже є на сайті.";
+  } else if (/^standardebooks\.org\//.test(url)) {
+    box.textContent = "Книжки зі Standard Ebooks пропонувати не треба: ми й так їх перекладемо.";
+    msg = box.textContent;
+  }
+  box.hidden = !msg;
+  input.setCustomValidity(msg);
+}
+$("suggest-form").elements.link.addEventListener("input", checkLink);
+
+// by the title: a hint only (titles differ between editions), the original's title and the queue's
+let queued = [];
+const words = (t) => t.toLowerCase().replace(/^(the|a|an)\s+/, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+function checkTitle() {
+  const t = words($("suggest-form").elements.title.value), box = $("title-check");
+  const same = (x) => t.length > 3 && words(x) === t;
+  const have = t && catalogBooks.find((b) => same((b.original || "").split(". ").slice(1).join(". ")) || same(b.title));
+  const next = !have && t && queued.find((j) => same(j.title));
+  if (have) box.replaceChildren("Схоже, ця книжка вже є на сайті: ", el("a", { href: bookPath(have) }, have.title), ".");
+  else if (next) box.textContent = `Схоже, ця книжка вже в черзі на переклад: ${next.title}.`;
+  box.hidden = !(have || next);
+}
+$("suggest-form").elements.title.addEventListener("input", checkTitle);
+
+$("suggest-form").addEventListener("submit", (e) => {
+  e.preventDefault();
+  const f = new FormData(e.target);
+  const v = (k) => String(f.get(k) || "").trim();
+  const subject = `Пропозиція книжки: ${v("title")}${v("author") ? `, ${v("author")}` : ""}`;
+  const body = [`Назва: ${v("title")}`, `Автор: ${v("author")}`, `Посилання: ${v("link")}`, "", v("note")].join("\n").trim();
+  location.href = `mailto:hello@knyhozavr.org?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+});
+</script>
+</body>
+</html>
