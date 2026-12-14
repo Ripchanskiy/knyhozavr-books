@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "e-nesbit-the-story-of-the-treasure-seekers",
-   "title": "The Story of the Treasure Seekers",
-   "author": "E. Nesbit",
-   "percent": 68
-  },
-  {
    "id": "e-nesbit-wet-magic",
    "title": "Wet Magic",
    "author": "E. Nesbit",
-   "percent": 40
+   "percent": 69
   },
   {
    "id": "e-pauline-johnson-legends-of-vancouver",
    "title": "Legends of Vancouver",
    "author": "E. Pauline Johnson",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 90
+  },
   {
    "id": "e-phillips-oppenheim-the-great-impersonation",
    "title": "The Great Impersonation",
-   "author": "E. Phillips Oppenheim"
-  },
+   "author": "E. Phillips Oppenheim",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "e-r-eddison-styrbiorn-the-strong",
    "title": "Styrbiorn the Strong",
@@ -171,8 +166,13 @@
    "id": "edgar-rice-burroughs-the-master-mind-of-mars",
    "title": "The Master Mind of Mars",
    "author": "Edgar Rice Burroughs"
+  },
+  {
+   "id": "edgar-rice-burroughs-the-moon-maid",
+   "title": "The Moon Maid",
+   "author": "Edgar Rice Burroughs"
   }
  ],
- "waiting": 60,
- "generated_at": "2026-12-14T14:59:48+00:00"
+ "waiting": 59,
+ "generated_at": "2026-12-14T15:22:52+00:00"
 }
