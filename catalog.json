@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T03:43:48+00:00",
+ "generated_at": "2026-12-14T03:54:52+00:00",
  "books": [
+  {
+   "id": "e-e-smith-triplanetary",
+   "version": 1,
+   "tag": "e-e-smith-triplanetary-v1",
+   "fingerprint": "b6a16a703d1c8ca6",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/e-e-smith-triplanetary-v1",
+   "date": "2026-12-14T03:54:52Z",
+   "title": "Тріпланетарний",
+   "author": "Е. Е. Сміт",
+   "original": "E. E. Smith. Triplanetary",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/e-e-smith/triplanetary",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-e-smith-triplanetary-v1/e-e-smith-triplanetary.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "e-e-smith-triplanetary.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-e-smith-triplanetary-v1/e-e-smith-triplanetary.uk.epub",
+     "size": 565523
+    },
+    {
+     "ext": "md",
+     "name": "e-e-smith-triplanetary.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-e-smith-triplanetary-v1/e-e-smith-triplanetary.uk.md",
+     "size": 946896
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Мільйони років тому дві майже всемогутні інопланетні раси зустрілися, розпочавши конфлікт, який визначить історію всього всесвіту. Доброзичливі аріанці таємно впливають на людство, сподіваючись створити народ, здатний колись перемогти підлих еддоріанців, які ведуть власну кампанію за долю цивілізації на Землі. Це створює передумови для зіткнення між Тріпланетарною лігою внутрішньої сонячної системи, загадковим піратом-науковцем Роджером і невіанами, прибульцями, чия перша поява сіє хаос серед інших сторін.",
+    "«Тріпланетарна» — це перший роман із серії «Лінзмен» Едварда Е. «Дока» Сміта, ранній і впливовий твір у жанрі космічної опери. Спочатку він публікувався частинами в журналі Amazing Stories у 1934 році як самостійна історія, а в 1948 році був виданий у вигляді книги з шістьма новими розділами та численними доповненнями, що перетворило його на передісторію до решти серії «Лінзмен»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "e-e-smith-the-skylark-of-space",
    "version": 1,
