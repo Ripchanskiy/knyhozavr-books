@@ -2636,6 +2636,15 @@
   "review": true,
   "tag": "earl-derr-biggers-behind-that-curtain-v1"
  },
+ "earl-derr-biggers-the-chinese-parrot": {
+  "bytes": 2135417,
+  "chapters": 22,
+  "date": "2026-12-14",
+  "fingerprint": "fe9782bc4de7c2e6",
+  "rel": "earl-derr-biggers/the-chinese-parrot",
+  "review": true,
+  "tag": "earl-derr-biggers-the-chinese-parrot-v1"
+ },
  "earl-derr-biggers-the-house-without-a-key": {
   "bytes": 2214838,
   "chapters": 23,
