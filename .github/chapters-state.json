@@ -2519,6 +2519,15 @@
   "review": true,
   "tag": "e-nesbit-the-magic-city-v1"
  },
+ "e-nesbit-the-phoenix-and-the-carpet": {
+  "bytes": 1442489,
+  "chapters": 13,
+  "date": "2026-12-14",
+  "fingerprint": "428aa757caf0400a",
+  "rel": "e-nesbit/the-phoenix-and-the-carpet",
+  "review": true,
+  "tag": "e-nesbit-the-phoenix-and-the-carpet-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
