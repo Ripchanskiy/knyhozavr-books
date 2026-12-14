@@ -80,7 +80,6 @@ h2.title { margin: 24px 0 10px; font: 700 clamp(30px, 4vw, 44px)/1.12 "Iowan Old
 .stats b { display: block; color: var(--text); font: 700 clamp(30px, 3.4vw, 40px)/1.1 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
 .callout { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; margin: 16px 0 8px; padding: 16px 20px; background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 12px; color: var(--muted); }
 .callout > span { flex: 1 1 420px; text-wrap: pretty; }
-.callout .line { display: block; } /* its own line: not a few words left over from the first one */
 .callout b { color: var(--text); }
 section { padding: 36px 0; scroll-margin-top: 8px; border-top: 1px solid var(--line); }
 section:first-of-type { border-top: 0; }
@@ -171,10 +170,10 @@ footer .brand-mini { flex-basis: 100%; text-align: center; font-size: 13px; }
     <li><b>…</b>книжок перекладено</li><li><b>…</b>авторів</li><li><b>…</b>додано за тиждень</li><li><b>…</b>у черзі на переклад</li>
   </ul>
   <p class="callout"><span><b>Шукаємо вичитувачів.</b> Модель перекладає швидше, ніж люди встигають прочитати: майже всі
-    книжки ще чекають на вичитку. <span class="line">Можна взяти хоч один розділ.</span></span>
+    книжки ще чекають на вичитку.</span>
     <a class="btn" href="/join/">Як долучитися →</a></p>
 
-  <section>
+  <section id="queue-section">
     <div class="cols">
       <div>
         <h3>Зараз перекладається</h3>
@@ -329,8 +328,8 @@ function authors(books) {
 
 
 function queue(q) {
-  if (!q) {
-    $("now").replaceChildren(el("p", { class: "empty" }, "Не вдалося завантажити чергу. Спробуйте пізніше."));
+  if (!q) { // no queue.json (the app is off, or has not written it yet): the rest of the page is still whole
+    $("queue-section").hidden = true;
     return;
   }
   $("now").replaceChildren(...(q.running.length ? q.running.map((j) => el("div", { class: "job" },
@@ -351,8 +350,7 @@ function queue(q) {
   if (q.generated_at) {
     // Kyiv time, said so: readers abroad would otherwise take it for their own
     const at = new Date(q.generated_at).toLocaleString("uk-UA", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Kyiv" });
-    const m = q.every || 60, how = m === 30 ? "щопівгодини" : m === 60 ? "щогодини" : m < 60 ? `кожні ${m} хв` : `кожні ${m / 60} год`;
-    $("updated").textContent = `Оновлено ${at} за київським часом. Оновлюється ${how} і щойно виходить нова книжка.`;
+    $("updated").textContent = `Оновлено ${at} за київським часом.`;
   }
 }
 
