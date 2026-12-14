@@ -6,19 +6,19 @@
    "id": "e-nesbit-the-house-of-arden",
    "title": "The House of Arden",
    "author": "E. Nesbit",
-   "percent": 37
+   "percent": 93
   },
   {
    "id": "e-nesbit-the-magic-city",
    "title": "The Magic City",
    "author": "E. Nesbit",
-   "percent": 1
+   "percent": 65
   },
   {
    "id": "edgar-wallace-the-three-just-men",
    "title": "The Three Just Men",
    "author": "Edgar Wallace",
-   "percent": 50
+   "percent": 90
   }
  ],
  "next": [
@@ -174,5 +174,5 @@
   }
  ],
  "waiting": 66,
- "generated_at": "2026-12-14T11:19:40+00:00"
+ "generated_at": "2026-12-14T12:20:18+00:00"
 }
