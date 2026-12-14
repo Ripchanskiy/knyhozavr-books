@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T12:53:48+00:00",
+ "generated_at": "2026-12-14T14:12:06+00:00",
  "books": [
+  {
+   "id": "e-nesbit-the-phoenix-and-the-carpet",
+   "version": 1,
+   "tag": "e-nesbit-the-phoenix-and-the-carpet-v1",
+   "fingerprint": "428aa757caf0400a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/e-nesbit-the-phoenix-and-the-carpet-v1",
+   "date": "2026-12-14T14:12:06Z",
+   "title": "Фенікс і килим",
+   "author": "Е. Несбіт",
+   "original": "E. Nesbit. The Phoenix and the Carpet",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі",
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/e-nesbit/the-phoenix-and-the-carpet",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-nesbit-the-phoenix-and-the-carpet-v1/e-nesbit-the-phoenix-and-the-carpet.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "e-nesbit-the-phoenix-and-the-carpet.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-nesbit-the-phoenix-and-the-carpet-v1/e-nesbit-the-phoenix-and-the-carpet.uk.epub",
+     "size": 578924
+    },
+    {
+     "ext": "md",
+     "name": "e-nesbit-the-phoenix-and-the-carpet.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-nesbit-the-phoenix-and-the-carpet-v1/e-nesbit-the-phoenix-and-the-carpet.uk.md",
+     "size": 583960
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Як й інші історії Е. Несбіт, «Фенікс і килим» спочатку публікувалися в журналі «The Strand Magazine». Хоча «Діти залізниці» або «П’ятеро дітей і Воно» виявилися популярнішими, «Фенікс» було екранізовано у трьох телесеріалах BBC та фільмі.",
+    "Події розгортаються через деякий час після пригод, описаних у книзі «П’ятеро дітей і Воно». Діти знову в Лондоні, де зустрічають ще одну давню, магічну істоту: цього разу шляхетного, прекрасного, пихатого та марнославного Фенікса. Він приносить із собою чарівний килим, за допомогою якого діти вирушають у пригоди навколо світу. Не все йде за планом, але все одно з’являються можливості зробити інших щасливими.",
+    "Е. Несбіт, британська письменниця, яка писала дитячі історії, була нетиповою жінкою початку XX століття. Її описували як шибеницю в дитинстві, вона виросла переконаною прихильницею демократичного соціалізму в часи, коли багато хто був пригнічений бідністю. Вона була однією із засновниць Фабіанського товариства, присвятила себе благодійній діяльності, настільки, що ледь не опинилася в злиднях.",
+    "Твори Несбіт і досі захоплюють читачів. Її сухий гумор і повага, з якою вона ставиться до дітей, гарантують, що її історії можуть сподобатися й дорослим. Її зображення магії — як вона підкоряється правилам, яких треба навчати або вивчати, і болісних наслідків, коли їх забувають, — вплинуло на творчість інших письменників, таких як П. Л. Треверс, К. С. Льюїс і Дж. К. Ролінґ."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "e-nesbit-the-magic-city",
    "version": 1,
