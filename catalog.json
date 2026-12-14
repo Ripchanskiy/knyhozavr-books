@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T03:54:52+00:00",
+ "generated_at": "2026-12-14T04:29:54+00:00",
  "books": [
+  {
+   "id": "e-f-knight-the-cruise-of-the-alerte",
+   "version": 1,
+   "tag": "e-f-knight-the-cruise-of-the-alerte-v1",
+   "fingerprint": "f6ef8411bb338439",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/e-f-knight-the-cruise-of-the-alerte-v1",
+   "date": "2026-12-14T04:29:54Z",
+   "title": "Круїз «Алерте»",
+   "author": "Е. Ф. Найт",
+   "original": "E. F. Knight. The Cruise of the Alerte",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/e-f-knight/the-cruise-of-the-alerte",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-f-knight-the-cruise-of-the-alerte-v1/e-f-knight-the-cruise-of-the-alerte.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "e-f-knight-the-cruise-of-the-alerte.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-f-knight-the-cruise-of-the-alerte-v1/e-f-knight-the-cruise-of-the-alerte.uk.epub",
+     "size": 666232
+    },
+    {
+     "ext": "md",
+     "name": "e-f-knight-the-cruise-of-the-alerte.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-f-knight-the-cruise-of-the-alerte-v1/e-f-knight-the-cruise-of-the-alerte.uk.md",
+     "size": 696464
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "На початку 1800-х років іспанські колоністи втекли від Перуанської війни за незалежність, забравши з собою дивовижні скарби Ліми. Тікаючи на незахищених і погано обладнаних суднах, вони стали легкою здобиччю для піратів, що роїлися біля узбережжя. Смертне зізнання таємничого єдиного вцілілого з однієї такої піратської команди — включно з пошарпаною картою, що вказувала місце їхнього захованого награбованого добра, — спричинило серію невдалих експедицій, щоб повернути скарб.",
+    "Почувши додаткові подробиці від капітанів тих невдалих подорожей, Е. Ф. Найт робить висновок, що в цій історії достатньо правди, щоб виправдати власну експедицію, і він докладає великих зусиль і витрат, щоб спорядити свою яхту Alerte для подорожі до південноатлантичного острова Тринідад у пошуках легендарного багатства.",
+    "У ясній і докладній прозі Найт розповідає про труднощі пошуку команди та забезпечення провізією, примхливість погоди та моря, а також про небезпеки пошуку скарбів на острові, що потерпає від пекучої спеки, сильного прибою, частих зсувів і орд кровожерливих сухопутних крабів.",
+    "Привабливість пригод у «Круїзі на „Алерті“» надихнула таких авторів, як Артур Ренсом, який написав дитячу серію «Ластівки та амазонки», а також Ерскіна Чайлдерса, автора «Загадки пісків»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "e-e-smith-triplanetary",
    "version": 1,
