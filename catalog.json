@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T18:34:13+00:00",
+ "generated_at": "2026-12-14T20:51:23+00:00",
  "books": [
+  {
+   "id": "earl-derr-biggers-behind-that-curtain",
+   "version": 1,
+   "tag": "earl-derr-biggers-behind-that-curtain-v1",
+   "fingerprint": "339c8a53846578fb",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/earl-derr-biggers-behind-that-curtain-v1",
+   "date": "2026-12-14T20:51:23Z",
+   "title": "За тією завісою",
+   "author": "Ерл Дерр Біґґерс",
+   "original": "Earl Derr Biggers. Behind That Curtain",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/earl-derr-biggers/behind-that-curtain",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/earl-derr-biggers-behind-that-curtain-v1/earl-derr-biggers-behind-that-curtain.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "earl-derr-biggers-behind-that-curtain.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/earl-derr-biggers-behind-that-curtain-v1/earl-derr-biggers-behind-that-curtain.uk.epub",
+     "size": 758407
+    },
+    {
+     "ext": "md",
+     "name": "earl-derr-biggers-behind-that-curtain.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/earl-derr-biggers-behind-that-curtain-v1/earl-derr-biggers-behind-that-curtain.uk.md",
+     "size": 765488
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "За тією завісою, видана 1928 року, розповідає про Чарлі Чана, який перебуває в Сан-Франциско, готуючись повернутися на Гаваї після робочої відпустки.",
+    "Він зустрічає сера Фредеріка Брюса зі Скотленд-Ярду, який розслідує зникнення жінки, що сталося п’ятнадцять років тому. Обидва відвідують разом вечерю, де сера Фредеріка вбивають. Чана просять відкласти повернення на Гаваї, щоб допомогти в розслідуванні вбивства. Перш ніж Чарлі зможе знайти вбивцю, він мусить знайти зниклу жінку.",
+    "Оскільки попередній роман про Чана, «Китайський папуга», мав великий успіх, Ерл Дерр Біґґерс отримав вражаючі 25 000 доларів за серіалізовану версію «За тією завісою» від The Saturday Evening Post.",
+    "У 1929 році роман було екранізовано."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "e-w-hornung-the-black-mask",
    "version": 1,
