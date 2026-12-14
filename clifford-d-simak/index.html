@@ -130,6 +130,7 @@ h2 {
 .page-files .btn { flex: 0 1 160px; min-height: 40px; }
 /* "Читати онлайн": the main action, an accent button first in the row (its own line on phones) */
 .page-files .btn.read { flex: 0 1 220px; order: -1; justify-content: center; min-height: 40px; background: var(--accent); border-color: var(--accent); color: var(--accent-text); font-weight: 700; }
+.page-files .btn.read.go-on { flex: 0 0 auto; white-space: nowrap; padding-inline: 18px; } /* «Продовжити: розділ 7 з 24» on one line */
 .page-files .btn.read:hover { filter: brightness(1.08); text-decoration: none; }
 .page-files:has(.btn.read) .btn.primary { background: transparent; color: var(--accent); } /* with «Читати онлайн» the downloads step back: one accent button */
 #books.single:not(:has(.page-cover)) { grid-template-columns: minmax(0, 1fr); } /* no cover: the text alone */
@@ -154,7 +155,7 @@ h2 {
   #books.single > .book { order: 2; align-self: center; width: min(400px, 100%); }
   #books.single > .book-side { display: contents; }
   .book-page-head { order: 1; } .book-about { order: 3; } .page-files { order: 4; } .toc { order: 5; } .more-books { order: 6; }
-  .book-side > .page-files { margin-top: 0; } .page-files .btn { flex: 1 1 0; } .page-files .btn.read { flex: 1 1 100%; min-height: 44px; }
+  .book-side > .page-files { margin-top: 0; } .page-files .btn { flex: 1 1 0; } .page-files .btn.read, .page-files .btn.read.go-on { flex: 1 1 100%; min-height: 44px; }
   .book-page-head h3 { font-size: 26px; }
   .book-side > .book-about, .book-side > .more-books { margin-top: 0; padding-top: 0; }
 }
@@ -373,6 +374,27 @@ footer .brand-mini { flex-basis: 100%; text-align: center; font-size: 13px; } /*
 .toc-list { margin: 0; padding: 0; list-style: none; columns: 2 260px; column-gap: 32px; }
 .toc-list li { break-inside: avoid; padding: 4px 0; }
 .toc-list li[hidden] { display: none; }
+.toc-here { color: var(--muted); font-size: 14px; white-space: nowrap; }
+
+/* «Продовжити читання»: up to five books this browser was reading (the chapter pages keep where, in localStorage) */
+.continue { margin: 0 0 24px; }
+.continue h2 { margin: 0 0 10px; }  /* as «Книжки» below */
+.continue-row { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.continue-card { position: relative; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
+.continue-card > a { display: flex; gap: 12px; height: 100%; box-sizing: border-box; padding: 10px 30px 10px 10px; color: inherit; text-decoration: none; }
+.continue-card > a:hover b { color: var(--accent); }
+.continue-card img, .continue-nocover { width: 48px; height: 72px; flex: none; object-fit: cover; border-radius: 4px; background: var(--line); }
+.continue-text { display: flex; flex-direction: column; gap: 4px; min-width: 0; flex: 1; }
+.continue-text b { font-size: 14px; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.continue-text small { color: var(--muted); font-size: 13px; }
+.continue-text .bar { margin-top: auto; height: 4px; border-radius: 2px; background: var(--line); overflow: hidden; }
+.continue-text .bar i { display: block; height: 100%; background: var(--accent); }
+.continue-x { position: absolute; top: 4px; right: 4px; width: 28px; height: 28px; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--muted); font-size: 18px; line-height: 1; cursor: pointer; }
+.continue-x:hover { color: var(--text); background: var(--line); }
+@media (max-width: 1000px) { /* a row to swipe: five cards in two lines would push the books down */
+  .continue-row { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; }
+  .continue-card { flex: 0 0 min(250px, 78%); scroll-snap-align: start; }
+}
 .toc-part { margin-top: 8px; font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
 .toc-more { margin-top: 10px; padding: 0; border: 0; background: none; color: var(--accent); font: inherit; cursor: pointer; min-height: 40px; }
 .read-hint { margin: 10px 0 0; font-size: 14px; color: var(--muted); max-width: 72ch; }
@@ -497,6 +519,7 @@ footer nav a:hover { color: var(--accent); }
   </header>
 
   <main>
+    <section class="continue" id="continue" aria-labelledby="continue-title" hidden></section>
     <h2 id="list-title" class="named">Кліффорд Д. Сімак</h2>
     <div class="search-row">
       <div class="search" id="search-box" hidden>
@@ -888,6 +911,48 @@ function bookPage(one) {
   return [...left, el("div", { class: "book-side" }, head, ...bookAbout(v), files, hint, ...bookToc(one, files), ...moreBooks(one))];
 }
 
+// «Продовжити читання». The chapter pages keep, in this browser only, where each book was left:
+// { <book id>: { path, p: paragraph id, n, of, pct, at, ... } } (see READER_JS in .github/scripts/chapters.py)
+const READING = "knyhozavr-reading";
+function readingAll() {
+  try { const all = JSON.parse(localStorage.getItem(READING)); return all && typeof all === "object" ? all : {}; }
+  catch (_) { return {}; }
+}
+function readingOf(one) { // only a place in this book's own pages (an old address, say, after a rename: no)
+  const r = readingAll()[one.id];
+  return r && typeof r.path === "string" && r.path.startsWith(`/${bookPath(one)}/`) && Number(r.n) > 0 ? r : null;
+}
+const readingHref = (r) => r.path + (/^p-[\w-]+$/.test(r.p || "") ? `#${r.p}` : "");
+function syncContinue(on) {
+  const box = document.getElementById("continue");
+  const all = readingAll();
+  const items = on ? allBooks.map((b) => [b, readingOf(b)]).filter(([, r]) => r)
+    .sort(([, a], [, b]) => (b.at || 0) - (a.at || 0)).slice(0, 5) : [];
+  box.hidden = !items.length;
+  if (!items.length) return box.replaceChildren();
+  box.replaceChildren(el("h2", { id: "continue-title" }, "Продовжити читання"), el("div", { class: "continue-row" },
+    ...items.map(([b, r]) => {
+      const v = b.versions[0], pct = Math.max(1, Math.min(99, Math.round(Number(r.pct) || 0)));
+      const x = el("button", { type: "button", class: "continue-x", title: "Прибрати зі списку",
+        "aria-label": `Прибрати «${v.title}» зі списку` }, "×");
+      x.addEventListener("click", () => { // until the book is opened again
+        delete all[b.id];
+        try { localStorage.setItem(READING, JSON.stringify(all)); } catch (_) {}
+        syncContinue(true);
+      });
+      const bar = el("i");
+      bar.style.width = `${pct}%`;
+      return el("div", { class: "continue-card" }, el("a", { href: readingHref(r) },
+        v.cover ? el("img", { src: v.cover.url, alt: "", loading: "lazy", width: "48", height: "72" })
+          : el("span", { class: "continue-nocover" }),
+        el("span", { class: "continue-text" }, el("b", {}, v.title),
+          el("small", {}, Number(r.of) ? `Розділ ${r.n} з ${r.of}` : `Розділ ${r.n}`),
+          el("span", { class: "bar", role: "img", "aria-label": `Прочитано ${pct}%` }, bar))), x);
+    })));
+}
+// back from a chapter with the browser's ↩: the page comes from its cache as it was, so the list is read anew
+addEventListener("pageshow", (e) => { if (e.persisted && allBooks.length) syncContinue(!author && !only); });
+
 // The contents of a book whose chapters are pages of the site (chapters.py writes <book>/chapters.json for
 // every book whose release has an .md); with them, «Читати онлайн» above the downloads. Long contents fold.
 const TOC_SHOWN = 12;
@@ -898,11 +963,14 @@ function bookToc(one, files) {
   fetch(`/${bookPath(one)}/chapters.json`).then((r) => (r.ok ? r.json() : [])).then((toc) => {
     if (!toc.length) { box.remove(); return; }
     box.hidden = false;
-    files.prepend(el("a", { class: "btn read", href: `/${bookPath(one)}/1/` }, "📖 Читати онлайн"));
+    const r = readingOf(one), here = r && toc.some((c) => c.n === r.n) ? r.n : 0; // read here before: go on
+    files.prepend(here ? el("a", { class: "btn read go-on", href: readingHref(r) }, `📖 Продовжити: розділ ${here} з ${toc.length}`)
+      : el("a", { class: "btn read", href: `/${bookPath(one)}/1/` }, "📖 Читати онлайн"));
     let part = "";
     for (const c of toc) {
       if (c.part && c.part !== part) { part = c.part; list.append(el("li", { class: "toc-part" }, part)); }
-      list.append(el("li", { class: "toc-item" }, el("a", { href: `/${bookPath(one)}/${c.n}/` }, c.title)));
+      list.append(el("li", { class: "toc-item" }, el("a", { href: `/${bookPath(one)}/${c.n}/` }, c.title),
+        c.n === here ? el("span", { class: "toc-here" }, " · ви тут") : null));
     }
     const items = [...list.children];
     if (items.length > TOC_SHOWN + 3) {
@@ -987,6 +1055,7 @@ function show() {
   document.getElementById("who").hidden = true;
   // one author or one book: the search and the genres look through the whole catalogue, so they would leave it
   const narrow = Boolean(author || only);
+  syncContinue(!narrow);
   document.getElementById("search-box").hidden = narrow || allBooks.length < 2;
   document.getElementById("cats").hidden = narrow || Number(document.getElementById("cats").dataset.genres) < 2;
   syncAuthors();
