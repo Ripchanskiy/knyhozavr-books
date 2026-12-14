@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T07:38:08+00:00",
+ "generated_at": "2026-12-14T08:19:42+00:00",
  "books": [
+  {
+   "id": "e-m-forster-short-fiction",
+   "version": 1,
+   "tag": "e-m-forster-short-fiction-v1",
+   "fingerprint": "4270e6000518ce0e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/e-m-forster-short-fiction-v1",
+   "date": "2026-12-14T08:19:42Z",
+   "title": "Коротка проза",
+   "author": "Е. М. Форстер",
+   "original": "E. M. Forster. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Оповідання"
+   ],
+   "source": "https://standardebooks.org/ebooks/e-m-forster/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-m-forster-short-fiction-v1/e-m-forster-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "e-m-forster-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-m-forster-short-fiction-v1/e-m-forster-short-fiction.uk.epub",
+     "size": 593685
+    },
+    {
+     "ext": "md",
+     "name": "e-m-forster-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-m-forster-short-fiction-v1/e-m-forster-short-fiction.uk.md",
+     "size": 745669
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Е. М. Форстер — британський письменник, який переважно творив у першій половині двадцятого століття. Він був постійним номінантом на Нобелівську премію з літератури і найбільше запам’ятався своїми романами, серед яких «Кімната з краєвидом» та «Проїзд до Індії». Він писав у різних жанрах, створюючи п’єси, сценарії до фільмів, дорожні нотатки, критичні статті, есе, а також, зібрані тут, високо оцінені оповідання.",
+    "Форстер часто використовував звичаї едвардіанського суспільства, щоб легко висміювати своїх персонажів, але рідко втрачав нагоду перенести їх у світ фантазій. В оповіданні «Альберґо Емпедокле» цілком звичайний наречений починає вірити в переродження після відвідин давньогрецького храму; в «Небесному омнібусі» голова Літературного товариства несподівано зустрічається з ваґнерівськими персонажами, яких він так добре знає зі сторінок книжок. Окрім сатири та фантастики, Форстер зробив внесок і в ранню наукову фантастику своїм оповіданням «Машина зупиняється»; обстановка кімнати з відеозв’язком та кнопками, що видають літературу й музику, видається тривожно пророчою.",
+    "До цієї збірки увійшли всі короткі твори Форстера, які перебувають у суспільному надбанні США, розташовані в порядку їх першої публікації."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "e-m-forster-a-room-with-a-view",
    "version": 1,
