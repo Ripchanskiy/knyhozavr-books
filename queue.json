@@ -6,27 +6,22 @@
    "id": "edgar-rice-burroughs-a-fighting-man-of-mars",
    "title": "A Fighting Man of Mars",
    "author": "Edgar Rice Burroughs",
-   "percent": 64
-  },
-  {
-   "id": "edgar-rice-burroughs-at-the-earths-core",
-   "title": "At the Earth’s Core",
-   "author": "Edgar Rice Burroughs",
-   "percent": 96
+   "percent": 67
   },
   {
    "id": "edgar-rice-burroughs-beyond-thirty",
    "title": "Beyond Thirty",
    "author": "Edgar Rice Burroughs",
+   "percent": 7
+  },
+  {
+   "id": "edgar-rice-burroughs-jungle-tales-of-tarzan",
+   "title": "Jungle Tales of Tarzan",
+   "author": "Edgar Rice Burroughs",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "edgar-rice-burroughs-jungle-tales-of-tarzan",
-   "title": "Jungle Tales of Tarzan",
-   "author": "Edgar Rice Burroughs"
-  },
   {
    "id": "edgar-rice-burroughs-pellucidar",
    "title": "Pellucidar",
@@ -171,8 +166,13 @@
    "id": "edgar-wallace-kate-plus-10",
    "title": "Kate Plus 10",
    "author": "Edgar Wallace"
+  },
+  {
+   "id": "edgar-wallace-room-13",
+   "title": "Room 13",
+   "author": "Edgar Wallace"
   }
  ],
- "waiting": 46,
- "generated_at": "2026-12-14T22:10:06+00:00"
+ "waiting": 45,
+ "generated_at": "2026-12-14T22:12:34+00:00"
 }
