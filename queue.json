@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "e-nesbit-the-story-of-the-amulet",
-   "title": "The Story of the Amulet",
-   "author": "E. Nesbit",
-   "percent": 76
-  },
-  {
    "id": "e-nesbit-the-story-of-the-treasure-seekers",
    "title": "The Story of the Treasure Seekers",
    "author": "E. Nesbit",
-   "percent": 24
+   "percent": 68
   },
   {
    "id": "e-nesbit-wet-magic",
    "title": "Wet Magic",
    "author": "E. Nesbit",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 40
+  },
   {
    "id": "e-pauline-johnson-legends-of-vancouver",
    "title": "Legends of Vancouver",
-   "author": "E. Pauline Johnson"
-  },
+   "author": "E. Pauline Johnson",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "e-phillips-oppenheim-the-great-impersonation",
    "title": "The Great Impersonation",
@@ -171,8 +166,13 @@
    "id": "edgar-rice-burroughs-the-land-that-time-forgot",
    "title": "The Land That Time Forgot",
    "author": "Edgar Rice Burroughs"
+  },
+  {
+   "id": "edgar-rice-burroughs-the-master-mind-of-mars",
+   "title": "The Master Mind of Mars",
+   "author": "Edgar Rice Burroughs"
   }
  ],
- "waiting": 61,
- "generated_at": "2026-12-14T14:28:33+00:00"
+ "waiting": 60,
+ "generated_at": "2026-12-14T14:59:48+00:00"
 }
