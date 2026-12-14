@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T15:25:23+00:00",
+ "generated_at": "2026-12-14T15:47:17+00:00",
  "books": [
+  {
+   "id": "e-nesbit-wet-magic",
+   "version": 1,
+   "tag": "e-nesbit-wet-magic-v1",
+   "fingerprint": "cf64b789c2e57571",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/e-nesbit-wet-magic-v1",
+   "date": "2026-12-14T15:47:17Z",
+   "title": "Водяна магія",
+   "author": "Е. Несбіт",
+   "original": "E. Nesbit. Wet Magic",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі",
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/e-nesbit/wet-magic",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-nesbit-wet-magic-v1/e-nesbit-wet-magic.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "e-nesbit-wet-magic.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-nesbit-wet-magic-v1/e-nesbit-wet-magic.uk.epub",
+     "size": 648920
+    },
+    {
+     "ext": "md",
+     "name": "e-nesbit-wet-magic.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-nesbit-wet-magic-v1/e-nesbit-wet-magic.uk.md",
+     "size": 478628
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Вологе чаклунство» був останнім дитячим романом, опублікованим Е. Несбіт. Він спочатку друкувався частинами в журналі «The Strand Magazine» у 1912 році, а книжкове видання вийшло у 1913-му.",
+    "У книжці четверо братів і сестер їдуть на канікули до моря. У потязі вони з захопленням читають про нібито побачену русалку поблизу прибережного містечка, де збираються зупинитися, і домовляються разом вирушити на пошуки цієї міфічної істоти. Але прибувши на місце, вони дізнаються, що русалку спіймали та показують у цирку на місцевому ярмарку. Після того як старші діти зустрічають у морі іншу русалку, яка благає їх про допомогу, вони погоджуються зробити все можливе, щоб звільнити полонянку. Це приводить їх до дивовижних пригод.",
+    "«Вологе чаклунство» має чимало притаманної Несбіт чарівності та гумору, проте, здається, цю книжку сприйняли не так добре, як інші її твори, і її не так часто перевидавали."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "e-pauline-johnson-legends-of-vancouver",
    "version": 1,
