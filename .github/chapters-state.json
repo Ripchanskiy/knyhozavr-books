@@ -2699,6 +2699,15 @@
   "review": true,
   "tag": "edgar-rice-burroughs-beyond-thirty-v1"
  },
+ "edgar-rice-burroughs-jungle-tales-of-tarzan": {
+  "bytes": 1555573,
+  "chapters": 12,
+  "date": "2026-12-14",
+  "fingerprint": "75af2859715b2dd8",
+  "rel": "edgar-rice-burroughs/jungle-tales-of-tarzan",
+  "review": true,
+  "tag": "edgar-rice-burroughs-jungle-tales-of-tarzan-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
