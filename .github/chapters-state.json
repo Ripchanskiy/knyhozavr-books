@@ -2663,6 +2663,15 @@
   "review": true,
   "tag": "edgar-lee-masters-spoon-river-anthology-v1"
  },
+ "edgar-rice-burroughs-a-princess-of-mars": {
+  "bytes": 2017140,
+  "chapters": 29,
+  "date": "2026-12-14",
+  "fingerprint": "b3d71b39c75e5a65",
+  "rel": "edgar-rice-burroughs/a-princess-of-mars",
+  "review": true,
+  "tag": "edgar-rice-burroughs-a-princess-of-mars-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
