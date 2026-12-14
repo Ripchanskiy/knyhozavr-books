@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T21:09:21+00:00",
+ "generated_at": "2026-12-14T21:11:14+00:00",
  "books": [
+  {
+   "id": "earl-derr-biggers-the-chinese-parrot",
+   "version": 1,
+   "tag": "earl-derr-biggers-the-chinese-parrot-v1",
+   "fingerprint": "fe9782bc4de7c2e6",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/earl-derr-biggers-the-chinese-parrot-v1",
+   "date": "2026-12-14T21:11:13Z",
+   "title": "Китайський папуга",
+   "author": "Ерл Дерр Біґґерс",
+   "original": "Earl Derr Biggers. The Chinese Parrot",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/earl-derr-biggers/the-chinese-parrot",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/earl-derr-biggers-the-chinese-parrot-v1/earl-derr-biggers-the-chinese-parrot.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "earl-derr-biggers-the-chinese-parrot.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/earl-derr-biggers-the-chinese-parrot-v1/earl-derr-biggers-the-chinese-parrot.uk.epub",
+     "size": 899521
+    },
+    {
+     "ext": "md",
+     "name": "earl-derr-biggers-the-chinese-parrot.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/earl-derr-biggers-the-chinese-parrot-v1/earl-derr-biggers-the-chinese-parrot.uk.md",
+     "size": 806196
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Чарлі Чан з поліції Гонолулу з’являється вдруге, коли вдові з Гонолулу доводиться продати своє перлове намисто. Вона переконує Чарлі доставити намисто новому власникові — відомому бізнесменові.",
+    "Чан об’єднується із сином відомого ювеліра, який займається продажем. Але перш ніж вони зможуть безпечно передати намисто в потрібні руки, парі потрібно буде збити злочинців зі сліду та розгадати таємницю вбивства.",
+    "Роман, опублікований 1926 року, був екранізований у 1927 та 1934 роках."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "earl-derr-biggers-the-house-without-a-key",
    "version": 1,
