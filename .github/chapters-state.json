@@ -2303,6 +2303,15 @@
   "review": true,
   "tag": "dorothy-m-richardson-oberland-v1"
  },
+ "dorothy-m-richardson-pointed-roofs": {
+  "bytes": 1282898,
+  "chapters": 11,
+  "date": "2026-12-14",
+  "fingerprint": "d77c1dcb5ac7538a",
+  "rel": "dorothy-m-richardson/pointed-roofs",
+  "review": true,
+  "tag": "dorothy-m-richardson-pointed-roofs-v1"
+ },
  "dorothy-m-richardson-revolving-lights": {
   "bytes": 1102031,
   "chapters": 4,
