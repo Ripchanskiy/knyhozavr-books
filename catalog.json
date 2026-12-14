@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T21:28:52+00:00",
+ "generated_at": "2026-12-14T22:09:57+00:00",
  "books": [
+  {
+   "id": "edgar-rice-burroughs-a-princess-of-mars",
+   "version": 1,
+   "tag": "edgar-rice-burroughs-a-princess-of-mars-v1",
+   "fingerprint": "b3d71b39c75e5a65",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-a-princess-of-mars-v1",
+   "date": "2026-12-14T22:09:56Z",
+   "title": "Принцеса Марса",
+   "author": "Едґар Райс Берроуз",
+   "original": "Edgar Rice Burroughs. A Princess of Mars",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-rice-burroughs/a-princess-of-mars",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-a-princess-of-mars-v1/edgar-rice-burroughs-a-princess-of-mars.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-rice-burroughs-a-princess-of-mars.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-a-princess-of-mars-v1/edgar-rice-burroughs-a-princess-of-mars.uk.epub",
+     "size": 752539
+    },
+    {
+     "ext": "md",
+     "name": "edgar-rice-burroughs-a-princess-of-mars.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-a-princess-of-mars-v1/edgar-rice-burroughs-a-princess-of-mars.uk.md",
+     "size": 633514
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "In A Princess of Mars, John Carter is transported to a Mars inhabited by strange civilizations and embarks on various adventures on his quest home. Often held up as a seminal example of pulp science fiction, A Princess of Mars is the first entry in Burroughs’ epic Martian series, and the first to feature the character of John Carter.",
+    "Though often categorized as just a pulp adventure tale, A Princess of Mars was hugely influential on many budding science fiction writers, professional scientists, and explorers of the day. The novel remains a light, fast-paced, and enjoyable read, and continues to inspire adaptations nearly a hundred years after its publication."
+   ],
+   "description_lang": "en"
+  },
   {
    "id": "edgar-lee-masters-spoon-river-anthology",
    "version": 1,
