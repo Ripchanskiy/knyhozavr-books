@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T15:47:17+00:00",
+ "generated_at": "2026-12-14T16:12:24+00:00",
  "books": [
+  {
+   "id": "e-r-eddison-styrbiorn-the-strong",
+   "version": 1,
+   "tag": "e-r-eddison-styrbiorn-the-strong-v1",
+   "fingerprint": "75f5c8d264e07d9d",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/e-r-eddison-styrbiorn-the-strong-v1",
+   "date": "2026-12-14T16:12:24Z",
+   "title": "Стирбйорн Сильний",
+   "author": "Е. Р. Едісон",
+   "original": "E. R. Eddison. Styrbiorn the Strong",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/e-r-eddison/styrbiorn-the-strong",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-r-eddison-styrbiorn-the-strong-v1/e-r-eddison-styrbiorn-the-strong.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "e-r-eddison-styrbiorn-the-strong.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-r-eddison-styrbiorn-the-strong-v1/e-r-eddison-styrbiorn-the-strong.uk.epub",
+     "size": 465376
+    },
+    {
+     "ext": "md",
+     "name": "e-r-eddison-styrbiorn-the-strong.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-r-eddison-styrbiorn-the-strong-v1/e-r-eddison-styrbiorn-the-strong.uk.md",
+     "size": 474560
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Король вікінгів Ерік Переможний править своїм королівством разом зі своїм братом Олафом. Дружина Олафа народжує їхнього єдиного сина Бйорна, і невдовзі після цього Олаф помирає; таким чином, Ерік всиновлює Бйорна, даючи йому прізвисько «Стирбйорн» через його запальний характер і вперту вдачу.",
+    "Змужнівши, Стирбйорн прагне захопити корону у свого прийомного батька Еріка. Проте його репутація сильного й хороброго воїна постійно підривається його пихою та схильністю до гніву й насильства.",
+    "«Стирбйорн Сильний» — це адаптація давньої норвезької саги. Е. Р. Еддісон пише навмисно архаїчною мовою, надаючи роману присмак усного переказу без особливого заглиблення у внутрішні монологи персонажів. Проте, незважаючи на цей більш плаский стиль прози, персонажі залишаються багатогранними, з складними мотиваціями та багатою емоційною глибиною."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "e-nesbit-wet-magic",
    "version": 1,
