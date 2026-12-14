@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T00:46:38+00:00",
+ "generated_at": "2026-12-14T01:35:40+00:00",
  "books": [
+  {
+   "id": "e-c-bentley-trents-last-case",
+   "version": 1,
+   "tag": "e-c-bentley-trents-last-case-v1",
+   "fingerprint": "04b046d61d016fc0",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/e-c-bentley-trents-last-case-v1",
+   "date": "2026-12-14T01:35:39Z",
+   "title": "Останній випадок Трента",
+   "author": "Е. С. Бентлі",
+   "original": "E. C. Bentley. Trent’s Last Case",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/e-c-bentley/trents-last-case",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-c-bentley-trents-last-case-v1/e-c-bentley-trents-last-case.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "e-c-bentley-trents-last-case.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-c-bentley-trents-last-case-v1/e-c-bentley-trents-last-case.uk.epub",
+     "size": 578053
+    },
+    {
+     "ext": "md",
+     "name": "e-c-bentley-trents-last-case.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-c-bentley-trents-last-case-v1/e-c-bentley-trents-last-case.uk.md",
+     "size": 703184
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Коли знаходять мертвим магната з Волл-стріт Сіґсбі Мендерсона, місцева газета відправляє Філіпа Трента, свого улюбленого позаштатного журналіста-детектива, щоб розслідувати справу та написати про неї репортаж. Трент стикається з браком фактів на місці, але ті, що йому вдається знайти, приводять його до висновку, який він не знає, як оприлюднити.",
+    "Е. С. Бентлі був близьким другом Ґ. К. Честертона, якому він і присвятив цю книгу (у відповідь на те, що Честертон присвятив йому «Людину, яка була Четвергом»). Кажуть, що ця книга була одним із перших «сучасних» детективів, і серед її шанувальників були Дороті Сейерс та Агата Крісті."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "dorothy-m-richardson-pointed-roofs",
    "version": 1,
