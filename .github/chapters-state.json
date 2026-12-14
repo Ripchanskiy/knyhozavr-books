@@ -2438,6 +2438,15 @@
   "review": true,
   "tag": "e-m-forster-aspects-of-the-novel-v1"
  },
+ "e-m-forster-howards-end": {
+  "bytes": 3287154,
+  "chapters": 44,
+  "date": "2026-12-14",
+  "fingerprint": "64489eb168a8631d",
+  "rel": "e-m-forster/howards-end",
+  "review": true,
+  "tag": "e-m-forster-howards-end-v1"
+ },
  "e-m-forster-short-fiction": {
   "bytes": 1643741,
   "chapters": 13,
