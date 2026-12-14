@@ -2384,6 +2384,15 @@
   "review": true,
   "tag": "e-e-smith-triplanetary-v1"
  },
+ "e-f-benson-ghost-stories": {
+  "bytes": 3231931,
+  "chapters": 29,
+  "date": "2026-12-14",
+  "fingerprint": "34a4387a44f93c87",
+  "rel": "e-f-benson/ghost-stories",
+  "review": true,
+  "tag": "e-f-benson-ghost-stories-v1"
+ },
  "e-f-knight-the-cruise-of-the-alerte": {
   "bytes": 1787022,
   "chapters": 22,
