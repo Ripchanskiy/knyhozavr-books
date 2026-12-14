@@ -2420,6 +2420,15 @@
   "review": true,
   "tag": "e-m-forster-a-passage-to-india-v1"
  },
+ "e-m-forster-a-room-with-a-view": {
+  "bytes": 1722702,
+  "chapters": 20,
+  "date": "2026-12-14",
+  "fingerprint": "4e9435ac9abf9779",
+  "rel": "e-m-forster/a-room-with-a-view",
+  "review": true,
+  "tag": "e-m-forster-a-room-with-a-view-v1"
+ },
  "e-m-forster-aspects-of-the-novel": {
   "bytes": 1034609,
   "chapters": 11,
