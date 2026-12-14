@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T22:09:57+00:00",
+ "generated_at": "2026-12-14T22:12:16+00:00",
  "books": [
+  {
+   "id": "edgar-rice-burroughs-at-the-earths-core",
+   "version": 1,
+   "tag": "edgar-rice-burroughs-at-the-earths-core-v1",
+   "fingerprint": "4863d8d10b0c9618",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-at-the-earths-core-v1",
+   "date": "2026-12-14T22:12:16Z",
+   "title": "У надрах Землі",
+   "author": "Едґар Райс Берроуз",
+   "original": "Edgar Rice Burroughs. At the Earth’s Core",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Наукова фантастика",
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-rice-burroughs/at-the-earths-core",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-at-the-earths-core-v1/edgar-rice-burroughs-at-the-earths-core.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-rice-burroughs-at-the-earths-core.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-at-the-earths-core-v1/edgar-rice-burroughs-at-the-earths-core.uk.epub",
+     "size": 919552
+    },
+    {
+     "ext": "md",
+     "name": "edgar-rice-burroughs-at-the-earths-core.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-at-the-earths-core-v1/edgar-rice-burroughs-at-the-earths-core.uk.md",
+     "size": 460441
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У надрах Землі, опублікований 1914 року, є першим із серії науково-фантастичних романів Едґара Райса Берроуза, дія яких відбувається всередині порожнистої Землі з центральним «сонцем», країною, що зветься Пеллюсидар. Яким би малоймовірним не був цей сценарій, він дозволив Берроузу вільно творити героїчні пригоди в ще одному позаземному середовищі, на додаток до його фантастичної версії Марса в його марсіанській серії.",
+    "Герой повісті, Девід Іннес, наймається стареньким Перрі, щоб допомогти профінансувати його винахід — «механічний підземний розвідник», а потім і випробувати його. На жаль, щойно потужна бурова машина починає працювати, її неможливо спрямувати, і пара опиняється все глибше й глибше в земній корі. На їхнє здивування, замість того, щоб задихнутися чи загинути від спеки, вони виходять у порожнисту оболонку всередині Землі. Цей світ населений доісторичними істотами, а також примітивними людьми, розумними горилами та надзвичайно розумними птерозаврами, володарями цієї землі. Девіда й Перрі захоплюють ці істоти, і починаються численні пригоди."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edgar-rice-burroughs-a-princess-of-mars",
    "version": 1,
