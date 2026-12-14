@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T22:44:04+00:00",
+ "generated_at": "2026-12-14T22:53:06+00:00",
  "books": [
+  {
+   "id": "edgar-rice-burroughs-beyond-thirty",
+   "version": 1,
+   "tag": "edgar-rice-burroughs-beyond-thirty-v1",
+   "fingerprint": "02ec54b7be7a8621",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-beyond-thirty-v1",
+   "date": "2026-12-14T22:53:06Z",
+   "title": "Поза тридцять",
+   "author": "Едґар Райс Берроуз",
+   "original": "Edgar Rice Burroughs. Beyond Thirty",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика",
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-rice-burroughs/beyond-thirty",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-beyond-thirty-v1/edgar-rice-burroughs-beyond-thirty.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-rice-burroughs-beyond-thirty.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-beyond-thirty-v1/edgar-rice-burroughs-beyond-thirty.uk.epub",
+     "size": 691376
+    },
+    {
+     "ext": "md",
+     "name": "edgar-rice-burroughs-beyond-thirty.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-beyond-thirty-v1/edgar-rice-burroughs-beyond-thirty.uk.md",
+     "size": 362507
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Лейтенант Джефферсон Терк — морський офіцер із Пан-Америки, об’єднаного суперконтиненту та домінуючої світової держави ХХІІ століття. Хоча йому лише двадцять один рік, екіпаж аеросубмарини «Колдвотер» дуже його поважає.",
+    "Походячи з довгого роду вояків і моряків, Терк прагне пригод. Але у 2137 році такі дослідження за межами пан-американських регіонів заборонені. Сам перетин лінії на карті вважається державною зрадою, що карається смертю. Глобус між 30° з. д. і 175° з. д. — це таємниця, окрім вигадок і давніх історій.",
+    "Коли на «Колдвотері» трапляються поломки обладнання, корабель небезпечно наближається до «мертвої лінії». Сильні шторми погіршують ситуацію, і напруга зростає, оскільки деякі моряки бояться небезпеки по той бік або покарання від власного уряду. У розпалі всього цього Терк відчуває лише хвилювання — що ж там, за тридцятим градусом?",
+    "Капітан корабля та невелика команда моряків вирушають на пошуки допомоги будь-де, де тільки можуть, і потрапляють у землю, яка зовсім не схожа на те, чого вони сподівалися."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edgar-rice-burroughs-a-fighting-man-of-mars",
    "version": 1,
