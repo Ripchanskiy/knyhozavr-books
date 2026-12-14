@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "e-nesbit-the-house-of-arden",
-   "title": "The House of Arden",
-   "author": "E. Nesbit",
-   "percent": 93
-  },
-  {
    "id": "e-nesbit-the-magic-city",
    "title": "The Magic City",
    "author": "E. Nesbit",
-   "percent": 65
+   "percent": 74
+  },
+  {
+   "id": "e-nesbit-the-phoenix-and-the-carpet",
+   "title": "The Phoenix and the Carpet",
+   "author": "E. Nesbit",
+   "percent": 1
   },
   {
    "id": "edgar-wallace-the-three-just-men",
    "title": "The Three Just Men",
    "author": "Edgar Wallace",
-   "percent": 90
+   "percent": 96
   }
  ],
  "next": [
-  {
-   "id": "e-nesbit-the-phoenix-and-the-carpet",
-   "title": "The Phoenix and the Carpet",
-   "author": "E. Nesbit"
-  },
   {
    "id": "e-nesbit-the-railway-children",
    "title": "The Railway Children",
@@ -171,8 +166,13 @@
    "id": "edgar-rice-burroughs-tarzan-the-untamed",
    "title": "Tarzan the Untamed",
    "author": "Edgar Rice Burroughs"
+  },
+  {
+   "id": "edgar-rice-burroughs-the-beasts-of-tarzan",
+   "title": "The Beasts of Tarzan",
+   "author": "Edgar Rice Burroughs"
   }
  ],
- "waiting": 66,
- "generated_at": "2026-12-14T12:20:18+00:00"
+ "waiting": 65,
+ "generated_at": "2026-12-14T12:28:40+00:00"
 }
