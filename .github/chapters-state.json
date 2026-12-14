@@ -2663,6 +2663,15 @@
   "review": true,
   "tag": "edgar-lee-masters-spoon-river-anthology-v1"
  },
+ "edgar-rice-burroughs-a-fighting-man-of-mars": {
+  "bytes": 1949298,
+  "chapters": 19,
+  "date": "2026-12-14",
+  "fingerprint": "dd57f93e884882bb",
+  "rel": "edgar-rice-burroughs/a-fighting-man-of-mars",
+  "review": true,
+  "tag": "edgar-rice-burroughs-a-fighting-man-of-mars-v1"
+ },
  "edgar-rice-burroughs-a-princess-of-mars": {
   "bytes": 2017140,
   "chapters": 29,
