@@ -2330,6 +2330,15 @@
   "review": true,
   "tag": "dorothy-m-richardson-the-trap-v1"
  },
+ "e-c-bentley-trents-last-case": {
+  "bytes": 1645646,
+  "chapters": 17,
+  "date": "2026-12-14",
+  "fingerprint": "04b046d61d016fc0",
+  "rel": "e-c-bentley/trents-last-case",
+  "review": true,
+  "tag": "e-c-bentley-trents-last-case-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3994579,
   "chapters": 37,
