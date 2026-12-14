@@ -199,6 +199,8 @@ a { color: var(--accent); }
 .tools button { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 4px 12px; font: 500 14px/1 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--muted); background: var(--panel); border: 1px solid var(--line); border-radius: 999px; cursor: pointer; }
 .tools button:hover { color: var(--text); }
 .tools .ic { font-size: 16px; }
+.tools .fz { min-width: 40px; justify-content: center; padding: 4px 10px; font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-weight: 600; }
+.tools .fz:disabled { opacity: .4; cursor: default; }
 .lamp .glow { opacity: 0; transition: opacity .25s; }
 .lamp .shade { transition: fill .25s; }
 [data-mode="light"] .lamp { color: #c98d12; }
@@ -220,9 +222,9 @@ html.focus .top { padding: 0; border: 0; }
 html.focus main { padding-top: 24px; }
 html.focus body { background: var(--panel); }
 html.focus .wrap { max-width: 760px; }  /* a book's measure: ~70 characters a line */
-html.focus .text { font-size: 20.5px; }
+html.focus .text { font-size: calc(20.5px * var(--fz, 1)); }
 @media (max-width: 560px) {  /* a phone: no hover, so the buttons (icons only) stay on screen, solid enough to see */
-  html.focus .text { font-size: 19px; }
+  html.focus .text { font-size: calc(19px * var(--fz, 1)); }
   html.focus .tools { top: max(8px, env(safe-area-inset-top)); right: 8px; }
   html.focus .tools button { min-height: 38px; min-width: 38px; justify-content: center; padding: 4px 10px; }
   html.focus main { padding-top: 40px; }  /* the first lines start below the buttons */
@@ -234,9 +236,9 @@ h1 { margin: 10px 0 0; font: 700 34px/1.15 "Iowan Old Style", "Palatino Linotype
 h1 small { display: block; margin-top: 8px; font-size: 22px; font-weight: 600; color: var(--muted); }
 .note { margin: 16px 0 0; padding: 10px 14px; font-size: 14px; line-height: 1.6; color: var(--muted); background: var(--panel); border: 1px solid var(--line); border-radius: 10px; }
 .note b { color: var(--text); font-weight: 600; } .note .where { white-space: nowrap; opacity: .8; }
-.text { margin: 28px 0 0; font: 19px/1.7 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+.text { margin: 28px 0 0; font: calc(19px * var(--fz, 1))/1.7 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }  /* --fz: the reader's A−/A+ */
 .text p { margin: 0 0 .9em; }
-.text h2 { margin: 1.6em 0 .6em; font-size: 22px; }
+.text h2 { margin: 1.6em 0 .6em; font-size: 1.16em; }
 .text blockquote { margin: 0 0 .9em; padding-left: 16px; border-left: 3px solid var(--line); color: var(--muted); }
 .epigraph { margin: 0 0 2em auto; max-width: 30em; padding-left: 1.2em; font-size: .9em; font-style: italic; color: var(--muted); border-left: 2px solid var(--line); }
 .epigraph p { margin: 0 0 .6em; }
@@ -247,7 +249,7 @@ h1 small { display: block; margin-top: 8px; font-size: 22px; font-weight: 600; c
 .pager a, .pager span { min-height: 44px; display: inline-flex; align-items: center; }
 .pager .off { color: var(--muted); }
 .foot { padding: 8px 0 48px; font-size: 14px; color: var(--muted); display: flex; gap: 8px 20px; flex-wrap: wrap; }
-@media (max-width: 560px) { h1 { font-size: 28px; } .text { font-size: 18px; } }
+@media (max-width: 560px) { h1 { font-size: 28px; } .text { font-size: calc(18px * var(--fz, 1)); } }
 .text [id^="p-"]:target { background: color-mix(in srgb, var(--accent) 16%, transparent); border-radius: 6px; }
 .report { position: absolute; z-index: 5; display: none; padding: 8px 14px; border: 0; border-radius: 999px; background: var(--accent); color: var(--bg); font: 600 14px/1.2 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; box-shadow: 0 4px 14px rgb(0 0 0 / .25); white-space: nowrap; cursor: pointer; }
 .sheet { position: fixed; inset: auto 0 0 0; z-index: 10; display: flex; justify-content: center; padding: 0 8px 8px; }
@@ -320,6 +322,20 @@ READER_JS = r"""
 })();
 (() => {
   const tb = document.getElementById("theme"), fb = document.getElementById("full");
+  // the text's size, A− / A+: a step of the reader's own, kept for the whole site (set before paint in <head>)
+  const SIZES = [0.85, 0.92, 1, 1.1, 1.2, 1.32, 1.45], FONT = "knyhozavr-font";
+  const sm = document.getElementById("smaller"), bg = document.getElementById("bigger");
+  const fzNow = () => { const v = parseFloat(document.documentElement.style.getPropertyValue("--fz")) || 1;
+    return SIZES.reduce((best, x, i) => Math.abs(x - v) < Math.abs(SIZES[best] - v) ? i : best, 2); };
+  const fzSet = (i) => { const v = SIZES[i], r = document.documentElement;
+    if (v === 1) r.style.removeProperty("--fz"); else r.style.setProperty("--fz", String(v));
+    try { if (v === 1) localStorage.removeItem(FONT); else localStorage.setItem(FONT, String(v)); } catch (_) {}
+    sm.disabled = i === 0; bg.disabled = i === SIZES.length - 1; };
+  if (sm && bg) {
+    fzSet(fzNow());
+    sm.addEventListener("click", () => fzSet(Math.max(0, fzNow() - 1)));
+    bg.addEventListener("click", () => fzSet(Math.min(SIZES.length - 1, fzNow() + 1)));
+  }
   // light or dark: until a reader picks one, the system's; a click picks the other one and keeps it for the whole site
   const root = document.documentElement, KEY = "knyhozavr-theme";
   const LABEL = { light: "Світла", dark: "Темна" };
@@ -553,7 +569,7 @@ def chapter_page(b: dict, chs: list[dict], n: int, body: str) -> str:
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc, quote=True)}">
-<script>try{{var r=document.documentElement,t=localStorage.getItem("knyhozavr-theme");if(t)r.dataset.theme=t;if(sessionStorage.getItem("knyhozavr-focus"))r.classList.add("focus")}}catch(_){{}}</script>
+<script>try{{var r=document.documentElement,t=localStorage.getItem("knyhozavr-theme");if(t)r.dataset.theme=t;if(sessionStorage.getItem("knyhozavr-focus"))r.classList.add("focus");var z=localStorage.getItem("knyhozavr-font");if(z)r.style.setProperty("--fz",z)}}catch(_){{}}</script>
 <link rel="canonical" href="{e(url)}">
 {f'<link rel="prev" href="{base}{n - 1}/">' if n > 1 else ''}{f'<link rel="next" href="{base}{n + 1}/">' if n < len(chs) else ''}
 <meta property="og:type" content="article">
@@ -569,7 +585,7 @@ def chapter_page(b: dict, chs: list[dict], n: int, body: str) -> str:
 </head>
 <body>
 <div class="wrap">
-<header class="top"><a class="brand" href="/"><img src="/favicon.png" alt="" width="32" height="32">Книгозавр</a><div class="tools"><button type="button" id="theme" title="Світла чи темна тема"><svg class="lamp ic" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="glow" d="M5 12.5l-1.6 1.3M19 12.5l1.6 1.3M12 13.2v1.4" /><path class="shade" d="M7.2 3h9.6l3 8.4H4.2z"/><path d="M12 11.4V20.5M8.5 20.5h7"/><g class="cord"><path d="M16.6 11.4v4.2"/><circle cx="16.6" cy="16.6" r="1" fill="currentColor"/></g></svg><span class="tx">Світла</span></button><button type="button" id="full" title="Лише текст, на весь екран (Esc: вийти)"><span class="ic">⛶</span><span class="tx">На весь екран</span></button></div></header>
+<header class="top"><a class="brand" href="/"><img src="/favicon.png" alt="" width="32" height="32">Книгозавр</a><div class="tools"><button type="button" class="fz" id="smaller" title="Менший шрифт" aria-label="Менший шрифт">A−</button><button type="button" class="fz" id="bigger" title="Більший шрифт" aria-label="Більший шрифт">A+</button><button type="button" id="theme" title="Світла чи темна тема"><svg class="lamp ic" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="glow" d="M5 12.5l-1.6 1.3M19 12.5l1.6 1.3M12 13.2v1.4" /><path class="shade" d="M7.2 3h9.6l3 8.4H4.2z"/><path d="M12 11.4V20.5M8.5 20.5h7"/><g class="cord"><path d="M16.6 11.4v4.2"/><circle cx="16.6" cy="16.6" r="1" fill="currentColor"/></g></svg><span class="tx">Світла</span></button><button type="button" id="full" title="Лише текст, на весь екран (Esc: вийти)"><span class="ic">⛶</span><span class="tx">На весь екран</span></button></div></header>
 <nav class="crumbs" aria-label="Де ви">{" › ".join(crumbs)}</nav>
 <main>
 {f'<p class="part">{e(ch["part"])}</p>' if ch["part"] else ''}
