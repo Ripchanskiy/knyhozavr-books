@@ -2411,6 +2411,15 @@
   "review": true,
   "tag": "e-h-young-miss-mole-v1"
  },
+ "e-m-forster-aspects-of-the-novel": {
+  "bytes": 1034609,
+  "chapters": 11,
+  "date": "2026-12-14",
+  "fingerprint": "620dc17092d4330f",
+  "rel": "e-m-forster/aspects-of-the-novel",
+  "review": true,
+  "tag": "e-m-forster-aspects-of-the-novel-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3994579,
   "chapters": 37,
