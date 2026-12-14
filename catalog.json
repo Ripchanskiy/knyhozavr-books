@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T10:03:24+00:00",
+ "generated_at": "2026-12-14T10:40:28+00:00",
  "books": [
+  {
+   "id": "e-nesbit-hardings-luck",
+   "version": 1,
+   "tag": "e-nesbit-hardings-luck-v1",
+   "fingerprint": "e38d30fe56714a75",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/e-nesbit-hardings-luck-v1",
+   "date": "2026-12-14T10:40:28Z",
+   "title": "Удача Гардінга",
+   "author": "Е. Несбіт",
+   "original": "E. Nesbit. Harding’s Luck",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/e-nesbit/hardings-luck",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-nesbit-hardings-luck-v1/e-nesbit-hardings-luck.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "e-nesbit-hardings-luck.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-nesbit-hardings-luck-v1/e-nesbit-hardings-luck.uk.epub",
+     "size": 548898
+    },
+    {
+     "ext": "md",
+     "name": "e-nesbit-hardings-luck.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-nesbit-hardings-luck-v1/e-nesbit-hardings-luck.uk.md",
+     "size": 635714
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Щастя Гардінга», видане 1909 року, є продовженням роману «Дім Арденів» Е. Несбіт.",
+    "Цей роман, значно похмуріший і серйозніший за тоном, ніж попередня книга, розгортається в едвардіанську епоху Англії, коли не існувало державної соціальної підтримки, і бідні люди іноді вмирали від голоду. У центрі сюжету — юний Дікі Гардінг, бідний, кульгавий сирота, якого спокушають утекти з негідним волоцюгою, містером Білом. Біл має намір використати його як помічника під час пограбувань (сюжетний хід, що нагадує «Олівера Твіста»). Проте Біл стає для Дікі заміною батька, і між ними розвивається міцна взаємна прихильність.",
+    "Згодом у розповідь вводиться магічний пристрій, який відправляє Дікі в минуле, у часи раннього правління короля Якова I, де він вселяється в тіло сина володаря замку. Незважаючи на це нове, дуже комфортне життя, де він є членом багатої, шанованої родини і більше не кульгає, Дікі безкорисливо змушує себе повернутися у свій час через обіцянку, дану Білу, та бажання допомогти Білу вести більш чесне життя.",
+    "Несбіт була членом соціально прогресивного Фабіанського товариства та подругою Г. Дж. Веллса, і це помітно в її творах. Хоча «Удача Гардінга» — це насамперед дитячий роман, він торкається багатьох глибших тем і серйозно коментує соціальні умови часів авторки."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "e-nesbit-beautiful-stories-from-shakespeare",
    "version": 1,
