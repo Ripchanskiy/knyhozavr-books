@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T06:18:00+00:00",
+ "generated_at": "2026-12-14T06:35:26+00:00",
  "books": [
+  {
+   "id": "e-m-forster-a-passage-to-india",
+   "version": 1,
+   "tag": "e-m-forster-a-passage-to-india-v1",
+   "fingerprint": "f949382a7fdcef06",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/e-m-forster-a-passage-to-india-v1",
+   "date": "2026-12-14T06:35:25Z",
+   "title": "Прохід в Індію",
+   "author": "Е. М. Форстер",
+   "original": "E. M. Forster. A Passage to India",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/e-m-forster/a-passage-to-india",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-m-forster-a-passage-to-india-v1/e-m-forster-a-passage-to-india.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "e-m-forster-a-passage-to-india.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-m-forster-a-passage-to-india-v1/e-m-forster-a-passage-to-india.uk.epub",
+     "size": 898549
+    },
+    {
+     "ext": "md",
+     "name": "e-m-forster-a-passage-to-india.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-m-forster-a-passage-to-india-v1/e-m-forster-a-passage-to-india.uk.md",
+     "size": 994534
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Дія роману «Проїзд до Індії» відбувається в часи Британської Індії, коли расова напруга посилюється зростаючим індійським рухом за незалежність. Адела Квестед, молода британка, приїжджає до Індії, щоб вирішити, чи виходити заміж за свого нареченого, який працює там міським магістратом. Під час її візиту місцевого лікаря Азіза звинувачують у нападі на неї. Його суд доводить до краю напруженість між британськими правителями та їхніми індійськими підданими.",
+    "Роман є складним дослідженням колоніалізму, написаним у час, коли популярне зображення Індійського субконтиненту було сповнене таємниць і дикості. Форстер олюднив індійський народ для своєї британської публіки, підкреслюючи шкоду, якої колоніалізм завдавав не лише міжособистісним стосункам, а й суспільству в цілому. З іншого боку, деякі сучасні науковці вважають, що невдача людських стосунків у книзі свідчить про фундаментальну «інакшість» між двома культурами: прірву, через яку різні культури можуть бачити лише тіні одна одної. У будь-якому разі, роман породив — і продовжує породжувати — величезну кількість критичного аналізу.",
+    "«Проїзд до Індії» — останній роман, опублікований Форстером за його життя, і він часто з’являється у списках «найкращих» творів літератури: Modern Library включив його до сотні найвидатніших творів XX століття, журнал Time — до свого списку «100 найкращих романів усіх часів», а у 1924 році він отримав літературну премію імені Джеймса Тейта Блека."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "e-m-forster-aspects-of-the-novel",
    "version": 1,
