@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T05:44:07+00:00",
+ "generated_at": "2026-12-14T05:52:55+00:00",
  "books": [
+  {
+   "id": "e-f-benson-ghost-stories",
+   "version": 1,
+   "tag": "e-f-benson-ghost-stories-v1",
+   "fingerprint": "34a4387a44f93c87",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/e-f-benson-ghost-stories-v1",
+   "date": "2026-12-14T05:52:55Z",
+   "title": "Примарні історії",
+   "author": "Е. Ф. Бенсон",
+   "original": "E. F. Benson. Ghost Stories",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Жахи",
+    "Оповідання"
+   ],
+   "source": "https://standardebooks.org/ebooks/e-f-benson/ghost-stories",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-f-benson-ghost-stories-v1/e-f-benson-ghost-stories.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "e-f-benson-ghost-stories.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-f-benson-ghost-stories-v1/e-f-benson-ghost-stories.uk.epub",
+     "size": 819267
+    },
+    {
+     "ext": "md",
+     "name": "e-f-benson-ghost-stories.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-f-benson-ghost-stories-v1/e-f-benson-ghost-stories.uk.md",
+     "size": 1423517
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Е. Ф. Бенсон був плідним автором як романів, так і оповідань, але, мабуть, найбільше він відомий своїми історіями про привидів. Ці історії дуже різняться за тоном: від тихої, сповненої атмосфери сільської дороги в «Хмарі пилу», до слизького, жахливого жаху тіла в «Гусеницях», до сміху, викликаного сатиричним «Спіритичним сеансом містера Тіллі», і до готичного жаху в тому, що, можливо, є найвідомішою історією про привидів Бенсона, «Кімната у вежі».",
+    "Ці історії переважно публікувалися як окремі твори в різних журналах, перш ніж пізніше були зібрані у серію збірок його видавцем. Сьогодні вони становлять основу жанру, впливаючи на письменників протягом десятиліть."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "e-h-young-miss-mole",
    "version": 1,
