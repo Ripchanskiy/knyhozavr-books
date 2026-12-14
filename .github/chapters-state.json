@@ -1,6 +1,6 @@
 {
  "a-a-milne-the-red-house-mystery": {
-  "bytes": 1652715,
+  "bytes": 1737921,
   "chapters": 22,
   "date": "2026-11-26",
   "fingerprint": "e1cde1688154540b",
@@ -9,7 +9,7 @@
   "tag": "a-a-milne-the-red-house-mystery-v1"
  },
  "a-e-w-mason-at-the-villa-rose": {
-  "bytes": 1777541,
+  "bytes": 1858874,
   "chapters": 21,
   "date": "2026-11-26",
   "fingerprint": "3ba0a1a5509733e7",
@@ -18,7 +18,7 @@
   "tag": "a-e-w-mason-at-the-villa-rose-v1"
  },
  "a-e-w-mason-the-four-feathers": {
-  "bytes": 2657673,
+  "bytes": 2789355,
   "chapters": 34,
   "date": "2026-11-26",
   "fingerprint": "6493e89217bb67d6",
@@ -27,7 +27,7 @@
   "tag": "a-e-w-mason-the-four-feathers-v1"
  },
  "a-e-w-mason-the-house-of-the-arrow": {
-  "bytes": 2298149,
+  "bytes": 2398847,
   "chapters": 26,
   "date": "2026-11-26",
   "fingerprint": "ef21df328d3c7c0b",
@@ -36,7 +36,7 @@
   "tag": "a-e-w-mason-the-house-of-the-arrow-v1"
  },
  "a-e-w-mason-the-prisoner-in-the-opal": {
-  "bytes": 2484532,
+  "bytes": 2596849,
   "chapters": 29,
   "date": "2026-11-26",
   "fingerprint": "0149a27109c24224",
@@ -45,7 +45,7 @@
   "tag": "a-e-w-mason-the-prisoner-in-the-opal-v1"
  },
  "a-merritt-the-moon-pool": {
-  "bytes": 2734647,
+  "bytes": 2877948,
   "chapters": 37,
   "date": "2026-11-26",
   "fingerprint": "59f3c0c1bf4945db",
@@ -54,7 +54,7 @@
   "tag": "a-merritt-the-moon-pool-v1"
  },
  "a-p-herbert-the-house-by-the-river": {
-  "bytes": 1537774,
+  "bytes": 1607488,
   "chapters": 18,
   "date": "2026-11-26",
   "fingerprint": "c333573b7e2b3366",
@@ -63,7 +63,7 @@
   "tag": "a-p-herbert-the-house-by-the-river-v1"
  },
  "a-w-tozer-the-pursuit-of-god": {
-  "bytes": 792446,
+  "bytes": 838922,
   "chapters": 12,
   "date": "2026-11-26",
   "fingerprint": "cc26930ab0f8b59c",
@@ -72,7 +72,7 @@
   "tag": "a-w-tozer-the-pursuit-of-god-v1"
  },
  "abu-al-ala-al-maarri-the-luzumiyat-ameen-rihani": {
-  "bytes": 294191,
+  "bytes": 309679,
   "chapters": 4,
   "date": "2026-11-26",
   "fingerprint": "8a8c82714acbe81a",
@@ -81,7 +81,7 @@
   "tag": "abu-al-ala-al-maarri-the-luzumiyat-ameen-rihani-v1"
  },
  "ada-elizabeth-chesterton-in-darkest-london": {
-  "bytes": 1417758,
+  "bytes": 1487472,
   "chapters": 18,
   "date": "2026-11-26",
   "fingerprint": "3ee6c241eb766dba",
@@ -90,7 +90,7 @@
   "tag": "ada-elizabeth-chesterton-in-darkest-london-v1"
  },
  "adam-smith-the-theory-of-moral-sentiments": {
-  "bytes": 4304513,
+  "bytes": 4529147,
   "chapters": 58,
   "date": "2026-11-26",
   "fingerprint": "a58ba7ca3041cbb3",
@@ -99,7 +99,7 @@
   "tag": "adam-smith-the-theory-of-moral-sentiments-v1"
  },
  "adam-smith-the-wealth-of-nations": {
-  "bytes": 8119040,
+  "bytes": 8276415,
   "chapters": 41,
   "date": "2026-11-27",
   "fingerprint": "5b6cc9880c812441",
@@ -108,8 +108,8 @@
   "tag": "adam-smith-the-wealth-of-nations-v1"
  },
  "aeschylus-agamemnon-gilbert-murray": {
-  "bytes": 444010,
-  "chapters": 3,
+  "bytes": 488630,
+  "chapters": 4,
   "date": "2026-11-26",
   "fingerprint": "5e6bdffaa1769417",
   "rel": "aeschylus/agamemnon",
@@ -117,7 +117,7 @@
   "tag": "aeschylus-agamemnon-gilbert-murray-v1"
  },
  "aeschylus-the-eumenides-gilbert-murray": {
-  "bytes": 339898,
+  "bytes": 350817,
   "chapters": 3,
   "date": "2026-11-26",
   "fingerprint": "4757b1eaf58d7f18",
@@ -126,7 +126,7 @@
   "tag": "aeschylus-the-eumenides-gilbert-murray-v1"
  },
  "aeschylus-the-libation-bearers-gilbert-murray": {
-  "bytes": 344139,
+  "bytes": 355755,
   "chapters": 3,
   "date": "2026-11-26",
   "fingerprint": "5889be69451acaae",
@@ -135,7 +135,7 @@
   "tag": "aeschylus-the-libation-bearers-gilbert-murray-v1"
  },
  "aesop-fables-v-s-vernon-jones": {
-  "bytes": 608648,
+  "bytes": 616392,
   "chapters": 2,
   "date": "2026-11-26",
   "fingerprint": "4c23991233ddd809",
@@ -144,7 +144,7 @@
   "tag": "aesop-fables-v-s-vernon-jones-v1"
  },
  "agatha-christie-giants-bread": {
-  "bytes": 2589226,
+  "bytes": 2701543,
   "chapters": 29,
   "date": "2026-11-27",
   "fingerprint": "530903956c7a4c35",
@@ -153,7 +153,7 @@
   "tag": "agatha-christie-giants-bread-v1"
  },
  "agatha-christie-partners-in-crime": {
-  "bytes": 1689618,
+  "bytes": 1755459,
   "chapters": 17,
   "date": "2026-11-29",
   "fingerprint": "8e790ac1ff05d7ff",
@@ -162,7 +162,7 @@
   "tag": "agatha-christie-partners-in-crime-v1"
  },
  "agatha-christie-poirot-investigates": {
-  "bytes": 1217931,
+  "bytes": 1260534,
   "chapters": 11,
   "date": "2026-11-29",
   "fingerprint": "dee324eba5940ea1",
@@ -171,7 +171,7 @@
   "tag": "agatha-christie-poirot-investigates-v1"
  },
  "agatha-christie-the-big-four": {
-  "bytes": 1455677,
+  "bytes": 1525391,
   "chapters": 18,
   "date": "2026-11-29",
   "fingerprint": "216b34493c999d84",
@@ -180,7 +180,7 @@
   "tag": "agatha-christie-the-big-four-v1"
  },
  "agatha-christie-the-man-in-the-brown-suit": {
-  "bytes": 2338577,
+  "bytes": 2481878,
   "chapters": 37,
   "date": "2026-11-29",
   "fingerprint": "d8dc73995ffd88c7",
@@ -189,7 +189,7 @@
   "tag": "agatha-christie-the-man-in-the-brown-suit-v1"
  },
  "agatha-christie-the-murder-at-the-vicarage": {
-  "bytes": 2152792,
+  "bytes": 2276728,
   "chapters": 32,
   "date": "2026-11-29",
   "fingerprint": "bed8a25ac37361d2",
@@ -198,7 +198,7 @@
   "tag": "agatha-christie-the-murder-at-the-vicarage-v1"
  },
  "agatha-christie-the-murder-of-roger-ackroyd": {
-  "bytes": 1996631,
+  "bytes": 2101202,
   "chapters": 27,
   "date": "2026-11-29",
   "fingerprint": "5b3466599cbf4947",
@@ -207,7 +207,7 @@
   "tag": "agatha-christie-the-murder-of-roger-ackroyd-v1"
  },
  "agatha-christie-the-murder-on-the-links": {
-  "bytes": 1921660,
+  "bytes": 2030104,
   "chapters": 28,
   "date": "2026-11-29",
   "fingerprint": "015bedc12089d385",
@@ -216,7 +216,7 @@
   "tag": "agatha-christie-the-murder-on-the-links-v1"
  },
  "agatha-christie-the-mysterious-affair-at-styles": {
-  "bytes": 1400111,
+  "bytes": 1454333,
   "chapters": 14,
   "date": "2026-11-29",
   "fingerprint": "4fb9cf20e1e2ac7b",
@@ -225,7 +225,7 @@
   "tag": "agatha-christie-the-mysterious-affair-at-styles-v1"
  },
  "agatha-christie-the-mystery-of-the-blue-train": {
-  "bytes": 2289409,
+  "bytes": 2428837,
   "chapters": 36,
   "date": "2026-11-30",
   "fingerprint": "ede495049e10ce79",
@@ -234,7 +234,7 @@
   "tag": "agatha-christie-the-mystery-of-the-blue-train-v1"
  },
  "agatha-christie-the-secret-adversary": {
-  "bytes": 2161560,
+  "bytes": 2273877,
   "chapters": 29,
   "date": "2026-11-30",
   "fingerprint": "29099936af2b7f2c",
@@ -243,7 +243,7 @@
   "tag": "agatha-christie-the-secret-adversary-v1"
  },
  "agatha-christie-the-secret-of-chimneys": {
-  "bytes": 2233209,
+  "bytes": 2353272,
   "chapters": 31,
   "date": "2026-11-30",
   "fingerprint": "b914d085d0f41955",
@@ -252,7 +252,7 @@
   "tag": "agatha-christie-the-secret-of-chimneys-v1"
  },
  "agatha-christie-the-seven-dials-mystery": {
-  "bytes": 2182630,
+  "bytes": 2314312,
   "chapters": 34,
   "date": "2026-11-30",
   "fingerprint": "8a38cd924a15a9e6",
@@ -261,7 +261,7 @@
   "tag": "agatha-christie-the-seven-dials-mystery-v1"
  },
  "akutagawa-ryunosuke-short-fiction-various-transl": {
-  "bytes": 1060083,
+  "bytes": 1118178,
   "chapters": 15,
   "date": "2026-11-27",
   "fingerprint": "5f1b3ed190070867",
@@ -270,7 +270,7 @@
   "tag": "akutagawa-ryunosuke-short-fiction-various-transl-v1"
  },
  "alain-rene-lesage-gil-blas-tobias-smollett": {
-  "bytes": 8777203,
+  "bytes": 9304067,
   "chapters": 136,
   "date": "2026-12-01",
   "fingerprint": "9bab253a5fea6361",
@@ -279,7 +279,7 @@
   "tag": "alain-rene-lesage-gil-blas-tobias-smollett-v1"
  },
  "alan-sullivan-the-jade-god": {
-  "bytes": 1603937,
+  "bytes": 1658159,
   "chapters": 14,
   "date": "2026-12-01",
   "fingerprint": "5d6001a4a444c3dc",
@@ -288,7 +288,7 @@
   "tag": "alan-sullivan-the-jade-god-v1"
  },
  "aldous-huxley-antic-hay": {
-  "bytes": 2116540,
+  "bytes": 2201746,
   "chapters": 22,
   "date": "2026-12-01",
   "fingerprint": "79844efd25979d9d",
@@ -297,7 +297,7 @@
   "tag": "aldous-huxley-antic-hay-v1"
  },
  "aldous-huxley-point-counter-point": {
-  "bytes": 3972272,
+  "bytes": 4115573,
   "chapters": 37,
   "date": "2026-12-02",
   "fingerprint": "7a74a9026f62caa7",
@@ -306,7 +306,7 @@
   "tag": "aldous-huxley-point-counter-point-v1"
  },
  "aldous-huxley-those-barren-leaves": {
-  "bytes": 3228386,
+  "bytes": 3391052,
   "chapters": 42,
   "date": "2026-12-02",
   "fingerprint": "11c6a959d79bc5a8",
@@ -315,7 +315,7 @@
   "tag": "aldous-huxley-those-barren-leaves-v1"
  },
  "alexander-berkman-the-bolshevik-myth": {
-  "bytes": 2813493,
+  "bytes": 2975906,
   "chapters": 42,
   "date": "2026-12-02",
   "fingerprint": "3becf0ca577b673e",
@@ -324,7 +324,7 @@
   "tag": "alexander-berkman-the-bolshevik-myth-v1"
  },
  "alexander-hamilton-john-jay-james-madison-the-fe": {
-  "bytes": 5842471,
+  "bytes": 6183295,
   "chapters": 88,
   "date": "2026-12-02",
   "fingerprint": "bf819e9d837859d6",
@@ -333,7 +333,7 @@
   "tag": "alexander-hamilton-john-jay-james-madison-the-fe-v1"
  },
  "alexander-mackenzie-journals": {
-  "bytes": 2494019,
+  "bytes": 2583098,
   "chapters": 23,
   "date": "2026-12-02",
   "fingerprint": "b45866f4e0575b28",
@@ -342,7 +342,7 @@
   "tag": "alexander-mackenzie-journals-v1"
  },
  "alexandre-dumas-the-black-tulip-p-f-collier-and": {
-  "bytes": 2179611,
+  "bytes": 2307420,
   "chapters": 33,
   "date": "2026-11-27",
   "fingerprint": "d54bb1291a9d15bd",
@@ -351,7 +351,7 @@
   "tag": "alexandre-dumas-the-black-tulip-p-f-collier-and-v1"
  },
  "alexandre-dumas-the-vicomte-de-bragelonne-george": {
-  "bytes": 20004017,
+  "bytes": 21057745,
   "chapters": 272,
   "date": "2026-12-12",
   "fingerprint": "141d6d76154781e3",
@@ -360,7 +360,7 @@
   "tag": "alexandre-dumas-the-vicomte-de-bragelonne-george-v1"
  },
  "alexandre-dumas-the-wolf-leader-alfred-allinson": {
-  "bytes": 2090667,
+  "bytes": 2187492,
   "chapters": 25,
   "date": "2026-12-04",
   "fingerprint": "68b0935abb139a55",
@@ -369,7 +369,7 @@
   "tag": "alexandre-dumas-the-wolf-leader-alfred-allinson-v2"
  },
  "alexandre-dumas-twenty-years-after-estes-and-lau": {
-  "bytes": 6824542,
+  "bytes": 7176985,
   "chapters": 91,
   "date": "2026-12-11",
   "fingerprint": "2e015c6724e04dd1",
@@ -378,7 +378,7 @@
   "tag": "alexandre-dumas-twenty-years-after-estes-and-lau-v1"
  },
  "alfred-lord-tennyson-idylls-of-the-king": {
-  "bytes": 1769726,
+  "bytes": 1823948,
   "chapters": 14,
   "date": "2026-11-27",
   "fingerprint": "c1af641e931cc1e5",
@@ -387,7 +387,7 @@
   "tag": "alfred-lord-tennyson-idylls-of-the-king-v1"
  },
  "algernon-blackwood-john-silence-stories": {
-  "bytes": 2005632,
+  "bytes": 2028864,
   "chapters": 6,
   "date": "2026-11-27",
   "fingerprint": "4d761b7444113622",
@@ -396,7 +396,7 @@
   "tag": "algernon-blackwood-john-silence-stories-v1"
  },
  "algis-budrys-short-fiction": {
-  "bytes": 1404696,
+  "bytes": 1443426,
   "chapters": 10,
   "date": "2026-12-02",
   "fingerprint": "b5bf7be075287022",
@@ -405,7 +405,7 @@
   "tag": "algis-budrys-short-fiction-v1"
  },
  "ambrose-bierce-can-such-things-be": {
-  "bytes": 2761114,
+  "bytes": 2954764,
   "chapters": 50,
   "date": "2026-12-02",
   "fingerprint": "1e294f6d76d98b2c",
@@ -414,7 +414,7 @@
   "tag": "ambrose-bierce-can-such-things-be-v1"
  },
  "ambrose-bierce-poetry": {
-  "bytes": 2396426,
+  "bytes": 2435156,
   "chapters": 10,
   "date": "2026-12-02",
   "fingerprint": "aaf0259151282107",
@@ -423,7 +423,7 @@
   "tag": "ambrose-bierce-poetry-v1"
  },
  "ambrose-bierce-the-devils-dictionary": {
-  "bytes": 1909915,
+  "bytes": 2014486,
   "chapters": 27,
   "date": "2026-12-01",
   "fingerprint": "2ba38fcbf7433f39",
@@ -432,7 +432,7 @@
   "tag": "ambrose-bierce-the-devils-dictionary-v1"
  },
  "ameen-rihani-poetry": {
-  "bytes": 394416,
+  "bytes": 406032,
   "chapters": 3,
   "date": "2026-12-02",
   "fingerprint": "16d8f7ceadd01877",
@@ -441,7 +441,7 @@
   "tag": "ameen-rihani-poetry-v1"
  },
  "ameen-rihani-the-book-of-khalid": {
-  "bytes": 2393960,
+  "bytes": 2525642,
   "chapters": 34,
   "date": "2026-12-02",
   "fingerprint": "117e7ceace9b89ea",
@@ -450,7 +450,7 @@
   "tag": "ameen-rihani-the-book-of-khalid-v1"
  },
  "anatole-france-penguin-island-a-w-evans": {
-  "bytes": 3185652,
+  "bytes": 3425066,
   "chapters": 62,
   "date": "2026-12-02",
   "fingerprint": "364feeafa9ca6725",
@@ -459,7 +459,7 @@
   "tag": "anatole-france-penguin-island-a-w-evans-v1"
  },
  "andre-norton-key-out-of-time": {
-  "bytes": 1456397,
+  "bytes": 1526111,
   "chapters": 18,
   "date": "2026-12-02",
   "fingerprint": "996d40b588fb0d9d",
@@ -468,7 +468,7 @@
   "tag": "andre-norton-key-out-of-time-v1"
  },
  "andre-norton-plague-ship": {
-  "bytes": 1522311,
+  "bytes": 1592025,
   "chapters": 18,
   "date": "2026-12-02",
   "fingerprint": "a7d44ddcbf16626f",
@@ -477,7 +477,7 @@
   "tag": "andre-norton-plague-ship-v1"
  },
  "andre-norton-ralestone-luck": {
-  "bytes": 1514837,
+  "bytes": 1584551,
   "chapters": 18,
   "date": "2026-12-02",
   "fingerprint": "fe5f3d02239107c7",
@@ -486,7 +486,7 @@
   "tag": "andre-norton-ralestone-luck-v1"
  },
  "andre-norton-short-fiction": {
-  "bytes": 474831,
+  "bytes": 486447,
   "chapters": 3,
   "date": "2026-12-02",
   "fingerprint": "9133a76d8dfb7573",
@@ -495,7 +495,7 @@
   "tag": "andre-norton-short-fiction-v1"
  },
  "andre-norton-star-born": {
-  "bytes": 1518637,
+  "bytes": 1588351,
   "chapters": 18,
   "date": "2026-12-02",
   "fingerprint": "ab412fff8fa06475",
@@ -504,7 +504,7 @@
   "tag": "andre-norton-star-born-v1"
  },
  "andre-norton-star-hunter": {
-  "bytes": 939272,
+  "bytes": 989621,
   "chapters": 13,
   "date": "2026-12-02",
   "fingerprint": "df858095af8c06ac",
@@ -513,7 +513,7 @@
   "tag": "andre-norton-star-hunter-v1"
  },
  "andre-norton-storm-over-warlock": {
-  "bytes": 1534861,
+  "bytes": 1604575,
   "chapters": 18,
   "date": "2026-12-03",
   "fingerprint": "e9143e59848bef86",
@@ -522,7 +522,7 @@
   "tag": "andre-norton-storm-over-warlock-v1"
  },
  "andre-norton-the-defiant-agents": {
-  "bytes": 1465469,
+  "bytes": 1535183,
   "chapters": 18,
   "date": "2026-12-03",
   "fingerprint": "fc609207c7c1052f",
@@ -531,7 +531,7 @@
   "tag": "andre-norton-the-defiant-agents-v1"
  },
  "andre-norton-the-time-traders": {
-  "bytes": 1537152,
+  "bytes": 1606866,
   "chapters": 18,
   "date": "2026-12-03",
   "fingerprint": "1181901a7e1d9471",
@@ -540,7 +540,7 @@
   "tag": "andre-norton-the-time-traders-v1"
  },
  "andre-norton-voodoo-planet": {
-  "bytes": 620112,
+  "bytes": 651088,
   "chapters": 8,
   "date": "2026-12-03",
   "fingerprint": "c565714a09f8129f",
@@ -549,7 +549,7 @@
   "tag": "andre-norton-voodoo-planet-v1"
  },
  "angela-brazil-a-popular-schoolgirl": {
-  "bytes": 1674254,
+  "bytes": 1755587,
   "chapters": 21,
   "date": "2026-12-03",
   "fingerprint": "ceec9a737351e7f3",
@@ -558,7 +558,7 @@
   "tag": "angela-brazil-a-popular-schoolgirl-v1"
  },
  "anita-loos-gentlemen-prefer-blondes": {
-  "bytes": 713062,
+  "bytes": 736294,
   "chapters": 6,
   "date": "2026-12-03",
   "fingerprint": "15df6f429d3c51f1",
@@ -567,7 +567,7 @@
   "tag": "anita-loos-gentlemen-prefer-blondes-v1"
  },
  "ann-radcliffe-a-sicilian-romance": {
-  "bytes": 1567347,
+  "bytes": 1633188,
   "chapters": 17,
   "date": "2026-12-03",
   "fingerprint": "321ebab8ffa89400",
@@ -576,7 +576,7 @@
   "tag": "ann-radcliffe-a-sicilian-romance-v1"
  },
  "ann-radcliffe-the-mysteries-of-udolpho": {
-  "bytes": 6287434,
+  "bytes": 6508195,
   "chapters": 57,
   "date": "2026-12-03",
   "fingerprint": "a2576f171ceb7728",
@@ -585,7 +585,7 @@
   "tag": "ann-radcliffe-the-mysteries-of-udolpho-v1"
  },
  "anna-julia-cooper-a-voice-from-the-south": {
-  "bytes": 1346149,
+  "bytes": 1392625,
   "chapters": 12,
   "date": "2026-11-26",
   "fingerprint": "7fcb1221f2a317dd",
@@ -594,7 +594,7 @@
   "tag": "anna-julia-cooper-a-voice-from-the-south-v1"
  },
  "anna-katharine-green-a-strange-disappearance": {
-  "bytes": 1389045,
+  "bytes": 1466505,
   "chapters": 20,
   "date": "2026-12-03",
   "fingerprint": "69203ab02542c38f",
@@ -603,7 +603,7 @@
   "tag": "anna-katharine-green-a-strange-disappearance-v1"
  },
  "anna-katharine-green-hand-and-ring": {
-  "bytes": 3653307,
+  "bytes": 3827592,
   "chapters": 45,
   "date": "2026-12-03",
   "fingerprint": "21ab302ba2cd7e81",
@@ -612,7 +612,7 @@
   "tag": "anna-katharine-green-hand-and-ring-v1"
  },
  "anna-katharine-green-that-affair-next-door": {
-  "bytes": 2939048,
+  "bytes": 3105587,
   "chapters": 43,
   "date": "2026-12-07",
   "fingerprint": "c7d96eaf9f5681de",
@@ -621,7 +621,7 @@
   "tag": "anna-katharine-green-that-affair-next-door-v1"
  },
  "anna-katharine-green-the-leavenworth-case": {
-  "bytes": 2971882,
+  "bytes": 3126802,
   "chapters": 40,
   "date": "2026-12-08",
   "fingerprint": "2e1826730aa8d577",
@@ -630,8 +630,8 @@
   "tag": "anna-katharine-green-the-leavenworth-case-v1"
  },
  "anna-katharine-green-the-sword-of-damocles": {
-  "bytes": 3543240,
-  "chapters": 46,
+  "bytes": 3754415,
+  "chapters": 47,
   "date": "2026-12-08",
   "fingerprint": "b8a84119273db976",
   "rel": "anna-katharine-green/the-sword-of-damocles",
@@ -639,7 +639,7 @@
   "tag": "anna-katharine-green-the-sword-of-damocles-v1"
  },
  "anne-bronte-agnes-grey": {
-  "bytes": 1800826,
+  "bytes": 1897651,
   "chapters": 25,
   "date": "2026-12-08",
   "fingerprint": "99c086cfa3626405",
@@ -648,7 +648,7 @@
   "tag": "anne-bronte-agnes-grey-v1"
  },
  "anne-bronte-the-tenant-of-wildfell-hall": {
-  "bytes": 4243201,
+  "bytes": 4452343,
   "chapters": 54,
   "date": "2026-11-27",
   "fingerprint": "631a71f43fbb904e",
@@ -657,7 +657,7 @@
   "tag": "anne-bronte-the-tenant-of-wildfell-hall-v1"
  },
  "anne-parrish-the-perennial-bachelor": {
-  "bytes": 2188239,
+  "bytes": 2316048,
   "chapters": 33,
   "date": "2026-12-08",
   "fingerprint": "d942fa7e91e5db65",
@@ -666,7 +666,7 @@
   "tag": "anne-parrish-the-perennial-bachelor-v1"
  },
  "anonymous-barlaam-and-ioasaph-george-ratcliffe-w": {
-  "bytes": 2502892,
+  "bytes": 2669076,
   "chapters": 43,
   "date": "2026-11-26",
   "fingerprint": "52e01c114b00a3da",
@@ -675,7 +675,7 @@
   "tag": "anonymous-barlaam-and-ioasaph-george-ratcliffe-w-v1"
  },
  "anonymous-beowulf-john-lesslie-hall": {
-  "bytes": 1808291,
+  "bytes": 1986057,
   "chapters": 46,
   "date": "2026-11-26",
   "fingerprint": "da8628f012e4d584",
@@ -684,7 +684,7 @@
   "tag": "anonymous-beowulf-john-lesslie-hall-v1"
  },
  "anonymous-gudrun-mary-pickering-nichols": {
-  "bytes": 2356606,
+  "bytes": 2492161,
   "chapters": 35,
   "date": "2026-11-27",
   "fingerprint": "8ae16af8a0cd869d",
@@ -693,7 +693,7 @@
   "tag": "anonymous-gudrun-mary-pickering-nichols-v1"
  },
  "anonymous-sir-gawain-and-the-green-knight-s-o-an": {
-  "bytes": 809596,
+  "bytes": 840572,
   "chapters": 8,
   "date": "2026-11-26",
   "fingerprint": "9ecfe26ba8984bc2",
@@ -702,7 +702,7 @@
   "tag": "anonymous-sir-gawain-and-the-green-knight-s-o-an-v1"
  },
  "anonymous-the-life-of-lazarillo-de-tormes-clemen": {
-  "bytes": 658664,
+  "bytes": 701267,
   "chapters": 11,
   "date": "2026-11-26",
   "fingerprint": "0a0dd64c44422684",
@@ -711,7 +711,7 @@
   "tag": "anonymous-the-life-of-lazarillo-de-tormes-clemen-v1"
  },
  "anonymous-the-nibelungenlied-alice-horton": {
-  "bytes": 2920257,
+  "bytes": 3075177,
   "chapters": 40,
   "date": "2026-12-01",
   "fingerprint": "52d26308e890ddd1",
@@ -720,7 +720,7 @@
   "tag": "anonymous-the-nibelungenlied-alice-horton-v1"
  },
  "anonymous-the-pearl-sophie-jewett": {
-  "bytes": 779103,
+  "bytes": 860436,
   "chapters": 21,
   "date": "2026-11-26",
   "fingerprint": "b5ea5fc7c89482b3",
@@ -729,8 +729,8 @@
   "tag": "anonymous-the-pearl-sophie-jewett-v1"
  },
  "anthony-berkeley-the-layton-court-mystery": {
-  "bytes": 2048283,
-  "chapters": 28,
+  "bytes": 2190108,
+  "chapters": 29,
   "date": "2026-12-08",
   "fingerprint": "a9eaa29d68970fde",
   "rel": "anthony-berkeley/the-layton-court-mystery",
@@ -738,7 +738,7 @@
   "tag": "anthony-berkeley-the-layton-court-mystery-v1"
  },
  "anthony-berkeley-the-poisoned-chocolates-case": {
-  "bytes": 1627051,
+  "bytes": 1696765,
   "chapters": 18,
   "date": "2026-12-08",
   "fingerprint": "200892ef6e295d22",
@@ -747,7 +747,7 @@
   "tag": "anthony-berkeley-the-poisoned-chocolates-case-v1"
  },
  "anthony-hope-the-prisoner-of-zenda": {
-  "bytes": 1521999,
+  "bytes": 1607205,
   "chapters": 22,
   "date": "2026-12-08",
   "fingerprint": "049c2e3659f341db",
@@ -756,7 +756,7 @@
   "tag": "anthony-hope-the-prisoner-of-zenda-v1"
  },
  "anthony-trollope-barchester-towers": {
-  "bytes": 4664920,
+  "bytes": 4870189,
   "chapters": 53,
   "date": "2026-12-01",
   "fingerprint": "b2e49f047d917641",
@@ -765,7 +765,7 @@
   "tag": "anthony-trollope-barchester-towers-v1"
  },
  "anthony-trollope-can-you-forgive-her": {
-  "bytes": 7182027,
+  "bytes": 7491867,
   "chapters": 80,
   "date": "2026-12-10",
   "fingerprint": "01c70481dd5b5616",
@@ -774,7 +774,7 @@
   "tag": "anthony-trollope-can-you-forgive-her-v1"
  },
  "anthony-trollope-cousin-henry": {
-  "bytes": 1755937,
+  "bytes": 1848889,
   "chapters": 24,
   "date": "2026-12-08",
   "fingerprint": "85eea7e53e1c3bb9",
@@ -783,7 +783,7 @@
   "tag": "anthony-trollope-cousin-henry-v1"
  },
  "anthony-trollope-doctor-thorne": {
-  "bytes": 4750766,
+  "bytes": 4932797,
   "chapters": 47,
   "date": "2026-12-10",
   "fingerprint": "fa8df9655aff8d46",
@@ -792,7 +792,7 @@
   "tag": "anthony-trollope-doctor-thorne-v1"
  },
  "anthony-trollope-dr-wortles-school": {
-  "bytes": 1858923,
+  "bytes": 1951875,
   "chapters": 24,
   "date": "2026-12-08",
   "fingerprint": "f99fbe44401eec7a",
@@ -801,7 +801,7 @@
   "tag": "anthony-trollope-dr-wortles-school-v1"
  },
  "anthony-trollope-framley-parsonage": {
-  "bytes": 4632032,
+  "bytes": 4817936,
   "chapters": 48,
   "date": "2026-12-08",
   "fingerprint": "66f52ef04e7ac7f2",
@@ -810,7 +810,7 @@
   "tag": "anthony-trollope-framley-parsonage-v1"
  },
  "anthony-trollope-harry-heathcote-of-gangoil": {
-  "bytes": 982495,
+  "bytes": 1028971,
   "chapters": 12,
   "date": "2026-12-08",
   "fingerprint": "6f5bcbe9075cc037",
@@ -819,7 +819,7 @@
   "tag": "anthony-trollope-harry-heathcote-of-gangoil-v1"
  },
  "anthony-trollope-orley-farm": {
-  "bytes": 7052438,
+  "bytes": 7362278,
   "chapters": 80,
   "date": "2026-12-08",
   "fingerprint": "8cd8302ca19bd3ab",
@@ -828,7 +828,7 @@
   "tag": "anthony-trollope-orley-farm-v1"
  },
  "anthony-trollope-phineas-finn": {
-  "bytes": 6241731,
+  "bytes": 6536079,
   "chapters": 76,
   "date": "2026-12-08",
   "fingerprint": "84c4daf05d503fbd",
@@ -837,7 +837,7 @@
   "tag": "anthony-trollope-phineas-finn-v1"
  },
  "anthony-trollope-phineas-redux": {
-  "bytes": 6347516,
+  "bytes": 6657356,
   "chapters": 80,
   "date": "2026-12-09",
   "fingerprint": "878793512d1a0874",
@@ -846,7 +846,7 @@
   "tag": "anthony-trollope-phineas-redux-v1"
  },
  "anthony-trollope-rachel-ray": {
-  "bytes": 3056660,
+  "bytes": 3172850,
   "chapters": 30,
   "date": "2026-12-09",
   "fingerprint": "8fa1af57361c912c",
@@ -855,7 +855,7 @@
   "tag": "anthony-trollope-rachel-ray-v1"
  },
  "anthony-trollope-short-fiction": {
-  "bytes": 8535149,
+  "bytes": 8693942,
   "chapters": 41,
   "date": "2026-12-09",
   "fingerprint": "116a82317f1eb0fd",
@@ -864,7 +864,7 @@
   "tag": "anthony-trollope-short-fiction-v1"
  },
  "anthony-trollope-the-american-senator": {
-  "bytes": 5540870,
+  "bytes": 5850710,
   "chapters": 80,
   "date": "2026-12-09",
   "fingerprint": "5fb74fa23304e81f",
@@ -873,7 +873,7 @@
   "tag": "anthony-trollope-the-american-senator-v1"
  },
  "anthony-trollope-the-claverings": {
-  "bytes": 4518993,
+  "bytes": 4704897,
   "chapters": 48,
   "date": "2026-12-09",
   "fingerprint": "8cc337719a464930",
@@ -882,7 +882,7 @@
   "tag": "anthony-trollope-the-claverings-v1"
  },
  "anthony-trollope-the-dukes-children": {
-  "bytes": 5790856,
+  "bytes": 6100696,
   "chapters": 80,
   "date": "2026-12-09",
   "fingerprint": "ec33064be7d8e22c",
@@ -891,7 +891,7 @@
   "tag": "anthony-trollope-the-dukes-children-v1"
  },
  "anthony-trollope-the-eustace-diamonds": {
-  "bytes": 6501608,
+  "bytes": 6811448,
   "chapters": 80,
   "date": "2026-12-09",
   "fingerprint": "3b84dab72d0b96e2",
@@ -900,7 +900,7 @@
   "tag": "anthony-trollope-the-eustace-diamonds-v1"
  },
  "anthony-trollope-the-last-chronicle-of-barset": {
-  "bytes": 7727648,
+  "bytes": 8052980,
   "chapters": 84,
   "date": "2026-12-10",
   "fingerprint": "b80af802cce0decc",
@@ -909,7 +909,7 @@
   "tag": "anthony-trollope-the-last-chronicle-of-barset-v1"
  },
  "anthony-trollope-the-prime-minister": {
-  "bytes": 6676971,
+  "bytes": 6986811,
   "chapters": 80,
   "date": "2026-12-10",
   "fingerprint": "136be4152939dc20",
@@ -918,7 +918,7 @@
   "tag": "anthony-trollope-the-prime-minister-v1"
  },
  "anthony-trollope-the-small-house-at-allington": {
-  "bytes": 5684897,
+  "bytes": 5917277,
   "chapters": 60,
   "date": "2026-12-11",
   "fingerprint": "f3ec0dac2e29508e",
@@ -927,7 +927,7 @@
   "tag": "anthony-trollope-the-small-house-at-allington-v1"
  },
  "anthony-trollope-the-vicar-of-bullhampton": {
-  "bytes": 5319879,
+  "bytes": 5606481,
   "chapters": 74,
   "date": "2026-12-11",
   "fingerprint": "cd854d8b635b3e4f",
@@ -936,7 +936,7 @@
   "tag": "anthony-trollope-the-vicar-of-bullhampton-v1"
  },
  "anthony-trollope-the-warden": {
-  "bytes": 1747412,
+  "bytes": 1828745,
   "chapters": 21,
   "date": "2026-12-01",
   "fingerprint": "d027bff465f44f91",
@@ -945,7 +945,7 @@
   "tag": "anthony-trollope-the-warden-v1"
  },
  "anthony-trollope-the-way-we-live-now": {
-  "bytes": 8319659,
+  "bytes": 8707059,
   "chapters": 100,
   "date": "2026-12-01",
   "fingerprint": "aa35fd7b96e5aa53",
@@ -954,7 +954,7 @@
   "tag": "anthony-trollope-the-way-we-live-now-v1"
  },
  "apollonius-of-rhodes-the-argonautica-arthur-s-wa": {
-  "bytes": 1230764,
+  "bytes": 1250124,
   "chapters": 5,
   "date": "2026-12-09",
   "fingerprint": "9402f14efecce71f",
@@ -963,8 +963,8 @@
   "tag": "apollonius-of-rhodes-the-argonautica-arthur-s-wa-v1"
  },
  "apsley-cherry-garrard-the-worst-journey-in-the-w": {
-  "bytes": 4417917,
-  "chapters": 23,
+  "bytes": 4540228,
+  "chapters": 24,
   "date": "2026-12-11",
   "fingerprint": "528a93bfa7e1aeee",
   "rel": "apsley-cherry-garrard/the-worst-journey-in-the-world",
@@ -972,8 +972,8 @@
   "tag": "apsley-cherry-garrard-the-worst-journey-in-the-w-v1"
  },
  "archibald-alexander-a-day-at-a-time": {
-  "bytes": 1436358,
-  "chapters": 29,
+  "bytes": 1581790,
+  "chapters": 30,
   "date": "2026-12-09",
   "fingerprint": "ed7079128ebd93e6",
   "rel": "archibald-alexander/a-day-at-a-time",
@@ -981,7 +981,7 @@
   "tag": "archibald-alexander-a-day-at-a-time-v1"
  },
  "aristophanes-the-birds-the-athenian-society": {
-  "bytes": 447770,
+  "bytes": 459386,
   "chapters": 3,
   "date": "2026-12-09",
   "fingerprint": "4b7bdc8727969069",
@@ -990,7 +990,7 @@
   "tag": "aristophanes-the-birds-the-athenian-society-v1"
  },
  "arnold-bennett-anna-of-the-five-towns": {
-  "bytes": 1682668,
+  "bytes": 1740763,
   "chapters": 15,
   "date": "2026-12-09",
   "fingerprint": "ec9e625f048a2fa7",
@@ -999,7 +999,7 @@
   "tag": "arnold-bennett-anna-of-the-five-towns-v1"
  },
  "arnold-bennett-riceyman-steps": {
-  "bytes": 3001806,
+  "bytes": 3191583,
   "chapters": 49,
   "date": "2026-12-09",
   "fingerprint": "50f0ecc93c65a1ff",
@@ -1008,7 +1008,7 @@
   "tag": "arnold-bennett-riceyman-steps-v1"
  },
  "arnold-bennett-the-grand-babylon-hotel": {
-  "bytes": 2015897,
+  "bytes": 2132087,
   "chapters": 30,
   "date": "2026-12-09",
   "fingerprint": "93fb5c4579736cb2",
@@ -1017,7 +1017,7 @@
   "tag": "arnold-bennett-the-grand-babylon-hotel-v1"
  },
  "arnold-bennett-the-old-wives-tale": {
-  "bytes": 4401674,
+  "bytes": 4510118,
   "chapters": 28,
   "date": "2026-12-10",
   "fingerprint": "b6e579dd237eb2af",
@@ -1026,7 +1026,7 @@
   "tag": "arnold-bennett-the-old-wives-tale-v1"
  },
  "arthur-b-reeve-craig-kennedy-stories": {
-  "bytes": 1834456,
+  "bytes": 1884805,
   "chapters": 13,
   "date": "2026-12-09",
   "fingerprint": "d872ac10327800cf",
@@ -1035,7 +1035,7 @@
   "tag": "arthur-b-reeve-craig-kennedy-stories-v1"
  },
  "arthur-conan-doyle-brigadier-gerard-stories": {
-  "bytes": 2638729,
+  "bytes": 2704570,
   "chapters": 17,
   "date": "2026-11-27",
   "fingerprint": "c5e5ea111723c9a2",
@@ -1044,7 +1044,7 @@
   "tag": "arthur-conan-doyle-brigadier-gerard-stories-v1"
  },
  "arthur-conan-doyle-sir-nigel": {
-  "bytes": 2832694,
+  "bytes": 2941138,
   "chapters": 28,
   "date": "2026-11-27",
   "fingerprint": "9579a834dc9d58e4",
@@ -1053,7 +1053,7 @@
   "tag": "arthur-conan-doyle-sir-nigel-v1"
  },
  "arthur-conan-doyle-the-maracot-deep": {
-  "bytes": 831441,
+  "bytes": 858545,
   "chapters": 7,
   "date": "2026-11-27",
   "fingerprint": "9be7c4cf1f295147",
@@ -1062,7 +1062,7 @@
   "tag": "arthur-conan-doyle-the-maracot-deep-v1"
  },
  "arthur-conan-doyle-the-white-company": {
-  "bytes": 3428382,
+  "bytes": 3575556,
   "chapters": 38,
   "date": "2026-11-28",
   "fingerprint": "a3d217c889bbe57d",
@@ -1071,7 +1071,7 @@
   "tag": "arthur-conan-doyle-the-white-company-v1"
  },
  "arthur-machen-the-hill-of-dreams": {
-  "bytes": 1269661,
+  "bytes": 1300637,
   "chapters": 8,
   "date": "2026-11-28",
   "fingerprint": "82b244cabbbb776b",
@@ -1080,7 +1080,7 @@
   "tag": "arthur-machen-the-hill-of-dreams-v1"
  },
  "arthur-machen-the-secret-glory": {
-  "bytes": 1201065,
+  "bytes": 1227605,
   "chapters": 7,
   "date": "2026-11-28",
   "fingerprint": "74e2d9ad9e798d4c",
@@ -1089,7 +1089,7 @@
   "tag": "arthur-machen-the-secret-glory-v1"
  },
  "arthur-machen-the-three-impostors": {
-  "bytes": 1151341,
+  "bytes": 1186189,
   "chapters": 9,
   "date": "2026-12-09",
   "fingerprint": "1415e628aea6af52",
@@ -1098,7 +1098,7 @@
   "tag": "arthur-machen-the-three-impostors-v1"
  },
  "arthur-quiller-couch-on-the-art-of-reading": {
-  "bytes": 1438077,
+  "bytes": 1492299,
   "chapters": 14,
   "date": "2026-12-09",
   "fingerprint": "713e02a8bacf7e5a",
@@ -1107,7 +1107,7 @@
   "tag": "arthur-quiller-couch-on-the-art-of-reading-v1"
  },
  "arthur-quiller-couch-on-the-art-of-writing": {
-  "bytes": 1458159,
+  "bytes": 1512381,
   "chapters": 14,
   "date": "2026-12-09",
   "fingerprint": "884d4d56ac461f1e",
@@ -1116,8 +1116,8 @@
   "tag": "arthur-quiller-couch-on-the-art-of-writing-v1"
  },
  "arthur-quiller-couch-the-splendid-spur": {
-  "bytes": 1706643,
-  "chapters": 20,
+  "bytes": 1817487,
+  "chapters": 21,
   "date": "2026-12-09",
   "fingerprint": "dc64b2cc6b93e79b",
   "rel": "arthur-quiller-couch/the-splendid-spur",
@@ -1125,7 +1125,7 @@
   "tag": "arthur-quiller-couch-the-splendid-spur-v1"
  },
  "arthur-ransome-racundras-first-cruise": {
-  "bytes": 1688405,
+  "bytes": 1800722,
   "chapters": 29,
   "date": "2026-12-09",
   "fingerprint": "7002a0c5d0a8aac1",
@@ -1134,7 +1134,7 @@
   "tag": "arthur-ransome-racundras-first-cruise-v1"
  },
  "arthur-ransome-swallows-and-amazons": {
-  "bytes": 2539466,
+  "bytes": 2659529,
   "chapters": 31,
   "date": "2026-12-10",
   "fingerprint": "fa0ac6ab04b9d7cb",
@@ -1143,7 +1143,7 @@
   "tag": "arthur-ransome-swallows-and-amazons-v1"
  },
  "arthur-w-pinero-the-second-mrs-tanqueray": {
-  "bytes": 573707,
+  "bytes": 593067,
   "chapters": 5,
   "date": "2026-12-09",
   "fingerprint": "93d80abc296e32b7",
@@ -1152,7 +1152,7 @@
   "tag": "arthur-w-pinero-the-second-mrs-tanqueray-v1"
  },
  "august-strindberg-the-inferno-claud-field": {
-  "bytes": 1234819,
+  "bytes": 1303760,
   "chapters": 18,
   "date": "2026-12-09",
   "fingerprint": "433886d82bd78614",
@@ -1161,7 +1161,7 @@
   "tag": "august-strindberg-the-inferno-claud-field-v1"
  },
  "august-strindberg-the-red-room-ellie-schleussner": {
-  "bytes": 2510726,
+  "bytes": 2626916,
   "chapters": 30,
   "date": "2026-12-09",
   "fingerprint": "4abff51dbb6a5779",
@@ -1170,7 +1170,7 @@
   "tag": "august-strindberg-the-red-room-ellie-schleussner-v1"
  },
  "auguste-comte-a-general-view-of-positivism-j-h-b": {
-  "bytes": 2449990,
+  "bytes": 2485138,
   "chapters": 9,
   "date": "2026-12-09",
   "fingerprint": "e390e7e69df2514e",
@@ -1179,7 +1179,7 @@
   "tag": "auguste-comte-a-general-view-of-positivism-j-h-b-v1"
  },
  "augustine-of-hippo-the-city-of-god-marcus-dods-g": {
-  "bytes": 7558775,
+  "bytes": 7662545,
   "chapters": 27,
   "date": "2026-12-10",
   "fingerprint": "659c47582b2daccd",
@@ -1188,7 +1188,7 @@
   "tag": "augustine-of-hippo-the-city-of-god-marcus-dods-g-v1"
  },
  "banjo-paterson-an-outback-marriage": {
-  "bytes": 1929636,
+  "bytes": 2041953,
   "chapters": 29,
   "date": "2026-12-09",
   "fingerprint": "b42861403727770f",
@@ -1197,7 +1197,7 @@
   "tag": "banjo-paterson-an-outback-marriage-v1"
  },
  "barbara-newhall-follett-the-house-without-window": {
-  "bytes": 664683,
+  "bytes": 680171,
   "chapters": 4,
   "date": "2026-12-09",
   "fingerprint": "4223f1c3a86b199b",
@@ -1206,7 +1206,7 @@
   "tag": "barbara-newhall-follett-the-house-without-window-v1"
  },
  "baroness-orczy-el-dorado": {
-  "bytes": 3433053,
+  "bytes": 3626703,
   "chapters": 50,
   "date": "2026-12-10",
   "fingerprint": "bb2f3ac8d1913dd7",
@@ -1215,7 +1215,7 @@
   "tag": "baroness-orczy-el-dorado-v1"
  },
  "baroness-orczy-i-will-repay": {
-  "bytes": 1967757,
+  "bytes": 2087820,
   "chapters": 31,
   "date": "2026-12-09",
   "fingerprint": "9ca10b51db942787",
@@ -1224,7 +1224,7 @@
   "tag": "baroness-orczy-i-will-repay-v1"
  },
  "baroness-orczy-lord-tonys-wife": {
-  "bytes": 2016030,
+  "bytes": 2093490,
   "chapters": 20,
   "date": "2026-12-09",
   "fingerprint": "e5ba6a2f6e71dcfa",
@@ -1233,7 +1233,7 @@
   "tag": "baroness-orczy-lord-tonys-wife-v1"
  },
  "baroness-orczy-pimpernel-and-rosemary": {
-  "bytes": 3165011,
+  "bytes": 3354788,
   "chapters": 49,
   "date": "2026-12-09",
   "fingerprint": "d8be4a8aa3d45e14",
@@ -1242,7 +1242,7 @@
   "tag": "baroness-orczy-pimpernel-and-rosemary-v1"
  },
  "baroness-orczy-sir-percy-hits-back": {
-  "bytes": 2565011,
+  "bytes": 2716058,
   "chapters": 39,
   "date": "2026-12-09",
   "fingerprint": "4581fb1a8e559cfa",
@@ -1251,7 +1251,7 @@
   "tag": "baroness-orczy-sir-percy-hits-back-v1"
  },
  "baroness-orczy-the-elusive-pimpernel": {
-  "bytes": 2413636,
+  "bytes": 2549191,
   "chapters": 35,
   "date": "2026-12-09",
   "fingerprint": "1e32c2a3c4d0dc95",
@@ -1260,7 +1260,7 @@
   "tag": "baroness-orczy-the-elusive-pimpernel-v1"
  },
  "baroness-orczy-the-first-sir-percy": {
-  "bytes": 1988473,
+  "bytes": 2054314,
   "chapters": 17,
   "date": "2026-12-09",
   "fingerprint": "c0797c90813ca1da",
@@ -1269,7 +1269,7 @@
   "tag": "baroness-orczy-the-first-sir-percy-v1"
  },
  "baroness-orczy-the-laughing-cavalier": {
-  "bytes": 3438855,
+  "bytes": 3620886,
   "chapters": 47,
   "date": "2026-12-10",
   "fingerprint": "214a5a1eaaae4b6a",
@@ -1278,7 +1278,7 @@
   "tag": "baroness-orczy-the-laughing-cavalier-v1"
  },
  "baroness-orczy-the-league-of-the-scarlet-pimpern": {
-  "bytes": 1536577,
+  "bytes": 1579180,
   "chapters": 11,
   "date": "2026-12-09",
   "fingerprint": "57d717baf3d5e462",
@@ -1287,7 +1287,7 @@
   "tag": "baroness-orczy-the-league-of-the-scarlet-pimpern-v1"
  },
  "baroness-orczy-the-old-man-in-the-corner": {
-  "bytes": 2204998,
+  "bytes": 2344426,
   "chapters": 36,
   "date": "2026-12-10",
   "fingerprint": "8bbabc1b7f0ac053",
@@ -1296,7 +1296,7 @@
   "tag": "baroness-orczy-the-old-man-in-the-corner-v1"
  },
  "baroness-orczy-the-scarlet-pimpernel": {
-  "bytes": 2314736,
+  "bytes": 2434799,
   "chapters": 31,
   "date": "2026-12-10",
   "fingerprint": "cf0ee0f9586fe322",
@@ -1305,7 +1305,7 @@
   "tag": "baroness-orczy-the-scarlet-pimpernel-v1"
  },
  "baroness-orczy-the-triumph-of-the-scarlet-pimper": {
-  "bytes": 2512051,
+  "bytes": 2643733,
   "chapters": 34,
   "date": "2026-12-10",
   "fingerprint": "ea163b61218d014c",
@@ -1314,7 +1314,7 @@
   "tag": "baroness-orczy-the-triumph-of-the-scarlet-pimper-v1"
  },
  "beatrix-potter-short-fiction": {
-  "bytes": 1120200,
+  "bytes": 1197660,
   "chapters": 20,
   "date": "2026-12-10",
   "fingerprint": "e48064628dc4e420",
@@ -1323,8 +1323,8 @@
   "tag": "beatrix-potter-short-fiction-v1"
  },
  "ben-jonson-the-alchemist": {
-  "bytes": 872175,
-  "chapters": 8,
+  "bytes": 936351,
+  "chapters": 9,
   "date": "2026-11-30",
   "fingerprint": "080155a5be051b88",
   "rel": "ben-jonson/the-alchemist",
@@ -1332,7 +1332,7 @@
   "tag": "ben-jonson-the-alchemist-v1"
  },
  "benito-perez-galdos-saragossa-minna-caroline-smi": {
-  "bytes": 1987334,
+  "bytes": 2107397,
   "chapters": 31,
   "date": "2026-11-28",
   "fingerprint": "fca9dc41666dab73",
@@ -1341,7 +1341,7 @@
   "tag": "benito-perez-galdos-saragossa-minna-caroline-smi-v1"
  },
  "benito-perez-galdos-trafalgar-clara-bell": {
-  "bytes": 1345180,
+  "bytes": 1411021,
   "chapters": 17,
   "date": "2026-11-29",
   "fingerprint": "b57e627d3d24447e",
@@ -1350,7 +1350,7 @@
   "tag": "benito-perez-galdos-trafalgar-clara-bell-v1"
  },
  "benjamin-disraeli-sybil": {
-  "bytes": 4708753,
+  "bytes": 4991482,
   "chapters": 73,
   "date": "2026-11-30",
   "fingerprint": "910769d8b6adbc17",
@@ -1359,7 +1359,7 @@
   "tag": "benjamin-disraeli-sybil-v1"
  },
  "benjamin-franklin-the-autobiography-of-benjamin": {
-  "bytes": 1718130,
+  "bytes": 1798372,
   "chapters": 21,
   "date": "2026-11-29",
   "fingerprint": "863df28b04bad3db",
@@ -1368,7 +1368,7 @@
   "tag": "benjamin-franklin-the-autobiography-of-benjamin-v1"
  },
  "bertrand-russell-roads-to-freedom": {
-  "bytes": 1195517,
+  "bytes": 1238120,
   "chapters": 11,
   "date": "2026-12-10",
   "fingerprint": "29e37f0e78b5c87b",
@@ -1377,7 +1377,7 @@
   "tag": "bertrand-russell-roads-to-freedom-v1"
  },
  "bertrand-russell-the-practice-and-theory-of-bols": {
-  "bytes": 1165348,
+  "bytes": 1235062,
   "chapters": 18,
   "date": "2026-12-10",
   "fingerprint": "4ea7b3dedd1464fc",
@@ -1386,7 +1386,7 @@
   "tag": "bertrand-russell-the-practice-and-theory-of-bols-v1"
  },
  "bertrand-russell-the-problems-of-philosophy": {
-  "bytes": 1219252,
+  "bytes": 1287425,
   "chapters": 18,
   "date": "2026-12-10",
   "fingerprint": "45d70fded3c06c9c",
@@ -1395,8 +1395,8 @@
   "tag": "bertrand-russell-the-problems-of-philosophy-v1"
  },
  "black-hawk-the-autobiography-of-ma-ka-tai-me-she": {
-  "bytes": 1385784,
-  "chapters": 13,
+  "bytes": 1471664,
+  "chapters": 14,
   "date": "2026-12-10",
   "fingerprint": "0af648c25d9f9758",
   "rel": "black-hawk/the-autobiography-of-ma-ka-tai-me-she-kia-kiak-or-black-hawk",
@@ -1404,7 +1404,7 @@
   "tag": "black-hawk-the-autobiography-of-ma-ka-tai-me-she-v1"
  },
  "booker-t-washington-up-from-slavery": {
-  "bytes": 1711333,
+  "bytes": 1784920,
   "chapters": 19,
   "date": "2026-12-10",
   "fingerprint": "de6d7999722dd764",
@@ -1413,7 +1413,7 @@
   "tag": "booker-t-washington-up-from-slavery-v1"
  },
  "booth-tarkington-alice-adams": {
-  "bytes": 2136504,
+  "bytes": 2233329,
   "chapters": 25,
   "date": "2026-12-10",
   "fingerprint": "c89fc1442b13dc8d",
@@ -1422,7 +1422,7 @@
   "tag": "booth-tarkington-alice-adams-v1"
  },
  "booth-tarkington-national-avenue": {
-  "bytes": 2531308,
+  "bytes": 2651371,
   "chapters": 31,
   "date": "2026-12-10",
   "fingerprint": "0e8b00bb8db375e7",
@@ -1431,7 +1431,7 @@
   "tag": "booth-tarkington-national-avenue-v1"
  },
  "booth-tarkington-the-magnificent-ambersons": {
-  "bytes": 2692631,
+  "bytes": 2828186,
   "chapters": 35,
   "date": "2026-12-10",
   "fingerprint": "4b94468d69428c9f",
@@ -1449,7 +1449,7 @@
   "tag": "booth-tarkington-the-turmoil-v1"
  },
  "c-e-montague-disenchantment": {
-  "bytes": 1419819,
+  "bytes": 1481787,
   "chapters": 16,
   "date": "2026-12-10",
   "fingerprint": "f3e1f41391e86b14",
@@ -1458,7 +1458,7 @@
   "tag": "c-e-montague-disenchantment-v1"
  },
  "c-h-spurgeon-the-art-of-illustration": {
-  "bytes": 868938,
+  "bytes": 892170,
   "chapters": 6,
   "date": "2026-12-10",
   "fingerprint": "7da439cbb73b85ee",
@@ -1467,7 +1467,7 @@
   "tag": "c-h-spurgeon-the-art-of-illustration-v1"
  },
  "c-j-cutcliffe-hyne-the-lost-continent": {
-  "bytes": 2113995,
+  "bytes": 2199201,
   "chapters": 22,
   "date": "2026-12-11",
   "fingerprint": "212973f110cbd772",
@@ -1476,7 +1476,7 @@
   "tag": "c-j-cutcliffe-hyne-the-lost-continent-v1"
  },
  "c-kay-scott-blind-mice": {
-  "bytes": 2778377,
+  "bytes": 2917805,
   "chapters": 36,
   "date": "2026-12-10",
   "fingerprint": "7bcf224731b1d2d0",
@@ -1485,7 +1485,7 @@
   "tag": "c-kay-scott-blind-mice-v1"
  },
  "c-s-forester-brown-on-resolution": {
-  "bytes": 1411585,
+  "bytes": 1492918,
   "chapters": 21,
   "date": "2026-12-10",
   "fingerprint": "2d4ccaf5b8ca21f2",
@@ -1494,7 +1494,7 @@
   "tag": "c-s-forester-brown-on-resolution-v1"
  },
  "c-s-forester-payment-deferred": {
-  "bytes": 1404715,
+  "bytes": 1466683,
   "chapters": 16,
   "date": "2026-12-10",
   "fingerprint": "1904cefcb9ac738d",
@@ -1503,7 +1503,7 @@
   "tag": "c-s-forester-payment-deferred-v1"
  },
  "c-s-lewis-poetry": {
-  "bytes": 1898547,
+  "bytes": 2092197,
   "chapters": 50,
   "date": "2026-12-10",
   "fingerprint": "188549eb467334e7",
@@ -1512,7 +1512,7 @@
   "tag": "c-s-lewis-poetry-v1"
  },
  "calvin-coolidge-the-autobiography-of-calvin-cool": {
-  "bytes": 917641,
+  "bytes": 944745,
   "chapters": 7,
   "date": "2026-12-10",
   "fingerprint": "3e1132239d21bb4c",
@@ -1521,7 +1521,7 @@
   "tag": "calvin-coolidge-the-autobiography-of-calvin-cool-v1"
  },
  "camille-flammarion-omega-j-b-walker": {
-  "bytes": 1317512,
+  "bytes": 1375607,
   "chapters": 15,
   "date": "2026-12-10",
   "fingerprint": "785fcb496b938a68",
@@ -1530,7 +1530,7 @@
   "tag": "camille-flammarion-omega-j-b-walker-v1"
  },
  "captain-charles-johnson-a-general-history-of-the": {
-  "bytes": 2655333,
+  "bytes": 2740539,
   "chapters": 22,
   "date": "2026-11-29",
   "fingerprint": "333a68aacc0493b7",
@@ -1539,7 +1539,7 @@
   "tag": "captain-charles-johnson-a-general-history-of-the-v1"
  },
  "carey-rockwell-stand-by-for-mars": {
-  "bytes": 1642026,
+  "bytes": 1727232,
   "chapters": 22,
   "date": "2026-12-10",
   "fingerprint": "3afae6219017f9aa",
@@ -1548,7 +1548,7 @@
   "tag": "carey-rockwell-stand-by-for-mars-v1"
  },
  "carolyn-keene-the-bungalow-mystery": {
-  "bytes": 1392055,
+  "bytes": 1488880,
   "chapters": 25,
   "date": "2026-12-10",
   "fingerprint": "b372462ad805c7be",
@@ -1557,7 +1557,7 @@
   "tag": "carolyn-keene-the-bungalow-mystery-v1"
  },
  "carolyn-keene-the-hidden-staircase": {
-  "bytes": 1394972,
+  "bytes": 1491797,
   "chapters": 25,
   "date": "2026-12-10",
   "fingerprint": "2e9afa0c5795e8de",
@@ -1566,7 +1566,7 @@
   "tag": "carolyn-keene-the-hidden-staircase-v1"
  },
  "carolyn-keene-the-mystery-at-lilac-inn": {
-  "bytes": 1403260,
+  "bytes": 1500085,
   "chapters": 25,
   "date": "2026-12-10",
   "fingerprint": "6d7ce3bc02efee5f",
@@ -1575,7 +1575,7 @@
   "tag": "carolyn-keene-the-mystery-at-lilac-inn-v1"
  },
  "carolyn-keene-the-secret-of-the-old-clock": {
-  "bytes": 1426114,
+  "bytes": 1522939,
   "chapters": 25,
   "date": "2026-12-10",
   "fingerprint": "474e4b213bca516e",
@@ -1584,7 +1584,7 @@
   "tag": "carolyn-keene-the-secret-of-the-old-clock-v1"
  },
  "carolyn-wells-the-clue": {
-  "bytes": 1753198,
+  "bytes": 1846150,
   "chapters": 24,
   "date": "2026-12-10",
   "fingerprint": "45c704d82e130f4a",
@@ -1593,7 +1593,7 @@
   "tag": "carolyn-wells-the-clue-v1"
  },
  "carolyn-wells-the-gold-bag": {
-  "bytes": 1706859,
+  "bytes": 1788192,
   "chapters": 21,
   "date": "2026-12-10",
   "fingerprint": "48433a383ab9f2dc",
@@ -1602,7 +1602,7 @@
   "tag": "carolyn-wells-the-gold-bag-v1"
  },
  "catherine-louisa-pirkis-a-bride-of-a-summers-day": {
-  "bytes": 1472219,
+  "bytes": 1565171,
   "chapters": 24,
   "date": "2026-12-11",
   "fingerprint": "cd4f1eae228419a6",
@@ -1611,7 +1611,7 @@
   "tag": "catherine-louisa-pirkis-a-bride-of-a-summers-day-v1"
  },
  "catherine-louisa-pirkis-short-fiction": {
-  "bytes": 1508886,
+  "bytes": 1532118,
   "chapters": 6,
   "date": "2026-12-11",
   "fingerprint": "fc85b8ace5874bf0",
@@ -1620,7 +1620,7 @@
   "tag": "catherine-louisa-pirkis-short-fiction-v1"
  },
  "catherine-louisa-pirkis-the-experiences-of-loved": {
-  "bytes": 1211726,
+  "bytes": 1238830,
   "chapters": 7,
   "date": "2026-12-11",
   "fingerprint": "c4c9db306a996fb6",
@@ -1629,8 +1629,8 @@
   "tag": "catherine-louisa-pirkis-the-experiences-of-loved-v1"
  },
  "charles-babbage-passages-from-the-life-of-a-phil": {
-  "bytes": 3567345,
-  "chapters": 41,
+  "bytes": 3759394,
+  "chapters": 42,
   "date": "2026-12-11",
   "fingerprint": "9d7429e0fe1c283b",
   "rel": "charles-babbage/passages-from-the-life-of-a-philosopher",
@@ -1638,7 +1638,7 @@
   "tag": "charles-babbage-passages-from-the-life-of-a-phil-v1"
  },
  "charles-beaumont-short-fiction": {
-  "bytes": 324913,
+  "bytes": 336529,
   "chapters": 3,
   "date": "2026-12-11",
   "fingerprint": "8519554b48eab75d",
@@ -1647,7 +1647,7 @@
   "tag": "charles-beaumont-short-fiction-v1"
  },
  "charles-brockden-brown-wieland": {
-  "bytes": 2142517,
+  "bytes": 2254834,
   "chapters": 29,
   "date": "2026-12-11",
   "fingerprint": "72ffe3500c95c06d",
@@ -1656,8 +1656,8 @@
   "tag": "charles-brockden-brown-wieland-v1"
  },
  "charles-darwin-the-origin-of-species": {
-  "bytes": 3851935,
-  "chapters": 19,
+  "bytes": 3959109,
+  "chapters": 20,
   "date": "2026-12-11",
   "fingerprint": "339fc257ce660262",
   "rel": "charles-darwin/the-origin-of-species",
@@ -1665,7 +1665,7 @@
   "tag": "charles-darwin-the-origin-of-species-v1"
  },
  "charles-dickens-barnaby-rudge": {
-  "bytes": 6480041,
+  "bytes": 6801500,
   "chapters": 83,
   "date": "2026-12-11",
   "fingerprint": "ae71d43b4a4c0982",
@@ -1674,7 +1674,7 @@
   "tag": "charles-dickens-barnaby-rudge-v1"
  },
  "charles-dickens-dombey-and-son": {
-  "bytes": 7540231,
+  "bytes": 7788103,
   "chapters": 64,
   "date": "2026-12-11",
   "fingerprint": "33e8144f4d1bc287",
@@ -1683,7 +1683,7 @@
   "tag": "charles-dickens-dombey-and-son-v1"
  },
  "charles-dickens-little-dorrit": {
-  "bytes": 7505023,
+  "bytes": 7780006,
   "chapters": 71,
   "date": "2026-12-11",
   "fingerprint": "b6c34830b60bd8ee",
@@ -1692,7 +1692,7 @@
   "tag": "charles-dickens-little-dorrit-v1"
  },
  "charles-dickens-martin-chuzzlewit": {
-  "bytes": 7055116,
+  "bytes": 7272004,
   "chapters": 56,
   "date": "2026-12-12",
   "fingerprint": "ed17cb45fb4b1169",
@@ -1701,7 +1701,7 @@
   "tag": "charles-dickens-martin-chuzzlewit-v1"
  },
  "charles-dickens-nicholas-nickleby": {
-  "bytes": 7280610,
+  "bytes": 7540101,
   "chapters": 67,
   "date": "2026-12-12",
   "fingerprint": "c022a53e87a338e1",
@@ -1710,7 +1710,7 @@
   "tag": "charles-dickens-nicholas-nickleby-v1"
  },
  "charles-dickens-our-mutual-friend": {
-  "bytes": 7335540,
+  "bytes": 7598904,
   "chapters": 68,
   "date": "2026-12-12",
   "fingerprint": "9245357d28fdcbf9",
@@ -1719,7 +1719,7 @@
   "tag": "charles-dickens-our-mutual-friend-v1"
  },
  "charles-dickens-the-old-curiosity-shop": {
-  "bytes": 5653190,
+  "bytes": 5939792,
   "chapters": 74,
   "date": "2026-12-12",
   "fingerprint": "63edfbe9b5c241eb",
@@ -1728,7 +1728,7 @@
   "tag": "charles-dickens-the-old-curiosity-shop-v1"
  },
  "charles-kingsley-hypatia": {
-  "bytes": 3660205,
+  "bytes": 3788014,
   "chapters": 33,
   "date": "2026-12-12",
   "fingerprint": "029bfb21aeb412e1",
@@ -1737,7 +1737,7 @@
   "tag": "charles-kingsley-hypatia-v1"
  },
  "charles-kingsley-the-water-babies": {
-  "bytes": 1304543,
+  "bytes": 1339391,
   "chapters": 9,
   "date": "2026-12-12",
   "fingerprint": "5923f75095a6cc83",
@@ -1746,7 +1746,7 @@
   "tag": "charles-kingsley-the-water-babies-v1"
  },
  "charles-robert-maturin-melmoth-the-wanderer": {
-  "bytes": 5026391,
+  "bytes": 5185184,
   "chapters": 41,
   "date": "2026-12-12",
   "fingerprint": "58645b2664170286",
@@ -1755,7 +1755,7 @@
   "tag": "charles-robert-maturin-melmoth-the-wanderer-v1"
  },
  "charles-w-chesnutt-the-conjure-woman": {
-  "bytes": 1165324,
+  "bytes": 1207927,
   "chapters": 11,
   "date": "2026-12-12",
   "fingerprint": "3d588178a5d07a69",
@@ -1764,7 +1764,7 @@
   "tag": "charles-w-chesnutt-the-conjure-woman-v1"
  },
  "charles-w-chesnutt-the-marrow-of-tradition": {
-  "bytes": 2534157,
+  "bytes": 2677458,
   "chapters": 37,
   "date": "2026-12-12",
   "fingerprint": "5ece97dcaa17ec3f",
@@ -1773,7 +1773,7 @@
   "tag": "charles-w-chesnutt-the-marrow-of-tradition-v1"
  },
  "charlotte-bronte-shirley": {
-  "bytes": 4687574,
+  "bytes": 4834582,
   "chapters": 38,
   "date": "2026-12-12",
   "fingerprint": "70f3d3b9359924be",
@@ -1782,7 +1782,7 @@
   "tag": "charlotte-bronte-shirley-v1"
  },
  "charlotte-bronte-villette": {
-  "bytes": 4485680,
+  "bytes": 4651980,
   "chapters": 43,
   "date": "2026-12-12",
   "fingerprint": "8a905e8d05407f5e",
@@ -1791,7 +1791,7 @@
   "tag": "charlotte-bronte-villette-v1"
  },
  "charlotte-m-yonge-the-clever-woman-of-the-family": {
-  "bytes": 3831975,
+  "bytes": 3948165,
   "chapters": 30,
   "date": "2026-12-12",
   "fingerprint": "45c71b9efc543952",
@@ -1800,7 +1800,7 @@
   "tag": "charlotte-m-yonge-the-clever-woman-of-the-family-v1"
  },
  "charlotte-perkins-gilman-herland": {
-  "bytes": 1248271,
+  "bytes": 1294747,
   "chapters": 12,
   "date": "2026-12-12",
   "fingerprint": "ebe7549da9d9efec",
@@ -1809,7 +1809,7 @@
   "tag": "charlotte-perkins-gilman-herland-v1"
  },
  "charlotte-perkins-gilman-moving-the-mountain": {
-  "bytes": 1220378,
+  "bytes": 1270727,
   "chapters": 13,
   "date": "2026-12-12",
   "fingerprint": "32baf41f92d549f2",
@@ -1818,7 +1818,7 @@
   "tag": "charlotte-perkins-gilman-moving-the-mountain-v1"
  },
  "charlotte-perkins-gilman-women-and-economics": {
-  "bytes": 1712214,
+  "bytes": 1778055,
   "chapters": 17,
   "date": "2026-12-12",
   "fingerprint": "1ab249358403302f",
@@ -1827,7 +1827,7 @@
   "tag": "charlotte-perkins-gilman-women-and-economics-v1"
  },
  "christopher-marlowe-edward-ii": {
-  "bytes": 623496,
+  "bytes": 646728,
   "chapters": 6,
   "date": "2026-12-12",
   "fingerprint": "c5d34c1d44f485ba",
@@ -1836,7 +1836,7 @@
   "tag": "christopher-marlowe-edward-ii-v1"
  },
  "christopher-marlowe-the-jew-of-malta": {
-  "bytes": 648208,
+  "bytes": 679184,
   "chapters": 8,
   "date": "2026-12-12",
   "fingerprint": "757a260b9d070253",
@@ -1845,8 +1845,8 @@
   "tag": "christopher-marlowe-the-jew-of-malta-v1"
  },
  "christopher-marlowe-the-tragical-history-of-doct": {
-  "bytes": 802183,
-  "chapters": 18,
+  "bytes": 905025,
+  "chapters": 19,
   "date": "2026-12-12",
   "fingerprint": "628814d54968277f",
   "rel": "christopher-marlowe/the-tragical-history-of-doctor-faustus",
@@ -1854,7 +1854,7 @@
   "tag": "christopher-marlowe-the-tragical-history-of-doct-v1"
  },
  "christopher-morley-parnassus-on-wheels": {
-  "bytes": 1027105,
+  "bytes": 1089073,
   "chapters": 16,
   "date": "2026-12-12",
   "fingerprint": "da67db118e25d3f7",
@@ -1863,8 +1863,8 @@
   "tag": "christopher-morley-parnassus-on-wheels-v1"
  },
  "christopher-morley-the-haunted-bookshop": {
-  "bytes": 1458549,
-  "chapters": 15,
+  "bytes": 1550195,
+  "chapters": 16,
   "date": "2026-12-12",
   "fingerprint": "9ee303efd087fb3e",
   "rel": "christopher-morley/the-haunted-bookshop",
@@ -1872,7 +1872,7 @@
   "tag": "christopher-morley-the-haunted-bookshop-v1"
  },
  "cicely-hamilton-theodore-savage": {
-  "bytes": 1664822,
+  "bytes": 1753901,
   "chapters": 23,
   "date": "2026-12-12",
   "fingerprint": "a8995921e838ccd3",
@@ -1881,7 +1881,7 @@
   "tag": "cicely-hamilton-theodore-savage-v1"
  },
  "cicely-hamilton-william-an-englishman": {
-  "bytes": 1497664,
+  "bytes": 1567378,
   "chapters": 18,
   "date": "2026-12-12",
   "fingerprint": "a7c4d826adb23076",
@@ -1890,7 +1890,7 @@
   "tag": "cicely-hamilton-william-an-englishman-v1"
  },
  "clara-reeve-the-old-english-baron": {
-  "bytes": 978714,
+  "bytes": 990330,
   "chapters": 3,
   "date": "2026-12-12",
   "fingerprint": "f8bc8d97a648b926",
@@ -1899,7 +1899,7 @@
   "tag": "clara-reeve-the-old-english-baron-v1"
  },
  "clark-ashton-smith-short-fiction": {
-  "bytes": 1008632,
+  "bytes": 1055108,
   "chapters": 12,
   "date": "2026-12-12",
   "fingerprint": "507bdfcb7de25650",
@@ -1908,7 +1908,7 @@
   "tag": "clark-ashton-smith-short-fiction-v1"
  },
  "claude-mckay-banjo": {
-  "bytes": 2227420,
+  "bytes": 2324245,
   "chapters": 25,
   "date": "2026-12-12",
   "fingerprint": "6d6fd27df859ca15",
@@ -1917,7 +1917,7 @@
   "tag": "claude-mckay-banjo-v1"
  },
  "claude-mckay-home-to-harlem": {
-  "bytes": 1512404,
+  "bytes": 1593737,
   "chapters": 21,
   "date": "2026-12-12",
   "fingerprint": "d28d1e3636889614",
@@ -1926,7 +1926,7 @@
   "tag": "claude-mckay-home-to-harlem-v1"
  },
  "clifford-d-simak-short-fiction": {
-  "bytes": 1849092,
+  "bytes": 1887822,
   "chapters": 10,
   "date": "2026-12-12",
   "fingerprint": "1335182064351a39",
@@ -1935,7 +1935,7 @@
   "tag": "clifford-d-simak-short-fiction-v1"
  },
  "compton-mackenzie-sinister-street": {
-  "bytes": 7457774,
+  "bytes": 7682408,
   "chapters": 58,
   "date": "2026-12-13",
   "fingerprint": "e81ce3fa6280b05f",
@@ -1944,7 +1944,7 @@
   "tag": "compton-mackenzie-sinister-street-v1"
  },
  "confucius-analects-james-legge": {
-  "bytes": 1036246,
+  "bytes": 1113706,
   "chapters": 20,
   "date": "2026-12-12",
   "fingerprint": "e0c4d7ce60525e07",
@@ -1953,7 +1953,7 @@
   "tag": "confucius-analects-james-legge-v1"
  },
  "constance-holme-the-splendid-fairing": {
-  "bytes": 1662790,
+  "bytes": 1744123,
   "chapters": 21,
   "date": "2026-12-12",
   "fingerprint": "d7741f1910c55cae",
@@ -1962,7 +1962,7 @@
   "tag": "constance-holme-the-splendid-fairing-v1"
  },
  "cordwainer-smith-short-fiction": {
-  "bytes": 425690,
+  "bytes": 437306,
   "chapters": 3,
   "date": "2026-12-12",
   "fingerprint": "a3103896e253a52c",
@@ -1971,7 +1971,7 @@
   "tag": "cordwainer-smith-short-fiction-v1"
  },
  "d-h-lawrence-sons-and-lovers": {
-  "bytes": 3200624,
+  "bytes": 3258719,
   "chapters": 15,
   "date": "2026-12-13",
   "fingerprint": "fd45f65ddb895704",
@@ -1980,7 +1980,7 @@
   "tag": "d-h-lawrence-sons-and-lovers-v1"
  },
  "d-h-lawrence-the-lost-girl": {
-  "bytes": 2796741,
+  "bytes": 2858709,
   "chapters": 16,
   "date": "2026-12-13",
   "fingerprint": "c653855beba9da82",
@@ -1989,7 +1989,7 @@
   "tag": "d-h-lawrence-the-lost-girl-v1"
  },
  "d-h-lawrence-the-rainbow": {
-  "bytes": 3504751,
+  "bytes": 3566719,
   "chapters": 16,
   "date": "2026-12-13",
   "fingerprint": "d2b2917e861bb6fc",
@@ -1998,7 +1998,7 @@
   "tag": "d-h-lawrence-the-rainbow-v1"
  },
  "d-h-lawrence-women-in-love": {
-  "bytes": 4013923,
+  "bytes": 4133986,
   "chapters": 31,
   "date": "2026-12-13",
   "fingerprint": "39f636d85ccf258f",
@@ -2007,7 +2007,7 @@
   "tag": "d-h-lawrence-women-in-love-v1"
  },
  "d-l-moody-the-way-to-god-and-how-to-find-it": {
-  "bytes": 889003,
+  "bytes": 927733,
   "chapters": 10,
   "date": "2026-12-13",
   "fingerprint": "492c9bb07991c2b5",
@@ -2016,7 +2016,7 @@
   "tag": "d-l-moody-the-way-to-god-and-how-to-find-it-v1"
  },
  "daisy-ashford-the-young-visiters": {
-  "bytes": 623336,
+  "bytes": 673685,
   "chapters": 13,
   "date": "2026-12-13",
   "fingerprint": "01d5240968de053b",
@@ -2025,7 +2025,7 @@
   "tag": "daisy-ashford-the-young-visiters-v1"
  },
  "daniel-defoe-a-journal-of-the-plague-year": {
-  "bytes": 1471005,
+  "bytes": 1478749,
   "chapters": 2,
   "date": "2026-12-13",
   "fingerprint": "2c25db26375e77d5",
@@ -2034,7 +2034,7 @@
   "tag": "daniel-defoe-a-journal-of-the-plague-year-v1"
  },
  "daniel-defoe-moll-flanders": {
-  "bytes": 2030009,
+  "bytes": 2037753,
   "chapters": 2,
   "date": "2026-12-13",
   "fingerprint": "8149411eb1fc87be",
@@ -2043,7 +2043,7 @@
   "tag": "daniel-defoe-moll-flanders-v1"
  },
  "daphne-du-maurier-short-fiction": {
-  "bytes": 522352,
+  "bytes": 549456,
   "chapters": 7,
   "date": "2026-12-13",
   "fingerprint": "d76199f0e7454278",
@@ -2052,7 +2052,7 @@
   "tag": "daphne-du-maurier-short-fiction-v1"
  },
  "dashiell-hammett-continental-op-stories": {
-  "bytes": 5946102,
+  "bytes": 6054546,
   "chapters": 28,
   "date": "2026-12-13",
   "fingerprint": "fe11a3f79a1a4aa1",
@@ -2061,7 +2061,7 @@
   "tag": "dashiell-hammett-continental-op-stories-v1"
  },
  "dashiell-hammett-red-harvest": {
-  "bytes": 1814592,
+  "bytes": 1919163,
   "chapters": 27,
   "date": "2026-12-13",
   "fingerprint": "609a04dbc24a1d29",
@@ -2070,7 +2070,7 @@
   "tag": "dashiell-hammett-red-harvest-v1"
  },
  "dashiell-hammett-the-dain-curse": {
-  "bytes": 1808224,
+  "bytes": 1897303,
   "chapters": 23,
   "date": "2026-12-13",
   "fingerprint": "58275b031cc6a31e",
@@ -2079,7 +2079,7 @@
   "tag": "dashiell-hammett-the-dain-curse-v1"
  },
  "dashiell-hammett-the-maltese-falcon": {
-  "bytes": 1720338,
+  "bytes": 1797798,
   "chapters": 20,
   "date": "2026-12-13",
   "fingerprint": "f5777038de8c9112",
@@ -2088,7 +2088,7 @@
   "tag": "dashiell-hammett-the-maltese-falcon-v1"
  },
  "david-garnett-lady-into-fox": {
-  "bytes": 383937,
+  "bytes": 387809,
   "chapters": 1,
   "date": "2026-12-13",
   "fingerprint": "0fdf11ea0b7e3228",
@@ -2097,7 +2097,7 @@
   "tag": "david-garnett-lady-into-fox-v1"
  },
  "david-hume-a-treatise-of-human-nature": {
-  "bytes": 6405210,
+  "bytes": 6769272,
   "chapters": 94,
   "date": "2026-12-13",
   "fingerprint": "1354715f06d19d03",
@@ -2106,7 +2106,7 @@
   "tag": "david-hume-a-treatise-of-human-nature-v1"
  },
  "david-hume-an-enquiry-concerning-human-understan": {
-  "bytes": 1259008,
+  "bytes": 1309357,
   "chapters": 13,
   "date": "2026-12-13",
   "fingerprint": "351fce90f10ddbb8",
@@ -2115,7 +2115,7 @@
   "tag": "david-hume-an-enquiry-concerning-human-understan-v1"
  },
  "david-lindsay-a-voyage-to-arcturus": {
-  "bytes": 2188369,
+  "bytes": 2269702,
   "chapters": 21,
   "date": "2026-12-13",
   "fingerprint": "ebff7d8936472006",
@@ -2124,7 +2124,7 @@
   "tag": "david-lindsay-a-voyage-to-arcturus-v1"
  },
  "david-park-barnitz-the-book-of-jade": {
-  "bytes": 353307,
+  "bytes": 368795,
   "chapters": 4,
   "date": "2026-12-13",
   "fingerprint": "afe84912050fc1f6",
@@ -2133,7 +2133,7 @@
   "tag": "david-park-barnitz-the-book-of-jade-v1"
  },
  "denis-diderot-the-indiscreet-jewels-r-freeman": {
-  "bytes": 2811151,
+  "bytes": 3012547,
   "chapters": 52,
   "date": "2026-12-13",
   "fingerprint": "d41a419e2c802316",
@@ -2142,7 +2142,7 @@
   "tag": "denis-diderot-the-indiscreet-jewels-r-freeman-v1"
  },
  "diogenes-laertius-the-lives-and-opinions-of-emin": {
-  "bytes": 3184076,
+  "bytes": 3230552,
   "chapters": 12,
   "date": "2026-12-13",
   "fingerprint": "1516c4ddc5c8a800",
@@ -2151,7 +2151,7 @@
   "tag": "diogenes-laertius-the-lives-and-opinions-of-emin-v1"
  },
  "dornford-yates-blind-corner": {
-  "bytes": 1344396,
+  "bytes": 1379244,
   "chapters": 9,
   "date": "2026-12-13",
   "fingerprint": "da4ad26412ae6141",
@@ -2160,7 +2160,7 @@
   "tag": "dornford-yates-blind-corner-v1"
  },
  "dornford-yates-perishable-goods": {
-  "bytes": 1299722,
+  "bytes": 1334570,
   "chapters": 9,
   "date": "2026-12-13",
   "fingerprint": "f2a9edff5304bf9c",
@@ -2169,7 +2169,7 @@
   "tag": "dornford-yates-perishable-goods-v1"
  },
  "dorothy-canfield-fisher-the-homemaker": {
-  "bytes": 1748099,
+  "bytes": 1833305,
   "chapters": 22,
   "date": "2026-12-13",
   "fingerprint": "71b19e66c5d60a8d",
@@ -2178,7 +2178,7 @@
   "tag": "dorothy-canfield-fisher-the-homemaker-v1"
  },
  "dorothy-canfield-fisher-understood-betsy": {
-  "bytes": 1057807,
+  "bytes": 1100410,
   "chapters": 11,
   "date": "2026-12-13",
   "fingerprint": "e65390bc2ea636f5",
@@ -2187,7 +2187,7 @@
   "tag": "dorothy-canfield-fisher-understood-betsy-v1"
  },
  "dorothy-day-the-eleventh-virgin": {
-  "bytes": 1497294,
+  "bytes": 1547643,
   "chapters": 13,
   "date": "2026-12-13",
   "fingerprint": "0f13e3703c258351",
@@ -2196,7 +2196,7 @@
   "tag": "dorothy-day-the-eleventh-virgin-v1"
  },
  "dorothy-l-sayers-clouds-of-witness": {
-  "bytes": 2026192,
+  "bytes": 2107525,
   "chapters": 21,
   "date": "2026-12-13",
   "fingerprint": "e2b16a1182974e3d",
@@ -2205,7 +2205,7 @@
   "tag": "dorothy-l-sayers-clouds-of-witness-v1"
  },
  "dorothy-l-sayers-lord-peter-views-the-body": {
-  "bytes": 1916390,
+  "bytes": 1962866,
   "chapters": 12,
   "date": "2026-12-13",
   "fingerprint": "da01b771e00cee70",
@@ -2214,7 +2214,7 @@
   "tag": "dorothy-l-sayers-lord-peter-views-the-body-v1"
  },
  "dorothy-l-sayers-robert-eustace-the-documents-in": {
-  "bytes": 2781624,
+  "bytes": 2983020,
   "chapters": 52,
   "date": "2026-12-13",
   "fingerprint": "2ae9b4d292fd2726",
@@ -2223,7 +2223,7 @@
   "tag": "dorothy-l-sayers-robert-eustace-the-documents-in-v1"
  },
  "dorothy-l-sayers-strong-poison": {
-  "bytes": 1961593,
+  "bytes": 2050672,
   "chapters": 23,
   "date": "2026-12-13",
   "fingerprint": "cad8cde81e693dea",
@@ -2232,7 +2232,7 @@
   "tag": "dorothy-l-sayers-strong-poison-v1"
  },
  "dorothy-l-sayers-the-unpleasantness-at-the-bello": {
-  "bytes": 1949527,
+  "bytes": 2042479,
   "chapters": 24,
   "date": "2026-12-13",
   "fingerprint": "9b64f8f97558f177",
@@ -2241,7 +2241,7 @@
   "tag": "dorothy-l-sayers-the-unpleasantness-at-the-bello-v1"
  },
  "dorothy-l-sayers-unnatural-death": {
-  "bytes": 2011682,
+  "bytes": 2100761,
   "chapters": 23,
   "date": "2026-12-13",
   "fingerprint": "2f849829ee55d2d6",
@@ -2250,7 +2250,7 @@
   "tag": "dorothy-l-sayers-unnatural-death-v1"
  },
  "dorothy-l-sayers-whose-body": {
-  "bytes": 1392220,
+  "bytes": 1446442,
   "chapters": 14,
   "date": "2026-12-13",
   "fingerprint": "3ed7657ba4e7a301",
@@ -2259,7 +2259,7 @@
   "tag": "dorothy-l-sayers-whose-body-v1"
  },
  "dorothy-m-richardson-backwater": {
-  "bytes": 1178909,
+  "bytes": 1217639,
   "chapters": 10,
   "date": "2026-12-13",
   "fingerprint": "1eb34a220ade325b",
@@ -2268,7 +2268,7 @@
   "tag": "dorothy-m-richardson-backwater-v1"
  },
  "dorothy-m-richardson-deadlock": {
-  "bytes": 1672241,
+  "bytes": 1722590,
   "chapters": 13,
   "date": "2026-12-13",
   "fingerprint": "df0699203f08a764",
@@ -2277,7 +2277,7 @@
   "tag": "dorothy-m-richardson-deadlock-v1"
  },
  "dorothy-m-richardson-honeycomb": {
-  "bytes": 1122729,
+  "bytes": 1165332,
   "chapters": 11,
   "date": "2026-12-13",
   "fingerprint": "f476bba62af60ef8",
@@ -2286,7 +2286,7 @@
   "tag": "dorothy-m-richardson-honeycomb-v1"
  },
  "dorothy-m-richardson-interim": {
-  "bytes": 1254896,
+  "bytes": 1297499,
   "chapters": 11,
   "date": "2026-12-13",
   "fingerprint": "82ec318781214adf",
@@ -2295,7 +2295,7 @@
   "tag": "dorothy-m-richardson-interim-v1"
  },
  "dorothy-m-richardson-oberland": {
-  "bytes": 973420,
+  "bytes": 1012150,
   "chapters": 10,
   "date": "2026-12-13",
   "fingerprint": "fa93d193b9a2e08d",
@@ -2304,7 +2304,7 @@
   "tag": "dorothy-m-richardson-oberland-v1"
  },
  "dorothy-m-richardson-pointed-roofs": {
-  "bytes": 1282898,
+  "bytes": 1325501,
   "chapters": 11,
   "date": "2026-12-14",
   "fingerprint": "d77c1dcb5ac7538a",
@@ -2313,7 +2313,7 @@
   "tag": "dorothy-m-richardson-pointed-roofs-v1"
  },
  "dorothy-m-richardson-revolving-lights": {
-  "bytes": 1102031,
+  "bytes": 1117519,
   "chapters": 4,
   "date": "2026-12-14",
   "fingerprint": "c8e34d9589bd49f4",
@@ -2322,7 +2322,7 @@
   "tag": "dorothy-m-richardson-revolving-lights-v1"
  },
  "dorothy-m-richardson-the-trap": {
-  "bytes": 887454,
+  "bytes": 922302,
   "chapters": 9,
   "date": "2026-12-14",
   "fingerprint": "8c1e2cd9c6e5ba33",
@@ -2331,7 +2331,7 @@
   "tag": "dorothy-m-richardson-the-trap-v1"
  },
  "dorothy-m-richardson-the-tunnel": {
-  "bytes": 2495943,
+  "bytes": 2623752,
   "chapters": 33,
   "date": "2026-12-14",
   "fingerprint": "b417ff78f2fc5dd3",
@@ -2340,7 +2340,7 @@
   "tag": "dorothy-m-richardson-the-tunnel-v1"
  },
  "e-c-bentley-trents-last-case": {
-  "bytes": 1645646,
+  "bytes": 1711487,
   "chapters": 17,
   "date": "2026-12-14",
   "fingerprint": "04b046d61d016fc0",
@@ -2349,7 +2349,7 @@
   "tag": "e-c-bentley-trents-last-case-v1"
  },
  "e-e-cummings-the-enormous-room": {
-  "bytes": 1919427,
+  "bytes": 1973649,
   "chapters": 14,
   "date": "2026-12-14",
   "fingerprint": "df9a9f13316e9227",
@@ -2358,7 +2358,7 @@
   "tag": "e-e-cummings-the-enormous-room-v1"
  },
  "e-e-smith-first-lensman": {
-  "bytes": 2299566,
+  "bytes": 2380899,
   "chapters": 21,
   "date": "2026-12-14",
   "fingerprint": "f49a11e4cf913bcb",
@@ -2367,7 +2367,7 @@
   "tag": "e-e-smith-first-lensman-v1"
  },
  "e-e-smith-the-skylark-of-space": {
-  "bytes": 1952163,
+  "bytes": 2025750,
   "chapters": 19,
   "date": "2026-12-14",
   "fingerprint": "35ca4be4a478c935",
@@ -2376,7 +2376,7 @@
   "tag": "e-e-smith-the-skylark-of-space-v1"
  },
  "e-e-smith-triplanetary": {
-  "bytes": 2111367,
+  "bytes": 2184954,
   "chapters": 19,
   "date": "2026-12-14",
   "fingerprint": "b6a16a703d1c8ca6",
@@ -2385,7 +2385,7 @@
   "tag": "e-e-smith-triplanetary-v1"
  },
  "e-f-benson-ghost-stories": {
-  "bytes": 3231931,
+  "bytes": 3344248,
   "chapters": 29,
   "date": "2026-12-14",
   "fingerprint": "34a4387a44f93c87",
@@ -2394,7 +2394,7 @@
   "tag": "e-f-benson-ghost-stories-v1"
  },
  "e-f-knight-the-cruise-of-the-alerte": {
-  "bytes": 1787022,
+  "bytes": 1872228,
   "chapters": 22,
   "date": "2026-12-14",
   "fingerprint": "f6ef8411bb338439",
@@ -2403,7 +2403,7 @@
   "tag": "e-f-knight-the-cruise-of-the-alerte-v1"
  },
  "e-h-young-miss-mole": {
-  "bytes": 2752443,
+  "bytes": 2907363,
   "chapters": 40,
   "date": "2026-12-14",
   "fingerprint": "bea9de4ba40d4434",
@@ -2412,7 +2412,7 @@
   "tag": "e-h-young-miss-mole-v1"
  },
  "e-m-forster-a-passage-to-india": {
-  "bytes": 2744747,
+  "bytes": 2888048,
   "chapters": 37,
   "date": "2026-12-14",
   "fingerprint": "f949382a7fdcef06",
@@ -2421,7 +2421,7 @@
   "tag": "e-m-forster-a-passage-to-india-v1"
  },
  "e-m-forster-a-room-with-a-view": {
-  "bytes": 1722702,
+  "bytes": 1800162,
   "chapters": 20,
   "date": "2026-12-14",
   "fingerprint": "4e9435ac9abf9779",
@@ -2430,7 +2430,7 @@
   "tag": "e-m-forster-a-room-with-a-view-v1"
  },
  "e-m-forster-aspects-of-the-novel": {
-  "bytes": 1034609,
+  "bytes": 1077212,
   "chapters": 11,
   "date": "2026-12-14",
   "fingerprint": "620dc17092d4330f",
@@ -2448,7 +2448,7 @@
   "tag": "e-m-forster-howards-end-v1"
  },
  "e-m-forster-short-fiction": {
-  "bytes": 1643741,
+  "bytes": 1694090,
   "chapters": 13,
   "date": "2026-12-14",
   "fingerprint": "4270e6000518ce0e",
@@ -2457,7 +2457,7 @@
   "tag": "e-m-forster-short-fiction-v1"
  },
  "e-m-forster-where-angels-fear-to-tread": {
-  "bytes": 1128913,
+  "bytes": 1150333,
   "chapters": 10,
   "date": "2026-12-14",
   "fingerprint": "f134231d4f835696",
@@ -2466,7 +2466,7 @@
   "tag": "e-m-forster-where-angels-fear-to-tread-v1"
  },
  "henry-adams-the-education-of-henry-adams": {
-  "bytes": 3994579,
+  "bytes": 4137880,
   "chapters": 37,
   "date": "2026-12-01",
   "fingerprint": "1c764ff496eb2da9",
@@ -2475,7 +2475,7 @@
   "tag": "henry-adams-the-education-of-henry-adams-v1"
  },
  "voltairine-de-cleyre-short-fiction": {
-  "bytes": 788402,
+  "bytes": 838751,
   "chapters": 13,
   "date": "2026-11-29",
   "fingerprint": "bb80e84a657a8f9a",
@@ -2484,7 +2484,7 @@
   "tag": "voltairine-de-cleyre-short-fiction-v1"
  },
  "w-e-b-du-bois-darkwater": {
-  "bytes": 1470072,
+  "bytes": 1516548,
   "chapters": 12,
   "date": "2026-11-29",
   "fingerprint": "665f5aa0d3e13c6a",
@@ -2493,7 +2493,7 @@
   "tag": "w-e-b-du-bois-darkwater-v1"
  },
  "wallace-thurman-the-blacker-the-berry": {
-  "bytes": 1023853,
+  "bytes": 1043213,
   "chapters": 5,
   "date": "2026-11-29",
   "fingerprint": "59b43d53494f8058",
@@ -2502,7 +2502,7 @@
   "tag": "wallace-thurman-the-blacker-the-berry-v1"
  },
  "walter-pater-marius-the-epicurean": {
-  "bytes": 2554033,
+  "bytes": 2665715,
   "chapters": 29,
   "date": "2026-12-01",
   "fingerprint": "ec6f7e4c90d3b8bc",
@@ -2511,7 +2511,7 @@
   "tag": "walter-pater-marius-the-epicurean-v1"
  },
  "walter-white-the-fire-in-the-flint": {
-  "bytes": 1827581,
+  "bytes": 1916660,
   "chapters": 23,
   "date": "2026-11-29",
   "fingerprint": "75166207b723bf65",
@@ -2520,7 +2520,7 @@
   "tag": "walter-white-the-fire-in-the-flint-v1"
  },
  "william-hope-hodgson-the-night-land": {
-  "bytes": 3171488,
+  "bytes": 3241202,
   "chapters": 18,
   "date": "2026-12-01",
   "fingerprint": "fb5e4afe0f07e343",
@@ -2529,7 +2529,7 @@
   "tag": "william-hope-hodgson-the-night-land-v1"
  },
  "william-james-the-varieties-of-religious-experie": {
-  "bytes": 3477352,
+  "bytes": 3543193,
   "chapters": 17,
   "date": "2026-12-01",
   "fingerprint": "4ec4999444eef38d",
