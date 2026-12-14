@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "e-m-forster-howards-end",
-   "title": "Howards End",
-   "author": "E. M. Forster",
-   "percent": 90
-  },
-  {
    "id": "e-nesbit-beautiful-stories-from-shakespeare",
    "title": "Beautiful Stories from Shakespeare",
    "author": "E. Nesbit",
-   "percent": 44
+   "percent": 70
   },
   {
    "id": "e-nesbit-five-children-and-it",
    "title": "Five Children and It",
    "author": "E. Nesbit",
+   "percent": 22
+  },
+  {
+   "id": "e-nesbit-hardings-luck",
+   "title": "Harding’s Luck",
+   "author": "E. Nesbit",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "e-nesbit-hardings-luck",
-   "title": "Harding’s Luck",
-   "author": "E. Nesbit"
-  },
   {
    "id": "e-nesbit-the-enchanted-castle",
    "title": "The Enchanted Castle",
@@ -171,8 +166,13 @@
    "id": "edgar-rice-burroughs-tarzan-and-the-jewels-of-op",
    "title": "Tarzan and the Jewels of Opar",
    "author": "Edgar Rice Burroughs"
+  },
+  {
+   "id": "edgar-rice-burroughs-tarzan-lord-of-the-jungle",
+   "title": "Tarzan, Lord of the Jungle",
+   "author": "Edgar Rice Burroughs"
   }
  ],
- "waiting": 71,
- "generated_at": "2026-12-14T08:46:18+00:00"
+ "waiting": 70,
+ "generated_at": "2026-12-14T09:02:38+00:00"
 }
