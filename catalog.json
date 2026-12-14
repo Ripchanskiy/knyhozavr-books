@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T20:51:23+00:00",
+ "generated_at": "2026-12-14T21:09:21+00:00",
  "books": [
+  {
+   "id": "earl-derr-biggers-the-house-without-a-key",
+   "version": 1,
+   "tag": "earl-derr-biggers-the-house-without-a-key-v1",
+   "fingerprint": "bcdc3f907487903e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/earl-derr-biggers-the-house-without-a-key-v1",
+   "date": "2026-12-14T21:09:20Z",
+   "title": "Дім без ключа",
+   "author": "Ерл Дерр Біґґерс",
+   "original": "Earl Derr Biggers. The House Without a Key",
+   "models": "MamayLM 27B, MamayLM 12B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/earl-derr-biggers/the-house-without-a-key",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/earl-derr-biggers-the-house-without-a-key-v1/earl-derr-biggers-the-house-without-a-key.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "earl-derr-biggers-the-house-without-a-key.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/earl-derr-biggers-the-house-without-a-key-v1/earl-derr-biggers-the-house-without-a-key.uk.epub",
+     "size": 746653
+    },
+    {
+     "ext": "md",
+     "name": "earl-derr-biggers-the-house-without-a-key.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/earl-derr-biggers-the-house-without-a-key-v1/earl-derr-biggers-the-house-without-a-key.uk.md",
+     "size": 840383
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Опублікований 1925 року, «Дім без ключа» знайомить нас із добрим детективом Чарлі Чаном, створеним Ерлом Дерром Біґґерсом як противага стереотипам «Жовтої небезпеки», поширеним у тогочасній суспільній свідомості.",
+    "Джон Квінсі Вінтерсліп, відправлений родиною до Гонолулу, щоб переконати свою тітку повернутися до Бостона, прибуває на місце і дізнається, що заможного родича з темним минулим убито. Детектив Чарлі Чан з поліції Гонолулу залучає Джона до розслідування. Працюючи над викриттям убивці, Джон дізнається про китайську культуру — і справжнє кохання."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "earl-derr-biggers-behind-that-curtain",
    "version": 1,
