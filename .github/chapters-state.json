@@ -2537,6 +2537,15 @@
   "review": true,
   "tag": "e-nesbit-the-railway-children-v1"
  },
+ "e-nesbit-the-story-of-the-amulet": {
+  "bytes": 1614150,
+  "chapters": 14,
+  "date": "2026-12-14",
+  "fingerprint": "5f5120a1902aa17b",
+  "rel": "e-nesbit/the-story-of-the-amulet",
+  "review": true,
+  "tag": "e-nesbit-the-story-of-the-amulet-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
