@@ -6,26 +6,26 @@
    "id": "e-nesbit-beautiful-stories-from-shakespeare",
    "title": "Beautiful Stories from Shakespeare",
    "author": "E. Nesbit",
-   "percent": 70
-  },
-  {
-   "id": "e-nesbit-five-children-and-it",
-   "title": "Five Children and It",
-   "author": "E. Nesbit",
-   "percent": 22
+   "percent": 99
   },
   {
    "id": "e-nesbit-hardings-luck",
    "title": "Harding’s Luck",
    "author": "E. Nesbit",
-   "percent": 1
+   "percent": 62
+  },
+  {
+   "id": "e-nesbit-the-enchanted-castle",
+   "title": "The Enchanted Castle",
+   "author": "E. Nesbit",
+   "percent": 36
   }
  ],
  "next": [
   {
-   "id": "e-nesbit-the-enchanted-castle",
-   "title": "The Enchanted Castle",
-   "author": "E. Nesbit"
+   "id": "edgar-wallace-the-three-just-men",
+   "title": "The Three Just Men",
+   "author": "Edgar Wallace"
   },
   {
    "id": "e-nesbit-the-house-of-arden",
@@ -173,6 +173,6 @@
    "author": "Edgar Rice Burroughs"
   }
  ],
- "waiting": 70,
- "generated_at": "2026-12-14T09:02:38+00:00"
+ "waiting": 69,
+ "generated_at": "2026-12-14T10:02:21+00:00"
 }
