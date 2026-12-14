@@ -6,19 +6,19 @@
    "id": "earl-derr-biggers-behind-that-curtain",
    "title": "Behind That Curtain",
    "author": "Earl Derr Biggers",
-   "percent": 17
+   "percent": 55
   },
   {
    "id": "earl-derr-biggers-the-chinese-parrot",
    "title": "The Chinese Parrot",
    "author": "Earl Derr Biggers",
-   "percent": 2
+   "percent": 41
   },
   {
    "id": "earl-derr-biggers-the-house-without-a-key",
    "title": "The House Without a Key",
    "author": "Earl Derr Biggers",
-   "percent": 0
+   "percent": 40
   }
  ],
  "next": [
@@ -174,5 +174,5 @@
   }
  ],
  "waiting": 51,
- "generated_at": "2026-12-14T18:34:21+00:00"
+ "generated_at": "2026-12-14T19:35:31+00:00"
 }
