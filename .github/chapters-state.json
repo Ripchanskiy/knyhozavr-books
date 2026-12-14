@@ -2411,6 +2411,15 @@
   "review": true,
   "tag": "e-h-young-miss-mole-v1"
  },
+ "e-m-forster-a-passage-to-india": {
+  "bytes": 2744747,
+  "chapters": 37,
+  "date": "2026-12-14",
+  "fingerprint": "f949382a7fdcef06",
+  "rel": "e-m-forster/a-passage-to-india",
+  "review": true,
+  "tag": "e-m-forster-a-passage-to-india-v1"
+ },
  "e-m-forster-aspects-of-the-novel": {
   "bytes": 1034609,
   "chapters": 11,
