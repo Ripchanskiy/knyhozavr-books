@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T00:34:36+00:00",
+ "generated_at": "2026-12-14T00:42:39+00:00",
  "books": [
+  {
+   "id": "dorothy-m-richardson-revolving-lights",
+   "version": 1,
+   "tag": "dorothy-m-richardson-revolving-lights-v1",
+   "fingerprint": "c8e34d9589bd49f4",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/dorothy-m-richardson-revolving-lights-v1",
+   "date": "2026-12-14T00:42:39Z",
+   "title": "Обертові вогні",
+   "author": "Дороті М. Річардсон",
+   "original": "Dorothy M. Richardson. Revolving Lights",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Мемуари"
+   ],
+   "source": "https://standardebooks.org/ebooks/dorothy-m-richardson/revolving-lights",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-m-richardson-revolving-lights-v1/dorothy-m-richardson-revolving-lights.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "dorothy-m-richardson-revolving-lights.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-m-richardson-revolving-lights-v1/dorothy-m-richardson-revolving-lights.uk.epub",
+     "size": 679527
+    },
+    {
+     "ext": "md",
+     "name": "dorothy-m-richardson-revolving-lights.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-m-richardson-revolving-lights-v1/dorothy-m-richardson-revolving-lights.uk.md",
+     "size": 605723
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Револьверні вогні» — сьомий «том-розділ» новаторського напівавтобіографічного циклу Дороті М. Річардсон «Паломництво».",
+    "Головна героїня циклу Міріам Гендерсон розриває стосунки зі своїм співмешканцем Майклом Шатовим, молодим російським інтелектуалом. Вона проводить два тижні, відвідуючи маєток письменника Гайпо Вілсона та його дружини Альми, старої шкільної подруги Міріам. Там вона знайомиться з письменницею міс Проут, ще однією подругою Гайпо.",
+    "Вважається, що Вілсони є прототипами Г. Дж. Веллса та Емі Кетрін Роббінс Веллс. Міс Проут, як вважають, створена на основі Вайолет Гант."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "dorothy-m-richardson-the-trap",
    "version": 1,
