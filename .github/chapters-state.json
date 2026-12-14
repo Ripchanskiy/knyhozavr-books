@@ -2690,6 +2690,15 @@
   "review": true,
   "tag": "edgar-rice-burroughs-at-the-earths-core-v1"
  },
+ "edgar-rice-burroughs-beyond-thirty": {
+  "bytes": 896990,
+  "chapters": 9,
+  "date": "2026-12-14",
+  "fingerprint": "02ec54b7be7a8621",
+  "rel": "edgar-rice-burroughs/beyond-thirty",
+  "review": true,
+  "tag": "edgar-rice-burroughs-beyond-thirty-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
