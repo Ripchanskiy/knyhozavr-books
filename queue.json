@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "earl-derr-biggers-behind-that-curtain",
-   "title": "Behind That Curtain",
-   "author": "Earl Derr Biggers",
-   "percent": 90
-  },
-  {
    "id": "earl-derr-biggers-the-chinese-parrot",
    "title": "The Chinese Parrot",
    "author": "Earl Derr Biggers",
-   "percent": 77
+   "percent": 88
   },
   {
    "id": "earl-derr-biggers-the-house-without-a-key",
    "title": "The House Without a Key",
    "author": "Earl Derr Biggers",
-   "percent": 78
-  }
- ],
- "next": [
+   "percent": 89
+  },
   {
    "id": "edgar-lee-masters-spoon-river-anthology",
    "title": "Spoon River Anthology",
-   "author": "Edgar Lee Masters"
-  },
+   "author": "Edgar Lee Masters",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "edgar-rice-burroughs-a-fighting-man-of-mars",
    "title": "A Fighting Man of Mars",
@@ -171,8 +166,13 @@
    "id": "edgar-saltus-short-fiction",
    "title": "Short Fiction",
    "author": "Edgar Saltus"
+  },
+  {
+   "id": "edgar-saltus-the-monster",
+   "title": "The Monster",
+   "author": "Edgar Saltus"
   }
  ],
- "waiting": 51,
- "generated_at": "2026-12-14T20:35:33+00:00"
+ "waiting": 50,
+ "generated_at": "2026-12-14T20:51:32+00:00"
 }
