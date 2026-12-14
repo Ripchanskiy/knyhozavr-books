@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "edgar-rice-burroughs-jungle-tales-of-tarzan",
-   "title": "Jungle Tales of Tarzan",
-   "author": "Edgar Rice Burroughs",
-   "percent": 74
-  },
-  {
    "id": "edgar-rice-burroughs-pellucidar",
    "title": "Pellucidar",
    "author": "Edgar Rice Burroughs",
-   "percent": 15
+   "percent": 39
   },
   {
    "id": "edgar-rice-burroughs-pirates-of-venus",
    "title": "Pirates of Venus",
    "author": "Edgar Rice Burroughs",
+   "percent": 26
+  },
+  {
+   "id": "edgar-rice-burroughs-tarzan-and-the-ant-men",
+   "title": "Tarzan and the Ant Men",
+   "author": "Edgar Rice Burroughs",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "edgar-rice-burroughs-tarzan-and-the-ant-men",
-   "title": "Tarzan and the Ant Men",
-   "author": "Edgar Rice Burroughs"
-  },
   {
    "id": "edgar-rice-burroughs-tarzan-and-the-golden-lion",
    "title": "Tarzan and the Golden Lion",
@@ -171,8 +166,13 @@
    "id": "edgar-wallace-the-avenger",
    "title": "The Avenger",
    "author": "Edgar Wallace"
+  },
+  {
+   "id": "edgar-wallace-the-clue-of-the-new-pin",
+   "title": "The Clue of the New Pin",
+   "author": "Edgar Wallace"
   }
  ],
- "waiting": 43,
- "generated_at": "2026-12-14T22:53:16+00:00"
+ "waiting": 42,
+ "generated_at": "2026-12-14T23:08:39+00:00"
 }
