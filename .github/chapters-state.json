@@ -2546,6 +2546,15 @@
   "review": true,
   "tag": "e-nesbit-the-story-of-the-amulet-v1"
  },
+ "e-nesbit-the-story-of-the-treasure-seekers": {
+  "bytes": 1350340,
+  "chapters": 16,
+  "date": "2026-12-14",
+  "fingerprint": "a984732908452f50",
+  "rel": "e-nesbit/the-story-of-the-treasure-seekers",
+  "review": true,
+  "tag": "e-nesbit-the-story-of-the-treasure-seekers-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
