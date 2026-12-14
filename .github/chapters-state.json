@@ -2330,6 +2330,15 @@
   "review": true,
   "tag": "dorothy-m-richardson-the-trap-v1"
  },
+ "dorothy-m-richardson-the-tunnel": {
+  "bytes": 2495943,
+  "chapters": 33,
+  "date": "2026-12-14",
+  "fingerprint": "b417ff78f2fc5dd3",
+  "rel": "dorothy-m-richardson/the-tunnel",
+  "review": true,
+  "tag": "dorothy-m-richardson-the-tunnel-v1"
+ },
  "e-c-bentley-trents-last-case": {
   "bytes": 1645646,
   "chapters": 17,
