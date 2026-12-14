@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "e-w-hornung-the-black-mask",
-   "title": "The Black Mask",
-   "author": "E. W. Hornung",
-   "percent": 96
-  },
-  {
    "id": "earl-derr-biggers-behind-that-curtain",
    "title": "Behind That Curtain",
    "author": "Earl Derr Biggers",
-   "percent": 15
+   "percent": 17
   },
   {
    "id": "earl-derr-biggers-the-chinese-parrot",
    "title": "The Chinese Parrot",
    "author": "Earl Derr Biggers",
+   "percent": 2
+  },
+  {
+   "id": "earl-derr-biggers-the-house-without-a-key",
+   "title": "The House Without a Key",
+   "author": "Earl Derr Biggers",
    "percent": 0
   }
  ],
  "next": [
-  {
-   "id": "earl-derr-biggers-the-house-without-a-key",
-   "title": "The House Without a Key",
-   "author": "Earl Derr Biggers"
-  },
   {
    "id": "edgar-lee-masters-spoon-river-anthology",
    "title": "Spoon River Anthology",
@@ -171,8 +166,13 @@
    "id": "edgar-saltus-mr-incouls-misadventure",
    "title": "Mr. Incoul’s Misadventure",
    "author": "Edgar Saltus"
+  },
+  {
+   "id": "edgar-saltus-short-fiction",
+   "title": "Short Fiction",
+   "author": "Edgar Saltus"
   }
  ],
- "waiting": 52,
- "generated_at": "2026-12-14T18:31:38+00:00"
+ "waiting": 51,
+ "generated_at": "2026-12-14T18:34:21+00:00"
 }
