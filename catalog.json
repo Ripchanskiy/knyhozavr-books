@@ -1,7 +1,54 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T11:19:24+00:00",
+ "generated_at": "2026-12-14T12:28:28+00:00",
  "books": [
+  {
+   "id": "e-nesbit-the-house-of-arden",
+   "version": 1,
+   "tag": "e-nesbit-the-house-of-arden-v1",
+   "fingerprint": "0cb05080a60b65d9",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/e-nesbit-the-house-of-arden-v1",
+   "date": "2026-12-14T12:28:28Z",
+   "title": "Дім Арденів",
+   "author": "Е. Несбіт",
+   "original": "E. Nesbit. The House of Arden",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика",
+    "Фентезі",
+    "Дитяча література",
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/e-nesbit/the-house-of-arden",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-nesbit-the-house-of-arden-v1/e-nesbit-the-house-of-arden.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "e-nesbit-the-house-of-arden.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-nesbit-the-house-of-arden-v1/e-nesbit-the-house-of-arden.uk.epub",
+     "size": 445439
+    },
+    {
+     "ext": "md",
+     "name": "e-nesbit-the-house-of-arden.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-nesbit-the-house-of-arden-v1/e-nesbit-the-house-of-arden.uk.md",
+     "size": 685682
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Едіт Несбіт була популярною дитячою письменницею пізньої вікторіанської та ранньої едвардіанської епох у Британії. Хоча вона писала понад століття тому, її книжки все ще залишаються популярними і, як правило, досі друкуються.",
+    "«Дім Арденів» було опубліковано 1908 року. Як і інші, можливо, більш відомі її твори, наприклад «П’ятеро дітей і Воно», ця історія бере цілком звичайних дітей того часу й занурює їх у фантастичні пригоди.",
+    "У цій книжці двоє дітей, з цікавими саксонськими іменами Едред та Ельфріда, десяти й дванадцяти років відповідно, дізнаються, що через смерть далекого родича юний Едред тепер є лордом Арденів. Маєток складається не з чогось більшого, ніж з невеликої суми грошей, старого замку та прибудованого будинку. Старий слуга розповідає їм легенду про лорда Арденів і захований скарб. Звісно, вони прагнуть знайти скарб, який може допомогти їм відновити замок. Вони знаходять спосіб викликати талісман Дому, білого крота або «землерийку», який дає їм змогу подорожувати в часі в пошуках скарбу."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "e-nesbit-the-enchanted-castle",
    "version": 1,
