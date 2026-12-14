@@ -2708,6 +2708,15 @@
   "review": true,
   "tag": "edgar-rice-burroughs-jungle-tales-of-tarzan-v1"
  },
+ "edgar-rice-burroughs-pellucidar": {
+  "bytes": 1418521,
+  "chapters": 16,
+  "date": "2026-12-14",
+  "fingerprint": "85b9e989a2d6c191",
+  "rel": "edgar-rice-burroughs/pellucidar",
+  "review": true,
+  "tag": "edgar-rice-burroughs-pellucidar-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
