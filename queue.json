@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "e-r-eddison-the-worm-ouroboros",
-   "title": "The Worm Ouroboros",
-   "author": "E. R. Eddison",
-   "percent": 73
-  },
-  {
    "id": "e-w-hornung-the-amateur-cracksman",
    "title": "The Amateur Cracksman",
    "author": "E. W. Hornung",
-   "percent": 13
+   "percent": 67
   },
   {
    "id": "e-w-hornung-the-black-mask",
    "title": "The Black Mask",
    "author": "E. W. Hornung",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 60
+  },
   {
    "id": "earl-derr-biggers-behind-that-curtain",
    "title": "Behind That Curtain",
-   "author": "Earl Derr Biggers"
-  },
+   "author": "Earl Derr Biggers",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "earl-derr-biggers-the-chinese-parrot",
    "title": "The Chinese Parrot",
@@ -171,8 +166,13 @@
    "id": "edgar-rice-burroughs-the-warlord-of-mars",
    "title": "The Warlord of Mars",
    "author": "Edgar Rice Burroughs"
+  },
+  {
+   "id": "edgar-rice-burroughs-thuvia-maid-of-mars",
+   "title": "Thuvia, Maid of Mars",
+   "author": "Edgar Rice Burroughs"
   }
  ],
- "waiting": 54,
- "generated_at": "2026-12-14T17:28:34+00:00"
+ "waiting": 53,
+ "generated_at": "2026-12-14T18:07:32+00:00"
 }
