@@ -2438,6 +2438,15 @@
   "review": true,
   "tag": "e-m-forster-aspects-of-the-novel-v1"
  },
+ "e-m-forster-short-fiction": {
+  "bytes": 1643741,
+  "chapters": 13,
+  "date": "2026-12-14",
+  "fingerprint": "4270e6000518ce0e",
+  "rel": "e-m-forster/short-fiction",
+  "review": true,
+  "tag": "e-m-forster-short-fiction-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3994579,
   "chapters": 37,
