@@ -2303,6 +2303,15 @@
   "review": true,
   "tag": "dorothy-m-richardson-oberland-v1"
  },
+ "dorothy-m-richardson-the-trap": {
+  "bytes": 887454,
+  "chapters": 9,
+  "date": "2026-12-14",
+  "fingerprint": "8c1e2cd9c6e5ba33",
+  "rel": "dorothy-m-richardson/the-trap",
+  "review": true,
+  "tag": "dorothy-m-richardson-the-trap-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3994579,
   "chapters": 37,
