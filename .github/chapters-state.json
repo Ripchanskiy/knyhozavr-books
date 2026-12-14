@@ -2375,6 +2375,15 @@
   "review": true,
   "tag": "e-e-smith-the-skylark-of-space-v1"
  },
+ "e-e-smith-triplanetary": {
+  "bytes": 2111367,
+  "chapters": 19,
+  "date": "2026-12-14",
+  "fingerprint": "b6a16a703d1c8ca6",
+  "rel": "e-e-smith/triplanetary",
+  "review": true,
+  "tag": "e-e-smith-triplanetary-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3994579,
   "chapters": 37,
