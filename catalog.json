@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T15:22:46+00:00",
+ "generated_at": "2026-12-14T15:25:23+00:00",
  "books": [
+  {
+   "id": "e-pauline-johnson-legends-of-vancouver",
+   "version": 1,
+   "tag": "e-pauline-johnson-legends-of-vancouver-v1",
+   "fingerprint": "d0fee7df5c826d64",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/e-pauline-johnson-legends-of-vancouver-v1",
+   "date": "2026-12-14T15:25:22Z",
+   "title": "Легенди Ванкувера",
+   "author": "Е. Полін Джонсон",
+   "original": "E. Pauline Johnson. Legends of Vancouver",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/e-pauline-johnson/legends-of-vancouver",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-pauline-johnson-legends-of-vancouver-v1/e-pauline-johnson-legends-of-vancouver.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "e-pauline-johnson-legends-of-vancouver.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-pauline-johnson-legends-of-vancouver-v1/e-pauline-johnson-legends-of-vancouver.uk.epub",
+     "size": 872286
+    },
+    {
+     "ext": "md",
+     "name": "e-pauline-johnson-legends-of-vancouver.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-pauline-johnson-legends-of-vancouver-v1/e-pauline-johnson-legends-of-vancouver.uk.md",
+     "size": 287605
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Емілі Полін Джонсон, яка також була відома за могавкським ім’ям Текахіонвейк, була канадською поетесою та авторкою, що народилася 1861 року. Народившись від батька-могавка та матері-англійки, вона прославилася тим, що знайомила широку північноамериканську та європейську аудиторію з культурою корінних народів.",
+    "У «Легендах Ванкувера», мабуть, її найвідомішому прозовому творі, Джонсон розповідає історії народу сквоміш, які вона почула від вождя Джо Капілано, з яким потоваришувала після переїзду до Ванкувера 1909 року. Вона подає власне обрамлення для цих історій, вписуючи їх у контекст своїх стосунків з народом сквоміш.",
+    "У 1911 році група друзів Джонсон зібрала цю серію оповідей, які раніше публікувалися в газеті Daily Province, щоб зібрати кошти на її підтримку, коли вона боролася з бідністю та проблемами зі здоров’ям. За минулі роки «Легенди Ванкувера» стали основоположним твором літературної спадщини Ванкувера."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "e-nesbit-the-story-of-the-treasure-seekers",
    "version": 1,
