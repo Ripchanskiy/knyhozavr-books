@@ -239,6 +239,10 @@ h1 small { display: block; margin-top: 8px; font-size: 22px; font-weight: 600; c
 .text { margin: 28px 0 0; font: calc(19px * var(--fz, 1))/1.7 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }  /* --fz: the reader's A−/A+ */
 .text p { margin: 0 0 .9em; }
 .text h2 { margin: 1.6em 0 .6em; font-size: 1.16em; }
+.text [id^="p-"] { scroll-margin-top: 24px; }
+html.focus .text [id^="p-"] { scroll-margin-top: 64px; }  /* below the buttons */
+.text [id^="p-"]:target { animation: here 3s ease-out; }  /* «Продовжити читання» landed here */
+@keyframes here { from { background: color-mix(in srgb, var(--accent) 24%, transparent); } }
 .text blockquote { margin: 0 0 .9em; padding-left: 16px; border-left: 3px solid var(--line); color: var(--muted); }
 .epigraph { margin: 0 0 2em auto; max-width: 30em; padding-left: 1.2em; font-size: .9em; font-style: italic; color: var(--muted); border-left: 2px solid var(--line); }
 .epigraph p { margin: 0 0 .6em; }
@@ -296,6 +300,33 @@ body:has(.basket:not([hidden])) .jump { bottom: calc(76px + env(safe-area-inset-
 # pages read too) and the reading mode: only the text, on the whole screen where the browser allows it (an iPhone
 # does not for a page: there it is the reading mode alone).
 READER_JS = r"""
+(() => { // where the reader got to, kept in this browser only: «Продовжити читання» on the home page and the book's page
+  const art = document.querySelector("article.text[data-book]");
+  if (!art) return;
+  const KEY = "knyhozavr-reading", KEEP = 20, id = art.dataset.book, n = +art.dataset.chapter, of = +art.dataset.of || 0;
+  const paras = [...art.querySelectorAll('[id^="p-"]')];
+  let stayed = false; // a glance (opened and closed at once) is not reading
+  const save = () => {
+    if (!stayed) return;
+    let all = {};
+    try { all = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (_) {}
+    const line = innerHeight * 0.25; // the paragraph being read: the last one that starts above this line
+    let at = "";
+    for (const p of paras) { if (p.getBoundingClientRect().top <= line) at = p.id; else break; }
+    const room = document.documentElement.scrollHeight - innerHeight;
+    const done = room > 0 ? Math.min(1, Math.max(0, scrollY / room)) : 1;
+    if (of && n === of && done > 0.97) delete all[id]; // the end of the book: nothing to go on with
+    else all[id] = { path: location.pathname, p: at, n, of, label: art.dataset.label || "", title: art.dataset.title || "",
+      pct: of ? Math.round(100 * (n - 1 + done) / of) : 0, at: Date.now() };
+    for (const k of Object.keys(all).sort((a, b) => all[b].at - all[a].at).slice(KEEP)) delete all[k];
+    try { localStorage.setItem(KEY, JSON.stringify(all)); } catch (_) {}
+  };
+  let t = 0;
+  addEventListener("scroll", () => { stayed = true; clearTimeout(t); t = setTimeout(save, 1200); }, { passive: true });
+  setTimeout(() => { stayed = true; save(); }, 8000);
+  addEventListener("pagehide", save);
+  document.addEventListener("visibilitychange", () => { if (document.hidden) save(); });
+})();
 (() => { // while scrolling: ↑ to the top when going up, ↓ to the end when going down; gone after a moment of stillness
   const b = document.createElement("button");
   b.type = "button"; b.className = "jump";
@@ -592,7 +623,7 @@ def chapter_page(b: dict, chs: list[dict], n: int, body: str) -> str:
 <h1>{e(ch["title"])}{f"<small>{e(ch['subtitle'])}</small>" if ch["subtitle"] else ""}</h1>
 <p class="note">{status} <span class="where">Розділ {n} з {len(chs)} · версія {b.get("version", 1)}</span><br>
 {f'<a href="{e(epub["url"])}">Завантажити EPUB</a> · ' if epub else ''}<a id="report-link" href="{e(mailto(b, ch, n), quote=True)}">Знайшли помилку?</a>{" Виділіть її в тексті, і зауваження можна буде надіслати одним листом." if b.get("review") else ""}</p>
-<article class="text" lang="uk" data-book="{e(b["id"], quote=True)}" data-title="{e(b["title"], quote=True)}" data-chapter="{n}" data-label="{e(label(ch), quote=True)}">
+<article class="text" lang="uk" data-book="{e(b["id"], quote=True)}" data-title="{e(b["title"], quote=True)}" data-chapter="{n}" data-of="{len(chs)}" data-label="{e(label(ch), quote=True)}">
 {body}
 </article>
 <nav class="pager" aria-label="Розділи">{prev}<a href="{base}#chapters">Зміст</a>{nxt}</nav>
