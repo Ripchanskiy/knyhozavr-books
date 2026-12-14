@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T14:12:06+00:00",
+ "generated_at": "2026-12-14T14:28:25+00:00",
  "books": [
+  {
+   "id": "e-nesbit-the-railway-children",
+   "version": 1,
+   "tag": "e-nesbit-the-railway-children-v1",
+   "fingerprint": "1cb6a4b7e684d519",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/e-nesbit-the-railway-children-v1",
+   "date": "2026-12-14T14:28:24Z",
+   "title": "Діти залізниці",
+   "author": "Е. Несбіт",
+   "original": "E. Nesbit. The Railway Children",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/e-nesbit/the-railway-children",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-nesbit-the-railway-children-v1/e-nesbit-the-railway-children.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "e-nesbit-the-railway-children.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-nesbit-the-railway-children-v1/e-nesbit-the-railway-children.uk.epub",
+     "size": 771294
+    },
+    {
+     "ext": "md",
+     "name": "e-nesbit-the-railway-children.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-nesbit-the-railway-children-v1/e-nesbit-the-railway-children.uk.md",
+     "size": 565655
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Діти залізниці» — найвідоміша й найулюбленіша книжка Едіт Несбіт для юних читачів. Від часу першої публікації в 1906 році її неодноразово екранізували, ставили на радіо та телебаченні, інсценізували в театрах, виконували на справжніх залізничних станціях і навіть перетворили на мюзикл.",
+    "У книжці розповідається про трьох дітей: Роберту, Пітера та Філіс, які разом із матір’ю змушені покинути затишний будинок у передмісті та переїхати до маленького котеджу в селі, після того як їхнього батька забирають від них з причин, які спочатку здаються незрозумілими. Вони живуть там дуже тихо, не ходять до школи, поки їхня мати пише оповідання та вірші, щоб заробити трохи грошей. Однак життя дітей значно пожвавлюється завдяки близькості до залізничної колії та станції, до яких вони виявляють великий інтерес. Вони товаришують із залізничниками та переживають кілька пригод, у яких виявляють значну ініціативність і мужність.",
+    "Однією з незвичайних тем, порушених у книжці, є тодішня російсько-японська війна, яка розділила громадську думку в Англії. Несбіт явно виступала проти дій царського уряду Росії, і вона вводить у сюжет російського письменника, схожого на Толстого, який утік із табору для в’язнів у Сибіру, куди його було засуджено за публікацію книги, в якій він висловлював свої ліберальні погляди."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "e-nesbit-the-phoenix-and-the-carpet",
    "version": 1,
