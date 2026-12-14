@@ -2618,6 +2618,15 @@
   "review": true,
   "tag": "e-w-hornung-the-amateur-cracksman-v1"
  },
+ "e-w-hornung-the-black-mask": {
+  "bytes": 1127116,
+  "chapters": 8,
+  "date": "2026-12-14",
+  "fingerprint": "134500fd09565ea0",
+  "rel": "e-w-hornung/the-black-mask",
+  "review": true,
+  "tag": "e-w-hornung-the-black-mask-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
