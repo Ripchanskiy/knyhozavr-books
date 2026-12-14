@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T23:08:33+00:00",
+ "generated_at": "2026-12-14T23:48:03+00:00",
  "books": [
+  {
+   "id": "edgar-rice-burroughs-pellucidar",
+   "version": 1,
+   "tag": "edgar-rice-burroughs-pellucidar-v1",
+   "fingerprint": "85b9e989a2d6c191",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-pellucidar-v1",
+   "date": "2026-12-14T23:48:03Z",
+   "title": "Пелуцидар",
+   "author": "Едгар Райс Берроуз",
+   "original": "Edgar Rice Burroughs. Pellucidar",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-rice-burroughs/pellucidar",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-pellucidar-v1/edgar-rice-burroughs-pellucidar.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-rice-burroughs-pellucidar.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-pellucidar-v1/edgar-rice-burroughs-pellucidar.uk.epub",
+     "size": 1026452
+    },
+    {
+     "ext": "md",
+     "name": "edgar-rice-burroughs-pellucidar.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-pellucidar-v1/edgar-rice-burroughs-pellucidar.uk.md",
+     "size": 531238
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Пеллюсідар, продовження роману «У надрах Землі», вийшов друком 1915 року. У ньому тривають пригоди Девіда Іннеса, який повертається до порожнини Землі в пошуках свого друга Перрі та втраченої любові, прекрасної Діан. Він бере з собою чимало інструментів і зброї, сповнений наміру принести цивілізацію в дикий світ усередині, де живуть динозаври та первісні істоти. На нього чекає безліч небезпечних пригод у боротьбі за виживання."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edgar-rice-burroughs-jungle-tales-of-tarzan",
    "version": 1,
