@@ -2483,6 +2483,15 @@
   "review": true,
   "tag": "e-nesbit-five-children-and-it-v1"
  },
+ "e-nesbit-hardings-luck": {
+  "bytes": 1482686,
+  "chapters": 12,
+  "date": "2026-12-14",
+  "fingerprint": "e38d30fe56714a75",
+  "rel": "e-nesbit/hardings-luck",
+  "review": true,
+  "tag": "e-nesbit-hardings-luck-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
