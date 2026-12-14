@@ -6,19 +6,19 @@
    "id": "e-nesbit-the-phoenix-and-the-carpet",
    "title": "The Phoenix and the Carpet",
    "author": "E. Nesbit",
-   "percent": 25
+   "percent": 84
   },
   {
    "id": "e-nesbit-the-railway-children",
    "title": "The Railway Children",
    "author": "E. Nesbit",
-   "percent": 17
+   "percent": 71
   },
   {
    "id": "e-nesbit-the-story-of-the-amulet",
    "title": "The Story of the Amulet",
    "author": "E. Nesbit",
-   "percent": 0
+   "percent": 49
   }
  ],
  "next": [
@@ -174,5 +174,5 @@
   }
  ],
  "waiting": 63,
- "generated_at": "2026-12-14T12:54:03+00:00"
+ "generated_at": "2026-12-14T13:55:21+00:00"
 }
