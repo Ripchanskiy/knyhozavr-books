@@ -2717,6 +2717,15 @@
   "review": true,
   "tag": "edgar-rice-burroughs-pellucidar-v1"
  },
+ "edgar-rice-burroughs-pirates-of-venus": {
+  "bytes": 1413591,
+  "chapters": 14,
+  "date": "2026-12-14",
+  "fingerprint": "2b8b43ce600bc4aa",
+  "rel": "edgar-rice-burroughs/pirates-of-venus",
+  "review": true,
+  "tag": "edgar-rice-burroughs-pirates-of-venus-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
