@@ -6,27 +6,22 @@
    "id": "e-phillips-oppenheim-the-great-impersonation",
    "title": "The Great Impersonation",
    "author": "E. Phillips Oppenheim",
-   "percent": 90
+   "percent": 93
   },
   {
    "id": "e-r-eddison-the-worm-ouroboros",
    "title": "The Worm Ouroboros",
    "author": "E. R. Eddison",
-   "percent": 63
+   "percent": 66
   },
-  {
-   "id": "e-w-hornung-a-thief-in-the-night",
-   "title": "A Thief in the Night",
-   "author": "E. W. Hornung",
-   "percent": 95
-  }
- ],
- "next": [
   {
    "id": "e-w-hornung-the-amateur-cracksman",
    "title": "The Amateur Cracksman",
-   "author": "E. W. Hornung"
-  },
+   "author": "E. W. Hornung",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "e-w-hornung-the-black-mask",
    "title": "The Black Mask",
@@ -171,8 +166,13 @@
    "id": "edgar-rice-burroughs-the-return-of-tarzan",
    "title": "The Return of Tarzan",
    "author": "Edgar Rice Burroughs"
+  },
+  {
+   "id": "edgar-rice-burroughs-the-son-of-tarzan",
+   "title": "The Son of Tarzan",
+   "author": "Edgar Rice Burroughs"
   }
  ],
- "waiting": 56,
- "generated_at": "2026-12-14T17:15:26+00:00"
+ "waiting": 55,
+ "generated_at": "2026-12-14T17:19:29+00:00"
 }
