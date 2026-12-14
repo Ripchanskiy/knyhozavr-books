@@ -2555,6 +2555,15 @@
   "review": true,
   "tag": "e-nesbit-the-story-of-the-treasure-seekers-v1"
  },
+ "e-nesbit-wet-magic": {
+  "bytes": 1209918,
+  "chapters": 12,
+  "date": "2026-12-14",
+  "fingerprint": "cf64b789c2e57571",
+  "rel": "e-nesbit/wet-magic",
+  "review": true,
+  "tag": "e-nesbit-wet-magic-v1"
+ },
  "e-pauline-johnson-legends-of-vancouver": {
   "bytes": 1065836,
   "chapters": 18,
