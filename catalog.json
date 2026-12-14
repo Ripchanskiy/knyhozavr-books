@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T01:35:40+00:00",
+ "generated_at": "2026-12-14T02:05:03+00:00",
  "books": [
+  {
+   "id": "e-e-cummings-the-enormous-room",
+   "version": 1,
+   "tag": "e-e-cummings-the-enormous-room-v1",
+   "fingerprint": "df9a9f13316e9227",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/e-e-cummings-the-enormous-room-v1",
+   "date": "2026-12-14T02:05:03Z",
+   "title": "Величезна кімната",
+   "author": "Е. Е. Каммінгс",
+   "original": "E. E. Cummings. The Enormous Room",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Мемуари"
+   ],
+   "source": "https://standardebooks.org/ebooks/e-e-cummings/the-enormous-room",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-e-cummings-the-enormous-room-v1/e-e-cummings-the-enormous-room.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "e-e-cummings-the-enormous-room.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-e-cummings-the-enormous-room-v1/e-e-cummings-the-enormous-room.uk.epub",
+     "size": 1113510
+    },
+    {
+     "ext": "md",
+     "name": "e-e-cummings-the-enormous-room.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-e-cummings-the-enormous-room-v1/e-e-cummings-the-enormous-room.uk.md",
+     "size": 915703
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У Франції часів Першої світової війни Е. Е. Каммінгс разом зі своїм другом Б. вилучається з роботи водія «швидкої допомоги» в Червоному Хресті й опиняється у в’язниці в Ла-Ферте-Масе за підозрою у шпигунстві. Там його життя складається з прогулянок у дворі, супу та матраца у «Величезній кімнаті» — спільній камері для чоловіків-в’язнів. Саме цих в’язнів Каммінгс описує у яскравих деталях.",
+    "«Величезна кімната» далека від прямолінійного автобіографічного щоденника. Описи Каммінгса, щедро присмачені розмовною французькою, уникають часу і, здебільшого, місця, натомість зосереджуючись на особистих аспектах його ув’язнення, особливо в майже метафізичному описі найнеземнішого з його співкамерників: «Чарівні Гори».",
+    "Під час ув’язнення батько Каммінгса клопотав перед американською та французькою владою про його звільнення. Про це, а також про його остаточне повернення додому, йдеться у вступі до книги."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "e-c-bentley-trents-last-case",
    "version": 1,
