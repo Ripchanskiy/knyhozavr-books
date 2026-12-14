@@ -2501,6 +2501,15 @@
   "review": true,
   "tag": "e-nesbit-the-enchanted-castle-v1"
  },
+ "e-nesbit-the-house-of-arden": {
+  "bytes": 1638407,
+  "chapters": 14,
+  "date": "2026-12-14",
+  "fingerprint": "0cb05080a60b65d9",
+  "rel": "e-nesbit/the-house-of-arden",
+  "review": true,
+  "tag": "e-nesbit-the-house-of-arden-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
