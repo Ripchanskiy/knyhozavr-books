@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T22:53:06+00:00",
+ "generated_at": "2026-12-14T23:08:33+00:00",
  "books": [
+  {
+   "id": "edgar-rice-burroughs-jungle-tales-of-tarzan",
+   "version": 1,
+   "tag": "edgar-rice-burroughs-jungle-tales-of-tarzan-v1",
+   "fingerprint": "75af2859715b2dd8",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-jungle-tales-of-tarzan-v1",
+   "date": "2026-12-14T23:08:32Z",
+   "title": "Джунглеві історії про Тарзана",
+   "author": "Едґар Райс Берроуз",
+   "original": "Edgar Rice Burroughs. Jungle Tales of Tarzan",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-rice-burroughs/jungle-tales-of-tarzan",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-jungle-tales-of-tarzan-v1/edgar-rice-burroughs-jungle-tales-of-tarzan.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-rice-burroughs-jungle-tales-of-tarzan.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-jungle-tales-of-tarzan-v1/edgar-rice-burroughs-jungle-tales-of-tarzan.uk.epub",
+     "size": 758290
+    },
+    {
+     "ext": "md",
+     "name": "edgar-rice-burroughs-jungle-tales-of-tarzan.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-jungle-tales-of-tarzan-v1/edgar-rice-burroughs-jungle-tales-of-tarzan.uk.md",
+     "size": 699570
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Jungle Tales of Tarzan is a collection of short stories about Tarzan’s experiences growing up in the jungle. Though each story stands on its own, together they form a loose narrative. The stories explore Tarzan’s development from a young boy into a young man and how those experiences are similar and different to the experiences of the apes he grows up with.",
+    "These stories were originally published in Blue Book magazine before being collected into a book in 1919. Chronologically, these stories occur during Chapter 11 of Tarzan of the Apes, after the death of his ape foster mother and before he encounters anyone from England."
+   ],
+   "description_lang": "en"
+  },
   {
    "id": "edgar-rice-burroughs-beyond-thirty",
    "version": 1,
