@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "e-nesbit-the-railway-children",
-   "title": "The Railway Children",
-   "author": "E. Nesbit",
-   "percent": 86
-  },
-  {
    "id": "e-nesbit-the-story-of-the-amulet",
    "title": "The Story of the Amulet",
    "author": "E. Nesbit",
-   "percent": 63
+   "percent": 76
   },
   {
    "id": "e-nesbit-the-story-of-the-treasure-seekers",
    "title": "The Story of the Treasure Seekers",
    "author": "E. Nesbit",
+   "percent": 24
+  },
+  {
+   "id": "e-nesbit-wet-magic",
+   "title": "Wet Magic",
+   "author": "E. Nesbit",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "e-nesbit-wet-magic",
-   "title": "Wet Magic",
-   "author": "E. Nesbit"
-  },
   {
    "id": "e-pauline-johnson-legends-of-vancouver",
    "title": "Legends of Vancouver",
@@ -171,8 +166,13 @@
    "id": "edgar-rice-burroughs-the-gods-of-mars",
    "title": "The Gods of Mars",
    "author": "Edgar Rice Burroughs"
+  },
+  {
+   "id": "edgar-rice-burroughs-the-land-that-time-forgot",
+   "title": "The Land That Time Forgot",
+   "author": "Edgar Rice Burroughs"
   }
  ],
- "waiting": 62,
- "generated_at": "2026-12-14T14:12:14+00:00"
+ "waiting": 61,
+ "generated_at": "2026-12-14T14:28:33+00:00"
 }
