@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T23:48:03+00:00",
+ "generated_at": "2026-12-14T23:54:26+00:00",
  "books": [
+  {
+   "id": "edgar-rice-burroughs-pirates-of-venus",
+   "version": 1,
+   "tag": "edgar-rice-burroughs-pirates-of-venus-v1",
+   "fingerprint": "2b8b43ce600bc4aa",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-pirates-of-venus-v1",
+   "date": "2026-12-14T23:54:26Z",
+   "title": "Пірати Венери",
+   "author": "Едґар Райс Берроуз",
+   "original": "Edgar Rice Burroughs. Pirates of Venus",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-rice-burroughs/pirates-of-venus",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-pirates-of-venus-v1/edgar-rice-burroughs-pirates-of-venus.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-rice-burroughs-pirates-of-venus.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-pirates-of-venus-v1/edgar-rice-burroughs-pirates-of-venus.uk.epub",
+     "size": 632581
+    },
+    {
+     "ext": "md",
+     "name": "edgar-rice-burroughs-pirates-of-venus.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-pirates-of-venus-v1/edgar-rice-burroughs-pirates-of-venus.uk.md",
+     "size": 571314
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Карсон Непір, дуже багата людина, будує ракетний корабель, щоб відвідати Марс, але опиняється далеко від курсу, коли не враховує гравітацію Місяця під час розрахунків. Опинившись на Венері замість Марса, він мусить вивчити місцеві звичаї та взяти участь у місцевих конфліктах, щоб вижити.",
+    "«Пірати Венери» — це перша частина венерианської серії Едгара Райса Берроуза та перша книга, де з’являється головний герой Карсон Непір. Це типова космічна пригода в стилі Берроуза, яка також містить елементи політичної сатири, зокрема висміювання радянського комунізму через лиходійських тористів."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edgar-rice-burroughs-pellucidar",
    "version": 1,
