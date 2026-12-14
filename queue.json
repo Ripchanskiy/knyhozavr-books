@@ -6,27 +6,22 @@
    "id": "edgar-rice-burroughs-a-fighting-man-of-mars",
    "title": "A Fighting Man of Mars",
    "author": "Edgar Rice Burroughs",
-   "percent": 21
-  },
-  {
-   "id": "edgar-rice-burroughs-a-princess-of-mars",
-   "title": "A Princess of Mars",
-   "author": "Edgar Rice Burroughs",
-   "percent": 31
+   "percent": 64
   },
   {
    "id": "edgar-rice-burroughs-at-the-earths-core",
    "title": "At the Earth’s Core",
    "author": "Edgar Rice Burroughs",
+   "percent": 96
+  },
+  {
+   "id": "edgar-rice-burroughs-beyond-thirty",
+   "title": "Beyond Thirty",
+   "author": "Edgar Rice Burroughs",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "edgar-rice-burroughs-beyond-thirty",
-   "title": "Beyond Thirty",
-   "author": "Edgar Rice Burroughs"
-  },
   {
    "id": "edgar-rice-burroughs-jungle-tales-of-tarzan",
    "title": "Jungle Tales of Tarzan",
@@ -171,8 +166,13 @@
    "id": "edgar-wallace-blue-hand",
    "title": "Blue Hand",
    "author": "Edgar Wallace"
+  },
+  {
+   "id": "edgar-wallace-kate-plus-10",
+   "title": "Kate Plus 10",
+   "author": "Edgar Wallace"
   }
  ],
- "waiting": 47,
- "generated_at": "2026-12-14T21:28:59+00:00"
+ "waiting": 46,
+ "generated_at": "2026-12-14T22:10:06+00:00"
 }
