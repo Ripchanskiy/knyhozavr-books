@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T21:11:14+00:00",
+ "generated_at": "2026-12-14T21:28:52+00:00",
  "books": [
+  {
+   "id": "edgar-lee-masters-spoon-river-anthology",
+   "version": 1,
+   "tag": "edgar-lee-masters-spoon-river-anthology-v1",
+   "fingerprint": "45027844e88bb2ee",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-lee-masters-spoon-river-anthology-v1",
+   "date": "2026-12-14T21:28:52Z",
+   "title": "Антологія з Ложкової річки",
+   "author": "Едґар Лі Мастерс",
+   "original": "Edgar Lee Masters. Spoon River Anthology",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Поезія"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-lee-masters/spoon-river-anthology",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-lee-masters-spoon-river-anthology-v1/edgar-lee-masters-spoon-river-anthology.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-lee-masters-spoon-river-anthology.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-lee-masters-spoon-river-anthology-v1/edgar-lee-masters-spoon-river-anthology.uk.epub",
+     "size": 651224
+    },
+    {
+     "ext": "md",
+     "name": "edgar-lee-masters-spoon-river-anthology.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-lee-masters-spoon-river-anthology-v1/edgar-lee-masters-spoon-river-anthology.uk.md",
+     "size": 368822
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Антологія ложок-річки» — це збірка коротких віршів, що розкриває справжню сутність мешканців вигаданого містечка в Іллінойсі. Кожен вірш — це відверта автобіографія вже померлого жителя, що спочиває на цвинтарі Оук-Гілл, — і часто викриває їхні найтемніші таємниці.",
+    "Едґар Лі Мастерс виріс у Льюїстауні, штат Іллінойс, і за основу цих історій взяв плітки, які чув там. Книга мала комерційний успіх, але була заборонена в школах і бібліотеках цього району, оскільки місцеві жителі точно знали, про кого написаний кожен вірш. З плином років і тим, що в цвинтарі Оук-Гілл тепер спочивають нові покоління, Льюїстаун пробачив Мастерса, і тепер його там вшановують.",
+    "Спочатку вірші були опубліковані в літературному журналі «Reedy’s Mirror» під псевдонімом Вебстер Форд. Перше книжкове видання вийшло 1915 року і містило 209 віршів. Мастерс додав 35 нових віршів, зокрема епілог, до видання 1916 року, на основі якого створено це видання Standard Ebooks."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "earl-derr-biggers-the-chinese-parrot",
    "version": 1,
