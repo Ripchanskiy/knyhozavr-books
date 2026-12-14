@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T08:19:42+00:00",
+ "generated_at": "2026-12-14T08:46:05+00:00",
  "books": [
+  {
+   "id": "e-m-forster-where-angels-fear-to-tread",
+   "version": 1,
+   "tag": "e-m-forster-where-angels-fear-to-tread-v1",
+   "fingerprint": "f134231d4f835696",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/e-m-forster-where-angels-fear-to-tread-v1",
+   "date": "2026-12-14T08:46:04Z",
+   "title": "Туди, де ангели бояться ступити",
+   "author": "Е. М. Форстер",
+   "original": "E. M. Forster. Where Angels Fear to Tread",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Історичний роман",
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/e-m-forster/where-angels-fear-to-tread",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-m-forster-where-angels-fear-to-tread-v1/e-m-forster-where-angels-fear-to-tread.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "e-m-forster-where-angels-fear-to-tread.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-m-forster-where-angels-fear-to-tread-v1/e-m-forster-where-angels-fear-to-tread.uk.epub",
+     "size": 638064
+    },
+    {
+     "ext": "md",
+     "name": "e-m-forster-where-angels-fear-to-tread.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-m-forster-where-angels-fear-to-tread-v1/e-m-forster-where-angels-fear-to-tread.uk.md",
+     "size": 487222
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Невдовзі після того, як овдовіла Лілія Геррітон прибуває до запорошеного тосканського містечка Монтеріано з подругою Керолайн Еббот, вона закохується в Ґіно Кареллу, вродливого — і молодшого — чоловіка. Коли її владні свекри дізнаються про заручини, вони впадають у паніку, вважаючи, що такий шлюб зганьбить їхню родину та пам’ять про покійного чоловіка Лілії й їхню дитину.",
+    "Шваґро Лілії, Філіп Геррітон, поспішає до Італії, щоб зупинити весілля та «врятувати» Лілію від Ґіно. Він невдовзі розуміє, що запізнився, і вони вже одружилися. Їхнє імпульсивне рішення матиме серйозні наслідки — не лише для самої пари, а й для Керолайн, Філіпа та всіх інших у їхньому оточенні.",
+    "Форстеру було лише двадцять шість років у 1905-му, коли вийшов друком його перший роман «Там, де бояться ангели ступати». У сучасній рецензії «Манчестер Гардіан» назвав його «майже вражаюче оригінальним» за місцем дії та трактуванням мотиву, але й замислився, чи зможе Форстер «бути трохи милосерднішим» у майбутніх творах. У 1991 році за ним було знято фільм за участю Гелен Міррен, Гелени Бонем Картер, Джуді Девіс та Руперта Ґрейвза."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "e-m-forster-short-fiction",
    "version": 1,
