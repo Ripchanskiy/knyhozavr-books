@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "e-phillips-oppenheim-the-great-impersonation",
-   "title": "The Great Impersonation",
-   "author": "E. Phillips Oppenheim",
-   "percent": 93
-  },
-  {
    "id": "e-r-eddison-the-worm-ouroboros",
    "title": "The Worm Ouroboros",
    "author": "E. R. Eddison",
-   "percent": 66
+   "percent": 73
   },
   {
    "id": "e-w-hornung-the-amateur-cracksman",
    "title": "The Amateur Cracksman",
    "author": "E. W. Hornung",
+   "percent": 13
+  },
+  {
+   "id": "e-w-hornung-the-black-mask",
+   "title": "The Black Mask",
+   "author": "E. W. Hornung",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "e-w-hornung-the-black-mask",
-   "title": "The Black Mask",
-   "author": "E. W. Hornung"
-  },
   {
    "id": "earl-derr-biggers-behind-that-curtain",
    "title": "Behind That Curtain",
@@ -171,8 +166,13 @@
    "id": "edgar-rice-burroughs-the-son-of-tarzan",
    "title": "The Son of Tarzan",
    "author": "Edgar Rice Burroughs"
+  },
+  {
+   "id": "edgar-rice-burroughs-the-warlord-of-mars",
+   "title": "The Warlord of Mars",
+   "author": "Edgar Rice Burroughs"
   }
  ],
- "waiting": 55,
- "generated_at": "2026-12-14T17:19:29+00:00"
+ "waiting": 54,
+ "generated_at": "2026-12-14T17:28:34+00:00"
 }
