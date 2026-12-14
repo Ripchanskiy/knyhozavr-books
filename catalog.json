@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T00:42:39+00:00",
+ "generated_at": "2026-12-14T00:46:38+00:00",
  "books": [
+  {
+   "id": "dorothy-m-richardson-pointed-roofs",
+   "version": 1,
+   "tag": "dorothy-m-richardson-pointed-roofs-v1",
+   "fingerprint": "d77c1dcb5ac7538a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/dorothy-m-richardson-pointed-roofs-v1",
+   "date": "2026-12-14T00:46:38Z",
+   "title": "Гострі дахи",
+   "author": "Дороті М. Річардсон",
+   "original": "Dorothy M. Richardson. Pointed Roofs",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Мемуари"
+   ],
+   "source": "https://standardebooks.org/ebooks/dorothy-m-richardson/pointed-roofs",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-m-richardson-pointed-roofs-v1/dorothy-m-richardson-pointed-roofs.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "dorothy-m-richardson-pointed-roofs.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-m-richardson-pointed-roofs-v1/dorothy-m-richardson-pointed-roofs.uk.epub",
+     "size": 923954
+    },
+    {
+     "ext": "md",
+     "name": "dorothy-m-richardson-pointed-roofs.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-m-richardson-pointed-roofs-v1/dorothy-m-richardson-pointed-roofs.uk.md",
+     "size": 583202
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Гостроверхі дахи» — перший том автобіографічного роману-потоку свідомості «Паломництво» Дороті М. Річардсон. Це також один із перших романів, які ідентифікують із модерністською технікою потоку свідомості.",
+    "Дія «Гостроверхих дахів» розгортається на початку 1890-х років і зосереджується на сімнадцятирічній Міріам Гендерсон. Після того, як її родина зазнає фінансових труднощів, Міріам відправляють до Німеччини викладати англійську в пансіоні для дівчат у Ганновері. Розповідь фіксує щоденне життя Міріам у школі, а також її прогулянки містом і сільською місцевістю з іншими вчителями та ученицями. Водночас вона розповідає про її досвід життя за кордоном, її ставлення до оточення, її майбутні перспективи, а також її думки про релігію, літературу та становище жінок у суспільстві."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "dorothy-m-richardson-revolving-lights",
    "version": 1,
