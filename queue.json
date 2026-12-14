@@ -6,27 +6,22 @@
    "id": "earl-derr-biggers-the-chinese-parrot",
    "title": "The Chinese Parrot",
    "author": "Earl Derr Biggers",
-   "percent": 88
-  },
-  {
-   "id": "earl-derr-biggers-the-house-without-a-key",
-   "title": "The House Without a Key",
-   "author": "Earl Derr Biggers",
-   "percent": 89
+   "percent": 99
   },
   {
    "id": "edgar-lee-masters-spoon-river-anthology",
    "title": "Spoon River Anthology",
    "author": "Edgar Lee Masters",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 48
+  },
   {
    "id": "edgar-rice-burroughs-a-fighting-man-of-mars",
    "title": "A Fighting Man of Mars",
-   "author": "Edgar Rice Burroughs"
-  },
+   "author": "Edgar Rice Burroughs",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "edgar-rice-burroughs-a-princess-of-mars",
    "title": "A Princess of Mars",
@@ -171,8 +166,13 @@
    "id": "edgar-saltus-the-monster",
    "title": "The Monster",
    "author": "Edgar Saltus"
+  },
+  {
+   "id": "edgar-saltus-the-perfume-of-eros",
+   "title": "The Perfume of Eros",
+   "author": "Edgar Saltus"
   }
  ],
- "waiting": 50,
- "generated_at": "2026-12-14T20:51:32+00:00"
+ "waiting": 49,
+ "generated_at": "2026-12-14T21:09:29+00:00"
 }
