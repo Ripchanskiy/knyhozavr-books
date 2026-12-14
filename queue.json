@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "e-nesbit-the-phoenix-and-the-carpet",
-   "title": "The Phoenix and the Carpet",
-   "author": "E. Nesbit",
-   "percent": 84
-  },
-  {
    "id": "e-nesbit-the-railway-children",
    "title": "The Railway Children",
    "author": "E. Nesbit",
-   "percent": 71
+   "percent": 86
   },
   {
    "id": "e-nesbit-the-story-of-the-amulet",
    "title": "The Story of the Amulet",
    "author": "E. Nesbit",
-   "percent": 49
-  }
- ],
- "next": [
+   "percent": 63
+  },
   {
    "id": "e-nesbit-the-story-of-the-treasure-seekers",
    "title": "The Story of the Treasure Seekers",
-   "author": "E. Nesbit"
-  },
+   "author": "E. Nesbit",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "e-nesbit-wet-magic",
    "title": "Wet Magic",
@@ -171,8 +166,13 @@
    "id": "edgar-rice-burroughs-the-chessmen-of-mars",
    "title": "The Chessmen of Mars",
    "author": "Edgar Rice Burroughs"
+  },
+  {
+   "id": "edgar-rice-burroughs-the-gods-of-mars",
+   "title": "The Gods of Mars",
+   "author": "Edgar Rice Burroughs"
   }
  ],
- "waiting": 63,
- "generated_at": "2026-12-14T13:55:21+00:00"
+ "waiting": 62,
+ "generated_at": "2026-12-14T14:12:14+00:00"
 }
