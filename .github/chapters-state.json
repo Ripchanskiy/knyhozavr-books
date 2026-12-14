@@ -2591,6 +2591,15 @@
   "review": true,
   "tag": "e-r-eddison-styrbiorn-the-strong-v1"
  },
+ "e-r-eddison-the-worm-ouroboros": {
+  "bytes": 3883816,
+  "chapters": 37,
+  "date": "2026-12-14",
+  "fingerprint": "57bf6e2fa9bdb846",
+  "rel": "e-r-eddison/the-worm-ouroboros",
+  "review": true,
+  "tag": "e-r-eddison-the-worm-ouroboros-v1"
+ },
  "e-w-hornung-a-thief-in-the-night": {
   "bytes": 1316225,
   "chapters": 10,
