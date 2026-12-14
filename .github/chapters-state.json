@@ -2366,6 +2366,15 @@
   "review": true,
   "tag": "e-e-smith-first-lensman-v1"
  },
+ "e-e-smith-the-skylark-of-space": {
+  "bytes": 1952163,
+  "chapters": 19,
+  "date": "2026-12-14",
+  "fingerprint": "35ca4be4a478c935",
+  "rel": "e-e-smith/the-skylark-of-space",
+  "review": true,
+  "tag": "e-e-smith-the-skylark-of-space-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3994579,
   "chapters": 37,
