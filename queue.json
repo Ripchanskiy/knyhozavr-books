@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "e-nesbit-hardings-luck",
-   "title": "Harding’s Luck",
-   "author": "E. Nesbit",
-   "percent": 63
-  },
-  {
    "id": "e-nesbit-the-enchanted-castle",
    "title": "The Enchanted Castle",
    "author": "E. Nesbit",
-   "percent": 37
+   "percent": 68
+  },
+  {
+   "id": "e-nesbit-the-house-of-arden",
+   "title": "The House of Arden",
+   "author": "E. Nesbit",
+   "percent": 1
   },
   {
    "id": "edgar-wallace-the-three-just-men",
    "title": "The Three Just Men",
    "author": "Edgar Wallace",
-   "percent": 0
+   "percent": 25
   }
  ],
  "next": [
-  {
-   "id": "e-nesbit-the-house-of-arden",
-   "title": "The House of Arden",
-   "author": "E. Nesbit"
-  },
   {
    "id": "e-nesbit-the-magic-city",
    "title": "The Magic City",
@@ -171,8 +166,13 @@
    "id": "edgar-rice-burroughs-tarzan-of-the-apes",
    "title": "Tarzan of the Apes",
    "author": "Edgar Rice Burroughs"
+  },
+  {
+   "id": "edgar-rice-burroughs-tarzan-the-terrible",
+   "title": "Tarzan the Terrible",
+   "author": "Edgar Rice Burroughs"
   }
  ],
- "waiting": 68,
- "generated_at": "2026-12-14T10:03:41+00:00"
+ "waiting": 67,
+ "generated_at": "2026-12-14T10:40:45+00:00"
 }
