@@ -2339,6 +2339,15 @@
   "review": true,
   "tag": "e-c-bentley-trents-last-case-v1"
  },
+ "e-e-cummings-the-enormous-room": {
+  "bytes": 1919427,
+  "chapters": 14,
+  "date": "2026-12-14",
+  "fingerprint": "df9a9f13316e9227",
+  "rel": "e-e-cummings/the-enormous-room",
+  "review": true,
+  "tag": "e-e-cummings-the-enormous-room-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3994579,
   "chapters": 37,
