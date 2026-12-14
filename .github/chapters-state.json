@@ -2609,6 +2609,15 @@
   "review": true,
   "tag": "e-w-hornung-a-thief-in-the-night-v1"
  },
+ "e-w-hornung-the-amateur-cracksman": {
+  "bytes": 1099925,
+  "chapters": 8,
+  "date": "2026-12-14",
+  "fingerprint": "28ab191bdc930f2e",
+  "rel": "e-w-hornung/the-amateur-cracksman",
+  "review": true,
+  "tag": "e-w-hornung-the-amateur-cracksman-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
