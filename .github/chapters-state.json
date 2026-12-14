@@ -2492,6 +2492,15 @@
   "review": true,
   "tag": "e-nesbit-hardings-luck-v1"
  },
+ "e-nesbit-the-enchanted-castle": {
+  "bytes": 1586548,
+  "chapters": 13,
+  "date": "2026-12-14",
+  "fingerprint": "337b0482243be541",
+  "rel": "e-nesbit/the-enchanted-castle",
+  "review": true,
+  "tag": "e-nesbit-the-enchanted-castle-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
