@@ -2465,6 +2465,15 @@
   "review": true,
   "tag": "e-m-forster-where-angels-fear-to-tread-v1"
  },
+ "e-nesbit-five-children-and-it": {
+  "bytes": 1220028,
+  "chapters": 11,
+  "date": "2026-12-14",
+  "fingerprint": "5f789bbc2a3af3a5",
+  "rel": "e-nesbit/five-children-and-it",
+  "review": true,
+  "tag": "e-nesbit-five-children-and-it-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
