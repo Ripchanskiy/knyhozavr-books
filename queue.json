@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "e-nesbit-the-magic-city",
-   "title": "The Magic City",
-   "author": "E. Nesbit",
-   "percent": 82
-  },
-  {
    "id": "e-nesbit-the-phoenix-and-the-carpet",
    "title": "The Phoenix and the Carpet",
    "author": "E. Nesbit",
-   "percent": 8
+   "percent": 25
   },
   {
    "id": "e-nesbit-the-railway-children",
    "title": "The Railway Children",
    "author": "E. Nesbit",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 17
+  },
   {
    "id": "e-nesbit-the-story-of-the-amulet",
    "title": "The Story of the Amulet",
-   "author": "E. Nesbit"
-  },
+   "author": "E. Nesbit",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "e-nesbit-the-story-of-the-treasure-seekers",
    "title": "The Story of the Treasure Seekers",
@@ -171,8 +166,13 @@
    "id": "edgar-rice-burroughs-the-cave-girl",
    "title": "The Cave Girl",
    "author": "Edgar Rice Burroughs"
+  },
+  {
+   "id": "edgar-rice-burroughs-the-chessmen-of-mars",
+   "title": "The Chessmen of Mars",
+   "author": "Edgar Rice Burroughs"
   }
  ],
- "waiting": 64,
- "generated_at": "2026-12-14T12:36:02+00:00"
+ "waiting": 63,
+ "generated_at": "2026-12-14T12:54:03+00:00"
 }
