@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T12:35:43+00:00",
+ "generated_at": "2026-12-14T12:53:48+00:00",
  "books": [
+  {
+   "id": "e-nesbit-the-magic-city",
+   "version": 1,
+   "tag": "e-nesbit-the-magic-city-v1",
+   "fingerprint": "893bfe691cf28037",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/e-nesbit-the-magic-city-v1",
+   "date": "2026-12-14T12:53:47Z",
+   "title": "Чарівне місто",
+   "author": "Е. Несбіт",
+   "original": "E. Nesbit. The Magic City",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/e-nesbit/the-magic-city",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-nesbit-the-magic-city-v1/e-nesbit-the-magic-city.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "e-nesbit-the-magic-city.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-nesbit-the-magic-city-v1/e-nesbit-the-magic-city.uk.epub",
+     "size": 477585
+    },
+    {
+     "ext": "md",
+     "name": "e-nesbit-the-magic-city.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-nesbit-the-magic-city-v1/e-nesbit-the-magic-city.uk.md",
+     "size": 556790
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Молодий Філіп Галдейн жив щасливим життям зі своєю коханою старшою сестрою Гелен, адже їхні батьки померли кілька років тому. Але коли його сестра зустрічає коханого з дитинства — тепер удівця — і виходить за нього заміж, Філіпа охоплює гнів і гірка образа. Він переносить цю образу й на Люсі, дочку нового чоловіка Гелен. Залишившись сам, поки сестра вирушає у весільну подорож, він будує фантастичне місто з дерев’яних кубиків та предметів домашнього вжитку. Невдовзі він опиняється всередині свого уявного міста, де йому доручають виконати серію героїчних подвигів.",
+    "«Чарівне місто» було опубліковане 1910 року. Як і інші дитячі книжки Несбіт, воно спочатку друкувалося з продовженнями в журналі «The Strand»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edgar-wallace-the-three-just-men",
    "version": 1,
@@ -43,6 +86,53 @@
     "Отримавши нещодавно помилування від британського уряду, Праведні чоловіки продовжують свою місію притягати злочинців до відповідальності, але тепер здебільшого за допомогою законних засобів.",
     "Лондон охопив терор після смерті кількох чоловіків, пов’язаних з доктором Оберзоном, головою міжнародного картелю, а причиною смертей вважають втечу отруйної змії. Заснувавши детективне агентство, Праведні чоловіки починають співпрацювати з Скотланд-Ярдом, щоб розслідувати справу Оберзона, якого також підозрюють у підбурюванні повстань та поваленні урядів заради наживи.",
     "У ході розслідування Праведні чоловіки зацікавлюються раптовим інтересом Оберзона до простої селянки на ім’я Мірабель Лестер та її зв’язком із земельною претензією її покійного батька в Анголі."
+   ],
+   "description_lang": "uk"
+  },
+  {
+   "id": "e-nesbit-the-house-of-arden",
+   "version": 1,
+   "tag": "e-nesbit-the-house-of-arden-v1",
+   "fingerprint": "0cb05080a60b65d9",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/e-nesbit-the-house-of-arden-v1",
+   "date": "2026-12-14T12:28:28Z",
+   "title": "Дім Арденів",
+   "author": "Е. Несбіт",
+   "original": "E. Nesbit. The House of Arden",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика",
+    "Фентезі",
+    "Дитяча література",
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/e-nesbit/the-house-of-arden",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-nesbit-the-house-of-arden-v1/e-nesbit-the-house-of-arden.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "e-nesbit-the-house-of-arden.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-nesbit-the-house-of-arden-v1/e-nesbit-the-house-of-arden.uk.epub",
+     "size": 445439
+    },
+    {
+     "ext": "md",
+     "name": "e-nesbit-the-house-of-arden.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-nesbit-the-house-of-arden-v1/e-nesbit-the-house-of-arden.uk.md",
+     "size": 685682
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Едіт Несбіт була популярною дитячою письменницею пізньої вікторіанської та ранньої едвардіанської епох у Британії. Хоча вона писала понад століття тому, її книжки все ще залишаються популярними і, як правило, досі друкуються.",
+    "«Дім Арденів» було опубліковано 1908 року. Як і інші, можливо, більш відомі її твори, наприклад «П’ятеро дітей і Воно», ця історія бере цілком звичайних дітей того часу й занурює їх у фантастичні пригоди.",
+    "У цій книжці двоє дітей, з цікавими саксонськими іменами Едред та Ельфріда, десяти й дванадцяти років відповідно, дізнаються, що через смерть далекого родича юний Едред тепер є лордом Арденів. Маєток складається не з чогось більшого, ніж з невеликої суми грошей, старого замку та прибудованого будинку. Старий слуга розповідає їм легенду про лорда Арденів і захований скарб. Звісно, вони прагнуть знайти скарб, який може допомогти їм відновити замок. Вони знаходять спосіб викликати талісман Дому, білого крота або «землерийку», який дає їм змогу подорожувати в часі в пошуках скарбу."
    ],
    "description_lang": "uk"
   },
