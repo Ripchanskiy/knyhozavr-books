@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T03:37:02+00:00",
+ "generated_at": "2026-12-14T03:43:48+00:00",
  "books": [
+  {
+   "id": "e-e-smith-the-skylark-of-space",
+   "version": 1,
+   "tag": "e-e-smith-the-skylark-of-space-v1",
+   "fingerprint": "35ca4be4a478c935",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/e-e-smith-the-skylark-of-space-v1",
+   "date": "2026-12-14T03:43:48Z",
+   "title": "Космічний жайворонок",
+   "author": "Е. Е. Сміт",
+   "original": "E. E. Smith. The Skylark of Space",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/e-e-smith/the-skylark-of-space",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-e-smith-the-skylark-of-space-v1/e-e-smith-the-skylark-of-space.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "e-e-smith-the-skylark-of-space.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-e-smith-the-skylark-of-space-v1/e-e-smith-the-skylark-of-space.uk.epub",
+     "size": 692192
+    },
+    {
+     "ext": "md",
+     "name": "e-e-smith-the-skylark-of-space.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-e-smith-the-skylark-of-space-v1/e-e-smith-the-skylark-of-space.uk.md",
+     "size": 834184
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Кажуть, що «Небесний жайворонок космосу» є першою космічною оперою. Доктор Сітон випадково відкриває джерело енергії, яке можна було б використати для подорожей до інших зоряних систем, але коли він намагається показати це іншим, воно перестає працювати. Більшість його колег висміюють його, і він кидає кар’єру, щоб зосередитися на вдосконаленні процесу. Тим часом доктор Дюкен розуміє правду і готовий на все, щоб отримати цю силу.",
+    "Обидва науковці вдосконалюють процес настільки, що будують космічний корабель і відвідують інші планети, але на чий бік стануть ці нові цивілізації?",
+    "Ця версія «Небесного жайворонка космосу» спочатку була опублікована в трьох частинах у журналі Amazing Stories 1928 року. Роман, який вийшов пізніше, значно відрізняється."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "e-e-smith-first-lensman",
    "version": 1,
