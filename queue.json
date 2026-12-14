@@ -6,27 +6,22 @@
    "id": "e-nesbit-wet-magic",
    "title": "Wet Magic",
    "author": "E. Nesbit",
-   "percent": 69
-  },
-  {
-   "id": "e-pauline-johnson-legends-of-vancouver",
-   "title": "Legends of Vancouver",
-   "author": "E. Pauline Johnson",
-   "percent": 90
+   "percent": 72
   },
   {
    "id": "e-phillips-oppenheim-the-great-impersonation",
    "title": "The Great Impersonation",
    "author": "E. Phillips Oppenheim",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 2
+  },
   {
    "id": "e-r-eddison-styrbiorn-the-strong",
    "title": "Styrbiorn the Strong",
-   "author": "E. R. Eddison"
-  },
+   "author": "E. R. Eddison",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "e-r-eddison-the-worm-ouroboros",
    "title": "The Worm Ouroboros",
@@ -171,8 +166,13 @@
    "id": "edgar-rice-burroughs-the-moon-maid",
    "title": "The Moon Maid",
    "author": "Edgar Rice Burroughs"
+  },
+  {
+   "id": "edgar-rice-burroughs-the-mucker",
+   "title": "The Mucker",
+   "author": "Edgar Rice Burroughs"
   }
  ],
- "waiting": 59,
- "generated_at": "2026-12-14T15:22:52+00:00"
+ "waiting": 58,
+ "generated_at": "2026-12-14T15:25:29+00:00"
 }
