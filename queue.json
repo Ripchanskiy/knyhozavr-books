@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "e-nesbit-beautiful-stories-from-shakespeare",
-   "title": "Beautiful Stories from Shakespeare",
-   "author": "E. Nesbit",
-   "percent": 99
-  },
-  {
    "id": "e-nesbit-hardings-luck",
    "title": "Harding’s Luck",
    "author": "E. Nesbit",
-   "percent": 62
+   "percent": 63
   },
   {
    "id": "e-nesbit-the-enchanted-castle",
    "title": "The Enchanted Castle",
    "author": "E. Nesbit",
-   "percent": 36
-  }
- ],
- "next": [
+   "percent": 37
+  },
   {
    "id": "edgar-wallace-the-three-just-men",
    "title": "The Three Just Men",
-   "author": "Edgar Wallace"
-  },
+   "author": "Edgar Wallace",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "e-nesbit-the-house-of-arden",
    "title": "The House of Arden",
@@ -171,8 +166,13 @@
    "id": "edgar-rice-burroughs-tarzan-lord-of-the-jungle",
    "title": "Tarzan, Lord of the Jungle",
    "author": "Edgar Rice Burroughs"
+  },
+  {
+   "id": "edgar-rice-burroughs-tarzan-of-the-apes",
+   "title": "Tarzan of the Apes",
+   "author": "Edgar Rice Burroughs"
   }
  ],
- "waiting": 69,
- "generated_at": "2026-12-14T10:02:21+00:00"
+ "waiting": 68,
+ "generated_at": "2026-12-14T10:03:41+00:00"
 }
