@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T18:31:28+00:00",
+ "generated_at": "2026-12-14T18:34:13+00:00",
  "books": [
+  {
+   "id": "e-w-hornung-the-black-mask",
+   "version": 1,
+   "tag": "e-w-hornung-the-black-mask-v1",
+   "fingerprint": "134500fd09565ea0",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/e-w-hornung-the-black-mask-v1",
+   "date": "2026-12-14T18:34:13Z",
+   "title": "Чорна маска",
+   "author": "Е. В. Горнунг",
+   "original": "E. W. Hornung. The Black Mask",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/e-w-hornung/the-black-mask",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-w-hornung-the-black-mask-v1/e-w-hornung-the-black-mask.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "e-w-hornung-the-black-mask.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-w-hornung-the-black-mask-v1/e-w-hornung-the-black-mask.uk.epub",
+     "size": 513779
+    },
+    {
+     "ext": "md",
+     "name": "e-w-hornung-the-black-mask.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-w-hornung-the-black-mask-v1/e-w-hornung-the-black-mask.uk.md",
+     "size": 519335
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Після подій, описаних в «Аматорському злодієві», А. Дж. Раффлз зник, і його вважають загиблим, а «Банні» Мендерс, після ув’язнення за скоєні злочини, опинився без грошей, але на волі. Тож коли надходить таємна телеграма з пропозицією вигідної посади, у Банні не залишається іншого вибору, як з’явитися за вказаною адресою.",
+    "«Раффлз» мав комерційний успіх для Е. В. Горнунга, здобувши схвальні відгуки критиків, але також і застереження щодо прославляння злочинності. «Чорна маска», видана через два роки після його першої збірки оповідань про Раффлза, має помітно більш похмурий тон, де розваги вищого світу з попередніх історій обмежуються повідомленням про смерть Раффлза."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "e-w-hornung-the-amateur-cracksman",
    "version": 1,
