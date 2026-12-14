@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T10:40:28+00:00",
+ "generated_at": "2026-12-14T11:19:24+00:00",
  "books": [
+  {
+   "id": "e-nesbit-the-enchanted-castle",
+   "version": 1,
+   "tag": "e-nesbit-the-enchanted-castle-v1",
+   "fingerprint": "337b0482243be541",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/e-nesbit-the-enchanted-castle-v1",
+   "date": "2026-12-14T11:19:24Z",
+   "title": "Зачарований замок",
+   "author": "Е. Несбіт",
+   "original": "E. Nesbit. The Enchanted Castle",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі",
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/e-nesbit/the-enchanted-castle",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-nesbit-the-enchanted-castle-v1/e-nesbit-the-enchanted-castle.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "e-nesbit-the-enchanted-castle.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-nesbit-the-enchanted-castle-v1/e-nesbit-the-enchanted-castle.uk.epub",
+     "size": 846004
+    },
+    {
+     "ext": "md",
+     "name": "e-nesbit-the-enchanted-castle.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-nesbit-the-enchanted-castle-v1/e-nesbit-the-enchanted-castle.uk.md",
+     "size": 671575
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Зачарований замок — це роман для юних читачів Едіт Несбіт, яка писала наприкінці вікторіанської та на початку едвардіанської доби в Британії. Як і в інших її дитячих книгах, він починається в повсякденному світі, але швидко вводить фантастичне й магічне. Значною мірою насолода від книжок Несбіт полягає в тому, що її діти поводяться цілком звичайно, потрапляють у халепи, брудняться й рвуть одяг, приймають рішення, які здаються їм правильними на той момент, але які зазвичай хибні. Саме контраст між буденністю дітей і магічними пригодами, в які вони вплутуються, робить ці книжки такими чарівними.",
+    "«Зачарований замок» спочатку публікувався з продовженнями в журналі «The Strand Magazine» разом з оповіданнями Редьярда Кіплінга та Артура Конан Дойла. Перше книжкове видання побачило світ у 1907 році.",
+    "У цій історії Кетлін та її брати Джеральд і Джиммі знаходять шлях до дивовижного саду, спроєктованого в стилі палладіанського пейзажу, повного статуй і псевдокласичних храмів та будівель. Незабаром вони натрапляють на сплячу принцесу. Вони її будять, і вона знайомить їх зі справді магічною річчю — перснем, який робить того, хто його носить, невидимим. Але коли перстень опиняється на пальці, його неможливо зняти! «Ті з моїх читачів, хто багато подорожував з невидимим супутником, не потребують, щоб їм розповідали, яким незручним є все це», — зауважує авторка, що є показовим для простої та безпосередньої мови, яку вона використовує, і гумору її книжок. Навіть перстень невидимості, проте, не такий простий, як здається; і за ним слідує чимало цікавих і веселих пригод."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "e-nesbit-hardings-luck",
    "version": 1,
