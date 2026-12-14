@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T02:23:14+00:00",
+ "generated_at": "2026-12-14T03:37:02+00:00",
  "books": [
+  {
+   "id": "e-e-smith-first-lensman",
+   "version": 1,
+   "tag": "e-e-smith-first-lensman-v1",
+   "fingerprint": "f49a11e4cf913bcb",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/e-e-smith-first-lensman-v1",
+   "date": "2026-12-14T03:37:02Z",
+   "title": "Перший Ленсмен",
+   "author": "Е. Е. Сміт",
+   "original": "E. E. Smith. First Lensman",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/e-e-smith/first-lensman",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-e-smith-first-lensman-v1/e-e-smith-first-lensman.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "e-e-smith-first-lensman.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-e-smith-first-lensman-v1/e-e-smith-first-lensman.uk.epub",
+     "size": 728567
+    },
+    {
+     "ext": "md",
+     "name": "e-e-smith-first-lensman.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-e-smith-first-lensman-v1/e-e-smith-first-lensman.uk.md",
+     "size": 1012928
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "На тлі таємної війни між двома всемогутніми інопланетними расами Вірджил Семмс із Трипланетарної служби обирається, здавалося б, всезнаючими арісіанцями, щоб стати першим носієм Лінзи. Лише тих, кого визнано хоробрими, доброчесними, здібними та непідкупними, можуть наділити Лінзою, яка дарує своєму власникові телепатію та інші сили. З її допомогою Семмс шукає інших людей та інопланетян, «гідних Лінзи», з метою створення Галактичного патруля, який захищатиме планети, що дотримуються Цивілізації, від корупції, вад і піратства.",
+    "«Перший лінзмен» — друга книга в серії «Лінзмен» Е. Е. Сміта, але остання, яку він написав. На відміну від решти серії, її ніколи не публікували частинами, і вона вперше вийшла друком у 1950 році, щоб пов’язати «Трипланетарну службу» з «Галактичним патрулем». У цій книзі у всій красі постають винахідливі та химерні інопланетні раси Сміта, а також космічна війна, що постійно загострюється, яка є ознакою жанру космічної опери."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "dorothy-m-richardson-the-tunnel",
    "version": 1,
