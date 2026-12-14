@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T04:29:54+00:00",
+ "generated_at": "2026-12-14T05:44:07+00:00",
  "books": [
+  {
+   "id": "e-h-young-miss-mole",
+   "version": 1,
+   "tag": "e-h-young-miss-mole-v1",
+   "fingerprint": "bea9de4ba40d4434",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/e-h-young-miss-mole-v1",
+   "date": "2026-12-14T05:44:07Z",
+   "title": "Пані Кріт",
+   "author": "Е. Г. Янг",
+   "original": "E. H. Young. Miss Mole",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/e-h-young/miss-mole",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-h-young-miss-mole-v1/e-h-young-miss-mole.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "e-h-young-miss-mole.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-h-young-miss-mole-v1/e-h-young-miss-mole.uk.epub",
+     "size": 1286089
+    },
+    {
+     "ext": "md",
+     "name": "e-h-young-miss-mole.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-h-young-miss-mole-v1/e-h-young-miss-mole.uk.md",
+     "size": 957108
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Ганна Моул, дочка бідних фермерів, нині сорокарічна жінка, яка все життя працювала гувернанткою в родинах багатіїв. Не маючи свободи жити так, як їй хочеться, вона задовольняється тим, що робить іронічні зауваження, щоб шокувати, намагаючись приховати свою справжню особистість.",
+    "Сюжет зосереджується на взаєминах міс Моул з її новими господарями, преподобним Кордером та його родиною, в яких вона бере на себе роль матері. Гострий розум і щедрий дух міс Моул допомагають наставляти родину, що зростає, але порушують одне з центральних питань роману: хто ж піклується про саму міс Моул?"
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "e-f-knight-the-cruise-of-the-alerte",
    "version": 1,
