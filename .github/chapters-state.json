@@ -2654,6 +2654,15 @@
   "review": true,
   "tag": "earl-derr-biggers-the-house-without-a-key-v1"
  },
+ "edgar-lee-masters-spoon-river-anthology": {
+  "bytes": 741188,
+  "chapters": 4,
+  "date": "2026-12-14",
+  "fingerprint": "45027844e88bb2ee",
+  "rel": "edgar-lee-masters/spoon-river-anthology",
+  "review": true,
+  "tag": "edgar-lee-masters-spoon-river-anthology-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
