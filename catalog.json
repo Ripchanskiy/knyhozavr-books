@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T17:19:20+00:00",
+ "generated_at": "2026-12-14T17:28:27+00:00",
  "books": [
+  {
+   "id": "e-phillips-oppenheim-the-great-impersonation",
+   "version": 1,
+   "tag": "e-phillips-oppenheim-the-great-impersonation-v1",
+   "fingerprint": "1c0b74a591c5f435",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/e-phillips-oppenheim-the-great-impersonation-v1",
+   "date": "2026-12-14T17:28:26Z",
+   "title": "Велике перевтілення",
+   "author": "Е. Філліпс Оппенгейм",
+   "original": "E. Phillips Oppenheim. The Great Impersonation",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/e-phillips-oppenheim/the-great-impersonation",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-phillips-oppenheim-the-great-impersonation-v1/e-phillips-oppenheim-the-great-impersonation.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "e-phillips-oppenheim-the-great-impersonation.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-phillips-oppenheim-the-great-impersonation-v1/e-phillips-oppenheim-the-great-impersonation.uk.epub",
+     "size": 637073
+    },
+    {
+     "ext": "md",
+     "name": "e-phillips-oppenheim-the-great-impersonation.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-phillips-oppenheim-the-great-impersonation-v1/e-phillips-oppenheim-the-great-impersonation.uk.md",
+     "size": 731474
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "1913 рік, і на горизонті замаячила війна. Зганьблений англійський аристократ Еверард Доміней блукає Східною Африкою, коли натрапляє на свого колишнього однокласника та двійника — німецького барона фон Раґастейна. Невдовзі після випадкової зустрічі Доміней повертається до Англії. Але чи це справді він, чи німецький таємний агент, який прагне проникнути в англійське суспільство?",
+    "Намагаючись повернутися до звичного життя, Доміней мусить знову зблизитися зі своєю божевільною та вбивчою дружиною, пристрасною колишньою коханкою, яка впізнає його, і розкрити таємницю смерті, що призвела до його вигнання.",
+    "Класичний шпигунський трилер Оппенгейма мав величезний успіх, коли вперше вийшов друком у 1920 році, продавши понад мільйон примірників і ставши основою для трьох масштабних кінофільмів. Він увійшов до списку «1000 романів, які кожен повинен прочитати» газети The Guardian."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "e-w-hornung-a-thief-in-the-night",
    "version": 1,
