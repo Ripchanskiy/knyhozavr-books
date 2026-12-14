@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T18:07:24+00:00",
+ "generated_at": "2026-12-14T18:31:28+00:00",
  "books": [
+  {
+   "id": "e-w-hornung-the-amateur-cracksman",
+   "version": 1,
+   "tag": "e-w-hornung-the-amateur-cracksman-v1",
+   "fingerprint": "28ab191bdc930f2e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/e-w-hornung-the-amateur-cracksman-v1",
+   "date": "2026-12-14T18:31:28Z",
+   "title": "Аматор-зломщик",
+   "author": "Е. В. Горнунг",
+   "original": "E. W. Hornung. The Amateur Cracksman",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/e-w-hornung/the-amateur-cracksman",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-w-hornung-the-amateur-cracksman-v1/e-w-hornung-the-amateur-cracksman.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "e-w-hornung-the-amateur-cracksman.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-w-hornung-the-amateur-cracksman-v1/e-w-hornung-the-amateur-cracksman.uk.epub",
+     "size": 573855
+    },
+    {
+     "ext": "md",
+     "name": "e-w-hornung-the-amateur-cracksman.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/e-w-hornung-the-amateur-cracksman-v1/e-w-hornung-the-amateur-cracksman.uk.md",
+     "size": 496813
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Е. Дж. Раффлз і його друг «Банні» Мендерс — типові заможні молоді денді; але за фасадом розкішного життя вони вже вичерпали свої кошти. Є лише один спосіб оплачувати рахунки: таємне подвійне життя злочинців.",
+    "Раффлз став найбільшим літературним успіхом Е. В. Горнунга, а історії про Раффлза виявилися незмінно популярними. Цей том було присвячено його шваґру Артуру Конан Дойлю, і в Раффлзі та Мендерсі чітко простежується зв’язок із Холмсом і Ватсоном. Популярність персонажа допомогла започаткувати жанр «джентльмен-злодій», і легко побачити паралелі з пізнішими історіями про Арсена Люпена Моріса Леблана."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "e-r-eddison-the-worm-ouroboros",
    "version": 1,
