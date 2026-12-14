@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T02:05:03+00:00",
+ "generated_at": "2026-12-14T02:23:14+00:00",
  "books": [
+  {
+   "id": "dorothy-m-richardson-the-tunnel",
+   "version": 1,
+   "tag": "dorothy-m-richardson-the-tunnel-v1",
+   "fingerprint": "b417ff78f2fc5dd3",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/dorothy-m-richardson-the-tunnel-v1",
+   "date": "2026-12-14T02:23:14Z",
+   "title": "Тунель",
+   "author": "Дороті М. Річардсон",
+   "original": "Dorothy M. Richardson. The Tunnel",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Мемуари"
+   ],
+   "source": "https://standardebooks.org/ebooks/dorothy-m-richardson/the-tunnel",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-m-richardson-the-tunnel-v1/dorothy-m-richardson-the-tunnel.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "dorothy-m-richardson-the-tunnel.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-m-richardson-the-tunnel-v1/dorothy-m-richardson-the-tunnel.uk.epub",
+     "size": 714136
+    },
+    {
+     "ext": "md",
+     "name": "dorothy-m-richardson-the-tunnel.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/dorothy-m-richardson-the-tunnel-v1/dorothy-m-richardson-the-tunnel.uk.md",
+     "size": 927244
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Тунель — четверта частина новаторської серії напівавтобіографічних романів «Паломництво» Дороті М. Річардсон.",
+    "У цьому, найдовшому з тринадцяти романів, Міріам Гендерсон переїжджає в умебльовану кімнату в Блумсбері, Лондон, де починає самостійне життя й влаштовується на роботу в стоматологічний кабінет.",
+    "Віддзеркалюючи розвиток Міріам, «Тунель» є більш експериментальним і менш прив’язаним до традиційної хронологічної та наративної структури, натомість пропонуючи чисте відображення потоку свідомості Міріам — термін, введений романісткою Мей Сінклер для опису перших трьох книг Річардсон. У своїй рецензії на «Тунель» Вірджинія Вулф назвала Річардсон «однією з небагатьох романісток, які вірять, що роман настільки живий, що він насправді росте»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "e-e-cummings-the-enormous-room",
    "version": 1,
