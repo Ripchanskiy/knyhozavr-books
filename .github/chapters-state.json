@@ -2357,6 +2357,15 @@
   "review": true,
   "tag": "e-e-cummings-the-enormous-room-v1"
  },
+ "e-e-smith-first-lensman": {
+  "bytes": 2299566,
+  "chapters": 21,
+  "date": "2026-12-14",
+  "fingerprint": "f49a11e4cf913bcb",
+  "rel": "e-e-smith/first-lensman",
+  "review": true,
+  "tag": "e-e-smith-first-lensman-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 3994579,
   "chapters": 37,
