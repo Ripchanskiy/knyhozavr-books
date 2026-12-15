@@ -2978,6 +2978,15 @@
   "review": true,
   "tag": "edgar-wallace-terror-keep-v1"
  },
+ "edgar-wallace-the-avenger": {
+  "bytes": 2483176,
+  "chapters": 42,
+  "date": "2026-12-15",
+  "fingerprint": "47e24e26bcba6bcc",
+  "rel": "edgar-wallace/the-avenger",
+  "review": true,
+  "tag": "edgar-wallace-the-avenger-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
