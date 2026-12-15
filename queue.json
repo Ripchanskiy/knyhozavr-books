@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "edgar-rice-burroughs-the-beasts-of-tarzan",
-   "title": "The Beasts of Tarzan",
-   "author": "Edgar Rice Burroughs",
-   "percent": 72
-  },
-  {
    "id": "edgar-rice-burroughs-the-cave-girl",
    "title": "The Cave Girl",
    "author": "Edgar Rice Burroughs",
-   "percent": 21
+   "percent": 46
   },
   {
    "id": "edgar-rice-burroughs-the-chessmen-of-mars",
    "title": "The Chessmen of Mars",
    "author": "Edgar Rice Burroughs",
+   "percent": 28
+  },
+  {
+   "id": "edgar-rice-burroughs-the-gods-of-mars",
+   "title": "The Gods of Mars",
+   "author": "Edgar Rice Burroughs",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "edgar-rice-burroughs-the-gods-of-mars",
-   "title": "The Gods of Mars",
-   "author": "Edgar Rice Burroughs"
-  },
   {
    "id": "edgar-rice-burroughs-the-land-that-time-forgot",
    "title": "The Land That Time Forgot",
@@ -171,8 +166,13 @@
    "id": "edgar-wallace-the-melody-of-death",
    "title": "The Melody of Death",
    "author": "Edgar Wallace"
+  },
+  {
+   "id": "edgar-wallace-the-mind-of-mr-j-g-reeder",
+   "title": "The Mind of Mr. J. G. Reeder",
+   "author": "Edgar Wallace"
   }
  ],
- "waiting": 33,
- "generated_at": "2026-12-15T03:37:18+00:00"
+ "waiting": 32,
+ "generated_at": "2026-12-15T04:00:00+00:00"
 }
