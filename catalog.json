@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T20:11:30+00:00",
+ "generated_at": "2026-12-15T21:19:53+00:00",
  "books": [
+  {
+   "id": "edgar-wallace-the-just-men-of-cordova",
+   "version": 1,
+   "tag": "edgar-wallace-the-just-men-of-cordova-v1",
+   "fingerprint": "27eb15de6bde46ab",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-wallace-the-just-men-of-cordova-v1",
+   "date": "2026-12-15T21:19:53Z",
+   "title": "Справедливі мужі Кордови",
+   "author": "Едґар Воллес",
+   "original": "Edgar Wallace. The Just Men of Cordova",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-wallace/the-just-men-of-cordova",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-just-men-of-cordova-v1/edgar-wallace-the-just-men-of-cordova.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-wallace-the-just-men-of-cordova.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-just-men-of-cordova-v1/edgar-wallace-the-just-men-of-cordova.uk.epub",
+     "size": 915834
+    },
+    {
+     "ext": "md",
+     "name": "edgar-wallace-the-just-men-of-cordova.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-just-men-of-cordova-v1/edgar-wallace-the-just-men-of-cordova.uk.md",
+     "size": 505881
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Справедливі люди Кордови, третій роман із серії «Четверо справедливих людей», розповідає про те, як Справедливі люди намагаються виправити злочини, скоєні у світі вищого класу високих фінансів і кінних перегонів.",
+    "Полковник Блек, сумнозвісний лондонський фінансист, піднявся вгору завдяки зручним смертям своїх інвестиційних партнерів. Справедливі люди незабаром дізнаються, що доктор Есслі, колега доктора Блека, придбав невелику кількість надзвичайно смертельної отрути, яка не залишає жодного сліду на жертві, і тому вони залучають четвертого Справедливого чоловіка, щоб допомогти їм у їхній справі. Але, незважаючи на кілька попереджень від Справедливих людей, полковник Блек продовжує свої вбивства. Чи зможуть тепер уже четверо Справедливих людей його зупинити?",
+    "Едґар Воллес написав «Справедливих людей Кордови» приблизно через дев’ять років після «Ради правосуддя», попереднього роману серії. За цей час популярність Воллеса серед читачів зросла — насправді, один із його видавців навіть стверджував, що він написав цілих чверть усіх книг, які продавалися в Англії."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edgar-wallace-the-door-with-seven-locks",
    "version": 1,
