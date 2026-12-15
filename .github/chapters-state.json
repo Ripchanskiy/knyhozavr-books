@@ -2798,6 +2798,15 @@
   "review": true,
   "tag": "edgar-rice-burroughs-the-beasts-of-tarzan-v1"
  },
+ "edgar-rice-burroughs-the-cave-girl": {
+  "bytes": 1902036,
+  "chapters": 24,
+  "date": "2026-12-15",
+  "fingerprint": "8a31d8093ebaca34",
+  "rel": "edgar-rice-burroughs/the-cave-girl",
+  "review": true,
+  "tag": "edgar-rice-burroughs-the-cave-girl-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
