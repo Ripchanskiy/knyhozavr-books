@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "edgar-rice-burroughs-tarzan-and-the-ant-men",
-   "title": "Tarzan and the Ant Men",
-   "author": "Edgar Rice Burroughs",
-   "percent": 59
-  },
-  {
    "id": "edgar-rice-burroughs-tarzan-and-the-golden-lion",
    "title": "Tarzan and the Golden Lion",
    "author": "Edgar Rice Burroughs",
-   "percent": 9
+   "percent": 48
   },
   {
    "id": "edgar-rice-burroughs-tarzan-and-the-jewels-of-op",
    "title": "Tarzan and the Jewels of Opar",
    "author": "Edgar Rice Burroughs",
+   "percent": 52
+  },
+  {
+   "id": "edgar-rice-burroughs-tarzan-lord-of-the-jungle",
+   "title": "Tarzan, Lord of the Jungle",
+   "author": "Edgar Rice Burroughs",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "edgar-rice-burroughs-tarzan-lord-of-the-jungle",
-   "title": "Tarzan, Lord of the Jungle",
-   "author": "Edgar Rice Burroughs"
-  },
   {
    "id": "edgar-rice-burroughs-tarzan-of-the-apes",
    "title": "Tarzan of the Apes",
@@ -171,8 +166,13 @@
    "id": "edgar-wallace-the-council-of-justice",
    "title": "The Council of Justice",
    "author": "Edgar Wallace"
+  },
+  {
+   "id": "edgar-wallace-the-crimson-circle",
+   "title": "The Crimson Circle",
+   "author": "Edgar Wallace"
   }
  ],
- "waiting": 40,
- "generated_at": "2026-12-14T23:54:34+00:00"
+ "waiting": 39,
+ "generated_at": "2026-12-15T00:26:57+00:00"
 }
