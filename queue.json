@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "edgar-wallace-the-crimson-circle",
-   "title": "The Crimson Circle",
-   "author": "Edgar Wallace",
-   "percent": 58
-  },
-  {
    "id": "edgar-wallace-the-door-with-seven-locks",
    "title": "The Door with Seven Locks",
    "author": "Edgar Wallace",
-   "percent": 7
+   "percent": 58
   },
   {
    "id": "edgar-wallace-the-four-just-men",
    "title": "The Four Just Men",
    "author": "Edgar Wallace",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 73
+  },
   {
    "id": "edgar-wallace-the-just-men-of-cordova",
    "title": "The Just Men of Cordova",
-   "author": "Edgar Wallace"
-  },
+   "author": "Edgar Wallace",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "edgar-wallace-the-law-of-the-four-just-men",
    "title": "The Law of the Four Just Men",
@@ -171,8 +166,13 @@
    "id": "elias-lonnrot-the-kalevala-john-martin-crawford",
    "title": "The Kalevala",
    "author": "Elias Lönnrot"
+  },
+  {
+   "id": "elizabeth-barrett-browning-sonnets-from-the-port",
+   "title": "Sonnets from the Portuguese",
+   "author": "Elizabeth Barrett Browning"
   }
  ],
- "waiting": 63,
- "generated_at": "2026-12-15T18:35:59+00:00"
+ "waiting": 62,
+ "generated_at": "2026-12-15T19:28:36+00:00"
 }
