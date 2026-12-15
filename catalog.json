@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T01:08:23+00:00",
+ "generated_at": "2026-12-15T02:10:06+00:00",
  "books": [
+  {
+   "id": "edgar-rice-burroughs-tarzan-lord-of-the-jungle",
+   "version": 1,
+   "tag": "edgar-rice-burroughs-tarzan-lord-of-the-jungle-v1",
+   "fingerprint": "131431e9f06786bb",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-tarzan-lord-of-the-jungle-v1",
+   "date": "2026-12-15T02:10:06Z",
+   "title": "Тарзан, володар джунглів",
+   "author": "Едґар Райс Берроуз",
+   "original": "Edgar Rice Burroughs. Tarzan, Lord of the Jungle",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-rice-burroughs/tarzan-lord-of-the-jungle",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-tarzan-lord-of-the-jungle-v1/edgar-rice-burroughs-tarzan-lord-of-the-jungle.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-rice-burroughs-tarzan-lord-of-the-jungle.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-tarzan-lord-of-the-jungle-v1/edgar-rice-burroughs-tarzan-lord-of-the-jungle.uk.epub",
+     "size": 625402
+    },
+    {
+     "ext": "md",
+     "name": "edgar-rice-burroughs-tarzan-lord-of-the-jungle.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-tarzan-lord-of-the-jungle-v1/edgar-rice-burroughs-tarzan-lord-of-the-jungle.uk.md",
+     "size": 658721
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Лорд Тарзан вважає своїм обов’язком знати, хто приходить і йде в його джунглях; сафарі Джеймса Блейка та Вілбура Стімбола й трупа Ібн Джада не є винятком. Блейк і Стімбол, які приїхали на сафарі по фотографії, ось-ось розійдуться після запеклої суперечки, а люди Ібн Джада шукають легендарне місто Німмір, жадаючи його багатств. Дозволяючи прохід одним і відмовляючи іншим, Тарзан здобуває нових ворогів і нових друзів, коли різні групи шукають свої скарби в диких нетрях його джунглів — прекрасних джунглів, але сповнених небезпеки від людей, звірів і стихії.",
+    "Напруга, жадібність і пристрасті досягають межі, коли бажані й небажані гості топчуть землю Тарзана, відчайдушно прагнучи вижити та знайти омріяні скарби. Чи існує таке місто, сповнене золота, коштовностей і найпрекраснішої жінки на землі, чи ці дослідники просто потрапили в пастку смерті, а господарем джунглів, що задумав усе це, є сам Тарзан?",
+    "Ця книга знаменує значний перехід від попередніх романів серії. Тоді як у ранніх книгах перепліталися особисті справи та тяглість, починаючи з цієї книги, Тарзан постає як авантюрист, який не має значних зв’язків. Хоча попередні персонажі ще зрідка з’являються, книги зміщують акцент з активної ролі Тарзана в його родині на його підтримку другорядного складу персонажів, а з його власних особистих справ — на протистояння новим племенам і цивілізаціям."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edgar-rice-burroughs-tarzan-and-the-golden-lion",
    "version": 1,
