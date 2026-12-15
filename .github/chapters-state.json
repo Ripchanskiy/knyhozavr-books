@@ -3050,6 +3050,15 @@
   "review": true,
   "tag": "edgar-wallace-the-four-just-men-v1"
  },
+ "edgar-wallace-the-just-men-of-cordova": {
+  "bytes": 1469345,
+  "chapters": 17,
+  "date": "2026-12-15",
+  "fingerprint": "27eb15de6bde46ab",
+  "rel": "edgar-wallace/the-just-men-of-cordova",
+  "review": true,
+  "tag": "edgar-wallace-the-just-men-of-cordova-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
