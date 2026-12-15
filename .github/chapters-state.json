@@ -2870,6 +2870,15 @@
   "review": true,
   "tag": "edgar-rice-burroughs-the-outlaw-of-torn-v1"
  },
+ "edgar-rice-burroughs-the-return-of-tarzan": {
+  "bytes": 2276287,
+  "chapters": 26,
+  "date": "2026-12-15",
+  "fingerprint": "96e09b2f47eba06b",
+  "rel": "edgar-rice-burroughs/the-return-of-tarzan",
+  "review": true,
+  "tag": "edgar-rice-burroughs-the-return-of-tarzan-v1"
+ },
  "edgar-rice-burroughs-the-son-of-tarzan": {
   "bytes": 2360320,
   "chapters": 27,
