@@ -2843,6 +2843,15 @@
   "review": true,
   "tag": "edgar-rice-burroughs-the-master-mind-of-mars-v1"
  },
+ "edgar-rice-burroughs-the-moon-maid": {
+  "bytes": 3095079,
+  "chapters": 36,
+  "date": "2026-12-15",
+  "fingerprint": "6ee6b065b2fb676a",
+  "rel": "edgar-rice-burroughs/the-moon-maid",
+  "review": true,
+  "tag": "edgar-rice-burroughs-the-moon-maid-v1"
+ },
  "edgar-rice-burroughs-the-outlaw-of-torn": {
   "bytes": 1666233,
   "chapters": 19,
