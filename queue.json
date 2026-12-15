@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "edgar-rice-burroughs-the-land-that-time-forgot",
-   "title": "The Land That Time Forgot",
-   "author": "Edgar Rice Burroughs",
-   "percent": 73
-  },
-  {
    "id": "edgar-rice-burroughs-the-moon-maid",
    "title": "The Moon Maid",
    "author": "Edgar Rice Burroughs",
-   "percent": 7
+   "percent": 25
   },
   {
    "id": "edgar-rice-burroughs-the-mucker",
    "title": "The Mucker",
    "author": "Edgar Rice Burroughs",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 13
+  },
   {
    "id": "edgar-rice-burroughs-the-outlaw-of-torn",
    "title": "The Outlaw of Torn",
-   "author": "Edgar Rice Burroughs"
-  },
+   "author": "Edgar Rice Burroughs",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "edgar-rice-burroughs-the-return-of-tarzan",
    "title": "The Return of Tarzan",
@@ -163,6 +158,6 @@
    "author": "Edgar Wallace"
   }
  ],
- "waiting": 28,
- "generated_at": "2026-12-15T05:44:09+00:00"
+ "waiting": 27,
+ "generated_at": "2026-12-15T06:04:51+00:00"
 }
