@@ -2816,6 +2816,15 @@
   "review": true,
   "tag": "edgar-rice-burroughs-the-chessmen-of-mars-v1"
  },
+ "edgar-rice-burroughs-the-gods-of-mars": {
+  "bytes": 2097656,
+  "chapters": 24,
+  "date": "2026-12-15",
+  "fingerprint": "dcfd505614962797",
+  "rel": "edgar-rice-burroughs/the-gods-of-mars",
+  "review": true,
+  "tag": "edgar-rice-burroughs-the-gods-of-mars-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
