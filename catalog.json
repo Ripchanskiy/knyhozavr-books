@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T07:23:49+00:00",
+ "generated_at": "2026-12-15T07:24:28+00:00",
  "books": [
+  {
+   "id": "edgar-rice-burroughs-the-moon-maid",
+   "version": 1,
+   "tag": "edgar-rice-burroughs-the-moon-maid-v1",
+   "fingerprint": "6ee6b065b2fb676a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-the-moon-maid-v1",
+   "date": "2026-12-15T07:24:28Z",
+   "title": "Місячна діва",
+   "author": "Едґар Райс Берроуз",
+   "original": "Edgar Rice Burroughs. The Moon Maid",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-rice-burroughs/the-moon-maid",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-the-moon-maid-v1/edgar-rice-burroughs-the-moon-maid.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-rice-burroughs-the-moon-maid.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-the-moon-maid-v1/edgar-rice-burroughs-the-moon-maid.uk.epub",
+     "size": 835285
+    },
+    {
+     "ext": "md",
+     "name": "edgar-rice-burroughs-the-moon-maid.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-the-moon-maid-v1/edgar-rice-burroughs-the-moon-maid.uk.md",
+     "size": 1137768
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Не задовольнившись тим, що випорожнив центр Землі у своїх попередніх романах «У надрах Землі» та «Пеллюсидар», у «Місячній дівчині» Едгар Райс Берроуз відправляє свого героя в подорож на Місяць, який також виявляється порожнім і населеним зсередини істотами, схожими на людей. Герой і його супутник переживають там низку пригод і відкривають як витончених Ва-ґасів, так і злісних Калкарів. Минає час, і ми переходимо до того, щоб стежити за нащадками героя, коли вони борються проти вторгнення Калкарів на Землю. У цих епізодах американський прапор став священним тотемом, що об’єднує людських повстанців.",
+    "«Місячна дівчина» публікувалася в журналі Argosy між 1923 і 1925 роками у вигляді серії з трьох коротких романів, які згодом були об’єднані в єдине книжкове видання у 1926 році. Твір був добре сприйнятий читачами, і низка критиків вважають його найкращим науково-фантастичним твором Берроуза. Сьогодні він не такий відомий, як його романи про Барсум або Тарзана."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edgar-rice-burroughs-the-outlaw-of-torn",
    "version": 1,
