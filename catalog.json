@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T09:37:02+00:00",
+ "generated_at": "2026-12-15T09:48:33+00:00",
  "books": [
+  {
+   "id": "edgar-rice-burroughs-thuvia-maid-of-mars",
+   "version": 1,
+   "tag": "edgar-rice-burroughs-thuvia-maid-of-mars-v1",
+   "fingerprint": "ef957561498d52f0",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-thuvia-maid-of-mars-v1",
+   "date": "2026-12-15T09:48:33Z",
+   "title": "Тувія, дівчина з Марса",
+   "author": "Едгар Райс Барроуз",
+   "original": "Edgar Rice Burroughs. Thuvia, Maid of Mars",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-rice-burroughs/thuvia-maid-of-mars",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-thuvia-maid-of-mars-v1/edgar-rice-burroughs-thuvia-maid-of-mars.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-rice-burroughs-thuvia-maid-of-mars.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-thuvia-maid-of-mars-v1/edgar-rice-burroughs-thuvia-maid-of-mars.uk.epub",
+     "size": 675556
+    },
+    {
+     "ext": "md",
+     "name": "edgar-rice-burroughs-thuvia-maid-of-mars.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-thuvia-maid-of-mars-v1/edgar-rice-burroughs-thuvia-maid-of-mars.uk.md",
+     "size": 441644
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Thuvia, Maid of Mars moves the focus of Burroughs’ Martian series to Carthoris, the son of the human John Carter and Martian Dejah Thoris and the prince of Helium.",
+    "Princess Thuvia of Ptarth and Prince Carthoris of Helium are in love. Fate, however, is against them: the princess is promised to another, the Jeddak of Kaol, Kulan Tith. So when the princess is kidnapped, suspicion falls on Carthoris, who sets out as his father would have to rescue the damsel and clear his name. As the great airborne navies of Mars’ military powers charge inexorably towards a needless war, Carthoris pursues the imperiled princess across borders and battlefields, making new enemies and allies along the way on a journey which traverses far and forgotten corners of Barsoom.",
+    "Thuvia, Maid of Mars presents many familiar themes from Burroughs’ books, such as damsels in distress, fantastical adventures, chivalry, and derring-do, set against a backdrop of looming war and political intrigue. But it also introduces new elements, such as psychic armies and new flight technologies, as well as bringing entirely new races and settings to the series. It was originally published in 1916 as three serialized parts in All-Story Weekly, and published as a novel in 1920."
+   ],
+   "description_lang": "en"
+  },
   {
    "id": "edgar-saltus-mr-incouls-misadventure",
    "version": 1,
