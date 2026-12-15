@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T22:55:54+00:00",
+ "generated_at": "2026-12-15T23:28:38+00:00",
  "books": [
+  {
+   "id": "edgar-wallace-the-secret-house",
+   "version": 1,
+   "tag": "edgar-wallace-the-secret-house-v1",
+   "fingerprint": "6dfe22e716d063b3",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-wallace-the-secret-house-v1",
+   "date": "2026-12-15T23:28:37Z",
+   "title": "Таємний будинок",
+   "author": "Едґар Воллес",
+   "original": "Edgar Wallace. The Secret House",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-wallace/the-secret-house",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-secret-house-v1/edgar-wallace-the-secret-house.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-wallace-the-secret-house.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-secret-house-v1/edgar-wallace-the-secret-house.uk.epub",
+     "size": 921328
+    },
+    {
+     "ext": "md",
+     "name": "edgar-wallace-the-secret-house.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-secret-house-v1/edgar-wallace-the-secret-house.uk.md",
+     "size": 563850
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Т. Б. Сміт, помічник комісара поліції, підозрює, що вбивство двох іноземців пов’язане з Монтеґю Феллоком, відомим шантажистом впливових британських громадян. Підозра падає на заможного бізнесмена, який згодом зникає, залишивши передсмертну записку та величезний спадок своїй підопічній, Доріс. Розслідування приводить до невеликого сільського села та таємничого будинку, збудованого багатим відлюдником, який виявляється не тим, ким здається. Хто ж шантажист і хто жертва?",
+    "Опублікований у 1919 році, роман «Таємничий дім» досліджує добро і зло, що існують у людській природі."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edgar-wallace-the-melody-of-death",
    "version": 1,
