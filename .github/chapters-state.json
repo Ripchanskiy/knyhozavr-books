@@ -2987,6 +2987,15 @@
   "review": true,
   "tag": "edgar-wallace-the-avenger-v1"
  },
+ "edgar-wallace-the-clue-of-the-new-pin": {
+  "bytes": 2482655,
+  "chapters": 39,
+  "date": "2026-12-15",
+  "fingerprint": "d8c084d043301282",
+  "rel": "edgar-wallace/the-clue-of-the-new-pin",
+  "review": true,
+  "tag": "edgar-wallace-the-clue-of-the-new-pin-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
