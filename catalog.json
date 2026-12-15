@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T18:29:23+00:00",
+ "generated_at": "2026-12-15T18:35:35+00:00",
  "books": [
+  {
+   "id": "edgar-wallace-the-clue-of-the-twisted-candle",
+   "version": 1,
+   "tag": "edgar-wallace-the-clue-of-the-twisted-candle-v1",
+   "fingerprint": "7a96e2058309566d",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-wallace-the-clue-of-the-twisted-candle-v1",
+   "date": "2026-12-15T18:35:35Z",
+   "title": "Загадка скривленої свічки",
+   "author": "Едґар Воллес",
+   "original": "Edgar Wallace. The Clue of the Twisted Candle",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-wallace/the-clue-of-the-twisted-candle",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-clue-of-the-twisted-candle-v1/edgar-wallace-the-clue-of-the-twisted-candle.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-wallace-the-clue-of-the-twisted-candle.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-clue-of-the-twisted-candle-v1/edgar-wallace-the-clue-of-the-twisted-candle.uk.epub",
+     "size": 669632
+    },
+    {
+     "ext": "md",
+     "name": "edgar-wallace-the-clue-of-the-twisted-candle.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-clue-of-the-twisted-candle-v1/edgar-wallace-the-clue-of-the-twisted-candle.uk.md",
+     "size": 551885
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Джон Лексгем, відомий автор детективів, опиняється у скрутному фінансовому становищі після невдалої інвестиції. Його проблеми множаться, коли конфронтація призводить до смерті кредитора, і Джона швидко визнають винним у злочині та засуджують до тривалого ув’язнення. Кара, багата подруга з сумнівним минулим, допомагає Джону втекти з в’язниці та виїхати за кордон.",
+    "Проте Лексгем невдовзі з’ясовує, що іноді друзі можуть бути ворогами, а свобода — примарною, адже його знову захоплюють у полон. Після втечі вдруге та виправдання Джон береться допомогти розслідувати жорстоке вбивство Кари.",
+    "«Загадка скривленої свічки» була опублікована 1918 року та екранізована 1960-го."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edgar-wallace-the-council-of-justice",
    "version": 1,
