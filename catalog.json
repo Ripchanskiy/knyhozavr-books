@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T02:41:32+00:00",
+ "generated_at": "2026-12-15T03:18:13+00:00",
  "books": [
+  {
+   "id": "edgar-rice-burroughs-tarzan-of-the-apes",
+   "version": 1,
+   "tag": "edgar-rice-burroughs-tarzan-of-the-apes-v1",
+   "fingerprint": "7d4df2796e5b3c08",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-tarzan-of-the-apes-v1",
+   "date": "2026-12-15T03:18:13Z",
+   "title": "Тарзан, володар мавп",
+   "author": "Едгар Райс Берроуз",
+   "original": "Edgar Rice Burroughs. Tarzan of the Apes",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-rice-burroughs/tarzan-of-the-apes",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-tarzan-of-the-apes-v1/edgar-rice-burroughs-tarzan-of-the-apes.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-rice-burroughs-tarzan-of-the-apes.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-tarzan-of-the-apes-v1/edgar-rice-burroughs-tarzan-of-the-apes.uk.epub",
+     "size": 880945
+    },
+    {
+     "ext": "md",
+     "name": "edgar-rice-burroughs-tarzan-of-the-apes.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-tarzan-of-the-apes-v1/edgar-rice-burroughs-tarzan-of-the-apes.uk.md",
+     "size": 827117
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Дитина англійської аристократичної родини стає сиротою в екваторіальних африканських джунглях і виховується мавпами. Зростаючи, він усвідомлює, що він людина, і дуже відрізняється від своїх антропоїдних товаришів. Він навчається і розвиває людські риси, проте зберігає свої первісні навички та фізичну силу. Коли він вступає в контакт з іншими людьми, виникають конфлікти, пригоди, подив і тріумф. Для тих, кого він зустрічає, Тарзан стає символом природної людини, яка контрастує з недоліками та підступністю людського суспільства."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edgar-rice-burroughs-tarzan-the-terrible",
    "version": 1,
