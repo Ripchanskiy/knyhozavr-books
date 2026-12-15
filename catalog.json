@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T23:28:38+00:00",
+ "generated_at": "2026-12-15T23:49:48+00:00",
  "books": [
+  {
+   "id": "edison-marshall-shepherds-of-the-wild",
+   "version": 1,
+   "tag": "edison-marshall-shepherds-of-the-wild-v1",
+   "fingerprint": "a29e3f405d6f6a13",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edison-marshall-shepherds-of-the-wild-v1",
+   "date": "2026-12-15T23:49:47Z",
+   "title": "Пастухи Дикої Природи",
+   "author": "Едісон Маршалл",
+   "original": "Edison Marshall. Shepherds of the Wild",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/edison-marshall/shepherds-of-the-wild",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edison-marshall-shepherds-of-the-wild-v1/edison-marshall-shepherds-of-the-wild.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edison-marshall-shepherds-of-the-wild.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edison-marshall-shepherds-of-the-wild-v1/edison-marshall-shepherds-of-the-wild.uk.epub",
+     "size": 804475
+    },
+    {
+     "ext": "md",
+     "name": "edison-marshall-shepherds-of-the-wild.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edison-marshall-shepherds-of-the-wild-v1/edison-marshall-shepherds-of-the-wild.uk.md",
+     "size": 650283
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Коли Г’ю Ґейлорд неохоче приймає виклик покинути своє м’яке, комфортне життя, щоб полювати на пуму Зламаний Ікло в Айдахо-Рокіз, він вирушає в подорож самопізнання. Спочатку скептичний, він незабаром знаходить мету й сенс у випробуваннях і труднощах життя в суворій дикій природі, коли його історія переплітається з історіями тварин навколо нього — Зламаного Ікла, Широкорога бика-лося, Плямистої гірської кози та Шепа собаки, — кожен з яких бореться з викликами свого середовища.",
+    "Як і багато інших романів Едісона Маршалла, цей також черпає з його власного досвіду як завзятого любителя природи та мисливця на велику дичину."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edgar-wallace-the-secret-house",
    "version": 1,
