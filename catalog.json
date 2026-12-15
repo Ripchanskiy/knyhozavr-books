@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T19:28:31+00:00",
+ "generated_at": "2026-12-15T19:48:49+00:00",
  "books": [
+  {
+   "id": "edgar-wallace-the-four-just-men",
+   "version": 1,
+   "tag": "edgar-wallace-the-four-just-men-v1",
+   "fingerprint": "4e22c3258d6a5f37",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-wallace-the-four-just-men-v1",
+   "date": "2026-12-15T19:48:49Z",
+   "title": "Четверо справедливих чоловіків",
+   "author": "Едґар Воллес",
+   "original": "Edgar Wallace. The Four Just Men",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-wallace/the-four-just-men",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-four-just-men-v1/edgar-wallace-the-four-just-men.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-wallace-the-four-just-men.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-four-just-men-v1/edgar-wallace-the-four-just-men.uk.epub",
+     "size": 713936
+    },
+    {
+     "ext": "md",
+     "name": "edgar-wallace-the-four-just-men.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-four-just-men-v1/edgar-wallace-the-four-just-men.uk.md",
+     "size": 379964
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "З його рішучістю протягнути суперечливий урядовий законопроєкт, який дозволить примусове повернення політичних біженців до країни їхнього походження, британський міністр закордонних справ став мішенню «Чотирьох справедливих чоловіків» — групи месників, відомої тим, що страчує тих, до кого не може дотягнутися традиційне правосуддя.",
+    "Коли Четверо надсилають листи з погрозами смерті міністру закордонних справ, якщо уряд не відкличе законопроєкт, поліція отримує завдання захистити його життя. Але, попри численні запобіжні заходи та кілька зачіпок, що приводять до встановлення особи одного з Четвертих, негідна група продовжує наближатися до своєї мети, оскільки термін невпинно наближається.",
+    "У спробі підвищити продажі Воллес самостійно опублікував «Чотирьох справедливих чоловіків» без кінцівки та оголосив конкурс, пропонуючи 500 фунтів стерлінгів будь-якому читачеві, який зможе вгадати, чим закінчується таємниця. На жаль для Воллеса, він не включив до умов конкурсу обмежувальне положення; тож, коли бестселер привернув велику кількість правильних відповідей на конкурс, він був юридично зобов’язаний виплатити кожному учаснику призові гроші, що призвело його до банкрутства. Тоді він був змушений продати права на книгу за мізерні 75 фунтів стерлінгів. Це видання містить кінцівку, яка розорила Воллеса.",
+    "За мотивами «Чотирьох справедливих чоловіків» було створено фільми у 1921 та 1939 роках, а також телесеріал у 1959 році."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edgar-wallace-the-crimson-circle",
    "version": 1,
