@@ -6,27 +6,22 @@
    "id": "edgar-rice-burroughs-the-moon-maid",
    "title": "The Moon Maid",
    "author": "Edgar Rice Burroughs",
-   "percent": 83
+   "percent": 99
   },
   {
    "id": "edgar-rice-burroughs-the-mucker",
    "title": "The Mucker",
    "author": "Edgar Rice Burroughs",
-   "percent": 52
+   "percent": 64
   },
-  {
-   "id": "edgar-rice-burroughs-the-outlaw-of-torn",
-   "title": "The Outlaw of Torn",
-   "author": "Edgar Rice Burroughs",
-   "percent": 78
-  }
- ],
- "next": [
   {
    "id": "edgar-rice-burroughs-the-return-of-tarzan",
    "title": "The Return of Tarzan",
-   "author": "Edgar Rice Burroughs"
-  },
+   "author": "Edgar Rice Burroughs",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "edgar-rice-burroughs-the-son-of-tarzan",
    "title": "The Son of Tarzan",
@@ -158,6 +153,6 @@
    "author": "Edgar Wallace"
   }
  ],
- "waiting": 27,
- "generated_at": "2026-12-15T07:05:46+00:00"
+ "waiting": 26,
+ "generated_at": "2026-12-15T07:23:59+00:00"
 }
