@@ -2897,6 +2897,15 @@
   "review": true,
   "tag": "edgar-rice-burroughs-the-warlord-of-mars-v1"
  },
+ "edgar-rice-burroughs-thuvia-maid-of-mars": {
+  "bytes": 1251824,
+  "chapters": 15,
+  "date": "2026-12-15",
+  "fingerprint": "ef957561498d52f0",
+  "rel": "edgar-rice-burroughs/thuvia-maid-of-mars",
+  "review": true,
+  "tag": "edgar-rice-burroughs-thuvia-maid-of-mars-v1"
+ },
  "edgar-saltus-mr-incouls-misadventure": {
   "bytes": 1250682,
   "chapters": 18,
