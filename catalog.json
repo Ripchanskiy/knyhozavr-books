@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-14T23:54:26+00:00",
+ "generated_at": "2026-12-15T00:26:49+00:00",
  "books": [
+  {
+   "id": "edgar-rice-burroughs-tarzan-and-the-ant-men",
+   "version": 1,
+   "tag": "edgar-rice-burroughs-tarzan-and-the-ant-men-v1",
+   "fingerprint": "45a2b34c2f6e0ce8",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-tarzan-and-the-ant-men-v1",
+   "date": "2026-12-15T00:26:49Z",
+   "title": "Тарзан і мурашині люди",
+   "author": "Едгар Райс Берроуз",
+   "original": "Edgar Rice Burroughs. Tarzan and the Ant Men",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-rice-burroughs/tarzan-and-the-ant-men",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-tarzan-and-the-ant-men-v1/edgar-rice-burroughs-tarzan-and-the-ant-men.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-rice-burroughs-tarzan-and-the-ant-men.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-tarzan-and-the-ant-men-v1/edgar-rice-burroughs-tarzan-and-the-ant-men.uk.epub",
+     "size": 760260
+    },
+    {
+     "ext": "md",
+     "name": "edgar-rice-burroughs-tarzan-and-the-ant-men.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-tarzan-and-the-ant-men-v1/edgar-rice-burroughs-tarzan-and-the-ant-men.uk.md",
+     "size": 752807
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Намагаючись здійснити свій перший самостійний політ на літаку, Тарзан, лорд Ґрейсток, зазнає аварії в невідомій землі Мінуні, оточеній непрохідним терновим лісом. Після першої зустрічі з групою повільних, безмовних велетнів, він тікає і відкриває цивілізацію міст-держав, населених народом, який у чотири рази менший за нього. Коли він втягується у війни, які вони ведуть між собою, його захоплюють, і він мусить втекти як з міста, так і з цієї землі, щоб повернутися додому.",
+    "«Тарзан і мурашині люди» — десята книга серії про Тарзана. Вона виходила як семисерійний роман у журналі Argosy All-Story Weekly, починаючи з лютого 1924 року, а у вересні того ж року була видана книгою видавництвом A. C. McClurg & Co."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edgar-rice-burroughs-pirates-of-venus",
    "version": 1,
