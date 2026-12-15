@@ -6,27 +6,22 @@
    "id": "edgar-saltus-short-fiction",
    "title": "Short Fiction",
    "author": "Edgar Saltus",
-   "percent": 38
+   "percent": 46
   },
   {
    "id": "edgar-wallace-blue-hand",
    "title": "Blue Hand",
    "author": "Edgar Wallace",
-   "percent": 66
+   "percent": 93
   },
-  {
-   "id": "edgar-wallace-kate-plus-10",
-   "title": "Kate Plus 10",
-   "author": "Edgar Wallace",
-   "percent": 62
-  }
- ],
- "next": [
   {
    "id": "edgar-wallace-room-13",
    "title": "Room 13",
-   "author": "Edgar Wallace"
-  },
+   "author": "Edgar Wallace",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "edgar-wallace-terror-keep",
    "title": "Terror Keep",
@@ -171,8 +166,13 @@
    "id": "edward-eggleston-the-hoosier-schoolmaster",
    "title": "The Hoosier Schoolmaster",
    "author": "Edward Eggleston"
+  },
+  {
+   "id": "edward-gibbon-the-history-of-the-decline-and-fal",
+   "title": "The History of the Decline and Fall of the Roman Empire",
+   "author": "Edward Gibbon"
   }
  ],
- "waiting": 72,
- "generated_at": "2026-12-15T12:32:26+00:00"
+ "waiting": 71,
+ "generated_at": "2026-12-15T13:09:28+00:00"
 }
