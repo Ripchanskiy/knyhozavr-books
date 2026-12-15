@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "edgar-wallace-the-man-who-knew",
-   "title": "The Man Who Knew",
-   "author": "Edgar Wallace",
-   "percent": 76
-  },
-  {
    "id": "edgar-wallace-the-melody-of-death",
    "title": "The Melody of Death",
    "author": "Edgar Wallace",
-   "percent": 8
+   "percent": 33
   },
   {
    "id": "edgar-wallace-the-mind-of-mr-j-g-reeder",
    "title": "The Mind of Mr. J. G. Reeder",
    "author": "Edgar Wallace",
+   "percent": 33
+  },
+  {
+   "id": "edgar-wallace-the-secret-house",
+   "title": "The Secret House",
+   "author": "Edgar Wallace",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "edgar-wallace-the-secret-house",
-   "title": "The Secret House",
-   "author": "Edgar Wallace"
-  },
   {
    "id": "edgar-wallace-the-square-emerald",
    "title": "The Square Emerald",
@@ -171,8 +166,13 @@
    "id": "elizabeth-von-arnim-the-enchanted-april",
    "title": "The Enchanted April",
    "author": "Elizabeth von Arnim"
+  },
+  {
+   "id": "ella-cheever-thayer-wired-love",
+   "title": "Wired Love",
+   "author": "Ella Cheever Thayer"
   }
  ],
- "waiting": 58,
- "generated_at": "2026-12-15T21:27:03+00:00"
+ "waiting": 57,
+ "generated_at": "2026-12-15T21:51:09+00:00"
 }
