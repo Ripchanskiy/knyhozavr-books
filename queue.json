@@ -6,27 +6,22 @@
    "id": "edgar-wallace-the-square-emerald",
    "title": "The Square Emerald",
    "author": "Edgar Wallace",
-   "percent": 41
-  },
-  {
-   "id": "edison-marshall-shepherds-of-the-wild",
-   "title": "Shepherds of the Wild",
-   "author": "Edison Marshall",
-   "percent": 62
+   "percent": 60
   },
   {
    "id": "edith-wharton-ethan-frome",
    "title": "Ethan Frome",
    "author": "Edith Wharton",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 53
+  },
   {
    "id": "edith-wharton-hudson-river-bracketed",
    "title": "Hudson River Bracketed",
-   "author": "Edith Wharton"
-  },
+   "author": "Edith Wharton",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "edith-wharton-summer",
    "title": "Summer",
@@ -171,8 +166,13 @@
    "id": "emile-gaboriau-file-no-113-james-r-osgood-and-co",
    "title": "File No. 113",
    "author": "Émile Gaboriau"
+  },
+  {
+   "id": "emile-gaboriau-monsieur-lecoq-laura-e-kendall",
+   "title": "Monsieur Lecoq",
+   "author": "Émile Gaboriau"
   }
  ],
- "waiting": 54,
- "generated_at": "2026-12-15T23:28:47+00:00"
+ "waiting": 53,
+ "generated_at": "2026-12-15T23:49:56+00:00"
 }
