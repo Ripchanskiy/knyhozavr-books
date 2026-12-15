@@ -2915,6 +2915,15 @@
   "review": true,
   "tag": "edgar-saltus-mr-incouls-misadventure-v1"
  },
+ "edgar-saltus-short-fiction": {
+  "bytes": 6651280,
+  "chapters": 33,
+  "date": "2026-12-15",
+  "fingerprint": "21d7432a7867ff18",
+  "rel": "edgar-saltus/short-fiction",
+  "review": true,
+  "tag": "edgar-saltus-short-fiction-v1"
+ },
  "edgar-saltus-the-monster": {
   "bytes": 1166954,
   "chapters": 13,
