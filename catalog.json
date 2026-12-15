@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T08:46:00+00:00",
+ "generated_at": "2026-12-15T08:46:35+00:00",
  "books": [
   {
    "id": "edgar-rice-burroughs-the-son-of-tarzan",
@@ -317,7 +317,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-the-chessmen-of-mars-v1",
    "date": "2026-12-15T04:56:58Z",
    "title": "Шахові фігури Марса",
-   "author": "Едгар Райс Берроуз",
+   "author": "Едгар Райс Барроуз",
    "original": "Edgar Rice Burroughs. The Chessmen of Mars",
    "models": "MamayLM 27B",
    "reviewed": 0,
