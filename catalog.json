@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T08:39:54+00:00",
+ "generated_at": "2026-12-15T08:40:31+00:00",
  "books": [
   {
    "id": "edgar-rice-burroughs-the-son-of-tarzan",
@@ -799,7 +799,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-pellucidar-v1",
    "date": "2026-12-14T23:48:03Z",
    "title": "Пелуцидар",
-   "author": "Едгар Райс Берроуз",
+   "author": "Едгар Райс Барроуз",
    "original": "Edgar Rice Burroughs. Pellucidar",
    "models": "MamayLM 27B",
    "reviewed": 0,
