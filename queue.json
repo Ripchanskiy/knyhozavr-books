@@ -6,19 +6,19 @@
    "id": "edgar-rice-burroughs-the-return-of-tarzan",
    "title": "The Return of Tarzan",
    "author": "Edgar Rice Burroughs",
-   "percent": 95
+   "percent": 97
   },
   {
    "id": "edgar-rice-burroughs-the-warlord-of-mars",
    "title": "The Warlord of Mars",
    "author": "Edgar Rice Burroughs",
-   "percent": 43
+   "percent": 46
   },
   {
    "id": "edgar-rice-burroughs-thuvia-maid-of-mars",
    "title": "Thuvia, Maid of Mars",
    "author": "Edgar Rice Burroughs",
-   "percent": 16
+   "percent": 20
   }
  ],
  "next": [
@@ -136,8 +136,43 @@
    "id": "edgar-wallace-the-square-emerald",
    "title": "The Square Emerald",
    "author": "Edgar Wallace"
+  },
+  {
+   "id": "edison-marshall-shepherds-of-the-wild",
+   "title": "Shepherds of the Wild",
+   "author": "Edison Marshall"
+  },
+  {
+   "id": "edith-wharton-ethan-frome",
+   "title": "Ethan Frome",
+   "author": "Edith Wharton"
+  },
+  {
+   "id": "edith-wharton-hudson-river-bracketed",
+   "title": "Hudson River Bracketed",
+   "author": "Edith Wharton"
+  },
+  {
+   "id": "edith-wharton-summer",
+   "title": "Summer",
+   "author": "Edith Wharton"
+  },
+  {
+   "id": "edith-wharton-the-age-of-innocence",
+   "title": "The Age of Innocence",
+   "author": "Edith Wharton"
+  },
+  {
+   "id": "edith-wharton-the-house-of-mirth",
+   "title": "The House of Mirth",
+   "author": "Edith Wharton"
+  },
+  {
+   "id": "edmond-de-goncourt-jules-de-goncourt-germinie-la",
+   "title": "Germinie Lacerteux",
+   "author": "Edmond de Goncourt, Jules de Goncourt"
   }
  ],
- "waiting": 23,
- "generated_at": "2026-12-15T08:50:25+00:00"
+ "waiting": 32,
+ "generated_at": "2026-12-15T08:52:45+00:00"
 }
