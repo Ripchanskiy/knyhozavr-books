@@ -9,24 +9,19 @@
    "percent": 83
   },
   {
-   "id": "edgar-rice-burroughs-the-son-of-tarzan",
-   "title": "The Son of Tarzan",
-   "author": "Edgar Rice Burroughs",
-   "percent": 99
-  },
-  {
    "id": "edgar-rice-burroughs-the-warlord-of-mars",
    "title": "The Warlord of Mars",
    "author": "Edgar Rice Burroughs",
    "percent": 27
-  }
- ],
- "next": [
+  },
   {
    "id": "edgar-rice-burroughs-thuvia-maid-of-mars",
    "title": "Thuvia, Maid of Mars",
-   "author": "Edgar Rice Burroughs"
-  },
+   "author": "Edgar Rice Burroughs",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "edgar-saltus-mr-incouls-misadventure",
    "title": "Mr. Incoul’s Misadventure",
@@ -143,6 +138,6 @@
    "author": "Edgar Wallace"
   }
  ],
- "waiting": 24,
- "generated_at": "2026-12-15T08:38:57+00:00"
+ "waiting": 23,
+ "generated_at": "2026-12-15T08:39:23+00:00"
 }
