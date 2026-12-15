@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T08:39:16+00:00",
+ "generated_at": "2026-12-15T08:39:44+00:00",
  "books": [
+  {
+   "id": "edgar-rice-burroughs-the-son-of-tarzan",
+   "version": 1,
+   "tag": "edgar-rice-burroughs-the-son-of-tarzan-v1",
+   "fingerprint": "d2f32af547019220",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-the-son-of-tarzan-v1",
+   "date": "2026-12-15T08:39:44Z",
+   "title": "Син Тарзана",
+   "author": "Едгар Райс Барроуз",
+   "original": "Edgar Rice Burroughs. The Son of Tarzan",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-rice-burroughs/the-son-of-tarzan",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-the-son-of-tarzan-v1/edgar-rice-burroughs-the-son-of-tarzan.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-rice-burroughs-the-son-of-tarzan.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-the-son-of-tarzan-v1/edgar-rice-burroughs-the-son-of-tarzan.uk.epub",
+     "size": 739978
+    },
+    {
+     "ext": "md",
+     "name": "edgar-rice-burroughs-the-son-of-tarzan.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-the-son-of-tarzan-v1/edgar-rice-burroughs-the-son-of-tarzan.uk.md",
+     "size": 885157
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Після подій, описаних у «Звірах Тарзана», Тарзан і його дружина Джейн повертаються до Англії, щоб виховувати свого маленького сина Джека. Тепер, через десять років, Джейн відмовляється дозволити Тарзану розповідати синові про своє минуле в джунглях, побоюючись, що це розбудить у ньому бажання піти стопами батька. На жаль, Джек уже відчуває потяг до Африки, і коли з’являється один із давніх друзів Тарзана, Джек поспішає вирушити у власну пригоду.",
+    "«Син Тарзана» вперше був опублікований як серіал у журналі All-Story Weekly між 4 грудня 1915 року та 8 січня 1916 року. Це четверта книга в серії про Тарзана і єдиний твір, де головним героєм не є сам Тарзан. Від часу першої публікації книгу було адаптовано як для кіно, так і для коміксів."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edgar-rice-burroughs-the-mucker",
    "version": 1,
