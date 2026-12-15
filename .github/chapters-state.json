@@ -2762,6 +2762,15 @@
   "review": true,
   "tag": "edgar-rice-burroughs-tarzan-lord-of-the-jungle-v1"
  },
+ "edgar-rice-burroughs-tarzan-of-the-apes": {
+  "bytes": 2355662,
+  "chapters": 28,
+  "date": "2026-12-15",
+  "fingerprint": "7d4df2796e5b3c08",
+  "rel": "edgar-rice-burroughs/tarzan-of-the-apes",
+  "review": true,
+  "tag": "edgar-rice-burroughs-tarzan-of-the-apes-v1"
+ },
  "edgar-rice-burroughs-tarzan-the-terrible": {
   "bytes": 2383460,
   "chapters": 27,
