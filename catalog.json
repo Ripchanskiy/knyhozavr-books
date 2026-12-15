@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T16:58:20+00:00",
+ "generated_at": "2026-12-15T17:25:26+00:00",
  "books": [
+  {
+   "id": "edgar-saltus-short-fiction",
+   "version": 1,
+   "tag": "edgar-saltus-short-fiction-v1",
+   "fingerprint": "21d7432a7867ff18",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-saltus-short-fiction-v1",
+   "date": "2026-12-15T17:25:26Z",
+   "title": "Коротка проза",
+   "author": "Едґар Солтус",
+   "original": "Edgar Saltus. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Оповідання",
+    "Релігія"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-saltus/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-saltus-short-fiction-v1/edgar-saltus-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-saltus-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-saltus-short-fiction-v1/edgar-saltus-short-fiction.uk.epub",
+     "size": 1405883
+    },
+    {
+     "ext": "md",
+     "name": "edgar-saltus-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-saltus-short-fiction-v1/edgar-saltus-short-fiction.uk.md",
+     "size": 3216444
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Едгар Солтус був автором декадентської прози з песимістичним ухилом, що характеризувалася дотепністю, яка нагадувала Оскара Вайлда. Після свого дебюту в 1887 році з твором «Нещастя містера Інкола» він написав багато романів, повістей і оповідань одне за одним, і з великим успіхом. Критики засуджували його твори як аморальні, а публіка була шокована, але на певний час Едгар Солтус став сумнозвісним. Його історії переплітають спільну нитку: кохання, хіть, жадібність, недовіра та обман серед вищих класів Нью-Йорка кінця дев’ятнадцятого століття, які також регулярно відступають до Парижа, Рів’єри, Лондона та інших місць, які відвідували надбагатії тієї епохи.",
+    "Є й винятки. У творі «Тимчасовий гість» головний герой опиняється в Голландській Ост-Індії. «Марія Магдалина», історична повість, розповідає про останні дні Ісуса Христа очима головної героїні. І хоча «Мадам Сапфіра» більше відповідає його іншим творам, її історія має разючу схожість з обставинами гучного розлучення Солтуса з його першою дружиною. Написана, щоб очистити його ім’я та ім’я його співвідповідачів, її публікація мала протилежний ефект.",
+    "Після 1895 року ім’я Едгара Солтуса почало втрачати свій блиск. Він продовжував писати та публікуватися, але рідше і з набагато меншою увагою. Водночас цинічний світогляд, який визначав його ранню творчість, змінився. Натхненний релігійним рухом теософії, він поступово став м’якшим і оптимістичнішим, що помітно у його пізніших творах.",
+    "У другій половині своєї кар’єри Солтус часто повторно використовував і переробляв ідеї, фрази, уривки і навіть цілі сюжети. Ця збірка була ретельно відредагована, щоб уникнути включення очевидно надлишкового матеріалу та уникнути перетину між цими історіями та іншими назвами Standard Ebooks."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edgar-wallace-the-clue-of-the-new-pin",
    "version": 1,
