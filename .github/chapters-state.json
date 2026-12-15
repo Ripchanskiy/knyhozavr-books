@@ -2870,6 +2870,15 @@
   "review": true,
   "tag": "edgar-rice-burroughs-the-outlaw-of-torn-v1"
  },
+ "edgar-rice-burroughs-the-son-of-tarzan": {
+  "bytes": 2360320,
+  "chapters": 27,
+  "date": "2026-12-15",
+  "fingerprint": "d2f32af547019220",
+  "rel": "edgar-rice-burroughs/the-son-of-tarzan",
+  "review": true,
+  "tag": "edgar-rice-burroughs-the-son-of-tarzan-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
