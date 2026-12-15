@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "edgar-wallace-the-secret-house",
-   "title": "The Secret House",
-   "author": "Edgar Wallace",
-   "percent": 67
-  },
-  {
    "id": "edgar-wallace-the-square-emerald",
    "title": "The Square Emerald",
    "author": "Edgar Wallace",
-   "percent": 13
+   "percent": 41
   },
   {
    "id": "edison-marshall-shepherds-of-the-wild",
    "title": "Shepherds of the Wild",
    "author": "Edison Marshall",
+   "percent": 62
+  },
+  {
+   "id": "edith-wharton-ethan-frome",
+   "title": "Ethan Frome",
+   "author": "Edith Wharton",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "edith-wharton-ethan-frome",
-   "title": "Ethan Frome",
-   "author": "Edith Wharton"
-  },
   {
    "id": "edith-wharton-hudson-river-bracketed",
    "title": "Hudson River Bracketed",
@@ -171,8 +166,13 @@
    "id": "ellis-parker-butler-jibby-jones",
    "title": "Jibby Jones",
    "author": "Ellis Parker Butler"
+  },
+  {
+   "id": "emile-gaboriau-file-no-113-james-r-osgood-and-co",
+   "title": "File No. 113",
+   "author": "Émile Gaboriau"
   }
  ],
- "waiting": 55,
- "generated_at": "2026-12-15T22:56:03+00:00"
+ "waiting": 54,
+ "generated_at": "2026-12-15T23:28:47+00:00"
 }
