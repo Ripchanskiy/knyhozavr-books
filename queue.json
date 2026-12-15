@@ -6,27 +6,22 @@
    "id": "edgar-wallace-the-door-with-seven-locks",
    "title": "The Door with Seven Locks",
    "author": "Edgar Wallace",
-   "percent": 58
-  },
-  {
-   "id": "edgar-wallace-the-four-just-men",
-   "title": "The Four Just Men",
-   "author": "Edgar Wallace",
-   "percent": 73
+   "percent": 78
   },
   {
    "id": "edgar-wallace-the-just-men-of-cordova",
    "title": "The Just Men of Cordova",
    "author": "Edgar Wallace",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 19
+  },
   {
    "id": "edgar-wallace-the-law-of-the-four-just-men",
    "title": "The Law of the Four Just Men",
-   "author": "Edgar Wallace"
-  },
+   "author": "Edgar Wallace",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "edgar-wallace-the-man-who-knew",
    "title": "The Man Who Knew",
@@ -171,8 +166,13 @@
    "id": "elizabeth-barrett-browning-sonnets-from-the-port",
    "title": "Sonnets from the Portuguese",
    "author": "Elizabeth Barrett Browning"
+  },
+  {
+   "id": "elizabeth-gaskell-cranford",
+   "title": "Cranford",
+   "author": "Elizabeth Gaskell"
   }
  ],
- "waiting": 62,
- "generated_at": "2026-12-15T19:28:36+00:00"
+ "waiting": 61,
+ "generated_at": "2026-12-15T19:48:58+00:00"
 }
