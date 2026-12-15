@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T05:37:27+00:00",
+ "generated_at": "2026-12-15T05:44:03+00:00",
  "books": [
+  {
+   "id": "edgar-rice-burroughs-the-master-mind-of-mars",
+   "version": 1,
+   "tag": "edgar-rice-burroughs-the-master-mind-of-mars-v1",
+   "fingerprint": "078460c770c1ef0c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-the-master-mind-of-mars-v1",
+   "date": "2026-12-15T05:44:02Z",
+   "title": "Мозок Марса",
+   "author": "Едґар Райс Берроуз",
+   "original": "Edgar Rice Burroughs. The Master Mind of Mars",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-rice-burroughs/the-master-mind-of-mars",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-the-master-mind-of-mars-v1/edgar-rice-burroughs-the-master-mind-of-mars.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-rice-burroughs-the-master-mind-of-mars.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-the-master-mind-of-mars-v1/edgar-rice-burroughs-the-master-mind-of-mars.uk.epub",
+     "size": 512232
+    },
+    {
+     "ext": "md",
+     "name": "edgar-rice-burroughs-the-master-mind-of-mars.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-the-master-mind-of-mars-v1/edgar-rice-burroughs-the-master-mind-of-mars.uk.md",
+     "size": 505530
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Розум Марса» — шостий том серії про Марс. Він був виданий як роман видавництвом A. C. McClurg у березні 1928 року після публікації в журналі Amazing Stories Annual у 1927 році.",
+    "Улісс Пакстон, перший землянин, який пішов шляхом до Марса, прокладеним Джоном Картером, стає учнем блискучого, зарозумілого й абсолютно аморального Раса Таваса, торговця молодістю та красою для еліти Марса, — доки Пакстон, охоплений огидою до свого вчителя, не повстає, щоб знайти жінку, яку кохає.",
+    "Окрім звичних шабельних пригод, характерних для книг про Марс, Берроуз продовжує досліджувати теми розуму й тіла, вперше представлені в «Шахових фігурах Марса». Він також висміює релігійний фундаменталізм, що, за чутками, ускладнило пошук видавця для цієї книги."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edgar-rice-burroughs-the-gods-of-mars",
    "version": 1,
