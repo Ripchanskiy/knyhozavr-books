@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "edgar-wallace-the-just-men-of-cordova",
-   "title": "The Just Men of Cordova",
-   "author": "Edgar Wallace",
-   "percent": 94
-  },
-  {
    "id": "edgar-wallace-the-law-of-the-four-just-men",
    "title": "The Law of the Four Just Men",
    "author": "Edgar Wallace",
-   "percent": 86
+   "percent": 93
   },
   {
    "id": "edgar-wallace-the-man-who-knew",
    "title": "The Man Who Knew",
    "author": "Edgar Wallace",
-   "percent": 61
-  }
- ],
- "next": [
+   "percent": 69
+  },
   {
    "id": "edgar-wallace-the-melody-of-death",
    "title": "The Melody of Death",
-   "author": "Edgar Wallace"
-  },
+   "author": "Edgar Wallace",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "edgar-wallace-the-mind-of-mr-j-g-reeder",
    "title": "The Mind of Mr. J. G. Reeder",
@@ -171,8 +166,13 @@
    "id": "elizabeth-gaskell-north-and-south",
    "title": "North and South",
    "author": "Elizabeth Gaskell"
+  },
+  {
+   "id": "elizabeth-von-arnim-elizabeth-and-her-german-gar",
+   "title": "Elizabeth and Her German Garden",
+   "author": "Elizabeth von Arnim"
   }
  ],
- "waiting": 60,
- "generated_at": "2026-12-15T21:12:44+00:00"
+ "waiting": 59,
+ "generated_at": "2026-12-15T21:20:02+00:00"
 }
