@@ -2852,6 +2852,15 @@
   "review": true,
   "tag": "edgar-rice-burroughs-the-moon-maid-v1"
  },
+ "edgar-rice-burroughs-the-mucker": {
+  "bytes": 3129508,
+  "chapters": 35,
+  "date": "2026-12-15",
+  "fingerprint": "dbefd45ea71fb029",
+  "rel": "edgar-rice-burroughs/the-mucker",
+  "review": true,
+  "tag": "edgar-rice-burroughs-the-mucker-v1"
+ },
  "edgar-rice-burroughs-the-outlaw-of-torn": {
   "bytes": 1666233,
   "chapters": 19,
