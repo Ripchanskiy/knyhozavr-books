@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "edgar-rice-burroughs-tarzan-the-untamed",
-   "title": "Tarzan the Untamed",
-   "author": "Edgar Rice Burroughs",
-   "percent": 79
-  },
-  {
    "id": "edgar-rice-burroughs-the-beasts-of-tarzan",
    "title": "The Beasts of Tarzan",
    "author": "Edgar Rice Burroughs",
-   "percent": 47
+   "percent": 72
   },
   {
    "id": "edgar-rice-burroughs-the-cave-girl",
    "title": "The Cave Girl",
    "author": "Edgar Rice Burroughs",
+   "percent": 21
+  },
+  {
+   "id": "edgar-rice-burroughs-the-chessmen-of-mars",
+   "title": "The Chessmen of Mars",
+   "author": "Edgar Rice Burroughs",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "edgar-rice-burroughs-the-chessmen-of-mars",
-   "title": "The Chessmen of Mars",
-   "author": "Edgar Rice Burroughs"
-  },
   {
    "id": "edgar-rice-burroughs-the-gods-of-mars",
    "title": "The Gods of Mars",
@@ -171,8 +166,13 @@
    "id": "edgar-wallace-the-man-who-knew",
    "title": "The Man Who Knew",
    "author": "Edgar Wallace"
+  },
+  {
+   "id": "edgar-wallace-the-melody-of-death",
+   "title": "The Melody of Death",
+   "author": "Edgar Wallace"
   }
  ],
- "waiting": 34,
- "generated_at": "2026-12-15T03:18:21+00:00"
+ "waiting": 33,
+ "generated_at": "2026-12-15T03:37:18+00:00"
 }
