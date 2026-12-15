@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T08:45:28+00:00",
+ "generated_at": "2026-12-15T08:46:00+00:00",
  "books": [
   {
    "id": "edgar-rice-burroughs-the-son-of-tarzan",
@@ -360,7 +360,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-the-cave-girl-v1",
    "date": "2026-12-15T04:49:03Z",
    "title": "Печерна дівчина",
-   "author": "Едґар Райс Берроуз",
+   "author": "Едгар Райс Барроуз",
    "original": "Edgar Rice Burroughs. The Cave Girl",
    "models": "MamayLM 27B",
    "reviewed": 0,
