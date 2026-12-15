@@ -3077,6 +3077,15 @@
   "review": true,
   "tag": "edgar-wallace-the-man-who-knew-v1"
  },
+ "edgar-wallace-the-melody-of-death": {
+  "bytes": 1328556,
+  "chapters": 16,
+  "date": "2026-12-15",
+  "fingerprint": "c3c9210d8947c20c",
+  "rel": "edgar-wallace/the-melody-of-death",
+  "review": true,
+  "tag": "edgar-wallace-the-melody-of-death-v1"
+ },
  "edgar-wallace-the-mind-of-mr-j-g-reeder": {
   "bytes": 1056267,
   "chapters": 8,
