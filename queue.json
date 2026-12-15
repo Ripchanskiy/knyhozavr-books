@@ -6,27 +6,22 @@
    "id": "edgar-saltus-short-fiction",
    "title": "Short Fiction",
    "author": "Edgar Saltus",
-   "percent": 92
-  },
-  {
-   "id": "edgar-wallace-the-clue-of-the-new-pin",
-   "title": "The Clue of the New Pin",
-   "author": "Edgar Wallace",
-   "percent": 92
+   "percent": 94
   },
   {
    "id": "edgar-wallace-the-clue-of-the-twisted-candle",
    "title": "The Clue of the Twisted Candle",
    "author": "Edgar Wallace",
+   "percent": 9
+  },
+  {
+   "id": "edgar-wallace-the-council-of-justice",
+   "title": "The Council of Justice",
+   "author": "Edgar Wallace",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "edgar-wallace-the-council-of-justice",
-   "title": "The Council of Justice",
-   "author": "Edgar Wallace"
-  },
   {
    "id": "edgar-wallace-the-crimson-circle",
    "title": "The Crimson Circle",
@@ -171,8 +166,13 @@
    "id": "edward-thomas-poetry",
    "title": "Poetry",
    "author": "Edward Thomas"
+  },
+  {
+   "id": "edward-whymper-scrambles-amongst-the-alps-in-the",
+   "title": "Scrambles Amongst the Alps in the Years 1860–69",
+   "author": "Edward Whymper"
   }
  ],
- "waiting": 67,
- "generated_at": "2026-12-15T16:48:59+00:00"
+ "waiting": 66,
+ "generated_at": "2026-12-15T16:58:28+00:00"
 }
