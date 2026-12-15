@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T08:41:38+00:00",
+ "generated_at": "2026-12-15T08:42:12+00:00",
  "books": [
   {
    "id": "edgar-rice-burroughs-the-son-of-tarzan",
@@ -624,7 +624,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-tarzan-and-the-golden-lion-v1",
    "date": "2026-12-15T01:08:23Z",
    "title": "Тарзан і Золотий Лев",
-   "author": "Едгар Райс Берроуз",
+   "author": "Едгар Райс Барроуз",
    "original": "Edgar Rice Burroughs. Tarzan and the Golden Lion",
    "models": "MamayLM 27B",
    "reviewed": 0,
