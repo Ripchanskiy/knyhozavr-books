@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "edgar-wallace-the-melody-of-death",
-   "title": "The Melody of Death",
-   "author": "Edgar Wallace",
-   "percent": 85
-  },
-  {
    "id": "edgar-wallace-the-secret-house",
    "title": "The Secret House",
    "author": "Edgar Wallace",
-   "percent": 52
+   "percent": 67
   },
   {
    "id": "edgar-wallace-the-square-emerald",
    "title": "The Square Emerald",
    "author": "Edgar Wallace",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 13
+  },
   {
    "id": "edison-marshall-shepherds-of-the-wild",
    "title": "Shepherds of the Wild",
-   "author": "Edison Marshall"
-  },
+   "author": "Edison Marshall",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "edith-wharton-ethan-frome",
    "title": "Ethan Frome",
@@ -171,8 +166,13 @@
    "id": "ellery-queen-the-roman-hat-mystery",
    "title": "The Roman Hat Mystery",
    "author": "Ellery Queen"
+  },
+  {
+   "id": "ellis-parker-butler-jibby-jones",
+   "title": "Jibby Jones",
+   "author": "Ellis Parker Butler"
   }
  ],
- "waiting": 56,
- "generated_at": "2026-12-15T22:41:10+00:00"
+ "waiting": 55,
+ "generated_at": "2026-12-15T22:56:03+00:00"
 }
