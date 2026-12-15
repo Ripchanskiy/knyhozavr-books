@@ -6,19 +6,19 @@
    "id": "edgar-saltus-short-fiction",
    "title": "Short Fiction",
    "author": "Edgar Saltus",
-   "percent": 25
+   "percent": 38
   },
   {
    "id": "edgar-wallace-blue-hand",
    "title": "Blue Hand",
    "author": "Edgar Wallace",
-   "percent": 22
+   "percent": 66
   },
   {
    "id": "edgar-wallace-kate-plus-10",
    "title": "Kate Plus 10",
    "author": "Edgar Wallace",
-   "percent": 1
+   "percent": 62
   }
  ],
  "next": [
@@ -174,5 +174,5 @@
   }
  ],
  "waiting": 72,
- "generated_at": "2026-12-15T11:31:51+00:00"
+ "generated_at": "2026-12-15T12:32:26+00:00"
 }
