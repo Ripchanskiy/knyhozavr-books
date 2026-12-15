@@ -6,27 +6,22 @@
    "id": "edgar-saltus-short-fiction",
    "title": "Short Fiction",
    "author": "Edgar Saltus",
-   "percent": 67
-  },
-  {
-   "id": "edgar-wallace-room-13",
-   "title": "Room 13",
-   "author": "Edgar Wallace",
-   "percent": 92
+   "percent": 69
   },
   {
    "id": "edgar-wallace-the-avenger",
    "title": "The Avenger",
    "author": "Edgar Wallace",
+   "percent": 8
+  },
+  {
+   "id": "edgar-wallace-the-clue-of-the-new-pin",
+   "title": "The Clue of the New Pin",
+   "author": "Edgar Wallace",
    "percent": 0
   }
  ],
  "next": [
-  {
-   "id": "edgar-wallace-the-clue-of-the-new-pin",
-   "title": "The Clue of the New Pin",
-   "author": "Edgar Wallace"
-  },
   {
    "id": "edgar-wallace-the-clue-of-the-twisted-candle",
    "title": "The Clue of the Twisted Candle",
@@ -171,8 +166,13 @@
    "id": "edward-payson-roe-barriers-burned-away",
    "title": "Barriers Burned Away",
    "author": "Edward Payson Roe"
+  },
+  {
+   "id": "edward-payson-roe-driven-back-to-eden",
+   "title": "Driven Back to Eden",
+   "author": "Edward Payson Roe"
   }
  ],
- "waiting": 69,
- "generated_at": "2026-12-15T14:51:17+00:00"
+ "waiting": 68,
+ "generated_at": "2026-12-15T15:00:16+00:00"
 }
