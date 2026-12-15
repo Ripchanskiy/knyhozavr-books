@@ -6,19 +6,19 @@
    "id": "edgar-saltus-short-fiction",
    "title": "Short Fiction",
    "author": "Edgar Saltus",
-   "percent": 69
+   "percent": 70
   },
   {
    "id": "edgar-wallace-the-avenger",
    "title": "The Avenger",
    "author": "Edgar Wallace",
-   "percent": 8
+   "percent": 13
   },
   {
    "id": "edgar-wallace-the-clue-of-the-new-pin",
    "title": "The Clue of the New Pin",
    "author": "Edgar Wallace",
-   "percent": 0
+   "percent": 5
   }
  ],
  "next": [
@@ -174,5 +174,5 @@
   }
  ],
  "waiting": 68,
- "generated_at": "2026-12-15T15:00:16+00:00"
+ "generated_at": "2026-12-15T15:05:47+00:00"
 }
