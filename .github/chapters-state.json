@@ -2960,6 +2960,15 @@
   "review": true,
   "tag": "edgar-wallace-kate-plus-10-v1"
  },
+ "edgar-wallace-room-13": {
+  "bytes": 2103061,
+  "chapters": 33,
+  "date": "2026-12-15",
+  "fingerprint": "69381d296a9e0ade",
+  "rel": "edgar-wallace/room-13",
+  "review": true,
+  "tag": "edgar-wallace-room-13-v1"
+ },
  "edgar-wallace-terror-keep": {
   "bytes": 1639038,
   "chapters": 22,
