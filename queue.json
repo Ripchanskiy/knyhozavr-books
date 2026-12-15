@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "edgar-rice-burroughs-the-warlord-of-mars",
-   "title": "The Warlord of Mars",
-   "author": "Edgar Rice Burroughs",
-   "percent": 53
-  },
-  {
    "id": "edgar-rice-burroughs-thuvia-maid-of-mars",
    "title": "Thuvia, Maid of Mars",
    "author": "Edgar Rice Burroughs",
-   "percent": 26
+   "percent": 75
   },
   {
    "id": "edgar-saltus-mr-incouls-misadventure",
    "title": "Mr. Incoul’s Misadventure",
    "author": "Edgar Saltus",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 84
+  },
   {
    "id": "edgar-saltus-short-fiction",
    "title": "Short Fiction",
-   "author": "Edgar Saltus"
-  },
+   "author": "Edgar Saltus",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "edgar-saltus-the-monster",
    "title": "The Monster",
@@ -171,8 +166,13 @@
    "id": "edmund-burke-reflections-on-the-revolution-in-fr",
    "title": "Reflections on the Revolution in France",
    "author": "Edmund Burke"
+  },
+  {
+   "id": "edmund-spenser-the-faerie-queene",
+   "title": "The Faerie Queene",
+   "author": "Edmund Spenser"
   }
  ],
- "waiting": 38,
- "generated_at": "2026-12-15T08:57:18+00:00"
+ "waiting": 62,
+ "generated_at": "2026-12-15T09:30:41+00:00"
 }
