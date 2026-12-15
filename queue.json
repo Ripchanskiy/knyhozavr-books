@@ -6,27 +6,22 @@
    "id": "edgar-saltus-short-fiction",
    "title": "Short Fiction",
    "author": "Edgar Saltus",
-   "percent": 13
+   "percent": 18
   },
   {
    "id": "edgar-saltus-the-monster",
    "title": "The Monster",
    "author": "Edgar Saltus",
-   "percent": 67
+   "percent": 93
   },
-  {
-   "id": "edgar-saltus-the-perfume-of-eros",
-   "title": "The Perfume of Eros",
-   "author": "Edgar Saltus",
-   "percent": 69
-  }
- ],
- "next": [
   {
    "id": "edgar-saltus-the-truth-about-tristrem-varick",
    "title": "The Truth About Tristrem Varick",
-   "author": "Edgar Saltus"
-  },
+   "author": "Edgar Saltus",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "edgar-wallace-blue-hand",
    "title": "Blue Hand",
@@ -171,8 +166,13 @@
    "id": "edna-ferber-so-big",
    "title": "So Big",
    "author": "Edna Ferber"
+  },
+  {
+   "id": "edward-bellamy-looking-backward",
+   "title": "Looking Backward",
+   "author": "Edward Bellamy"
   }
  ],
- "waiting": 75,
- "generated_at": "2026-12-15T10:34:08+00:00"
+ "waiting": 74,
+ "generated_at": "2026-12-15T10:55:04+00:00"
 }
