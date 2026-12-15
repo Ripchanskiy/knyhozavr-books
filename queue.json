@@ -6,19 +6,19 @@
    "id": "edgar-saltus-short-fiction",
    "title": "Short Fiction",
    "author": "Edgar Saltus",
-   "percent": 48
+   "percent": 61
   },
   {
    "id": "edgar-wallace-room-13",
    "title": "Room 13",
    "author": "Edgar Wallace",
-   "percent": 10
+   "percent": 67
   },
   {
    "id": "edgar-wallace-terror-keep",
    "title": "Terror Keep",
    "author": "Edgar Wallace",
-   "percent": 1
+   "percent": 69
   }
  ],
  "next": [
@@ -174,5 +174,5 @@
   }
  ],
  "waiting": 70,
- "generated_at": "2026-12-15T13:19:39+00:00"
+ "generated_at": "2026-12-15T14:22:30+00:00"
 }
