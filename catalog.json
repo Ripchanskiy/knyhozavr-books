@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T07:24:28+00:00",
+ "generated_at": "2026-12-15T08:20:57+00:00",
  "books": [
+  {
+   "id": "edgar-rice-burroughs-the-mucker",
+   "version": 1,
+   "tag": "edgar-rice-burroughs-the-mucker-v1",
+   "fingerprint": "dbefd45ea71fb029",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-the-mucker-v1",
+   "date": "2026-12-15T08:20:57Z",
+   "title": "Мурзак",
+   "author": "Едґар Райс Берроуз",
+   "original": "Edgar Rice Burroughs. The Mucker",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-rice-burroughs/the-mucker",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-the-mucker-v1/edgar-rice-burroughs-the-mucker.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-rice-burroughs-the-mucker.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-the-mucker-v1/edgar-rice-burroughs-the-mucker.uk.epub",
+     "size": 818750
+    },
+    {
+     "ext": "md",
+     "name": "edgar-rice-burroughs-the-mucker.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-the-mucker-v1/edgar-rice-burroughs-the-mucker.uk.md",
+     "size": 1153203
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Біллі Берн, грубий і неотесаний молодик, опиняється втягнутим у низку несподіваних подій, які приводять його з міських джунглів Чикаго початку XX століття до відкритих морів, а згодом — до революційної Мексики.",
+    "Коли він і багата спадкоємиця на ім’я Барбара Гардінг зазнають корабельної аварії на віддаленому острові, суворі реалії виживання змушують Біллі переоцінити свої цінності та подивитися правді у вічі. Він зазнає глибокої трансформації, відкриваючи в собі приховані глибини мужності, співчуття та чесності. У міру того, як характер Біллі змінюється, змінюється й динаміка між ним і Барбарою, створюючи захопливу розповідь, яка досліджує теми ідентичності, спокути та впливу минулих виборів.",
+    "Едгар Райс Берроуз тче захопливу розповідь, яка тримає читачів у напрузі, поєднуючи елементи дії, саспенсу та самоаналізу. Внутрішній конфлікт Біллі додає історії глибини, роблячи її чимось більшим, ніж звичайна пригодницька оповідь.",
+    "«Мерзотник» уперше публікувався частинами в журналі «All-Story Cavalier Weekly» 1914 року; «Повернення Мерзотника» з’явився в «All-Story Weekly» 1916 року. Обидві історії були об’єднані в книгу видавництвом A. C. McClurg & Co. 1921 року."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edgar-rice-burroughs-the-moon-maid",
    "version": 1,
