@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T08:57:10+00:00",
+ "generated_at": "2026-12-15T09:30:31+00:00",
  "books": [
+  {
+   "id": "edgar-rice-burroughs-the-warlord-of-mars",
+   "version": 1,
+   "tag": "edgar-rice-burroughs-the-warlord-of-mars-v1",
+   "fingerprint": "7b7a62b694a71690",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-the-warlord-of-mars-v1",
+   "date": "2026-12-15T09:30:30Z",
+   "title": "Володар Марса",
+   "author": "Едгар Райс Барроуз",
+   "original": "Edgar Rice Burroughs. The Warlord of Mars",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-rice-burroughs/the-warlord-of-mars",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-the-warlord-of-mars-v1/edgar-rice-burroughs-the-warlord-of-mars.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-rice-burroughs-the-warlord-of-mars.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-the-warlord-of-mars-v1/edgar-rice-burroughs-the-warlord-of-mars.uk.epub",
+     "size": 641104
+    },
+    {
+     "ext": "md",
+     "name": "edgar-rice-burroughs-the-warlord-of-mars.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-the-warlord-of-mars-v1/edgar-rice-burroughs-the-warlord-of-mars.uk.md",
+     "size": 531941
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Володар Марса починається одразу після того, як обривається попередня частина марсіанської серії: кохана принцеса Джона Картера, Дея Торіс, ув’язнена в Храмі Сонця, чиї кімнати повертаються до входу лише раз на марсіанський рік. Тепер Картер мусить організувати рятувальну операцію, щоб визволити принцесу з неминучої загибелі.",
+    "Роман, стрімка й безпосередня розповідь про шалені пригоди, є ще одним міцним доробком у корпусі «мечів і планет» Берроуза. Спочатку він публікувався в чотирьох частинах у журналі All-Story Magazine, а вже потім вийшов окремою книгою в 1919 році."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edgar-rice-burroughs-the-return-of-tarzan",
    "version": 1,
