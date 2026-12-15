@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T08:42:12+00:00",
+ "generated_at": "2026-12-15T08:42:44+00:00",
  "books": [
   {
    "id": "edgar-rice-burroughs-the-son-of-tarzan",
@@ -668,7 +668,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-tarzan-and-the-jewels-of-op-v1",
    "date": "2026-12-15T00:56:42Z",
    "title": "Тарзан і коштовності Опара",
-   "author": "Едгар Райс Берроуз",
+   "author": "Едгар Райс Барроуз",
    "original": "Edgar Rice Burroughs. Tarzan and the Jewels of Opar",
    "models": "MamayLM 27B",
    "reviewed": 0,
