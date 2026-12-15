@@ -6,19 +6,19 @@
    "id": "edgar-rice-burroughs-the-moon-maid",
    "title": "The Moon Maid",
    "author": "Edgar Rice Burroughs",
-   "percent": 25
+   "percent": 83
   },
   {
    "id": "edgar-rice-burroughs-the-mucker",
    "title": "The Mucker",
    "author": "Edgar Rice Burroughs",
-   "percent": 13
+   "percent": 52
   },
   {
    "id": "edgar-rice-burroughs-the-outlaw-of-torn",
    "title": "The Outlaw of Torn",
    "author": "Edgar Rice Burroughs",
-   "percent": 1
+   "percent": 78
   }
  ],
  "next": [
@@ -159,5 +159,5 @@
   }
  ],
  "waiting": 27,
- "generated_at": "2026-12-15T06:04:51+00:00"
+ "generated_at": "2026-12-15T07:05:46+00:00"
 }
