@@ -6,27 +6,22 @@
    "id": "edgar-saltus-short-fiction",
    "title": "Short Fiction",
    "author": "Edgar Saltus",
-   "percent": 46
-  },
-  {
-   "id": "edgar-wallace-blue-hand",
-   "title": "Blue Hand",
-   "author": "Edgar Wallace",
-   "percent": 93
+   "percent": 48
   },
   {
    "id": "edgar-wallace-room-13",
    "title": "Room 13",
    "author": "Edgar Wallace",
+   "percent": 10
+  },
+  {
+   "id": "edgar-wallace-terror-keep",
+   "title": "Terror Keep",
+   "author": "Edgar Wallace",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "edgar-wallace-terror-keep",
-   "title": "Terror Keep",
-   "author": "Edgar Wallace"
-  },
   {
    "id": "edgar-wallace-the-avenger",
    "title": "The Avenger",
@@ -171,8 +166,13 @@
    "id": "edward-gibbon-the-history-of-the-decline-and-fal",
    "title": "The History of the Decline and Fall of the Roman Empire",
    "author": "Edward Gibbon"
+  },
+  {
+   "id": "edward-lear-nonsense-books",
+   "title": "Nonsense Books",
+   "author": "Edward Lear"
   }
  ],
- "waiting": 71,
- "generated_at": "2026-12-15T13:09:28+00:00"
+ "waiting": 70,
+ "generated_at": "2026-12-15T13:19:39+00:00"
 }
