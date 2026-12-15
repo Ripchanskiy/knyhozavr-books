@@ -3095,6 +3095,15 @@
   "review": true,
   "tag": "edgar-wallace-the-mind-of-mr-j-g-reeder-v1"
  },
+ "edgar-wallace-the-secret-house": {
+  "bytes": 1681903,
+  "chapters": 21,
+  "date": "2026-12-15",
+  "fingerprint": "6dfe22e716d063b3",
+  "rel": "edgar-wallace/the-secret-house",
+  "review": true,
+  "tag": "edgar-wallace-the-secret-house-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
