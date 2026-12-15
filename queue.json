@@ -6,19 +6,19 @@
    "id": "edgar-saltus-short-fiction",
    "title": "Short Fiction",
    "author": "Edgar Saltus",
-   "percent": 4
+   "percent": 0
   },
   {
    "id": "edgar-saltus-the-monster",
    "title": "The Monster",
    "author": "Edgar Saltus",
-   "percent": 15
+   "percent": 66
   },
   {
    "id": "edgar-saltus-the-perfume-of-eros",
    "title": "The Perfume of Eros",
    "author": "Edgar Saltus",
-   "percent": 1
+   "percent": 66
   }
  ],
  "next": [
@@ -173,6 +173,6 @@
    "author": "Edna Ferber"
   }
  ],
- "waiting": 60,
- "generated_at": "2026-12-15T09:48:43+00:00"
+ "waiting": 75,
+ "generated_at": "2026-12-15T10:32:23+00:00"
 }
