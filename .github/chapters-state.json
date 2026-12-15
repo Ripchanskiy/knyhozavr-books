@@ -3032,6 +3032,15 @@
   "review": true,
   "tag": "edgar-wallace-the-crimson-circle-v1"
  },
+ "edgar-wallace-the-four-just-men": {
+  "bytes": 1098048,
+  "chapters": 13,
+  "date": "2026-12-15",
+  "fingerprint": "4e22c3258d6a5f37",
+  "rel": "edgar-wallace/the-four-just-men",
+  "review": true,
+  "tag": "edgar-wallace-the-four-just-men-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
