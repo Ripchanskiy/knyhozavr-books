@@ -3005,6 +3005,15 @@
   "review": true,
   "tag": "edgar-wallace-the-clue-of-the-new-pin-v1"
  },
+ "edgar-wallace-the-council-of-justice": {
+  "bytes": 1320726,
+  "chapters": 16,
+  "date": "2026-12-15",
+  "fingerprint": "15046d8dadf2a434",
+  "rel": "edgar-wallace/the-council-of-justice",
+  "review": true,
+  "tag": "edgar-wallace-the-council-of-justice-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
