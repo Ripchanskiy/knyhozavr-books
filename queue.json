@@ -6,27 +6,22 @@
    "id": "edgar-saltus-short-fiction",
    "title": "Short Fiction",
    "author": "Edgar Saltus",
-   "percent": 18
-  },
-  {
-   "id": "edgar-saltus-the-monster",
-   "title": "The Monster",
-   "author": "Edgar Saltus",
-   "percent": 93
+   "percent": 19
   },
   {
    "id": "edgar-saltus-the-truth-about-tristrem-varick",
    "title": "The Truth About Tristrem Varick",
    "author": "Edgar Saltus",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 19
+  },
   {
    "id": "edgar-wallace-blue-hand",
    "title": "Blue Hand",
-   "author": "Edgar Wallace"
-  },
+   "author": "Edgar Wallace",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "edgar-wallace-kate-plus-10",
    "title": "Kate Plus 10",
@@ -171,8 +166,13 @@
    "id": "edward-bellamy-looking-backward",
    "title": "Looking Backward",
    "author": "Edward Bellamy"
+  },
+  {
+   "id": "edward-bulwer-lytton-the-coming-race",
+   "title": "The Coming Race",
+   "author": "Edward Bulwer-Lytton"
   }
  ],
- "waiting": 74,
- "generated_at": "2026-12-15T10:55:04+00:00"
+ "waiting": 73,
+ "generated_at": "2026-12-15T11:01:29+00:00"
 }
