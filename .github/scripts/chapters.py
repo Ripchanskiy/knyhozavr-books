@@ -306,26 +306,40 @@ READER_JS = r"""
   const KEY = "knyhozavr-reading", KEEP = 20, id = art.dataset.book, n = +art.dataset.chapter, of = +art.dataset.of || 0;
   const paras = [...art.querySelectorAll('[id^="p-"]')];
   let stayed = false; // a glance (opened and closed at once) is not reading
-  const save = () => {
+  const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (_) { return {}; } };
+  const here = () => { // the paragraph being read: the last one that starts above a quarter of the screen
+    const line = innerHeight * 0.25;
+    let i = -1;
+    for (let k = 0; k < paras.length; k++) { if (paras[k].getBoundingClientRect().top <= line) i = k; else break; }
+    return i;
+  };
+  // where the reader is, comparable across chapters: further on is a bigger number
+  const spot = (ch, i) => ch * 1e6 + i;
+  const savedSpot = (r) => r && r.n ? spot(r.n, paras.findIndex((p) => p.id === r.p)) : -1;
+  // `back`: a move back is kept only once the reader stays there (BACK_MS without scrolling): scrolling up to
+  // the menu, or ↑ to the top, on the way home is not where they stopped reading
+  const save = (back) => {
     if (!stayed) return;
-    let all = {};
-    try { all = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (_) {}
-    const line = innerHeight * 0.25; // the paragraph being read: the last one that starts above this line
-    let at = "";
-    for (const p of paras) { if (p.getBoundingClientRect().top <= line) at = p.id; else break; }
+    const all = load(), i = here(), mine = all[id];
+    if (!back && mine && (mine.n > n || (mine.n === n && spot(n, i) < savedSpot(mine)))) return; // behind it
     const room = document.documentElement.scrollHeight - innerHeight;
     const done = room > 0 ? Math.min(1, Math.max(0, scrollY / room)) : 1;
     if (of && n === of && done > 0.97) delete all[id]; // the end of the book: nothing to go on with
-    else all[id] = { path: location.pathname, p: at, n, of, label: art.dataset.label || "", title: art.dataset.title || "",
-      pct: of ? Math.round(100 * (n - 1 + done) / of) : 0, at: Date.now() };
+    else all[id] = { path: location.pathname, p: i >= 0 ? paras[i].id : "", n, of, label: art.dataset.label || "",
+      title: art.dataset.title || "", pct: of ? Math.round(100 * (n - 1 + done) / of) : 0, at: Date.now() };
     for (const k of Object.keys(all).sort((a, b) => all[b].at - all[a].at).slice(KEEP)) delete all[k];
     try { localStorage.setItem(KEY, JSON.stringify(all)); } catch (_) {}
   };
-  let t = 0;
-  addEventListener("scroll", () => { stayed = true; clearTimeout(t); t = setTimeout(save, 1200); }, { passive: true });
-  setTimeout(() => { stayed = true; save(); }, 8000);
-  addEventListener("pagehide", save);
-  document.addEventListener("visibilitychange", () => { if (document.hidden) save(); });
+  const BACK_MS = 6000;
+  let t = 0, tb = 0;
+  addEventListener("scroll", () => {
+    stayed = true;
+    clearTimeout(t); t = setTimeout(() => save(false), 1200);
+    clearTimeout(tb); tb = setTimeout(() => save(true), BACK_MS);
+  }, { passive: true });
+  setTimeout(() => { stayed = true; save(false); }, 8000);
+  addEventListener("pagehide", () => save(false));
+  document.addEventListener("visibilitychange", () => { if (document.hidden) save(false); });
 })();
 (() => { // while scrolling: ↑ to the top when going up, ↓ to the end when going down; gone after a moment of stillness
   const b = document.createElement("button");
