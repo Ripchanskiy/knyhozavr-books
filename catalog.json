@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T22:41:04+00:00",
+ "generated_at": "2026-12-15T22:55:54+00:00",
  "books": [
+  {
+   "id": "edgar-wallace-the-melody-of-death",
+   "version": 1,
+   "tag": "edgar-wallace-the-melody-of-death-v1",
+   "fingerprint": "c3c9210d8947c20c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-wallace-the-melody-of-death-v1",
+   "date": "2026-12-15T22:55:54Z",
+   "title": "Мелодія смерті",
+   "author": "Едґар Воллес",
+   "original": "Edgar Wallace. The Melody of Death",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-wallace/the-melody-of-death",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-melody-of-death-v1/edgar-wallace-the-melody-of-death.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-wallace-the-melody-of-death.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-melody-of-death-v1/edgar-wallace-the-melody-of-death.uk.epub",
+     "size": 592756
+    },
+    {
+     "ext": "md",
+     "name": "edgar-wallace-the-melody-of-death.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-melody-of-death-v1/edgar-wallace-the-melody-of-death.uk.md",
+     "size": 447551
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Ґілберт Стендертон дізнається, що його буркотливий дядько позбавив його спадку, і змушений знайти спосіб забезпечити свою новоспечену дружину з вищого світу. Звільнившись з посади в Міністерстві закордонних справ, він починає цікавитися фондовим ринком і з захопленням стежить за витівками банди злодіїв, які розкривають сейфи. Його дружина непокоїться, коли він часто починає затримуватися допізна, і виявляє незвичайний інтерес до певної музичної мелодії, хоча раніше втратив інтерес до всіх інших своїх музичних захоплень. Яких дивних навичок набув Ґілберт і чи знайде він своє щастя, не вдаючись до злочину?",
+    "«Мелодія смерті» була опублікована 1915 року та екранізована 1922-го."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edgar-wallace-the-mind-of-mr-j-g-reeder",
    "version": 1,
