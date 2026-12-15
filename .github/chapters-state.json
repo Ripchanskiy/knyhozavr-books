@@ -2807,6 +2807,15 @@
   "review": true,
   "tag": "edgar-rice-burroughs-the-cave-girl-v1"
  },
+ "edgar-rice-burroughs-the-chessmen-of-mars": {
+  "bytes": 2212203,
+  "chapters": 25,
+  "date": "2026-12-15",
+  "fingerprint": "d31a1df4e2f11609",
+  "rel": "edgar-rice-burroughs/the-chessmen-of-mars",
+  "review": true,
+  "tag": "edgar-rice-burroughs-the-chessmen-of-mars-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
