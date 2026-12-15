@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "edgar-wallace-the-law-of-the-four-just-men",
-   "title": "The Law of the Four Just Men",
-   "author": "Edgar Wallace",
-   "percent": 93
-  },
-  {
    "id": "edgar-wallace-the-man-who-knew",
    "title": "The Man Who Knew",
    "author": "Edgar Wallace",
-   "percent": 69
+   "percent": 76
   },
   {
    "id": "edgar-wallace-the-melody-of-death",
    "title": "The Melody of Death",
    "author": "Edgar Wallace",
+   "percent": 8
+  },
+  {
+   "id": "edgar-wallace-the-mind-of-mr-j-g-reeder",
+   "title": "The Mind of Mr. J. G. Reeder",
+   "author": "Edgar Wallace",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "edgar-wallace-the-mind-of-mr-j-g-reeder",
-   "title": "The Mind of Mr. J. G. Reeder",
-   "author": "Edgar Wallace"
-  },
   {
    "id": "edgar-wallace-the-secret-house",
    "title": "The Secret House",
@@ -171,8 +166,13 @@
    "id": "elizabeth-von-arnim-elizabeth-and-her-german-gar",
    "title": "Elizabeth and Her German Garden",
    "author": "Elizabeth von Arnim"
+  },
+  {
+   "id": "elizabeth-von-arnim-the-enchanted-april",
+   "title": "The Enchanted April",
+   "author": "Elizabeth von Arnim"
   }
  ],
- "waiting": 59,
- "generated_at": "2026-12-15T21:20:02+00:00"
+ "waiting": 58,
+ "generated_at": "2026-12-15T21:27:03+00:00"
 }
