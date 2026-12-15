@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T08:47:10+00:00",
+ "generated_at": "2026-12-15T08:47:47+00:00",
  "books": [
   {
    "id": "edgar-rice-burroughs-the-son-of-tarzan",
@@ -185,7 +185,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-the-land-that-time-forgot-v1",
    "date": "2026-12-15T06:04:44Z",
    "title": "Земля, яку забув час",
-   "author": "Едґар Райс Берроуз",
+   "author": "Едгар Райс Барроуз",
    "original": "Edgar Rice Burroughs. The Land That Time Forgot",
    "models": "MamayLM 27B",
    "reviewed": 0,
