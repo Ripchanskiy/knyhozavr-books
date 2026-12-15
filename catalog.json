@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T19:48:49+00:00",
+ "generated_at": "2026-12-15T20:11:30+00:00",
  "books": [
+  {
+   "id": "edgar-wallace-the-door-with-seven-locks",
+   "version": 1,
+   "tag": "edgar-wallace-the-door-with-seven-locks-v1",
+   "fingerprint": "7871738c9d826a69",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-wallace-the-door-with-seven-locks-v1",
+   "date": "2026-12-15T20:11:30Z",
+   "title": "Двері з сімома замками",
+   "author": "Едґар Воллес",
+   "original": "Edgar Wallace. The Door with Seven Locks",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-wallace/the-door-with-seven-locks",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-door-with-seven-locks-v1/edgar-wallace-the-door-with-seven-locks.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-wallace-the-door-with-seven-locks.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-door-with-seven-locks-v1/edgar-wallace-the-door-with-seven-locks.uk.epub",
+     "size": 943207
+    },
+    {
+     "ext": "md",
+     "name": "edgar-wallace-the-door-with-seven-locks.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-door-with-seven-locks-v1/edgar-wallace-the-door-with-seven-locks.uk.md",
+     "size": 588129
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Як практичний жарт, суб-інспекторові Діку Мартіну, який ось-ось виходить на пенсію, пропонують знайти викрадену бібліотечну книгу. Незабаром Дік зацікавлюється як самою книгою, так і привабливістю Сибіл, бібліотекарки.",
+    "Тепер, працюючи приватно, Дік приймає завдання, яке вимагає від нього переслідувати невловимого лорда Селфорда по всьому світу, і згодом дивується, виявивши, що його улюблена бібліотекарка є родичкою Селфорда. Події набувають несподіваного повороту, коли експерта з відкривання сейфів убивають після спроби проникнути в родинну крипту Селфордів, і Дік береться за розслідування.",
+    "«Двері з сімома замками» містять головоломку замкненої кімнати, якою прославився Едґар Воллес, але також вирізняються дослідженням концепції природи та виховання."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edgar-wallace-the-four-just-men",
    "version": 1,
