@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T16:48:50+00:00",
+ "generated_at": "2026-12-15T16:58:20+00:00",
  "books": [
+  {
+   "id": "edgar-wallace-the-clue-of-the-new-pin",
+   "version": 1,
+   "tag": "edgar-wallace-the-clue-of-the-new-pin-v1",
+   "fingerprint": "d8c084d043301282",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-wallace-the-clue-of-the-new-pin-v1",
+   "date": "2026-12-15T16:58:20Z",
+   "title": "Зачіпка нової шпильки",
+   "author": "Едґар Воллес",
+   "original": "Edgar Wallace. The Clue of the New Pin",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-wallace/the-clue-of-the-new-pin",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-clue-of-the-new-pin-v1/edgar-wallace-the-clue-of-the-new-pin.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-wallace-the-clue-of-the-new-pin.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-clue-of-the-new-pin-v1/edgar-wallace-the-clue-of-the-new-pin.uk.epub",
+     "size": 985099
+    },
+    {
+     "ext": "md",
+     "name": "edgar-wallace-the-clue-of-the-new-pin.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-clue-of-the-new-pin-v1/edgar-wallace-the-clue-of-the-new-pin.uk.md",
+     "size": 669862
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Таб Голланд, репортер газети і друг місцевого поліційного слідчого, був здивований, дізнавшись, що дядька його сусіда по кімнаті, заможного скнари Джессі Трансмера, знайдено вбитим у підвальному сховищі, замкненому зсередини. Ще більш дивним виявилося те, що Урсула Ардферн, відома акторка і нова знайома Таба, у минулому отримувала фінансову підтримку від жертви вбивства для своїх вистав.",
+    "Хоча він регулярно висвітлював справу для газети, інтерес Таба до неї посилився після того, як і його власну квартиру, і будинок убитого було обшукано.",
+    "Хоча це ще один твір у серії детективних історій Едгара Воллеса про замкнені кімнати, «Підказка нової шпильки» також досліджує твердження різних релігій про їхній ексклюзивний доступ до істини або єдиний шлях до духовності."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edgar-wallace-the-avenger",
    "version": 1,
