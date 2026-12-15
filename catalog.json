@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T08:46:35+00:00",
+ "generated_at": "2026-12-15T08:47:10+00:00",
  "books": [
   {
    "id": "edgar-rice-burroughs-the-son-of-tarzan",
@@ -274,7 +274,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-the-gods-of-mars-v1",
    "date": "2026-12-15T05:37:26Z",
    "title": "Боги Марса",
-   "author": "Едґар Райс Берроуз",
+   "author": "Едгар Райс Барроуз",
    "original": "Edgar Rice Burroughs. The Gods of Mars",
    "models": "MamayLM 27B",
    "reviewed": 0,
@@ -317,7 +317,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-the-chessmen-of-mars-v1",
    "date": "2026-12-15T04:56:58Z",
    "title": "Шахові фігури Марса",
-   "author": "Едгар Райс Барроуз",
+   "author": "Едгар Райс Берроуз",
    "original": "Edgar Rice Burroughs. The Chessmen of Mars",
    "models": "MamayLM 27B",
    "reviewed": 0,
@@ -336,12 +336,6 @@
      "name": "edgar-rice-burroughs-the-chessmen-of-mars.uk.epub",
      "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-the-chessmen-of-mars-v1/edgar-rice-burroughs-the-chessmen-of-mars.uk.epub",
      "size": 730907
-    },
-    {
-     "ext": "md",
-     "name": "edgar-rice-burroughs-the-chessmen-of-mars.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-the-chessmen-of-mars-v1/edgar-rice-burroughs-the-chessmen-of-mars.uk.md",
-     "size": 826030
     }
    ],
    "versions": 1,
