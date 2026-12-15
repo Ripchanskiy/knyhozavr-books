@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T18:35:35+00:00",
+ "generated_at": "2026-12-15T19:28:31+00:00",
  "books": [
+  {
+   "id": "edgar-wallace-the-crimson-circle",
+   "version": 1,
+   "tag": "edgar-wallace-the-crimson-circle-v1",
+   "fingerprint": "9c9df5eb26a859c8",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-wallace-the-crimson-circle-v1",
+   "date": "2026-12-15T19:28:31Z",
+   "title": "Червоне коло",
+   "author": "Едґар Воллес",
+   "original": "Edgar Wallace. The Crimson Circle",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-wallace/the-crimson-circle",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-crimson-circle-v1/edgar-wallace-the-crimson-circle.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-wallace-the-crimson-circle.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-crimson-circle-v1/edgar-wallace-the-crimson-circle.uk.epub",
+     "size": 670971
+    },
+    {
+     "ext": "md",
+     "name": "edgar-wallace-the-crimson-circle.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-crimson-circle-v1/edgar-wallace-the-crimson-circle.uk.md",
+     "size": 620849
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Strange envelopes marked with a crimson circle have started to appear across London: a series of blackmailing letters, each directed at prominent figures in society and communicating the threat of punishment if the demands within aren’t met—a promise that has yielded fatal results for those who have ignored those instructions.",
+    "Despite their best efforts, the police haven’t been able to track down this shadowy cabal of criminals, leaving them without the means to put an end to the terror that has overtaken London and its citizens.",
+    "The lead investigator in the Crimson Circle case, Chief Inspector Parr, finds an unlikely partner in Derrick Yale, an enigmatic detective with a peculiar gift for deduction, after the Circle claims its latest victim: Mr. James Beardmore, found dead in his estate after failing to pay £100,000.",
+    "The search for the killer and any leads that could help bring the Crimson Circle to justice is further complicated by the appearance of Thalia Drummond, a charming young secretary who’s more than she seems …",
+    "Published in 1922, The Crimson Circle became one of Edgar Wallace’s best-known works, and was adapted for film no less than four times."
+   ],
+   "description_lang": "en"
+  },
   {
    "id": "edgar-wallace-the-clue-of-the-twisted-candle",
    "version": 1,
