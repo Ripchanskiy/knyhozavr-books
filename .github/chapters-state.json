@@ -2915,6 +2915,15 @@
   "review": true,
   "tag": "edgar-saltus-mr-incouls-misadventure-v1"
  },
+ "edgar-saltus-the-perfume-of-eros": {
+  "bytes": 1350078,
+  "chapters": 20,
+  "date": "2026-12-15",
+  "fingerprint": "b99fdb746535ca18",
+  "rel": "edgar-saltus/the-perfume-of-eros",
+  "review": true,
+  "tag": "edgar-saltus-the-perfume-of-eros-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
