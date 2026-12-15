@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T08:44:20+00:00",
+ "generated_at": "2026-12-15T08:44:55+00:00",
  "books": [
   {
    "id": "edgar-rice-burroughs-the-son-of-tarzan",
@@ -448,7 +448,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-tarzan-the-untamed-v1",
    "date": "2026-12-15T03:37:10Z",
    "title": "Тарзан нестримний",
-   "author": "Едгар Райс Берроуз",
+   "author": "Едгар Райс Барроуз",
    "original": "Edgar Rice Burroughs. Tarzan the Untamed",
    "models": "MamayLM 27B",
    "reviewed": 0,
