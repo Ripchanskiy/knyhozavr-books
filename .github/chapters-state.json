@@ -2762,6 +2762,15 @@
   "review": true,
   "tag": "edgar-rice-burroughs-tarzan-lord-of-the-jungle-v1"
  },
+ "edgar-rice-burroughs-tarzan-the-terrible": {
+  "bytes": 2383460,
+  "chapters": 27,
+  "date": "2026-12-15",
+  "fingerprint": "5b0c6709ebf15768",
+  "rel": "edgar-rice-burroughs/tarzan-the-terrible",
+  "review": true,
+  "tag": "edgar-rice-burroughs-tarzan-the-terrible-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
