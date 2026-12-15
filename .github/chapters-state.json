@@ -2960,6 +2960,15 @@
   "review": true,
   "tag": "edgar-wallace-kate-plus-10-v1"
  },
+ "edgar-wallace-terror-keep": {
+  "bytes": 1639038,
+  "chapters": 22,
+  "date": "2026-12-15",
+  "fingerprint": "5b64b55dfe15b966",
+  "rel": "edgar-wallace/terror-keep",
+  "review": true,
+  "tag": "edgar-wallace-terror-keep-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
