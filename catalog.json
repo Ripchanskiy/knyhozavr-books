@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T11:31:43+00:00",
+ "generated_at": "2026-12-15T13:09:20+00:00",
  "books": [
+  {
+   "id": "edgar-wallace-kate-plus-10",
+   "version": 1,
+   "tag": "edgar-wallace-kate-plus-10-v1",
+   "fingerprint": "eb5310a50f2f428c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-wallace-kate-plus-10-v1",
+   "date": "2026-12-15T13:09:19Z",
+   "title": "Кейт плюс 10",
+   "author": "Едґар Воллес",
+   "original": "Edgar Wallace. Kate Plus 10",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-wallace/kate-plus-10",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-kate-plus-10-v1/edgar-wallace-kate-plus-10.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-wallace-kate-plus-10.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-kate-plus-10-v1/edgar-wallace-kate-plus-10.uk.epub",
+     "size": 465871
+    },
+    {
+     "ext": "md",
+     "name": "edgar-wallace-kate-plus-10.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-kate-plus-10-v1/edgar-wallace-kate-plus-10.uk.md",
+     "size": 497316
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Scotland Yard Inspector Michael Pretherston has been called to attend a case of missing jewelry at Lord Flanborough’s home. While investigating, Inspector Pretherston comes across a familiar face—and an intriguing mystery to challenge his skills and intellect: a woman by the name of Katharine Westhanger.",
+    "Kate has been a person of interest in various capers across Europe despite her innocent looks and charming personality. The use of a false identity is unlikely to be an attempt to distance herself from the tainted reputation of the Westhanger name, but what lies behind her latest appearance in London and recent association with the rich and powerful?",
+    "Inspector Pretherston is certain that the Crime Street gang is scheming again, and intends to find out what their next target could be. Meanwhile, Kate discovers new thrills in her multiple encounters with Michael, playing a mischievous game of cat and mouse that mixes crime, romance, and a battle of wits and opposing personalities.",
+    "Published in 1917, Kate Plus 10 was adapted into a motion picture of the same name in 1938, and later became the basis for the film The Trygon Factor."
+   ],
+   "description_lang": "en"
+  },
   {
    "id": "edgar-saltus-the-truth-about-tristrem-varick",
    "version": 1,
