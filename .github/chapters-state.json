@@ -3113,6 +3113,15 @@
   "review": true,
   "tag": "edgar-wallace-the-three-just-men-v1"
  },
+ "edison-marshall-shepherds-of-the-wild": {
+  "bytes": 2127838,
+  "chapters": 31,
+  "date": "2026-12-15",
+  "fingerprint": "a29e3f405d6f6a13",
+  "rel": "edison-marshall/shepherds-of-the-wild",
+  "review": true,
+  "tag": "edison-marshall-shepherds-of-the-wild-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
