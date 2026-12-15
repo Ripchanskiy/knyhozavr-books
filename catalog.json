@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T03:59:54+00:00",
+ "generated_at": "2026-12-15T04:49:03+00:00",
  "books": [
+  {
+   "id": "edgar-rice-burroughs-the-cave-girl",
+   "version": 1,
+   "tag": "edgar-rice-burroughs-the-cave-girl-v1",
+   "fingerprint": "8a31d8093ebaca34",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-the-cave-girl-v1",
+   "date": "2026-12-15T04:49:03Z",
+   "title": "Печерна дівчина",
+   "author": "Едґар Райс Берроуз",
+   "original": "Edgar Rice Burroughs. The Cave Girl",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-rice-burroughs/the-cave-girl",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-the-cave-girl-v1/edgar-rice-burroughs-the-cave-girl.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-rice-burroughs-the-cave-girl.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-the-cave-girl-v1/edgar-rice-burroughs-the-cave-girl.uk.epub",
+     "size": 604700
+    },
+    {
+     "ext": "md",
+     "name": "edgar-rice-burroughs-the-cave-girl.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-the-cave-girl-v1/edgar-rice-burroughs-the-cave-girl.uk.md",
+     "size": 650765
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Waldo Emerson Smith-Jones is the sheltered, overly educated son of a prominent Boston family. During a voyage to the South Seas, he’s swept overboard, becoming a castaway on a secluded island. He soon becomes enamored with a local woman, and must learn how to survive in the harsh, uncivilized island environment before he can return to civilization.",
+    "Like other Edgar Rice Burroughs works, The Cave Girl was first serialized in periodicals before being published as a single volume. The first part of the story was titled “The Cave Girl” and was serialized in All-Story in 1913; the second part, titled “The Cave Man,” was serialized in All-Story Weekly in 1917."
+   ],
+   "description_lang": "en"
+  },
   {
    "id": "edgar-rice-burroughs-the-beasts-of-tarzan",
    "version": 1,
