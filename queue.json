@@ -6,13 +6,13 @@
    "id": "edgar-rice-burroughs-the-return-of-tarzan",
    "title": "The Return of Tarzan",
    "author": "Edgar Rice Burroughs",
-   "percent": 86
+   "percent": 87
   },
   {
    "id": "edgar-rice-burroughs-the-warlord-of-mars",
    "title": "The Warlord of Mars",
    "author": "Edgar Rice Burroughs",
-   "percent": 31
+   "percent": 32
   },
   {
    "id": "edgar-rice-burroughs-thuvia-maid-of-mars",
@@ -139,5 +139,5 @@
   }
  ],
  "waiting": 23,
- "generated_at": "2026-12-15T08:42:22+00:00"
+ "generated_at": "2026-12-15T08:42:52+00:00"
 }
