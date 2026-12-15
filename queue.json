@@ -6,27 +6,22 @@
    "id": "edgar-saltus-short-fiction",
    "title": "Short Fiction",
    "author": "Edgar Saltus",
-   "percent": 61
+   "percent": 67
   },
   {
    "id": "edgar-wallace-room-13",
    "title": "Room 13",
    "author": "Edgar Wallace",
-   "percent": 67
+   "percent": 92
   },
-  {
-   "id": "edgar-wallace-terror-keep",
-   "title": "Terror Keep",
-   "author": "Edgar Wallace",
-   "percent": 69
-  }
- ],
- "next": [
   {
    "id": "edgar-wallace-the-avenger",
    "title": "The Avenger",
-   "author": "Edgar Wallace"
-  },
+   "author": "Edgar Wallace",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "edgar-wallace-the-clue-of-the-new-pin",
    "title": "The Clue of the New Pin",
@@ -171,8 +166,13 @@
    "id": "edward-lear-nonsense-books",
    "title": "Nonsense Books",
    "author": "Edward Lear"
+  },
+  {
+   "id": "edward-payson-roe-barriers-burned-away",
+   "title": "Barriers Burned Away",
+   "author": "Edward Payson Roe"
   }
  ],
- "waiting": 70,
- "generated_at": "2026-12-15T14:22:30+00:00"
+ "waiting": 69,
+ "generated_at": "2026-12-15T14:51:17+00:00"
 }
