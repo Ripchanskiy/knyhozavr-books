@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T21:19:53+00:00",
+ "generated_at": "2026-12-15T21:26:54+00:00",
  "books": [
+  {
+   "id": "edgar-wallace-the-law-of-the-four-just-men",
+   "version": 1,
+   "tag": "edgar-wallace-the-law-of-the-four-just-men-v1",
+   "fingerprint": "87c519df7db00833",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-wallace-the-law-of-the-four-just-men-v1",
+   "date": "2026-12-15T21:26:53Z",
+   "title": "Закон чотирьох справедливих чоловіків",
+   "author": "Едґар Воллес",
+   "original": "Edgar Wallace. The Law of the Four Just Men",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-wallace/the-law-of-the-four-just-men",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-law-of-the-four-just-men-v1/edgar-wallace-the-law-of-the-four-just-men.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-wallace-the-law-of-the-four-just-men.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-law-of-the-four-just-men-v1/edgar-wallace-the-law-of-the-four-just-men.uk.epub",
+     "size": 720605
+    },
+    {
+     "ext": "md",
+     "name": "edgar-wallace-the-law-of-the-four-just-men.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-law-of-the-four-just-men-v1/edgar-wallace-the-law-of-the-four-just-men.uk.md",
+     "size": 530649
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "A group of wealthy vigilantes known as The Four Just Men are famous for their ability to punish criminals that have evaded the authorities.",
+    "In this collection of short stories, the Just Men set their sights not only on murderers, kidnappers, and embezzlers, but also on those wrongfully convicted. Often the pursuits of the Just Men require the unwitting assistance of the Assistant Commissioner of Scotland Yard.",
+    "The ten short stories in this collection were originally published separately in The Strand Magazine and the The Novel Magazine in 1921."
+   ],
+   "description_lang": "en"
+  },
   {
    "id": "edgar-wallace-the-just-men-of-cordova",
    "version": 1,
