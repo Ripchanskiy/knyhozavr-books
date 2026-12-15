@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T09:30:31+00:00",
+ "generated_at": "2026-12-15T09:37:02+00:00",
  "books": [
+  {
+   "id": "edgar-saltus-mr-incouls-misadventure",
+   "version": 1,
+   "tag": "edgar-saltus-mr-incouls-misadventure-v1",
+   "fingerprint": "fd0459f333cfb745",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-saltus-mr-incouls-misadventure-v1",
+   "date": "2026-12-15T09:37:02Z",
+   "title": "Нещастя містера Інкола",
+   "author": "Едґар Солтус",
+   "original": "Edgar Saltus. Mr. Incoul’s Misadventure",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-saltus/mr-incouls-misadventure",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-saltus-mr-incouls-misadventure-v1/edgar-saltus-mr-incouls-misadventure.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-saltus-mr-incouls-misadventure.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-saltus-mr-incouls-misadventure-v1/edgar-saltus-mr-incouls-misadventure.uk.epub",
+     "size": 513649
+    },
+    {
+     "ext": "md",
+     "name": "edgar-saltus-mr-incouls-misadventure.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-saltus-mr-incouls-misadventure-v1/edgar-saltus-mr-incouls-misadventure.uk.md",
+     "size": 394049
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Після раптової, передчасної смерті дружини заможний містер Інкоул робить пропозицію міс Мейді Бархайт: «Вийди за мене заміж, і тобі більше ніколи нічого не бракуватиме». Молода Мейда, під тиском матері та перед перспективою стати служницею, неохоче погоджується, за умови, що вони житимуть так, ніби не одружені, — як брат і сестра, — доки не відчують, що кожен з них знайшов себе.",
+    "Вони одружуються на цих умовах і вирушають у весільну подорож Європою. Але щойно Мейда починає звикати до цих незвичайних обставин, трапляється несподіване: на кориді в Іспанії з’являється її колишній коханий, який знову намагається привернути її увагу. Містер Інкоул залишається блаженно не обізнаним про цей розвиток подій. Чи справді?",
+    "У «Невдачі містера Інкола», своєму першому опублікованому художньому творі, Едґар Солтус ерудовано застосовує дошкульний песимізм, який раніше досліджував у своїх філософських працях «Філософія розчарування» та «Анатомія заперечення»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edgar-rice-burroughs-the-warlord-of-mars",
    "version": 1,
