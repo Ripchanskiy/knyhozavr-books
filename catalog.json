@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T14:51:09+00:00",
+ "generated_at": "2026-12-15T15:00:07+00:00",
  "books": [
+  {
+   "id": "edgar-wallace-room-13",
+   "version": 1,
+   "tag": "edgar-wallace-room-13-v1",
+   "fingerprint": "69381d296a9e0ade",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-wallace-room-13-v1",
+   "date": "2026-12-15T15:00:06Z",
+   "title": "Кімната 13",
+   "author": "Едґар Воллес",
+   "original": "Edgar Wallace. Room 13",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-wallace/room-13",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-room-13-v1/edgar-wallace-room-13.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-wallace-room-13.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-room-13-v1/edgar-wallace-room-13.uk.epub",
+     "size": 804696
+    },
+    {
+     "ext": "md",
+     "name": "edgar-wallace-room-13.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-room-13-v1/edgar-wallace-room-13.uk.md",
+     "size": 571301
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Провівши майже три роки у в’язниці, Джонні Ґрей виходить на волю, щоб з гіркотою дізнатися, що його кохана під тиском батька, давнього друга, вийшла заміж за іншого. Незабаром Джонні з’ясовує, що наречений насправді є підозрюваним фальшивомонетником і сином відомого злочинця, який замислив зганьбити його друга, викривши його ганебне минуле.",
+    "Джонні сповнений рішучості зірвати змову й віддати фальшивомонетника та його батька правосуддю, але спочатку йому потрібно врятувати молоду дружину. На подив, слід приводить Джонні назад до в’язниці.",
+    "Опублікований у 1924 році, роман «Кімната 13» був екранізований у 1938 та 1964 роках."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edgar-wallace-terror-keep",
    "version": 1,
