@@ -3005,6 +3005,15 @@
   "review": true,
   "tag": "edgar-wallace-the-clue-of-the-new-pin-v1"
  },
+ "edgar-wallace-the-clue-of-the-twisted-candle": {
+  "bytes": 1747253,
+  "chapters": 23,
+  "date": "2026-12-15",
+  "fingerprint": "7a96e2058309566d",
+  "rel": "edgar-wallace/the-clue-of-the-twisted-candle",
+  "review": true,
+  "tag": "edgar-wallace-the-clue-of-the-twisted-candle-v1"
+ },
  "edgar-wallace-the-council-of-justice": {
   "bytes": 1320726,
   "chapters": 16,
