@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T08:41:03+00:00",
+ "generated_at": "2026-12-15T08:41:38+00:00",
  "books": [
   {
    "id": "edgar-rice-burroughs-the-son-of-tarzan",
@@ -712,7 +712,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-tarzan-and-the-ant-men-v1",
    "date": "2026-12-15T00:26:49Z",
    "title": "Тарзан і мурашині люди",
-   "author": "Едгар Райс Берроуз",
+   "author": "Едгар Райс Барроуз",
    "original": "Edgar Rice Burroughs. Tarzan and the Ant Men",
    "models": "MamayLM 27B",
    "reviewed": 0,
