@@ -2915,6 +2915,15 @@
   "review": true,
   "tag": "edgar-saltus-mr-incouls-misadventure-v1"
  },
+ "edgar-saltus-the-monster": {
+  "bytes": 1166954,
+  "chapters": 13,
+  "date": "2026-12-15",
+  "fingerprint": "ee29941eac896527",
+  "rel": "edgar-saltus/the-monster",
+  "review": true,
+  "tag": "edgar-saltus-the-monster-v1"
+ },
  "edgar-saltus-the-perfume-of-eros": {
   "bytes": 1350078,
   "chapters": 20,
