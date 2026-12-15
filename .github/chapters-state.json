@@ -2753,6 +2753,15 @@
   "review": true,
   "tag": "edgar-rice-burroughs-tarzan-and-the-jewels-of-op-v1"
  },
+ "edgar-rice-burroughs-tarzan-lord-of-the-jungle": {
+  "bytes": 1934986,
+  "chapters": 24,
+  "date": "2026-12-15",
+  "fingerprint": "131431e9f06786bb",
+  "rel": "edgar-rice-burroughs/tarzan-lord-of-the-jungle",
+  "review": true,
+  "tag": "edgar-rice-burroughs-tarzan-lord-of-the-jungle-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
