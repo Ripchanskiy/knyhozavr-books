@@ -6,27 +6,22 @@
    "id": "edgar-rice-burroughs-the-land-that-time-forgot",
    "title": "The Land That Time Forgot",
    "author": "Edgar Rice Burroughs",
-   "percent": 64
-  },
-  {
-   "id": "edgar-rice-burroughs-the-master-mind-of-mars",
-   "title": "The Master Mind of Mars",
-   "author": "Edgar Rice Burroughs",
-   "percent": 86
+   "percent": 73
   },
   {
    "id": "edgar-rice-burroughs-the-moon-maid",
    "title": "The Moon Maid",
    "author": "Edgar Rice Burroughs",
+   "percent": 7
+  },
+  {
+   "id": "edgar-rice-burroughs-the-mucker",
+   "title": "The Mucker",
+   "author": "Edgar Rice Burroughs",
    "percent": 0
   }
  ],
  "next": [
-  {
-   "id": "edgar-rice-burroughs-the-mucker",
-   "title": "The Mucker",
-   "author": "Edgar Rice Burroughs"
-  },
   {
    "id": "edgar-rice-burroughs-the-outlaw-of-torn",
    "title": "The Outlaw of Torn",
@@ -168,6 +163,6 @@
    "author": "Edgar Wallace"
   }
  ],
- "waiting": 29,
- "generated_at": "2026-12-15T05:37:33+00:00"
+ "waiting": 28,
+ "generated_at": "2026-12-15T05:44:09+00:00"
 }
