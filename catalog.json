@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T08:43:48+00:00",
+ "generated_at": "2026-12-15T08:44:20+00:00",
  "books": [
   {
    "id": "edgar-rice-burroughs-the-son-of-tarzan",
@@ -535,7 +535,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-tarzan-the-terrible-v1",
    "date": "2026-12-15T02:41:32Z",
    "title": "Тарзан Жахливий",
-   "author": "Едгар Райс Берроуз",
+   "author": "Едгар Райс Барроуз",
    "original": "Edgar Rice Burroughs. Tarzan the Terrible",
    "models": "MamayLM 27B",
    "reviewed": 0,
