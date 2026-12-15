@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T05:44:03+00:00",
+ "generated_at": "2026-12-15T06:04:44+00:00",
  "books": [
+  {
+   "id": "edgar-rice-burroughs-the-land-that-time-forgot",
+   "version": 1,
+   "tag": "edgar-rice-burroughs-the-land-that-time-forgot-v1",
+   "fingerprint": "aec6dc9abc971a85",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-the-land-that-time-forgot-v1",
+   "date": "2026-12-15T06:04:44Z",
+   "title": "Земля, яку забув час",
+   "author": "Едґар Райс Берроуз",
+   "original": "Edgar Rice Burroughs. The Land That Time Forgot",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-rice-burroughs/the-land-that-time-forgot",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-the-land-that-time-forgot-v1/edgar-rice-burroughs-the-land-that-time-forgot.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-rice-burroughs-the-land-that-time-forgot.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-the-land-that-time-forgot-v1/edgar-rice-burroughs-the-land-that-time-forgot.uk.epub",
+     "size": 835754
+    },
+    {
+     "ext": "md",
+     "name": "edgar-rice-burroughs-the-land-that-time-forgot.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-the-land-that-time-forgot-v1/edgar-rice-burroughs-the-land-that-time-forgot.uk.md",
+     "size": 1032855
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "The Land That Time Forgot opens with the discovery near Greenland of a floating thermos flask containing a manuscript by castaway Tyler Bowen, Jr. The document recounts a series of adventures that starts with a sea battle against a German U-boat and ends on a mysterious island populated by hostile prehistoric animals and people.",
+    "The second part of the book, “The People That Time Forgot,” continues the story with the tale of Tom Billings, who has been sent on a mission to rescue Bowen after his manuscript was discovered. He flies solo over the mountainous cliffs that encircle the island and is attacked by a monstrous flying reptile, forcing him to crash-land. Billings then attempts to make his way on foot back to the rest of his party while contending with dangerous inhabitants from different stages of human development.",
+    "The final installment of the story, “Out of Time’s Abyss,” reveals what happened to Bradley, a crew member who was sent on a scouting expedition earlier in the story and was never heard from again.",
+    "This trilogy of short novels was originally published serially in 1918 in Blue Book Magazine. In 1924 they were published in a single volume by A. C. McClurg. The Burroughs fan community seems to fall into two camps about whether the story comprises three separate novellas, or whether it’s a single novel divided into three parts. This Standard Ebooks edition follows the 1924 edition in combining the three into a single novel."
+   ],
+   "description_lang": "en"
+  },
   {
    "id": "edgar-rice-burroughs-the-master-mind-of-mars",
    "version": 1,
