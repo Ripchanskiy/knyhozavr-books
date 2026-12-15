@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T08:47:47+00:00",
+ "generated_at": "2026-12-15T08:48:19+00:00",
  "books": [
   {
    "id": "edgar-rice-burroughs-the-son-of-tarzan",
@@ -230,7 +230,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-the-master-mind-of-mars-v1",
    "date": "2026-12-15T05:44:02Z",
    "title": "Мозок Марса",
-   "author": "Едґар Райс Берроуз",
+   "author": "Едгар Райс Барроуз",
    "original": "Edgar Rice Burroughs. The Master Mind of Mars",
    "models": "MamayLM 27B",
    "reviewed": 0,
