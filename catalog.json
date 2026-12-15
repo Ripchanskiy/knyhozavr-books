@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T11:01:21+00:00",
+ "generated_at": "2026-12-15T11:31:43+00:00",
  "books": [
+  {
+   "id": "edgar-saltus-the-truth-about-tristrem-varick",
+   "version": 1,
+   "tag": "edgar-saltus-the-truth-about-tristrem-varick-v1",
+   "fingerprint": "e77e2953123af783",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-saltus-the-truth-about-tristrem-varick-v1",
+   "date": "2026-12-15T11:31:43Z",
+   "title": "Правда про Трістрема Варіка",
+   "author": "Едґар Солтус",
+   "original": "Edgar Saltus. The Truth About Tristrem Varick",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-saltus/the-truth-about-tristrem-varick",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-saltus-the-truth-about-tristrem-varick-v1/edgar-saltus-the-truth-about-tristrem-varick.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-saltus-the-truth-about-tristrem-varick.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-saltus-the-truth-about-tristrem-varick-v1/edgar-saltus-the-truth-about-tristrem-varick.uk.epub",
+     "size": 703901
+    },
+    {
+     "ext": "md",
+     "name": "edgar-saltus-the-truth-about-tristrem-varick.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-saltus-the-truth-about-tristrem-varick-v1/edgar-saltus-the-truth-about-tristrem-varick.uk.md",
+     "size": 403207
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Після того, як проґавив спадок у сім мільйонів доларів і повернув його через суд, хто б віддав ці гроші? Трістрем Варік. Цей праведний та ідеалістичний молодий житель Нью-Йорка — взірець доброти.",
+    "Повернувшись додому після подорожі Європою в юнацькі роки, Трістрем шалено закохується у Віолу Рарітан, чарівну, але розчаровану в житті й байдужу співачку-початківцю. Віола спочатку відкидає його залицяння, але потім несподівано передумує, щоб так само раптово розірвати заручини і зникнути. Переконаний, що в основі її зникнення лежить непорозуміння, Трістрем вирушає на її пошуки."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edgar-saltus-the-monster",
    "version": 1,
