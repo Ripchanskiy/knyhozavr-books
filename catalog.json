@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T13:19:31+00:00",
+ "generated_at": "2026-12-15T14:51:09+00:00",
  "books": [
+  {
+   "id": "edgar-wallace-terror-keep",
+   "version": 1,
+   "tag": "edgar-wallace-terror-keep-v1",
+   "fingerprint": "5b64b55dfe15b966",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-wallace-terror-keep-v1",
+   "date": "2026-12-15T14:51:08Z",
+   "title": "Терор-Кіп",
+   "author": "Едґар Воллес",
+   "original": "Edgar Wallace. Terror Keep",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-wallace/terror-keep",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-terror-keep-v1/edgar-wallace-terror-keep.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-wallace-terror-keep.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-terror-keep-v1/edgar-wallace-terror-keep.uk.epub",
+     "size": 605754
+    },
+    {
+     "ext": "md",
+     "name": "edgar-wallace-terror-keep.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-terror-keep-v1/edgar-wallace-terror-keep.uk.md",
+     "size": 524110
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Пан Дж. Ґ. Рі́дер, співробітник Департаменту публічних звинувачень, здобув репутацію фахівця, який розв’язує складні кримінальні справи завдяки своєму унікальному розумінню людської природи, що він називає «злочинним розумом». Після того як з в’язниці тікає сумнозвісний грабіжник банків і вбивця, пан Рі́дер мусить помірятися силами з Божевільним Джоном Флеком, «найхитрішим злодієм у світі», який раніше присягнувся вбити знаменитого детектива в помсту за своє ув’язнення.",
+    "Кохана Рідера, Марґарет Белман, отримує вигідну пропозицію роботи в ексклюзивному заміському готелі, розташованому у відомому замку Лармс-Кіп. Поки Рі́дер переслідує кілька зачіпок щодо місця перебування Флека, він з’ясовує, що нова посада Марґарет є частиною плану Флека з помсти. Коли Рі́дер поспішає до Лармс-Кіп, щоб убезпечити Марґарет, він з подивом виявляє, що Божевільний Джон на крок попереду.",
+    "«Замок жаху», виданий 1927 року, став третьою книгою, в якій фігурує відповідь Едґара Воллеса на Шерлока Голмса."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edgar-wallace-blue-hand",
    "version": 1,
