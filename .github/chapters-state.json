@@ -2789,6 +2789,15 @@
   "review": true,
   "tag": "edgar-rice-burroughs-tarzan-the-untamed-v1"
  },
+ "edgar-rice-burroughs-the-beasts-of-tarzan": {
+  "bytes": 1700699,
+  "chapters": 21,
+  "date": "2026-12-15",
+  "fingerprint": "dcb3e07cc8df08ed",
+  "rel": "edgar-rice-burroughs/the-beasts-of-tarzan",
+  "review": true,
+  "tag": "edgar-rice-burroughs-the-beasts-of-tarzan-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
