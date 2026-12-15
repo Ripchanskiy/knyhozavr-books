@@ -6,27 +6,22 @@
    "id": "edgar-rice-burroughs-thuvia-maid-of-mars",
    "title": "Thuvia, Maid of Mars",
    "author": "Edgar Rice Burroughs",
-   "percent": 75
-  },
-  {
-   "id": "edgar-saltus-mr-incouls-misadventure",
-   "title": "Mr. Incoul’s Misadventure",
-   "author": "Edgar Saltus",
    "percent": 84
   },
   {
    "id": "edgar-saltus-short-fiction",
    "title": "Short Fiction",
    "author": "Edgar Saltus",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 1
+  },
   {
    "id": "edgar-saltus-the-monster",
    "title": "The Monster",
-   "author": "Edgar Saltus"
-  },
+   "author": "Edgar Saltus",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "edgar-saltus-the-perfume-of-eros",
    "title": "The Perfume of Eros",
@@ -171,8 +166,13 @@
    "id": "edmund-spenser-the-faerie-queene",
    "title": "The Faerie Queene",
    "author": "Edmund Spenser"
+  },
+  {
+   "id": "edna-ferber-cimarron",
+   "title": "Cimarron",
+   "author": "Edna Ferber"
   }
  ],
- "waiting": 62,
- "generated_at": "2026-12-15T09:30:41+00:00"
+ "waiting": 61,
+ "generated_at": "2026-12-15T09:37:10+00:00"
 }
