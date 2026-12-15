@@ -2726,6 +2726,15 @@
   "review": true,
   "tag": "edgar-rice-burroughs-pirates-of-venus-v1"
  },
+ "edgar-rice-burroughs-tarzan-and-the-ant-men": {
+  "bytes": 1988978,
+  "chapters": 22,
+  "date": "2026-12-15",
+  "fingerprint": "45a2b34c2f6e0ce8",
+  "rel": "edgar-rice-burroughs/tarzan-and-the-ant-men",
+  "review": true,
+  "tag": "edgar-rice-burroughs-tarzan-and-the-ant-men-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
