@@ -12,7 +12,7 @@
    "id": "edgar-rice-burroughs-the-warlord-of-mars",
    "title": "The Warlord of Mars",
    "author": "Edgar Rice Burroughs",
-   "percent": 42
+   "percent": 43
   },
   {
    "id": "edgar-rice-burroughs-thuvia-maid-of-mars",
@@ -139,5 +139,5 @@
   }
  ],
  "waiting": 23,
- "generated_at": "2026-12-15T08:49:57+00:00"
+ "generated_at": "2026-12-15T08:50:25+00:00"
 }
