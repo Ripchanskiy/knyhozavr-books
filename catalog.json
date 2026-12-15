@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T00:56:43+00:00",
+ "generated_at": "2026-12-15T01:08:23+00:00",
  "books": [
+  {
+   "id": "edgar-rice-burroughs-tarzan-and-the-golden-lion",
+   "version": 1,
+   "tag": "edgar-rice-burroughs-tarzan-and-the-golden-lion-v1",
+   "fingerprint": "1031a57e42a17f97",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-tarzan-and-the-golden-lion-v1",
+   "date": "2026-12-15T01:08:23Z",
+   "title": "Тарзан і Золотий Лев",
+   "author": "Едгар Райс Берроуз",
+   "original": "Edgar Rice Burroughs. Tarzan and the Golden Lion",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-rice-burroughs/tarzan-and-the-golden-lion",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-tarzan-and-the-golden-lion-v1/edgar-rice-burroughs-tarzan-and-the-golden-lion.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-rice-burroughs-tarzan-and-the-golden-lion.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-tarzan-and-the-golden-lion-v1/edgar-rice-burroughs-tarzan-and-the-golden-lion.uk.epub",
+     "size": 702215
+    },
+    {
+     "ext": "md",
+     "name": "edgar-rice-burroughs-tarzan-and-the-golden-lion.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-tarzan-and-the-golden-lion-v1/edgar-rice-burroughs-tarzan-and-the-golden-lion.uk.md",
+     "size": 743721
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Tarzan, the legendary ape-man living in the African jungle, adopts the orphaned lion cub Jad-bal-ja, raising him to become a powerful and loyal companion. Meanwhile, a former housemaid of his devises a scheme to steal the treasures of the lost city of Opar. She engages a Tarzan lookalike to deceive the high priestess of Opar, Queen La, and gain access to the city’s vaults.",
+    "Tarzan and the Golden Lion first appeared as a serial in Argosy All-Story Weekly in 1922, and was then published as a novel by A. C. McClurg & Co. in March 1923."
+   ],
+   "description_lang": "en"
+  },
   {
    "id": "edgar-rice-burroughs-tarzan-and-the-jewels-of-op",
    "version": 1,
