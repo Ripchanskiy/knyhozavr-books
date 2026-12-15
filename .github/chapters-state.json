@@ -2780,6 +2780,15 @@
   "review": true,
   "tag": "edgar-rice-burroughs-tarzan-the-terrible-v1"
  },
+ "edgar-rice-burroughs-tarzan-the-untamed": {
+  "bytes": 2482328,
+  "chapters": 24,
+  "date": "2026-12-15",
+  "fingerprint": "1fed6576bf81d6e6",
+  "rel": "edgar-rice-burroughs/tarzan-the-untamed",
+  "review": true,
+  "tag": "edgar-rice-burroughs-tarzan-the-untamed-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
