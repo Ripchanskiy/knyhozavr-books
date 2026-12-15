@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T06:04:44+00:00",
+ "generated_at": "2026-12-15T07:23:49+00:00",
  "books": [
+  {
+   "id": "edgar-rice-burroughs-the-outlaw-of-torn",
+   "version": 1,
+   "tag": "edgar-rice-burroughs-the-outlaw-of-torn-v1",
+   "fingerprint": "acf4122cffe879cb",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-the-outlaw-of-torn-v1",
+   "date": "2026-12-15T07:23:49Z",
+   "title": "Вигнанець із Торна",
+   "author": "Едгар Райс Берроуз",
+   "original": "Edgar Rice Burroughs. The Outlaw of Torn",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-rice-burroughs/the-outlaw-of-torn",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-the-outlaw-of-torn-v1/edgar-rice-burroughs-the-outlaw-of-torn.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-rice-burroughs-the-outlaw-of-torn.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-the-outlaw-of-torn-v1/edgar-rice-burroughs-the-outlaw-of-torn.uk.epub",
+     "size": 758588
+    },
+    {
+     "ext": "md",
+     "name": "edgar-rice-burroughs-the-outlaw-of-torn.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-the-outlaw-of-torn-v1/edgar-rice-burroughs-the-outlaw-of-torn.uk.md",
+     "size": 616611
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У XIII столітті в Англії Норман із Торна навчається у свого батька, французького майстра фехтування, який плекає образу, мистецтву володіння мечем — і ненависті до англійців. Він також знайомиться зі священиком отцем Клодом, який навчає його поважати бідних і слабких. Досягнувши повноліття, він стає відомим як «Диявол із Торна», могутнім ватажком загону розбійників, що тероризує знать і захищає бідних. Але з ростом його слави та коли він закохується в дочку графа, він дедалі більше сумнівається у своїх діях.",
+    "«Розбійник із Торна» — один із двох історичних романів, які написав Едгар Райс Берроуз, і єдиний, опублікований за його життя."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edgar-rice-burroughs-the-land-that-time-forgot",
    "version": 1,
