@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T08:37:42+00:00",
+ "generated_at": "2026-12-15T08:38:15+00:00",
  "books": [
   {
    "id": "edgar-rice-burroughs-the-mucker",
@@ -976,7 +976,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-a-princess-of-mars-v1",
    "date": "2026-12-14T22:09:56Z",
    "title": "Принцеса Марса",
-   "author": "Едґар Райс Берроуз",
+   "author": "Едгар Райс Барроуз",
    "original": "Edgar Rice Burroughs. A Princess of Mars",
    "models": "MamayLM 27B",
    "reviewed": 0,
