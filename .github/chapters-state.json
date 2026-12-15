@@ -2735,6 +2735,15 @@
   "review": true,
   "tag": "edgar-rice-burroughs-tarzan-and-the-ant-men-v1"
  },
+ "edgar-rice-burroughs-tarzan-and-the-golden-lion": {
+  "bytes": 1957795,
+  "chapters": 21,
+  "date": "2026-12-15",
+  "fingerprint": "1031a57e42a17f97",
+  "rel": "edgar-rice-burroughs/tarzan-and-the-golden-lion",
+  "review": true,
+  "tag": "edgar-rice-burroughs-tarzan-and-the-golden-lion-v1"
+ },
  "edgar-rice-burroughs-tarzan-and-the-jewels-of-op": {
   "bytes": 1853653,
   "chapters": 24,
