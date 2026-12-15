@@ -6,27 +6,22 @@
    "id": "edgar-rice-burroughs-tarzan-of-the-apes",
    "title": "Tarzan of the Apes",
    "author": "Edgar Rice Burroughs",
-   "percent": 52
-  },
-  {
-   "id": "edgar-rice-burroughs-tarzan-the-terrible",
-   "title": "Tarzan the Terrible",
-   "author": "Edgar Rice Burroughs",
-   "percent": 66
+   "percent": 74
   },
   {
    "id": "edgar-rice-burroughs-tarzan-the-untamed",
    "title": "Tarzan the Untamed",
    "author": "Edgar Rice Burroughs",
+   "percent": 37
+  },
+  {
+   "id": "edgar-rice-burroughs-the-beasts-of-tarzan",
+   "title": "The Beasts of Tarzan",
+   "author": "Edgar Rice Burroughs",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "edgar-rice-burroughs-the-beasts-of-tarzan",
-   "title": "The Beasts of Tarzan",
-   "author": "Edgar Rice Burroughs"
-  },
   {
    "id": "edgar-rice-burroughs-the-cave-girl",
    "title": "The Cave Girl",
@@ -171,8 +166,13 @@
    "id": "edgar-wallace-the-just-men-of-cordova",
    "title": "The Just Men of Cordova",
    "author": "Edgar Wallace"
+  },
+  {
+   "id": "edgar-wallace-the-law-of-the-four-just-men",
+   "title": "The Law of the Four Just Men",
+   "author": "Edgar Wallace"
   }
  ],
- "waiting": 36,
- "generated_at": "2026-12-15T02:10:15+00:00"
+ "waiting": 35,
+ "generated_at": "2026-12-15T02:41:39+00:00"
 }
