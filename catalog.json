@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T10:54:54+00:00",
+ "generated_at": "2026-12-15T11:01:21+00:00",
  "books": [
+  {
+   "id": "edgar-saltus-the-monster",
+   "version": 1,
+   "tag": "edgar-saltus-the-monster-v1",
+   "fingerprint": "ee29941eac896527",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-saltus-the-monster-v1",
+   "date": "2026-12-15T11:01:21Z",
+   "title": "Потвора",
+   "author": "Едґар Солтус",
+   "original": "Edgar Saltus. The Monster",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-saltus/the-monster",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-saltus-the-monster-v1/edgar-saltus-the-monster.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-saltus-the-monster.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-saltus-the-monster-v1/edgar-saltus-the-monster.uk.epub",
+     "size": 513590
+    },
+    {
+     "ext": "md",
+     "name": "edgar-saltus-the-monster.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-saltus-the-monster-v1/edgar-saltus-the-monster.uk.md",
+     "size": 429948
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У день, коли Лейла Огстен виходить заміж за Гуліана Верпланка, її світ руйнує лист від батька. Всього за кілька годин після весілля вона зникає без сліду. Відчайдушно прагнучи її знайти, Гуліан вирушає в шалену подорож навколо світу — у неправильному напрямку. Коли він нарешті дізнається про її місцезнаходження, він шокований, дізнавшись, що вона заручена з польським графом. Спонукуваний бажанням дізнатися правду, Гуліан поспішає до Парижа, але виявляє, що весілля вже відбулося.",
+    "«Монстр» містить усі фірмові елементи роману Едгара Солтуса: вище суспільство, розпусту та глибоко песимістичний погляд на людство, але цього разу з ноткою східного містицизму."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edgar-saltus-the-perfume-of-eros",
    "version": 1,
