@@ -2825,6 +2825,15 @@
   "review": true,
   "tag": "edgar-rice-burroughs-the-gods-of-mars-v1"
  },
+ "edgar-rice-burroughs-the-land-that-time-forgot": {
+  "bytes": 2429474,
+  "chapters": 22,
+  "date": "2026-12-15",
+  "fingerprint": "aec6dc9abc971a85",
+  "rel": "edgar-rice-burroughs/the-land-that-time-forgot",
+  "review": true,
+  "tag": "edgar-rice-burroughs-the-land-that-time-forgot-v1"
+ },
  "edgar-rice-burroughs-the-master-mind-of-mars": {
   "bytes": 1331257,
   "chapters": 15,
