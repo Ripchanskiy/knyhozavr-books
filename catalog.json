@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T21:51:02+00:00",
+ "generated_at": "2026-12-15T22:41:04+00:00",
  "books": [
+  {
+   "id": "edgar-wallace-the-mind-of-mr-j-g-reeder",
+   "version": 1,
+   "tag": "edgar-wallace-the-mind-of-mr-j-g-reeder-v1",
+   "fingerprint": "4ee6815e5fc12245",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-wallace-the-mind-of-mr-j-g-reeder-v1",
+   "date": "2026-12-15T22:41:04Z",
+   "title": "Розум містера Дж. Ґ. Рідера",
+   "author": "Едґар Воллес",
+   "original": "Edgar Wallace. The Mind of Mr. J. G. Reeder",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-wallace/the-mind-of-mr-j-g-reeder",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-mind-of-mr-j-g-reeder-v1/edgar-wallace-the-mind-of-mr-j-g-reeder.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-wallace-the-mind-of-mr-j-g-reeder.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-mind-of-mr-j-g-reeder-v1/edgar-wallace-the-mind-of-mr-j-g-reeder.uk.epub",
+     "size": 552726
+    },
+    {
+     "ext": "md",
+     "name": "edgar-wallace-the-mind-of-mr-j-g-reeder.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-mind-of-mr-j-g-reeder-v1/edgar-wallace-the-mind-of-mr-j-g-reeder.uk.md",
+     "size": 461233
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Пан Дж. Ґ. Рі́дер, лагідний, дещо неохайний і старомодний зі своїми бакенбардами та циліндром, часто помилково сприймається за конторського службовця. Але його керівники визнали його особливий дар: у Рідера злочинний розум. Як співробітник Департаменту державних обвинувачень, його часто просять застосувати свій незвичайний талант для розв’язання злочинів, які спантеличили місцеву поліцію.",
+    "У цій збірці з восьми оповідань пан Рі́дер розкриває пограбування, крадіжки та вбивства, часто ризикуючи власним здоров’ям і добробутом, і нерідко застосовуючи своє глибоке розуміння людської природи та злочинного розуму.",
+    "Видані під назвою «Книга вбивств пана Дж. Ґ. Рідера» у Сполучених Штатах, ці оповідання були адаптовані для британського телебачення в період з 1969 по 1971 рік, а також для радіо BBC у 2007 році."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edgar-wallace-the-man-who-knew",
    "version": 1,
