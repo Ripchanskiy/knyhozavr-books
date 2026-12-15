@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T04:49:03+00:00",
+ "generated_at": "2026-12-15T04:56:59+00:00",
  "books": [
+  {
+   "id": "edgar-rice-burroughs-the-chessmen-of-mars",
+   "version": 1,
+   "tag": "edgar-rice-burroughs-the-chessmen-of-mars-v1",
+   "fingerprint": "d31a1df4e2f11609",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-the-chessmen-of-mars-v1",
+   "date": "2026-12-15T04:56:58Z",
+   "title": "Шахові фігури Марса",
+   "author": "Едгар Райс Берроуз",
+   "original": "Edgar Rice Burroughs. The Chessmen of Mars",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-rice-burroughs/the-chessmen-of-mars",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-the-chessmen-of-mars-v1/edgar-rice-burroughs-the-chessmen-of-mars.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-rice-burroughs-the-chessmen-of-mars.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-the-chessmen-of-mars-v1/edgar-rice-burroughs-the-chessmen-of-mars.uk.epub",
+     "size": 730907
+    },
+    {
+     "ext": "md",
+     "name": "edgar-rice-burroughs-the-chessmen-of-mars.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-the-chessmen-of-mars-v1/edgar-rice-burroughs-the-chessmen-of-mars.uk.md",
+     "size": 826030
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "The Chessmen of Mars, the fifth installment in the Martian series, was originally serialized in six parts in Argosy All-Story Weekly before being published as a novel in 1922. It introduces Tara, Princess of Helium, the headstrong daughter of John Carter, the Warlord of Mars. Just like the rest of the novels in the series, this one is packed with imaginative characters and locations. In true Barsoomian fashion, Burroughs regales us with an action-packed adventure: planet-shaking storms, daring swordfights, horrific dungeons, complex alien cultures, and wild escapes. While the story may be considered a standard pulp adventure, it also introduces a bit of philosophy by exploring the connection between the mind and the body.",
+    "Of special note is Jetan, or Martian chess, which holds a central place in the storyline. Burroughs includes an appendix so that interested readers may play the game themselves."
+   ],
+   "description_lang": "en"
+  },
   {
    "id": "edgar-rice-burroughs-the-cave-girl",
    "version": 1,
