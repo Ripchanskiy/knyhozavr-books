@@ -3,12 +3,6 @@
  "every": 60,
  "running": [
   {
-   "id": "edgar-rice-burroughs-the-moon-maid",
-   "title": "The Moon Maid",
-   "author": "Edgar Rice Burroughs",
-   "percent": 99
-  },
-  {
    "id": "edgar-rice-burroughs-the-mucker",
    "title": "The Mucker",
    "author": "Edgar Rice Burroughs",
@@ -19,14 +13,15 @@
    "title": "The Return of Tarzan",
    "author": "Edgar Rice Burroughs",
    "percent": 1
-  }
- ],
- "next": [
+  },
   {
    "id": "edgar-rice-burroughs-the-son-of-tarzan",
    "title": "The Son of Tarzan",
-   "author": "Edgar Rice Burroughs"
-  },
+   "author": "Edgar Rice Burroughs",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "edgar-rice-burroughs-the-warlord-of-mars",
    "title": "The Warlord of Mars",
@@ -153,6 +148,6 @@
    "author": "Edgar Wallace"
   }
  ],
- "waiting": 26,
- "generated_at": "2026-12-15T07:23:59+00:00"
+ "waiting": 25,
+ "generated_at": "2026-12-15T07:24:35+00:00"
 }
