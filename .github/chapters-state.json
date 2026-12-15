@@ -3068,6 +3068,15 @@
   "review": true,
   "tag": "edgar-wallace-the-law-of-the-four-just-men-v1"
  },
+ "edgar-wallace-the-man-who-knew": {
+  "bytes": 1463668,
+  "chapters": 17,
+  "date": "2026-12-15",
+  "fingerprint": "01ca8d33b392f19c",
+  "rel": "edgar-wallace/the-man-who-knew",
+  "review": true,
+  "tag": "edgar-wallace-the-man-who-knew-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
