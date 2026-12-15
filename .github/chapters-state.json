@@ -2933,6 +2933,15 @@
   "review": true,
   "tag": "edgar-saltus-the-perfume-of-eros-v1"
  },
+ "edgar-saltus-the-truth-about-tristrem-varick": {
+  "bytes": 1247892,
+  "chapters": 17,
+  "date": "2026-12-15",
+  "fingerprint": "e77e2953123af783",
+  "rel": "edgar-saltus/the-truth-about-tristrem-varick",
+  "review": true,
+  "tag": "edgar-saltus-the-truth-about-tristrem-varick-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
