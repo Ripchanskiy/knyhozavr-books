@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "edgar-saltus-short-fiction",
-   "title": "Short Fiction",
-   "author": "Edgar Saltus",
-   "percent": 94
-  },
-  {
    "id": "edgar-wallace-the-clue-of-the-twisted-candle",
    "title": "The Clue of the Twisted Candle",
    "author": "Edgar Wallace",
-   "percent": 9
+   "percent": 35
   },
   {
    "id": "edgar-wallace-the-council-of-justice",
    "title": "The Council of Justice",
    "author": "Edgar Wallace",
+   "percent": 30
+  },
+  {
+   "id": "edgar-wallace-the-crimson-circle",
+   "title": "The Crimson Circle",
+   "author": "Edgar Wallace",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "edgar-wallace-the-crimson-circle",
-   "title": "The Crimson Circle",
-   "author": "Edgar Wallace"
-  },
   {
    "id": "edgar-wallace-the-door-with-seven-locks",
    "title": "The Door with Seven Locks",
@@ -171,8 +166,13 @@
    "id": "edward-whymper-scrambles-amongst-the-alps-in-the",
    "title": "Scrambles Amongst the Alps in the Years 1860–69",
    "author": "Edward Whymper"
+  },
+  {
+   "id": "edwin-a-abbott-flatland",
+   "title": "Flatland",
+   "author": "Edwin A. Abbott"
   }
  ],
- "waiting": 66,
- "generated_at": "2026-12-15T16:58:28+00:00"
+ "waiting": 65,
+ "generated_at": "2026-12-15T17:25:34+00:00"
 }
