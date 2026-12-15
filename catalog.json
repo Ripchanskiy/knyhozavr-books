@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T10:34:02+00:00",
+ "generated_at": "2026-12-15T10:54:54+00:00",
  "books": [
+  {
+   "id": "edgar-saltus-the-perfume-of-eros",
+   "version": 1,
+   "tag": "edgar-saltus-the-perfume-of-eros-v1",
+   "fingerprint": "b99fdb746535ca18",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-saltus-the-perfume-of-eros-v1",
+   "date": "2026-12-15T10:54:54Z",
+   "title": "Аромат Ероса",
+   "author": "Едґар Солтус",
+   "original": "Edgar Saltus. The Perfume of Eros",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-saltus/the-perfume-of-eros",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-saltus-the-perfume-of-eros-v1/edgar-saltus-the-perfume-of-eros.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-saltus-the-perfume-of-eros.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-saltus-the-perfume-of-eros-v1/edgar-saltus-the-perfume-of-eros.uk.epub",
+     "size": 879790
+    },
+    {
+     "ext": "md",
+     "name": "edgar-saltus-the-perfume-of-eros.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-saltus-the-perfume-of-eros-v1/edgar-saltus-the-perfume-of-eros.uk.md",
+     "size": 406466
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Fanny Price has long hoped that Royal Loftus, the heir to the wealthy Loftus family, would court her, but he refuses to commit himself. Fanny is ideal, he thinks, but too ambitious, “with a perfect mania for matrimony.” Instead, he turns his attention to the far less affluent Marie Durand, sweeping her off her feet and proposing to her without ever making good on his promise.",
+    "Fanny, rather disappointed by this turn of events, marries Arthur Annandale on a whim; his engagement to her friend Sylvia Waldron has just been broken off, and the events that led to it are hazy in his mind. These two intertwined love triangles are thrown into turmoil when, one morning, a body is found on a bench in Gramercy Park.",
+    "The Perfume of Eros caused a stir following the high-profile murder of famed architect Stanford White in 1906; according to the San Francisco News Letter, there were remarkable similarities between the book and actual events. Saltus hastened to point out in a letter to the editor that the publication of The Perfume of Eros preceded White’s murder by a year.",
+    "Saltus would later take the central plot of The Perfume of Eros, along with some of his short stories, and rework them into a novel titled The Paliser Case. Standard Ebooks hosts this book instead of its very similar reworking."
+   ],
+   "description_lang": "en"
+  },
   {
    "id": "edgar-rice-burroughs-thuvia-maid-of-mars",
    "version": 1,
