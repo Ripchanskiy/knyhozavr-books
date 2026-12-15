@@ -2735,6 +2735,15 @@
   "review": true,
   "tag": "edgar-rice-burroughs-tarzan-and-the-ant-men-v1"
  },
+ "edgar-rice-burroughs-tarzan-and-the-jewels-of-op": {
+  "bytes": 1853653,
+  "chapters": 24,
+  "date": "2026-12-15",
+  "fingerprint": "ba4e37f1fafcb9bb",
+  "rel": "edgar-rice-burroughs/tarzan-and-the-jewels-of-opar",
+  "review": true,
+  "tag": "edgar-rice-burroughs-tarzan-and-the-jewels-of-op-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
