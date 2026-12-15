@@ -2843,6 +2843,15 @@
   "review": true,
   "tag": "edgar-rice-burroughs-the-master-mind-of-mars-v1"
  },
+ "edgar-rice-burroughs-the-outlaw-of-torn": {
+  "bytes": 1666233,
+  "chapters": 19,
+  "date": "2026-12-15",
+  "fingerprint": "acf4122cffe879cb",
+  "rel": "edgar-rice-burroughs/the-outlaw-of-torn",
+  "review": true,
+  "tag": "edgar-rice-burroughs-the-outlaw-of-torn-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
