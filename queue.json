@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "edgar-rice-burroughs-the-mucker",
-   "title": "The Mucker",
-   "author": "Edgar Rice Burroughs",
-   "percent": 64
-  },
-  {
    "id": "edgar-rice-burroughs-the-return-of-tarzan",
    "title": "The Return of Tarzan",
    "author": "Edgar Rice Burroughs",
-   "percent": 1
+   "percent": 63
   },
   {
    "id": "edgar-rice-burroughs-the-son-of-tarzan",
    "title": "The Son of Tarzan",
    "author": "Edgar Rice Burroughs",
+   "percent": 76
+  },
+  {
+   "id": "edgar-rice-burroughs-the-warlord-of-mars",
+   "title": "The Warlord of Mars",
+   "author": "Edgar Rice Burroughs",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "edgar-rice-burroughs-the-warlord-of-mars",
-   "title": "The Warlord of Mars",
-   "author": "Edgar Rice Burroughs"
-  },
   {
    "id": "edgar-rice-burroughs-thuvia-maid-of-mars",
    "title": "Thuvia, Maid of Mars",
@@ -148,6 +143,6 @@
    "author": "Edgar Wallace"
   }
  ],
- "waiting": 25,
- "generated_at": "2026-12-15T07:24:35+00:00"
+ "waiting": 24,
+ "generated_at": "2026-12-15T08:21:05+00:00"
 }
