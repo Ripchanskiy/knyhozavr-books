@@ -3023,6 +3023,15 @@
   "review": true,
   "tag": "edgar-wallace-the-council-of-justice-v1"
  },
+ "edgar-wallace-the-crimson-circle": {
+  "bytes": 2585673,
+  "chapters": 44,
+  "date": "2026-12-15",
+  "fingerprint": "9c9df5eb26a859c8",
+  "rel": "edgar-wallace/the-crimson-circle",
+  "review": true,
+  "tag": "edgar-wallace-the-crimson-circle-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
