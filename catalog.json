@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T02:10:06+00:00",
+ "generated_at": "2026-12-15T02:41:32+00:00",
  "books": [
+  {
+   "id": "edgar-rice-burroughs-tarzan-the-terrible",
+   "version": 1,
+   "tag": "edgar-rice-burroughs-tarzan-the-terrible-v1",
+   "fingerprint": "5b0c6709ebf15768",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-tarzan-the-terrible-v1",
+   "date": "2026-12-15T02:41:32Z",
+   "title": "Тарзан Жахливий",
+   "author": "Едгар Райс Берроуз",
+   "original": "Edgar Rice Burroughs. Tarzan the Terrible",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-rice-burroughs/tarzan-the-terrible",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-tarzan-the-terrible-v1/edgar-rice-burroughs-tarzan-the-terrible.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-rice-burroughs-tarzan-the-terrible.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-tarzan-the-terrible-v1/edgar-rice-burroughs-tarzan-the-terrible.uk.epub",
+     "size": 1047883
+    },
+    {
+     "ext": "md",
+     "name": "edgar-rice-burroughs-tarzan-the-terrible.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-tarzan-the-terrible-v1/edgar-rice-burroughs-tarzan-the-terrible.uk.md",
+     "size": 883351
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Легендарний Тарзан, людина, вихована мавпами в африканських джунглях, опиняється в підступній землі Пал-ул-дон, шукаючи свою викрадену дружину Джейн. Там Тарзан стикається з новими викликами та небезпеками, зокрема з дикими динозаврами та могутніми доісторичними істотами. Пробираючись цим небезпечним світом, Тарзан втягується в конфлікти між різними племінними угрупованнями, а також у інтриги міст, розкиданих по всьому ландшафту. Б’ючись проти ворожих сил і орієнтуючись у цих складних владних відносинах, читачі вирушають у захопливу подорож, сповнену напруги та відкриттів.",
+    "Продовжуючи події «Тарзана-неприборканого», «Тарзан Жахливий» уперше вийшов друком як семисерійний роман у журналі Argosy All-Story Weekly у 1921 році, а згодом був опублікований у вигляді книги видавництвом A. C. McClurg & Co. Цей роман, що є свідченням багатої уяви Едгара Райса Берроуза з його сумішшю пригод, романтики та первісних конфліктів, дехто вважає найкращим твором серії про Тарзана."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edgar-rice-burroughs-tarzan-lord-of-the-jungle",
    "version": 1,
