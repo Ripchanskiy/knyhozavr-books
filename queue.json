@@ -6,27 +6,22 @@
    "id": "edgar-wallace-the-melody-of-death",
    "title": "The Melody of Death",
    "author": "Edgar Wallace",
-   "percent": 33
-  },
-  {
-   "id": "edgar-wallace-the-mind-of-mr-j-g-reeder",
-   "title": "The Mind of Mr. J. G. Reeder",
-   "author": "Edgar Wallace",
-   "percent": 33
+   "percent": 85
   },
   {
    "id": "edgar-wallace-the-secret-house",
    "title": "The Secret House",
    "author": "Edgar Wallace",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 52
+  },
   {
    "id": "edgar-wallace-the-square-emerald",
    "title": "The Square Emerald",
-   "author": "Edgar Wallace"
-  },
+   "author": "Edgar Wallace",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "edison-marshall-shepherds-of-the-wild",
    "title": "Shepherds of the Wild",
@@ -171,8 +166,13 @@
    "id": "ella-cheever-thayer-wired-love",
    "title": "Wired Love",
    "author": "Ella Cheever Thayer"
+  },
+  {
+   "id": "ellery-queen-the-roman-hat-mystery",
+   "title": "The Roman Hat Mystery",
+   "author": "Ellery Queen"
   }
  ],
- "waiting": 57,
- "generated_at": "2026-12-15T21:51:09+00:00"
+ "waiting": 56,
+ "generated_at": "2026-12-15T22:41:10+00:00"
 }
