@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T08:49:47+00:00",
+ "generated_at": "2026-12-15T08:50:19+00:00",
  "books": [
   {
    "id": "edgar-rice-burroughs-the-son-of-tarzan",
@@ -142,7 +142,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-the-outlaw-of-torn-v1",
    "date": "2026-12-15T07:23:49Z",
    "title": "Вигнанець із Торна",
-   "author": "Едгар Райс Берроуз",
+   "author": "Едгар Райс Барроуз",
    "original": "Edgar Rice Burroughs. The Outlaw of Torn",
    "models": "MamayLM 27B",
    "reviewed": 0,
