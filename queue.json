@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "edgar-rice-burroughs-the-cave-girl",
-   "title": "The Cave Girl",
-   "author": "Edgar Rice Burroughs",
-   "percent": 46
-  },
-  {
    "id": "edgar-rice-burroughs-the-chessmen-of-mars",
    "title": "The Chessmen of Mars",
    "author": "Edgar Rice Burroughs",
-   "percent": 28
+   "percent": 90
   },
   {
    "id": "edgar-rice-burroughs-the-gods-of-mars",
    "title": "The Gods of Mars",
    "author": "Edgar Rice Burroughs",
+   "percent": 51
+  },
+  {
+   "id": "edgar-rice-burroughs-the-land-that-time-forgot",
+   "title": "The Land That Time Forgot",
+   "author": "Edgar Rice Burroughs",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "edgar-rice-burroughs-the-land-that-time-forgot",
-   "title": "The Land That Time Forgot",
-   "author": "Edgar Rice Burroughs"
-  },
   {
    "id": "edgar-rice-burroughs-the-master-mind-of-mars",
    "title": "The Master Mind of Mars",
@@ -171,8 +166,13 @@
    "id": "edgar-wallace-the-mind-of-mr-j-g-reeder",
    "title": "The Mind of Mr. J. G. Reeder",
    "author": "Edgar Wallace"
+  },
+  {
+   "id": "edgar-wallace-the-secret-house",
+   "title": "The Secret House",
+   "author": "Edgar Wallace"
   }
  ],
- "waiting": 32,
- "generated_at": "2026-12-15T04:00:00+00:00"
+ "waiting": 31,
+ "generated_at": "2026-12-15T04:49:11+00:00"
 }
