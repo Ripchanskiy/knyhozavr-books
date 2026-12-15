@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "edgar-wallace-the-door-with-seven-locks",
-   "title": "The Door with Seven Locks",
-   "author": "Edgar Wallace",
-   "percent": 78
-  },
-  {
    "id": "edgar-wallace-the-just-men-of-cordova",
    "title": "The Just Men of Cordova",
    "author": "Edgar Wallace",
-   "percent": 19
+   "percent": 39
   },
   {
    "id": "edgar-wallace-the-law-of-the-four-just-men",
    "title": "The Law of the Four Just Men",
    "author": "Edgar Wallace",
+   "percent": 24
+  },
+  {
+   "id": "edgar-wallace-the-man-who-knew",
+   "title": "The Man Who Knew",
+   "author": "Edgar Wallace",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "edgar-wallace-the-man-who-knew",
-   "title": "The Man Who Knew",
-   "author": "Edgar Wallace"
-  },
   {
    "id": "edgar-wallace-the-melody-of-death",
    "title": "The Melody of Death",
@@ -171,8 +166,13 @@
    "id": "elizabeth-gaskell-cranford",
    "title": "Cranford",
    "author": "Elizabeth Gaskell"
+  },
+  {
+   "id": "elizabeth-gaskell-north-and-south",
+   "title": "North and South",
+   "author": "Elizabeth Gaskell"
   }
  ],
- "waiting": 61,
- "generated_at": "2026-12-15T19:48:58+00:00"
+ "waiting": 60,
+ "generated_at": "2026-12-15T20:11:38+00:00"
 }
