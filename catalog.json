@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T08:52:37+00:00",
+ "generated_at": "2026-12-15T08:57:10+00:00",
  "books": [
+  {
+   "id": "edgar-rice-burroughs-the-return-of-tarzan",
+   "version": 1,
+   "tag": "edgar-rice-burroughs-the-return-of-tarzan-v1",
+   "fingerprint": "96e09b2f47eba06b",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-the-return-of-tarzan-v1",
+   "date": "2026-12-15T08:57:10Z",
+   "title": "Повернення Тарзана",
+   "author": "Едгар Райс Барроуз",
+   "original": "Edgar Rice Burroughs. The Return of Tarzan",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-rice-burroughs/the-return-of-tarzan",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-the-return-of-tarzan-v1/edgar-rice-burroughs-the-return-of-tarzan.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-rice-burroughs-the-return-of-tarzan.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-the-return-of-tarzan-v1/edgar-rice-burroughs-the-return-of-tarzan.uk.epub",
+     "size": 844814
+    },
+    {
+     "ext": "md",
+     "name": "edgar-rice-burroughs-the-return-of-tarzan.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-the-return-of-tarzan-v1/edgar-rice-burroughs-the-return-of-tarzan.uk.md",
+     "size": 837277
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Повернення Тарзана вперше було опубліковане в журналі «Нью Сторі Меґезін» з червня по грудень 1913 року, а згодом вийшло окремою книгою в 1915 році.",
+    "Події розгортаються невдовзі після завершення першої книги: Тарзан подорожує з Америки до Франції. На кораблі він втручається в плани чоловіка на ім’я Ніколас Рокофф та його спільника Алексіса Польвіча. Прибувши до Парижа, Рокофф здійснює перший із багатьох помстових задумів, які втягують Тарзана в низку пригод."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edgar-rice-burroughs-the-son-of-tarzan",
    "version": 1,
