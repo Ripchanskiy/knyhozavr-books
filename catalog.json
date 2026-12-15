@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T03:37:10+00:00",
+ "generated_at": "2026-12-15T03:59:54+00:00",
  "books": [
+  {
+   "id": "edgar-rice-burroughs-the-beasts-of-tarzan",
+   "version": 1,
+   "tag": "edgar-rice-burroughs-the-beasts-of-tarzan-v1",
+   "fingerprint": "dcb3e07cc8df08ed",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-the-beasts-of-tarzan-v1",
+   "date": "2026-12-15T03:59:53Z",
+   "title": "Звірі Тарзана",
+   "author": "Едґар Райс Берроуз",
+   "original": "Edgar Rice Burroughs. The Beasts of Tarzan",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-rice-burroughs/the-beasts-of-tarzan",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-the-beasts-of-tarzan-v1/edgar-rice-burroughs-the-beasts-of-tarzan.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-rice-burroughs-the-beasts-of-tarzan.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-the-beasts-of-tarzan-v1/edgar-rice-burroughs-the-beasts-of-tarzan.uk.epub",
+     "size": 764238
+    },
+    {
+     "ext": "md",
+     "name": "edgar-rice-burroughs-the-beasts-of-tarzan.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-rice-burroughs-the-beasts-of-tarzan-v1/edgar-rice-burroughs-the-beasts-of-tarzan.uk.md",
+     "size": 590363
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Звірі Тарзана», третя книга серії про Тарзана, вперше була опублікована в журналі All-Story Cavalier у 1914 році. Пізніше її видали як роман у 1916 році.",
+    "Старий ворог Тарзана, Ніколас Рокофф, тікає з в’язниці та планує помсту, викравши сина Тарзана, спадкоємця Ґрейстоків. Він також захоплює Тарзана та Джейн і відвозить їх усіх до Африки, де залишає Людину-мавпу на острові, перш ніж продовжити свій підступний план. На острівній в’язниці Тарзан знайомиться з групою мавп на чолі з Акутом і приручає пантеру Шіту, перш ніж втекти та вирушити рятувати дружину й дитину."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edgar-rice-burroughs-tarzan-the-untamed",
    "version": 1,
