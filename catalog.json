@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T17:25:26+00:00",
+ "generated_at": "2026-12-15T18:29:23+00:00",
  "books": [
+  {
+   "id": "edgar-wallace-the-council-of-justice",
+   "version": 1,
+   "tag": "edgar-wallace-the-council-of-justice-v1",
+   "fingerprint": "15046d8dadf2a434",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-wallace-the-council-of-justice-v1",
+   "date": "2026-12-15T18:29:22Z",
+   "title": "Рада правосуддя",
+   "author": "Едґар Воллес",
+   "original": "Edgar Wallace. The Council of Justice",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-wallace/the-council-of-justice",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-council-of-justice-v1/edgar-wallace-the-council-of-justice.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-wallace-the-council-of-justice.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-council-of-justice-v1/edgar-wallace-the-council-of-justice.uk.epub",
+     "size": 1177230
+    },
+    {
+     "ext": "md",
+     "name": "edgar-wallace-the-council-of-justice.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-council-of-justice-v1/edgar-wallace-the-council-of-justice.uk.md",
+     "size": 446261
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Червона сотня», анархістська організація, очолювана жінкою з неперевершеним ораторським хистом, відомою як Грацька жінка, націлилася на знищення кількох британських інституцій. «Четверо справедливих чоловіків», гурт заможних джентльменів, відомих тим, що карають тих, до кого не може дотягнутися звичайне правосуддя, здаються єдиною групою, здатною їм протистояти.",
+    "Після того, як «Четверо справедливих чоловіків» зірвали плани «Червоної сотні», успішно вбивши їхніх найвидатніших лідерів, Манфред, один із «Четверки», був зраджений, захоплений і засуджений до смерті. У міру наближення дати страти Манфреда, його настрій залишається дивно бадьорим. Чи знає він щось, чого не знають представники влади?",
+    "Ця книжка була опублікована 1908 року, у період занепаду кар’єри Едгара Воллеса. Відчуваючи, що його популярність падає, він продав цю книжку лише за сімдесят-вісімдесят фунтів, щоб спробувати відстрочити кредиторів. На щастя для нього, невдовзі після публікації «Ради справедливості» Воллес написав свій надзвичайно успішний серіал «Сендерс із Ріверу», що зробило його одним із найчитаніших британських авторів свого часу."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edgar-saltus-short-fiction",
    "version": 1,
