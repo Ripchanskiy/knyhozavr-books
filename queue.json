@@ -6,27 +6,22 @@
    "id": "edgar-saltus-short-fiction",
    "title": "Short Fiction",
    "author": "Edgar Saltus",
-   "percent": 19
-  },
-  {
-   "id": "edgar-saltus-the-truth-about-tristrem-varick",
-   "title": "The Truth About Tristrem Varick",
-   "author": "Edgar Saltus",
-   "percent": 19
+   "percent": 25
   },
   {
    "id": "edgar-wallace-blue-hand",
    "title": "Blue Hand",
    "author": "Edgar Wallace",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 22
+  },
   {
    "id": "edgar-wallace-kate-plus-10",
    "title": "Kate Plus 10",
-   "author": "Edgar Wallace"
-  },
+   "author": "Edgar Wallace",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "edgar-wallace-room-13",
    "title": "Room 13",
@@ -171,8 +166,13 @@
    "id": "edward-bulwer-lytton-the-coming-race",
    "title": "The Coming Race",
    "author": "Edward Bulwer-Lytton"
+  },
+  {
+   "id": "edward-eggleston-the-hoosier-schoolmaster",
+   "title": "The Hoosier Schoolmaster",
+   "author": "Edward Eggleston"
   }
  ],
- "waiting": 73,
- "generated_at": "2026-12-15T11:01:29+00:00"
+ "waiting": 72,
+ "generated_at": "2026-12-15T11:31:51+00:00"
 }
