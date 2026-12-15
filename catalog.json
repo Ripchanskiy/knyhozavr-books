@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T08:38:48+00:00",
+ "generated_at": "2026-12-15T08:39:16+00:00",
  "books": [
   {
    "id": "edgar-rice-burroughs-the-mucker",
@@ -842,7 +842,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-rice-burroughs-beyond-thirty-v1",
    "date": "2026-12-14T22:53:06Z",
    "title": "Поза тридцять",
-   "author": "Едґар Райс Берроуз",
+   "author": "Едгар Райс Барроуз",
    "original": "Edgar Rice Burroughs. Beyond Thirty",
    "models": "MamayLM 27B",
    "reviewed": 0,
