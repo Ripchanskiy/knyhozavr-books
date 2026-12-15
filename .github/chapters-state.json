@@ -3032,6 +3032,15 @@
   "review": true,
   "tag": "edgar-wallace-the-crimson-circle-v1"
  },
+ "edgar-wallace-the-door-with-seven-locks": {
+  "bytes": 2136846,
+  "chapters": 33,
+  "date": "2026-12-15",
+  "fingerprint": "7871738c9d826a69",
+  "rel": "edgar-wallace/the-door-with-seven-locks",
+  "review": true,
+  "tag": "edgar-wallace-the-door-with-seven-locks-v1"
+ },
  "edgar-wallace-the-four-just-men": {
   "bytes": 1098048,
   "chapters": 13,
