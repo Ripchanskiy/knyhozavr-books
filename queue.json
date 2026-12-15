@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "edgar-wallace-the-clue-of-the-twisted-candle",
-   "title": "The Clue of the Twisted Candle",
-   "author": "Edgar Wallace",
-   "percent": 95
-  },
-  {
    "id": "edgar-wallace-the-crimson-circle",
    "title": "The Crimson Circle",
    "author": "Edgar Wallace",
-   "percent": 52
+   "percent": 58
   },
   {
    "id": "edgar-wallace-the-door-with-seven-locks",
    "title": "The Door with Seven Locks",
    "author": "Edgar Wallace",
+   "percent": 7
+  },
+  {
+   "id": "edgar-wallace-the-four-just-men",
+   "title": "The Four Just Men",
+   "author": "Edgar Wallace",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "edgar-wallace-the-four-just-men",
-   "title": "The Four Just Men",
-   "author": "Edgar Wallace"
-  },
   {
    "id": "edgar-wallace-the-just-men-of-cordova",
    "title": "The Just Men of Cordova",
@@ -171,8 +166,13 @@
    "id": "eleanor-h-porter-pollyanna-grows-up",
    "title": "Pollyanna Grows Up",
    "author": "Eleanor H. Porter"
+  },
+  {
+   "id": "elias-lonnrot-the-kalevala-john-martin-crawford",
+   "title": "The Kalevala",
+   "author": "Elias Lönnrot"
   }
  ],
- "waiting": 64,
- "generated_at": "2026-12-15T18:29:33+00:00"
+ "waiting": 63,
+ "generated_at": "2026-12-15T18:35:59+00:00"
 }
