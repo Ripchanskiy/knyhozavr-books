@@ -6,19 +6,19 @@
    "id": "edgar-wallace-the-just-men-of-cordova",
    "title": "The Just Men of Cordova",
    "author": "Edgar Wallace",
-   "percent": 39
+   "percent": 94
   },
   {
    "id": "edgar-wallace-the-law-of-the-four-just-men",
    "title": "The Law of the Four Just Men",
    "author": "Edgar Wallace",
-   "percent": 24
+   "percent": 86
   },
   {
    "id": "edgar-wallace-the-man-who-knew",
    "title": "The Man Who Knew",
    "author": "Edgar Wallace",
-   "percent": 1
+   "percent": 61
   }
  ],
  "next": [
@@ -174,5 +174,5 @@
   }
  ],
  "waiting": 60,
- "generated_at": "2026-12-15T20:11:38+00:00"
+ "generated_at": "2026-12-15T21:12:44+00:00"
 }
