@@ -6,19 +6,19 @@
    "id": "edgar-wallace-the-clue-of-the-twisted-candle",
    "title": "The Clue of the Twisted Candle",
    "author": "Edgar Wallace",
-   "percent": 35
+   "percent": 93
   },
   {
    "id": "edgar-wallace-the-council-of-justice",
    "title": "The Council of Justice",
    "author": "Edgar Wallace",
-   "percent": 30
+   "percent": 98
   },
   {
    "id": "edgar-wallace-the-crimson-circle",
    "title": "The Crimson Circle",
    "author": "Edgar Wallace",
-   "percent": 1
+   "percent": 51
   }
  ],
  "next": [
@@ -174,5 +174,5 @@
   }
  ],
  "waiting": 65,
- "generated_at": "2026-12-15T17:25:34+00:00"
+ "generated_at": "2026-12-15T18:27:39+00:00"
 }
