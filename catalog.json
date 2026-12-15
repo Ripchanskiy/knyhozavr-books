@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T13:09:20+00:00",
+ "generated_at": "2026-12-15T13:19:31+00:00",
  "books": [
+  {
+   "id": "edgar-wallace-blue-hand",
+   "version": 1,
+   "tag": "edgar-wallace-blue-hand-v1",
+   "fingerprint": "8b7f4a9ece4e7f4e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-wallace-blue-hand-v1",
+   "date": "2026-12-15T13:19:30Z",
+   "title": "Блакитна рука",
+   "author": "Едґар Воллес",
+   "original": "Edgar Wallace. Blue Hand",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [],
+   "source": "https://standardebooks.org/ebooks/edgar-wallace/blue-hand",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-blue-hand-v1/edgar-wallace-blue-hand.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-wallace-blue-hand.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-blue-hand-v1/edgar-wallace-blue-hand.uk.epub",
+     "size": 778246
+    },
+    {
+     "ext": "md",
+     "name": "edgar-wallace-blue-hand.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-blue-hand-v1/edgar-wallace-blue-hand.uk.md",
+     "size": 765729
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Джим Стіл, службовець відомого лондонського адвоката, має неприємне завдання допомагати сумнозвісному клієнту, Дігбі Ґроуту, який має успадкувати статки Джонатана Дантона. Немовля Дантона та його найближча спадкоємиця, Дороті, вважалася загиблою внаслідок аварії на човні двадцять років тому. Додає таємничості й те, що мати Дороті, леді Мері Дантон, також зникла приблизно в той самий час.",
+    "Джим отримує тривожну звістку, що його нова кохана, Юніс, прийняла пропозицію стати особистою секретаркою, яка житиме в будинку матері Дігбі. Невдовзі Юніс отримує повідомлення від таємничого зловмисника, що її життю загрожує небезпека і їй слід покинути дім Дігбі. З плином часу стає очевидним, що Дігбі, безжальний у своєму прагненні до багатства та жінок, поклав око на Юніс.",
+    "Батьки Юніс померли, але щось у її минулому не дає спокою допитливому розуму Джима. Розслідуючи, він здивований, дізнавшись, що його сусідка, вродлива немічна жінка, також цікавиться минулим Юніс і має не просто випадковий інтерес як до Юніс, так і до Джима.",
+    "«Блакитна рука» було опубліковано 1925 року."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edgar-wallace-kate-plus-10",
    "version": 1,
