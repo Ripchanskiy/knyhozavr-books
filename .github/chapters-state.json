@@ -3077,6 +3077,15 @@
   "review": true,
   "tag": "edgar-wallace-the-man-who-knew-v1"
  },
+ "edgar-wallace-the-mind-of-mr-j-g-reeder": {
+  "bytes": 1056267,
+  "chapters": 8,
+  "date": "2026-12-15",
+  "fingerprint": "4ee6815e5fc12245",
+  "rel": "edgar-wallace/the-mind-of-mr-j-g-reeder",
+  "review": true,
+  "tag": "edgar-wallace-the-mind-of-mr-j-g-reeder-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
