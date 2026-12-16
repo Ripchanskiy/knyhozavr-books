@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-16T02:55:26+00:00",
+ "generated_at": "2026-12-16T03:11:47+00:00",
  "books": [
+  {
+   "id": "edmund-burke-reflections-on-the-revolution-in-fr",
+   "version": 1,
+   "tag": "edmund-burke-reflections-on-the-revolution-in-fr-v1",
+   "fingerprint": "12f1daec74dea97a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edmund-burke-reflections-on-the-revolution-in-fr-v1",
+   "date": "2026-12-16T03:11:47Z",
+   "title": "Роздуми про революцію у Франції",
+   "author": "Едмунд Берк",
+   "original": "Edmund Burke. Reflections on the Revolution in France",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/edmund-burke/reflections-on-the-revolution-in-france",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edmund-burke-reflections-on-the-revolution-in-fr-v1/edmund-burke-reflections-on-the-revolution-in-fr.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edmund-burke-reflections-on-the-revolution-in-fr.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edmund-burke-reflections-on-the-revolution-in-fr-v1/edmund-burke-reflections-on-the-revolution-in-fr.uk.epub",
+     "size": 651242
+    },
+    {
+     "ext": "md",
+     "name": "edmund-burke-reflections-on-the-revolution-in-fr.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edmund-burke-reflections-on-the-revolution-in-fr-v1/edmund-burke-reflections-on-the-revolution-in-fr.uk.md",
+     "size": 972705
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Написана 1790 року на ранніх етапах Французької революції, «Роздуми про революцію у Франції» вважаються одним із основоположних текстів консервативної політичної теорії. У ній британський філософ і державний діяч Едмунд Берк критикує політичну програму Французької революції, відкидаючи її як політичний лад, заснований на абстрактних принципах. Натомість Берк виступає за конституційне правління, що ґрунтується на усталених інституціях, поступових реформах і чутливості до примх людської природи. Деякі з передбачень Берка, як-от те, що революційний уряд стане «шкідливою та негідною олігархією», а політизація армії призведе до «військової республіки», виявилися пророчими перед обличчям Якобінського терору та перевороту Наполеона 18 брюмера."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edmond-de-goncourt-jules-de-goncourt-germinie-la",
    "version": 1,
