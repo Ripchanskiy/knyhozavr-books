@@ -3140,6 +3140,15 @@
   "review": true,
   "tag": "edith-wharton-ethan-frome-v1"
  },
+ "edith-wharton-hudson-river-bracketed": {
+  "bytes": 4240328,
+  "chapters": 46,
+  "date": "2026-12-16",
+  "fingerprint": "a2f9f8c6f3b45d37",
+  "rel": "edith-wharton/hudson-river-bracketed",
+  "review": true,
+  "tag": "edith-wharton-hudson-river-bracketed-v1"
+ },
  "edith-wharton-summer": {
   "bytes": 1500431,
   "chapters": 18,
