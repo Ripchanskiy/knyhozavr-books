@@ -6,27 +6,22 @@
    "id": "edward-gibbon-the-history-of-the-decline-and-fal",
    "title": "The History of the Decline and Fall of the Roman Empire",
    "author": "Edward Gibbon",
-   "percent": 54
-  },
-  {
-   "id": "ella-cheever-thayer-wired-love",
-   "title": "Wired Love",
-   "author": "Ella Cheever Thayer",
-   "percent": 46
+   "percent": 59
   },
   {
    "id": "ellery-queen-the-roman-hat-mystery",
    "title": "The Roman Hat Mystery",
    "author": "Ellery Queen",
+   "percent": 37
+  },
+  {
+   "id": "ellis-parker-butler-jibby-jones",
+   "title": "Jibby Jones",
+   "author": "Ellis Parker Butler",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "ellis-parker-butler-jibby-jones",
-   "title": "Jibby Jones",
-   "author": "Ellis Parker Butler"
-  },
   {
    "id": "emile-gaboriau-file-no-113-james-r-osgood-and-co",
    "title": "File No. 113",
@@ -171,8 +166,13 @@
    "id": "fernando-pessoa-poetry",
    "title": "Poetry",
    "author": "Fernando Pessoa"
+  },
+  {
+   "id": "fitz-hugh-ludlow-the-hashish-eater",
+   "title": "The Hashish Eater",
+   "author": "Fitz Hugh Ludlow"
   }
  ],
- "waiting": 65,
- "generated_at": "2026-12-16T15:13:54+00:00"
+ "waiting": 64,
+ "generated_at": "2026-12-16T15:58:21+00:00"
 }
