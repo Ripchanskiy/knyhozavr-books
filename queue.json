@@ -6,27 +6,22 @@
    "id": "edward-gibbon-the-history-of-the-decline-and-fal",
    "title": "The History of the Decline and Fall of the Roman Empire",
    "author": "Edward Gibbon",
-   "percent": 31
+   "percent": 34
   },
   {
    "id": "elias-lonnrot-the-kalevala-john-martin-crawford",
    "title": "The Kalevala",
    "author": "Elias Lönnrot",
-   "percent": 31
+   "percent": 78
   },
-  {
-   "id": "elizabeth-gaskell-cranford",
-   "title": "Cranford",
-   "author": "Elizabeth Gaskell",
-   "percent": 1
-  }
- ],
- "next": [
   {
    "id": "elizabeth-gaskell-north-and-south",
    "title": "North and South",
-   "author": "Elizabeth Gaskell"
-  },
+   "author": "Elizabeth Gaskell",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "elizabeth-von-arnim-elizabeth-and-her-german-gar",
    "title": "Elizabeth and Her German Garden",
@@ -171,8 +166,13 @@
    "id": "f-scott-fitzgerald-the-beautiful-and-damned",
    "title": "The Beautiful and Damned",
    "author": "F. Scott Fitzgerald"
+  },
+  {
+   "id": "f-scott-fitzgerald-this-side-of-paradise",
+   "title": "This Side of Paradise",
+   "author": "F. Scott Fitzgerald"
   }
  ],
- "waiting": 70,
- "generated_at": "2026-12-16T11:20:51+00:00"
+ "waiting": 69,
+ "generated_at": "2026-12-16T12:07:34+00:00"
 }
