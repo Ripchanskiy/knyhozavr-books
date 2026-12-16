@@ -3338,6 +3338,15 @@
   "review": true,
   "tag": "elizabeth-gaskell-cranford-v1"
  },
+ "elizabeth-gaskell-north-and-south": {
+  "bytes": 4635076,
+  "chapters": 52,
+  "date": "2026-12-16",
+  "fingerprint": "b505ff4a315a7f02",
+  "rel": "elizabeth-gaskell/north-and-south",
+  "review": true,
+  "tag": "elizabeth-gaskell-north-and-south-v1"
+ },
  "elizabeth-von-arnim-elizabeth-and-her-german-gar": {
   "bytes": 1323868,
   "chapters": 17,
