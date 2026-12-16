@@ -3194,6 +3194,15 @@
   "review": true,
   "tag": "edmund-burke-reflections-on-the-revolution-in-fr-v1"
  },
+ "edmund-spenser-the-faerie-queene": {
+  "bytes": 4965177,
+  "chapters": 9,
+  "date": "2026-12-16",
+  "fingerprint": "8cfdb6f8f94b849f",
+  "rel": "edmund-spenser/the-faerie-queene",
+  "review": true,
+  "tag": "edmund-spenser-the-faerie-queene-v1"
+ },
  "edna-ferber-cimarron": {
   "bytes": 2588878,
   "chapters": 26,
