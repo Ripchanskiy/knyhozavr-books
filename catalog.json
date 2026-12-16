@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-16T06:16:27+00:00",
+ "generated_at": "2026-12-16T07:22:39+00:00",
  "books": [
+  {
+   "id": "edward-lear-nonsense-books",
+   "version": 1,
+   "tag": "edward-lear-nonsense-books-v1",
+   "fingerprint": "baae12c871ac7e23",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edward-lear-nonsense-books-v1",
+   "date": "2026-12-16T07:22:39Z",
+   "title": "Нісенітниці",
+   "author": "Едвард Лір",
+   "original": "Edward Lear. Nonsense Books",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор",
+    "Поезія",
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/edward-lear/nonsense-books",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edward-lear-nonsense-books-v1/edward-lear-nonsense-books.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edward-lear-nonsense-books.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edward-lear-nonsense-books-v1/edward-lear-nonsense-books.uk.epub",
+     "size": 46280988
+    },
+    {
+     "ext": "md",
+     "name": "edward-lear-nonsense-books.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edward-lear-nonsense-books-v1/edward-lear-nonsense-books.uk.md",
+     "size": 344326
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Едвард Лір розпочав свою кар’єру як ілюстратор орнітологічних праць, ставши одним із перших видатних художників, які малювали птахів із живих натурників. У цей період його найняли, щоб він малював птахів із приватної звіринцю, що належав Едварду Стенлі, 13-му графу Дербі та одному з найближчих друзів Ліра. У 1837 році здоров’я Ліра почало погіршуватися. Погіршення зору та легенева недостатність змусили його відмовитися від детального малювання, необхідного для зображення птахів, і, за допомогою графа, він переїхав до Риму, де утвердився як поет літературної нісенітниці.",
+    "Коли Лір відвідував графа Дербі, він писав вірші та малював безглузді замальовки, щоб розважити дітей графа. У 1846 році він зібрав свої лімерики та ілюстрації й видав свою першу поетичну книжку під назвою «Книга нісенітниць», присвячену графу Дербі та його дітям. Він вирішив публікуватися під псевдонімом Деррі даун Деррі, але після того, як почав планувати нові книжки, перевидав їх під своїм справжнім ім’ям.",
+    "Його наступна книжка «Нісенітні пісні, історії, ботаніка та абетки» була видана лише через 24 роки, у 1870-му. Потім Лір випустив «Ще більше нісенітниць», що містить ще більше лімериків, у 1872 році, а в 1877-му — «Сміховинні ліричні вірші». Ця остання книжка серії містить багатьох найвідоміших фантастичних істот Ліра, таких як Кванґл Ванґл. Вплив поезії Ліра у двадцятому столітті можна побачити в таких стилях, як сюрреалізм і театр абсурду."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edmund-spenser-the-faerie-queene",
    "version": 1,
