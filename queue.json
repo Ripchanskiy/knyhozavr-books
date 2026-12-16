@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "edith-wharton-the-house-of-mirth",
-   "title": "The House of Mirth",
-   "author": "Edith Wharton",
-   "percent": 83
-  },
-  {
    "id": "edmond-de-goncourt-jules-de-goncourt-germinie-la",
    "title": "Germinie Lacerteux",
    "author": "Edmond de Goncourt, Jules de Goncourt",
-   "percent": 51
+   "percent": 85
   },
   {
    "id": "edmund-burke-reflections-on-the-revolution-in-fr",
    "title": "Reflections on the Revolution in France",
    "author": "Edmund Burke",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 44
+  },
   {
    "id": "edmund-spenser-the-faerie-queene",
    "title": "The Faerie Queene",
-   "author": "Edmund Spenser"
-  },
+   "author": "Edmund Spenser",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "edna-ferber-cimarron",
    "title": "Cimarron",
@@ -171,8 +166,13 @@
    "id": "emma-goldman-my-disillusionment-in-russia",
    "title": "My Disillusionment in Russia",
    "author": "Emma Goldman"
+  },
+  {
+   "id": "epictetus-discourses-george-long",
+   "title": "Discourses",
+   "author": "Epictetus"
   }
  ],
- "waiting": 48,
- "generated_at": "2026-12-16T02:28:51+00:00"
+ "waiting": 47,
+ "generated_at": "2026-12-16T02:47:13+00:00"
 }
