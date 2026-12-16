@@ -6,27 +6,22 @@
    "id": "edmund-spenser-the-faerie-queene",
    "title": "The Faerie Queene",
    "author": "Edmund Spenser",
-   "percent": 78
-  },
-  {
-   "id": "edward-eggleston-the-hoosier-schoolmaster",
-   "title": "The Hoosier Schoolmaster",
-   "author": "Edward Eggleston",
-   "percent": 33
+   "percent": 93
   },
   {
    "id": "edward-gibbon-the-history-of-the-decline-and-fal",
    "title": "The History of the Decline and Fall of the Roman Empire",
    "author": "Edward Gibbon",
+   "percent": 3
+  },
+  {
+   "id": "edward-lear-nonsense-books",
+   "title": "Nonsense Books",
+   "author": "Edward Lear",
    "percent": 0
   }
  ],
  "next": [
-  {
-   "id": "edward-lear-nonsense-books",
-   "title": "Nonsense Books",
-   "author": "Edward Lear"
-  },
   {
    "id": "edward-payson-roe-barriers-burned-away",
    "title": "Barriers Burned Away",
@@ -171,8 +166,13 @@
    "id": "ernest-thompson-seton-wild-animals-i-have-known",
    "title": "Wild Animals I Have Known",
    "author": "Ernest Thompson Seton"
+  },
+  {
+   "id": "errico-malatesta-essays-various-translators",
+   "title": "Essays",
+   "author": "Errico Malatesta"
   }
  ],
- "waiting": 41,
- "generated_at": "2026-12-16T05:29:00+00:00"
+ "waiting": 40,
+ "generated_at": "2026-12-16T06:01:22+00:00"
 }
