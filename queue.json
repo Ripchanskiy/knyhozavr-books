@@ -6,27 +6,22 @@
    "id": "edmund-spenser-the-faerie-queene",
    "title": "The Faerie Queene",
    "author": "Edmund Spenser",
-   "percent": 55
+   "percent": 70
   },
   {
    "id": "edward-bellamy-looking-backward",
    "title": "Looking Backward",
    "author": "Edward Bellamy",
-   "percent": 16
+   "percent": 73
   },
-  {
-   "id": "edward-bulwer-lytton-the-coming-race",
-   "title": "The Coming Race",
-   "author": "Edward Bulwer-Lytton",
-   "percent": 2
-  }
- ],
- "next": [
   {
    "id": "edward-eggleston-the-hoosier-schoolmaster",
    "title": "The Hoosier Schoolmaster",
-   "author": "Edward Eggleston"
-  },
+   "author": "Edward Eggleston",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "edward-gibbon-the-history-of-the-decline-and-fal",
    "title": "The History of the Decline and Fall of the Roman Empire",
@@ -171,8 +166,13 @@
    "id": "ernest-poole-his-family",
    "title": "His Family",
    "author": "Ernest Poole"
+  },
+  {
+   "id": "ernest-shackleton-south",
+   "title": "South!",
+   "author": "Ernest Shackleton"
   }
  ],
- "waiting": 43,
- "generated_at": "2026-12-16T04:42:23+00:00"
+ "waiting": 42,
+ "generated_at": "2026-12-16T05:13:32+00:00"
 }
