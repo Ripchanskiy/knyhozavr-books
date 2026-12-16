@@ -3374,6 +3374,15 @@
   "review": true,
   "tag": "ella-cheever-thayer-wired-love-v1"
  },
+ "ellery-queen-the-roman-hat-mystery": {
+  "bytes": 2640189,
+  "chapters": 30,
+  "date": "2026-12-16",
+  "fingerprint": "ad0cd95a2397f456",
+  "rel": "ellery-queen/the-roman-hat-mystery",
+  "review": true,
+  "tag": "ellery-queen-the-roman-hat-mystery-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
