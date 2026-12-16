@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-16T02:47:05+00:00",
+ "generated_at": "2026-12-16T02:55:26+00:00",
  "books": [
+  {
+   "id": "edmond-de-goncourt-jules-de-goncourt-germinie-la",
+   "version": 1,
+   "tag": "edmond-de-goncourt-jules-de-goncourt-germinie-la-v1",
+   "fingerprint": "7139a9fbb402bd63",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edmond-de-goncourt-jules-de-goncourt-germinie-la-v1",
+   "date": "2026-12-16T02:55:26Z",
+   "title": "Жерміні Ласерте",
+   "author": "Едмон де Гонкур, Жуль де Гонкур",
+   "original": "Edmond de Goncourt, Jules de Goncourt. Germinie Lacerteux",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/edmond-de-goncourt_jules-de-goncourt/germinie-lacerteux/john-chestershire",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edmond-de-goncourt-jules-de-goncourt-germinie-la-v1/edmond-de-goncourt-jules-de-goncourt-germinie-la.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edmond-de-goncourt-jules-de-goncourt-germinie-la.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edmond-de-goncourt-jules-de-goncourt-germinie-la-v1/edmond-de-goncourt-jules-de-goncourt-germinie-la.uk.epub",
+     "size": 997353
+    },
+    {
+     "ext": "md",
+     "name": "edmond-de-goncourt-jules-de-goncourt-germinie-la.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edmond-de-goncourt-jules-de-goncourt-germinie-la-v1/edmond-de-goncourt-jules-de-goncourt-germinie-la.uk.md",
+     "size": 701989
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Жермені Ласерте мала тяжке дитинство у французькій провінції, але коли вона знайшла роботу служницею в Парижі, її життя, здавалося, почало налагоджуватися. Її господиня мадемуазель де Варандейль ставилася до неї справедливо, а в Жупільйоні, синові місцевого власника молочної крамниці, вона знайшла таємного коханця. Але її щедра вдача та самовідданий дух зробили її вразливою до його зловживань і розпусти. Її безмежна любов і відданість зрештою втягнуть її в борги, алкоголізм, німфоманію та депресію — і в нескінченну боротьбу, щоб приховати темний бік свого життя від господині.",
+    "У цьому, їхньому четвертому романі, брати Едмон і Жуль де Ґонкури надихалися подіями, близькими до серця: смерть їхньої служниці Рози відкрила її ганебне приховане життя, дуже схоже на життя Жермені. Вони назвали роман, що постав із їхнього шоку та здивування від секретів Рози, своєю клінікою кохання, — і він був зустрінутий як високою похвалою, так і цілковитим огидою. Молодий Еміль Золя обожнював цей роман, а Вінсент ван Ґоґ назвав його «життям, яким воно є», зробивши книгу одним із предметів натюрморту. Інші сучасні письменники були менш захоплені, називаючи його «гнилим» і «висіченим багнюкою». Це навряд чи могло здивувати братів Ґонкурів, адже вони вже попередили у передмові: «ця книга пропонує розваги меланхолійного, жорстокого ґатунку, розраховані на те, щоб розладнати звички та зашкодити здоров’ю публіки»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edith-wharton-the-house-of-mirth",
    "version": 1,
