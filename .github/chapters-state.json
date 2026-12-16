@@ -3338,6 +3338,15 @@
   "review": true,
   "tag": "elizabeth-gaskell-cranford-v1"
  },
+ "elizabeth-von-arnim-elizabeth-and-her-german-gar": {
+  "bytes": 1323868,
+  "chapters": 17,
+  "date": "2026-12-16",
+  "fingerprint": "576ced4dab5a3d46",
+  "rel": "elizabeth-von-arnim/elizabeth-and-her-german-garden",
+  "review": true,
+  "tag": "elizabeth-von-arnim-elizabeth-and-her-german-gar-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
