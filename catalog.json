@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-16T08:54:19+00:00",
+ "generated_at": "2026-12-16T09:25:06+00:00",
  "books": [
+  {
+   "id": "edwin-a-abbott-flatland",
+   "version": 1,
+   "tag": "edwin-a-abbott-flatland-v1",
+   "fingerprint": "76e6d5709b787bb0",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edwin-a-abbott-flatland-v1",
+   "date": "2026-12-16T09:25:06Z",
+   "title": "Площина",
+   "author": "Едвін Еббот",
+   "original": "Edwin A. Abbott. Flatland",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/edwin-a-abbott/flatland",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edwin-a-abbott-flatland-v1/edwin-a-abbott-flatland.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edwin-a-abbott-flatland.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edwin-a-abbott-flatland-v1/edwin-a-abbott-flatland.uk.epub",
+     "size": 1030711
+    },
+    {
+     "ext": "md",
+     "name": "edwin-a-abbott-flatland.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edwin-a-abbott-flatland-v1/edwin-a-abbott-flatland.uk.md",
+     "size": 339067
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Флетленд — це унікальний твір, який є водночас соціальною критикою та посібником з багатовимірної геометрії. Написаний у двох частинах 1884 року Едвіном А. Ебботом, англійським математиком і теологом, він розповідає історію квадрата, що живе у Флетленді — двовимірному світі. Після сну про обмежувальне одновимірне існування та труднощі, які воно створює, його відвідує сфера з тривимірного простору, яка прагне просвітити його щодо шляхів «Вгору, але не на Північ».",
+    "Едвін А. Еббот писав іншу теологічну художню та нехудожню літературу (зокрема кілька біографій), але найбільше його пам’ятають за «Флетленд». Хоча після публікації твір здебільшого був забутий, він знову викликав інтерес з 1960-х років і останнім часом отримав кілька продовжень та екранізацій. Це видання «Флетленду» ґрунтується на другому опублікованому виданні та містить його передмову, в якій частково намагаються відповісти на деякі сучасні звинувачення в мізогінії."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edward-thomas-poetry",
    "version": 1,
