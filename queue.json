@@ -6,19 +6,19 @@
    "id": "edward-gibbon-the-history-of-the-decline-and-fal",
    "title": "The History of the Decline and Fall of the Roman Empire",
    "author": "Edward Gibbon",
-   "percent": 59
+   "percent": 67
   },
   {
    "id": "ellery-queen-the-roman-hat-mystery",
    "title": "The Roman Hat Mystery",
    "author": "Ellery Queen",
-   "percent": 37
+   "percent": 90
   },
   {
    "id": "ellis-parker-butler-jibby-jones",
    "title": "Jibby Jones",
    "author": "Ellis Parker Butler",
-   "percent": 1
+   "percent": 82
   }
  ],
  "next": [
@@ -174,5 +174,5 @@
   }
  ],
  "waiting": 64,
- "generated_at": "2026-12-16T15:58:21+00:00"
+ "generated_at": "2026-12-16T17:03:15+00:00"
 }
