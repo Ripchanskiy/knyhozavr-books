@@ -6,19 +6,19 @@
    "id": "edward-gibbon-the-history-of-the-decline-and-fal",
    "title": "The History of the Decline and Fall of the Roman Empire",
    "author": "Edward Gibbon",
-   "percent": 40
+   "percent": 47
   },
   {
    "id": "elizabeth-gaskell-north-and-south",
    "title": "North and South",
    "author": "Elizabeth Gaskell",
-   "percent": 33
+   "percent": 66
   },
   {
    "id": "elizabeth-von-arnim-the-enchanted-april",
    "title": "The Enchanted April",
    "author": "Elizabeth von Arnim",
-   "percent": 1
+   "percent": 72
   }
  ],
  "next": [
@@ -174,5 +174,5 @@
   }
  ],
  "waiting": 67,
- "generated_at": "2026-12-16T13:11:45+00:00"
+ "generated_at": "2026-12-16T14:13:09+00:00"
 }
