@@ -3140,6 +3140,15 @@
   "review": true,
   "tag": "edith-wharton-ethan-frome-v1"
  },
+ "edith-wharton-summer": {
+  "bytes": 1500431,
+  "chapters": 18,
+  "date": "2026-12-16",
+  "fingerprint": "75051b7d262e19df",
+  "rel": "edith-wharton/summer",
+  "review": true,
+  "tag": "edith-wharton-summer-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
