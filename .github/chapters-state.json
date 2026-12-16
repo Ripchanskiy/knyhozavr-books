@@ -3185,6 +3185,15 @@
   "review": true,
   "tag": "edmond-de-goncourt-jules-de-goncourt-germinie-la-v1"
  },
+ "edmund-burke-reflections-on-the-revolution-in-fr": {
+  "bytes": 1662575,
+  "chapters": 3,
+  "date": "2026-12-16",
+  "fingerprint": "12f1daec74dea97a",
+  "rel": "edmund-burke/reflections-on-the-revolution-in-france",
+  "review": true,
+  "tag": "edmund-burke-reflections-on-the-revolution-in-fr-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
