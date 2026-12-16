@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-16T07:22:39+00:00",
+ "generated_at": "2026-12-16T08:22:40+00:00",
  "books": [
+  {
+   "id": "edward-payson-roe-driven-back-to-eden",
+   "version": 1,
+   "tag": "edward-payson-roe-driven-back-to-eden-v1",
+   "fingerprint": "e02d5e6ecf29cf95",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edward-payson-roe-driven-back-to-eden-v1",
+   "date": "2026-12-16T08:22:40Z",
+   "title": "Вигнані в Едем",
+   "author": "Едвард Пейсон Роу",
+   "original": "Edward Payson Roe. Driven Back to Eden",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/edward-payson-roe/driven-back-to-eden",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edward-payson-roe-driven-back-to-eden-v1/edward-payson-roe-driven-back-to-eden.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edward-payson-roe-driven-back-to-eden.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edward-payson-roe-driven-back-to-eden-v1/edward-payson-roe-driven-back-to-eden.uk.epub",
+     "size": 750810
+    },
+    {
+     "ext": "md",
+     "name": "edward-payson-roe-driven-back-to-eden.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edward-payson-roe-driven-back-to-eden-v1/edward-payson-roe-driven-back-to-eden.uk.md",
+     "size": 621831
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Уперше опублікований частинами в популярному дитячому журналі «Сент-Ніколас», «Повернуті до Едему» є класикою жанру «назад до землі» ХІХ століття. У передмові автор Едвард Пейсон Роу пояснює, що мав намір написати реалістичну історію, яка могла б слугувати практичним і надихаючим посібником для сімей, що прагнуть втекти з міських нетрів до здоровішого, повноціннішого життя в сільській місцевості.",
+    "Для Роберта Дарема, бухгалтера, який заробляє скромну платню, життя в його тісній нью-йоркській квартирі стало нерозв’язною проблемою. Він бачить, як його дружина стає нервовою та змученою, його тендітна донька Маусі згасає від міського повітря, а інші діти потрапляють під нездоровий вплив вулиці. Після подій одного вечора, які підтверджують його побоювання, він приймає доленосне рішення: сім’я мусить покинути місто й навчитися заробляти на життя з землі, попри їхню недосвідченість.",
+    "Роман поєднує зворушливу сімейну пригоду з детальними інструкціями щодо викликів і винагород дрібномасштабного фермерства, від посадки перших культур до налагодження стосунків зі складними сусідами."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edward-lear-nonsense-books",
    "version": 1,
