@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-16T12:07:24+00:00",
+ "generated_at": "2026-12-16T12:29:50+00:00",
  "books": [
+  {
+   "id": "elias-lonnrot-the-kalevala-john-martin-crawford",
+   "version": 1,
+   "tag": "elias-lonnrot-the-kalevala-john-martin-crawford-v1",
+   "fingerprint": "0427ebc083482de8",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/elias-lonnrot-the-kalevala-john-martin-crawford-v1",
+   "date": "2026-12-16T12:29:49Z",
+   "title": "Калевала",
+   "author": "Еліас Леннрот",
+   "original": "Elias Lönnrot. The Kalevala",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Поезія"
+   ],
+   "source": "https://standardebooks.org/ebooks/elias-lonnrot/the-kalevala/john-martin-crawford",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/elias-lonnrot-the-kalevala-john-martin-crawford-v1/elias-lonnrot-the-kalevala-john-martin-crawford.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "elias-lonnrot-the-kalevala-john-martin-crawford.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/elias-lonnrot-the-kalevala-john-martin-crawford-v1/elias-lonnrot-the-kalevala-john-martin-crawford.uk.epub",
+     "size": 948184
+    },
+    {
+     "ext": "md",
+     "name": "elias-lonnrot-the-kalevala-john-martin-crawford.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/elias-lonnrot-the-kalevala-john-martin-crawford-v1/elias-lonnrot-the-kalevala-john-martin-crawford.uk.md",
+     "size": 1327481
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Калевала — фінський епічний вірш, який розповідає про створення світу та про те, як з’явилися герої, що його населяють, а також про легенди їхніх конфліктів і пригод. Розгорнутий на п’ятдесяти рунах, ми чуємо, як існування було створене з яйця качки, як ліси виросли з трісок світового дерева, зрубаного стародавнім чаклуном, як було створено могутній Сампо — різнобарвний млин достатку, — а згодом його викрадено, як з’явилися дев’ять жахливих хвороб, і багато інших подібних історій.",
+    "Оповіді, що містяться тут, сформовані з усної історії Фінляндії. Автор, Еліас Леннрот, був фінським лікарем, якого захоплювали історії його країни, тож між 1820-ми та 1850-ми роками він вирушив у серію експедицій сільською місцевістю Фінляндії та навколишніми територіями, щоб зібрати та записати народні історії, які розповідали місцеві жителі. Ці оповіді поступово збиралися в кілька томів, останнім з яких є ця «нова» Калевала. Леннрот зібрав багато різних варіантів кожної історії, а потім відредагував їх, зводячи до цілісного тексту під час складання нових віршів. Відмінний калевала-метр, який був спільною рисою всіх оригінальних усних історій, було збережено в процесі, і Кроуфорд використав той самий у цьому англійському перекладі.",
+    "Праця Леннрота виявилася надзвичайно впливовою у Фінляндії, і національна гордість, яку вона вселила, була названа одним із чинників пізнішого фінського руху за незалежність. «Калевала» також була джерелом натхнення для пізніших авторів двадцятого століття. Толкін використав деякі теми та персонажів як основу для свого вигаданого всесвіту (зокрема, у «Сильмариліоні»), калевала-метр було використано в «Пісні про Гайавату» Лонгфелло, і навіть Дональд Дак вирушав на пошуки — як герої «Калевали» — легендарного Сампо.",
+    "Це видання було перекладено Джоном Мартіном Кроуфордом наприкінці дев’ятнадцятого століття та містить його вступ, у якому обговорюються деякі теми, персонажі та місця дії."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "elizabeth-gaskell-cranford",
    "version": 1,
