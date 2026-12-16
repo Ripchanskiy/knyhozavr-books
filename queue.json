@@ -6,27 +6,22 @@
    "id": "edmund-spenser-the-faerie-queene",
    "title": "The Faerie Queene",
    "author": "Edmund Spenser",
-   "percent": 41
-  },
-  {
-   "id": "edna-ferber-cimarron",
-   "title": "Cimarron",
-   "author": "Edna Ferber",
-   "percent": 78
+   "percent": 51
   },
   {
    "id": "edna-ferber-so-big",
    "title": "So Big",
    "author": "Edna Ferber",
-   "percent": 68
-  }
- ],
- "next": [
+   "percent": 92
+  },
   {
    "id": "edward-bellamy-looking-backward",
    "title": "Looking Backward",
-   "author": "Edward Bellamy"
-  },
+   "author": "Edward Bellamy",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "edward-bulwer-lytton-the-coming-race",
    "title": "The Coming Race",
@@ -171,8 +166,13 @@
    "id": "ernest-bramah-kai-lungs-golden-hours",
    "title": "Kai Lung’s Golden Hours",
    "author": "Ernest Bramah"
+  },
+  {
+   "id": "ernest-howard-crosby-captain-jinks-hero",
+   "title": "Captain Jinks, Hero",
+   "author": "Ernest Howard Crosby"
   }
  ],
- "waiting": 45,
- "generated_at": "2026-12-16T04:12:54+00:00"
+ "waiting": 44,
+ "generated_at": "2026-12-16T04:34:37+00:00"
 }
