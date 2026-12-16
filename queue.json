@@ -6,27 +6,22 @@
    "id": "edward-gibbon-the-history-of-the-decline-and-fal",
    "title": "The History of the Decline and Fall of the Roman Empire",
    "author": "Edward Gibbon",
-   "percent": 29
-  },
-  {
-   "id": "eleanor-h-porter-pollyanna-grows-up",
-   "title": "Pollyanna Grows Up",
-   "author": "Eleanor H. Porter",
-   "percent": 88
+   "percent": 30
   },
   {
    "id": "elias-lonnrot-the-kalevala-john-martin-crawford",
    "title": "The Kalevala",
    "author": "Elias Lönnrot",
+   "percent": 25
+  },
+  {
+   "id": "elizabeth-barrett-browning-sonnets-from-the-port",
+   "title": "Sonnets from the Portuguese",
+   "author": "Elizabeth Barrett Browning",
    "percent": 11
   }
  ],
  "next": [
-  {
-   "id": "elizabeth-barrett-browning-sonnets-from-the-port",
-   "title": "Sonnets from the Portuguese",
-   "author": "Elizabeth Barrett Browning"
-  },
   {
    "id": "elizabeth-gaskell-cranford",
    "title": "Cranford",
@@ -171,8 +166,13 @@
    "id": "f-marion-crawford-khaled",
    "title": "Khaled",
    "author": "F. Marion Crawford"
+  },
+  {
+   "id": "f-scott-fitzgerald-short-fiction",
+   "title": "Short Fiction",
+   "author": "F. Scott Fitzgerald"
   }
  ],
- "waiting": 72,
- "generated_at": "2026-12-16T11:02:05+00:00"
+ "waiting": 71,
+ "generated_at": "2026-12-16T11:15:30+00:00"
 }
