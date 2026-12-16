@@ -3257,6 +3257,15 @@
   "review": true,
   "tag": "edward-lear-nonsense-books-v1"
  },
+ "edward-payson-roe-driven-back-to-eden": {
+  "bytes": 2572985,
+  "chapters": 45,
+  "date": "2026-12-16",
+  "fingerprint": "e02d5e6ecf29cf95",
+  "rel": "edward-payson-roe/driven-back-to-eden",
+  "review": true,
+  "tag": "edward-payson-roe-driven-back-to-eden-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
