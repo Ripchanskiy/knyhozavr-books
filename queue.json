@@ -6,27 +6,22 @@
    "id": "edmund-spenser-the-faerie-queene",
    "title": "The Faerie Queene",
    "author": "Edmund Spenser",
-   "percent": 70
-  },
-  {
-   "id": "edward-bellamy-looking-backward",
-   "title": "Looking Backward",
-   "author": "Edward Bellamy",
-   "percent": 73
+   "percent": 78
   },
   {
    "id": "edward-eggleston-the-hoosier-schoolmaster",
    "title": "The Hoosier Schoolmaster",
    "author": "Edward Eggleston",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 33
+  },
   {
    "id": "edward-gibbon-the-history-of-the-decline-and-fal",
    "title": "The History of the Decline and Fall of the Roman Empire",
-   "author": "Edward Gibbon"
-  },
+   "author": "Edward Gibbon",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "edward-lear-nonsense-books",
    "title": "Nonsense Books",
@@ -171,8 +166,13 @@
    "id": "ernest-shackleton-south",
    "title": "South!",
    "author": "Ernest Shackleton"
+  },
+  {
+   "id": "ernest-thompson-seton-wild-animals-i-have-known",
+   "title": "Wild Animals I Have Known",
+   "author": "Ernest Thompson Seton"
   }
  ],
- "waiting": 42,
- "generated_at": "2026-12-16T05:13:32+00:00"
+ "waiting": 41,
+ "generated_at": "2026-12-16T05:29:00+00:00"
 }
