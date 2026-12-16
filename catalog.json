@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-16T00:36:43+00:00",
+ "generated_at": "2026-12-16T01:00:25+00:00",
  "books": [
+  {
+   "id": "edith-wharton-summer",
+   "version": 1,
+   "tag": "edith-wharton-summer-v1",
+   "fingerprint": "75051b7d262e19df",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edith-wharton-summer-v1",
+   "date": "2026-12-16T01:00:25Z",
+   "title": "Літо",
+   "author": "Едіт Вортон",
+   "original": "Edith Wharton. Summer",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/edith-wharton/summer",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edith-wharton-summer-v1/edith-wharton-summer.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edith-wharton-summer.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edith-wharton-summer-v1/edith-wharton-summer.uk.epub",
+     "size": 735053
+    },
+    {
+     "ext": "md",
+     "name": "edith-wharton-summer.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edith-wharton-summer-v1/edith-wharton-summer.uk.md",
+     "size": 545381
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Суперечливий роман Едіт Вортон «Літо» розповідає історію Черіті Роял, амбітної молодої жінки, яку її стать і соціальний клас тримають у задушливому містечку. Коли до містечка приїжджає відвідувач, Черіті відкриває для себе ширший світ можливостей і реалій, що її обмежують.",
+    "Опублікований у 1917 році, роман викликав як нападки, так і ігнорування за відверте визнання жіночої сексуальності та численних нерівностей. Пізніші покоління критиків почали вважати цю книгу важливим поворотним моментом у творчості Вортон і духовним побратимом її класичного роману «Ітан Фроум»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edgar-wallace-the-square-emerald",
    "version": 1,
