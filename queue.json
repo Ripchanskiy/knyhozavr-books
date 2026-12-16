@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "edward-gibbon-the-history-of-the-decline-and-fal",
-   "title": "The History of the Decline and Fall of the Roman Empire",
-   "author": "Edward Gibbon",
-   "percent": 97
-  },
-  {
    "id": "emile-gaboriau-file-no-113-james-r-osgood-and-co",
    "title": "File No. 113",
    "author": "Émile Gaboriau",
-   "percent": 86
+   "percent": 97
   },
   {
    "id": "emile-gaboriau-monsieur-lecoq-laura-e-kendall",
    "title": "Monsieur Lecoq",
    "author": "Émile Gaboriau",
-   "percent": 55
-  }
- ],
- "next": [
+   "percent": 63
+  },
   {
    "id": "emile-gaboriau-the-lerouge-case-vizetelly-and-co",
    "title": "The Lerouge Case",
-   "author": "Émile Gaboriau"
-  },
+   "author": "Émile Gaboriau",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "emile-gaboriau-the-mystery-of-orcival-holt-willi",
    "title": "The Mystery of Orcival",
@@ -171,8 +166,13 @@
    "id": "ford-madox-ford-no-more-parades",
    "title": "No More Parades",
    "author": "Ford Madox Ford"
+  },
+  {
+   "id": "ford-madox-ford-privy-seal",
+   "title": "Privy Seal",
+   "author": "Ford Madox Ford"
   }
  ],
- "waiting": 62,
- "generated_at": "2026-12-16T21:23:28+00:00"
+ "waiting": 61,
+ "generated_at": "2026-12-16T21:56:06+00:00"
 }
