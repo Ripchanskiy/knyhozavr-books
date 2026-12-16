@@ -3320,6 +3320,15 @@
   "review": true,
   "tag": "elizabeth-barrett-browning-sonnets-from-the-port-v1"
  },
+ "elizabeth-gaskell-cranford": {
+  "bytes": 1630366,
+  "chapters": 16,
+  "date": "2026-12-16",
+  "fingerprint": "397bb375fcf6b9c5",
+  "rel": "elizabeth-gaskell/cranford",
+  "review": true,
+  "tag": "elizabeth-gaskell-cranford-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
