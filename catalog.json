@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-16T02:28:42+00:00",
+ "generated_at": "2026-12-16T02:47:05+00:00",
  "books": [
+  {
+   "id": "edith-wharton-the-house-of-mirth",
+   "version": 1,
+   "tag": "edith-wharton-the-house-of-mirth-v1",
+   "fingerprint": "6bf148a0f094b6d7",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edith-wharton-the-house-of-mirth-v1",
+   "date": "2026-12-16T02:47:05Z",
+   "title": "Дім веселощів",
+   "author": "Едіт Вортон",
+   "original": "Edith Wharton. The House of Mirth",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/edith-wharton/the-house-of-mirth",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edith-wharton-the-house-of-mirth-v1/edith-wharton-the-house-of-mirth.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edith-wharton-the-house-of-mirth.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edith-wharton-the-house-of-mirth-v1/edith-wharton-the-house-of-mirth.uk.epub",
+     "size": 820301
+    },
+    {
+     "ext": "md",
+     "name": "edith-wharton-the-house-of-mirth.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edith-wharton-the-house-of-mirth-v1/edith-wharton-the-house-of-mirth.uk.md",
+     "size": 1265619
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Дім радості — це дошкульна критика Едіт Вортон вищих класів Нью-Йорка наприкінці XIX століття. Роман розповідає про світську даму Лілі Барт, яка намагається утриматися на хиткій позиції серед своїх багатих друзів, незважаючи на власні фінансові труднощі та згасаючу молодість. Лілі вирішила забезпечити собі соціальну та фінансову стабільність, вийшовши заміж за багатія, але безжальні суперниці та її власні сумніви руйнують її плани.",
+    "Спостереження Вортон за вищим суспільством здебільшого ґрунтувалися на її власному досвіді, здобутому в дитинстві серед вищого класу, а її впевнений опис морально розбещеної аристократії знайшов вдячну публіку. Роман розійшовся накладом понад сто тисяч примірників протягом кількох місяців після виходу і став її першим великим успіхом як письменниці."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edith-wharton-the-age-of-innocence",
    "version": 1,
