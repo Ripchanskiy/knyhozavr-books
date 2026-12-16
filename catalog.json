@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-16T15:58:11+00:00",
+ "generated_at": "2026-12-16T17:16:09+00:00",
  "books": [
+  {
+   "id": "ellery-queen-the-roman-hat-mystery",
+   "version": 1,
+   "tag": "ellery-queen-the-roman-hat-mystery-v1",
+   "fingerprint": "ad0cd95a2397f456",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ellery-queen-the-roman-hat-mystery-v1",
+   "date": "2026-12-16T17:16:09Z",
+   "title": "Римський капелюшок",
+   "author": "Еллері Квін",
+   "original": "Ellery Queen. The Roman Hat Mystery",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/ellery-queen/the-roman-hat-mystery",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ellery-queen-the-roman-hat-mystery-v1/ellery-queen-the-roman-hat-mystery.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "ellery-queen-the-roman-hat-mystery.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ellery-queen-the-roman-hat-mystery-v1/ellery-queen-the-roman-hat-mystery.uk.epub",
+     "size": 1515280
+    },
+    {
+     "ext": "md",
+     "name": "ellery-queen-the-roman-hat-mystery.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ellery-queen-the-roman-hat-mystery-v1/ellery-queen-the-roman-hat-mystery.uk.md",
+     "size": 952539
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Коли виставу, яку вони відвідують, перериває поліцейський, що кричить усім залишатися на місці й не підводитися з місць, більшість глядачів у Римському театрі не надають цьому значення. Адже вистава про підземний світ і поліцію, і була сповнена звуків сенсаційної злочинної спільноти. Але цей поліцейський не є частиною вистави; когось із глядачів убили.",
+    "Інспектор Річард Квін незабаром прибуває на місце події, за ним слідом його син Еллері, письменник-детективіст, який часто допомагає Річарду в його справах. Вони швидко з’ясовують, що жертвою був відомий нечесний адвокат, і знаходять дивну зачіпку: зник його циліндр. Ця зачіпка матиме велике значення, коли розслідування Квінів заведе їх у глибини як нью-йоркського вищого світу, так і злочинного світу, в якому крутився покійний.",
+    "«Таємниця римського капелюха» — перший із детективних романів про Еллері Квіна. Еллері Квін — це псевдонім двоюрідних братів, які написали більшість романів, а також ім’я їхнього вигаданого детектива-аматора."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "ella-cheever-thayer-wired-love",
    "version": 1,
