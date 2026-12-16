@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-16T00:09:01+00:00",
+ "generated_at": "2026-12-16T00:36:43+00:00",
  "books": [
+  {
+   "id": "edgar-wallace-the-square-emerald",
+   "version": 1,
+   "tag": "edgar-wallace-the-square-emerald-v1",
+   "fingerprint": "40756a5139a3f249",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-wallace-the-square-emerald-v1",
+   "date": "2026-12-16T00:36:43Z",
+   "title": "Смарагдовий квадрат",
+   "author": "Едґар Воллес",
+   "original": "Edgar Wallace. The Square Emerald",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/edgar-wallace/the-square-emerald",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-square-emerald-v1/edgar-wallace-the-square-emerald.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edgar-wallace-the-square-emerald.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-square-emerald-v1/edgar-wallace-the-square-emerald.uk.epub",
+     "size": 626410
+    },
+    {
+     "ext": "md",
+     "name": "edgar-wallace-the-square-emerald.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edgar-wallace-the-square-emerald-v1/edgar-wallace-the-square-emerald.uk.md",
+     "size": 610543
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Леслі Моган, відома своїм гострим розумом, неофіційно підвищена до першої жінки-слідчої Скотланд-Ярду. Натрапивши на збірку віршів, що колись належала Пітеру Долішу, засудженому фальсифікатору, Леслі заглиблюється в деталі справи засудженого і переконується в невинності Пітера.",
+    "Подружившись із Пітером після його звільнення з в’язниці, Леслі виявляє зв’язок між ним, дамою з вищого світу та принцесою після насильницької смерті дворецького, який мав у своєму володінні коштовний смарагд свого господаря.",
+    "Слід заплутується, коли з’ясовується, що Пітер може мати дитину, про яку він нічого не знав, і що його господиня використовує свій будинок не лише для проживання та харчування."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edith-wharton-ethan-frome",
    "version": 1,
