@@ -6,27 +6,22 @@
    "id": "edward-gibbon-the-history-of-the-decline-and-fal",
    "title": "The History of the Decline and Fall of the Roman Empire",
    "author": "Edward Gibbon",
-   "percent": 4
-  },
-  {
-   "id": "edward-lear-nonsense-books",
-   "title": "Nonsense Books",
-   "author": "Edward Lear",
-   "percent": 23
+   "percent": 10
   },
   {
    "id": "edward-payson-roe-barriers-burned-away",
    "title": "Barriers Burned Away",
    "author": "Edward Payson Roe",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 39
+  },
   {
    "id": "edward-payson-roe-driven-back-to-eden",
    "title": "Driven Back to Eden",
-   "author": "Edward Payson Roe"
-  },
+   "author": "Edward Payson Roe",
+   "percent": 4
+  }
+ ],
+ "next": [
   {
    "id": "edward-thomas-poetry",
    "title": "Poetry",
@@ -171,8 +166,13 @@
    "id": "erskine-childers-the-riddle-of-the-sands",
    "title": "The Riddle of the Sands",
    "author": "Erskine Childers"
+  },
+  {
+   "id": "etsu-inagaki-sugimoto-a-daughter-of-the-samurai",
+   "title": "A Daughter of the Samurai",
+   "author": "Etsu Inagaki Sugimoto"
   }
  ],
- "waiting": 39,
- "generated_at": "2026-12-16T06:16:38+00:00"
+ "waiting": 38,
+ "generated_at": "2026-12-16T07:17:59+00:00"
 }
