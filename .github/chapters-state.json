@@ -3248,6 +3248,15 @@
   "review": true,
   "tag": "edward-eggleston-the-hoosier-schoolmaster-v1"
  },
+ "edward-gibbon-the-history-of-the-decline-and-fal": {
+  "bytes": 29187117,
+  "chapters": 95,
+  "date": "2026-12-16",
+  "fingerprint": "71d00e39ef63675b",
+  "rel": "edward-gibbon/the-history-of-the-decline-and-fall-of-the-roman-empire",
+  "review": true,
+  "tag": "edward-gibbon-the-history-of-the-decline-and-fal-v1"
+ },
  "edward-lear-nonsense-books": {
   "bytes": 681554,
   "chapters": 6,
