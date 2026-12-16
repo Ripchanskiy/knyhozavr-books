@@ -6,27 +6,22 @@
    "id": "edward-gibbon-the-history-of-the-decline-and-fal",
    "title": "The History of the Decline and Fall of the Roman Empire",
    "author": "Edward Gibbon",
-   "percent": 34
-  },
-  {
-   "id": "elias-lonnrot-the-kalevala-john-martin-crawford",
-   "title": "The Kalevala",
-   "author": "Elias Lönnrot",
-   "percent": 78
+   "percent": 36
   },
   {
    "id": "elizabeth-gaskell-north-and-south",
    "title": "North and South",
    "author": "Elizabeth Gaskell",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 11
+  },
   {
    "id": "elizabeth-von-arnim-elizabeth-and-her-german-gar",
    "title": "Elizabeth and Her German Garden",
-   "author": "Elizabeth von Arnim"
-  },
+   "author": "Elizabeth von Arnim",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "elizabeth-von-arnim-the-enchanted-april",
    "title": "The Enchanted April",
@@ -171,8 +166,13 @@
    "id": "f-scott-fitzgerald-this-side-of-paradise",
    "title": "This Side of Paradise",
    "author": "F. Scott Fitzgerald"
+  },
+  {
+   "id": "fanny-burney-evelina",
+   "title": "Evelina",
+   "author": "Fanny Burney"
   }
  ],
- "waiting": 69,
- "generated_at": "2026-12-16T12:07:34+00:00"
+ "waiting": 68,
+ "generated_at": "2026-12-16T12:29:58+00:00"
 }
