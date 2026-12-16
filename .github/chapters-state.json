@@ -3212,6 +3212,15 @@
   "review": true,
   "tag": "edna-ferber-so-big-v1"
  },
+ "edward-bellamy-looking-backward": {
+  "bytes": 2251492,
+  "chapters": 30,
+  "date": "2026-12-16",
+  "fingerprint": "9d630d1933316d91",
+  "rel": "edward-bellamy/looking-backward",
+  "review": true,
+  "tag": "edward-bellamy-looking-backward-v1"
+ },
  "edward-bulwer-lytton-the-coming-race": {
   "bytes": 1858463,
   "chapters": 30,
