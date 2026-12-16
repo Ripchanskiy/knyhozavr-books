@@ -3383,6 +3383,15 @@
   "review": true,
   "tag": "ellery-queen-the-roman-hat-mystery-v1"
  },
+ "ellis-parker-butler-jibby-jones": {
+  "bytes": 1826394,
+  "chapters": 24,
+  "date": "2026-12-16",
+  "fingerprint": "7e80d371bcbb321e",
+  "rel": "ellis-parker-butler/jibby-jones",
+  "review": true,
+  "tag": "ellis-parker-butler-jibby-jones-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
