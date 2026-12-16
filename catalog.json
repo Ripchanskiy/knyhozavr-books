@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-16T21:55:58+00:00",
+ "generated_at": "2026-12-16T22:04:58+00:00",
  "books": [
+  {
+   "id": "emile-gaboriau-file-no-113-james-r-osgood-and-co",
+   "version": 1,
+   "tag": "emile-gaboriau-file-no-113-james-r-osgood-and-co-v1",
+   "fingerprint": "5a1df23dcc7387b1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/emile-gaboriau-file-no-113-james-r-osgood-and-co-v1",
+   "date": "2026-12-16T22:04:57Z",
+   "title": "Справа № 113",
+   "author": "Еміль Ґаборіо",
+   "original": "Émile Gaboriau. File No. 113",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/emile-gaboriau/file-no-113/james-r-osgood-and-company",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/emile-gaboriau-file-no-113-james-r-osgood-and-co-v1/emile-gaboriau-file-no-113-james-r-osgood-and-co.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "emile-gaboriau-file-no-113-james-r-osgood-and-co.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/emile-gaboriau-file-no-113-james-r-osgood-and-co-v1/emile-gaboriau-file-no-113-james-r-osgood-and-co.uk.epub",
+     "size": 1628337
+    },
+    {
+     "ext": "md",
+     "name": "emile-gaboriau-file-no-113-james-r-osgood-and-co.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/emile-gaboriau-file-no-113-james-r-osgood-and-co-v1/emile-gaboriau-file-no-113-james-r-osgood-and-co.uk.md",
+     "size": 1402959
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Сейф у банку пограбовано. Лише двоє чоловіків мають і ключ, і код від сейфа. Поліція, звісно, підозрює працівника банку, а не його власника. Але пан Лекок, як завжди, помічає те, чого не бачать інші. Чи був це один із двох? Чи, може, якась неймовірна третя особа? Лише Лекок зможе це з’ясувати. Але чому він не хоче, щоб його причетність до цієї справи стала відомою?",
+    "Як і два попередні романи Габоріо, «Справа № 113» — це детектив із дікенсівською трагедією в основі. Тут повно людей із добрим характером, із поганим характером, і добрих людей, які роблять поганий вибір, і це нагадує нам, що найкращі детективи населені великими особистостями."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edward-gibbon-the-history-of-the-decline-and-fal",
    "version": 1,
