@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-16T11:01:57+00:00",
+ "generated_at": "2026-12-16T11:15:21+00:00",
  "books": [
+  {
+   "id": "eleanor-h-porter-pollyanna-grows-up",
+   "version": 1,
+   "tag": "eleanor-h-porter-pollyanna-grows-up-v1",
+   "fingerprint": "a859d3f1a9effbee",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/eleanor-h-porter-pollyanna-grows-up-v1",
+   "date": "2026-12-16T11:15:21Z",
+   "title": "Поліанна дорослішає",
+   "author": "Елеонор Г. Портер",
+   "original": "Eleanor H. Porter. Pollyanna Grows Up",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/eleanor-h-porter/pollyanna-grows-up",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/eleanor-h-porter-pollyanna-grows-up-v1/eleanor-h-porter-pollyanna-grows-up.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "eleanor-h-porter-pollyanna-grows-up.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/eleanor-h-porter-pollyanna-grows-up-v1/eleanor-h-porter-pollyanna-grows-up.uk.epub",
+     "size": 1041474
+    },
+    {
+     "ext": "md",
+     "name": "eleanor-h-porter-pollyanna-grows-up.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/eleanor-h-porter-pollyanna-grows-up-v1/eleanor-h-porter-pollyanna-grows-up.uk.md",
+     "size": 718185
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У книзі «Поліанна дорослішає» ми стежимо за головною героїнею, коли вона «дорослішає» у розповіді, що складається з двох пов’язаних частин. Перша частина відбувається в Бостоні, коли їй 13 років, і вона щойно одужала після важких травм, отриманих в автомобільній аварії. Коли вона виписується з лікарні, її відправляють погостювати до сусідньої багатої вдови, яка вже давно занурилася в скорботу, тужачи за втраченим племінником. Поліанна має стати її «ліками». Покинувши Бостон, Поліанна разом із тіткою Поллі покидає країну і повертається до Вермонту лише у 20 років.",
+    "Перебуваючи в Бостоні, Поліанна спостерігає за ізоляцією та депресією своєї господині, що різко контрастує з розкішшю її будинку та матеріальним багатством. Тим часом наївна, невпинно позитивна, буквально мисляча Поліанна, часто не помічаючи суспільної структури навколо себе, поступово починає розуміти жалюгідну, виснажливу бідність, ізоляцію та відчуженість, які були притаманні Бостону на межі століть. Людські зв’язки є центральною темою книги, і Поліанна починає замислюватися над ширшими культурними та моральними питаннями свого суспільства перед тим, як покинути країну.",
+    "У другій половині книги Поліанна стає господинею для друзів, яких вона знайшла в Бостоні. Таким чином, вона відновлює з ними зв’язок і знайомить їх зі своїми друзями та родиною у Вермонті. Як частина дорослішання, Поліанні тепер доводиться розмірковувати над тим, як ці стосунки можуть змінитися зі зміною її віку та соціального статусу. Вона повинна узгодити почуття обов’язку з власними бажаннями, а також із потребами тих, хто її оточує. Старі стосунки розширюються, а нові формуються (або розкриваються), і в результаті всі стають більш пов’язаними між собою."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edward-whymper-scrambles-amongst-the-alps-in-the",
    "version": 1,
