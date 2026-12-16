@@ -6,27 +6,22 @@
    "id": "edmund-spenser-the-faerie-queene",
    "title": "The Faerie Queene",
    "author": "Edmund Spenser",
-   "percent": 51
-  },
-  {
-   "id": "edna-ferber-so-big",
-   "title": "So Big",
-   "author": "Edna Ferber",
-   "percent": 92
+   "percent": 55
   },
   {
    "id": "edward-bellamy-looking-backward",
    "title": "Looking Backward",
    "author": "Edward Bellamy",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 16
+  },
   {
    "id": "edward-bulwer-lytton-the-coming-race",
    "title": "The Coming Race",
-   "author": "Edward Bulwer-Lytton"
-  },
+   "author": "Edward Bulwer-Lytton",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "edward-eggleston-the-hoosier-schoolmaster",
    "title": "The Hoosier Schoolmaster",
@@ -171,8 +166,13 @@
    "id": "ernest-howard-crosby-captain-jinks-hero",
    "title": "Captain Jinks, Hero",
    "author": "Ernest Howard Crosby"
+  },
+  {
+   "id": "ernest-poole-his-family",
+   "title": "His Family",
+   "author": "Ernest Poole"
   }
  ],
- "waiting": 44,
- "generated_at": "2026-12-16T04:34:37+00:00"
+ "waiting": 43,
+ "generated_at": "2026-12-16T04:42:23+00:00"
 }
