@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-16T05:28:49+00:00",
+ "generated_at": "2026-12-16T06:01:12+00:00",
  "books": [
+  {
+   "id": "edward-eggleston-the-hoosier-schoolmaster",
+   "version": 1,
+   "tag": "edward-eggleston-the-hoosier-schoolmaster-v1",
+   "fingerprint": "b5ed2fa9d3ed49a1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edward-eggleston-the-hoosier-schoolmaster-v1",
+   "date": "2026-12-16T06:01:12Z",
+   "title": "Гурі-шкільний вчитель",
+   "author": "Едвард Еґґлстон",
+   "original": "Edward Eggleston. The Hoosier Schoolmaster",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/edward-eggleston/the-hoosier-schoolmaster",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edward-eggleston-the-hoosier-schoolmaster-v1/edward-eggleston-the-hoosier-schoolmaster.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edward-eggleston-the-hoosier-schoolmaster.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edward-eggleston-the-hoosier-schoolmaster-v1/edward-eggleston-the-hoosier-schoolmaster.uk.epub",
+     "size": 575134
+    },
+    {
+     "ext": "md",
+     "name": "edward-eggleston-the-hoosier-schoolmaster.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edward-eggleston-the-hoosier-schoolmaster-v1/edward-eggleston-the-hoosier-schoolmaster.uk.md",
+     "size": 501745
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Ральф Гартсук влаштувався вчителем у Флет-Крік. Це нелегке завдання — попередні вчителі звільнялися після того, як їх побили, або, як тут кажуть, «відлупцювали», сильніші учні. Ральф знайомиться з Бадом Джонсом, одним із найбільших і найзапекліших учнів, який попереджає його, як важко буде навести лад у школі, і Ральф швидко вирішує, що йому доведеться перетягнути Бада на свій бік. У ході подій Ральф помічає Ганну, молоду служницю, яка «віддана» родині Джонсів. Щойно він починає цікавитися нею, трапляється нічний грабіж. Обставини — і підступи корумпованих чиновників — змушують підозру впасти на Ральфа, і незабаром він розуміє, що мусить заручитися допомогою друзів, щоб викрити справжніх винуватців.",
+    "У цьому романі Еґґлстон активно використовує місцевий діалект, адже хоча літератури, зосередженої на культурі східних штатів США, було вже вдосталь, він прагнув зобразити життя в тих, що тоді називали «західними» штатами, а сьогодні це Середній Захід. У пізнішому виданні він додав виноски, деякі довгі та описові, про розвиток цих сільських мовних особливостей. Еґґлстон продовжив писати ще кілька романів у цьому стилі."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edward-bellamy-looking-backward",
    "version": 1,
