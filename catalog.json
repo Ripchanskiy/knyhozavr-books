@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-16T11:20:40+00:00",
+ "generated_at": "2026-12-16T12:07:24+00:00",
  "books": [
+  {
+   "id": "elizabeth-gaskell-cranford",
+   "version": 1,
+   "tag": "elizabeth-gaskell-cranford-v1",
+   "fingerprint": "397bb375fcf6b9c5",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/elizabeth-gaskell-cranford-v1",
+   "date": "2026-12-16T12:07:24Z",
+   "title": "Кренфорд",
+   "author": "Елізабет Ґаскелл",
+   "original": "Elizabeth Gaskell. Cranford",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/elizabeth-gaskell/cranford",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/elizabeth-gaskell-cranford-v1/elizabeth-gaskell-cranford.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "elizabeth-gaskell-cranford.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/elizabeth-gaskell-cranford-v1/elizabeth-gaskell-cranford.uk.epub",
+     "size": 712799
+    },
+    {
+     "ext": "md",
+     "name": "elizabeth-gaskell-cranford.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/elizabeth-gaskell-cranford-v1/elizabeth-gaskell-cranford.uk.md",
+     "size": 674345
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Кренфорд уперше друкувався частинами в журналі Чарльза Дікенса «Домашні слова» між 1851 і 1853 роками. Безструктурність оповідань і той факт, що Ґаскелл була зайнята написанням свого роману «Рут» у той час, коли публікувалися новели про Кренфорд, свідчать про те, що вона спочатку не планувала зробити з Кренфорда цілісний роман.",
+    "Короткі замальовки розповідають про життя суспільства у вигаданому маленькому англійському містечку Кренфорд. Ґаскелл черпала натхнення з власного дитинства в Кнутсфорді, щоб наділити свої місця дії та персонажів ностальгійною якістю в час, коли суспільства та стилі, які вона зобразила, вже виходили з моди.",
+    "Хоча на час публікації «Кренфорд» особливої популярності не здобув, згодом він набув величезної кількості прихильників, зокрема було створено щонайменше три телевізійні екранізації."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "elizabeth-barrett-browning-sonnets-from-the-port",
    "version": 1,
