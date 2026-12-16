@@ -3104,6 +3104,15 @@
   "review": true,
   "tag": "edgar-wallace-the-secret-house-v1"
  },
+ "edgar-wallace-the-square-emerald": {
+  "bytes": 1803589,
+  "chapters": 22,
+  "date": "2026-12-16",
+  "fingerprint": "40756a5139a3f249",
+  "rel": "edgar-wallace/the-square-emerald",
+  "review": true,
+  "tag": "edgar-wallace-the-square-emerald-v1"
+ },
  "edgar-wallace-the-three-just-men": {
   "bytes": 2670936,
   "chapters": 34,
