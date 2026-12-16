@@ -6,27 +6,22 @@
    "id": "edward-gibbon-the-history-of-the-decline-and-fal",
    "title": "The History of the Decline and Fall of the Roman Empire",
    "author": "Edward Gibbon",
-   "percent": 16
-  },
-  {
-   "id": "edward-payson-roe-barriers-burned-away",
-   "title": "Barriers Burned Away",
-   "author": "Edward Payson Roe",
-   "percent": 81
+   "percent": 18
   },
   {
    "id": "edward-thomas-poetry",
    "title": "Poetry",
    "author": "Edward Thomas",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 99
+  },
   {
    "id": "edward-whymper-scrambles-amongst-the-alps-in-the",
    "title": "Scrambles Amongst the Alps in the Years 1860–69",
-   "author": "Edward Whymper"
-  },
+   "author": "Edward Whymper",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "edwin-a-abbott-flatland",
    "title": "Flatland",
@@ -171,8 +166,13 @@
    "id": "eugene-oneill-the-hairy-ape",
    "title": "The Hairy Ape",
    "author": "Eugene O’Neill"
+  },
+  {
+   "id": "evelyn-underhill-practical-mysticism",
+   "title": "Practical Mysticism",
+   "author": "Evelyn Underhill"
   }
  ],
- "waiting": 37,
- "generated_at": "2026-12-16T08:22:48+00:00"
+ "waiting": 36,
+ "generated_at": "2026-12-16T08:53:44+00:00"
 }
