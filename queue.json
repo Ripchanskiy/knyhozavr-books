@@ -6,27 +6,22 @@
    "id": "edward-gibbon-the-history-of-the-decline-and-fal",
    "title": "The History of the Decline and Fall of the Roman Empire",
    "author": "Edward Gibbon",
-   "percent": 50
-  },
-  {
-   "id": "elizabeth-gaskell-north-and-south",
-   "title": "North and South",
-   "author": "Elizabeth Gaskell",
-   "percent": 80
+   "percent": 54
   },
   {
    "id": "ella-cheever-thayer-wired-love",
    "title": "Wired Love",
    "author": "Ella Cheever Thayer",
+   "percent": 46
+  },
+  {
+   "id": "ellery-queen-the-roman-hat-mystery",
+   "title": "The Roman Hat Mystery",
+   "author": "Ellery Queen",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "ellery-queen-the-roman-hat-mystery",
-   "title": "The Roman Hat Mystery",
-   "author": "Ellery Queen"
-  },
   {
    "id": "ellis-parker-butler-jibby-jones",
    "title": "Jibby Jones",
@@ -171,8 +166,13 @@
    "id": "fergus-hume-the-mystery-of-a-hansom-cab",
    "title": "The Mystery of a Hansom Cab",
    "author": "Fergus Hume"
+  },
+  {
+   "id": "fernando-pessoa-poetry",
+   "title": "Poetry",
+   "author": "Fernando Pessoa"
   }
  ],
- "waiting": 66,
- "generated_at": "2026-12-16T14:37:06+00:00"
+ "waiting": 65,
+ "generated_at": "2026-12-16T15:13:54+00:00"
 }
