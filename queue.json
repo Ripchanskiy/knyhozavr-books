@@ -6,19 +6,19 @@
    "id": "edward-gibbon-the-history-of-the-decline-and-fal",
    "title": "The History of the Decline and Fall of the Roman Empire",
    "author": "Edward Gibbon",
-   "percent": 21
+   "percent": 26
   },
   {
    "id": "edward-whymper-scrambles-amongst-the-alps-in-the",
    "title": "Scrambles Amongst the Alps in the Years 1860–69",
    "author": "Edward Whymper",
-   "percent": 26
+   "percent": 77
   },
   {
    "id": "eleanor-h-porter-pollyanna-grows-up",
    "title": "Pollyanna Grows Up",
    "author": "Eleanor H. Porter",
-   "percent": 0
+   "percent": 58
   }
  ],
  "next": [
@@ -174,5 +174,5 @@
   }
  ],
  "waiting": 73,
- "generated_at": "2026-12-16T09:25:15+00:00"
+ "generated_at": "2026-12-16T10:28:04+00:00"
 }
