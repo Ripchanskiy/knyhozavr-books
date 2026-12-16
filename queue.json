@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "edmund-spenser-the-faerie-queene",
-   "title": "The Faerie Queene",
-   "author": "Edmund Spenser",
-   "percent": 93
-  },
-  {
    "id": "edward-gibbon-the-history-of-the-decline-and-fal",
    "title": "The History of the Decline and Fall of the Roman Empire",
    "author": "Edward Gibbon",
-   "percent": 3
+   "percent": 4
   },
   {
    "id": "edward-lear-nonsense-books",
    "title": "Nonsense Books",
    "author": "Edward Lear",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 23
+  },
   {
    "id": "edward-payson-roe-barriers-burned-away",
    "title": "Barriers Burned Away",
-   "author": "Edward Payson Roe"
-  },
+   "author": "Edward Payson Roe",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "edward-payson-roe-driven-back-to-eden",
    "title": "Driven Back to Eden",
@@ -171,8 +166,13 @@
    "id": "errico-malatesta-essays-various-translators",
    "title": "Essays",
    "author": "Errico Malatesta"
+  },
+  {
+   "id": "erskine-childers-the-riddle-of-the-sands",
+   "title": "The Riddle of the Sands",
+   "author": "Erskine Childers"
   }
  ],
- "waiting": 40,
- "generated_at": "2026-12-16T06:01:22+00:00"
+ "waiting": 39,
+ "generated_at": "2026-12-16T06:16:38+00:00"
 }
