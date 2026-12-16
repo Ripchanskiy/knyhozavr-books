@@ -3194,6 +3194,15 @@
   "review": true,
   "tag": "edmund-burke-reflections-on-the-revolution-in-fr-v1"
  },
+ "edna-ferber-cimarron": {
+  "bytes": 2588878,
+  "chapters": 26,
+  "date": "2026-12-16",
+  "fingerprint": "1321a571b29d1672",
+  "rel": "edna-ferber/cimarron",
+  "review": true,
+  "tag": "edna-ferber-cimarron-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
