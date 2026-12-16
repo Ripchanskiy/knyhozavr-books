@@ -3230,6 +3230,15 @@
   "review": true,
   "tag": "edward-bulwer-lytton-the-coming-race-v1"
  },
+ "edward-eggleston-the-hoosier-schoolmaster": {
+  "bytes": 2068120,
+  "chapters": 36,
+  "date": "2026-12-16",
+  "fingerprint": "b5ed2fa9d3ed49a1",
+  "rel": "edward-eggleston/the-hoosier-schoolmaster",
+  "review": true,
+  "tag": "edward-eggleston-the-hoosier-schoolmaster-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
