@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-16T05:13:24+00:00",
+ "generated_at": "2026-12-16T05:28:49+00:00",
  "books": [
+  {
+   "id": "edward-bellamy-looking-backward",
+   "version": 1,
+   "tag": "edward-bellamy-looking-backward-v1",
+   "fingerprint": "9d630d1933316d91",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edward-bellamy-looking-backward-v1",
+   "date": "2026-12-16T05:28:48Z",
+   "title": "Погляд назад",
+   "author": "Едвард Белламі",
+   "original": "Edward Bellamy. Looking Backward",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика",
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/edward-bellamy/looking-backward",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edward-bellamy-looking-backward-v1/edward-bellamy-looking-backward.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edward-bellamy-looking-backward.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edward-bellamy-looking-backward-v1/edward-bellamy-looking-backward.uk.epub",
+     "size": 769397
+    },
+    {
+     "ext": "md",
+     "name": "edward-bellamy-looking-backward.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edward-bellamy-looking-backward-v1/edward-bellamy-looking-backward.uk.md",
+     "size": 760222
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У романі «Погляд назад» заможний Джуліан Вест із Бостона засинає на 113 років і прокидається у світі 2000 року, який докорінно змінився. Старий чоловік і його дочка піклуються про нього та показують йому новий світ. У новому суспільстві єдина націоналізована корпорація-держава під керівництвом єдиної політичної партії гарантує всім роботу, комфорт і розкіш в «індустріальній армії».",
+    "«Погляд назад» — це знакова утопічна повість, яка продовжує шлях, прокладений такими книгами, як «Утопія» Томаса Мора, «Палаючий світ» Маргарет Кавендіш і «Рік 2440» Луї-Себастьяна Мерсьє.",
+    "«Погляд назад» був зустрінутий із великим захопленням і швидко став другим за популярністю романом в Америці XIX століття (після «Хатини дядька Тома»), надихаючи політичних реформаторів, «клуби Белламі» та безпосередню відповідь Вільяма Морріса у його антиіндустріальному утопічному романі «Новини з нізвідки». Сам Белламі написав продовження у 1897 році, «Рівність», яке спочатку добре продавалося, але в цілому мало менший успіх."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edward-bulwer-lytton-the-coming-race",
    "version": 1,
