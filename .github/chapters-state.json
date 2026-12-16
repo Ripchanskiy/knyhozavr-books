@@ -3248,6 +3248,15 @@
   "review": true,
   "tag": "edward-eggleston-the-hoosier-schoolmaster-v1"
  },
+ "edward-lear-nonsense-books": {
+  "bytes": 681554,
+  "chapters": 6,
+  "date": "2026-12-16",
+  "fingerprint": "baae12c871ac7e23",
+  "rel": "edward-lear/nonsense-books",
+  "review": true,
+  "tag": "edward-lear-nonsense-books-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
