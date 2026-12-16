@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-16T11:15:21+00:00",
+ "generated_at": "2026-12-16T11:20:40+00:00",
  "books": [
+  {
+   "id": "elizabeth-barrett-browning-sonnets-from-the-port",
+   "version": 1,
+   "tag": "elizabeth-barrett-browning-sonnets-from-the-port-v1",
+   "fingerprint": "11754c032ceeb90a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/elizabeth-barrett-browning-sonnets-from-the-port-v1",
+   "date": "2026-12-16T11:20:40Z",
+   "title": "Сонети з португальської",
+   "author": "Елізабет Баррет Браунінг",
+   "original": "Elizabeth Barrett Browning. Sonnets from the Portuguese",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Поезія"
+   ],
+   "source": "https://standardebooks.org/ebooks/elizabeth-barrett-browning/sonnets-from-the-portuguese",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/elizabeth-barrett-browning-sonnets-from-the-port-v1/elizabeth-barrett-browning-sonnets-from-the-port.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "elizabeth-barrett-browning-sonnets-from-the-port.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/elizabeth-barrett-browning-sonnets-from-the-port-v1/elizabeth-barrett-browning-sonnets-from-the-port.uk.epub",
+     "size": 631728
+    },
+    {
+     "ext": "md",
+     "name": "elizabeth-barrett-browning-sonnets-from-the-port.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/elizabeth-barrett-browning-sonnets-from-the-port-v1/elizabeth-barrett-browning-sonnets-from-the-port.uk.md",
+     "size": 57919
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Сонети з португальської — це збірка з сорока чотирьох любовних сонетів. Незважаючи на те, що свідчить назва, Браунінґ насправді написала ці сонети англійською. Вона вирішила оформити їх як «переклади», бо хвилювалася, що вони можуть бути надто особистими для публікації. На щастя, її чоловік, Роберт Браунінґ, переконав її їх опублікувати, і вони стали одними з найвідоміших і найвище оцінених любовних сонетів до сьогодні."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "eleanor-h-porter-pollyanna-grows-up",
    "version": 1,
