@@ -3311,6 +3311,15 @@
   "review": true,
   "tag": "eleanor-h-porter-pollyanna-grows-up-v1"
  },
+ "elizabeth-barrett-browning-sonnets-from-the-port": {
+  "bytes": 119819,
+  "chapters": 1,
+  "date": "2026-12-16",
+  "fingerprint": "11754c032ceeb90a",
+  "rel": "elizabeth-barrett-browning/sonnets-from-the-portuguese",
+  "review": true,
+  "tag": "elizabeth-barrett-browning-sonnets-from-the-port-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
