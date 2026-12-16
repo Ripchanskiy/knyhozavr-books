@@ -6,27 +6,22 @@
    "id": "edward-gibbon-the-history-of-the-decline-and-fal",
    "title": "The History of the Decline and Fall of the Roman Empire",
    "author": "Edward Gibbon",
-   "percent": 47
+   "percent": 50
   },
   {
    "id": "elizabeth-gaskell-north-and-south",
    "title": "North and South",
    "author": "Elizabeth Gaskell",
-   "percent": 66
+   "percent": 80
   },
-  {
-   "id": "elizabeth-von-arnim-the-enchanted-april",
-   "title": "The Enchanted April",
-   "author": "Elizabeth von Arnim",
-   "percent": 72
-  }
- ],
- "next": [
   {
    "id": "ella-cheever-thayer-wired-love",
    "title": "Wired Love",
-   "author": "Ella Cheever Thayer"
-  },
+   "author": "Ella Cheever Thayer",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "ellery-queen-the-roman-hat-mystery",
    "title": "The Roman Hat Mystery",
@@ -171,8 +166,13 @@
    "id": "fergus-hume-the-green-mummy",
    "title": "The Green Mummy",
    "author": "Fergus Hume"
+  },
+  {
+   "id": "fergus-hume-the-mystery-of-a-hansom-cab",
+   "title": "The Mystery of a Hansom Cab",
+   "author": "Fergus Hume"
   }
  ],
- "waiting": 67,
- "generated_at": "2026-12-16T14:13:09+00:00"
+ "waiting": 66,
+ "generated_at": "2026-12-16T14:37:06+00:00"
 }
