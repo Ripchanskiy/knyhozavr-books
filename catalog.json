@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-16T06:01:12+00:00",
+ "generated_at": "2026-12-16T06:16:27+00:00",
  "books": [
+  {
+   "id": "edmund-spenser-the-faerie-queene",
+   "version": 1,
+   "tag": "edmund-spenser-the-faerie-queene-v1",
+   "fingerprint": "8cfdb6f8f94b849f",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edmund-spenser-the-faerie-queene-v1",
+   "date": "2026-12-16T06:16:27Z",
+   "title": "Королева фей",
+   "author": "Едмунд Спенсер",
+   "original": "Edmund Spenser. The Faerie Queene",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Поезія"
+   ],
+   "source": "https://standardebooks.org/ebooks/edmund-spenser/the-faerie-queene",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edmund-spenser-the-faerie-queene-v1/edmund-spenser-the-faerie-queene.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edmund-spenser-the-faerie-queene.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edmund-spenser-the-faerie-queene-v1/edmund-spenser-the-faerie-queene.uk.epub",
+     "size": 1417923
+    },
+    {
+     "ext": "md",
+     "name": "edmund-spenser-the-faerie-queene.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edmund-spenser-the-faerie-queene-v1/edmund-spenser-the-faerie-queene.uk.md",
+     "size": 2759207
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Королева фей» — головний твір Едмунда Спенсера, написаний для королеви Єлизавети I. Епічна поема є незавершеною, оскільки лише шість із запланованих дванадцяти книг були опубліковані до його смерті. Попри це, вона залишається однією з найдовших поем англійською мовою.",
+    "Під час написання «Королеви фей» Спенсер винайшов новий тип віршованої форми: спенсерівську строфу. Вона складається з восьми рядків ямбічного пентаметра, за якими йде рядок ямбічного гекзаметра, з римуванням ababbcbcc. Він навмисно вживав архаїчну мову та правопис, щоб твір відчувався подібним до артурівських міфів, написаних у Середньовіччі.",
+    "Спенсер використав перелік чеснот Арістотеля як основу для свого твору. Кожна з шести книг розповідає про іншого лицаря, який символізує унікальну чесноту: Лицар Червоного Хреста — Святості, Гайон — Помірності, Брітомартіда — Цнотливості, Кембелл і Теламонд — Дружби, Артегалл — Справедливості, а Калідор — Чемності. Уривки з незавершеної сьомої книги — «Пісні Змінності» — мали б зосереджуватися на чесноті Постійності. У листі до сера Волтера Релі Спенсер розкриває, що король Артур уособлює чесноту Величі, «досконалість усіх інших».",
+    "Перша книга починається з того, що Лицар Червоного Хреста вирушає на завдання, доручене королевою Глоріаною, — перемогти жахливого дракона. Разом із ним подорожують Леді Уна та її карликовий слуга, які ведуть лицаря до землі, де живе дракон. Жахлива буря змушує мандрівників сховатися в найближчій печері — і в лігві чудовиська."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edward-eggleston-the-hoosier-schoolmaster",
    "version": 1,
