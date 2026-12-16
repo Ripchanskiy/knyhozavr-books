@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-16T04:42:15+00:00",
+ "generated_at": "2026-12-16T05:13:24+00:00",
  "books": [
+  {
+   "id": "edward-bulwer-lytton-the-coming-race",
+   "version": 1,
+   "tag": "edward-bulwer-lytton-the-coming-race-v1",
+   "fingerprint": "52cec9665b7e0666",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edward-bulwer-lytton-the-coming-race-v1",
+   "date": "2026-12-16T05:13:24Z",
+   "title": "Прийдешня раса",
+   "author": "Едвард Бульвер-Літтон",
+   "original": "Edward Bulwer-Lytton. The Coming Race",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/edward-bulwer-lytton/the-coming-race",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edward-bulwer-lytton-the-coming-race-v1/edward-bulwer-lytton-the-coming-race.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edward-bulwer-lytton-the-coming-race.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edward-bulwer-lytton-the-coming-race-v1/edward-bulwer-lytton-the-coming-race.uk.epub",
+     "size": 567976
+    },
+    {
+     "ext": "md",
+     "name": "edward-bulwer-lytton-the-coming-race.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edward-bulwer-lytton-the-coming-race-v1/edward-bulwer-lytton-the-coming-race.uk.md",
+     "size": 520582
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Інженер натрапляє на дивне видовище, досліджуючи шахту, і неохоче повідомляє про це оповідачеві. Вони обидва спускаються в шахту разом, але нещасний випадок змушує оповідача впасти в ущелину і потрапити в таємничий підземний світ. Мешканці, здається, є відгалуженням стародавньої людської раси, яка живе і розвивається під землею. Вони володіють рідиною під назвою вріл, яка дає їм як велику руйнівну, так і велику творчу та цілющу силу. Через їхню здатність так легко знищувати, їхнє суспільство перетворилося на дуже мирне, утопічне. Вони не їдять і не вбивають тварин, і беруть життя лише тоді, коли воно становить загрозу їхній громаді.",
+    "Ці люди називають себе Вріл-я і вважають, що мають вищу форму правління, яка розвивалася протягом багатьох віків. Хоча наш оповідач вважає свою рідну Америку великим суспільством, яким усі повинні пишатися, Вріл-я відкидають її як Кум-Пош (їхнє слово для «демократії»), що, на їхню думку, є правлінням невігласів і приречене на колапс у хаос. Надземний світ, з його досягненнями, заснованими на суперництві та конфліктах, протиставляється світу Вріл-я, де особисті досягнення та почесті не переслідуються.",
+    "Оповідач проводить деякий час, досліджуючи це суспільство, але розмірковує про те, як, і чи взагалі, він повернеться додому. Але перш ніж він зможе повернутися, він мимоволі стає об’єктом романтичного інтересу, що ставить його життя під загрозу.",
+    "«Прийдешня раса» була опублікована анонімно в 1871 році й вважається одним із перших творів наукової фантастики."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edna-ferber-so-big",
    "version": 1,
