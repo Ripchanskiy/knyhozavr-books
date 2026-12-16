@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-16T09:25:06+00:00",
+ "generated_at": "2026-12-16T11:01:57+00:00",
  "books": [
+  {
+   "id": "edward-whymper-scrambles-amongst-the-alps-in-the",
+   "version": 1,
+   "tag": "edward-whymper-scrambles-amongst-the-alps-in-the-v1",
+   "fingerprint": "90950a1e435fc91b",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edward-whymper-scrambles-amongst-the-alps-in-the-v1",
+   "date": "2026-12-16T11:01:56Z",
+   "title": "Альпійські сходження 1860–1869 років",
+   "author": "Едвард Вімпер",
+   "original": "Edward Whymper. Scrambles Amongst the Alps in the Years 1860–69",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія",
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/edward-whymper/scrambles-amongst-the-alps-in-the-years-1860-69",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edward-whymper-scrambles-amongst-the-alps-in-the-v1/edward-whymper-scrambles-amongst-the-alps-in-the.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edward-whymper-scrambles-amongst-the-alps-in-the.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edward-whymper-scrambles-amongst-the-alps-in-the-v1/edward-whymper-scrambles-amongst-the-alps-in-the.uk.epub",
+     "size": 62753452
+    },
+    {
+     "ext": "md",
+     "name": "edward-whymper-scrambles-amongst-the-alps-in-the.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edward-whymper-scrambles-amongst-the-alps-in-the-v1/edward-whymper-scrambles-amongst-the-alps-in-the.uk.md",
+     "size": 1526965
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У «Сходженнях в Альпах» англійський автор, ілюстратор і альпініст Едвард Вімпер розповідає про свої альпіністські пригоди, що завершуються історичним першим сходженням на Маттергорн у 1865 році. Ця експедиція та її трагічний кінець ознаменували початок срібної доби альпінізму, а книга Вімпера з того часу стала класикою ранньої альпіністської літератури.",
+    "Вперше опублікована в 1871 році, книга містить розповідь про подорожі Вімпера, поєднуючи історії його сходжень з описами французької, італійської та швейцарської альпіністської культури. Книга ілюстрована численними гравюрами, виконаними на основі малюнків, зроблених автором під час його експедицій.",
+    "Ця електронна книга базується на п’ятому виданні, надрукованому в 1900 році, яке тісно слідує за першим виданням, але містить кілька невеликих виправлень та оновлень від автора, додає додаткові гравюри та розширює Додаток історією пізніших сходжень на Маттергорн."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edwin-a-abbott-flatland",
    "version": 1,
