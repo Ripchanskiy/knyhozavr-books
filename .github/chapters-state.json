@@ -3365,6 +3365,15 @@
   "review": true,
   "tag": "elizabeth-von-arnim-the-enchanted-april-v1"
  },
+ "ella-cheever-thayer-wired-love": {
+  "bytes": 1399523,
+  "chapters": 16,
+  "date": "2026-12-16",
+  "fingerprint": "e0f6307b8d0f8ff4",
+  "rel": "ella-cheever-thayer/wired-love",
+  "review": true,
+  "tag": "ella-cheever-thayer-wired-love-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
