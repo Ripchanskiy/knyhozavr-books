@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-16T08:53:33+00:00",
+ "generated_at": "2026-12-16T08:54:19+00:00",
  "books": [
+  {
+   "id": "edward-thomas-poetry",
+   "version": 1,
+   "tag": "edward-thomas-poetry-v1",
+   "fingerprint": "cc6f5e93bbd3e0d8",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edward-thomas-poetry-v1",
+   "date": "2026-12-16T08:54:19Z",
+   "title": "Поезія",
+   "author": "Едвард Томас",
+   "original": "Edward Thomas. Poetry",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Поезія"
+   ],
+   "source": "https://standardebooks.org/ebooks/edward-thomas/poetry",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edward-thomas-poetry-v1/edward-thomas-poetry.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edward-thomas-poetry.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edward-thomas-poetry-v1/edward-thomas-poetry.uk.epub",
+     "size": 526884
+    },
+    {
+     "ext": "md",
+     "name": "edward-thomas-poetry.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edward-thomas-poetry-v1/edward-thomas-poetry.uk.md",
+     "size": 228593
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Едвард Томас був літературним критиком, біографом і автором нарисів про подорожі та природу протягом десятиліть, перш ніж, за порадою свого близького друга Роберта Фроста, у віці тридцяти шести років він спробував себе в поезії.",
+    "Перша світова війна спалахнула невдовзі після цього рішення, і в 1915 році Томас вступив до армії. Його перша збірка поезій «Шість віршів» була опублікована в 1916 році. У 1917 році, коли готувалася до друку його наступна збірка «Вірші», він загинув у бою у Франції. Решта його поезій була опублікована посмертно, його кар’єра поета обірвалася лише через три роки.",
+    "Хоча сучасники знали його насамперед як літературного критика та прозаїка, його сучасна репутація цілком ґрунтується на його поезії. Навіть попри те, що багато з них були написані під час війни, лише деякі є відвертими воєнними віршами, оскільки Томас здебільшого віддавав перевагу писати про англійську сільську місцевість. Незважаючи на його короткий поетичний шлях, Томас мав великий вплив, його особистий голос і дослідження самотності та відчуження передбачили модерністський рух, який виник після закінчення війни."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edward-payson-roe-barriers-burned-away",
    "version": 1,
