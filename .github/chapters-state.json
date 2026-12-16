@@ -3275,6 +3275,15 @@
   "review": true,
   "tag": "edward-payson-roe-driven-back-to-eden-v1"
  },
+ "edward-thomas-poetry": {
+  "bytes": 411371,
+  "chapters": 1,
+  "date": "2026-12-16",
+  "fingerprint": "cc6f5e93bbd3e0d8",
+  "rel": "edward-thomas/poetry",
+  "review": true,
+  "tag": "edward-thomas-poetry-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
