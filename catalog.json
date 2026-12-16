@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-16T08:22:40+00:00",
+ "generated_at": "2026-12-16T08:53:33+00:00",
  "books": [
+  {
+   "id": "edward-payson-roe-barriers-burned-away",
+   "version": 1,
+   "tag": "edward-payson-roe-barriers-burned-away-v1",
+   "fingerprint": "371add585246ae2e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edward-payson-roe-barriers-burned-away-v1",
+   "date": "2026-12-16T08:53:33Z",
+   "title": "Зруйновані бар'єри",
+   "author": "Едвард Пейсон Роу",
+   "original": "Edward Payson Roe. Barriers Burned Away",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/edward-payson-roe/barriers-burned-away",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edward-payson-roe-barriers-burned-away-v1/edward-payson-roe-barriers-burned-away.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edward-payson-roe-barriers-burned-away.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edward-payson-roe-barriers-burned-away-v1/edward-payson-roe-barriers-burned-away.uk.epub",
+     "size": 1030595
+    },
+    {
+     "ext": "md",
+     "name": "edward-payson-roe-barriers-burned-away.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edward-payson-roe-barriers-burned-away-v1/edward-payson-roe-barriers-burned-away.uk.md",
+     "size": 1393478
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Денніс Фліт — працьовитий і побожний молодий християнин, який приїхав у велике місто Чикаго, щоб заробити гроші для своєї бідної родини. Долаючи свою першу крижану зиму, він швидко піднімається кар’єрними сходами, аж поки не опиняється на службі у заможного артдилера містера Людольфа. Вродлива дочка Людольфа, Крістін, одразу привертає увагу Денніса, але, на його превеликий жаль, вона невіруюча.",
+    "Роу, пресвітеріанський пастор із Нью-Йорка, написав «Згорілі перешкоди» після того, як звістка про Велику чиказьку пожежу спонукала його відвідати залишки міста. Він обрав тлом для книги наближення вогню, зробивши роман захопливим портретом епохи Чикаго, яка буквально згоріла дотла. Книга стала бестселером 1872 року, а її високоморальний тон і проповідницька проза відіграли не останню роль у руйнуванні упереджень проти художніх романів, поширених у християнських громадах того часу."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edward-payson-roe-driven-back-to-eden",
    "version": 1,
