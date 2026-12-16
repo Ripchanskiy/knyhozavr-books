@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-16T04:34:26+00:00",
+ "generated_at": "2026-12-16T04:42:15+00:00",
  "books": [
+  {
+   "id": "edna-ferber-so-big",
+   "version": 1,
+   "tag": "edna-ferber-so-big-v1",
+   "fingerprint": "fa757379d0abd544",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edna-ferber-so-big-v1",
+   "date": "2026-12-16T04:42:14Z",
+   "title": "Настільки велика",
+   "author": "Една Фербер",
+   "original": "Edna Ferber. So Big",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/edna-ferber/so-big",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edna-ferber-so-big-v1/edna-ferber-so-big.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edna-ferber-so-big.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edna-ferber-so-big-v1/edna-ferber-so-big.uk.epub",
+     "size": 738776
+    },
+    {
+     "ext": "md",
+     "name": "edna-ferber-so-big.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edna-ferber-so-big-v1/edna-ferber-so-big.uk.md",
+     "size": 877105
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Селіна Пік переїжджає з Чикаго в сільську місцевість Голландії, що розташована неподалік міста, щоб викладати в однокласній школі. Намагаючись вписатися в громаду, вона пізнає власну силу в адаптації до сільського життя. Вона виходить заміж за неосвіченого, але доброго голландського фермера Первуса Де Йонга і народжує сина, Дірка, якого прозвали «Со Біг». Вона прагне, щоб її син мав таку ж любов до мистецтва й освіти, як і вона, і хоча він стає архітектором, його розчарування в системі архітектурного учнівства приводить його до кар’єри успішного продавця облігацій. Пізніше він шкодує, що відмовився від кар’єри архітектора, коли зустрічає прекрасну й ексцентричну художницю.",
+    "Фербер не була впевнена в перспективах книги, коли її вперше опублікували. Проте вона стала дуже популярною, принесла їй Пулітцерівську премію за художню літературу в 1925 році, а згодом була екранізована тричі."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edna-ferber-cimarron",
    "version": 1,
