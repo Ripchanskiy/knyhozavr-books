@@ -6,27 +6,22 @@
    "id": "edward-gibbon-the-history-of-the-decline-and-fal",
    "title": "The History of the Decline and Fall of the Roman Empire",
    "author": "Edward Gibbon",
-   "percent": 10
+   "percent": 16
   },
   {
    "id": "edward-payson-roe-barriers-burned-away",
    "title": "Barriers Burned Away",
    "author": "Edward Payson Roe",
-   "percent": 42
+   "percent": 81
   },
-  {
-   "id": "edward-payson-roe-driven-back-to-eden",
-   "title": "Driven Back to Eden",
-   "author": "Edward Payson Roe",
-   "percent": 11
-  }
- ],
- "next": [
   {
    "id": "edward-thomas-poetry",
    "title": "Poetry",
-   "author": "Edward Thomas"
-  },
+   "author": "Edward Thomas",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "edward-whymper-scrambles-amongst-the-alps-in-the",
    "title": "Scrambles Amongst the Alps in the Years 1860–69",
@@ -171,8 +166,13 @@
    "id": "etsu-inagaki-sugimoto-a-daughter-of-the-samurai",
    "title": "A Daughter of the Samurai",
    "author": "Etsu Inagaki Sugimoto"
+  },
+  {
+   "id": "eugene-oneill-the-hairy-ape",
+   "title": "The Hairy Ape",
+   "author": "Eugene O’Neill"
   }
  ],
- "waiting": 38,
- "generated_at": "2026-12-16T07:22:48+00:00"
+ "waiting": 37,
+ "generated_at": "2026-12-16T08:22:48+00:00"
 }
