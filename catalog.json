@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-16T03:11:47+00:00",
+ "generated_at": "2026-12-16T04:34:26+00:00",
  "books": [
+  {
+   "id": "edna-ferber-cimarron",
+   "version": 1,
+   "tag": "edna-ferber-cimarron-v1",
+   "fingerprint": "1321a571b29d1672",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edna-ferber-cimarron-v1",
+   "date": "2026-12-16T04:34:26Z",
+   "title": "Сімаррон",
+   "author": "Една Фербер",
+   "original": "Edna Ferber. Cimarron",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/edna-ferber/cimarron",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edna-ferber-cimarron-v1/edna-ferber-cimarron.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edna-ferber-cimarron.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edna-ferber-cimarron-v1/edna-ferber-cimarron.uk.epub",
+     "size": 821018
+    },
+    {
+     "ext": "md",
+     "name": "edna-ferber-cimarron.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edna-ferber-cimarron-v1/edna-ferber-cimarron.uk.md",
+     "size": 1042140
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Янсі Креват — епатажний, більший за життя фронтирмен, який може вбити людину швидким витягуванням пістолета так само легко, як і процитувати Мільтона та Шекспіра або зачарувати присяжних у залі суду. Він одружений із Саброю, жінкою з Канзасу, яка походить із знатної, блакитнокровної південної родини. Разом вони вирішують покинути свій дім, щоб отримати землю під ферму в Оклахомі під час земельного буму 1889 року.",
+    "Поки вони долають пригоди та виклики життя на фронтирі, Янсі засновує газету, а Сабра починає розвивати світське життя. Але з розквітом містечка та процвітанням їхньої газети, Янсі — і їхній син — прагнуть пригод, яких не може дати життя в провінції, тоді як амбіції Сабри розростаються за межі її ферми, а згодом і містечка. Історія розповідає про їхню типову боротьбу на фронтирі на тлі гордої індіанської нації осейджів, які стикаються як із фізичним, так і з культурним завоюванням.",
+    "«Саймаррон» мав величезний успіх, ставши найпродаванішим романом 1930 року, коли Велика депресія залишила людей у відчаї від історій про втечу та пригоди. Пізніше його видали як «Збройні сили видання» під час Другої світової війни, закріпивши його спадщину як частини американської міфології для цілого нового покоління."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edmund-burke-reflections-on-the-revolution-in-fr",
    "version": 1,
