@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "edith-wharton-the-age-of-innocence",
-   "title": "The Age of Innocence",
-   "author": "Edith Wharton",
-   "percent": 77
-  },
-  {
    "id": "edith-wharton-the-house-of-mirth",
    "title": "The House of Mirth",
    "author": "Edith Wharton",
-   "percent": 59
+   "percent": 83
   },
   {
    "id": "edmond-de-goncourt-jules-de-goncourt-germinie-la",
    "title": "Germinie Lacerteux",
    "author": "Edmond de Goncourt, Jules de Goncourt",
+   "percent": 51
+  },
+  {
+   "id": "edmund-burke-reflections-on-the-revolution-in-fr",
+   "title": "Reflections on the Revolution in France",
+   "author": "Edmund Burke",
    "percent": 2
   }
  ],
  "next": [
-  {
-   "id": "edmund-burke-reflections-on-the-revolution-in-fr",
-   "title": "Reflections on the Revolution in France",
-   "author": "Edmund Burke"
-  },
   {
    "id": "edmund-spenser-the-faerie-queene",
    "title": "The Faerie Queene",
@@ -171,8 +166,13 @@
    "id": "emile-zola-his-masterpiece-ernest-alfred-vizetel",
    "title": "His Masterpiece",
    "author": "Émile Zola"
+  },
+  {
+   "id": "emma-goldman-my-disillusionment-in-russia",
+   "title": "My Disillusionment in Russia",
+   "author": "Emma Goldman"
   }
  ],
- "waiting": 49,
- "generated_at": "2026-12-16T02:02:29+00:00"
+ "waiting": 48,
+ "generated_at": "2026-12-16T02:28:51+00:00"
 }
