@@ -6,27 +6,22 @@
    "id": "edward-gibbon-the-history-of-the-decline-and-fal",
    "title": "The History of the Decline and Fall of the Roman Empire",
    "author": "Edward Gibbon",
-   "percent": 26
-  },
-  {
-   "id": "edward-whymper-scrambles-amongst-the-alps-in-the",
-   "title": "Scrambles Amongst the Alps in the Years 1860–69",
-   "author": "Edward Whymper",
-   "percent": 77
+   "percent": 29
   },
   {
    "id": "eleanor-h-porter-pollyanna-grows-up",
    "title": "Pollyanna Grows Up",
    "author": "Eleanor H. Porter",
-   "percent": 58
-  }
- ],
- "next": [
+   "percent": 88
+  },
   {
    "id": "elias-lonnrot-the-kalevala-john-martin-crawford",
    "title": "The Kalevala",
-   "author": "Elias Lönnrot"
-  },
+   "author": "Elias Lönnrot",
+   "percent": 11
+  }
+ ],
+ "next": [
   {
    "id": "elizabeth-barrett-browning-sonnets-from-the-port",
    "title": "Sonnets from the Portuguese",
@@ -171,8 +166,13 @@
    "id": "evelyn-waugh-vile-bodies",
    "title": "Vile Bodies",
    "author": "Evelyn Waugh"
+  },
+  {
+   "id": "f-marion-crawford-khaled",
+   "title": "Khaled",
+   "author": "F. Marion Crawford"
   }
  ],
- "waiting": 73,
- "generated_at": "2026-12-16T10:28:04+00:00"
+ "waiting": 72,
+ "generated_at": "2026-12-16T11:02:05+00:00"
 }
