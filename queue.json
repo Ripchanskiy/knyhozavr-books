@@ -6,27 +6,22 @@
    "id": "edward-gibbon-the-history-of-the-decline-and-fal",
    "title": "The History of the Decline and Fall of the Roman Empire",
    "author": "Edward Gibbon",
-   "percent": 67
-  },
-  {
-   "id": "ellery-queen-the-roman-hat-mystery",
-   "title": "The Roman Hat Mystery",
-   "author": "Ellery Queen",
-   "percent": 90
+   "percent": 68
   },
   {
    "id": "ellis-parker-butler-jibby-jones",
    "title": "Jibby Jones",
    "author": "Ellis Parker Butler",
-   "percent": 82
-  }
- ],
- "next": [
+   "percent": 98
+  },
   {
    "id": "emile-gaboriau-file-no-113-james-r-osgood-and-co",
    "title": "File No. 113",
-   "author": "Émile Gaboriau"
-  },
+   "author": "Émile Gaboriau",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "emile-gaboriau-monsieur-lecoq-laura-e-kendall",
    "title": "Monsieur Lecoq",
@@ -171,8 +166,13 @@
    "id": "fitz-hugh-ludlow-the-hashish-eater",
    "title": "The Hashish Eater",
    "author": "Fitz Hugh Ludlow"
+  },
+  {
+   "id": "ford-madox-ford-a-man-could-stand-up",
+   "title": "A Man Could Stand Up—",
+   "author": "Ford Madox Ford"
   }
  ],
- "waiting": 64,
- "generated_at": "2026-12-16T17:03:15+00:00"
+ "waiting": 63,
+ "generated_at": "2026-12-16T17:16:17+00:00"
 }
