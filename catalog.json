@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-16T15:13:45+00:00",
+ "generated_at": "2026-12-16T15:58:11+00:00",
  "books": [
+  {
+   "id": "ella-cheever-thayer-wired-love",
+   "version": 1,
+   "tag": "ella-cheever-thayer-wired-love-v1",
+   "fingerprint": "e0f6307b8d0f8ff4",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ella-cheever-thayer-wired-love-v1",
+   "date": "2026-12-16T15:58:11Z",
+   "title": "Дротове кохання",
+   "author": "Елла Чівер Тейєр",
+   "original": "Ella Cheever Thayer. Wired Love",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/ella-cheever-thayer/wired-love",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ella-cheever-thayer-wired-love-v1/ella-cheever-thayer-wired-love.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "ella-cheever-thayer-wired-love.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ella-cheever-thayer-wired-love-v1/ella-cheever-thayer-wired-love.uk.epub",
+     "size": 655086
+    },
+    {
+     "ext": "md",
+     "name": "ella-cheever-thayer-wired-love.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ella-cheever-thayer-wired-love-v1/ella-cheever-thayer-wired-love.uk.md",
+     "size": 502813
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Елла Чівер Тейєр використала свій досвід роботи телеграфісткою в готелі «Брансвік» у Бостоні, штат Массачусетс, щоб написати роман «Закохані дроти: Роман у крапках і тире». Історія починається, коли Наталі Роджерс отримує виклик від іншого телеграфіста, «С», якому вдається розсмішити її. Мало хто знав, що це був початок незвичайного роману (для того часу) між двома людьми, які нічого не знають одне про одного, навіть як вони виглядають. «Закохані дроти» протягом десяти років після публікації був бестселером."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "elizabeth-gaskell-north-and-south",
    "version": 1,
