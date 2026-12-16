@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-16T13:11:35+00:00",
+ "generated_at": "2026-12-16T14:36:56+00:00",
  "books": [
+  {
+   "id": "elizabeth-von-arnim-the-enchanted-april",
+   "version": 1,
+   "tag": "elizabeth-von-arnim-the-enchanted-april-v1",
+   "fingerprint": "2f9ab7151032c681",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/elizabeth-von-arnim-the-enchanted-april-v1",
+   "date": "2026-12-16T14:36:55Z",
+   "title": "Зачарований квітень",
+   "author": "Елізабет фон Арнім",
+   "original": "Elizabeth von Arnim. The Enchanted April",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/elizabeth-von-arnim/the-enchanted-april",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/elizabeth-von-arnim-the-enchanted-april-v1/elizabeth-von-arnim-the-enchanted-april.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "elizabeth-von-arnim-the-enchanted-april.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/elizabeth-von-arnim-the-enchanted-april-v1/elizabeth-von-arnim-the-enchanted-april.uk.epub",
+     "size": 728102
+    },
+    {
+     "ext": "md",
+     "name": "elizabeth-von-arnim-the-enchanted-april.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/elizabeth-von-arnim-the-enchanted-april-v1/elizabeth-von-arnim-the-enchanted-april.uk.md",
+     "size": 769479
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Четверо незнайомок, кожну з яких заінтригувала реклама, адресована «Тим, хто цінує вістерії та сонце», імпульсивно об’єднують свої заощадження, щоб орендувати середньовічний італійський замок на місяць квітень. Усі вони глибоко незадоволені життям і потребують втечі: незграбна місіс Вілкінс, яка дедалі більше обурюється чоловіком, який здебільшого її ігнорує; правильна місіс Арбутнот, чий власний шлюб, здається, прямує до відчуження; вродлива і незаміжня леді Керолайн Дестер, яка втомилася від чоловіків, що постійно «хапають» її; і літня місіс Фішер, овдовіла і замкнена у спогадах про минуле. Познайомившись ближче, кожна жінка поступово змінюється під впливом краси Сан-Сальваторе — чарівного місця, де конфлікт може перетворитися на дружбу, а навіть у найзіпсованіших стосунках є шанс на порятунок.",
+    "Згодом екранізований у фільмі, номінованому на премію «Оскар», «Зачарований квітень» став миттєвим бестселером після публікації у 1922 році. Він і сьогодні зачаровує читачів як легковажне, часто комедійне дослідження дружби та романтики, сповнене яскравих, п’янких описів вістерій і сонця."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "elizabeth-von-arnim-elizabeth-and-her-german-gar",
    "version": 1,
