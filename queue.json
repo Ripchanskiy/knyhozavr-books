@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "emile-gaboriau-file-no-113-james-r-osgood-and-co",
-   "title": "File No. 113",
-   "author": "Émile Gaboriau",
-   "percent": 97
-  },
-  {
    "id": "emile-gaboriau-monsieur-lecoq-laura-e-kendall",
    "title": "Monsieur Lecoq",
    "author": "Émile Gaboriau",
-   "percent": 63
+   "percent": 65
   },
   {
    "id": "emile-gaboriau-the-lerouge-case-vizetelly-and-co",
    "title": "The Lerouge Case",
    "author": "Émile Gaboriau",
-   "percent": 3
-  }
- ],
- "next": [
+   "percent": 9
+  },
   {
    "id": "emile-gaboriau-the-mystery-of-orcival-holt-willi",
    "title": "The Mystery of Orcival",
-   "author": "Émile Gaboriau"
-  },
+   "author": "Émile Gaboriau",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "emile-gaboriau-the-slaves-of-paris-charles-scrib",
    "title": "The Slaves of Paris",
@@ -171,8 +166,13 @@
    "id": "ford-madox-ford-privy-seal",
    "title": "Privy Seal",
    "author": "Ford Madox Ford"
+  },
+  {
+   "id": "ford-madox-ford-some-do-not",
+   "title": "Some Do Not …",
+   "author": "Ford Madox Ford"
   }
  ],
- "waiting": 61,
- "generated_at": "2026-12-16T21:56:06+00:00"
+ "waiting": 60,
+ "generated_at": "2026-12-16T22:05:08+00:00"
 }
