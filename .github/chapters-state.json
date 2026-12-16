@@ -3176,6 +3176,15 @@
   "review": true,
   "tag": "edith-wharton-the-house-of-mirth-v1"
  },
+ "edmond-de-goncourt-jules-de-goncourt-germinie-la": {
+  "bytes": 3667659,
+  "chapters": 73,
+  "date": "2026-12-16",
+  "fingerprint": "7139a9fbb402bd63",
+  "rel": "book/edmond-de-goncourt-jules-de-goncourt-germinie-la",
+  "review": true,
+  "tag": "edmond-de-goncourt-jules-de-goncourt-germinie-la-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
