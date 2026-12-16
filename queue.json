@@ -6,19 +6,19 @@
    "id": "edward-gibbon-the-history-of-the-decline-and-fal",
    "title": "The History of the Decline and Fall of the Roman Empire",
    "author": "Edward Gibbon",
-   "percent": 90
+   "percent": 97
   },
   {
    "id": "emile-gaboriau-file-no-113-james-r-osgood-and-co",
    "title": "File No. 113",
    "author": "Émile Gaboriau",
-   "percent": 65
+   "percent": 86
   },
   {
    "id": "emile-gaboriau-monsieur-lecoq-laura-e-kendall",
    "title": "Monsieur Lecoq",
    "author": "Émile Gaboriau",
-   "percent": 42
+   "percent": 55
   }
  ],
  "next": [
@@ -174,5 +174,5 @@
   }
  ],
  "waiting": 62,
- "generated_at": "2026-12-16T20:23:24+00:00"
+ "generated_at": "2026-12-16T21:23:28+00:00"
 }
