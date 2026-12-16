@@ -6,27 +6,22 @@
    "id": "edward-gibbon-the-history-of-the-decline-and-fal",
    "title": "The History of the Decline and Fall of the Roman Empire",
    "author": "Edward Gibbon",
-   "percent": 36
+   "percent": 40
   },
   {
    "id": "elizabeth-gaskell-north-and-south",
    "title": "North and South",
    "author": "Elizabeth Gaskell",
-   "percent": 11
+   "percent": 33
   },
-  {
-   "id": "elizabeth-von-arnim-elizabeth-and-her-german-gar",
-   "title": "Elizabeth and Her German Garden",
-   "author": "Elizabeth von Arnim",
-   "percent": 2
-  }
- ],
- "next": [
   {
    "id": "elizabeth-von-arnim-the-enchanted-april",
    "title": "The Enchanted April",
-   "author": "Elizabeth von Arnim"
-  },
+   "author": "Elizabeth von Arnim",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "ella-cheever-thayer-wired-love",
    "title": "Wired Love",
@@ -171,8 +166,13 @@
    "id": "fanny-burney-evelina",
    "title": "Evelina",
    "author": "Fanny Burney"
+  },
+  {
+   "id": "fergus-hume-the-green-mummy",
+   "title": "The Green Mummy",
+   "author": "Fergus Hume"
   }
  ],
- "waiting": 68,
- "generated_at": "2026-12-16T12:29:58+00:00"
+ "waiting": 67,
+ "generated_at": "2026-12-16T13:11:45+00:00"
 }
