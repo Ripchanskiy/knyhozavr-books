@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-16T17:16:09+00:00",
+ "generated_at": "2026-12-16T17:18:16+00:00",
  "books": [
+  {
+   "id": "ellis-parker-butler-jibby-jones",
+   "version": 1,
+   "tag": "ellis-parker-butler-jibby-jones-v1",
+   "fingerprint": "7e80d371bcbb321e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ellis-parker-butler-jibby-jones-v1",
+   "date": "2026-12-16T17:18:15Z",
+   "title": "Джібі Джонс",
+   "author": "Елліс Паркер Батлер",
+   "original": "Ellis Parker Butler. Jibby Jones",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди"
+   ],
+   "source": "https://standardebooks.org/ebooks/ellis-parker-butler/jibby-jones",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ellis-parker-butler-jibby-jones-v1/ellis-parker-butler-jibby-jones.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "ellis-parker-butler-jibby-jones.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ellis-parker-butler-jibby-jones-v1/ellis-parker-butler-jibby-jones.uk.epub",
+     "size": 763951
+    },
+    {
+     "ext": "md",
+     "name": "ellis-parker-butler-jibby-jones.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ellis-parker-butler-jibby-jones-v1/ellis-parker-butler-jibby-jones.uk.md",
+     "size": 599808
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Оповідач і його друзі, Тед, Скіппі та Вампус, насолоджуються спокійним, але веселим життям у невеликій громаді Берч-Айленд на березі річки Міссісіпі. Одного дня на їхній острів приїздить дивний хлопчик, який намагається з ними познайомитися. Представляючись як Олівер Парментер Джонс, або «Джіббі Джонс» через свій великий ніс, він швидко приєднується до компанії після того, як ремонтує моторний човен і розповідає неймовірні історії про місця, де він побував. Попри початкову настороженість, Джіббі виявляється цінним другом: людиною, з якою можна бешкетувати та переживати пригоди, а також терпіти випадкові невинні розіграші та перебільшені історії.",
+    "«Джіббі Джонс» — це переробка двадцяти чотирьох історій, які вперше були опубліковані між 1921 та 1923 роками в журналі American Boy і розповідають про пошуки хлопців з Рівербанку скарбів сумнозвісного пірата Джона А. Мюррелла. Маючи лише грубо намальовану карту як єдиний дороговказ до скарбів, хлопці повинні розгадати таємницю, використовуючи свої знання про регіон, водночас розвиваючи силу, почуття відповідальності та довіру один до одного, коли вони стикаються з викликами, притаманними захопливим пошукам."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "ellery-queen-the-roman-hat-mystery",
    "version": 1,
