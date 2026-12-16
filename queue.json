@@ -6,27 +6,22 @@
    "id": "edward-gibbon-the-history-of-the-decline-and-fal",
    "title": "The History of the Decline and Fall of the Roman Empire",
    "author": "Edward Gibbon",
-   "percent": 18
+   "percent": 21
   },
   {
    "id": "edward-whymper-scrambles-amongst-the-alps-in-the",
    "title": "Scrambles Amongst the Alps in the Years 1860–69",
    "author": "Edward Whymper",
-   "percent": 1
+   "percent": 26
   },
-  {
-   "id": "edwin-a-abbott-flatland",
-   "title": "Flatland",
-   "author": "Edwin A. Abbott",
-   "percent": 2
-  }
- ],
- "next": [
   {
    "id": "eleanor-h-porter-pollyanna-grows-up",
    "title": "Pollyanna Grows Up",
-   "author": "Eleanor H. Porter"
-  },
+   "author": "Eleanor H. Porter",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "elias-lonnrot-the-kalevala-john-martin-crawford",
    "title": "The Kalevala",
@@ -171,8 +166,13 @@
    "id": "evelyn-waugh-decline-and-fall",
    "title": "Decline and Fall",
    "author": "Evelyn Waugh"
+  },
+  {
+   "id": "evelyn-waugh-vile-bodies",
+   "title": "Vile Bodies",
+   "author": "Evelyn Waugh"
   }
  ],
- "waiting": 35,
- "generated_at": "2026-12-16T08:54:30+00:00"
+ "waiting": 73,
+ "generated_at": "2026-12-16T09:25:15+00:00"
 }
