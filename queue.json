@@ -6,27 +6,22 @@
    "id": "edward-gibbon-the-history-of-the-decline-and-fal",
    "title": "The History of the Decline and Fall of the Roman Empire",
    "author": "Edward Gibbon",
-   "percent": 68
-  },
-  {
-   "id": "ellis-parker-butler-jibby-jones",
-   "title": "Jibby Jones",
-   "author": "Ellis Parker Butler",
-   "percent": 98
+   "percent": 69
   },
   {
    "id": "emile-gaboriau-file-no-113-james-r-osgood-and-co",
    "title": "File No. 113",
    "author": "Émile Gaboriau",
+   "percent": 1
+  },
+  {
+   "id": "emile-gaboriau-monsieur-lecoq-laura-e-kendall",
+   "title": "Monsieur Lecoq",
+   "author": "Émile Gaboriau",
    "percent": 0
   }
  ],
  "next": [
-  {
-   "id": "emile-gaboriau-monsieur-lecoq-laura-e-kendall",
-   "title": "Monsieur Lecoq",
-   "author": "Émile Gaboriau"
-  },
   {
    "id": "emile-gaboriau-the-lerouge-case-vizetelly-and-co",
    "title": "The Lerouge Case",
@@ -171,8 +166,13 @@
    "id": "ford-madox-ford-a-man-could-stand-up",
    "title": "A Man Could Stand Up—",
    "author": "Ford Madox Ford"
+  },
+  {
+   "id": "ford-madox-ford-no-more-parades",
+   "title": "No More Parades",
+   "author": "Ford Madox Ford"
   }
  ],
- "waiting": 63,
- "generated_at": "2026-12-16T17:16:17+00:00"
+ "waiting": 62,
+ "generated_at": "2026-12-16T17:18:23+00:00"
 }
