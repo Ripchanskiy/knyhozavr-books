@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-15T23:49:48+00:00",
+ "generated_at": "2026-12-16T00:09:01+00:00",
  "books": [
+  {
+   "id": "edith-wharton-ethan-frome",
+   "version": 1,
+   "tag": "edith-wharton-ethan-frome-v1",
+   "fingerprint": "4c74cb49761bd5bd",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edith-wharton-ethan-frome-v1",
+   "date": "2026-12-16T00:09:01Z",
+   "title": "Ітен Фром",
+   "author": "Едіт Вортон",
+   "original": "Edith Wharton. Ethan Frome",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/edith-wharton/ethan-frome",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edith-wharton-ethan-frome-v1/edith-wharton-ethan-frome.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "edith-wharton-ethan-frome.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edith-wharton-ethan-frome-v1/edith-wharton-ethan-frome.uk.epub",
+     "size": 657354
+    },
+    {
+     "ext": "md",
+     "name": "edith-wharton-ethan-frome.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edith-wharton-ethan-frome-v1/edith-wharton-ethan-frome.uk.md",
+     "size": 338297
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Етан Фром — молодий чоловік, чиї перші амбіції були зведені нанівець хворобою та нестатками. Тепер його щоденна праця вичавлює з його згасаючої ферми лише наймізерніший прожиток, а його шлюб холодний, як зима, що обложила його дім у Старкфілді, штат Массачусетс. Та попри заметілі, полум’я пристрасті, запалене нещодавнім приїздом кузини його дружини, Метті Сілвер, шалено палає в ньому. Як далеко він зайде, щоб досягти забороненого кохання та перспективи справжнього щастя? Якою буде ціна?"
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "edison-marshall-shepherds-of-the-wild",
    "version": 1,
