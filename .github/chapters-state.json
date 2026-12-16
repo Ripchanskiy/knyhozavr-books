@@ -3302,6 +3302,15 @@
   "review": true,
   "tag": "edwin-a-abbott-flatland-v1"
  },
+ "eleanor-h-porter-pollyanna-grows-up": {
+  "bytes": 2324582,
+  "chapters": 32,
+  "date": "2026-12-16",
+  "fingerprint": "a859d3f1a9effbee",
+  "rel": "eleanor-h-porter/pollyanna-grows-up",
+  "review": true,
+  "tag": "eleanor-h-porter-pollyanna-grows-up-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
