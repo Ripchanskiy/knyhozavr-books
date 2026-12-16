@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "edmund-burke-reflections-on-the-revolution-in-fr",
-   "title": "Reflections on the Revolution in France",
-   "author": "Edmund Burke",
-   "percent": 62
-  },
-  {
    "id": "edmund-spenser-the-faerie-queene",
    "title": "The Faerie Queene",
    "author": "Edmund Spenser",
-   "percent": 4
+   "percent": 12
   },
   {
    "id": "edna-ferber-cimarron",
    "title": "Cimarron",
    "author": "Edna Ferber",
+   "percent": 17
+  },
+  {
+   "id": "edna-ferber-so-big",
+   "title": "So Big",
+   "author": "Edna Ferber",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "edna-ferber-so-big",
-   "title": "So Big",
-   "author": "Edna Ferber"
-  },
   {
    "id": "edward-bellamy-looking-backward",
    "title": "Looking Backward",
@@ -171,8 +166,13 @@
    "id": "epictetus-short-works-george-long",
    "title": "Short Works",
    "author": "Epictetus"
+  },
+  {
+   "id": "ernest-bramah-kai-lungs-golden-hours",
+   "title": "Kai Lung’s Golden Hours",
+   "author": "Ernest Bramah"
   }
  ],
- "waiting": 46,
- "generated_at": "2026-12-16T02:55:43+00:00"
+ "waiting": 45,
+ "generated_at": "2026-12-16T03:11:57+00:00"
 }
