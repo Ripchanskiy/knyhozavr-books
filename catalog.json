@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T19:59:07+00:00",
+ "generated_at": "2026-12-17T20:11:44+00:00",
  "books": [
+  {
+   "id": "ford-madox-ford-the-good-soldier",
+   "version": 1,
+   "tag": "ford-madox-ford-the-good-soldier-v1",
+   "fingerprint": "cf099109dea27769",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ford-madox-ford-the-good-soldier-v1",
+   "date": "2026-12-17T20:11:44Z",
+   "title": "Добрий солдат",
+   "author": "Форд Медокс Форд",
+   "original": "Ford Madox Ford. The Good Soldier",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/ford-madox-ford/the-good-soldier",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ford-madox-ford-the-good-soldier-v1/ford-madox-ford-the-good-soldier.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "ford-madox-ford-the-good-soldier.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ford-madox-ford-the-good-soldier-v1/ford-madox-ford-the-good-soldier.uk.epub",
+     "size": 769845
+    },
+    {
+     "ext": "md",
+     "name": "ford-madox-ford-the-good-soldier.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ford-madox-ford-the-good-soldier-v1/ford-madox-ford-the-good-soldier.uk.md",
+     "size": 699713
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У розквіт епохи «прекрасної доби» в Європі американське подружжя — оповідач Джон Дауел і його дружина Флоренс — та британське подружжя — Леонора й титульний «добрий солдат» Едвард Ешбернем — зустрічаються і стають близькими друзями. Подорожуючи та спілкуючись разом, минає цілих дев’ять років, перш ніж починають з’являтися тріщини, але коли вони з’являються, вся споруда починає руйнуватися, відкриваючи таємниці та брехню, приховані всередині.",
+    "«Добрий солдат» — класичний приклад жанру ненадійного оповідача. Якщо дивитися на все з доброзичливого погляду, все, що переказує Джон Дауел, здається правдоподібним, але для того, щоб переосмислити події історії як щось цілком зловісніше, не потрібно багато критичного мислення.",
+    "Нині роман часто займає високі місця в рейтингах критиків як один із найвидатніших творів літератури двадцятого століття. Форд Медокс Форд, який вже багато разів публікувався до виходу цього роману, а також співпрацював як із Джозефом Конрадом, так і з Ернестом Гемінґвеєм, згодом заснував і редагував впливові літературні журнали «The English Review» і «The Transatlantic Review»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "ford-madox-ford-some-do-not",
    "version": 1,
