@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T02:46:01+00:00",
+ "generated_at": "2026-12-17T03:15:22+00:00",
  "books": [
+  {
+   "id": "epictetus-short-works-george-long",
+   "version": 1,
+   "tag": "epictetus-short-works-george-long-v1",
+   "fingerprint": "7a2bb364e65c015f",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/epictetus-short-works-george-long-v1",
+   "date": "2026-12-17T03:15:22Z",
+   "title": "Короткі твори",
+   "author": "Епіктет",
+   "original": "Epictetus. Short Works",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Філософія"
+   ],
+   "source": "https://standardebooks.org/ebooks/epictetus/short-works/george-long",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/epictetus-short-works-george-long-v1/epictetus-short-works-george-long.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "epictetus-short-works-george-long.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/epictetus-short-works-george-long-v1/epictetus-short-works-george-long.uk.epub",
+     "size": 508465
+    },
+    {
+     "ext": "md",
+     "name": "epictetus-short-works-george-long.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/epictetus-short-works-george-long-v1/epictetus-short-works-george-long.uk.md",
+     "size": 175399
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Народившись у рабстві та покалічений своїм господарем, Епіктет вивчав стоїчну філософію, перебуваючи в неволі. Здобувши свободу, він пережив вигнання всіх філософів з Риму за наказом Доміціана та оселився в Греції, де заснував філософську школу. Він швидко здобув визнання як видатний стоїчний вчений і вчитель, і хоча особисто користувався прихильністю імператорів, вів просте життя.",
+    "Більшість творів Епіктета було зібрано в «Бесідах» його учнем Арріаном Нікомедійським, а також підсумовано в короткому посібнику під назвою «Енхірідіон». Цей короткий довідник з практичними порадами про те, як жити добрим і повноцінним життям, залишався популярним протягом століть, його переклади різними мовами були завершені ще в 1493 році, а у XVIII столітті він навіть був звичайним шкільним підручником у Шотландії.",
+    "Це видання Standard Ebooks містить «Енхірідіон» разом із різними фрагментарними вченнями Епіктета."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "emile-zola-his-masterpiece-ernest-alfred-vizetel",
    "version": 1,
