@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T09:14:24+00:00",
+ "generated_at": "2026-12-17T09:15:07+00:00",
  "books": [
   {
    "id": "evelyn-waugh-decline-and-fall",
@@ -13609,7 +13609,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anna-katharine-green-that-affair-next-door-v1",
    "date": "2026-12-07T16:01:40Z",
    "title": "Та справа по сусідству",
-   "author": "Енн Кетрін Ґрін",
+   "author": "Анна Кетрін Грін",
    "original": "Anna Katharine Green. That Affair Next Door",
    "models": "MamayLM 12B, MamayLM 27B",
    "reviewed": 0,
