@@ -3410,6 +3410,15 @@
   "review": true,
   "tag": "emile-gaboriau-file-no-113-james-r-osgood-and-co-v1"
  },
+ "emile-gaboriau-the-lerouge-case-vizetelly-and-co": {
+  "bytes": 2655934,
+  "chapters": 20,
+  "date": "2026-12-17",
+  "fingerprint": "ed41187eeacb9333",
+  "rel": "emile-gaboriau/the-lerouge-case",
+  "review": true,
+  "tag": "emile-gaboriau-the-lerouge-case-vizetelly-and-co-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
