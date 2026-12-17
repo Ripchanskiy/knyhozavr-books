@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T08:56:09+00:00",
+ "generated_at": "2026-12-17T08:56:51+00:00",
  "books": [
   {
    "id": "evelyn-waugh-decline-and-fall",
@@ -2764,7 +2764,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-wallace-the-council-of-justice-v1",
    "date": "2026-12-15T18:29:22Z",
    "title": "Рада правосуддя",
-   "author": "Едґар Воллес",
+   "author": "Едгар Воллес",
    "original": "Edgar Wallace. The Council of Justice",
    "models": "MamayLM 27B",
    "reviewed": 0,
