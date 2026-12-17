@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T09:15:07+00:00",
+ "generated_at": "2026-12-17T09:15:58+00:00",
  "books": [
   {
    "id": "evelyn-waugh-decline-and-fall",
@@ -13695,7 +13695,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anna-katharine-green-hand-and-ring-v1",
    "date": "2026-12-03T13:03:52Z",
    "title": "Рука і перстень",
-   "author": "Анна Кетрін Ґрін",
+   "author": "Анна Кетрін Грін",
    "original": "Anna Katharine Green. Hand and Ring",
    "models": "MamayLM 27B",
    "reviewed": 0,
