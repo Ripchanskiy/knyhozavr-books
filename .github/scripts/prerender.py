@@ -34,7 +34,8 @@ def size(n: int) -> str:
     return f"{n / 1_000_000:.1f} МБ" if n >= 1_000_000 else f"{max(1, round(n / 1000))} КБ"
 
 
-def book_html(b: dict) -> str:
+def book_html(b: dict, full: bool = False) -> str:
+    """`full`: the book's own page, with its description (on the list it would make index.html too heavy)."""
     e = html.escape
     link = e(book_path(b))
     lines = [f'<article class="pre-book" lang="uk">',
@@ -44,6 +45,12 @@ def book_html(b: dict) -> str:
         lines.append(f'<p class="pre-author">{who}</p>')
     if b.get("original"):
         lines.append(f'<p class="pre-original" lang="en">Оригінал: {e(b["original"])}</p>')
+    if full and b.get("description"):
+        # Google saw only the site's intro on a book's page (the description is drawn by the script) and left
+        # 112 of them "crawled, not indexed" as near copies of one another (Search Console, 2026-12-17)
+        lang = e(b.get("description_lang") or "uk")
+        lines.append(f'<div class="pre-desc" lang="{lang}">'
+                     + "".join(f"<p>{e(p)}</p>" for p in b["description"]) + "</div>")
     if b.get("categories"):
         lines.append(f'<p class="pre-cats">{e(", ".join(b["categories"]))}</p>')
     status = ("Повністю вичитано" + (f": {', '.join(b['reviewers'])}" if b.get("reviewers") else "")
@@ -177,7 +184,7 @@ def book_page(template: str, b: dict) -> str:
     """index.html for one book: its own <head> and, for readers without JavaScript, just that book."""
     title = f"{b['title']}" + (f" — {b['author']}" if b.get("author") else "") + " | Книгозавр"
     page = with_head(template, title, describe(b), book_url(b), "book", b.get("cover"))
-    page = between(page, BOOKS, BACK + book_html(b) + toc_html(b))
+    page = between(page, BOOKS, BACK + book_html(b, full=True) + toc_html(b))
     page = page.replace("<body>", '<body class="book-page">', 1)  # no site intro: the book at once (see index.html)
     return between(page, JSONLD, ld_script({"@context": "https://schema.org", **book_ld(b)}))
 
