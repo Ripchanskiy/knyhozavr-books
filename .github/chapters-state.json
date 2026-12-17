@@ -3599,6 +3599,15 @@
   "review": true,
   "tag": "f-marion-crawford-khaled-v1"
  },
+ "f-scott-fitzgerald-this-side-of-paradise": {
+  "bytes": 1793226,
+  "chapters": 10,
+  "date": "2026-12-17",
+  "fingerprint": "afc0dd943f07c76c",
+  "rel": "f-scott-fitzgerald/this-side-of-paradise",
+  "review": true,
+  "tag": "f-scott-fitzgerald-this-side-of-paradise-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
