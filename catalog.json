@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T03:15:22+00:00",
+ "generated_at": "2026-12-17T03:20:22+00:00",
  "books": [
+  {
+   "id": "epictetus-discourses-george-long",
+   "version": 1,
+   "tag": "epictetus-discourses-george-long-v1",
+   "fingerprint": "176d7a08b8c35b99",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/epictetus-discourses-george-long-v1",
+   "date": "2026-12-17T03:20:22Z",
+   "title": "Бесіди",
+   "author": "Епіктет",
+   "original": "Epictetus. Discourses",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Філософія"
+   ],
+   "source": "https://standardebooks.org/ebooks/epictetus/discourses/george-long",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/epictetus-discourses-george-long-v1/epictetus-discourses-george-long.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "epictetus-discourses-george-long.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/epictetus-discourses-george-long-v1/epictetus-discourses-george-long.uk.epub",
+     "size": 848374
+    },
+    {
+     "ext": "md",
+     "name": "epictetus-discourses-george-long.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/epictetus-discourses-george-long-v1/epictetus-discourses-george-long.uk.md",
+     "size": 1401930
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Вихований як раб у дворі Нерона, Епіктет став одним із найвпливовіших філософів стоїчної традиції. Висланий до Греції імператором, який вважав філософів загрозою, Епіктет заснував філософську школу в Нікополі. Його учень Арріан Нікомедійський ретельно записував його подеколи буркотливі лекції, які вціліли до наших днів під назвою «Бесіди Епіктета».",
+    "У цих бесідах Епіктет пояснює, як досягти душевного спокою, бажаючи лише того, що в межах твоєї волі. Немає сенсу засмучуватися через речі, які не підвладні твоєму контролю, адже це лише призводить до страждань. Натомість дозволь таким речам бути такими, якими вони є, і зосередь свої зусилля на тому, що ти можеш контролювати: на своїх власних поглядах і пріоритетах. Так ти ніколи не втратиш рівноваги, і спокій буде у твоїх руках.",
+    "Уроки, що містяться в «Бесідах Епіктета», а також у його «Енхірідіоні», й донині приваблюють нових послідовників стоїчної філософії."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "epictetus-short-works-george-long",
    "version": 1,
