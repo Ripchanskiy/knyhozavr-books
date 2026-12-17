@@ -6,27 +6,22 @@
    "id": "emile-gaboriau-monsieur-lecoq-laura-e-kendall",
    "title": "Monsieur Lecoq",
    "author": "Émile Gaboriau",
-   "percent": 92
-  },
-  {
-   "id": "emile-gaboriau-the-lerouge-case-vizetelly-and-co",
-   "title": "The Lerouge Case",
-   "author": "Émile Gaboriau",
-   "percent": 96
+   "percent": 94
   },
   {
    "id": "emile-gaboriau-the-mystery-of-orcival-holt-willi",
    "title": "The Mystery of Orcival",
    "author": "Émile Gaboriau",
-   "percent": 74
-  }
- ],
- "next": [
+   "percent": 79
+  },
   {
    "id": "emile-gaboriau-the-slaves-of-paris-charles-scrib",
    "title": "The Slaves of Paris",
-   "author": "Émile Gaboriau"
-  },
+   "author": "Émile Gaboriau",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "emile-zola-his-masterpiece-ernest-alfred-vizetel",
    "title": "His Masterpiece",
@@ -171,8 +166,13 @@
    "id": "ford-madox-ford-some-do-not",
    "title": "Some Do Not …",
    "author": "Ford Madox Ford"
+  },
+  {
+   "id": "ford-madox-ford-the-fifth-queen-crowned",
+   "title": "The Fifth Queen Crowned",
+   "author": "Ford Madox Ford"
   }
  ],
- "waiting": 60,
- "generated_at": "2026-12-17T00:08:35+00:00"
+ "waiting": 59,
+ "generated_at": "2026-12-17T00:15:28+00:00"
 }
