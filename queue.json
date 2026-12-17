@@ -6,27 +6,22 @@
    "id": "f-scott-fitzgerald-short-fiction",
    "title": "Short Fiction",
    "author": "F. Scott Fitzgerald",
-   "percent": 90
-  },
-  {
-   "id": "fergus-hume-the-mystery-of-a-hansom-cab",
-   "title": "The Mystery of a Hansom Cab",
-   "author": "Fergus Hume",
    "percent": 92
   },
   {
    "id": "ford-madox-ford-a-man-could-stand-up",
    "title": "A Man Could Stand Up—",
    "author": "Ford Madox Ford",
+   "percent": 14
+  },
+  {
+   "id": "ford-madox-ford-no-more-parades",
+   "title": "No More Parades",
+   "author": "Ford Madox Ford",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "ford-madox-ford-no-more-parades",
-   "title": "No More Parades",
-   "author": "Ford Madox Ford"
-  },
   {
    "id": "ford-madox-ford-privy-seal",
    "title": "Privy Seal",
@@ -171,8 +166,13 @@
    "id": "fred-m-white-the-midnight-guest",
    "title": "The Midnight Guest",
    "author": "Fred M. White"
+  },
+  {
+   "id": "frederic-mistral-mireio-harriet-waters-preston",
+   "title": "Mirèio",
+   "author": "Frédéric Mistral"
   }
  ],
- "waiting": 45,
- "generated_at": "2026-12-17T16:17:56+00:00"
+ "waiting": 44,
+ "generated_at": "2026-12-17T16:29:17+00:00"
 }
