@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T09:08:22+00:00",
+ "generated_at": "2026-12-17T09:08:54+00:00",
  "books": [
   {
    "id": "evelyn-waugh-decline-and-fall",
@@ -2986,7 +2986,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-wallace-terror-keep-v1",
    "date": "2026-12-15T14:51:08Z",
    "title": "Терор-Кіп",
-   "author": "Едґар Воллес",
+   "author": "Едгар Воллес",
    "original": "Edgar Wallace. Terror Keep",
    "models": "MamayLM 27B",
    "reviewed": 0,
