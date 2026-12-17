@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T08:32:42+00:00",
+ "generated_at": "2026-12-17T08:33:12+00:00",
  "books": [
   {
    "id": "erskine-childers-the-riddle-of-the-sands",
@@ -2498,7 +2498,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-wallace-the-door-with-seven-locks-v1",
    "date": "2026-12-15T20:11:30Z",
    "title": "Двері з сімома замками",
-   "author": "Едґар Воллес",
+   "author": "Едгар Воллес",
    "original": "Edgar Wallace. The Door with Seven Locks",
    "models": "MamayLM 27B",
    "reviewed": 0,
