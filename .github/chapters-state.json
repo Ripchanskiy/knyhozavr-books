@@ -3770,6 +3770,15 @@
   "review": true,
   "tag": "henry-adams-the-education-of-henry-adams-v1"
  },
+ "joseph-conrad-ford-madox-ford-romance": {
+  "bytes": 3677934,
+  "chapters": 34,
+  "date": "2026-12-17",
+  "fingerprint": "df7bf31e9e936ef9",
+  "rel": "book/joseph-conrad-ford-madox-ford-romance",
+  "review": true,
+  "tag": "joseph-conrad-ford-madox-ford-romance-v1"
+ },
  "joseph-conrad-ford-madox-ford-the-inheritors": {
   "bytes": 1630626,
   "chapters": 19,
