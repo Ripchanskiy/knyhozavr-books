@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T05:17:46+00:00",
+ "generated_at": "2026-12-17T05:55:17+00:00",
  "books": [
+  {
+   "id": "ernest-shackleton-south",
+   "version": 1,
+   "tag": "ernest-shackleton-south-v1",
+   "fingerprint": "4a1744fc5606fd1a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ernest-shackleton-south-v1",
+   "date": "2026-12-17T05:55:17Z",
+   "title": "На південь!",
+   "author": "Ернест Шеклтон",
+   "original": "Ernest Shackleton. South!",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/ernest-shackleton/south",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ernest-shackleton-south-v1/ernest-shackleton-south.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "ernest-shackleton-south.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ernest-shackleton-south-v1/ernest-shackleton-south.uk.epub",
+     "size": 1611544
+    },
+    {
+     "ext": "md",
+     "name": "ernest-shackleton-south.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ernest-shackleton-south-v1/ernest-shackleton-south.uk.md",
+     "size": 1418411
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Південь!» розповідає одну з найзахопливіших історій про дослідження та виживання всупереч усім труднощам, які коли-небудь були написані. У ній детально описуються події Імперської трансантарктичної експедиції, яка вирушила в 1914 році з метою перетнути Антарктичний континент.",
+    "Під керівництвом сера Ернеста Шеклтона експедиція складалася з двох частин: одна група на судні «Енд’юранс» вирушила у море Ведделла, щоб спробувати здійснити безпосередній перетин; а інша група на борту «Аврори» під командуванням Енеаса Макінтоша вирушила в море Росса на іншому боці континенту з завданням закласти якомога південніше склади з припасами для використання групою, яка намагалася перетнути континент.",
+    "Шеклтон подає надзвичайно захопливий опис долі обох груп експедиції. Обидві стали жертвами суворих екологічних умов регіону, і спробувати перетнути континент так і не вдалося. «Енд’юранс» потрапив у крижаний полон у морі Ведделла, і зрештою корабель був розчавлений тиском криги, залишивши людей Шеклтона на крижинах, далеко від твердої землі.",
+    "Розповідь Шеклтона про їхні надзвичайні зусилля вижити захоплива, як будь-який роман."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "emile-gaboriau-the-slaves-of-paris-charles-scrib",
    "version": 1,
