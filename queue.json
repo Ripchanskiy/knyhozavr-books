@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "evelyn-waugh-vile-bodies",
-   "title": "Vile Bodies",
-   "author": "Evelyn Waugh",
-   "percent": 87
-  },
-  {
    "id": "f-scott-fitzgerald-short-fiction",
    "title": "Short Fiction",
    "author": "F. Scott Fitzgerald",
-   "percent": 5
+   "percent": 8
   },
   {
    "id": "f-scott-fitzgerald-the-beautiful-and-damned",
    "title": "The Beautiful and Damned",
    "author": "F. Scott Fitzgerald",
-   "percent": 12
-  }
- ],
- "next": [
+   "percent": 20
+  },
   {
    "id": "f-scott-fitzgerald-this-side-of-paradise",
    "title": "This Side of Paradise",
-   "author": "F. Scott Fitzgerald"
-  },
+   "author": "F. Scott Fitzgerald",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "fanny-burney-evelina",
    "title": "Evelina",
@@ -171,8 +166,13 @@
    "id": "franklin-w-dixon-the-house-on-the-cliff",
    "title": "The House on the Cliff",
    "author": "Franklin W. Dixon"
+  },
+  {
+   "id": "franklin-w-dixon-the-missing-chums",
+   "title": "The Missing Chums",
+   "author": "Franklin W. Dixon"
   }
  ],
- "waiting": 52,
- "generated_at": "2026-12-17T09:16:42+00:00"
+ "waiting": 51,
+ "generated_at": "2026-12-17T09:31:48+00:00"
 }
