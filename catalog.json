@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T17:57:21+00:00",
+ "generated_at": "2026-12-17T18:28:42+00:00",
  "books": [
+  {
+   "id": "ford-madox-ford-privy-seal",
+   "version": 1,
+   "tag": "ford-madox-ford-privy-seal-v1",
+   "fingerprint": "014b84ea4236d67e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ford-madox-ford-privy-seal-v1",
+   "date": "2026-12-17T18:28:42Z",
+   "title": "Таємна печатка",
+   "author": "Форд Медокс Форд",
+   "original": "Ford Madox Ford. Privy Seal",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/ford-madox-ford/privy-seal",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ford-madox-ford-privy-seal-v1/ford-madox-ford-privy-seal.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "ford-madox-ford-privy-seal.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ford-madox-ford-privy-seal-v1/ford-madox-ford-privy-seal.uk.epub",
+     "size": 669053
+    },
+    {
+     "ext": "md",
+     "name": "ford-madox-ford-privy-seal.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ford-madox-ford-privy-seal-v1/ford-madox-ford-privy-seal.uk.md",
+     "size": 586764
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Таємна печатка: Його остання авантюра розповідає про шлях колись невинної Катерини Говард, яка змиряється зі своїм новим становищем коханки короля Генріха VIII. Багато подій показано очима вченого магістра Удала, який пробирається крізь небезпечні особисті та політичні інтриги двору. Удал швидко з’ясовує, що його власна безпека не гарантована, оскільки його доля переплітається зі злетом Катерини та падінням Томаса Кромвеля."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "ford-madox-ford-no-more-parades",
    "version": 1,
