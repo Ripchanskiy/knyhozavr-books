@@ -6,19 +6,19 @@
    "id": "emile-gaboriau-the-slaves-of-paris-charles-scrib",
    "title": "The Slaves of Paris",
    "author": "Émile Gaboriau",
-   "percent": 61
+   "percent": 82
   },
   {
    "id": "ernest-bramah-kai-lungs-golden-hours",
    "title": "Kai Lung’s Golden Hours",
    "author": "Ernest Bramah",
-   "percent": 7
+   "percent": 92
   },
   {
    "id": "ernest-howard-crosby-captain-jinks-hero",
    "title": "Captain Jinks, Hero",
    "author": "Ernest Howard Crosby",
-   "percent": 1
+   "percent": 82
   }
  ],
  "next": [
@@ -174,5 +174,5 @@
   }
  ],
  "waiting": 53,
- "generated_at": "2026-12-17T03:20:31+00:00"
+ "generated_at": "2026-12-17T04:23:44+00:00"
 }
