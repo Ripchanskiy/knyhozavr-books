@@ -6,27 +6,22 @@
    "id": "joseph-conrad-ford-madox-ford-romance",
    "title": "Romance",
    "author": "Joseph Conrad, Ford Madox Ford",
-   "percent": 51
-  },
-  {
-   "id": "frances-ellen-watkins-harper-iola-leroy",
-   "title": "Iola Leroy",
-   "author": "Frances Ellen Watkins Harper",
-   "percent": 37
+   "percent": 87
   },
   {
    "id": "frances-ellen-watkins-harper-poetry",
    "title": "Poetry",
    "author": "Frances Ellen Watkins Harper",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 76
+  },
   {
    "id": "frances-noyes-hart-the-bellamy-trial",
    "title": "The Bellamy Trial",
-   "author": "Frances Noyes Hart"
-  },
+   "author": "Frances Noyes Hart",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "francis-la-flesche-the-middle-five",
    "title": "The Middle Five",
@@ -171,8 +166,13 @@
    "id": "freeman-wills-crofts-the-pit-prop-syndicate",
    "title": "The Pit-Prop Syndicate",
    "author": "Freeman Wills Crofts"
+  },
+  {
+   "id": "freeman-wills-crofts-the-ponson-case",
+   "title": "The Ponson Case",
+   "author": "Freeman Wills Crofts"
   }
  ],
- "waiting": 33,
- "generated_at": "2026-12-17T21:33:54+00:00"
+ "waiting": 32,
+ "generated_at": "2026-12-17T22:31:26+00:00"
 }
