@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "ford-madox-ford-privy-seal",
-   "title": "Privy Seal",
-   "author": "Ford Madox Ford",
-   "percent": 61
-  },
-  {
    "id": "ford-madox-ford-some-do-not",
    "title": "Some Do Not …",
    "author": "Ford Madox Ford",
-   "percent": 16
+   "percent": 37
   },
   {
    "id": "ford-madox-ford-the-fifth-queen-crowned",
    "title": "The Fifth Queen Crowned",
    "author": "Ford Madox Ford",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 36
+  },
   {
    "id": "ford-madox-ford-the-fifth-queen",
    "title": "The Fifth Queen",
-   "author": "Ford Madox Ford"
-  },
+   "author": "Ford Madox Ford",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "ford-madox-ford-the-good-soldier",
    "title": "The Good Soldier",
@@ -171,8 +166,13 @@
    "id": "frederik-pohl-c-m-kornbluth-search-the-sky",
    "title": "Search the Sky",
    "author": "Frederik Pohl, C. M. Kornbluth"
+  },
+  {
+   "id": "frederik-pohl-plague-of-pythons",
+   "title": "Plague of Pythons",
+   "author": "Frederik Pohl"
   }
  ],
- "waiting": 41,
- "generated_at": "2026-12-17T17:57:31+00:00"
+ "waiting": 40,
+ "generated_at": "2026-12-17T18:28:52+00:00"
 }
