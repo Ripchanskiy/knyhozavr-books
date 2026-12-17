@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T21:33:44+00:00",
+ "generated_at": "2026-12-17T22:31:17+00:00",
  "books": [
+  {
+   "id": "frances-ellen-watkins-harper-iola-leroy",
+   "version": 1,
+   "tag": "frances-ellen-watkins-harper-iola-leroy-v1",
+   "fingerprint": "59901ccb9c491b69",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/frances-ellen-watkins-harper-iola-leroy-v1",
+   "date": "2026-12-17T22:31:17Z",
+   "title": "Іола Лерой",
+   "author": "Френсіс Еллен Воткінс Гарпер",
+   "original": "Frances Ellen Watkins Harper. Iola Leroy",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/frances-ellen-watkins-harper/iola-leroy",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frances-ellen-watkins-harper-iola-leroy-v1/frances-ellen-watkins-harper-iola-leroy.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "frances-ellen-watkins-harper-iola-leroy.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frances-ellen-watkins-harper-iola-leroy-v1/frances-ellen-watkins-harper-iola-leroy.uk.epub",
+     "size": 733268
+    },
+    {
+     "ext": "md",
+     "name": "frances-ellen-watkins-harper-iola-leroy.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frances-ellen-watkins-harper-iola-leroy-v1/frances-ellen-watkins-harper-iola-leroy.uk.md",
+     "size": 708390
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Коли Громадянська війна насувається на невелике містечко Північної Кароліни, тісно згуртована громада поневолених чоловіків і жінок готується до майбутньої битви та можливості здобути волю. У цей різноманітний колектив персонажів входить Іола Лерой, молода жінка, яка виросла, не знаючи про своє африканське походження, аж поки її не заманили додому під фальшивим приводом і одразу ж поневолили. На тлі військових шпиталів і таємних молитовних зібрань цей мовчазний, але мужній роман є історією про громаду, чесність і солідарність.",
+    "Френсіс Еллен Воткінс Гарпер вже була однією з найвидатніших афроамериканських поетес дев’ятнадцятого століття, коли у 67 років вона зосередилася на написанні романів. Її найвідоміший твір, «Іола Лерой», був одним із перших романів, опублікованих афроамериканським письменником. Хоча спочатку книга була популярною серед читачів, згодом вона вийшла з друку та була забута критиками. У 1970-х роках твір було знову відкрито та визнано значним внеском в афроамериканську літературу."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "joseph-conrad-ford-madox-ford-the-inheritors",
    "version": 1,
