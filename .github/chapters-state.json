@@ -3716,6 +3716,15 @@
   "review": true,
   "tag": "ford-madox-ford-the-fifth-queen-crowned-v1"
  },
+ "ford-madox-ford-the-good-soldier": {
+  "bytes": 1784269,
+  "chapters": 19,
+  "date": "2026-12-17",
+  "fingerprint": "cf099109dea27769",
+  "rel": "ford-madox-ford/the-good-soldier",
+  "review": true,
+  "tag": "ford-madox-ford-the-good-soldier-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
