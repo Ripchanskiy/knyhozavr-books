@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T08:33:12+00:00",
+ "generated_at": "2026-12-17T08:33:43+00:00",
  "books": [
   {
    "id": "erskine-childers-the-riddle-of-the-sands",
@@ -2542,7 +2542,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-wallace-the-four-just-men-v1",
    "date": "2026-12-15T19:48:49Z",
    "title": "Четверо справедливих чоловіків",
-   "author": "Едґар Воллес",
+   "author": "Едгар Воллес",
    "original": "Edgar Wallace. The Four Just Men",
    "models": "MamayLM 27B",
    "reviewed": 0,
