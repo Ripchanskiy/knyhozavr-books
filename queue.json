@@ -6,27 +6,22 @@
    "id": "frances-noyes-hart-the-bellamy-trial",
    "title": "The Bellamy Trial",
    "author": "Frances Noyes Hart",
-   "percent": 11
+   "percent": 25
   },
   {
    "id": "francis-la-flesche-the-middle-five",
    "title": "The Middle Five",
    "author": "Francis La Flesche",
-   "percent": 8
+   "percent": 61
   },
-  {
-   "id": "francisco-de-quevedo-pablo-de-segovia-the-spanis",
-   "title": "Pablo de Segovia, the Spanish Sharper",
-   "author": "Francisco de Quevedo",
-   "percent": 3
-  }
- ],
- "next": [
   {
    "id": "frank-belknap-long-short-fiction",
    "title": "Short Fiction",
-   "author": "Frank Belknap Long"
-  },
+   "author": "Frank Belknap Long",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "frank-hamilton-cushing-zuni-folktales",
    "title": "Zuni Folktales",
@@ -173,6 +168,6 @@
    "author": "Freeman Wills Crofts"
   }
  ],
- "waiting": 30,
- "generated_at": "2026-12-17T22:53:30+00:00"
+ "waiting": 29,
+ "generated_at": "2026-12-17T23:19:45+00:00"
 }
