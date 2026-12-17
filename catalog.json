@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T06:20:29+00:00",
+ "generated_at": "2026-12-17T06:34:25+00:00",
  "books": [
+  {
+   "id": "ernest-poole-his-family",
+   "version": 1,
+   "tag": "ernest-poole-his-family-v1",
+   "fingerprint": "d8fd85dba35d23d0",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ernest-poole-his-family-v1",
+   "date": "2026-12-17T06:34:25Z",
+   "title": "Його родина",
+   "author": "Ернест Пул",
+   "original": "Ernest Poole. His Family",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/ernest-poole/his-family",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ernest-poole-his-family-v1/ernest-poole-his-family.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "ernest-poole-his-family.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ernest-poole-his-family-v1/ernest-poole-his-family.uk.epub",
+     "size": 780444
+    },
+    {
+     "ext": "md",
+     "name": "ernest-poole-his-family.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ernest-poole-his-family-v1/ernest-poole-his-family.uk.md",
+     "size": 931744
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Роджер Ґейл, власник бізнесу з моніторингу ЗМІ, що наближається до пенсії, спостерігає за життям у Нью-Йорку початку XX століття очима своїх трьох дочок. Наймолодша, Лора, — світська левиця, яка завжди відвідує найновіші розваги, що їх може запропонувати місто. Середня, Едіт, — мати чотирьох дітей, про яких вона піклується. Найстарша, Дебора, дбає про власну «родину», дітей з нетрів і бідних, які намагаються вижити в новій країні, що стала їхнім домом. Через кожну дочку він бачить мінливий соціальний лад Нью-Йорка по-новому."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "errico-malatesta-essays-various-translators",
    "version": 1,
