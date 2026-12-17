@@ -3734,6 +3734,15 @@
   "review": true,
   "tag": "ford-madox-ford-the-good-soldier-v1"
  },
+ "ford-madox-ford-the-last-post": {
+  "bytes": 1502690,
+  "chapters": 12,
+  "date": "2026-12-17",
+  "fingerprint": "1a54eaa951b4d935",
+  "rel": "ford-madox-ford/the-last-post",
+  "review": true,
+  "tag": "ford-madox-ford-the-last-post-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
