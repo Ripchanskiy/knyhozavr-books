@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T07:39:06+00:00",
+ "generated_at": "2026-12-17T07:46:48+00:00",
  "books": [
+  {
+   "id": "erskine-childers-the-riddle-of-the-sands",
+   "version": 1,
+   "tag": "erskine-childers-the-riddle-of-the-sands-v1",
+   "fingerprint": "5c7059f809567e28",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/erskine-childers-the-riddle-of-the-sands-v1",
+   "date": "2026-12-17T07:46:48Z",
+   "title": "Загадка пісків",
+   "author": "Ерскін Чайлдерс",
+   "original": "Erskine Childers. The Riddle of the Sands",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди"
+   ],
+   "source": "https://standardebooks.org/ebooks/erskine-childers/the-riddle-of-the-sands",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/erskine-childers-the-riddle-of-the-sands-v1/erskine-childers-the-riddle-of-the-sands.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "erskine-childers-the-riddle-of-the-sands.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/erskine-childers-the-riddle-of-the-sands-v1/erskine-childers-the-riddle-of-the-sands.uk.epub",
+     "size": 2128564
+    },
+    {
+     "ext": "md",
+     "name": "erskine-childers-the-riddle-of-the-sands.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/erskine-childers-the-riddle-of-the-sands-v1/erskine-childers-the-riddle-of-the-sands.uk.md",
+     "size": 1076651
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Загадка пісків є одним із перших прикладів жанру шпигунського роману і здобула величезну популярність невдовзі після виходу. Чайлдерс ретельно переплітає вигадку зі справжніми місцями, подіями та політикою, створюючи надзвичайно переконливу історію про вторгнення, настільки переконливу, що деякі (можливо, помилково) вважають, що саме цей роман спонукав до створення нових англійських військово-морських баз. Рамкова конструкція, де Чайлдерс вдає, ніби є редактором, який представляє фактичний звіт, лише додає правдоподібності історії.",
+    "Роман починається з того, що Каррутерс, службовець із Міністерства закордонних справ, приймає запрошення свого друга Дейвіса на те, що він вважає приємною подорожжю на вітрильнику в Балтійському морі. Коли двоє вирушають у свою подорож, швидко стає очевидним, що не все так, як здається, на німецькому узбережжі.",
+    "«Загадка пісків» допомогла активізувати жанр шпигунського роману, надавши шаблон для незліченних авторів, зокрема Яна Флемінга та Джона ле Карре, і була неодноразово адаптована для кіно, телебачення та радіо."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "etsu-inagaki-sugimoto-a-daughter-of-the-samurai",
    "version": 1,
