@@ -6,27 +6,22 @@
    "id": "f-scott-fitzgerald-short-fiction",
    "title": "Short Fiction",
    "author": "F. Scott Fitzgerald",
-   "percent": 66
-  },
-  {
-   "id": "fanny-burney-evelina",
-   "title": "Evelina",
-   "author": "Fanny Burney",
-   "percent": 72
+   "percent": 77
   },
   {
    "id": "fergus-hume-the-mystery-of-a-hansom-cab",
    "title": "The Mystery of a Hansom Cab",
    "author": "Fergus Hume",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 42
+  },
   {
    "id": "fernando-pessoa-poetry",
    "title": "Poetry",
-   "author": "Fernando Pessoa"
-  },
+   "author": "Fernando Pessoa",
+   "percent": 8
+  }
+ ],
+ "next": [
   {
    "id": "fitz-hugh-ludlow-the-hashish-eater",
    "title": "The Hashish Eater",
@@ -171,8 +166,13 @@
    "id": "franklin-w-dixon-the-secret-of-the-old-mill",
    "title": "The Secret of the Old Mill",
    "author": "Franklin W. Dixon"
+  },
+  {
+   "id": "franklin-w-dixon-the-shore-road-mystery",
+   "title": "The Shore Road Mystery",
+   "author": "Franklin W. Dixon"
   }
  ],
- "waiting": 48,
- "generated_at": "2026-12-17T14:16:09+00:00"
+ "waiting": 47,
+ "generated_at": "2026-12-17T15:10:33+00:00"
 }
