@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T04:29:39+00:00",
+ "generated_at": "2026-12-17T04:38:23+00:00",
  "books": [
+  {
+   "id": "ernest-howard-crosby-captain-jinks-hero",
+   "version": 1,
+   "tag": "ernest-howard-crosby-captain-jinks-hero-v1",
+   "fingerprint": "52b06ebc909826a7",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ernest-howard-crosby-captain-jinks-hero-v1",
+   "date": "2026-12-17T04:38:23Z",
+   "title": "Капітан Джинкс, герой",
+   "author": "Ернест Говард Кросбі",
+   "original": "Ernest Howard Crosby. Captain Jinks, Hero",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/ernest-howard-crosby/captain-jinks-hero",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ernest-howard-crosby-captain-jinks-hero-v1/ernest-howard-crosby-captain-jinks-hero.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "ernest-howard-crosby-captain-jinks-hero.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ernest-howard-crosby-captain-jinks-hero-v1/ernest-howard-crosby-captain-jinks-hero.uk.epub",
+     "size": 632590
+    },
+    {
+     "ext": "md",
+     "name": "ernest-howard-crosby-captain-jinks-hero.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ernest-howard-crosby-captain-jinks-hero-v1/ernest-howard-crosby-captain-jinks-hero.uk.md",
+     "size": 636817
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Дошкульний сатиричний твір про американський імперіалізм кінця XIX століття «Капітан Джинкс, герой» написав американський пацифіст Ернест Говард Кросбі. Кросбі, який листувався з Львом Толстим і пропагував толстовські ідеали пацифізму в Сполучених Штатах, крізь образ капітана Джинкса, войовничого офіцера, що вирушає в трагікомічний похід, аби стати «ідеальним солдатом», висміює американську армію та її участь в іспано-американській війні й повстанні іхетуанів. У романі також висміяно роль промислових і медійних інтересів у розпалюванні війни через персонажа Клірі, друга й супутника Джинкса, жовтого журналіста, який за дорученням редакторів і монополістів надсилає додому сенсаційні репортажі."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "ernest-bramah-kai-lungs-golden-hours",
    "version": 1,
