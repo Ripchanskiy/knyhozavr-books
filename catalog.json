@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T16:29:09+00:00",
+ "generated_at": "2026-12-17T17:09:22+00:00",
  "books": [
+  {
+   "id": "f-scott-fitzgerald-short-fiction",
+   "version": 1,
+   "tag": "f-scott-fitzgerald-short-fiction-v1",
+   "fingerprint": "b7fc22923c0429df",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/f-scott-fitzgerald-short-fiction-v1",
+   "date": "2026-12-17T17:09:22Z",
+   "title": "Коротка проза",
+   "author": "Ф. Скотт Фіцджеральд",
+   "original": "F. Scott Fitzgerald. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Оповідання"
+   ],
+   "source": "https://standardebooks.org/ebooks/f-scott-fitzgerald/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/f-scott-fitzgerald-short-fiction-v1/f-scott-fitzgerald-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "f-scott-fitzgerald-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/f-scott-fitzgerald-short-fiction-v1/f-scott-fitzgerald-short-fiction.uk.epub",
+     "size": 1313427
+    },
+    {
+     "ext": "md",
+     "name": "f-scott-fitzgerald-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/f-scott-fitzgerald-short-fiction-v1/f-scott-fitzgerald-short-fiction.uk.md",
+     "size": 2919659
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Хоча Ф. Скотт Фіцджеральд, мабуть, найбільше відомий своїми романами, він також був плідним автором короткої прози, опублікувавши велику кількість коротких творів у періодичних виданнях і збірках протягом усієї своєї літературної кар’єри.",
+    "Фіцджеральд здебільшого писав про Америку після Першої світової війни, «добу джазу», і його історії зазвичай зосереджуються на звичках та надмірностях вищого класу.",
+    "До цієї збірки увійшли багато його оповідань, опублікованих у періодичних виданнях, а також декілька його збірок: «Флеппери та філософи», «Оповіді доби джазу» та «Усі сумні молоді люди»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "fergus-hume-the-mystery-of-a-hansom-cab",
    "version": 1,
