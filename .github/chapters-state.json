@@ -3410,6 +3410,15 @@
   "review": true,
   "tag": "emile-gaboriau-file-no-113-james-r-osgood-and-co-v1"
  },
+ "emile-gaboriau-monsieur-lecoq-laura-e-kendall": {
+  "bytes": 6922577,
+  "chapters": 81,
+  "date": "2026-12-17",
+  "fingerprint": "faea8b0acef060ae",
+  "rel": "emile-gaboriau/monsieur-lecoq",
+  "review": true,
+  "tag": "emile-gaboriau-monsieur-lecoq-laura-e-kendall-v1"
+ },
  "emile-gaboriau-the-lerouge-case-vizetelly-and-co": {
   "bytes": 2655934,
   "chapters": 20,
