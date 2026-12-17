@@ -3707,6 +3707,15 @@
   "review": true,
   "tag": "ford-madox-ford-some-do-not-v1"
  },
+ "ford-madox-ford-the-fifth-queen": {
+  "bytes": 1908874,
+  "chapters": 20,
+  "date": "2026-12-17",
+  "fingerprint": "68b7079dde937077",
+  "rel": "ford-madox-ford/the-fifth-queen",
+  "review": true,
+  "tag": "ford-madox-ford-the-fifth-queen-v1"
+ },
  "ford-madox-ford-the-fifth-queen-crowned": {
   "bytes": 1674347,
   "chapters": 21,
