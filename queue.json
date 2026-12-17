@@ -6,27 +6,22 @@
    "id": "ernest-poole-his-family",
    "title": "His Family",
    "author": "Ernest Poole",
-   "percent": 69
-  },
-  {
-   "id": "ernest-thompson-seton-wild-animals-i-have-known",
-   "title": "Wild Animals I Have Known",
-   "author": "Ernest Thompson Seton",
-   "percent": 97
+   "percent": 70
   },
   {
    "id": "errico-malatesta-essays-various-translators",
    "title": "Essays",
    "author": "Errico Malatesta",
-   "percent": 3
-  }
- ],
- "next": [
+   "percent": 8
+  },
   {
    "id": "erskine-childers-the-riddle-of-the-sands",
    "title": "The Riddle of the Sands",
-   "author": "Erskine Childers"
-  },
+   "author": "Erskine Childers",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "etsu-inagaki-sugimoto-a-daughter-of-the-samurai",
    "title": "A Daughter of the Samurai",
@@ -171,8 +166,13 @@
    "id": "francis-la-flesche-the-middle-five",
    "title": "The Middle Five",
    "author": "Francis La Flesche"
+  },
+  {
+   "id": "francisco-de-quevedo-pablo-de-segovia-the-spanis",
+   "title": "Pablo de Segovia, the Spanish Sharper",
+   "author": "Francisco de Quevedo"
   }
  ],
- "waiting": 49,
- "generated_at": "2026-12-17T05:55:27+00:00"
+ "waiting": 48,
+ "generated_at": "2026-12-17T05:56:40+00:00"
 }
