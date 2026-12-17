@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T14:15:58+00:00",
+ "generated_at": "2026-12-17T15:10:24+00:00",
  "books": [
+  {
+   "id": "fanny-burney-evelina",
+   "version": 1,
+   "tag": "fanny-burney-evelina-v1",
+   "fingerprint": "ec13a65ede2119a5",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/fanny-burney-evelina-v1",
+   "date": "2026-12-17T15:10:23Z",
+   "title": "Евеліна",
+   "author": "Фанні Берні",
+   "original": "Fanny Burney. Evelina",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман",
+    "Сатира"
+   ],
+   "source": "https://standardebooks.org/ebooks/fanny-burney/evelina",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/fanny-burney-evelina-v1/fanny-burney-evelina.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "fanny-burney-evelina.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/fanny-burney-evelina-v1/fanny-burney-evelina.uk.epub",
+     "size": 742371
+    },
+    {
+     "ext": "md",
+     "name": "fanny-burney-evelina.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/fanny-burney-evelina-v1/fanny-burney-evelina.uk.md",
+     "size": 1492829
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Евеліна — епістолярний роман, що розповідає про титульну героїню Евеліну Анвіль, яка долає складні (а часом і абсурдні) тонкощі англійського суспільства XVIII століття. Роман починається з того, що Евеліну запрошують до Лондона родичі Мірвани, що стає її першим справжнім знайомством з англійською вищою спільнотою. Незабаром вона стикається з низкою непорозумінь, соціальних конфузів і потенційних залицяльників. Евеліна наївна, але добросердна, і вона переконується, що як добро, так і зло можна знайти в усіх верствах суспільства в рівній мірі.",
+    "Роман відтворює звичаї та манери грузинської Англії, особливо щодо класових відмінностей і гендерних ролей. Евеліна, молода жінка, народжена в шляхетній родині, але не визнана батьком, протягом усього роману змушена долати складні соціальні взаємини та зустрічає тих, хто оцінює людину за її походженням. Крім того, Евеліна стикається з проблемами, притаманними молодій незаміжній жінці, намагаючись відстояти свою незалежність, водночас зберігаючи гідність.",
+    "«Евеліна» є одним із ранніх зразків англійського романтичного роману, а також чудовим прикладом соціальної сатири. Коли роман було опубліковано 1778 року, жінкам не заохочували займатися письменницькою діяльністю, і Берні була змушена публікуватися анонімно. Проте її творчість вплинула на таких письменниць, як Джейн Остін, яка згадувала твори Берні у своїх романах і приватних листах, і донині дає змогу поглянути на англійську аристократію кінця XVIII століття крізь дотепний і часто гумористичний об’єктив."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "fergus-hume-the-green-mummy",
    "version": 1,
