@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T08:32:07+00:00",
+ "generated_at": "2026-12-17T08:32:42+00:00",
  "books": [
   {
    "id": "erskine-childers-the-riddle-of-the-sands",
@@ -2454,7 +2454,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-wallace-the-just-men-of-cordova-v1",
    "date": "2026-12-15T21:19:53Z",
    "title": "Справедливі мужі Кордови",
-   "author": "Едґар Воллес",
+   "author": "Едгар Воллес",
    "original": "Edgar Wallace. The Just Men of Cordova",
    "models": "MamayLM 27B",
    "reviewed": 0,
