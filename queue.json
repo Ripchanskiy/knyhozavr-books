@@ -6,7 +6,7 @@
    "id": "evelyn-waugh-vile-bodies",
    "title": "Vile Bodies",
    "author": "Evelyn Waugh",
-   "percent": 80
+   "percent": 81
   },
   {
    "id": "f-scott-fitzgerald-short-fiction",
@@ -18,7 +18,7 @@
    "id": "f-scott-fitzgerald-the-beautiful-and-damned",
    "title": "The Beautiful and Damned",
    "author": "F. Scott Fitzgerald",
-   "percent": 8
+   "percent": 9
   }
  ],
  "next": [
@@ -174,5 +174,5 @@
   }
  ],
  "waiting": 52,
- "generated_at": "2026-12-17T09:09:37+00:00"
+ "generated_at": "2026-12-17T09:10:08+00:00"
 }
