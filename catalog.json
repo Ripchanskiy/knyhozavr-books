@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T08:34:21+00:00",
+ "generated_at": "2026-12-17T08:51:39+00:00",
  "books": [
+  {
+   "id": "f-marion-crawford-khaled",
+   "version": 1,
+   "tag": "f-marion-crawford-khaled-v1",
+   "fingerprint": "283b861908eecae4",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/f-marion-crawford-khaled-v1",
+   "date": "2026-12-17T08:51:38Z",
+   "title": "Халед",
+   "author": "Ф. Меріон Кроуфорд",
+   "original": "F. Marion Crawford. Khaled",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/f-marion-crawford/khaled",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/f-marion-crawford-khaled-v1/f-marion-crawford-khaled.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "f-marion-crawford-khaled.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/f-marion-crawford-khaled-v1/f-marion-crawford-khaled.uk.epub",
+     "size": 548384
+    },
+    {
+     "ext": "md",
+     "name": "f-marion-crawford-khaled.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/f-marion-crawford-khaled-v1/f-marion-crawford-khaled.uk.md",
+     "size": 538670
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Халед — працьовитий і вірний джин, який у своєму запалі трохи переходить межу і вбиває невірного чоловіка. Це привертає до нього увагу вищих сил, які проклинають його жити як людина. Оскільки в джинів немає душ, він зникне з існування, коли помре; але якщо він зможе знайти справжнє кохання, йому буде даровано душу і, таким чином, його буде впущено до раю.",
+    "Написаний у стилі «східних романів», популярних у ті часи, «Халед» був улюбленим твором Ф. Меріона Кроуфорда з-поміж усіх, які він написав за свою успішну кар’єру."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "erskine-childers-the-riddle-of-the-sands",
    "version": 1,
