@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T17:09:22+00:00",
+ "generated_at": "2026-12-17T17:34:27+00:00",
  "books": [
+  {
+   "id": "ford-madox-ford-a-man-could-stand-up",
+   "version": 1,
+   "tag": "ford-madox-ford-a-man-could-stand-up-v1",
+   "fingerprint": "c1f4bbfc86df5921",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ford-madox-ford-a-man-could-stand-up-v1",
+   "date": "2026-12-17T17:34:26Z",
+   "title": "Чоловік міг би вистояти —",
+   "author": "Форд Медокс Форд",
+   "original": "Ford Madox Ford. A Man Could Stand Up—",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/ford-madox-ford/a-man-could-stand-up",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ford-madox-ford-a-man-could-stand-up-v1/ford-madox-ford-a-man-could-stand-up.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "ford-madox-ford-a-man-could-stand-up.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ford-madox-ford-a-man-could-stand-up-v1/ford-madox-ford-a-man-could-stand-up.uk.epub",
+     "size": 741347
+    },
+    {
+     "ext": "md",
+     "name": "ford-madox-ford-a-man-could-stand-up.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ford-madox-ford-a-man-could-stand-up-v1/ford-madox-ford-a-man-could-stand-up.uk.md",
+     "size": 689356
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Людина могла б випростатись» починається в День перемир’я, коли Валентайн Ванноп дізнається, що її коханий, Крістофер Тітдженс, повернувся до Лондона з фронту. Поки вона готується зустріти його, оповідь раптово переноситься в часі та місці на початок року, де Тітдженс командує групою солдатів в окопі десь у зоні бойових дій. Тітдженс хоробро веде свою роту, коли вони ховаються від постійних німецьких обстрілів, після чого оповідь знову перескакує, щоб завершитися фактичним святкуванням Дня перемир’я.",
+    "У цій простій оповіді Форд створює щільні, складні психологічні портрети Валентайн і Тітдженса. Тітдженса часто називають «останнім торі» за його непохитний і твердий підхід до честі, обов’язку та вірності, і він дуже змінився порівняно з тим, ким був у попередніх частинах серії. Форд досліджує психологічний жах, якого завдала Перша світова війна її учасникам, крізь призму ніжної цікавості Валентайн до часу, проведеного Тітдженсом на фронті: чоловіки поверталися з битви не лише з тілесними, а й з душевними пораненнями. Постійний, невпинний обстріл, нескінченні черги, хмари отруйного газу, миттєва смерть друзів і товаришів ні за що, брудні та похмурі окопи, де люди жили та вмирали, — усе це назавжди змінило солдатів так, як не змінювали попередні війни. Тепер «останній торі» хоче лише віддалитися від суспільства та жити тихим життям із жінкою, яку кохає, — яка, втім, не є його дружиною.",
+    "Слідкуючи за Валентайн і Тітдженсом в останній день війни, ми бачимо, що Перша світова війна була не лише знищенням людей, а й цілої епохи."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "f-scott-fitzgerald-short-fiction",
    "version": 1,
