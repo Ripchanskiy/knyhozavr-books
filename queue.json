@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "emile-gaboriau-the-mystery-of-orcival-holt-willi",
-   "title": "The Mystery of Orcival",
-   "author": "Émile Gaboriau",
-   "percent": 96
-  },
-  {
    "id": "emile-gaboriau-the-slaves-of-paris-charles-scrib",
    "title": "The Slaves of Paris",
    "author": "Émile Gaboriau",
-   "percent": 10
+   "percent": 12
   },
   {
    "id": "emile-zola-his-masterpiece-ernest-alfred-vizetel",
    "title": "His Masterpiece",
    "author": "Émile Zola",
+   "percent": 7
+  },
+  {
+   "id": "emma-goldman-my-disillusionment-in-russia",
+   "title": "My Disillusionment in Russia",
+   "author": "Emma Goldman",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "emma-goldman-my-disillusionment-in-russia",
-   "title": "My Disillusionment in Russia",
-   "author": "Emma Goldman"
-  },
   {
    "id": "epictetus-discourses-george-long",
    "title": "Discourses",
@@ -171,8 +166,13 @@
    "id": "ford-madox-ford-the-fifth-queen",
    "title": "The Fifth Queen",
    "author": "Ford Madox Ford"
+  },
+  {
+   "id": "ford-madox-ford-the-good-soldier",
+   "title": "The Good Soldier",
+   "author": "Ford Madox Ford"
   }
  ],
- "waiting": 58,
- "generated_at": "2026-12-17T00:44:17+00:00"
+ "waiting": 57,
+ "generated_at": "2026-12-17T00:51:29+00:00"
 }
