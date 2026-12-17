@@ -3437,6 +3437,15 @@
   "review": true,
   "tag": "emile-gaboriau-the-mystery-of-orcival-holt-willi-v1"
  },
+ "emile-gaboriau-the-slaves-of-paris-charles-scrib": {
+  "bytes": 5365274,
+  "chapters": 62,
+  "date": "2026-12-17",
+  "fingerprint": "228a7abf9032fdab",
+  "rel": "emile-gaboriau/the-slaves-of-paris",
+  "review": true,
+  "tag": "emile-gaboriau-the-slaves-of-paris-charles-scrib-v1"
+ },
  "emile-zola-his-masterpiece-ernest-alfred-vizetel": {
   "bytes": 2748228,
   "chapters": 14,
