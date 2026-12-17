@@ -6,27 +6,22 @@
    "id": "erskine-childers-the-riddle-of-the-sands",
    "title": "The Riddle of the Sands",
    "author": "Erskine Childers",
-   "percent": 58
+   "percent": 73
   },
   {
    "id": "etsu-inagaki-sugimoto-a-daughter-of-the-samurai",
    "title": "A Daughter of the Samurai",
    "author": "Etsu Inagaki Sugimoto",
-   "percent": 51
+   "percent": 72
   },
-  {
-   "id": "evelyn-underhill-practical-mysticism",
-   "title": "Practical Mysticism",
-   "author": "Evelyn Underhill",
-   "percent": 3
-  }
- ],
- "next": [
   {
    "id": "evelyn-waugh-decline-and-fall",
    "title": "Decline and Fall",
-   "author": "Evelyn Waugh"
-  },
+   "author": "Evelyn Waugh",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "evelyn-waugh-vile-bodies",
    "title": "Vile Bodies",
@@ -171,8 +166,13 @@
    "id": "frank-norris-mcteague",
    "title": "McTeague",
    "author": "Frank Norris"
+  },
+  {
+   "id": "frank-norris-the-octopus",
+   "title": "The Octopus",
+   "author": "Frank Norris"
   }
  ],
- "waiting": 45,
- "generated_at": "2026-12-17T07:00:49+00:00"
+ "waiting": 44,
+ "generated_at": "2026-12-17T07:16:47+00:00"
 }
