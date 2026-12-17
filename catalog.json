@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T20:49:53+00:00",
+ "generated_at": "2026-12-17T21:00:19+00:00",
  "books": [
+  {
+   "id": "joseph-conrad-ford-madox-ford-the-nature-of-a-cr",
+   "version": 1,
+   "tag": "joseph-conrad-ford-madox-ford-the-nature-of-a-cr-v1",
+   "fingerprint": "f4f516aa407b18dd",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/joseph-conrad-ford-madox-ford-the-nature-of-a-cr-v1",
+   "date": "2026-12-17T21:00:18Z",
+   "title": "Сутність злочину",
+   "author": "Джозеф Конрад, Форд Медокс Форд",
+   "original": "Joseph Conrad, Ford Madox Ford. The Nature of a Crime",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/joseph-conrad_ford-madox-ford/the-nature-of-a-crime",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-ford-madox-ford-the-nature-of-a-cr-v1/joseph-conrad-ford-madox-ford-the-nature-of-a-cr.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "joseph-conrad-ford-madox-ford-the-nature-of-a-cr.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-ford-madox-ford-the-nature-of-a-cr-v1/joseph-conrad-ford-madox-ford-the-nature-of-a-cr.uk.epub",
+     "size": 323804
+    },
+    {
+     "ext": "md",
+     "name": "joseph-conrad-ford-madox-ford-the-nature-of-a-cr.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-ford-madox-ford-the-nature-of-a-cr-v1/joseph-conrad-ford-madox-ford-the-nature-of-a-cr.uk.md",
+     "size": 154617
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Оповідач роману «Природа злочину» — адвокат у скрутному становищі: йому довірили опікуватися активами багатої родини, але він програв більшу частину грошей у карти. Залишилася лише невелика сума, і він усе ще сподівається відігратися. Проте, коли його клієнт оголошує про одруження та вимагає негайно повернути кошти, оповідач опиняється на межі самогубства. Він пише листи своїй коханій, пояснюючи своє скрутне становище, намагаючись змиритися зі своїми вчинками.",
+    "Це оповідання, вперше опубліковане 1909 року, є останнім із трьох творів, написаних у співавторстві Джозефом Конрадом і Фордом Медоксом Фордом. Воно не здобуло ані критичного, ані комерційного успіху за життя авторів і тому довгий час не перевидавалося. 1924 року його було перевидано з новими передмовами авторів, написаними приблизно за два місяці до смерті Конрада."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "ford-madox-ford-the-last-post",
    "version": 1,
