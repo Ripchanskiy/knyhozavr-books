@@ -3617,6 +3617,15 @@
   "review": true,
   "tag": "f-scott-fitzgerald-this-side-of-paradise-v1"
  },
+ "fergus-hume-the-green-mummy": {
+  "bytes": 2367666,
+  "chapters": 27,
+  "date": "2026-12-17",
+  "fingerprint": "0578dcfc5e6df90a",
+  "rel": "fergus-hume/the-green-mummy",
+  "review": true,
+  "tag": "fergus-hume-the-green-mummy-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
