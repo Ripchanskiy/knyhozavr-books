@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T05:56:30+00:00",
+ "generated_at": "2026-12-17T06:20:29+00:00",
  "books": [
+  {
+   "id": "errico-malatesta-essays-various-translators",
+   "version": 1,
+   "tag": "errico-malatesta-essays-various-translators-v1",
+   "fingerprint": "d4443c64fee8f4af",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/errico-malatesta-essays-various-translators-v1",
+   "date": "2026-12-17T06:20:29Z",
+   "title": "Есеї",
+   "author": "Ерріко Малатеста",
+   "original": "Errico Malatesta. Essays",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/errico-malatesta/essays/various-translators",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/errico-malatesta-essays-various-translators-v1/errico-malatesta-essays-various-translators.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "errico-malatesta-essays-various-translators.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/errico-malatesta-essays-various-translators-v1/errico-malatesta-essays-various-translators.uk.epub",
+     "size": 613852
+    },
+    {
+     "ext": "md",
+     "name": "errico-malatesta-essays-various-translators.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/errico-malatesta-essays-various-translators-v1/errico-malatesta-essays-various-translators.uk.md",
+     "size": 348443
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Активний наприкінці XIX та на початку XX століть, Ерріко Малатеста був лідером італійського анархістського руху. Плідний теоретик і пропагандист, Малатеста виклав свої анархістські погляди у статтях і памфлетах, як-от «Анархія», де він визначає анархію як «суспільство без уряду», ситуацію, що дорівнюватиме «повній свободі з повною солідарністю». Окрім розгляду загальних теоретичних питань у своїх есе, Малатеста також коментував сучасні події свого часу, як-от Першу світову війну, під час якої він написав статті, як-от «Проурядові анархісти», критикуючи колег-анархістів, які стали на бік Антанти проти очолюваних Німеччиною Центральних держав."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "ernest-thompson-seton-wild-animals-i-have-known",
    "version": 1,
