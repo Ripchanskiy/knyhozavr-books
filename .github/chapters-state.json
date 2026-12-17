@@ -3698,6 +3698,15 @@
   "review": true,
   "tag": "ford-madox-ford-privy-seal-v1"
  },
+ "ford-madox-ford-the-fifth-queen-crowned": {
+  "bytes": 1674347,
+  "chapters": 21,
+  "date": "2026-12-17",
+  "fingerprint": "efeb2db288f23756",
+  "rel": "ford-madox-ford/the-fifth-queen-crowned",
+  "review": true,
+  "tag": "ford-madox-ford-the-fifth-queen-crowned-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
