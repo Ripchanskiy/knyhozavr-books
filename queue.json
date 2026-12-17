@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "ford-madox-ford-the-last-post",
-   "title": "The Last Post",
-   "author": "Ford Madox Ford",
-   "percent": 53
-  },
-  {
    "id": "joseph-conrad-ford-madox-ford-romance",
    "title": "Romance",
    "author": "Joseph Conrad, Ford Madox Ford",
-   "percent": 9
+   "percent": 24
   },
   {
    "id": "joseph-conrad-ford-madox-ford-the-inheritors",
    "title": "The Inheritors",
    "author": "Joseph Conrad, Ford Madox Ford",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 36
+  },
   {
    "id": "joseph-conrad-ford-madox-ford-the-nature-of-a-cr",
    "title": "The Nature of a Crime",
-   "author": "Joseph Conrad, Ford Madox Ford"
-  },
+   "author": "Joseph Conrad, Ford Madox Ford",
+   "percent": 6
+  }
+ ],
+ "next": [
   {
    "id": "frances-ellen-watkins-harper-iola-leroy",
    "title": "Iola Leroy",
@@ -171,8 +166,13 @@
    "id": "freeman-wills-crofts-the-box-office-murders",
    "title": "The Box Office Murders",
    "author": "Freeman Wills Crofts"
+  },
+  {
+   "id": "freeman-wills-crofts-the-cask",
+   "title": "The Cask",
+   "author": "Freeman Wills Crofts"
   }
  ],
- "waiting": 36,
- "generated_at": "2026-12-17T20:26:30+00:00"
+ "waiting": 35,
+ "generated_at": "2026-12-17T20:50:04+00:00"
 }
