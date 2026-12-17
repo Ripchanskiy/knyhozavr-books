@@ -3689,6 +3689,15 @@
   "review": true,
   "tag": "ford-madox-ford-no-more-parades-v1"
  },
+ "ford-madox-ford-privy-seal": {
+  "bytes": 1520328,
+  "chapters": 16,
+  "date": "2026-12-17",
+  "fingerprint": "014b84ea4236d67e",
+  "rel": "ford-madox-ford/privy-seal",
+  "review": true,
+  "tag": "ford-madox-ford-privy-seal-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
