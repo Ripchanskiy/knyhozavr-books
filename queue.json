@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "joseph-conrad-ford-madox-ford-romance",
-   "title": "Romance",
-   "author": "Joseph Conrad, Ford Madox Ford",
-   "percent": 98
-  },
-  {
    "id": "frances-noyes-hart-the-bellamy-trial",
    "title": "The Bellamy Trial",
    "author": "Frances Noyes Hart",
-   "percent": 10
+   "percent": 11
   },
   {
    "id": "francis-la-flesche-the-middle-five",
    "title": "The Middle Five",
    "author": "Francis La Flesche",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 8
+  },
   {
    "id": "francisco-de-quevedo-pablo-de-segovia-the-spanis",
    "title": "Pablo de Segovia, the Spanish Sharper",
-   "author": "Francisco de Quevedo"
-  },
+   "author": "Francisco de Quevedo",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "frank-belknap-long-short-fiction",
    "title": "Short Fiction",
@@ -171,8 +166,13 @@
    "id": "freeman-wills-crofts-the-sea-mystery",
    "title": "The Sea Mystery",
    "author": "Freeman Wills Crofts"
+  },
+  {
+   "id": "freeman-wills-crofts-the-starvel-hollow-tragedy",
+   "title": "The Starvel Hollow Tragedy",
+   "author": "Freeman Wills Crofts"
   }
  ],
- "waiting": 31,
- "generated_at": "2026-12-17T22:50:14+00:00"
+ "waiting": 30,
+ "generated_at": "2026-12-17T22:53:30+00:00"
 }
