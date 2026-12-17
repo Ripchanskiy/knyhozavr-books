@@ -6,19 +6,19 @@
    "id": "f-scott-fitzgerald-short-fiction",
    "title": "Short Fiction",
    "author": "F. Scott Fitzgerald",
-   "percent": 21
+   "percent": 33
   },
   {
    "id": "f-scott-fitzgerald-the-beautiful-and-damned",
    "title": "The Beautiful and Damned",
    "author": "F. Scott Fitzgerald",
-   "percent": 52
+   "percent": 84
   },
   {
    "id": "f-scott-fitzgerald-this-side-of-paradise",
    "title": "This Side of Paradise",
    "author": "F. Scott Fitzgerald",
-   "percent": 38
+   "percent": 86
   }
  ],
  "next": [
@@ -174,5 +174,5 @@
   }
  ],
  "waiting": 51,
- "generated_at": "2026-12-17T10:33:44+00:00"
+ "generated_at": "2026-12-17T11:33:46+00:00"
 }
