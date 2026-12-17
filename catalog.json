@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T22:31:17+00:00",
+ "generated_at": "2026-12-17T22:50:05+00:00",
  "books": [
+  {
+   "id": "frances-ellen-watkins-harper-poetry",
+   "version": 1,
+   "tag": "frances-ellen-watkins-harper-poetry-v1",
+   "fingerprint": "3898e9356af36864",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/frances-ellen-watkins-harper-poetry-v1",
+   "date": "2026-12-17T22:50:05Z",
+   "title": "Поезія",
+   "author": "Френсіс Еллен Воткінс Гарпер",
+   "original": "Frances Ellen Watkins Harper. Poetry",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Поезія"
+   ],
+   "source": "https://standardebooks.org/ebooks/frances-ellen-watkins-harper/poetry",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frances-ellen-watkins-harper-poetry-v1/frances-ellen-watkins-harper-poetry.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "frances-ellen-watkins-harper-poetry.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frances-ellen-watkins-harper-poetry-v1/frances-ellen-watkins-harper-poetry.uk.epub",
+     "size": 741056
+    },
+    {
+     "ext": "md",
+     "name": "frances-ellen-watkins-harper-poetry.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frances-ellen-watkins-harper-poetry-v1/frances-ellen-watkins-harper-poetry.uk.md",
+     "size": 402260
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Народившись вільною кольоровою жінкою в Балтиморі 1825 року, Френсіс Еллен Воткінс Гарпер була поетесою-аболіціоністкою, активною в XIX та на початку XX століть. Як мандрівна лекторка Американського товариства проти рабства, Гарпер агітувала за звільнення поневолених людей перед Громадянською війною в Америці, а згодом працювала вчителькою на Півдні під час Реконструкції. Зміст багатьох її віршів, як-от «Поховайте мене у вільній землі», відображає її підтримку скасування рабства. Інші помітні теми, що з’являються у творчості Гарпер, особливо в пізніші періоди її кар’єри, включають перекази біблійних сюжетів і рух за тверезість."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "frances-ellen-watkins-harper-iola-leroy",
    "version": 1,
