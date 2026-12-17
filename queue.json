@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "ernest-poole-his-family",
-   "title": "His Family",
-   "author": "Ernest Poole",
-   "percent": 89
-  },
-  {
    "id": "erskine-childers-the-riddle-of-the-sands",
    "title": "The Riddle of the Sands",
    "author": "Erskine Childers",
-   "percent": 22
+   "percent": 34
   },
   {
    "id": "etsu-inagaki-sugimoto-a-daughter-of-the-samurai",
    "title": "A Daughter of the Samurai",
    "author": "Etsu Inagaki Sugimoto",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 18
+  },
   {
    "id": "eugene-oneill-the-hairy-ape",
    "title": "The Hairy Ape",
-   "author": "Eugene O’Neill"
-  },
+   "author": "Eugene O’Neill",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "evelyn-underhill-practical-mysticism",
    "title": "Practical Mysticism",
@@ -171,8 +166,13 @@
    "id": "frank-belknap-long-short-fiction",
    "title": "Short Fiction",
    "author": "Frank Belknap Long"
+  },
+  {
+   "id": "frank-hamilton-cushing-zuni-folktales",
+   "title": "Zuni Folktales",
+   "author": "Frank Hamilton Cushing"
   }
  ],
- "waiting": 47,
- "generated_at": "2026-12-17T06:20:41+00:00"
+ "waiting": 46,
+ "generated_at": "2026-12-17T06:34:34+00:00"
 }
