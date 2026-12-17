@@ -3698,6 +3698,15 @@
   "review": true,
   "tag": "ford-madox-ford-privy-seal-v1"
  },
+ "ford-madox-ford-some-do-not": {
+  "bytes": 2372526,
+  "chapters": 13,
+  "date": "2026-12-17",
+  "fingerprint": "bbb9b7b7c0cd850c",
+  "rel": "ford-madox-ford/some-do-not",
+  "review": true,
+  "tag": "ford-madox-ford-some-do-not-v1"
+ },
  "ford-madox-ford-the-fifth-queen-crowned": {
   "bytes": 1674347,
   "chapters": 21,
