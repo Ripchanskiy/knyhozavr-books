@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "ford-madox-ford-a-man-could-stand-up",
-   "title": "A Man Could Stand Up—",
-   "author": "Ford Madox Ford",
-   "percent": 66
-  },
-  {
    "id": "ford-madox-ford-no-more-parades",
    "title": "No More Parades",
    "author": "Ford Madox Ford",
-   "percent": 41
+   "percent": 69
   },
   {
    "id": "ford-madox-ford-privy-seal",
    "title": "Privy Seal",
    "author": "Ford Madox Ford",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 33
+  },
   {
    "id": "ford-madox-ford-some-do-not",
    "title": "Some Do Not …",
-   "author": "Ford Madox Ford"
-  },
+   "author": "Ford Madox Ford",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "ford-madox-ford-the-fifth-queen-crowned",
    "title": "The Fifth Queen Crowned",
@@ -171,8 +166,13 @@
    "id": "frederick-douglass-narrative-of-the-life-of-fred",
    "title": "Narrative of the Life of Frederick Douglass",
    "author": "Frederick Douglass"
+  },
+  {
+   "id": "frederick-rolfe-hadrian-the-seventh",
+   "title": "Hadrian the Seventh",
+   "author": "Frederick Rolfe"
   }
  ],
- "waiting": 43,
- "generated_at": "2026-12-17T17:09:31+00:00"
+ "waiting": 42,
+ "generated_at": "2026-12-17T17:34:36+00:00"
 }
