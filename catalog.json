@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T09:10:54+00:00",
+ "generated_at": "2026-12-17T09:11:27+00:00",
  "books": [
   {
    "id": "evelyn-waugh-decline-and-fall",
@@ -3204,7 +3204,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-saltus-the-perfume-of-eros-v1",
    "date": "2026-12-15T10:54:54Z",
    "title": "Аромат Ероса",
-   "author": "Едґар Солтус",
+   "author": "Едгар Солтус",
    "original": "Edgar Saltus. The Perfume of Eros",
    "models": "MamayLM 27B",
    "reviewed": 0,
