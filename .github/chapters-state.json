@@ -3455,6 +3455,15 @@
   "review": true,
   "tag": "emma-goldman-my-disillusionment-in-russia-v1"
  },
+ "epictetus-discourses-george-long": {
+  "bytes": 2618794,
+  "chapters": 8,
+  "date": "2026-12-17",
+  "fingerprint": "176d7a08b8c35b99",
+  "rel": "epictetus/discourses",
+  "review": true,
+  "tag": "epictetus-discourses-george-long-v1"
+ },
  "epictetus-short-works-george-long": {
   "bytes": 401419,
   "chapters": 3,
