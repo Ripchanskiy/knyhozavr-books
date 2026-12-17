@@ -3752,6 +3752,15 @@
   "review": true,
   "tag": "henry-adams-the-education-of-henry-adams-v1"
  },
+ "joseph-conrad-ford-madox-ford-the-inheritors": {
+  "bytes": 1630626,
+  "chapters": 19,
+  "date": "2026-12-17",
+  "fingerprint": "dd4883e8db6e002c",
+  "rel": "book/joseph-conrad-ford-madox-ford-the-inheritors",
+  "review": true,
+  "tag": "joseph-conrad-ford-madox-ford-the-inheritors-v1"
+ },
  "joseph-conrad-ford-madox-ford-the-nature-of-a-cr": {
   "bytes": 584168,
   "chapters": 10,
