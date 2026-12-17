@@ -6,27 +6,22 @@
    "id": "f-scott-fitzgerald-short-fiction",
    "title": "Short Fiction",
    "author": "F. Scott Fitzgerald",
-   "percent": 33
+   "percent": 38
   },
   {
    "id": "f-scott-fitzgerald-the-beautiful-and-damned",
    "title": "The Beautiful and Damned",
    "author": "F. Scott Fitzgerald",
-   "percent": 84
+   "percent": 97
   },
-  {
-   "id": "f-scott-fitzgerald-this-side-of-paradise",
-   "title": "This Side of Paradise",
-   "author": "F. Scott Fitzgerald",
-   "percent": 86
-  }
- ],
- "next": [
   {
    "id": "fanny-burney-evelina",
    "title": "Evelina",
-   "author": "Fanny Burney"
-  },
+   "author": "Fanny Burney",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "fergus-hume-the-green-mummy",
    "title": "The Green Mummy",
@@ -171,8 +166,13 @@
    "id": "franklin-w-dixon-the-missing-chums",
    "title": "The Missing Chums",
    "author": "Franklin W. Dixon"
+  },
+  {
+   "id": "franklin-w-dixon-the-mystery-of-cabin-island",
+   "title": "The Mystery of Cabin Island",
+   "author": "Franklin W. Dixon"
   }
  ],
- "waiting": 51,
- "generated_at": "2026-12-17T11:33:46+00:00"
+ "waiting": 50,
+ "generated_at": "2026-12-17T11:58:04+00:00"
 }
