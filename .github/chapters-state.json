@@ -3500,6 +3500,15 @@
   "review": true,
   "tag": "ernest-howard-crosby-captain-jinks-hero-v1"
  },
+ "ernest-shackleton-south": {
+  "bytes": 2982870,
+  "chapters": 21,
+  "date": "2026-12-17",
+  "fingerprint": "4a1744fc5606fd1a",
+  "rel": "ernest-shackleton/south",
+  "review": true,
+  "tag": "ernest-shackleton-south-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
