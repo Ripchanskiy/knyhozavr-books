@@ -3572,6 +3572,15 @@
   "review": true,
   "tag": "evelyn-underhill-practical-mysticism-v1"
  },
+ "f-marion-crawford-khaled": {
+  "bytes": 1316747,
+  "chapters": 12,
+  "date": "2026-12-17",
+  "fingerprint": "283b861908eecae4",
+  "rel": "f-marion-crawford/khaled",
+  "review": true,
+  "tag": "f-marion-crawford-khaled-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
