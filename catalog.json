@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T09:09:58+00:00",
+ "generated_at": "2026-12-17T09:10:28+00:00",
  "books": [
   {
    "id": "evelyn-waugh-decline-and-fall",
@@ -3118,7 +3118,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-saltus-the-truth-about-tristrem-varick-v1",
    "date": "2026-12-15T11:31:43Z",
    "title": "Правда про Трістрема Варіка",
-   "author": "Едґар Солтус",
+   "author": "Едгар Солтус",
    "original": "Edgar Saltus. The Truth About Tristrem Varick",
    "models": "MamayLM 27B",
    "reviewed": 0,
