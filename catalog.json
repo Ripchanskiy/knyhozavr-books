@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T09:31:35+00:00",
+ "generated_at": "2026-12-17T11:57:52+00:00",
  "books": [
+  {
+   "id": "f-scott-fitzgerald-this-side-of-paradise",
+   "version": 1,
+   "tag": "f-scott-fitzgerald-this-side-of-paradise-v1",
+   "fingerprint": "afc0dd943f07c76c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/f-scott-fitzgerald-this-side-of-paradise-v1",
+   "date": "2026-12-17T11:57:52Z",
+   "title": "По цей бік раю",
+   "author": "Ф. Скотт Фіцджеральд",
+   "original": "F. Scott Fitzgerald. This Side of Paradise",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман",
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/f-scott-fitzgerald/this-side-of-paradise",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/f-scott-fitzgerald-this-side-of-paradise-v1/f-scott-fitzgerald-this-side-of-paradise.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "f-scott-fitzgerald-this-side-of-paradise.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/f-scott-fitzgerald-this-side-of-paradise-v1/f-scott-fitzgerald-this-side-of-paradise.uk.epub",
+     "size": 549047
+    },
+    {
+     "ext": "md",
+     "name": "f-scott-fitzgerald-this-side-of-paradise.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/f-scott-fitzgerald-this-side-of-paradise-v1/f-scott-fitzgerald-this-side-of-paradise.uk.md",
+     "size": 837621
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Цей бік раю» розповідає про дорослішання Аморі Блейна, народженого у заможній родині Середнього Заходу. Починається з Аморі як розпещеного юнака, оточеного любов’ю ексцентричної матері Беатріс. Далі він навчається у підготовчій школі та Прінстонському університеті, а потім недовго, але швидко кидає кар’єру в рекламі. Його служба у Першій світовій війні згадується, але здебільшого оминається. Набагато детальніше висвітлено його численні романи: юнацькі захоплення, стосунки, що зав’язалися через листування і закінчилися, як тільки пара зустрілася особисто, глибоке кохання до сестри-дебютантки одного з його близьких друзів та інтенсний літній роман.",
+    "Книга показує спроби Аморі визначити себе як особистість і знайти своє місце у світі, що стрімко змінюється через війну, «Джазову добу» та «сухий закон». Вона дає читачеві гарне уявлення про те, яким було життя привілейованого молодого чоловіка тієї епохи.",
+    "Перший роман Ф. Скотта Фіцджеральда «Цей бік раю» був опублікований у 1920 році, коли авторові було 23 роки, і отримав широке схвалення критиків. Цей напівавтобіографічний твір започаткував його кар’єру одного з найвідоміших американських письменників. Як прямий наслідок публікації роману, Зельда Сейр (прототип персонажки дебютантки Розалінди Конаж) погодилася вийти за Фіцджеральда заміж. Пара стала іконою надмірностей «Джазової доби»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "evelyn-waugh-vile-bodies",
    "version": 1,
