@@ -3473,6 +3473,15 @@
   "review": true,
   "tag": "epictetus-short-works-george-long-v1"
  },
+ "ernest-bramah-kai-lungs-golden-hours": {
+  "bytes": 1796241,
+  "chapters": 13,
+  "date": "2026-12-17",
+  "fingerprint": "00053cdc0f368f46",
+  "rel": "ernest-bramah/kai-lungs-golden-hours",
+  "review": true,
+  "tag": "ernest-bramah-kai-lungs-golden-hours-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
