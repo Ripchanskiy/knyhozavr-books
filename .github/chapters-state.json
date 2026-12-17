@@ -3599,6 +3599,15 @@
   "review": true,
   "tag": "f-marion-crawford-khaled-v1"
  },
+ "f-scott-fitzgerald-short-fiction": {
+  "bytes": 6393525,
+  "chapters": 39,
+  "date": "2026-12-17",
+  "fingerprint": "b7fc22923c0429df",
+  "rel": "f-scott-fitzgerald/short-fiction",
+  "review": true,
+  "tag": "f-scott-fitzgerald-short-fiction-v1"
+ },
  "f-scott-fitzgerald-the-beautiful-and-damned": {
   "bytes": 2457355,
   "chapters": 9,
