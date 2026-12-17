@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T09:13:33+00:00",
+ "generated_at": "2026-12-17T09:14:24+00:00",
  "books": [
   {
    "id": "evelyn-waugh-decline-and-fall",
@@ -13566,7 +13566,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anna-katharine-green-the-sword-of-damocles-v1",
    "date": "2026-12-08T03:52:17Z",
    "title": "Меч Дамоклів",
-   "author": "Енна Кетрін Ґрін",
+   "author": "Анна Кетрін Грін",
    "original": "Anna Katharine Green. The Sword of Damocles",
    "models": "MamayLM 12B, MamayLM 27B",
    "reviewed": 0,
