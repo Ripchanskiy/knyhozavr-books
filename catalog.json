@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T09:07:48+00:00",
+ "generated_at": "2026-12-17T09:08:22+00:00",
  "books": [
   {
    "id": "evelyn-waugh-decline-and-fall",
@@ -2942,7 +2942,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-wallace-room-13-v1",
    "date": "2026-12-15T15:00:06Z",
    "title": "Кімната 13",
-   "author": "Едґар Воллес",
+   "author": "Едгар Воллес",
    "original": "Edgar Wallace. Room 13",
    "models": "MamayLM 27B",
    "reviewed": 0,
