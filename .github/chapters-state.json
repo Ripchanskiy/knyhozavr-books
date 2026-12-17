@@ -3680,6 +3680,15 @@
   "review": true,
   "tag": "ford-madox-ford-a-man-could-stand-up-v1"
  },
+ "ford-madox-ford-no-more-parades": {
+  "bytes": 1722662,
+  "chapters": 9,
+  "date": "2026-12-17",
+  "fingerprint": "9c373a9f8027f8d5",
+  "rel": "ford-madox-ford/no-more-parades",
+  "review": true,
+  "tag": "ford-madox-ford-no-more-parades-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
