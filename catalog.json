@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T22:50:05+00:00",
+ "generated_at": "2026-12-17T22:53:20+00:00",
  "books": [
+  {
+   "id": "joseph-conrad-ford-madox-ford-romance",
+   "version": 1,
+   "tag": "joseph-conrad-ford-madox-ford-romance-v1",
+   "fingerprint": "df7bf31e9e936ef9",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/joseph-conrad-ford-madox-ford-romance-v1",
+   "date": "2026-12-17T22:53:20Z",
+   "title": "Романтика",
+   "author": "Джозеф Конрад, Форд Медокс Форд",
+   "original": "Joseph Conrad, Ford Madox Ford. Romance",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/joseph-conrad_ford-madox-ford/romance",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-ford-madox-ford-romance-v1/joseph-conrad-ford-madox-ford-romance.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "joseph-conrad-ford-madox-ford-romance.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-ford-madox-ford-romance-v1/joseph-conrad-ford-madox-ford-romance.uk.epub",
+     "size": 868760
+    },
+    {
+     "ext": "md",
+     "name": "joseph-conrad-ford-madox-ford-romance.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-ford-madox-ford-romance-v1/joseph-conrad-ford-madox-ford-romance.uk.md",
+     "size": 1506890
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Джон Кемп — молодий англієць, який мріє про пригоди («романтику», як він це називає), і незабаром його бажання збувається: через зв’язки з місцевими контрабандистами він потрапляє на Кариби. Там він зустрічає адміралів і піратів, вельмож і бунтівників, купців і моряків. І, зрештою, знаходить кохання, але спочатку мусить врятувати своє життя.",
+    "«Романтика», видана 1903 року, є другою з трьох спільних робіт Джозефа Конрада та Форда Медокса Форда. Як пригодницький роман, вона мала певний комерційний успіх і була екранізована як німий фільм у 1927 році. Сьогодні це здебільшого забута примітка серед більш визнаних критиками творів авторів."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "frances-ellen-watkins-harper-poetry",
    "version": 1,
