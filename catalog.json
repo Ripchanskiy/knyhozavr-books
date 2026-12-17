@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T08:30:09+00:00",
+ "generated_at": "2026-12-17T08:30:37+00:00",
  "books": [
   {
    "id": "erskine-childers-the-riddle-of-the-sands",
@@ -2279,7 +2279,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-wallace-the-melody-of-death-v1",
    "date": "2026-12-15T22:55:54Z",
    "title": "Мелодія смерті",
-   "author": "Едґар Воллес",
+   "author": "Едгар Воллес",
    "original": "Edgar Wallace. The Melody of Death",
    "models": "MamayLM 27B",
    "reviewed": 0,
