@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T16:17:47+00:00",
+ "generated_at": "2026-12-17T16:29:09+00:00",
  "books": [
+  {
+   "id": "fergus-hume-the-mystery-of-a-hansom-cab",
+   "version": 1,
+   "tag": "fergus-hume-the-mystery-of-a-hansom-cab-v1",
+   "fingerprint": "1953b699e234c120",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/fergus-hume-the-mystery-of-a-hansom-cab-v1",
+   "date": "2026-12-17T16:29:08Z",
+   "title": "Таємниця кеба",
+   "author": "Ферґус Г’юм",
+   "original": "Fergus Hume. The Mystery of a Hansom Cab",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/fergus-hume/the-mystery-of-a-hansom-cab",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/fergus-hume-the-mystery-of-a-hansom-cab-v1/fergus-hume-the-mystery-of-a-hansom-cab.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "fergus-hume-the-mystery-of-a-hansom-cab.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/fergus-hume-the-mystery-of-a-hansom-cab-v1/fergus-hume-the-mystery-of-a-hansom-cab.uk.epub",
+     "size": 1354286
+    },
+    {
+     "ext": "md",
+     "name": "fergus-hume-the-mystery-of-a-hansom-cab.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/fergus-hume-the-mystery-of-a-hansom-cab-v1/fergus-hume-the-mystery-of-a-hansom-cab.uk.md",
+     "size": 837309
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Таємниця кеба», опублікована 1886 року, була першим романом Ферґуса Г’юма. Він починається з сенсаційного вбивства: тіло мертвого чоловіка знаходить візник у кебі. Події розгортаються в Мельбурні, Австралія, і розповідають захопливу історію злочину та розслідування з кількома несподіваними поворотами. Крім того, роман дає чітке й цікаве зображення колоніального міста в розквіті його дев’ятнадцятистолітнього процвітання після золотої лихоманки, часу, коли його називали «Дивовижним Мельбурном». У творі протиставлено комфортне життя багатих і впливових колоністів злидням тих, хто живе в смердючих нетрях на задвірках міста.",
+    "Спочатку роман публікувався частинами в місцевій газеті, і після виходу окремою книгою здобув певний початковий успіх, але згодом автор продав права на нього британській компанії.",
+    "Після схвальних відгуків в Англії «Таємниця кеба» стала не просто бестселером, а тим, що сьогодні ми назвали б «блокбастером» у Великій Британії, її англомовних колоніях і Сполучених Штатах. Це був найпродаваніший детективний роман вікторіанської епохи, і, як стверджують, він частково надихнув Конан Дойла на написання своїх історій про Шерлока Холмса.",
+    "Зрештою Ферґус Г’юм покинув Австралію та повернувся до Англії. Хоча сьогодні він маловідомий, після успіху «Таємниці кеба» Г’юм написав понад сто додаткових романів у жанрі кримінального детективу, а також кілька п’єс."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "fitz-hugh-ludlow-the-hashish-eater",
    "version": 1,
