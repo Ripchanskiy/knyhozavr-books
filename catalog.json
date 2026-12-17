@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T08:51:39+00:00",
+ "generated_at": "2026-12-17T08:54:07+00:00",
  "books": [
+  {
+   "id": "evelyn-waugh-decline-and-fall",
+   "version": 1,
+   "tag": "evelyn-waugh-decline-and-fall-v1",
+   "fingerprint": "9a2ef617d13db89c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/evelyn-waugh-decline-and-fall-v1",
+   "date": "2026-12-17T08:54:07Z",
+   "title": "Занепад і руїна",
+   "author": "Евелін Во",
+   "original": "Evelyn Waugh. Decline and Fall",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Сатира"
+   ],
+   "source": "https://standardebooks.org/ebooks/evelyn-waugh/decline-and-fall",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/evelyn-waugh-decline-and-fall-v1/evelyn-waugh-decline-and-fall.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "evelyn-waugh-decline-and-fall.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/evelyn-waugh-decline-and-fall-v1/evelyn-waugh-decline-and-fall.uk.epub",
+     "size": 773388
+    },
+    {
+     "ext": "md",
+     "name": "evelyn-waugh-decline-and-fall.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/evelyn-waugh-decline-and-fall-v1/evelyn-waugh-decline-and-fall.uk.md",
+     "size": 598276
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Поль Пенніфезер — другокурсник теологічного факультету, якого через помилку виключили з навчального закладу «з особистих причин». Він опиняється вчителем у третьосортній школі, куди його найняли, незважаючи на те, що він не відповідав жодній з вимог, зазначених в оголошенні. Там він зустрічає безліч ексцентричних персонажів, зокрема іншого вчителя з дерев’яною ногою, колишнього священника, якого мучать сумніви, та слугу, який усім розповідає, що він багатий, але щоразу вигадує іншу історію про те, чому прикидається слугою. Польове перебування в школі призводить до роману з матір’ю одного з учнів, а це, своєю чергою, спричиняє величезні ускладнення в його житті.",
+    "Натхненний частково власним досвідом навчання та роботи вчителем, перший опублікований роман Івліна Во, «Занепад і падіння», є похмурою та часом фарсовою сатирою на життя в британських коледжах. Це дещо збочена історія дорослішання, яка підриває очікувану подорож і фінал, яких зазвичай вимагає цей архетип. Проливаючи нищівне світло на багато суспільних проблем повоєнної Британії, Во запозичив назву для свого роману з іншого твору, який розкривав неминучий занепад великого суспільства: «Історія занепаду та падіння Римської імперії» Гіббона.",
+    "У 1960 році Во видав нове видання «Занепаду і падіння», яке містило відновлений текст, видалений його видавцем з першого видання. Це видання Standard Ebooks відповідає першому виданню."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "f-marion-crawford-khaled",
    "version": 1,
