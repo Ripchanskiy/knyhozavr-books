@@ -6,13 +6,13 @@
    "id": "evelyn-waugh-decline-and-fall",
    "title": "Decline and Fall",
    "author": "Evelyn Waugh",
-   "percent": 0
+   "percent": 75
   },
   {
    "id": "evelyn-waugh-vile-bodies",
    "title": "Vile Bodies",
    "author": "Evelyn Waugh",
-   "percent": 43
+   "percent": 44
   },
   {
    "id": "f-marion-crawford-khaled",
@@ -174,5 +174,5 @@
   }
  ],
  "waiting": 54,
- "generated_at": "2026-12-17T08:28:41+00:00"
+ "generated_at": "2026-12-17T08:29:21+00:00"
 }
