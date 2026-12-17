@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T00:44:09+00:00",
+ "generated_at": "2026-12-17T00:51:22+00:00",
  "books": [
+  {
+   "id": "emile-gaboriau-the-mystery-of-orcival-holt-willi",
+   "version": 1,
+   "tag": "emile-gaboriau-the-mystery-of-orcival-holt-willi-v1",
+   "fingerprint": "0d52f68321eacea0",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/emile-gaboriau-the-mystery-of-orcival-holt-willi-v1",
+   "date": "2026-12-17T00:51:22Z",
+   "title": "Таємниця Орсіваля",
+   "author": "Еміль Ґаборіо",
+   "original": "Émile Gaboriau. The Mystery of Orcival",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/emile-gaboriau/the-mystery-of-orcival/holt-williams",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/emile-gaboriau-the-mystery-of-orcival-holt-willi-v1/emile-gaboriau-the-mystery-of-orcival-holt-willi.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "emile-gaboriau-the-mystery-of-orcival-holt-willi.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/emile-gaboriau-the-mystery-of-orcival-holt-willi-v1/emile-gaboriau-the-mystery-of-orcival-holt-willi.uk.epub",
+     "size": 802561
+    },
+    {
+     "ext": "md",
+     "name": "emile-gaboriau-the-mystery-of-orcival-holt-willi.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/emile-gaboriau-the-mystery-of-orcival-holt-willi-v1/emile-gaboriau-the-mystery-of-orcival-holt-willi.uk.md",
+     "size": 987223
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Знайдено вбитого. Влада швидко заарештовує очевидного підозрюваного. Детектив годинами перебуває на місці злочину в маскуванні, перш ніж викрити себе, а потім ретельно оглядає докази за допомогою лікаря та інших, перш ніж оголосити, що відповідь лежить зовсім в іншому напрямку. Було б вибачно подумати, що детектив — певний знаменитий англієць і його лікар-компаньйон.",
+    "Але цей детектив — француз, а не англієць, професіонал, який працює на поліцію, а не аматор, і віддає перевагу льодяникам, а не кокаїну. Якщо провести пряму лінію між Дюпеном По та Холмсом Дойла, то Лекок Ґаборіо лежить прямо посередині. Він майстер маскування, гордий і часом зарозумілий, помічає нескінченно малі речі, яких не бачать інші, робить великі стрибки у дедукції, тоді як інші ледь роблять маленькі кроки. Він і разюче схожий, і водночас чітко відрізняється від свого більш відомого англійського «кузена».",
+    "Хоча пан Лекок з’явився в першому романі Ґаборіо, там він відігравав лише другорядну роль. Тут він — головна принада. Розв’язання вбивства графині та зникнення графа вимагає від Лекока всіх його вмінь, і коли він поступово розплутує таємницю, стає очевидним борг, який мають перед ним усі, хто прийшов після нього."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "emile-gaboriau-monsieur-lecoq-laura-e-kendall",
    "version": 1,
