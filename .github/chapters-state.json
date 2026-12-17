@@ -3455,6 +3455,15 @@
   "review": true,
   "tag": "emma-goldman-my-disillusionment-in-russia-v1"
  },
+ "epictetus-short-works-george-long": {
+  "bytes": 401419,
+  "chapters": 3,
+  "date": "2026-12-17",
+  "fingerprint": "7a2bb364e65c015f",
+  "rel": "epictetus/short-works",
+  "review": true,
+  "tag": "epictetus-short-works-george-long-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
