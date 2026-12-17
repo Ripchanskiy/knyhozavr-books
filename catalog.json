@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T08:30:37+00:00",
+ "generated_at": "2026-12-17T08:31:01+00:00",
  "books": [
   {
    "id": "erskine-childers-the-riddle-of-the-sands",
@@ -2322,7 +2322,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-wallace-the-mind-of-mr-j-g-reeder-v1",
    "date": "2026-12-15T22:41:04Z",
    "title": "Розум містера Дж. Ґ. Рідера",
-   "author": "Едґар Воллес",
+   "author": "Едгар Воллес",
    "original": "Edgar Wallace. The Mind of Mr. J. G. Reeder",
    "models": "MamayLM 27B",
    "reviewed": 0,
