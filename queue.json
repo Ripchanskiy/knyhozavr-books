@@ -6,27 +6,22 @@
    "id": "joseph-conrad-ford-madox-ford-romance",
    "title": "Romance",
    "author": "Joseph Conrad, Ford Madox Ford",
-   "percent": 30
-  },
-  {
-   "id": "joseph-conrad-ford-madox-ford-the-inheritors",
-   "title": "The Inheritors",
-   "author": "Joseph Conrad, Ford Madox Ford",
    "percent": 51
   },
   {
    "id": "frances-ellen-watkins-harper-iola-leroy",
    "title": "Iola Leroy",
    "author": "Frances Ellen Watkins Harper",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 37
+  },
   {
    "id": "frances-ellen-watkins-harper-poetry",
    "title": "Poetry",
-   "author": "Frances Ellen Watkins Harper"
-  },
+   "author": "Frances Ellen Watkins Harper",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "frances-noyes-hart-the-bellamy-trial",
    "title": "The Bellamy Trial",
@@ -171,8 +166,13 @@
    "id": "freeman-wills-crofts-the-cheyne-mystery",
    "title": "The Cheyne Mystery",
    "author": "Freeman Wills Crofts"
+  },
+  {
+   "id": "freeman-wills-crofts-the-pit-prop-syndicate",
+   "title": "The Pit-Prop Syndicate",
+   "author": "Freeman Wills Crofts"
   }
  ],
- "waiting": 34,
- "generated_at": "2026-12-17T21:00:27+00:00"
+ "waiting": 33,
+ "generated_at": "2026-12-17T21:33:54+00:00"
 }
