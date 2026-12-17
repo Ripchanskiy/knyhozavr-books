@@ -3635,6 +3635,15 @@
   "review": true,
   "tag": "fergus-hume-the-green-mummy-v1"
  },
+ "fernando-pessoa-poetry": {
+  "bytes": 283616,
+  "chapters": 3,
+  "date": "2026-12-17",
+  "fingerprint": "91a9cca2ef9c5401",
+  "rel": "fernando-pessoa/poetry",
+  "review": true,
+  "tag": "fernando-pessoa-poetry-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
