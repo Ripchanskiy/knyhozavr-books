@@ -6,27 +6,22 @@
    "id": "ernest-poole-his-family",
    "title": "His Family",
    "author": "Ernest Poole",
-   "percent": 70
-  },
-  {
-   "id": "errico-malatesta-essays-various-translators",
-   "title": "Essays",
-   "author": "Errico Malatesta",
-   "percent": 8
+   "percent": 89
   },
   {
    "id": "erskine-childers-the-riddle-of-the-sands",
    "title": "The Riddle of the Sands",
    "author": "Erskine Childers",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 22
+  },
   {
    "id": "etsu-inagaki-sugimoto-a-daughter-of-the-samurai",
    "title": "A Daughter of the Samurai",
-   "author": "Etsu Inagaki Sugimoto"
-  },
+   "author": "Etsu Inagaki Sugimoto",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "eugene-oneill-the-hairy-ape",
    "title": "The Hairy Ape",
@@ -171,8 +166,13 @@
    "id": "francisco-de-quevedo-pablo-de-segovia-the-spanis",
    "title": "Pablo de Segovia, the Spanish Sharper",
    "author": "Francisco de Quevedo"
+  },
+  {
+   "id": "frank-belknap-long-short-fiction",
+   "title": "Short Fiction",
+   "author": "Frank Belknap Long"
   }
  ],
- "waiting": 48,
- "generated_at": "2026-12-17T05:56:40+00:00"
+ "waiting": 47,
+ "generated_at": "2026-12-17T06:20:41+00:00"
 }
