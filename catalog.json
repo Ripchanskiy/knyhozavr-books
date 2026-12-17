@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T07:16:36+00:00",
+ "generated_at": "2026-12-17T07:39:06+00:00",
  "books": [
+  {
+   "id": "etsu-inagaki-sugimoto-a-daughter-of-the-samurai",
+   "version": 1,
+   "tag": "etsu-inagaki-sugimoto-a-daughter-of-the-samurai-v1",
+   "fingerprint": "3456116e2068ed9e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/etsu-inagaki-sugimoto-a-daughter-of-the-samurai-v1",
+   "date": "2026-12-17T07:39:05Z",
+   "title": "Донька самурая",
+   "author": "Ецу Інагакі Суґімото",
+   "original": "Etsu Inagaki Sugimoto. A Daughter of the Samurai",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/etsu-inagaki-sugimoto/a-daughter-of-the-samurai",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/etsu-inagaki-sugimoto-a-daughter-of-the-samurai-v1/etsu-inagaki-sugimoto-a-daughter-of-the-samurai.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "etsu-inagaki-sugimoto-a-daughter-of-the-samurai.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/etsu-inagaki-sugimoto-a-daughter-of-the-samurai-v1/etsu-inagaki-sugimoto-a-daughter-of-the-samurai.uk.epub",
+     "size": 832104
+    },
+    {
+     "ext": "md",
+     "name": "etsu-inagaki-sugimoto-a-daughter-of-the-samurai.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/etsu-inagaki-sugimoto-a-daughter-of-the-samurai-v1/etsu-inagaki-sugimoto-a-daughter-of-the-samurai.uk.md",
+     "size": 934727
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Ецу Інагакі Суґімото народилася в родині самураїв у роки, що настали після реставрації Мейдзі 1868 року. У цій автобіографії вона розповідає про свій досвід дорослішання в культурі з дуже суворими очікуваннями. Коли вплив і влада її родини слабшають, для неї влаштовують шлюб, і вона їде приєднатися до свого майбутнього чоловіка в Америці.",
+    "Розповідь Ецу переплітається з поясненнями японської культури, релігії та історії. Коли вона знайомиться з ширшим світом за межами Японії, їй доводиться узгоджувати відмінності між традиціями, в яких вона виросла, та ідеями своєї нової батьківщини."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "evelyn-underhill-practical-mysticism",
    "version": 1,
