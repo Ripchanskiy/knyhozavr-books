@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T08:33:43+00:00",
+ "generated_at": "2026-12-17T08:34:21+00:00",
  "books": [
   {
    "id": "erskine-childers-the-riddle-of-the-sands",
@@ -2587,7 +2587,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-wallace-the-crimson-circle-v1",
    "date": "2026-12-15T19:28:31Z",
    "title": "Червоне коло",
-   "author": "Едґар Воллес",
+   "author": "Едгар Воллес",
    "original": "Edgar Wallace. The Crimson Circle",
    "models": "MamayLM 27B",
    "reviewed": 0,
