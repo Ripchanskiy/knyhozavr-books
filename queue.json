@@ -6,27 +6,22 @@
    "id": "f-scott-fitzgerald-short-fiction",
    "title": "Short Fiction",
    "author": "F. Scott Fitzgerald",
-   "percent": 79
+   "percent": 90
   },
   {
    "id": "fergus-hume-the-mystery-of-a-hansom-cab",
    "title": "The Mystery of a Hansom Cab",
    "author": "Fergus Hume",
-   "percent": 49
+   "percent": 92
   },
   {
-   "id": "fitz-hugh-ludlow-the-hashish-eater",
-   "title": "The Hashish Eater",
-   "author": "Fitz Hugh Ludlow",
+   "id": "ford-madox-ford-a-man-could-stand-up",
+   "title": "A Man Could Stand Up—",
+   "author": "Ford Madox Ford",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "ford-madox-ford-a-man-could-stand-up",
-   "title": "A Man Could Stand Up—",
-   "author": "Ford Madox Ford"
-  },
   {
    "id": "ford-madox-ford-no-more-parades",
    "title": "No More Parades",
@@ -171,8 +166,13 @@
    "id": "franklin-w-dixon-the-tower-treasure",
    "title": "The Tower Treasure",
    "author": "Franklin W. Dixon"
+  },
+  {
+   "id": "fred-m-white-the-midnight-guest",
+   "title": "The Midnight Guest",
+   "author": "Fred M. White"
   }
  ],
- "waiting": 46,
- "generated_at": "2026-12-17T15:19:23+00:00"
+ "waiting": 45,
+ "generated_at": "2026-12-17T16:17:56+00:00"
 }
