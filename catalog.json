@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T09:11:27+00:00",
+ "generated_at": "2026-12-17T09:11:55+00:00",
  "books": [
   {
    "id": "evelyn-waugh-decline-and-fall",
@@ -3293,7 +3293,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-saltus-mr-incouls-misadventure-v1",
    "date": "2026-12-15T09:37:02Z",
    "title": "Нещастя містера Інкола",
-   "author": "Едґар Солтус",
+   "author": "Едгар Солтус",
    "original": "Edgar Saltus. Mr. Incoul’s Misadventure",
    "models": "MamayLM 27B",
    "reviewed": 0,
