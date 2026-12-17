@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T08:56:51+00:00",
+ "generated_at": "2026-12-17T08:58:12+00:00",
  "books": [
   {
    "id": "evelyn-waugh-decline-and-fall",
@@ -2808,7 +2808,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-saltus-short-fiction-v1",
    "date": "2026-12-15T17:25:26Z",
    "title": "Коротка проза",
-   "author": "Едґар Солтус",
+   "author": "Едгар Солтус",
    "original": "Edgar Saltus. Short Fiction",
    "models": "MamayLM 27B",
    "reviewed": 0,
