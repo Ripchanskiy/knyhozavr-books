@@ -6,27 +6,22 @@
    "id": "frances-noyes-hart-the-bellamy-trial",
    "title": "The Bellamy Trial",
    "author": "Frances Noyes Hart",
-   "percent": 25
-  },
-  {
-   "id": "francis-la-flesche-the-middle-five",
-   "title": "The Middle Five",
-   "author": "Francis La Flesche",
-   "percent": 61
+   "percent": 36
   },
   {
    "id": "frank-belknap-long-short-fiction",
    "title": "Short Fiction",
    "author": "Frank Belknap Long",
+   "percent": 12
+  },
+  {
+   "id": "frank-hamilton-cushing-zuni-folktales",
+   "title": "Zuni Folktales",
+   "author": "Frank Hamilton Cushing",
    "percent": 0
   }
  ],
  "next": [
-  {
-   "id": "frank-hamilton-cushing-zuni-folktales",
-   "title": "Zuni Folktales",
-   "author": "Frank Hamilton Cushing"
-  },
   {
    "id": "frank-norris-mcteague",
    "title": "McTeague",
@@ -168,6 +163,6 @@
    "author": "Freeman Wills Crofts"
   }
  ],
- "waiting": 29,
- "generated_at": "2026-12-17T23:19:45+00:00"
+ "waiting": 28,
+ "generated_at": "2026-12-17T23:38:55+00:00"
 }
