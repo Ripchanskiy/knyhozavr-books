@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T00:15:18+00:00",
+ "generated_at": "2026-12-17T00:44:09+00:00",
  "books": [
+  {
+   "id": "emile-gaboriau-monsieur-lecoq-laura-e-kendall",
+   "version": 1,
+   "tag": "emile-gaboriau-monsieur-lecoq-laura-e-kendall-v1",
+   "fingerprint": "faea8b0acef060ae",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/emile-gaboriau-monsieur-lecoq-laura-e-kendall-v1",
+   "date": "2026-12-17T00:44:09Z",
+   "title": "Мсьє Лекок",
+   "author": "Еміль Ґаборіо",
+   "original": "Émile Gaboriau. Monsieur Lecoq",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/emile-gaboriau/monsieur-lecoq/laura-e-kendall",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/emile-gaboriau-monsieur-lecoq-laura-e-kendall-v1/emile-gaboriau-monsieur-lecoq-laura-e-kendall.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "emile-gaboriau-monsieur-lecoq-laura-e-kendall.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/emile-gaboriau-monsieur-lecoq-laura-e-kendall-v1/emile-gaboriau-monsieur-lecoq-laura-e-kendall.uk.epub",
+     "size": 1604822
+    },
+    {
+     "ext": "md",
+     "name": "emile-gaboriau-monsieur-lecoq-laura-e-kendall.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/emile-gaboriau-monsieur-lecoq-laura-e-kendall-v1/emile-gaboriau-monsieur-lecoq-laura-e-kendall.uk.md",
+     "size": 2356559
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Останній роман про Лекока повертається до самого початку, до першої справи пана Лекока, справи, яка започаткувала його репутацію майстра детекції, майстра перевтілення та майстра дрібниць. Справа починається просто: Лекок і ще кілька поліціянтів натрапляють на злочин, який саме відбувається. Троє чоловіків мертві, а вбивця затриманий. Але хто він? Лекок і його колега-офіцер місяцями намагаються це з’ясувати, та марно. Зрештою Лекок їде відвідати свого старого наставника, щоб отримати якусь підказку.",
+    "Потім дія переноситься на пів століття раніше; після Ватерлоо деякі вельможі повертаються з вигнання. Один із них ображає гідність місцевого жителя, який чесно діяв в інтересах вельможі, і решта роману присвячена тому, як ці кілька хвилин зрештою руйнують життя всіх присутніх, і багатьох інших, хто там не був.",
+    "Габоріо знову демонструє свою здатність поєднувати детективну таємницю й дікенсівську драму, а також передбачає стиль перших двох романів його більш відомого англійського колеги-детектива."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "emile-gaboriau-the-lerouge-case-vizetelly-and-co",
    "version": 1,
