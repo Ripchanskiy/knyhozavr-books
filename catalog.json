@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T05:55:17+00:00",
+ "generated_at": "2026-12-17T05:56:30+00:00",
  "books": [
+  {
+   "id": "ernest-thompson-seton-wild-animals-i-have-known",
+   "version": 1,
+   "tag": "ernest-thompson-seton-wild-animals-i-have-known-v1",
+   "fingerprint": "f60de4c925852610",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ernest-thompson-seton-wild-animals-i-have-known-v1",
+   "date": "2026-12-17T05:56:30Z",
+   "title": "Дикі тварини, яких я знав",
+   "author": "Ернест Томпсон Сетон",
+   "original": "Ernest Thompson Seton. Wild Animals I Have Known",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/ernest-thompson-seton/wild-animals-i-have-known",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ernest-thompson-seton-wild-animals-i-have-known-v1/ernest-thompson-seton-wild-animals-i-have-known.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "ernest-thompson-seton-wild-animals-i-have-known.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ernest-thompson-seton-wild-animals-i-have-known-v1/ernest-thompson-seton-wild-animals-i-have-known.uk.epub",
+     "size": 824886
+    },
+    {
+     "ext": "md",
+     "name": "ernest-thompson-seton-wild-animals-i-have-known.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ernest-thompson-seton-wild-animals-i-have-known-v1/ernest-thompson-seton-wild-animals-i-have-known.uk.md",
+     "size": 499665
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Дикі тварини, яких я знав, збірка оповідань, видана 1898 року, була найпопулярнішим твором Ернеста Томпсона Сетона і однією з найпопулярніших книжок художньої літератури свого часу.",
+    "Оповідання здебільшого не пов’язані між собою, кожне з них розповідає про життя іншої тварини. Вони досліджують теми виживання у світі, населеному людьми та іншими істотами, і виклики, з якими стикається кожна тварина у своїх зусиллях вижити. Кожна історія торкається дуальності між красою та жорстокістю природного світу. Збірка в цілому ілюструє повторювані теми тріумфу та трагедії, водночас малюючи картину великої свободи та серйозної небезпеки, з якими тварини стикаються щодня.",
+    "У своєму есе 1903 року «Справжня і фальшива історія природи» натураліст Джон Берроуз звинуватив саме цю книжку у започаткуванні жанру історій, які він назвав «фальсифікаторами природи», що спричинило суперечку, яка тривала роками і закінчилася лише тоді, коли президент Теодор Рузвельт публічно підтримав Берроуза у вересні 1907 року.",
+    "Хоча олюднення тварин у цій книжці, зокрема через використання Сеттоном англійських слів для зображення «мови» тварин, було однією з характеристик, що опинилися в центрі суперечки, «Дикі тварини, яких я знав» стала однією з перших літературних праць, написаних з наміром викликати почуття співчуття, а не страху, до цих диких тварин, показуючи, що навіть для хижаків виживання в дикій природі ніколи не буває легким."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "ernest-shackleton-south",
    "version": 1,
