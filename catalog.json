@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T20:11:44+00:00",
+ "generated_at": "2026-12-17T20:26:19+00:00",
  "books": [
+  {
+   "id": "ford-madox-ford-the-fifth-queen",
+   "version": 1,
+   "tag": "ford-madox-ford-the-fifth-queen-v1",
+   "fingerprint": "68b7079dde937077",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ford-madox-ford-the-fifth-queen-v1",
+   "date": "2026-12-17T20:26:19Z",
+   "title": "П'ята королева",
+   "author": "Форд Медокс Форд",
+   "original": "Ford Madox Ford. The Fifth Queen",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/ford-madox-ford/the-fifth-queen",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ford-madox-ford-the-fifth-queen-v1/ford-madox-ford-the-fifth-queen.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "ford-madox-ford-the-fifth-queen.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ford-madox-ford-the-fifth-queen-v1/ford-madox-ford-the-fifth-queen.uk.epub",
+     "size": 806947
+    },
+    {
+     "ext": "md",
+     "name": "ford-madox-ford-the-fifth-queen.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ford-madox-ford-the-fifth-queen-v1/ford-madox-ford-the-fifth-queen.uk.md",
+     "size": 722952
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Кетрін Говард, молода, глибоко релігійна католичка та збідніла шляхтянка, прибуває до двору короля Генріха VIII, який щойно одружився зі своєю четвертою дружиною. Наївна та вродлива дівчина не готова до корупції та інтриг, які тут панують. Цілком випадково вона привертає увагу короля й швидко опиняється втягнутою в протистояння придворних угруповань. Перша книга трилогії про приречену королеву, імпресіоністичний роман Форда Медокса Форда про двір Тюдорів, сповнена тем влади та страху."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "ford-madox-ford-the-good-soldier",
    "version": 1,
