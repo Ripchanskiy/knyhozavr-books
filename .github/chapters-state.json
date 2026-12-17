@@ -3536,6 +3536,15 @@
   "review": true,
   "tag": "errico-malatesta-essays-various-translators-v1"
  },
+ "eugene-oneill-the-hairy-ape": {
+  "bytes": 566095,
+  "chapters": 9,
+  "date": "2026-12-17",
+  "fingerprint": "fc78d772d15dfb3e",
+  "rel": "eugene-oneill/the-hairy-ape",
+  "review": true,
+  "tag": "eugene-oneill-the-hairy-ape-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
