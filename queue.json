@@ -6,19 +6,19 @@
    "id": "emile-gaboriau-the-slaves-of-paris-charles-scrib",
    "title": "The Slaves of Paris",
    "author": "Émile Gaboriau",
-   "percent": 28
+   "percent": 49
   },
   {
    "id": "emile-zola-his-masterpiece-ernest-alfred-vizetel",
    "title": "His Masterpiece",
    "author": "Émile Zola",
-   "percent": 46
+   "percent": 98
   },
   {
    "id": "epictetus-discourses-george-long",
    "title": "Discourses",
    "author": "Epictetus",
-   "percent": 1
+   "percent": 61
   }
  ],
  "next": [
@@ -174,5 +174,5 @@
   }
  ],
  "waiting": 56,
- "generated_at": "2026-12-17T01:39:03+00:00"
+ "generated_at": "2026-12-17T02:43:40+00:00"
 }
