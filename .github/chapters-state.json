@@ -3635,6 +3635,15 @@
   "review": true,
   "tag": "fergus-hume-the-green-mummy-v1"
  },
+ "fergus-hume-the-mystery-of-a-hansom-cab": {
+  "bytes": 2674584,
+  "chapters": 36,
+  "date": "2026-12-17",
+  "fingerprint": "1953b699e234c120",
+  "rel": "fergus-hume/the-mystery-of-a-hansom-cab",
+  "review": true,
+  "tag": "fergus-hume-the-mystery-of-a-hansom-cab-v1"
+ },
  "fernando-pessoa-poetry": {
   "bytes": 283616,
   "chapters": 3,
