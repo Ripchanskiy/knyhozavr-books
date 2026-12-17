@@ -3761,6 +3761,15 @@
   "review": true,
   "tag": "frances-ellen-watkins-harper-poetry-v1"
  },
+ "francisco-de-quevedo-pablo-de-segovia-the-spanis": {
+  "bytes": 1760600,
+  "chapters": 25,
+  "date": "2026-12-17",
+  "fingerprint": "865ddd0222167fa5",
+  "rel": "francisco-de-quevedo/pablo-de-segovia-the-spanish-sharper",
+  "review": true,
+  "tag": "francisco-de-quevedo-pablo-de-segovia-the-spanis-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
