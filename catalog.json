@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T22:53:20+00:00",
+ "generated_at": "2026-12-17T23:19:33+00:00",
  "books": [
+  {
+   "id": "francisco-de-quevedo-pablo-de-segovia-the-spanis",
+   "version": 1,
+   "tag": "francisco-de-quevedo-pablo-de-segovia-the-spanis-v1",
+   "fingerprint": "865ddd0222167fa5",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/francisco-de-quevedo-pablo-de-segovia-the-spanis-v1",
+   "date": "2026-12-17T23:19:33Z",
+   "title": "Пабло де Сеговія, іспанський шахрай",
+   "author": "Франсіско де Кеведо",
+   "original": "Francisco de Quevedo. Pablo de Segovia, the Spanish Sharper",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/francisco-de-quevedo/pablo-de-segovia-the-spanish-sharper/pedro-pineda",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/francisco-de-quevedo-pablo-de-segovia-the-spanis-v1/francisco-de-quevedo-pablo-de-segovia-the-spanis.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "francisco-de-quevedo-pablo-de-segovia-the-spanis.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/francisco-de-quevedo-pablo-de-segovia-the-spanis-v1/francisco-de-quevedo-pablo-de-segovia-the-spanis.uk.epub",
+     "size": 680376
+    },
+    {
+     "ext": "md",
+     "name": "francisco-de-quevedo-pablo-de-segovia-the-spanis.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/francisco-de-quevedo-pablo-de-segovia-the-spanis-v1/francisco-de-quevedo-pablo-de-segovia-the-spanis.uk.md",
+     "size": 566931
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Франсіско де Кеведо має статус літератора в одному пантеоні з Сервантесом; проте, попри це, «Пабло де Сеговія» — його єдиний роман. Кеведо кілька років поширював рукопис приватно, перш ніж його було опубліковано в 1626 році без його дозволу. Роман частково є сатирою на сучасне іспанське життя та карикатурою на різні соціальні прошарки, з якими Пабло зустрічається та яких наслідує.",
+    "Сам Пабло — людина низького походження, яка прагне стати джентльменом, але, попри всі зусилля, він знову й знову зазнає невдачі й зрештою змушений стати «шахраєм», або пройдисвітом. Його невдачі дають Кеведо можливість висловити свою думку про те, що спроби вирватися за межі свого соціального класу можуть призвести лише до безладу; і що, попри всі зусилля, покращити своє становище здебільшого неможливо. Блукання Пабло від нещастя до нещастя — це фарс, який допоміг закріпити за Кеведо репутацію літературного гіганта."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "joseph-conrad-ford-madox-ford-romance",
    "version": 1,
