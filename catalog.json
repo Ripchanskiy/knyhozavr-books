@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T07:46:48+00:00",
+ "generated_at": "2026-12-17T08:29:10+00:00",
  "books": [
   {
    "id": "erskine-childers-the-riddle-of-the-sands",
@@ -2440,11 +2440,11 @@
    "versions": 1,
    "review": true,
    "description": [
-    "A group of wealthy vigilantes known as The Four Just Men are famous for their ability to punish criminals that have evaded the authorities.",
-    "In this collection of short stories, the Just Men set their sights not only on murderers, kidnappers, and embezzlers, but also on those wrongfully convicted. Often the pursuits of the Just Men require the unwitting assistance of the Assistant Commissioner of Scotland Yard.",
-    "The ten short stories in this collection were originally published separately in The Strand Magazine and the The Novel Magazine in 1921."
+    "Група заможних месників, відомих як «Четверо справедливих людей», славиться своєю здатністю карати злочинців, які уникли правосуддя.",
+    "У цій збірці оповідань «Справедливі люди» спрямовують свій гнів не лише на вбивць, викрадачів і розтратників, а й на тих, кого було безпідставно засуджено. Часто для досягнення своїх цілей «Справедливим людям» потрібна мимовільна допомога помічника комісара Скотланд-Ярду.",
+    "Десять коротких оповідань цієї збірки вперше були опубліковані окремо в журналах «The Strand Magazine» і «The Novel Magazine» у 1921 році."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "edgar-wallace-the-just-men-of-cordova",
@@ -2617,13 +2617,13 @@
    "versions": 1,
    "review": true,
    "description": [
-    "Strange envelopes marked with a crimson circle have started to appear across London: a series of blackmailing letters, each directed at prominent figures in society and communicating the threat of punishment if the demands within aren’t met—a promise that has yielded fatal results for those who have ignored those instructions.",
-    "Despite their best efforts, the police haven’t been able to track down this shadowy cabal of criminals, leaving them without the means to put an end to the terror that has overtaken London and its citizens.",
-    "The lead investigator in the Crimson Circle case, Chief Inspector Parr, finds an unlikely partner in Derrick Yale, an enigmatic detective with a peculiar gift for deduction, after the Circle claims its latest victim: Mr. James Beardmore, found dead in his estate after failing to pay £100,000.",
-    "The search for the killer and any leads that could help bring the Crimson Circle to justice is further complicated by the appearance of Thalia Drummond, a charming young secretary who’s more than she seems …",
-    "Published in 1922, The Crimson Circle became one of Edgar Wallace’s best-known works, and was adapted for film no less than four times."
+    "Дивні конверти, позначені багряним колом, почали з’являтися по всьому Лондону: серія шантажних листів, кожен з яких адресовано видатним особам суспільства та містить погрозу покарання, якщо вимоги всередині не будуть виконані, — обіцянка, яка призвела до фатальних наслідків для тих, хто проігнорував ці інструкції.",
+    "Попри всі їхні зусилля, поліція не змогла вийти на слід цієї зловісної зграї злочинців, залишившись без засобів покласти край терору, який охопив Лондон та його мешканців.",
+    "Головний слідчий у справі «Багряного кола», головний інспектор Парр, знаходить несподіваного партнера в особі Дерріка Єйла, загадкового детектива з дивовижним хистом до дедукції, після того, як Коло заявляє про свою чергову жертву: містера Джеймса Бірдмора, знайденого мертвим у своєму маєтку після відмови сплатити 100 000 фунтів стерлінгів.",
+    "Пошуки вбивці та будь-яких зачіпок, які могли б допомогти притягнути «Багряне коло» до правосуддя, ще більше ускладнюються появою Талії Драммонд, чарівної молодої секретарки, яка виявляється не такою простою, як здається…",
+    "Опубліковане 1922 року, «Багряне коло» стало одним із найвідоміших творів Едгара Воллеса і було екранізоване аж чотири рази."
    ],
-   "description_lang": "en"
+   "description_lang": "uk"
   },
   {
    "id": "edgar-wallace-the-clue-of-the-twisted-candle",
