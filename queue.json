@@ -6,27 +6,22 @@
    "id": "evelyn-waugh-decline-and-fall",
    "title": "Decline and Fall",
    "author": "Evelyn Waugh",
-   "percent": 80
+   "percent": 98
   },
   {
    "id": "evelyn-waugh-vile-bodies",
    "title": "Vile Bodies",
    "author": "Evelyn Waugh",
-   "percent": 49
+   "percent": 64
   },
-  {
-   "id": "f-marion-crawford-khaled",
-   "title": "Khaled",
-   "author": "F. Marion Crawford",
-   "percent": 74
-  }
- ],
- "next": [
   {
    "id": "f-scott-fitzgerald-short-fiction",
    "title": "Short Fiction",
-   "author": "F. Scott Fitzgerald"
-  },
+   "author": "F. Scott Fitzgerald",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "f-scott-fitzgerald-the-beautiful-and-damned",
    "title": "The Beautiful and Damned",
@@ -171,8 +166,13 @@
    "id": "franklin-w-dixon-hunting-for-hidden-gold",
    "title": "Hunting for Hidden Gold",
    "author": "Franklin W. Dixon"
+  },
+  {
+   "id": "franklin-w-dixon-the-great-airport-mystery",
+   "title": "The Great Airport Mystery",
+   "author": "Franklin W. Dixon"
   }
  ],
- "waiting": 54,
- "generated_at": "2026-12-17T08:34:31+00:00"
+ "waiting": 53,
+ "generated_at": "2026-12-17T08:51:47+00:00"
 }
