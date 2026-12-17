@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T00:51:22+00:00",
+ "generated_at": "2026-12-17T01:38:56+00:00",
  "books": [
+  {
+   "id": "emma-goldman-my-disillusionment-in-russia",
+   "version": 1,
+   "tag": "emma-goldman-my-disillusionment-in-russia-v1",
+   "fingerprint": "28c29f552e9c67c3",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/emma-goldman-my-disillusionment-in-russia-v1",
+   "date": "2026-12-17T01:38:56Z",
+   "title": "Моє розчарування в Росії",
+   "author": "Емма Ґолдман",
+   "original": "Emma Goldman. My Disillusionment in Russia",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [],
+   "source": "https://standardebooks.org/ebooks/emma-goldman/my-disillusionment-in-russia",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/emma-goldman-my-disillusionment-in-russia-v1/emma-goldman-my-disillusionment-in-russia.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "emma-goldman-my-disillusionment-in-russia.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/emma-goldman-my-disillusionment-in-russia-v1/emma-goldman-my-disillusionment-in-russia.uk.epub",
+     "size": 1257152
+    },
+    {
+     "ext": "md",
+     "name": "emma-goldman-my-disillusionment-in-russia.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/emma-goldman-my-disillusionment-in-russia-v1/emma-goldman-my-disillusionment-in-russia.uk.md",
+     "size": 878803
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У 1919 році, в розпал антилівих рейдів Палмера, що проводилися адміністрацією Вілсона, анархістська активістка й письменниця Емма Ґолдман була депортована до новоствореного Радянського Союзу. Попри початкові плани оскаржити в суді наказ про депортацію, Ґолдман зрештою погодилася, щоб взяти участь у новій революційній Росії. Хоча спочатку вона підтримувала більшовиків, з певними застереженнями, безпосередній досвід більшовицького гноблення та корупції спонукав її до розчарування, про яке вона написала у своїй книзі, і зрештою змусив емігрувати до Німеччини.",
+    "У книзі «Моє розчарування в Росії» Ґолдман описує свої подорожі Росією в складі комісії революційного музею, а також свої зустрічі з різними політичними та літературними діячами, як-от Володимир Ленін, Максим Горький, Джон Рід і Петро Кропоткін. Свій твір Ґолдман завершує критикою більшовицької ідеології, в якій стверджує, що революційні зміни в інституціях не можуть відбутися без відповідних змін у цінностях.",
+    "Книга «Моє розчарування в Росії» мала непросту історію публікації, оскільки перше американське видання 1923 року оминуло останні дванадцять розділів із запланованих тридцяти трьох. (З якихось причин останні розділи не дійшли до видавця, який не запідозрив, що книга неповна.) Ситуацію виправили 1924 року, коли решту розділів опублікували в збірнику під назвою «Моє подальше розчарування в Росії». Це видання Standard Ebooks об’єднує обидва томи в один, відповідно до задуму оригінального рукопису."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "emile-gaboriau-the-mystery-of-orcival-holt-willi",
    "version": 1,
