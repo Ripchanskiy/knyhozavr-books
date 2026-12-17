@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T01:38:56+00:00",
+ "generated_at": "2026-12-17T02:46:01+00:00",
  "books": [
+  {
+   "id": "emile-zola-his-masterpiece-ernest-alfred-vizetel",
+   "version": 1,
+   "tag": "emile-zola-his-masterpiece-ernest-alfred-vizetel-v1",
+   "fingerprint": "92a380fb5ebfa83b",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/emile-zola-his-masterpiece-ernest-alfred-vizetel-v1",
+   "date": "2026-12-17T02:46:01Z",
+   "title": "Його шедевр",
+   "author": "Еміль Золя",
+   "original": "Émile Zola. His Masterpiece",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/emile-zola/his-masterpiece/ernest-alfred-vizetelly",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/emile-zola-his-masterpiece-ernest-alfred-vizetel-v1/emile-zola-his-masterpiece-ernest-alfred-vizetel.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "emile-zola-his-masterpiece-ernest-alfred-vizetel.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/emile-zola-his-masterpiece-ernest-alfred-vizetel-v1/emile-zola-his-masterpiece-ernest-alfred-vizetel.uk.epub",
+     "size": 882020
+    },
+    {
+     "ext": "md",
+     "name": "emile-zola-his-masterpiece-ernest-alfred-vizetel.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/emile-zola-his-masterpiece-ernest-alfred-vizetel-v1/emile-zola-his-masterpiece-ernest-alfred-vizetel.uk.md",
+     "size": 1357095
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Його шедевр, іноді перекладається як «Твір» або «Майстерність», є 14-ю книгою Золя в серії романів «Ругон-Маккари». У ній ми бачимо Клода Лантьє, художника з очевидним талантом, який намагається залишити революційний слід у світі мистецтва Парижа XIX століття. Роман майстерно досліджує теми генія, бідності, чистоти в мистецтві, мистецтва як бюрократичної установи, одержимості та божевілля.",
+    "Книга примітна не лише за точне зображення мистецького світу того часу, а й за цікаві особисті деталі, які Золя включив до твору. Лантьє є пастишем кількох відомих художників, яких Золя особисто знав, зокрема Поля Сезанна, Клода Моне та Едуара Мане; шедевр Лантьє заснований на революційній картині Мане «Сніданок на траві»; а точність роману навіть звинувачують у тому, що вона поклала край довголітній дружбі між Золя та Сезанном. Сам Золя включає автопортрет, у вигляді персонажа П’єра Сандоза.",
+    "Візетеллі свіжий і легко читається, а відтворення Золя Парижа та навколишньої сільської місцевості є яскравим і захопливим. Рідко нам трапляється таке близьке й цікаве вікно в богемне життя старого Парижа."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "emma-goldman-my-disillusionment-in-russia",
    "version": 1,
