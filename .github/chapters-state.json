@@ -3752,6 +3752,15 @@
   "review": true,
   "tag": "henry-adams-the-education-of-henry-adams-v1"
  },
+ "joseph-conrad-ford-madox-ford-the-nature-of-a-cr": {
+  "bytes": 584168,
+  "chapters": 10,
+  "date": "2026-12-17",
+  "fingerprint": "f4f516aa407b18dd",
+  "rel": "book/joseph-conrad-ford-madox-ford-the-nature-of-a-cr",
+  "review": true,
+  "tag": "joseph-conrad-ford-madox-ford-the-nature-of-a-cr-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
