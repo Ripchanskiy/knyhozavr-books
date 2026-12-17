@@ -6,27 +6,22 @@
    "id": "ford-madox-ford-some-do-not",
    "title": "Some Do Not …",
    "author": "Ford Madox Ford",
-   "percent": 37
-  },
-  {
-   "id": "ford-madox-ford-the-fifth-queen-crowned",
-   "title": "The Fifth Queen Crowned",
-   "author": "Ford Madox Ford",
-   "percent": 36
+   "percent": 77
   },
   {
    "id": "ford-madox-ford-the-fifth-queen",
    "title": "The Fifth Queen",
    "author": "Ford Madox Ford",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 49
+  },
   {
    "id": "ford-madox-ford-the-good-soldier",
    "title": "The Good Soldier",
-   "author": "Ford Madox Ford"
-  },
+   "author": "Ford Madox Ford",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "ford-madox-ford-the-last-post",
    "title": "The Last Post",
@@ -171,8 +166,13 @@
    "id": "frederik-pohl-plague-of-pythons",
    "title": "Plague of Pythons",
    "author": "Frederik Pohl"
+  },
+  {
+   "id": "frederik-pohl-short-fiction",
+   "title": "Short Fiction",
+   "author": "Frederik Pohl"
   }
  ],
- "waiting": 40,
- "generated_at": "2026-12-17T18:28:52+00:00"
+ "waiting": 39,
+ "generated_at": "2026-12-17T19:25:47+00:00"
 }
