@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T18:28:42+00:00",
+ "generated_at": "2026-12-17T19:25:36+00:00",
  "books": [
+  {
+   "id": "ford-madox-ford-the-fifth-queen-crowned",
+   "version": 1,
+   "tag": "ford-madox-ford-the-fifth-queen-crowned-v1",
+   "fingerprint": "efeb2db288f23756",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ford-madox-ford-the-fifth-queen-crowned-v1",
+   "date": "2026-12-17T19:25:36Z",
+   "title": "П’ята коронована королева",
+   "author": "Форд Медокс Форд",
+   "original": "Ford Madox Ford. The Fifth Queen Crowned",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/ford-madox-ford/the-fifth-queen-crowned",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ford-madox-ford-the-fifth-queen-crowned-v1/ford-madox-ford-the-fifth-queen-crowned.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "ford-madox-ford-the-fifth-queen-crowned.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ford-madox-ford-the-fifth-queen-crowned-v1/ford-madox-ford-the-fifth-queen-crowned.uk.epub",
+     "size": 585744
+    },
+    {
+     "ext": "md",
+     "name": "ford-madox-ford-the-fifth-queen-crowned.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ford-madox-ford-the-fifth-queen-crowned-v1/ford-madox-ford-the-fifth-queen-crowned.uk.md",
+     "size": 564483
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "З падінням Томаса Кромвеля та руйнуванням планів її суперниці, Катерина Говард стоїть на вершині влади Тюдорів як коронована королева Генріха VIII. Проте двір, яким вона тепер керує, не став менш підступним після усунення його найбільшого інтригана. Навколо неї протестантські та католицькі угруповання невпинно маневрують за опанування сумління короля, а саме ті чесноти, які завоювали Катерині відданість Генріха — її щирість, освіченість, непохитна побожність — так само легко роблять їй ворогів, як і друзів.",
+    "Останній том трилогії «П’ята королева» Форда Медокса Форда простежує шлях короткого правління Катерини з тією імпресіоністичною інтенсивністю, яка вирізняє попередні книги. Сам Генріх постає в дивовижній амбівалентності: як людина справжнього розуму та почуттів, чия воля перебуває у владі його настроїв і шепотів, що доходять до нього крізь шари придворної омани. Катерина, ідеалістка до кінця, вірить, що може відновити стару віру та реформувати королівський двір лише силою морального прикладу, переконання, яке її супротивники, від архієпископа Кранмера до шпигуна Ласселса, знаходять легшим використати, ніж спростувати.",
+    "Отримавши похвалу від Джозефа Конрада як «шляхетна концепція», трилогія завершується тут неминучістю, яка відчувається водночас трагічною та гідною."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "ford-madox-ford-privy-seal",
    "version": 1,
