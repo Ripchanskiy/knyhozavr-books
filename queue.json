@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "emile-gaboriau-monsieur-lecoq-laura-e-kendall",
-   "title": "Monsieur Lecoq",
-   "author": "Émile Gaboriau",
-   "percent": 94
-  },
-  {
    "id": "emile-gaboriau-the-mystery-of-orcival-holt-willi",
    "title": "The Mystery of Orcival",
    "author": "Émile Gaboriau",
-   "percent": 79
+   "percent": 96
   },
   {
    "id": "emile-gaboriau-the-slaves-of-paris-charles-scrib",
    "title": "The Slaves of Paris",
    "author": "Émile Gaboriau",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 10
+  },
   {
    "id": "emile-zola-his-masterpiece-ernest-alfred-vizetel",
    "title": "His Masterpiece",
-   "author": "Émile Zola"
-  },
+   "author": "Émile Zola",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "emma-goldman-my-disillusionment-in-russia",
    "title": "My Disillusionment in Russia",
@@ -171,8 +166,13 @@
    "id": "ford-madox-ford-the-fifth-queen-crowned",
    "title": "The Fifth Queen Crowned",
    "author": "Ford Madox Ford"
+  },
+  {
+   "id": "ford-madox-ford-the-fifth-queen",
+   "title": "The Fifth Queen",
+   "author": "Ford Madox Ford"
   }
  ],
- "waiting": 59,
- "generated_at": "2026-12-17T00:15:28+00:00"
+ "waiting": 58,
+ "generated_at": "2026-12-17T00:44:17+00:00"
 }
