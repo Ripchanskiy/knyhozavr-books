@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T08:58:12+00:00",
+ "generated_at": "2026-12-17T09:07:12+00:00",
  "books": [
   {
    "id": "evelyn-waugh-decline-and-fall",
@@ -2854,7 +2854,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-wallace-the-clue-of-the-new-pin-v1",
    "date": "2026-12-15T16:58:20Z",
    "title": "Зачіпка нової шпильки",
-   "author": "Едґар Воллес",
+   "author": "Едгар Воллес",
    "original": "Edgar Wallace. The Clue of the New Pin",
    "models": "MamayLM 27B",
    "reviewed": 0,
