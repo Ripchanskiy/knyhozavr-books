@@ -3599,6 +3599,15 @@
   "review": true,
   "tag": "f-marion-crawford-khaled-v1"
  },
+ "f-scott-fitzgerald-the-beautiful-and-damned": {
+  "bytes": 2457355,
+  "chapters": 9,
+  "date": "2026-12-17",
+  "fingerprint": "ce3bae07599ecb63",
+  "rel": "f-scott-fitzgerald/the-beautiful-and-damned",
+  "review": true,
+  "tag": "f-scott-fitzgerald-the-beautiful-and-damned-v1"
+ },
  "f-scott-fitzgerald-this-side-of-paradise": {
   "bytes": 1793226,
   "chapters": 10,
