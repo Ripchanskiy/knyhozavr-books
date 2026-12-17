@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "f-scott-fitzgerald-short-fiction",
-   "title": "Short Fiction",
-   "author": "F. Scott Fitzgerald",
-   "percent": 92
-  },
-  {
    "id": "ford-madox-ford-a-man-could-stand-up",
    "title": "A Man Could Stand Up—",
    "author": "Ford Madox Ford",
-   "percent": 14
+   "percent": 66
   },
   {
    "id": "ford-madox-ford-no-more-parades",
    "title": "No More Parades",
    "author": "Ford Madox Ford",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 41
+  },
   {
    "id": "ford-madox-ford-privy-seal",
    "title": "Privy Seal",
-   "author": "Ford Madox Ford"
-  },
+   "author": "Ford Madox Ford",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "ford-madox-ford-some-do-not",
    "title": "Some Do Not …",
@@ -171,8 +166,13 @@
    "id": "frederic-mistral-mireio-harriet-waters-preston",
    "title": "Mirèio",
    "author": "Frédéric Mistral"
+  },
+  {
+   "id": "frederick-douglass-narrative-of-the-life-of-fred",
+   "title": "Narrative of the Life of Frederick Douglass",
+   "author": "Frederick Douglass"
   }
  ],
- "waiting": 44,
- "generated_at": "2026-12-17T16:29:17+00:00"
+ "waiting": 43,
+ "generated_at": "2026-12-17T17:09:31+00:00"
 }
