@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "erskine-childers-the-riddle-of-the-sands",
-   "title": "The Riddle of the Sands",
-   "author": "Erskine Childers",
-   "percent": 93
-  },
-  {
    "id": "evelyn-waugh-decline-and-fall",
    "title": "Decline and Fall",
    "author": "Evelyn Waugh",
-   "percent": 23
+   "percent": 31
   },
   {
    "id": "evelyn-waugh-vile-bodies",
    "title": "Vile Bodies",
    "author": "Evelyn Waugh",
+   "percent": 7
+  },
+  {
+   "id": "f-marion-crawford-khaled",
+   "title": "Khaled",
+   "author": "F. Marion Crawford",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "f-marion-crawford-khaled",
-   "title": "Khaled",
-   "author": "F. Marion Crawford"
-  },
   {
    "id": "f-scott-fitzgerald-short-fiction",
    "title": "Short Fiction",
@@ -171,8 +166,13 @@
    "id": "frank-norris-the-pit",
    "title": "The Pit",
    "author": "Frank Norris"
+  },
+  {
+   "id": "franklin-w-dixon-hunting-for-hidden-gold",
+   "title": "Hunting for Hidden Gold",
+   "author": "Franklin W. Dixon"
   }
  ],
- "waiting": 43,
- "generated_at": "2026-12-17T07:39:14+00:00"
+ "waiting": 42,
+ "generated_at": "2026-12-17T07:47:00+00:00"
 }
