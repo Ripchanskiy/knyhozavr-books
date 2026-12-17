@@ -6,19 +6,19 @@
    "id": "emile-gaboriau-monsieur-lecoq-laura-e-kendall",
    "title": "Monsieur Lecoq",
    "author": "Émile Gaboriau",
-   "percent": 79
+   "percent": 92
   },
   {
    "id": "emile-gaboriau-the-lerouge-case-vizetelly-and-co",
    "title": "The Lerouge Case",
    "author": "Émile Gaboriau",
-   "percent": 54
+   "percent": 96
   },
   {
    "id": "emile-gaboriau-the-mystery-of-orcival-holt-willi",
    "title": "The Mystery of Orcival",
    "author": "Émile Gaboriau",
-   "percent": 39
+   "percent": 74
   }
  ],
  "next": [
@@ -174,5 +174,5 @@
   }
  ],
  "waiting": 60,
- "generated_at": "2026-12-16T23:08:32+00:00"
+ "generated_at": "2026-12-17T00:08:35+00:00"
 }
