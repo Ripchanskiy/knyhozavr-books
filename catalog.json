@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T12:05:01+00:00",
+ "generated_at": "2026-12-17T14:15:58+00:00",
  "books": [
+  {
+   "id": "fergus-hume-the-green-mummy",
+   "version": 1,
+   "tag": "fergus-hume-the-green-mummy-v1",
+   "fingerprint": "0578dcfc5e6df90a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/fergus-hume-the-green-mummy-v1",
+   "date": "2026-12-17T14:15:58Z",
+   "title": "Зелена мумія",
+   "author": "Ферґус Г’юм",
+   "original": "Fergus Hume. The Green Mummy",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/fergus-hume/the-green-mummy",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/fergus-hume-the-green-mummy-v1/fergus-hume-the-green-mummy.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "fergus-hume-the-green-mummy.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/fergus-hume-the-green-mummy-v1/fergus-hume-the-green-mummy.uk.epub",
+     "size": 752219
+    },
+    {
+     "ext": "md",
+     "name": "fergus-hume-the-green-mummy.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/fergus-hume-the-green-mummy-v1/fergus-hume-the-green-mummy.uk.md",
+     "size": 847150
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Арчі Гоуп прагне одружитися з чарівною Люсі Кендал, падчеркою професора Бредока, ексцентричного ентузіаста єгиптології. Арчі намагається здобути схвалення Бредока, купуючи для нього рідкісну перуанську мумію, але замість радісного вирішення його дилеми, прибуття мумії віщує вбивство та таємницю. Поринувши в хаос, молода пара та їхні друзі мусять поспішити, щоб розплутати злочин і виявити зниклий статок інкських смарагдів.",
+    "Поєднуючи класичний детектив із легкою романтикою, «Зелена мумія» — це класична історія від плідного Ферґуса Г’юма. Вплітаючи популярні вікторіанські настрої із захопленням епохи старовиною та єгиптологією, Г’юм дарує захопливу історію про вбивство, жадібність і напругу."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "f-scott-fitzgerald-the-beautiful-and-damned",
    "version": 1,
