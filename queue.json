@@ -6,27 +6,22 @@
    "id": "f-scott-fitzgerald-short-fiction",
    "title": "Short Fiction",
    "author": "F. Scott Fitzgerald",
-   "percent": 77
+   "percent": 79
   },
   {
    "id": "fergus-hume-the-mystery-of-a-hansom-cab",
    "title": "The Mystery of a Hansom Cab",
    "author": "Fergus Hume",
-   "percent": 42
+   "percent": 49
   },
-  {
-   "id": "fernando-pessoa-poetry",
-   "title": "Poetry",
-   "author": "Fernando Pessoa",
-   "percent": 8
-  }
- ],
- "next": [
   {
    "id": "fitz-hugh-ludlow-the-hashish-eater",
    "title": "The Hashish Eater",
-   "author": "Fitz Hugh Ludlow"
-  },
+   "author": "Fitz Hugh Ludlow",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "ford-madox-ford-a-man-could-stand-up",
    "title": "A Man Could Stand Up—",
@@ -171,8 +166,13 @@
    "id": "franklin-w-dixon-the-shore-road-mystery",
    "title": "The Shore Road Mystery",
    "author": "Franklin W. Dixon"
+  },
+  {
+   "id": "franklin-w-dixon-the-tower-treasure",
+   "title": "The Tower Treasure",
+   "author": "Franklin W. Dixon"
   }
  ],
- "waiting": 47,
- "generated_at": "2026-12-17T15:10:33+00:00"
+ "waiting": 46,
+ "generated_at": "2026-12-17T15:19:23+00:00"
 }
