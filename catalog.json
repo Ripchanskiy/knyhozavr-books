@@ -1,7 +1,48 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T15:19:13+00:00",
+ "generated_at": "2026-12-17T16:17:47+00:00",
  "books": [
+  {
+   "id": "fitz-hugh-ludlow-the-hashish-eater",
+   "version": 1,
+   "tag": "fitz-hugh-ludlow-the-hashish-eater-v1",
+   "fingerprint": "f7661a5c75e5fcd1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/fitz-hugh-ludlow-the-hashish-eater-v1",
+   "date": "2026-12-17T16:17:46Z",
+   "title": "Їдець гашишу",
+   "author": "Фіц Г’ю Ладлоу",
+   "original": "Fitz Hugh Ludlow. The Hashish Eater",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [],
+   "source": "https://standardebooks.org/ebooks/fitz-hugh-ludlow/the-hashish-eater",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/fitz-hugh-ludlow-the-hashish-eater-v1/fitz-hugh-ludlow-the-hashish-eater.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "fitz-hugh-ludlow-the-hashish-eater.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/fitz-hugh-ludlow-the-hashish-eater-v1/fitz-hugh-ludlow-the-hashish-eater.uk.epub",
+     "size": 760060
+    },
+    {
+     "ext": "md",
+     "name": "fitz-hugh-ludlow-the-hashish-eater.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/fitz-hugh-ludlow-the-hashish-eater-v1/fitz-hugh-ludlow-the-hashish-eater.uk.md",
+     "size": 989714
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Коли Фіц-Г’ю Ладлоу навчався в коледжі, він знайшов у своїй аптеці баночку екстракту канабісу, зрозумів, що це і є легендарний «гашиш», описаний у «Тисячі й одній ночі» та «Графі Монте-Крісто», і, піддавшись цікавості, проковтнув ложку. Його життя вже ніколи не буде колишнім.",
+    "«Гашишний їдець» намагається описати дивні викривлення перспективи та уяви, які Ладлоу переживав під надзвичайно великими дозами канабісу. Оскільки канабіс був тоді маловідомий в англомовному світі, він не мав лексики, щоб описати свої «тріпи», і не міг очікувати, що його читачі матимуть подібний досвід для порівняння. Через це він випробовує межі метафори та творчого опису; і саме тому його праця залишається важливим документом як для розуміння, так і для поетичного розкриття феноменології канабісного сп’яніння."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "fernando-pessoa-poetry",
    "version": 1,
