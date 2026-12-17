@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T08:54:07+00:00",
+ "generated_at": "2026-12-17T08:56:09+00:00",
  "books": [
   {
    "id": "evelyn-waugh-decline-and-fall",
@@ -2720,7 +2720,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-wallace-the-clue-of-the-twisted-candle-v1",
    "date": "2026-12-15T18:35:35Z",
    "title": "Загадка скривленої свічки",
-   "author": "Едґар Воллес",
+   "author": "Едгар Воллес",
    "original": "Edgar Wallace. The Clue of the Twisted Candle",
    "models": "MamayLM 27B",
    "reviewed": 0,
