@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T09:15:58+00:00",
+ "generated_at": "2026-12-17T09:16:30+00:00",
  "books": [
   {
    "id": "evelyn-waugh-decline-and-fall",
@@ -13739,7 +13739,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anna-katharine-green-a-strange-disappearance-v1",
    "date": "2026-12-03T09:40:07Z",
    "title": "Дивне зникнення",
-   "author": "Анна Кетрін Ґрін",
+   "author": "Анна Кетрін Грін",
    "original": "Anna Katharine Green. A Strange Disappearance",
    "models": "MamayLM 27B",
    "reviewed": 0,
