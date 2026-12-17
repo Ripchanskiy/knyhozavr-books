@@ -3581,6 +3581,15 @@
   "review": true,
   "tag": "evelyn-waugh-decline-and-fall-v1"
  },
+ "evelyn-waugh-vile-bodies": {
+  "bytes": 1569399,
+  "chapters": 16,
+  "date": "2026-12-17",
+  "fingerprint": "71d390e7191be047",
+  "rel": "evelyn-waugh/vile-bodies",
+  "review": true,
+  "tag": "evelyn-waugh-vile-bodies-v1"
+ },
  "f-marion-crawford-khaled": {
   "bytes": 1316747,
   "chapters": 12,
