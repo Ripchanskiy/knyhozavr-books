@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T06:34:25+00:00",
+ "generated_at": "2026-12-17T07:00:42+00:00",
  "books": [
+  {
+   "id": "eugene-oneill-the-hairy-ape",
+   "version": 1,
+   "tag": "eugene-oneill-the-hairy-ape-v1",
+   "fingerprint": "fc78d772d15dfb3e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/eugene-oneill-the-hairy-ape-v1",
+   "date": "2026-12-17T07:00:42Z",
+   "title": "Волохата мавпа",
+   "author": "Юджин О'Ніл",
+   "original": "Eugene O’Neill. The Hairy Ape",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Драма"
+   ],
+   "source": "https://standardebooks.org/ebooks/eugene-oneill/the-hairy-ape",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/eugene-oneill-the-hairy-ape-v1/eugene-oneill-the-hairy-ape.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "eugene-oneill-the-hairy-ape.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/eugene-oneill-the-hairy-ape-v1/eugene-oneill-the-hairy-ape.uk.epub",
+     "size": 495419
+    },
+    {
+     "ext": "md",
+     "name": "eugene-oneill-the-hairy-ape.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/eugene-oneill-the-hairy-ape-v1/eugene-oneill-the-hairy-ape.uk.md",
+     "size": 160228
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "П’єса Юджина О’Ніла «Волохата мавпа» не належить до його найвідоміших творів, але набула популярності як дослідження раннього американського суспільства. Вперше її поставили 1922 року в Массачусетсі трупа «Провінстаун плейерз», використовуючи в оформленні сцени та режисурі експресіонізм, а згодом виставу перенесли на Бродвей, де вона зіткнулася з опором місцевої та федеральної влади через свої радикальні погляди.",
+    "П’єса досліджує екзистенційну кризу головного героя, грубого кочегара на ім’я Янк, який на початку вистави почувається впевнено у своїй ролі лідера кочегарів на трансатлантичному лайнері. Але коли він стикається з презирством пасажирки вищого класу, яка називає його «брудною твариною», він прагне повстати проти свого становища. А коли всі його плани помсти зазнають невдачі, він поступово опиняється на тому самому рівні, на який суспільство його прирекло.",
+    "О’Ніл використовує пошуки Янка приналежності, щоб дослідити руйнівні сили індустріалізації та соціальної нерівності. З самого початку коментарі «Волохатої мавпи» щодо знелюднення робітників викликали інтерес багатьох профспілок і робітничих організацій, які використовували їх для просування власних ідей. У п’єсі також порушуються теми мужності та соціалізму, а численні згадки про «чорні обличчя» кочегарів судна та деградацію Янка до рівня тварини додали расовий елемент до сучасних аналізів."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "ernest-poole-his-family",
    "version": 1,
