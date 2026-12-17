@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "evelyn-waugh-decline-and-fall",
-   "title": "Decline and Fall",
-   "author": "Evelyn Waugh",
-   "percent": 98
-  },
-  {
    "id": "evelyn-waugh-vile-bodies",
    "title": "Vile Bodies",
    "author": "Evelyn Waugh",
-   "percent": 64
+   "percent": 66
   },
   {
    "id": "f-scott-fitzgerald-short-fiction",
    "title": "Short Fiction",
    "author": "F. Scott Fitzgerald",
+   "percent": 1
+  },
+  {
+   "id": "f-scott-fitzgerald-the-beautiful-and-damned",
+   "title": "The Beautiful and Damned",
+   "author": "F. Scott Fitzgerald",
    "percent": 0
   }
  ],
  "next": [
-  {
-   "id": "f-scott-fitzgerald-the-beautiful-and-damned",
-   "title": "The Beautiful and Damned",
-   "author": "F. Scott Fitzgerald"
-  },
   {
    "id": "f-scott-fitzgerald-this-side-of-paradise",
    "title": "This Side of Paradise",
@@ -171,8 +166,13 @@
    "id": "franklin-w-dixon-the-great-airport-mystery",
    "title": "The Great Airport Mystery",
    "author": "Franklin W. Dixon"
+  },
+  {
+   "id": "franklin-w-dixon-the-house-on-the-cliff",
+   "title": "The House on the Cliff",
+   "author": "Franklin W. Dixon"
   }
  ],
- "waiting": 53,
- "generated_at": "2026-12-17T08:51:47+00:00"
+ "waiting": 52,
+ "generated_at": "2026-12-17T08:54:17+00:00"
 }
