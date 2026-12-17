@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T09:16:30+00:00",
+ "generated_at": "2026-12-17T09:31:35+00:00",
  "books": [
+  {
+   "id": "evelyn-waugh-vile-bodies",
+   "version": 1,
+   "tag": "evelyn-waugh-vile-bodies-v1",
+   "fingerprint": "71d390e7191be047",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/evelyn-waugh-vile-bodies-v1",
+   "date": "2026-12-17T09:31:35Z",
+   "title": "Гидкі тіла",
+   "author": "Евелін Во",
+   "original": "Evelyn Waugh. Vile Bodies",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/evelyn-waugh/vile-bodies",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/evelyn-waugh-vile-bodies-v1/evelyn-waugh-vile-bodies.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "evelyn-waugh-vile-bodies.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/evelyn-waugh-vile-bodies-v1/evelyn-waugh-vile-bodies.uk.epub",
+     "size": 775962
+    },
+    {
+     "ext": "md",
+     "name": "evelyn-waugh-vile-bodies.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/evelyn-waugh-vile-bodies-v1/evelyn-waugh-vile-bodies.uk.md",
+     "size": 592475
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Огидні тіла» — другий роман Евеліна Во, щодо якого він, здається, не мав великих сподівань. Його було написано в період особистої травми — після розриву його нетривалого першого шлюбу, — і багато хто вбачає у фрагментарних сценах і неміцних стосунках роману наслідки глибоких емоційних розчарувань Во. Це також одна з найбільш виразно модерністських книжок Во.",
+    "Попри цей похмурий контекст, роман сповнений гумору та іронічного відсторонення від часом трагічних моментів, що позначають розповідь. Сюжетна лінія переважно стежить за долею Адама Саймса, його колишньої нареченої Ніни Блант та різноманітних їхніх друзів і знайомих — гурту «яскравих молодих людей», як Во іноді називає їх разом. Проблеми з грошима, примхи суспільства, сумнівна мораль і любов до випивки переслідують персонажів, коли вони спотикаються від сцени до сцени.",
+    "Пізніші читачі знайшли в романі більше, чим захоплюватися, ніж його автор, і він залишається одним із найулюбленіших серед численних шанувальників Во. У 2003 році Стівен Фрай адаптував його для фільму під назвою «Яскраві молоді речі»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "evelyn-waugh-decline-and-fall",
    "version": 1,
