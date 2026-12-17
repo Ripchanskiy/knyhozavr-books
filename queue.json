@@ -6,27 +6,22 @@
    "id": "emile-gaboriau-the-slaves-of-paris-charles-scrib",
    "title": "The Slaves of Paris",
    "author": "Émile Gaboriau",
-   "percent": 82
-  },
-  {
-   "id": "ernest-bramah-kai-lungs-golden-hours",
-   "title": "Kai Lung’s Golden Hours",
-   "author": "Ernest Bramah",
-   "percent": 92
+   "percent": 84
   },
   {
    "id": "ernest-howard-crosby-captain-jinks-hero",
    "title": "Captain Jinks, Hero",
    "author": "Ernest Howard Crosby",
-   "percent": 82
-  }
- ],
- "next": [
+   "percent": 90
+  },
   {
    "id": "ernest-poole-his-family",
    "title": "His Family",
-   "author": "Ernest Poole"
-  },
+   "author": "Ernest Poole",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "ernest-shackleton-south",
    "title": "South!",
@@ -171,8 +166,13 @@
    "id": "joseph-conrad-ford-madox-ford-the-nature-of-a-cr",
    "title": "The Nature of a Crime",
    "author": "Joseph Conrad, Ford Madox Ford"
+  },
+  {
+   "id": "frances-ellen-watkins-harper-iola-leroy",
+   "title": "Iola Leroy",
+   "author": "Frances Ellen Watkins Harper"
   }
  ],
- "waiting": 53,
- "generated_at": "2026-12-17T04:23:44+00:00"
+ "waiting": 52,
+ "generated_at": "2026-12-17T04:29:48+00:00"
 }
