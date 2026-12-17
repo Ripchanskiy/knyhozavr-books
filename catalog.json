@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T21:00:19+00:00",
+ "generated_at": "2026-12-17T21:33:44+00:00",
  "books": [
+  {
+   "id": "joseph-conrad-ford-madox-ford-the-inheritors",
+   "version": 1,
+   "tag": "joseph-conrad-ford-madox-ford-the-inheritors-v1",
+   "fingerprint": "dd4883e8db6e002c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/joseph-conrad-ford-madox-ford-the-inheritors-v1",
+   "date": "2026-12-17T21:33:44Z",
+   "title": "Спадкоємці",
+   "author": "Джозеф Конрад, Форд Медокс Форд",
+   "original": "Joseph Conrad, Ford Madox Ford. The Inheritors",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/joseph-conrad_ford-madox-ford/the-inheritors",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-ford-madox-ford-the-inheritors-v1/joseph-conrad-ford-madox-ford-the-inheritors.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "joseph-conrad-ford-madox-ford-the-inheritors.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-ford-madox-ford-the-inheritors-v1/joseph-conrad-ford-madox-ford-the-inheritors.uk.epub",
+     "size": 651949
+    },
+    {
+     "ext": "md",
+     "name": "joseph-conrad-ford-madox-ford-the-inheritors.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-ford-madox-ford-the-inheritors-v1/joseph-conrad-ford-madox-ford-the-inheritors.uk.md",
+     "size": 588666
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Артур Ґрейнджер, оповідач і невдаха-романіст, отримує замовлення писати профілі знаменитостей для підозрілого журналу. Під час прогулянки він зустрічає неземну жінку, яка розповідає, що походить з паралельного всесвіту, де вона бере участь у змові з метою захоплення світу. Артура захоплює її чарівність, і він поринає у світ політичних інтриг, що включають змову про колонізацію Ґренландії Великою Британією.",
+    "«Спадкоємці», опубліковані 1901 року, — це перша з трьох співпраць між Джозефом Конрадом і Фордом Медоксом Фордом. Концепцію книги та більшу частину тексту приписують Форду. Конрад виступав переважно як редактор; сам він у той час писав «Лорда Джима»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "joseph-conrad-ford-madox-ford-the-nature-of-a-cr",
    "version": 1,
