@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "ford-madox-ford-some-do-not",
-   "title": "Some Do Not …",
-   "author": "Ford Madox Ford",
-   "percent": 77
-  },
-  {
    "id": "ford-madox-ford-the-fifth-queen",
    "title": "The Fifth Queen",
    "author": "Ford Madox Ford",
-   "percent": 49
+   "percent": 77
   },
   {
    "id": "ford-madox-ford-the-good-soldier",
    "title": "The Good Soldier",
    "author": "Ford Madox Ford",
+   "percent": 73
+  },
+  {
+   "id": "ford-madox-ford-the-last-post",
+   "title": "The Last Post",
+   "author": "Ford Madox Ford",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "ford-madox-ford-the-last-post",
-   "title": "The Last Post",
-   "author": "Ford Madox Ford"
-  },
   {
    "id": "joseph-conrad-ford-madox-ford-romance",
    "title": "Romance",
@@ -171,8 +166,13 @@
    "id": "frederik-pohl-short-fiction",
    "title": "Short Fiction",
    "author": "Frederik Pohl"
+  },
+  {
+   "id": "friedrich-engels-the-condition-of-the-working-cl",
+   "title": "The Condition of the Working Class in England",
+   "author": "Friedrich Engels"
   }
  ],
- "waiting": 39,
- "generated_at": "2026-12-17T19:25:47+00:00"
+ "waiting": 38,
+ "generated_at": "2026-12-17T19:59:14+00:00"
 }
