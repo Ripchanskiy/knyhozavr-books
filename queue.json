@@ -6,27 +6,22 @@
    "id": "erskine-childers-the-riddle-of-the-sands",
    "title": "The Riddle of the Sands",
    "author": "Erskine Childers",
-   "percent": 34
+   "percent": 58
   },
   {
    "id": "etsu-inagaki-sugimoto-a-daughter-of-the-samurai",
    "title": "A Daughter of the Samurai",
    "author": "Etsu Inagaki Sugimoto",
-   "percent": 18
+   "percent": 51
   },
-  {
-   "id": "eugene-oneill-the-hairy-ape",
-   "title": "The Hairy Ape",
-   "author": "Eugene O’Neill",
-   "percent": 2
-  }
- ],
- "next": [
   {
    "id": "evelyn-underhill-practical-mysticism",
    "title": "Practical Mysticism",
-   "author": "Evelyn Underhill"
-  },
+   "author": "Evelyn Underhill",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "evelyn-waugh-decline-and-fall",
    "title": "Decline and Fall",
@@ -171,8 +166,13 @@
    "id": "frank-hamilton-cushing-zuni-folktales",
    "title": "Zuni Folktales",
    "author": "Frank Hamilton Cushing"
+  },
+  {
+   "id": "frank-norris-mcteague",
+   "title": "McTeague",
+   "author": "Frank Norris"
   }
  ],
- "waiting": 46,
- "generated_at": "2026-12-17T06:34:34+00:00"
+ "waiting": 45,
+ "generated_at": "2026-12-17T07:00:49+00:00"
 }
