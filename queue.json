@@ -6,27 +6,22 @@
    "id": "ernest-poole-his-family",
    "title": "His Family",
    "author": "Ernest Poole",
-   "percent": 38
-  },
-  {
-   "id": "ernest-shackleton-south",
-   "title": "South!",
-   "author": "Ernest Shackleton",
-   "percent": 50
+   "percent": 69
   },
   {
    "id": "ernest-thompson-seton-wild-animals-i-have-known",
    "title": "Wild Animals I Have Known",
    "author": "Ernest Thompson Seton",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 97
+  },
   {
    "id": "errico-malatesta-essays-various-translators",
    "title": "Essays",
-   "author": "Errico Malatesta"
-  },
+   "author": "Errico Malatesta",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "erskine-childers-the-riddle-of-the-sands",
    "title": "The Riddle of the Sands",
@@ -171,8 +166,13 @@
    "id": "frances-noyes-hart-the-bellamy-trial",
    "title": "The Bellamy Trial",
    "author": "Frances Noyes Hart"
+  },
+  {
+   "id": "francis-la-flesche-the-middle-five",
+   "title": "The Middle Five",
+   "author": "Francis La Flesche"
   }
  ],
- "waiting": 50,
- "generated_at": "2026-12-17T05:17:53+00:00"
+ "waiting": 49,
+ "generated_at": "2026-12-17T05:55:27+00:00"
 }
