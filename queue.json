@@ -6,27 +6,22 @@
    "id": "f-scott-fitzgerald-short-fiction",
    "title": "Short Fiction",
    "author": "F. Scott Fitzgerald",
-   "percent": 38
-  },
-  {
-   "id": "f-scott-fitzgerald-the-beautiful-and-damned",
-   "title": "The Beautiful and Damned",
-   "author": "F. Scott Fitzgerald",
-   "percent": 97
+   "percent": 39
   },
   {
    "id": "fanny-burney-evelina",
    "title": "Evelina",
    "author": "Fanny Burney",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 4
+  },
   {
    "id": "fergus-hume-the-green-mummy",
    "title": "The Green Mummy",
-   "author": "Fergus Hume"
-  },
+   "author": "Fergus Hume",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "fergus-hume-the-mystery-of-a-hansom-cab",
    "title": "The Mystery of a Hansom Cab",
@@ -171,8 +166,13 @@
    "id": "franklin-w-dixon-the-mystery-of-cabin-island",
    "title": "The Mystery of Cabin Island",
    "author": "Franklin W. Dixon"
+  },
+  {
+   "id": "franklin-w-dixon-the-secret-of-the-caves",
+   "title": "The Secret of the Caves",
+   "author": "Franklin W. Dixon"
   }
  ],
- "waiting": 50,
- "generated_at": "2026-12-17T11:58:04+00:00"
+ "waiting": 49,
+ "generated_at": "2026-12-17T12:05:12+00:00"
 }
