@@ -6,27 +6,22 @@
    "id": "emile-gaboriau-the-slaves-of-paris-charles-scrib",
    "title": "The Slaves of Paris",
    "author": "Émile Gaboriau",
-   "percent": 12
+   "percent": 28
   },
   {
    "id": "emile-zola-his-masterpiece-ernest-alfred-vizetel",
    "title": "His Masterpiece",
    "author": "Émile Zola",
-   "percent": 7
+   "percent": 46
   },
   {
-   "id": "emma-goldman-my-disillusionment-in-russia",
-   "title": "My Disillusionment in Russia",
-   "author": "Emma Goldman",
+   "id": "epictetus-discourses-george-long",
+   "title": "Discourses",
+   "author": "Epictetus",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "epictetus-discourses-george-long",
-   "title": "Discourses",
-   "author": "Epictetus"
-  },
   {
    "id": "epictetus-short-works-george-long",
    "title": "Short Works",
@@ -171,8 +166,13 @@
    "id": "ford-madox-ford-the-good-soldier",
    "title": "The Good Soldier",
    "author": "Ford Madox Ford"
+  },
+  {
+   "id": "ford-madox-ford-the-last-post",
+   "title": "The Last Post",
+   "author": "Ford Madox Ford"
   }
  ],
- "waiting": 57,
- "generated_at": "2026-12-17T00:51:29+00:00"
+ "waiting": 56,
+ "generated_at": "2026-12-17T01:39:03+00:00"
 }
