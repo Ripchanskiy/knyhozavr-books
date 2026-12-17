@@ -6,27 +6,22 @@
    "id": "emile-gaboriau-the-slaves-of-paris-charles-scrib",
    "title": "The Slaves of Paris",
    "author": "Émile Gaboriau",
-   "percent": 84
-  },
-  {
-   "id": "ernest-howard-crosby-captain-jinks-hero",
-   "title": "Captain Jinks, Hero",
-   "author": "Ernest Howard Crosby",
-   "percent": 90
+   "percent": 87
   },
   {
    "id": "ernest-poole-his-family",
    "title": "His Family",
    "author": "Ernest Poole",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 7
+  },
   {
    "id": "ernest-shackleton-south",
    "title": "South!",
-   "author": "Ernest Shackleton"
-  },
+   "author": "Ernest Shackleton",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "ernest-thompson-seton-wild-animals-i-have-known",
    "title": "Wild Animals I Have Known",
@@ -171,8 +166,13 @@
    "id": "frances-ellen-watkins-harper-iola-leroy",
    "title": "Iola Leroy",
    "author": "Frances Ellen Watkins Harper"
+  },
+  {
+   "id": "frances-ellen-watkins-harper-poetry",
+   "title": "Poetry",
+   "author": "Frances Ellen Watkins Harper"
   }
  ],
- "waiting": 52,
- "generated_at": "2026-12-17T04:29:48+00:00"
+ "waiting": 51,
+ "generated_at": "2026-12-17T04:38:31+00:00"
 }
