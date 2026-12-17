@@ -3752,6 +3752,15 @@
   "review": true,
   "tag": "frances-ellen-watkins-harper-iola-leroy-v1"
  },
+ "frances-ellen-watkins-harper-poetry": {
+  "bytes": 730157,
+  "chapters": 1,
+  "date": "2026-12-17",
+  "fingerprint": "3898e9356af36864",
+  "rel": "frances-ellen-watkins-harper/poetry",
+  "review": true,
+  "tag": "frances-ellen-watkins-harper-poetry-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
