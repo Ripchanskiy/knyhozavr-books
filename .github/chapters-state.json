@@ -3500,6 +3500,15 @@
   "review": true,
   "tag": "ernest-howard-crosby-captain-jinks-hero-v1"
  },
+ "ernest-poole-his-family": {
+  "bytes": 3052330,
+  "chapters": 44,
+  "date": "2026-12-17",
+  "fingerprint": "d8fd85dba35d23d0",
+  "rel": "ernest-poole/his-family",
+  "review": true,
+  "tag": "ernest-poole-his-family-v1"
+ },
  "ernest-shackleton-south": {
   "bytes": 2982870,
   "chapters": 21,
