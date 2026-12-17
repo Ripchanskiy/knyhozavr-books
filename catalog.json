@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T09:11:55+00:00",
+ "generated_at": "2026-12-17T09:12:42+00:00",
  "books": [
   {
    "id": "evelyn-waugh-decline-and-fall",
@@ -5229,7 +5229,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-wallace-the-three-just-men-v1",
    "date": "2026-12-14T12:35:42Z",
    "title": "Троє справедливих чоловіків",
-   "author": "Едґар Воллес",
+   "author": "Едгар Воллес",
    "original": "Edgar Wallace. The Three Just Men",
    "models": "MamayLM 27B",
    "reviewed": 0,
