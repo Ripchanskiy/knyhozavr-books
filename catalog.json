@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T09:09:29+00:00",
+ "generated_at": "2026-12-17T09:09:58+00:00",
  "books": [
   {
    "id": "evelyn-waugh-decline-and-fall",
@@ -3073,7 +3073,7 @@
    "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edgar-wallace-kate-plus-10-v1",
    "date": "2026-12-15T13:09:19Z",
    "title": "Кейт плюс 10",
-   "author": "Едґар Воллес",
+   "author": "Едгар Воллес",
    "original": "Edgar Wallace. Kate Plus 10",
    "models": "MamayLM 27B",
    "reviewed": 0,
