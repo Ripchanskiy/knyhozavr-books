@@ -3617,6 +3617,15 @@
   "review": true,
   "tag": "f-scott-fitzgerald-this-side-of-paradise-v1"
  },
+ "fanny-burney-evelina": {
+  "bytes": 5426772,
+  "chapters": 86,
+  "date": "2026-12-17",
+  "fingerprint": "ec13a65ede2119a5",
+  "rel": "fanny-burney/evelina",
+  "review": true,
+  "tag": "fanny-burney-evelina-v1"
+ },
  "fergus-hume-the-green-mummy": {
   "bytes": 2367666,
   "chapters": 27,
