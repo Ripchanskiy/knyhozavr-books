@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T23:19:33+00:00",
+ "generated_at": "2026-12-17T23:38:48+00:00",
  "books": [
+  {
+   "id": "francis-la-flesche-the-middle-five",
+   "version": 1,
+   "tag": "francis-la-flesche-the-middle-five-v1",
+   "fingerprint": "9a2ab4d16d7b9f4e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/francis-la-flesche-the-middle-five-v1",
+   "date": "2026-12-17T23:38:47Z",
+   "title": "Середня п'ятірка",
+   "author": "Френсіс Ла Флеш",
+   "original": "Francis La Flesche. The Middle Five",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/francis-la-flesche/the-middle-five",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/francis-la-flesche-the-middle-five-v1/francis-la-flesche-the-middle-five.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "francis-la-flesche-the-middle-five.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/francis-la-flesche-the-middle-five-v1/francis-la-flesche-the-middle-five.uk.epub",
+     "size": 999910
+    },
+    {
+     "ext": "md",
+     "name": "francis-la-flesche-the-middle-five.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/francis-la-flesche-the-middle-five-v1/francis-la-flesche-the-middle-five.uk.md",
+     "size": 394759
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Середня п’ятірка», написана етнологом з племені омаха Френсісом Ла Флешем, — це серія замальовок, що зображують дитинство Ла Флеша, яке він провів на резервації омаха та відвідував пресвітеріанську місіонерську школу. Книга, видана 1909 року, змальовує як культурні конфлікти, що виникають через асиміляторський характер місіонерської школи, так і юнацькі витівки Френка (молодшого «я» Ла Флеша), Браша, Едвіна, Воррена та Лестера, які разом складають головну банду школярів, названу «Середня п’ятірка».",
+    "Як і оповідання Зіткали-Ша «Шкільні дні індіанської дівчинки» з «Американських індіанських історій», «Середня п’ятірка» зображує життя в американській індіанській школі-інтернаті, але події відбуваються значно ближче до резервації, тому в книзі показано взаємодію між місіонерською школою та життям у резервації. Її вважають класичним твором літератури корінних американців і часто призначають для читання в класах як яскравий звіт з перших рук про життя корінних народів у XIX столітті."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "francisco-de-quevedo-pablo-de-segovia-the-spanis",
    "version": 1,
