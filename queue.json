@@ -6,19 +6,19 @@
    "id": "f-scott-fitzgerald-short-fiction",
    "title": "Short Fiction",
    "author": "F. Scott Fitzgerald",
-   "percent": 52
+   "percent": 64
   },
   {
    "id": "fanny-burney-evelina",
    "title": "Evelina",
    "author": "Fanny Burney",
-   "percent": 37
+   "percent": 69
   },
   {
    "id": "fergus-hume-the-green-mummy",
    "title": "The Green Mummy",
    "author": "Fergus Hume",
-   "percent": 49
+   "percent": 95
   }
  ],
  "next": [
@@ -174,5 +174,5 @@
   }
  ],
  "waiting": 49,
- "generated_at": "2026-12-17T13:08:49+00:00"
+ "generated_at": "2026-12-17T14:08:51+00:00"
 }
