@@ -3509,6 +3509,15 @@
   "review": true,
   "tag": "ernest-shackleton-south-v1"
  },
+ "ernest-thompson-seton-wild-animals-i-have-known": {
+  "bytes": 1112180,
+  "chapters": 9,
+  "date": "2026-12-17",
+  "fingerprint": "f60de4c925852610",
+  "rel": "ernest-thompson-seton/wild-animals-i-have-known",
+  "review": true,
+  "tag": "ernest-thompson-seton-wild-animals-i-have-known-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
