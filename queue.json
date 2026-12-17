@@ -6,27 +6,22 @@
    "id": "emile-gaboriau-the-slaves-of-paris-charles-scrib",
    "title": "The Slaves of Paris",
    "author": "Émile Gaboriau",
-   "percent": 60
-  },
-  {
-   "id": "epictetus-discourses-george-long",
-   "title": "Discourses",
-   "author": "Epictetus",
-   "percent": 95
+   "percent": 61
   },
   {
    "id": "ernest-bramah-kai-lungs-golden-hours",
    "title": "Kai Lung’s Golden Hours",
    "author": "Ernest Bramah",
+   "percent": 7
+  },
+  {
+   "id": "ernest-howard-crosby-captain-jinks-hero",
+   "title": "Captain Jinks, Hero",
+   "author": "Ernest Howard Crosby",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "ernest-howard-crosby-captain-jinks-hero",
-   "title": "Captain Jinks, Hero",
-   "author": "Ernest Howard Crosby"
-  },
   {
    "id": "ernest-poole-his-family",
    "title": "His Family",
@@ -171,8 +166,13 @@
    "id": "joseph-conrad-ford-madox-ford-the-inheritors",
    "title": "The Inheritors",
    "author": "Joseph Conrad, Ford Madox Ford"
+  },
+  {
+   "id": "joseph-conrad-ford-madox-ford-the-nature-of-a-cr",
+   "title": "The Nature of a Crime",
+   "author": "Joseph Conrad, Ford Madox Ford"
   }
  ],
- "waiting": 54,
- "generated_at": "2026-12-17T03:15:32+00:00"
+ "waiting": 53,
+ "generated_at": "2026-12-17T03:20:31+00:00"
 }
