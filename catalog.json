@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-16T22:04:58+00:00",
+ "generated_at": "2026-12-17T00:15:18+00:00",
  "books": [
+  {
+   "id": "emile-gaboriau-the-lerouge-case-vizetelly-and-co",
+   "version": 1,
+   "tag": "emile-gaboriau-the-lerouge-case-vizetelly-and-co-v1",
+   "fingerprint": "ed41187eeacb9333",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/emile-gaboriau-the-lerouge-case-vizetelly-and-co-v1",
+   "date": "2026-12-17T00:15:18Z",
+   "title": "Справа Леружа",
+   "author": "Еміль Ґаборіо",
+   "original": "Émile Gaboriau. The Lerouge Case",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/emile-gaboriau/the-lerouge-case/vizetelly-and-company",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/emile-gaboriau-the-lerouge-case-vizetelly-and-co-v1/emile-gaboriau-the-lerouge-case-vizetelly-and-co.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "emile-gaboriau-the-lerouge-case-vizetelly-and-co.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/emile-gaboriau-the-lerouge-case-vizetelly-and-co-v1/emile-gaboriau-the-lerouge-case-vizetelly-and-co.uk.epub",
+     "size": 864977
+    },
+    {
+     "ext": "md",
+     "name": "emile-gaboriau-the-lerouge-case-vizetelly-and-co.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/emile-gaboriau-the-lerouge-case-vizetelly-and-co-v1/emile-gaboriau-the-lerouge-case-vizetelly-and-co.uk.md",
+     "size": 1161051
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Вважається багатьма першим детективним романом, «Справа Леружа» (також відома як «Вдова Леруж») знайомить нас із паном Лекоком (пізніше інспектором Лекоком), колишнім «запеклим злочинцем», який стає поліцейським. Еміль Ґаборіо створив образ Лекока, принаймні частково, на основі реальної особи — злочинця, який став поліцейським, Ежена Відока, котрий згодом очолив Сюрете. У цій першій книзі Лекок відіграє відносно невелику роль, основну частину розслідування здійснює наставник Лекока Табаре, детектив-аматор.",
+    "Ґаборіо таким чином одночасно представляє і поліцейського детектива, і детектива-аматора. Багато атрибутів, які тепер сприймаються як належне в детективній царині, започатковані Ґаборіо та Лекоком — гіперувага до деталей, майстерність перевдягань, аматори-«агенти», які допомагають детективу, та згадані вище детективи-аматори, які допомагають і часом перевершують поліцейських.",
+    "Романи Ґаборіо про Лекока мали шалений успіх, аж поки не з’явився інший детектив-аматор на ім’я Голмс. Голмс навіть коментує Лекока у «Етюді в багряних тонах», називаючи його «нікчемним невдахою» у відповідь на запитання доктора Вотсона. Проте, очевидно, що Артур Конан Дойл зазнав впливу Ґаборіо та Лекока, адже багато рис Голмса можна побачити вперше саме в Лекоку."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "emile-gaboriau-file-no-113-james-r-osgood-and-co",
    "version": 1,
