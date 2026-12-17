@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T04:38:23+00:00",
+ "generated_at": "2026-12-17T05:17:46+00:00",
  "books": [
+  {
+   "id": "emile-gaboriau-the-slaves-of-paris-charles-scrib",
+   "version": 1,
+   "tag": "emile-gaboriau-the-slaves-of-paris-charles-scrib-v1",
+   "fingerprint": "228a7abf9032fdab",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/emile-gaboriau-the-slaves-of-paris-charles-scrib-v1",
+   "date": "2026-12-17T05:17:45Z",
+   "title": "Раби Парижа",
+   "author": "Еміль Ґаборіо",
+   "original": "Émile Gaboriau. The Slaves of Paris",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/emile-gaboriau/the-slaves-of-paris/charles-scribners-sons",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/emile-gaboriau-the-slaves-of-paris-charles-scrib-v1/emile-gaboriau-the-slaves-of-paris-charles-scrib.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "emile-gaboriau-the-slaves-of-paris-charles-scrib.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/emile-gaboriau-the-slaves-of-paris-charles-scrib-v1/emile-gaboriau-the-slaves-of-paris-charles-scrib.uk.epub",
+     "size": 1390250
+    },
+    {
+     "ext": "md",
+     "name": "emile-gaboriau-the-slaves-of-paris-charles-scrib.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/emile-gaboriau-the-slaves-of-paris-charles-scrib-v1/emile-gaboriau-the-slaves-of-paris-charles-scrib.uk.md",
+     "size": 1856713
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У цьому, передостанньому романі про Лекока, сам Лекок з’являється лише в останніх розділах книги. Фактично, особистість головних героїв залишається неясною майже до середини. Проте їхньої відсутності не відчувається, адже антагоністами є група шантажистів із вичерпною винахідливістю та обізнаністю, і розплутування гри, яку вони ведуть із кількома шляхетними панами та дамами, захоплює всі твої розумові здібності протягом більшої частини книги.",
+    "Юнацьке кохання, старе кохання, заборонене кохання, втрачене кохання, а також пара зниклих безвісти: яка кінцева мета шантажистів? Чи встигне Лекок розгадати її вчасно? Названий «французьким сенсаційним» у свій час, останній випадок Лекока й досі вражає."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "ernest-howard-crosby-captain-jinks-hero",
    "version": 1,
