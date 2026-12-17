@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T07:00:42+00:00",
+ "generated_at": "2026-12-17T07:16:36+00:00",
  "books": [
+  {
+   "id": "evelyn-underhill-practical-mysticism",
+   "version": 1,
+   "tag": "evelyn-underhill-practical-mysticism-v1",
+   "fingerprint": "46986a2bb3dcdd42",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/evelyn-underhill-practical-mysticism-v1",
+   "date": "2026-12-17T07:16:36Z",
+   "title": "Практична містика",
+   "author": "Евелін Андергілл",
+   "original": "Evelyn Underhill. Practical Mysticism",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/evelyn-underhill/practical-mysticism",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/evelyn-underhill-practical-mysticism-v1/evelyn-underhill-practical-mysticism.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "evelyn-underhill-practical-mysticism.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/evelyn-underhill-practical-mysticism-v1/evelyn-underhill-practical-mysticism.uk.epub",
+     "size": 596280
+    },
+    {
+     "ext": "md",
+     "name": "evelyn-underhill-practical-mysticism.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/evelyn-underhill-practical-mysticism-v1/evelyn-underhill-practical-mysticism.uk.md",
+     "size": 333846
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Дивовижно актуальна й під виглядом «християнського містицизму» Евелін Андергілл у 1914 році описує те, що сьогодні цілком можна було б назвати «світською усвідомленістю». Евелін Андергілл не надто послуговується християнською термінологією, віддаючи перевагу словам, які можна вважати «нью-ейджівськими». Якщо не зважати на термінологію, «Практичний містицизм» дозволяє кожному досліджувати містичні аспекти власного світогляду, не зраджуючи своїх попередніх глибоко вкорінених переконань.",
+    "«Практичний містицизм» не є посібником з містичної практики, хоча й містить деякі корисні поради. Натомість він дає вступ і виправдання для достатньо вмотивованих; тих, хто бачить (або хоче бачити) світ по-іншому."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "eugene-oneill-the-hairy-ape",
    "version": 1,
