@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T09:30:15+00:00",
+ "generated_at": "2026-12-18T09:42:07+00:00",
  "books": [
+  {
+   "id": "frederick-douglass-narrative-of-the-life-of-fred",
+   "version": 1,
+   "tag": "frederick-douglass-narrative-of-the-life-of-fred-v1",
+   "fingerprint": "50f0f2d63f68f189",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/frederick-douglass-narrative-of-the-life-of-fred-v1",
+   "date": "2026-12-18T09:42:06Z",
+   "title": "Розповідь про життя Фредеріка Дуґласа",
+   "author": "Фредерік Дуґлас",
+   "original": "Frederick Douglass. Narrative of the Life of Frederick Douglass",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/frederick-douglass/narrative-of-the-life-of-frederick-douglass",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frederick-douglass-narrative-of-the-life-of-fred-v1/frederick-douglass-narrative-of-the-life-of-fred.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "frederick-douglass-narrative-of-the-life-of-fred.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frederick-douglass-narrative-of-the-life-of-fred-v1/frederick-douglass-narrative-of-the-life-of-fred.uk.epub",
+     "size": 442151
+    },
+    {
+     "ext": "md",
+     "name": "frederick-douglass-narrative-of-the-life-of-fred.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frederick-douglass-narrative-of-the-life-of-fred-v1/frederick-douglass-narrative-of-the-life-of-fred.uk.md",
+     "size": 386083
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Розповідь про життя Фредеріка Дуґласа» була написана 1845 року, через сім років після втечі Дуґласа з рабства, і є першою з трьох його автобіографій. У ній висвітлено його життя як раба, коли він терпів батоги наглядачів і безнадійність свого становища, аж до втечі на північ і прибуття до Нью-Бедфорда, штат Массачусетс. Жорстокості, свідком яких він був, і його поступово зростаюче прагнення до свободи представлені у тій яскравій мові, якою він уже був відомий у своїх виступах проти рабства.",
+    "Красномовство промов Дуґласа змусило деяких скептиків засумніватися в його правдивості, вважаючи, що колишній раб без освіти ніколи не міг би говорити так добре. Отже, частково його мотивацією для написання книги було розвіяти цю підозру та надати повнішу історію, ніж це було можливо в його лекціях. Аболіціоністи Вільям Ллойд Ґаррісон і Венделл Філліпс надали передмови, які підтверджували правдивість слів Дуґласа.",
+    "Книга одразу стала бестселером. Слава принесла Дуґласу небезпеку, і невдовзі після публікації книги він відплив до Англії, щоб уникнути затримання як втікача-раба. Він провів два роки, подорожуючи та виступаючи з лекціями у Великій Британії та Ірландії, перш ніж повернутися до Америки, щоб продовжити свою аболіціоністську діяльність. Англійські прихильники зібрали кошти, щоб викупити його свободу в колишнього господаря.",
+    "Жанр оповіді про рабство — це автобіографічний жанр, написаний втікачами-рабами про їхнє життя в неволі. Оповіді про рабство не лише сприяли аболіціонізму, надаючи безпосередні докази жорстокості та лицемірства рабовласників, але й дозволяли афроамериканцям виражати себе як розумних, красномовних особистостей, гідних поваги та свободи. «Оповідь про життя Фредеріка Дуґласа» є, мабуть, найважливішим прикладом цього жанру, з огляду на її літературні якості та вплив на аболіціоністський рух."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "franklin-w-dixon-the-tower-treasure",
    "version": 1,
