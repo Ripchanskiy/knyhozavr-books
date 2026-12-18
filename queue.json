@@ -6,33 +6,28 @@
    "id": "frederick-rolfe-hadrian-the-seventh",
    "title": "Hadrian the Seventh",
    "author": "Frederick Rolfe",
-   "percent": 40
-  },
-  {
-   "id": "frederik-pohl-c-m-kornbluth-search-the-sky",
-   "title": "Search the Sky",
-   "author": "Frederik Pohl, C. M. Kornbluth",
-   "percent": 60
+   "percent": 65
   },
   {
    "id": "frederik-pohl-short-fiction",
    "title": "Short Fiction",
    "author": "Frederik Pohl",
-   "percent": 16
+   "percent": 31
   },
   {
    "id": "friedrich-engels-the-condition-of-the-working-cl",
    "title": "The Condition of the Working Class in England",
    "author": "Friedrich Engels",
+   "percent": 53
+  },
+  {
+   "id": "freeman-wills-crofts-inspector-frenchs-greatest",
+   "title": "Inspector French’s Greatest Case",
+   "author": "Freeman Wills Crofts",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "freeman-wills-crofts-inspector-frenchs-greatest",
-   "title": "Inspector French’s Greatest Case",
-   "author": "Freeman Wills Crofts"
-  },
   {
    "id": "freeman-wills-crofts-the-box-office-murders",
    "title": "The Box Office Murders",
@@ -177,8 +172,13 @@
    "id": "george-barr-mccutcheon-brewsters-millions",
    "title": "Brewster’s Millions",
    "author": "George Barr McCutcheon"
+  },
+  {
+   "id": "george-bernard-shaw-arms-and-the-man",
+   "title": "Arms and the Man",
+   "author": "George Bernard Shaw"
   }
  ],
- "waiting": 81,
- "generated_at": "2026-12-18T10:16:01+00:00"
+ "waiting": 80,
+ "generated_at": "2026-12-18T10:48:21+00:00"
 }
