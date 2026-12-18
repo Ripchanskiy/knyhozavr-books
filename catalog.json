@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T20:15:42+00:00",
+ "generated_at": "2026-12-18T20:25:59+00:00",
  "books": [
+  {
+   "id": "g-k-chesterton-the-man-who-was-thursday",
+   "version": 1,
+   "tag": "g-k-chesterton-the-man-who-was-thursday-v1",
+   "fingerprint": "f34717ae61c7603e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/g-k-chesterton-the-man-who-was-thursday-v1",
+   "date": "2026-12-18T20:25:58Z",
+   "title": "Чоловік, що був Четвергом",
+   "author": "Г. К. Честертон",
+   "original": "G. K. Chesterton. The Man Who Was Thursday",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив",
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/g-k-chesterton/the-man-who-was-thursday",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-k-chesterton-the-man-who-was-thursday-v1/g-k-chesterton-the-man-who-was-thursday.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "g-k-chesterton-the-man-who-was-thursday.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-k-chesterton-the-man-who-was-thursday-v1/g-k-chesterton-the-man-who-was-thursday.uk.epub",
+     "size": 818427
+    },
+    {
+     "ext": "md",
+     "name": "g-k-chesterton-the-man-who-was-thursday.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-k-chesterton-the-man-who-was-thursday-v1/g-k-chesterton-the-man-who-was-thursday.uk.md",
+     "size": 563675
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Іноді цю книжку називають захопливою, іноді — комічною, а іноді — метафізичною або духовною. «Людина, що була Четвергом», мабуть, трохи від кожного. Розповідь починається з того, що поліцейський під прикриттям проникає в таємничу анархістську групу. З розвитком сюжету події стають дедалі комічнішими та неймовірнішими, а згодом перетворюються на своєрідний абстрактний, сновидний стан. Наповнена християнською алегорією, «Четверг» — це блискуче, захопливе дослідження боротьби добра зі злом і теології крізь призму пригод, дотепності та сюрреалізму."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "g-k-chesterton-the-incredulity-of-father-brown",
    "version": 1,
