@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T16:22:46+00:00",
+ "generated_at": "2026-12-18T17:31:46+00:00",
  "books": [
+  {
+   "id": "g-a-henty-beric-the-briton",
+   "version": 1,
+   "tag": "g-a-henty-beric-the-briton-v1",
+   "fingerprint": "315bc59b01abf565",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/g-a-henty-beric-the-briton-v1",
+   "date": "2026-12-18T17:31:46Z",
+   "title": "Берик Британець",
+   "author": "Ґ. А. Генрі",
+   "original": "G. A. Henty. Beric the Briton",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/g-a-henty/beric-the-briton",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-a-henty-beric-the-briton-v1/g-a-henty-beric-the-briton.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "g-a-henty-beric-the-briton.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-a-henty-beric-the-briton-v1/g-a-henty-beric-the-briton.uk.epub",
+     "size": 807411
+    },
+    {
+     "ext": "md",
+     "name": "g-a-henty-beric-the-briton.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-a-henty-beric-the-briton-v1/g-a-henty-beric-the-briton.uk.md",
+     "size": 1315674
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Берік — молодий британець, якого римляни беруть у заручники, щоб забезпечити покору його племені. Перебуваючи в полоні, він вивчає латинську мову та римську культуру, історію й військову тактику.",
+    "Після звільнення він стає вождем свого племені та бере участь у кількох битвах проти римлян у Британії та Італії, де з великим успіхом використовує знання, здобуті в полоні.",
+    "Події розгортаються в часи римського вторгнення до Британії. У своїх пригодах Берік зустрічається з відомими історичними постатями, як-от Боудіка та імператор Нерон, а також з іншими особливостями епохи, зокрема з раннім християнством та ареною гладіаторів."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "fritz-leiber-the-big-time",
    "version": 1,
