@@ -3959,6 +3959,15 @@
   "review": true,
   "tag": "frederik-pohl-plague-of-pythons-v1"
  },
+ "friedrich-engels-the-condition-of-the-working-cl": {
+  "bytes": 2471460,
+  "chapters": 16,
+  "date": "2026-12-18",
+  "fingerprint": "27eba6f039894247",
+  "rel": "friedrich-engels/the-condition-of-the-working-class-in-england",
+  "review": true,
+  "tag": "friedrich-engels-the-condition-of-the-working-cl-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
