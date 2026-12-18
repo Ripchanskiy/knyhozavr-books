@@ -6,27 +6,28 @@
    "id": "franklin-w-dixon-the-shore-road-mystery",
    "title": "The Shore Road Mystery",
    "author": "Franklin W. Dixon",
-   "percent": 17
+   "percent": 31
   },
   {
    "id": "franklin-w-dixon-the-tower-treasure",
    "title": "The Tower Treasure",
    "author": "Franklin W. Dixon",
-   "percent": 1
+   "percent": 0
   },
   {
    "id": "fred-m-white-the-midnight-guest",
    "title": "The Midnight Guest",
    "author": "Fred M. White",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 18
+  },
   {
    "id": "frederic-mistral-mireio-harriet-waters-preston",
    "title": "Mirèio",
-   "author": "Frédéric Mistral"
-  },
+   "author": "Frédéric Mistral",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "frederick-douglass-narrative-of-the-life-of-fred",
    "title": "Narrative of the Life of Frederick Douglass",
@@ -98,6 +99,6 @@
    "author": "Freeman Wills Crofts"
   }
  ],
- "waiting": 15,
- "generated_at": "2026-12-18T08:04:34+00:00"
+ "waiting": 14,
+ "generated_at": "2026-12-18T08:17:47+00:00"
 }
