@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T08:04:09+00:00",
+ "generated_at": "2026-12-18T08:04:22+00:00",
  "books": [
+  {
+   "id": "franklin-w-dixon-the-secret-of-the-old-mill",
+   "version": 1,
+   "tag": "franklin-w-dixon-the-secret-of-the-old-mill-v1",
+   "fingerprint": "04a535af14b16cdd",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/franklin-w-dixon-the-secret-of-the-old-mill-v1",
+   "date": "2026-12-18T08:04:22Z",
+   "title": "Таємниця старого млина",
+   "author": "Френклін В. Діксон",
+   "original": "Franklin W. Dixon. The Secret of the Old Mill",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив",
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/franklin-w-dixon/the-secret-of-the-old-mill",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/franklin-w-dixon-the-secret-of-the-old-mill-v1/franklin-w-dixon-the-secret-of-the-old-mill.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "franklin-w-dixon-the-secret-of-the-old-mill.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/franklin-w-dixon-the-secret-of-the-old-mill-v1/franklin-w-dixon-the-secret-of-the-old-mill.uk.epub",
+     "size": 601857
+    },
+    {
+     "ext": "md",
+     "name": "franklin-w-dixon-the-secret-of-the-old-mill.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/franklin-w-dixon-the-secret-of-the-old-mill-v1/franklin-w-dixon-the-secret-of-the-old-mill.uk.md",
+     "size": 382855
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Під час прогулянки сільською місцевістю брати Гарді та їхні друзі дізнаються, що покинутий млин нещодавно отримав нових власників. Коли хлопці йдуть подивитися, нові власники заявляють, що виробляють новий продукт для сніданку, відповідають на кілька запитань, а потім проганяють хлопців. Але цього достатньо, щоб брати Гарді запідозрили недобре. Чи можна довіряти цим чоловікам? Чи вони просто буркотливі науковці, чи приховують якусь темну таємницю?",
+    "Це третя книга серії про братів Гарді, вперше опублікована 1927 року. Її було переписано 1962 року; ця електронна книга містить оригінальний текст 1927 року."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "franklin-w-dixon-the-secret-of-the-caves",
    "version": 1,
