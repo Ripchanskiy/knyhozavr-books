@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T20:49:15+00:00",
+ "generated_at": "2026-12-18T20:54:34+00:00",
  "books": [
+  {
+   "id": "g-k-chesterton-whats-wrong-with-the-world",
+   "version": 1,
+   "tag": "g-k-chesterton-whats-wrong-with-the-world-v1",
+   "fingerprint": "f929d380a3a892e3",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/g-k-chesterton-whats-wrong-with-the-world-v1",
+   "date": "2026-12-18T20:54:34Z",
+   "title": "Що не так зі світом",
+   "author": "Г. К. Честертон",
+   "original": "G. K. Chesterton. What’s Wrong with the World",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/g-k-chesterton/whats-wrong-with-the-world",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-k-chesterton-whats-wrong-with-the-world-v1/g-k-chesterton-whats-wrong-with-the-world.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "g-k-chesterton-whats-wrong-with-the-world.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-k-chesterton-whats-wrong-with-the-world-v1/g-k-chesterton-whats-wrong-with-the-world.uk.epub",
+     "size": 709913
+    },
+    {
+     "ext": "md",
+     "name": "g-k-chesterton-whats-wrong-with-the-world.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-k-chesterton-whats-wrong-with-the-world-v1/g-k-chesterton-whats-wrong-with-the-world.uk.md",
+     "size": 595830
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У книзі «Що не так зі світом» Ґ. К. Честертон критикує сучасні суспільні погляди на власність, імперіалізм, освіту та сімейне життя. Він вважав, що як нестримний капіталізм, так і соціалізм руйнують суспільство, розбивають сім’ї та тримають бідних у злиднях. Він виступає за ширший розподіл як власності, так і політичної влади, філософію, яка стала відомою як «дистрибутизм», і провідними прихильниками якої стали Честертон та його друг Гілер Беллок.",
+    "Хоча ця книга була написана 1910 року, багато питань, які порушує Честертон, як-от володіння житлом, державна освіта та руйнування демократії, залишаються важливими суспільними проблемами й сьогодні."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "g-k-chesterton-the-napoleon-of-notting-hill",
    "version": 1,
