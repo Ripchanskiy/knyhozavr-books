@@ -6,33 +6,28 @@
    "id": "geoffrey-chaucer-the-canterbury-tales",
    "title": "The Canterbury Tales",
    "author": "Geoffrey Chaucer",
-   "percent": 31
-  },
-  {
-   "id": "george-barr-mccutcheon-brewsters-millions",
-   "title": "Brewster’s Millions",
-   "author": "George Barr McCutcheon",
-   "percent": 95
+   "percent": 33
   },
   {
    "id": "george-bernard-shaw-back-to-methuselah",
    "title": "Back to Methuselah",
    "author": "George Bernard Shaw",
-   "percent": 24
+   "percent": 27
   },
   {
    "id": "george-bernard-shaw-candida",
    "title": "Candida",
    "author": "George Bernard Shaw",
+   "percent": 12
+  },
+  {
+   "id": "george-bernard-shaw-fannys-first-play",
+   "title": "Fanny’s First Play",
+   "author": "George Bernard Shaw",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "george-bernard-shaw-fannys-first-play",
-   "title": "Fanny’s First Play",
-   "author": "George Bernard Shaw"
-  },
   {
    "id": "george-bernard-shaw-getting-married",
    "title": "Getting Married",
@@ -177,8 +172,13 @@
    "id": "george-macdonald-short-fiction",
    "title": "Short Fiction",
    "author": "George MacDonald"
+  },
+  {
+   "id": "george-macdonald-the-portent",
+   "title": "The Portent",
+   "author": "George MacDonald"
   }
  ],
- "waiting": 48,
- "generated_at": "2026-12-18T23:07:27+00:00"
+ "waiting": 47,
+ "generated_at": "2026-12-18T23:11:50+00:00"
 }
