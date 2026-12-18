@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "g-k-chesterton-the-incredulity-of-father-brown",
-   "title": "The Incredulity of Father Brown",
-   "author": "G. K. Chesterton",
-   "percent": 75
-  },
-  {
    "id": "g-k-chesterton-the-man-who-was-thursday",
    "title": "The Man Who Was Thursday",
    "author": "G. K. Chesterton",
-   "percent": 62
+   "percent": 86
   },
   {
    "id": "g-k-chesterton-the-napoleon-of-notting-hill",
    "title": "The Napoleon of Notting Hill",
    "author": "G. K. Chesterton",
-   "percent": 19
+   "percent": 46
   },
   {
    "id": "g-k-chesterton-the-secret-of-father-brown",
    "title": "The Secret of Father Brown",
    "author": "G. K. Chesterton",
+   "percent": 25
+  },
+  {
+   "id": "g-k-chesterton-the-wisdom-of-father-brown",
+   "title": "The Wisdom of Father Brown",
+   "author": "G. K. Chesterton",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "g-k-chesterton-the-wisdom-of-father-brown",
-   "title": "The Wisdom of Father Brown",
-   "author": "G. K. Chesterton"
-  },
   {
    "id": "g-k-chesterton-whats-wrong-with-the-world",
    "title": "What’s Wrong with the World",
@@ -177,8 +172,13 @@
    "id": "george-eliot-silas-marner",
    "title": "Silas Marner",
    "author": "George Eliot"
+  },
+  {
+   "id": "george-eliot-the-mill-on-the-floss",
+   "title": "The Mill on the Floss",
+   "author": "George Eliot"
   }
  ],
- "waiting": 58,
- "generated_at": "2026-12-18T19:59:25+00:00"
+ "waiting": 57,
+ "generated_at": "2026-12-18T20:15:52+00:00"
 }
