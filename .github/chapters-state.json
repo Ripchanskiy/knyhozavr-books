@@ -4211,6 +4211,15 @@
   "review": true,
   "tag": "g-k-chesterton-whats-wrong-with-the-world-v1"
  },
+ "gaston-leroux-the-mystery-of-the-yellow-room-bre": {
+  "bytes": 2170386,
+  "chapters": 29,
+  "date": "2026-12-18",
+  "fingerprint": "2f6734527549c030",
+  "rel": "gaston-leroux/the-mystery-of-the-yellow-room",
+  "review": true,
+  "tag": "gaston-leroux-the-mystery-of-the-yellow-room-bre-v1"
+ },
  "geoffrey-dennis-the-end-of-the-world": {
   "bytes": 1240394,
   "chapters": 17,
