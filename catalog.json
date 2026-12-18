@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T21:06:37+00:00",
+ "generated_at": "2026-12-18T21:20:31+00:00",
  "books": [
+  {
+   "id": "g-k-chesterton-the-wisdom-of-father-brown",
+   "version": 1,
+   "tag": "g-k-chesterton-the-wisdom-of-father-brown-v1",
+   "fingerprint": "316184855c7a236d",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/g-k-chesterton-the-wisdom-of-father-brown-v1",
+   "date": "2026-12-18T21:20:31Z",
+   "title": "Мудрість отця Брауна",
+   "author": "Г. К. Честертон",
+   "original": "G. K. Chesterton. The Wisdom of Father Brown",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/g-k-chesterton/the-wisdom-of-father-brown",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-k-chesterton-the-wisdom-of-father-brown-v1/g-k-chesterton-the-wisdom-of-father-brown.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "g-k-chesterton-the-wisdom-of-father-brown.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-k-chesterton-the-wisdom-of-father-brown-v1/g-k-chesterton-the-wisdom-of-father-brown.uk.epub",
+     "size": 1255240
+    },
+    {
+     "ext": "md",
+     "name": "g-k-chesterton-the-wisdom-of-father-brown.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-k-chesterton-the-wisdom-of-father-brown-v1/g-k-chesterton-the-wisdom-of-father-brown.uk.md",
+     "size": 703954
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Отець Браун, католицький священник, що розкриває злочини, герой Г. К. Честертона, повертається в цій другій збірці оповідань про отця Брауна.",
+    "У цій збірці до Брауна приєднується його помічник, колишній архізлочинець Фламбо. Браун безпосередньо бере участь у розслідуваннях рідше, ніж у «Невинності отця Брауна», і в кількох оповіданнях навіть немає вбивства. Попри це, кожне з них містить розв’язання таємниці Брауном, який використовує свою характерну проникливість у людську природу та мораль.",
+    "Оповідання цієї збірки спочатку публікувалися в різних серіалах, зокрема в журналах McClure’s Magazine і The Pall Mall Magazine. Честертон розташував їх у цій збірці майже в порядку публікації."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "g-k-chesterton-the-secret-of-father-brown",
    "version": 1,
