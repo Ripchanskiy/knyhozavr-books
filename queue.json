@@ -6,33 +6,28 @@
    "id": "fritz-leiber-short-fiction",
    "title": "Short Fiction",
    "author": "Fritz Leiber",
-   "percent": 96
-  },
-  {
-   "id": "g-k-chesterton-manalive",
-   "title": "Manalive",
-   "author": "G. K. Chesterton",
-   "percent": 90
+   "percent": 98
   },
   {
    "id": "g-k-chesterton-the-club-of-queer-trades",
    "title": "The Club of Queer Trades",
    "author": "G. K. Chesterton",
-   "percent": 7
+   "percent": 17
   },
   {
    "id": "g-k-chesterton-the-everlasting-man",
    "title": "The Everlasting Man",
    "author": "G. K. Chesterton",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 15
+  },
   {
    "id": "g-k-chesterton-the-incredulity-of-father-brown",
    "title": "The Incredulity of Father Brown",
-   "author": "G. K. Chesterton"
-  },
+   "author": "G. K. Chesterton",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "g-k-chesterton-the-man-who-was-thursday",
    "title": "The Man Who Was Thursday",
@@ -177,8 +172,13 @@
    "id": "george-du-maurier-trilby",
    "title": "Trilby",
    "author": "George du Maurier"
+  },
+  {
+   "id": "george-eliot-daniel-deronda",
+   "title": "Daniel Deronda",
+   "author": "George Eliot"
   }
  ],
- "waiting": 62,
- "generated_at": "2026-12-18T19:05:15+00:00"
+ "waiting": 61,
+ "generated_at": "2026-12-18T19:11:13+00:00"
 }
