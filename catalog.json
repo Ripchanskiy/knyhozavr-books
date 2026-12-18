@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T15:50:06+00:00",
+ "generated_at": "2026-12-18T16:22:46+00:00",
  "books": [
+  {
+   "id": "fritz-leiber-the-big-time",
+   "version": 1,
+   "tag": "fritz-leiber-the-big-time-v1",
+   "fingerprint": "b1fac8e2ffe2d926",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/fritz-leiber-the-big-time-v1",
+   "date": "2026-12-18T16:22:45Z",
+   "title": "Великий час",
+   "author": "Фріц Лайбер",
+   "original": "Fritz Leiber. The Big Time",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика",
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/fritz-leiber/the-big-time",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/fritz-leiber-the-big-time-v1/fritz-leiber-the-big-time.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "fritz-leiber-the-big-time.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/fritz-leiber-the-big-time-v1/fritz-leiber-the-big-time.uk.epub",
+     "size": 537644
+    },
+    {
+     "ext": "md",
+     "name": "fritz-leiber-the-big-time.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/fritz-leiber-the-big-time-v1/fritz-leiber-the-big-time.uk.md",
+     "size": 385703
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "На час виходу цього електронного видання «Великого часу» воно залишається єдиним твором, відзначеним премією «Г’юґо», що перебуває у суспільному надбанні. Це робить його справжнім скарбом!",
+    "«Великий час» розповідає історію групи військовослужбовців, які працюють на об’єктах, ізольованих від звичайного простору-часу. Вони беруть участь у війні, що ведеться двома таємничими угрупованнями й охоплює сам час, а все людство виступає пішаками на історичному полі бою, яке постійно змінюється. У творі досліджується захопливий спектр тем, зокрема подорожі в часі, сенс війни, ізоляція та кохання перед лицем усього цього."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "freeman-wills-crofts-the-starvel-hollow-tragedy",
    "version": 1,
