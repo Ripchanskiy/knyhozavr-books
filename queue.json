@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "frederick-rolfe-hadrian-the-seventh",
-   "title": "Hadrian the Seventh",
-   "author": "Frederick Rolfe",
-   "percent": 87
-  },
-  {
    "id": "frederik-pohl-short-fiction",
    "title": "Short Fiction",
    "author": "Frederik Pohl",
-   "percent": 44
+   "percent": 52
   },
   {
    "id": "freeman-wills-crofts-inspector-frenchs-greatest",
    "title": "Inspector French’s Greatest Case",
    "author": "Freeman Wills Crofts",
-   "percent": 32
+   "percent": 52
   },
   {
    "id": "freeman-wills-crofts-the-box-office-murders",
    "title": "The Box Office Murders",
    "author": "Freeman Wills Crofts",
+   "percent": 21
+  },
+  {
+   "id": "freeman-wills-crofts-the-cask",
+   "title": "The Cask",
+   "author": "Freeman Wills Crofts",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "freeman-wills-crofts-the-cask",
-   "title": "The Cask",
-   "author": "Freeman Wills Crofts"
-  },
   {
    "id": "freeman-wills-crofts-the-cheyne-mystery",
    "title": "The Cheyne Mystery",
@@ -177,8 +172,13 @@
    "id": "george-bernard-shaw-back-to-methuselah",
    "title": "Back to Methuselah",
    "author": "George Bernard Shaw"
+  },
+  {
+   "id": "george-bernard-shaw-candida",
+   "title": "Candida",
+   "author": "George Bernard Shaw"
   }
  ],
- "waiting": 79,
- "generated_at": "2026-12-18T11:17:21+00:00"
+ "waiting": 78,
+ "generated_at": "2026-12-18T11:35:06+00:00"
 }
