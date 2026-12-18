@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T05:04:34+00:00",
+ "generated_at": "2026-12-18T05:18:55+00:00",
  "books": [
+  {
+   "id": "franklin-w-dixon-hunting-for-hidden-gold",
+   "version": 1,
+   "tag": "franklin-w-dixon-hunting-for-hidden-gold-v1",
+   "fingerprint": "398365045d08acea",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/franklin-w-dixon-hunting-for-hidden-gold-v1",
+   "date": "2026-12-18T05:18:55Z",
+   "title": "Полювання на приховане золото",
+   "author": "Френклін В. Діксон",
+   "original": "Franklin W. Dixon. Hunting for Hidden Gold",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив",
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/franklin-w-dixon/hunting-for-hidden-gold",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/franklin-w-dixon-hunting-for-hidden-gold-v1/franklin-w-dixon-hunting-for-hidden-gold.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "franklin-w-dixon-hunting-for-hidden-gold.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/franklin-w-dixon-hunting-for-hidden-gold-v1/franklin-w-dixon-hunting-for-hidden-gold.uk.epub",
+     "size": 631044
+    },
+    {
+     "ext": "md",
+     "name": "franklin-w-dixon-hunting-for-hidden-gold.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/franklin-w-dixon-hunting-for-hidden-gold-v1/franklin-w-dixon-hunting-for-hidden-gold.uk.md",
+     "size": 390854
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Під час тривалих зимових канікул їхній батько викликає братів Гарді до Монтани, щоб допомогти в одній справі: повернути викрадене золото. Подорож на Захід виявляється аж ніяк не легкою; слава й успіх братів як детективів-аматорів дійшли до їхнього батькового ворога, який сповнений рішучості зірвати їхню зустріч. Зіткнувшись із небезпеками з боку людей, звірів і самої природи, брати Гарді вирушають у подорож, щоб повернути зникле золото й відновити справедливість у невеликому гірничому містечку Лакі Боттом.",
+    "Це п’ята книга серії про братів Гарді, вперше опублікована 1928 року. Хоча автором вказано Франкліна В. Діксона, насправді Леслі Макфарлейн та Едвард Стратемеєр є головними авторами ранніх томів, зокрема й цього. Це видання Standard Ebooks базується на оригінальному тексті 1928 року."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "frank-norris-the-octopus",
    "version": 1,
