@@ -6,33 +6,28 @@
    "id": "frederik-pohl-short-fiction",
    "title": "Short Fiction",
    "author": "Frederik Pohl",
-   "percent": 73
-  },
-  {
-   "id": "freeman-wills-crofts-the-box-office-murders",
-   "title": "The Box Office Murders",
-   "author": "Freeman Wills Crofts",
-   "percent": 72
+   "percent": 85
   },
   {
    "id": "freeman-wills-crofts-the-cask",
    "title": "The Cask",
    "author": "Freeman Wills Crofts",
-   "percent": 28
+   "percent": 45
   },
   {
    "id": "freeman-wills-crofts-the-cheyne-mystery",
    "title": "The Cheyne Mystery",
    "author": "Freeman Wills Crofts",
+   "percent": 27
+  },
+  {
+   "id": "freeman-wills-crofts-the-pit-prop-syndicate",
+   "title": "The Pit-Prop Syndicate",
+   "author": "Freeman Wills Crofts",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "freeman-wills-crofts-the-pit-prop-syndicate",
-   "title": "The Pit-Prop Syndicate",
-   "author": "Freeman Wills Crofts"
-  },
   {
    "id": "freeman-wills-crofts-the-ponson-case",
    "title": "The Ponson Case",
@@ -177,8 +172,13 @@
    "id": "george-bernard-shaw-fannys-first-play",
    "title": "Fanny’s First Play",
    "author": "George Bernard Shaw"
+  },
+  {
+   "id": "george-bernard-shaw-getting-married",
+   "title": "Getting Married",
+   "author": "George Bernard Shaw"
   }
  ],
- "waiting": 77,
- "generated_at": "2026-12-18T12:19:34+00:00"
+ "waiting": 76,
+ "generated_at": "2026-12-18T12:47:40+00:00"
 }
