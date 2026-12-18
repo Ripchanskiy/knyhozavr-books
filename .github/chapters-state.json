@@ -4112,6 +4112,15 @@
   "review": true,
   "tag": "g-k-chesterton-heretics-v1"
  },
+ "g-k-chesterton-orthodoxy": {
+  "bytes": 1321927,
+  "chapters": 10,
+  "date": "2026-12-18",
+  "fingerprint": "0a10d843d1bd2b41",
+  "rel": "g-k-chesterton/orthodoxy",
+  "review": true,
+  "tag": "g-k-chesterton-orthodoxy-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,

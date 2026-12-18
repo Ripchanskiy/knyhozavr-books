@@ -6,7 +6,7 @@
 
 Free Ukrainian translations of public-domain classics: read online by chapter or download EPUB/Markdown.
 
-- Книжок: 468, авторів: 203; оновлено 2026-12-18.
+- Книжок: 469, авторів: 203; оновлено 2026-12-18.
 - Переклад машинний (MamayLM, модель для української від INSAIT). Біля кожної книжки сказано, чи її вже
   повністю вичитали люди; кожна нова версія містить схвалені правки.
 - Оригінали в суспільному надбанні; переклади вільні (CC0), їх можна читати, копіювати й поширювати.
@@ -296,6 +296,7 @@ Free Ukrainian translations of public-domain classics: read online by chapter or
 
 ### [Г. К. Честертон](https://knyhozavr.org/g-k-chesterton/)
 
+- [Православ'я](https://knyhozavr.org/g-k-chesterton/orthodoxy/): оригінал: G. K. Chesterton. Orthodoxy; релігія; читати онлайн: 10 розд.; машинний переклад
 - [Єретики](https://knyhozavr.org/g-k-chesterton/heretics/): оригінал: G. K. Chesterton. Heretics; нон-фікшн; читати онлайн: 20 розд.; машинний переклад
 
 ### [Генрі Адамс](https://knyhozavr.org/henry-adams/)
