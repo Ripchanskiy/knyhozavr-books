@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T04:43:19+00:00",
+ "generated_at": "2026-12-18T05:04:34+00:00",
  "books": [
+  {
+   "id": "frank-norris-the-octopus",
+   "version": 1,
+   "tag": "frank-norris-the-octopus-v1",
+   "fingerprint": "b88d80e22474e620",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/frank-norris-the-octopus-v1",
+   "date": "2026-12-18T05:04:33Z",
+   "title": "Акула",
+   "author": "Френк Норріс",
+   "original": "Frank Norris. The Octopus",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/frank-norris/the-octopus",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frank-norris-the-octopus-v1/frank-norris-the-octopus.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "frank-norris-the-octopus.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frank-norris-the-octopus-v1/frank-norris-the-octopus.uk.epub",
+     "size": 1354426
+    },
+    {
+     "ext": "md",
+     "name": "frank-norris-the-octopus.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frank-norris-the-octopus-v1/frank-norris-the-octopus.uk.md",
+     "size": 1883152
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Наприкінці дев’ятнадцятого століття група пшеничників у долині Сан-Хоакін у Каліфорнії повстає проти залізничної монополії, яка намагається захопити їхні ферми. Об’єднані у місцевій Лізі фермерів, вони намагаються втримати землю, яку вдосконалювали роками, тоді як залізнична компанія погрожує їм підвищенням тарифів на перевезення та виселенням із домівок. Коли політична опозиція, судові процеси та хабарі не дають результату, конфлікт завершується вибуховим фіналом.",
+    "Опублікований у 1901 році, «Восьминіг» є першою частиною незавершеної трилогії Френка Норріса «Епопея пшениці», присвяченої виробництву, розподілу та споживанню пшениці. Трагедія Массел Слоу 1880 року, кривавий інцидент у конфлікті між фермерами та Південною тихоокеанською залізницею, пов’язаний із суперечками щодо права власності на землю, надихнула на створення роману, в якому зображення залізничних монополій як могутніх, злих і жадібних відображає антизалізничні настрої того часу."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "frank-norris-the-pit",
    "version": 1,
