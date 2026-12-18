@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T15:08:43+00:00",
+ "generated_at": "2026-12-18T15:41:58+00:00",
  "books": [
+  {
+   "id": "freeman-wills-crofts-the-sea-mystery",
+   "version": 1,
+   "tag": "freeman-wills-crofts-the-sea-mystery-v1",
+   "fingerprint": "97e5c87947d0b482",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/freeman-wills-crofts-the-sea-mystery-v1",
+   "date": "2026-12-18T15:41:58Z",
+   "title": "Морська таємниця",
+   "author": "Фрімен Віллс Крофтс",
+   "original": "Freeman Wills Crofts. The Sea Mystery",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/freeman-wills-crofts/the-sea-mystery",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/freeman-wills-crofts-the-sea-mystery-v1/freeman-wills-crofts-the-sea-mystery.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "freeman-wills-crofts-the-sea-mystery.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/freeman-wills-crofts-the-sea-mystery-v1/freeman-wills-crofts-the-sea-mystery.uk.epub",
+     "size": 541425
+    },
+    {
+     "ext": "md",
+     "name": "freeman-wills-crofts-the-sea-mystery.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/freeman-wills-crofts-the-sea-mystery-v1/freeman-wills-crofts-the-sea-mystery.uk.md",
+     "size": 721036
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Тіло чоловіка знаходять після випадкового підняття з дна валлійської затоки ящика. Місцева поліція розуміє, що це не в їхній юрисдикції, і невдовзі радо приймає інспектора Френча в розслідування. Спочатку зачіпок обмаль, але підхід Френча до методичного розбирання проблеми та допитів кожного про все незабаром починає давати результати, які показують, скільки зусиль вбивця доклав, щоб замести сліди.",
+    "Це четвертий роман у класичній серії про інспектора Френча Фрімена Віллса Крофтса. Френч не заспокоїться, поки кожна дрібниця та зачіпка не займуть свого місця, а його методи настільки систематичні, що оригінальна обкладинка з гордістю повідомляла, що читач може «підслухати Скотланд-Ярд!»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "freeman-wills-crofts-the-ponson-case",
    "version": 1,
