@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "frank-norris-mcteague",
-   "title": "McTeague",
-   "author": "Frank Norris",
-   "percent": 68
-  },
-  {
    "id": "frank-norris-the-octopus",
    "title": "The Octopus",
    "author": "Frank Norris",
-   "percent": 44
+   "percent": 66
   },
   {
    "id": "frank-norris-the-pit",
    "title": "The Pit",
    "author": "Frank Norris",
-   "percent": 42
-  }
- ],
- "next": [
+   "percent": 71
+  },
   {
    "id": "franklin-w-dixon-hunting-for-hidden-gold",
    "title": "Hunting for Hidden Gold",
-   "author": "Franklin W. Dixon"
-  },
+   "author": "Franklin W. Dixon",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "franklin-w-dixon-the-great-airport-mystery",
    "title": "The Great Airport Mystery",
@@ -148,6 +143,6 @@
    "author": "Freeman Wills Crofts"
   }
  ],
- "waiting": 25,
- "generated_at": "2026-12-18T03:14:11+00:00"
+ "waiting": 24,
+ "generated_at": "2026-12-18T03:58:35+00:00"
 }
