@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T13:20:13+00:00",
+ "generated_at": "2026-12-18T13:55:35+00:00",
  "books": [
+  {
+   "id": "freeman-wills-crofts-the-cheyne-mystery",
+   "version": 1,
+   "tag": "freeman-wills-crofts-the-cheyne-mystery-v1",
+   "fingerprint": "f87ded10f8add8bf",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/freeman-wills-crofts-the-cheyne-mystery-v1",
+   "date": "2026-12-18T13:55:35Z",
+   "title": "Таємниця Чейна",
+   "author": "Фрімен Віллс Крофтс",
+   "original": "Freeman Wills Crofts. The Cheyne Mystery",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/freeman-wills-crofts/the-cheyne-mystery",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/freeman-wills-crofts-the-cheyne-mystery-v1/freeman-wills-crofts-the-cheyne-mystery.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "freeman-wills-crofts-the-cheyne-mystery.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/freeman-wills-crofts-the-cheyne-mystery-v1/freeman-wills-crofts-the-cheyne-mystery.uk.epub",
+     "size": 973874
+    },
+    {
+     "ext": "md",
+     "name": "freeman-wills-crofts-the-cheyne-mystery.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/freeman-wills-crofts-the-cheyne-mystery-v1/freeman-wills-crofts-the-cheyne-mystery.uk.md",
+     "size": 809003
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Після обіду в готелі в Плімуті до молодого заможного землевласника Максвелла Чейна підходить джентльмен із пропозицією. Однак зустріч переривається, коли Чейн непритомніє. Опритомнівши, він виявляє не лише обчищені кишені, а й повідомлення про те, що його будинок пограбовано. Дивна річ, але нічого з його речей не зникло; не взято жодних коштовностей чи цінностей, і всі його папери залишаються на місці. Найнятий для розслідування приватний детектив також у глухому куті. Лише коли злочинці роблять ще одну спробу, з’являється слід — слід, який зрештою приводить Чейна до того, що він звертається по допомогу до Скотланд-Ярду та інспектора Френча.",
+    "Цей роман знову протиставляє інспектора Френча злочинцям, які плетуть підступну змову, що простягається від Англії до континентальної Європи. Хоча він з’являється лише в другій половині книги, Френч швидко осягає ситуацію і починає витягувати винних за допомогою методичного аналізу наявних доказів."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "frederik-pohl-short-fiction",
    "version": 1,
