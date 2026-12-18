@@ -6,33 +6,28 @@
    "id": "gaston-leroux-the-mystery-of-the-yellow-room-bre",
    "title": "The Mystery of the Yellow Room",
    "author": "Gaston Leroux",
-   "percent": 34
+   "percent": 69
   },
   {
    "id": "gene-stratton-porter-freckles",
    "title": "Freckles",
    "author": "Gene Stratton-Porter",
-   "percent": 29
+   "percent": 66
   },
   {
    "id": "geoffrey-chaucer-the-canterbury-tales",
    "title": "The Canterbury Tales",
    "author": "Geoffrey Chaucer",
-   "percent": 3
+   "percent": 10
   },
-  {
-   "id": "geoffrey-dennis-the-end-of-the-world",
-   "title": "The End of the World",
-   "author": "Geoffrey Dennis",
-   "percent": 2
-  }
- ],
- "next": [
   {
    "id": "george-barr-mccutcheon-brewsters-millions",
    "title": "Brewster’s Millions",
-   "author": "George Barr McCutcheon"
-  },
+   "author": "George Barr McCutcheon",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "george-bernard-shaw-arms-and-the-man",
    "title": "Arms and the Man",
@@ -177,8 +172,13 @@
    "id": "george-macdonald-if-i-had-a-father",
    "title": "If I Had a Father",
    "author": "George MacDonald"
+  },
+  {
+   "id": "george-macdonald-lilith",
+   "title": "Lilith",
+   "author": "George MacDonald"
   }
  ],
- "waiting": 52,
- "generated_at": "2026-12-18T21:20:44+00:00"
+ "waiting": 51,
+ "generated_at": "2026-12-18T21:54:39+00:00"
 }
