@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "frederick-douglass-narrative-of-the-life-of-fred",
-   "title": "Narrative of the Life of Frederick Douglass",
-   "author": "Frederick Douglass",
-   "percent": 42
-  },
-  {
    "id": "frederick-rolfe-hadrian-the-seventh",
    "title": "Hadrian the Seventh",
    "author": "Frederick Rolfe",
-   "percent": 4
+   "percent": 14
   },
   {
    "id": "frederik-pohl-c-m-kornbluth-search-the-sky",
    "title": "Search the Sky",
    "author": "Frederik Pohl, C. M. Kornbluth",
-   "percent": 2
+   "percent": 17
   },
   {
    "id": "frederik-pohl-plague-of-pythons",
    "title": "Plague of Pythons",
    "author": "Frederik Pohl",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 27
+  },
   {
    "id": "frederik-pohl-short-fiction",
    "title": "Short Fiction",
-   "author": "Frederik Pohl"
-  },
+   "author": "Frederik Pohl",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "friedrich-engels-the-condition-of-the-working-cl",
    "title": "The Condition of the Working Class in England",
@@ -177,8 +172,13 @@
    "id": "geoffrey-chaucer-the-canterbury-tales",
    "title": "The Canterbury Tales",
    "author": "Geoffrey Chaucer"
+  },
+  {
+   "id": "geoffrey-dennis-the-end-of-the-world",
+   "title": "The End of the World",
+   "author": "Geoffrey Dennis"
   }
  ],
- "waiting": 83,
- "generated_at": "2026-12-18T09:30:22+00:00"
+ "waiting": 82,
+ "generated_at": "2026-12-18T09:42:16+00:00"
 }
