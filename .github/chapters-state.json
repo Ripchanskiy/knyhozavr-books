@@ -3806,6 +3806,15 @@
   "review": true,
   "tag": "frank-hamilton-cushing-zuni-folktales-v1"
  },
+ "frank-norris-mcteague": {
+  "bytes": 2582814,
+  "chapters": 22,
+  "date": "2026-12-18",
+  "fingerprint": "bebff122f6e420df",
+  "rel": "frank-norris/mcteague",
+  "review": true,
+  "tag": "frank-norris-mcteague-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
