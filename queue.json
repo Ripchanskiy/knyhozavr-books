@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "franklin-w-dixon-hunting-for-hidden-gold",
-   "title": "Hunting for Hidden Gold",
-   "author": "Franklin W. Dixon",
-   "percent": 83
-  },
-  {
    "id": "franklin-w-dixon-the-great-airport-mystery",
    "title": "The Great Airport Mystery",
    "author": "Franklin W. Dixon",
-   "percent": 25
+   "percent": 41
   },
   {
    "id": "franklin-w-dixon-the-house-on-the-cliff",
    "title": "The House on the Cliff",
    "author": "Franklin W. Dixon",
+   "percent": 17
+  },
+  {
+   "id": "franklin-w-dixon-the-missing-chums",
+   "title": "The Missing Chums",
+   "author": "Franklin W. Dixon",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "franklin-w-dixon-the-missing-chums",
-   "title": "The Missing Chums",
-   "author": "Franklin W. Dixon"
-  },
   {
    "id": "franklin-w-dixon-the-mystery-of-cabin-island",
    "title": "The Mystery of Cabin Island",
@@ -133,6 +128,6 @@
    "author": "Freeman Wills Crofts"
   }
  ],
- "waiting": 22,
- "generated_at": "2026-12-18T05:04:43+00:00"
+ "waiting": 21,
+ "generated_at": "2026-12-18T05:19:04+00:00"
 }
