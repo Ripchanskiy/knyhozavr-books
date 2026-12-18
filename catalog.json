@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T19:16:51+00:00",
+ "generated_at": "2026-12-18T19:48:08+00:00",
  "books": [
+  {
+   "id": "g-k-chesterton-the-everlasting-man",
+   "version": 1,
+   "tag": "g-k-chesterton-the-everlasting-man-v1",
+   "fingerprint": "93c6ece3b24c03f7",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/g-k-chesterton-the-everlasting-man-v1",
+   "date": "2026-12-18T19:48:08Z",
+   "title": "Вічний чоловік",
+   "author": "Г. К. Честертон",
+   "original": "G. K. Chesterton. The Everlasting Man",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Релігія"
+   ],
+   "source": "https://standardebooks.org/ebooks/g-k-chesterton/the-everlasting-man",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-k-chesterton-the-everlasting-man-v1/g-k-chesterton-the-everlasting-man.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "g-k-chesterton-the-everlasting-man.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-k-chesterton-the-everlasting-man-v1/g-k-chesterton-the-everlasting-man.uk.epub",
+     "size": 664897
+    },
+    {
+     "ext": "md",
+     "name": "g-k-chesterton-the-everlasting-man.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-k-chesterton-the-everlasting-man-v1/g-k-chesterton-the-everlasting-man.uk.md",
+     "size": 1020028
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Вічний чоловік» натхненний книгою Г. Дж. Веллса «Нариси всесвітньої історії», яка пояснює історію людства та релігії виключно як продукт природного відбору та інших матеріальних причин. На противагу цьому, Ґ. К. Честертон викладає аргументи на користь християнства протягом історії, ілюструючи, по-перше, унікальність людини серед тварин, а по-друге, унікальність Христа та Церкви серед інших релігій і філософій.",
+    "Написана у звичному для Честертона стилі, вже знайомому читачам «Православ’я» та «Єретиків», і сповнена гумору та символізму, «Вічний чоловік» не має на меті бути науковою історичною працею. Натомість, подібно до назви твору Веллса, Честертон лише пропонує нам свій нарис історії. Саме в цьому нарисі його християнська, зокрема католицька, перспектива контрастує з секулярними поглядами, поширеними в сучасну епоху."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "fritz-leiber-short-fiction",
    "version": 1,
