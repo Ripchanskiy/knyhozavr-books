@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T19:02:09+00:00",
+ "generated_at": "2026-12-18T19:05:03+00:00",
  "books": [
+  {
+   "id": "g-k-chesterton-orthodoxy",
+   "version": 1,
+   "tag": "g-k-chesterton-orthodoxy-v1",
+   "fingerprint": "0a10d843d1bd2b41",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/g-k-chesterton-orthodoxy-v1",
+   "date": "2026-12-18T19:05:02Z",
+   "title": "Православ'я",
+   "author": "Г. К. Честертон",
+   "original": "G. K. Chesterton. Orthodoxy",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Релігія"
+   ],
+   "source": "https://standardebooks.org/ebooks/g-k-chesterton/orthodoxy",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-k-chesterton-orthodoxy-v1/g-k-chesterton-orthodoxy.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "g-k-chesterton-orthodoxy.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-k-chesterton-orthodoxy-v1/g-k-chesterton-orthodoxy.uk.epub",
+     "size": 826942
+    },
+    {
+     "ext": "md",
+     "name": "g-k-chesterton-orthodoxy.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-k-chesterton-orthodoxy-v1/g-k-chesterton-orthodoxy.uk.md",
+     "size": 625752
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Православ’я – це відповідь Ґ. К. Честертона на твердження його критиків, що його попередня збірка есе «Єретики» «лише критикувала сучасні філософії, не пропонуючи жодної альтернативної». У своїй інтелектуальній подорожі від язичника до агностика і до позитивістського філософа він намагався створити філософію «приблизно на десять хвилин попереду істини». Але коли він порівняв свою сучасну філософію з християнською теологією, він зрозумів, що він «людина, яка з найбільшою зухвалістю відкрила те, що було відкрито раніше». Таким чином, «Православ’я» – це праця з християнської апологетики, де Честертон намагається показати, що християнство є універсальною відповіддю на повсякденні потреби людства, а не просто довільною філософією, дарованою згори."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "friedrich-spielhagen-the-breaking-of-the-storm-s",
    "version": 1,
