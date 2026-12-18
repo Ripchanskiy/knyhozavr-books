@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T07:47:29+00:00",
+ "generated_at": "2026-12-18T08:04:09+00:00",
  "books": [
+  {
+   "id": "franklin-w-dixon-the-secret-of-the-caves",
+   "version": 1,
+   "tag": "franklin-w-dixon-the-secret-of-the-caves-v1",
+   "fingerprint": "f5e0cc890d57e9c0",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/franklin-w-dixon-the-secret-of-the-caves-v1",
+   "date": "2026-12-18T08:04:09Z",
+   "title": "Таємниця печер",
+   "author": "Френклін В. Діксон",
+   "original": "Franklin W. Dixon. The Secret of the Caves",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив",
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/franklin-w-dixon/the-secret-of-the-caves",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/franklin-w-dixon-the-secret-of-the-caves-v1/franklin-w-dixon-the-secret-of-the-caves.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "franklin-w-dixon-the-secret-of-the-caves.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/franklin-w-dixon-the-secret-of-the-caves-v1/franklin-w-dixon-the-secret-of-the-caves.uk.epub",
+     "size": 524443
+    },
+    {
+     "ext": "md",
+     "name": "franklin-w-dixon-the-secret-of-the-caves.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/franklin-w-dixon-the-secret-of-the-caves-v1/franklin-w-dixon-the-secret-of-the-caves.uk.md",
+     "size": 376959
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Літні канікули настали для братів Гарді та їхніх друзів. Щоб відсвяткувати, вони вирішують поїхати до Медових печер, які, за переказами, приховують скарби, щоб дослідити їх і подивитися, чи зможуть вони відшукати багатства, про які ходять чутки. Розшукуваний злочинець, що нишпорить неподалік, і повідомлення про крики та постріли поблизу печер не зупиняють хлопців, спраглих пригод і таємниць. Але чи не потрапили вони в більшу небезпеку, ніж розраховували, через викрадену їжу, жахливу бурю та круті скелі, де один невірний крок може стати останнім?",
+    "Ця книжка була опублікована 1929 року, а потім переписана 1965-го. Це видання Standard Ebooks відповідає оригінальній версії 1929 року."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "franklin-w-dixon-the-mystery-of-cabin-island",
    "version": 1,
