@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "franklin-w-dixon-the-house-on-the-cliff",
-   "title": "The House on the Cliff",
-   "author": "Franklin W. Dixon",
-   "percent": 79
-  },
-  {
    "id": "franklin-w-dixon-the-missing-chums",
    "title": "The Missing Chums",
    "author": "Franklin W. Dixon",
-   "percent": 67
+   "percent": 91
   },
   {
    "id": "franklin-w-dixon-the-mystery-of-cabin-island",
    "title": "The Mystery of Cabin Island",
    "author": "Franklin W. Dixon",
+   "percent": 20
+  },
+  {
+   "id": "franklin-w-dixon-the-secret-of-the-caves",
+   "title": "The Secret of the Caves",
+   "author": "Franklin W. Dixon",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "franklin-w-dixon-the-secret-of-the-caves",
-   "title": "The Secret of the Caves",
-   "author": "Franklin W. Dixon"
-  },
   {
    "id": "franklin-w-dixon-the-secret-of-the-old-mill",
    "title": "The Secret of the Old Mill",
@@ -123,6 +118,6 @@
    "author": "Freeman Wills Crofts"
   }
  ],
- "waiting": 20,
- "generated_at": "2026-12-18T06:11:57+00:00"
+ "waiting": 19,
+ "generated_at": "2026-12-18T06:30:58+00:00"
 }
