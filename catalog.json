@@ -1,7 +1,54 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T01:46:11+00:00",
+ "generated_at": "2026-12-18T02:10:51+00:00",
  "books": [
+  {
+   "id": "frank-belknap-long-short-fiction",
+   "version": 1,
+   "tag": "frank-belknap-long-short-fiction-v1",
+   "fingerprint": "c67dcc868269edc7",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/frank-belknap-long-short-fiction-v1",
+   "date": "2026-12-18T02:10:50Z",
+   "title": "Коротка проза",
+   "author": "Френк Белкнеп Лонґ",
+   "original": "Frank Belknap Long. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика",
+    "Жахи",
+    "Оповідання",
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/frank-belknap-long/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frank-belknap-long-short-fiction-v1/frank-belknap-long-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "frank-belknap-long-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frank-belknap-long-short-fiction-v1/frank-belknap-long-short-fiction.uk.epub",
+     "size": 718369
+    },
+    {
+     "ext": "md",
+     "name": "frank-belknap-long-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frank-belknap-long-short-fiction-v1/frank-belknap-long-short-fiction.uk.md",
+     "size": 1068344
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Френк Белкнеп Лонг розпочав свою літературну кар’єру в підлітковому віці в 1920-х роках, спираючись на глибоке захоплення Едгаром Алланом По; його перші роботи привели його у сферу впливу Г. Ф. Лавкрафта, який став другом і сильним натхненником — настільки сильним, що оповідання Лонга «Пси Тіндалоса» стало першим твором, який не належав перу Лавкрафта, але увійшов до Міфів Ктулху.",
+    "До кінця 1930-х Лонг звернувся до наукової фантастики, і вона стала його основним жанром майже на все подальше довге життя, як постійного автора таких журналів, як Weird Tales, Comet, Planet Stories і Fantastic Universe. Тоді як багато його сучасників перейшли до «твердішої» наукової фантастики, творчість Лонга зосереджується на людській психології, часто з ноткою жаху з його ранніх творів, що проступає в самотності та відчуженості космічних подорожей і світів, зображених у його оповіданнях.",
+    "Оповідання в цій збірці — це ті, що наразі відомі як такі, що перейшли в суспільне надбання в США, розташовані в порядку публікації."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "frank-hamilton-cushing-zuni-folktales",
    "version": 1,
