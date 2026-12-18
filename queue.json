@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "freeman-wills-crofts-the-starvel-hollow-tragedy",
-   "title": "The Starvel Hollow Tragedy",
-   "author": "Freeman Wills Crofts",
-   "percent": 92
-  },
-  {
    "id": "friedrich-spielhagen-the-breaking-of-the-storm-s",
    "title": "The Breaking of the Storm",
    "author": "Friedrich Spielhagen",
-   "percent": 25
+   "percent": 28
   },
   {
    "id": "fritz-leiber-short-fiction",
    "title": "Short Fiction",
    "author": "Fritz Leiber",
-   "percent": 14
+   "percent": 17
   },
   {
    "id": "fritz-leiber-the-big-time",
    "title": "The Big Time",
    "author": "Fritz Leiber",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 22
+  },
   {
    "id": "g-a-henty-beric-the-briton",
    "title": "Beric the Briton",
-   "author": "G. A. Henty"
-  },
+   "author": "G. A. Henty",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "g-d-h-cole-the-brooklyn-murders",
    "title": "The Brooklyn Murders",
@@ -177,8 +172,13 @@
    "id": "george-bernard-shaw-saint-joan",
    "title": "Saint Joan",
    "author": "George Bernard Shaw"
+  },
+  {
+   "id": "george-bernard-shaw-short-plays",
+   "title": "Short Plays",
+   "author": "George Bernard Shaw"
   }
  ],
- "waiting": 70,
- "generated_at": "2026-12-18T15:42:12+00:00"
+ "waiting": 69,
+ "generated_at": "2026-12-18T15:50:21+00:00"
 }
