@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "g-k-chesterton-the-secret-of-father-brown",
-   "title": "The Secret of Father Brown",
-   "author": "G. K. Chesterton",
-   "percent": 83
-  },
-  {
    "id": "g-k-chesterton-the-wisdom-of-father-brown",
    "title": "The Wisdom of Father Brown",
    "author": "G. K. Chesterton",
-   "percent": 60
+   "percent": 80
   },
   {
    "id": "gaston-leroux-the-mystery-of-the-yellow-room-bre",
    "title": "The Mystery of the Yellow Room",
    "author": "Gaston Leroux",
-   "percent": 6
+   "percent": 19
   },
   {
    "id": "gene-stratton-porter-freckles",
    "title": "Freckles",
    "author": "Gene Stratton-Porter",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 14
+  },
   {
    "id": "geoffrey-chaucer-the-canterbury-tales",
    "title": "The Canterbury Tales",
-   "author": "Geoffrey Chaucer"
-  },
+   "author": "Geoffrey Chaucer",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "geoffrey-dennis-the-end-of-the-world",
    "title": "The End of the World",
@@ -177,8 +172,13 @@
    "id": "george-grey-polynesian-mythology",
    "title": "Polynesian Mythology",
    "author": "George Grey"
+  },
+  {
+   "id": "george-macdonald-at-the-back-of-the-north-wind",
+   "title": "At the Back of the North Wind",
+   "author": "George MacDonald"
   }
  ],
- "waiting": 54,
- "generated_at": "2026-12-18T20:54:44+00:00"
+ "waiting": 53,
+ "generated_at": "2026-12-18T21:06:50+00:00"
 }
