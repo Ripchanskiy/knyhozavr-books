@@ -3995,6 +3995,15 @@
   "review": true,
   "tag": "freeman-wills-crofts-the-box-office-murders-v1"
  },
+ "freeman-wills-crofts-the-cask": {
+  "bytes": 2848760,
+  "chapters": 30,
+  "date": "2026-12-18",
+  "fingerprint": "518db49755abc4bc",
+  "rel": "freeman-wills-crofts/the-cask",
+  "review": true,
+  "tag": "freeman-wills-crofts-the-cask-v1"
+ },
  "freeman-wills-crofts-the-cheyne-mystery": {
   "bytes": 2073070,
   "chapters": 21,
