@@ -4184,6 +4184,15 @@
   "review": true,
   "tag": "g-k-chesterton-the-napoleon-of-notting-hill-v1"
  },
+ "g-k-chesterton-the-secret-of-father-brown": {
+  "bytes": 1353245,
+  "chapters": 10,
+  "date": "2026-12-18",
+  "fingerprint": "417828d8b712142a",
+  "rel": "g-k-chesterton/the-secret-of-father-brown",
+  "review": true,
+  "tag": "g-k-chesterton-the-secret-of-father-brown-v1"
+ },
  "g-k-chesterton-whats-wrong-with-the-world": {
   "bytes": 2664726,
   "chapters": 50,
