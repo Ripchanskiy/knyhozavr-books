@@ -6,33 +6,28 @@
    "id": "geoffrey-chaucer-the-canterbury-tales",
    "title": "The Canterbury Tales",
    "author": "Geoffrey Chaucer",
-   "percent": 18
+   "percent": 31
   },
   {
    "id": "george-barr-mccutcheon-brewsters-millions",
    "title": "Brewster’s Millions",
    "author": "George Barr McCutcheon",
-   "percent": 41
-  },
-  {
-   "id": "george-bernard-shaw-arms-and-the-man",
-   "title": "Arms and the Man",
-   "author": "George Bernard Shaw",
-   "percent": 6
+   "percent": 95
   },
   {
    "id": "george-bernard-shaw-back-to-methuselah",
    "title": "Back to Methuselah",
    "author": "George Bernard Shaw",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 24
+  },
   {
    "id": "george-bernard-shaw-candida",
    "title": "Candida",
-   "author": "George Bernard Shaw"
-  },
+   "author": "George Bernard Shaw",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "george-bernard-shaw-fannys-first-play",
    "title": "Fanny’s First Play",
@@ -177,8 +172,13 @@
    "id": "george-macdonald-poetry",
    "title": "Poetry",
    "author": "George MacDonald"
+  },
+  {
+   "id": "george-macdonald-short-fiction",
+   "title": "Short Fiction",
+   "author": "George MacDonald"
   }
  ],
- "waiting": 49,
- "generated_at": "2026-12-18T22:26:33+00:00"
+ "waiting": 48,
+ "generated_at": "2026-12-18T23:07:27+00:00"
 }
