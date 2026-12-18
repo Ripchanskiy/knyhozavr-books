@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T10:48:08+00:00",
+ "generated_at": "2026-12-18T11:17:08+00:00",
  "books": [
+  {
+   "id": "friedrich-engels-the-condition-of-the-working-cl",
+   "version": 1,
+   "tag": "friedrich-engels-the-condition-of-the-working-cl-v1",
+   "fingerprint": "27eba6f039894247",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/friedrich-engels-the-condition-of-the-working-cl-v1",
+   "date": "2026-12-18T11:17:08Z",
+   "title": "Становище робітничого класу в Англії",
+   "author": "Фрідріх Енгельс",
+   "original": "Friedrich Engels. The Condition of the Working Class in England",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/friedrich-engels/the-condition-of-the-working-class-in-england/florence-kelley-wischnewetzky",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/friedrich-engels-the-condition-of-the-working-cl-v1/friedrich-engels-the-condition-of-the-working-cl.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "friedrich-engels-the-condition-of-the-working-cl.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/friedrich-engels-the-condition-of-the-working-cl-v1/friedrich-engels-the-condition-of-the-working-cl.uk.epub",
+     "size": 782595
+    },
+    {
+     "ext": "md",
+     "name": "friedrich-engels-the-condition-of-the-working-cl.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/friedrich-engels-the-condition-of-the-working-cl-v1/friedrich-engels-the-condition-of-the-working-cl.uk.md",
+     "size": 1189660
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "1842 року молодий Фрідріх Енгельс вирушив до Англії, щоб на власні очі побачити становище робітничого класу в промислових містах, які швидко розросталися. Його спостереження протягом наступних двадцяти одного місяця лягли в основу книги «Становище робітничого класу в Англії», що вийшла друком 1845 року. У книзі повідомляється про жалюгідний стан пролетаріату, розглядається їхня боротьба в контексті політики того часу та робляться прогнози щодо того, як крихка напруженість між робітниками та капіталістами має розвиватися. І донині вона залишається надзвичайно детальним описом зловживань, яких промислова революція завдала англійському робітничому класу.",
+    "Спочатку написана для німецької аудиторії, офіційний англійський переклад книги з’явився лише 1885 року. Це видання базується на лондонській публікації 1892 року та містить передмову Енгельса, в якій він пояснює, як ситуація в Англії змінилася за цей час, а також потужну посвяту робітникам Англії. Важливий етап на шляху до «Комуністичного маніфесту» Енгельса та Маркса, «Становище робітничого класу в Англії» залишається в безперервній публікації."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "frederik-pohl-c-m-kornbluth-search-the-sky",
    "version": 1,
