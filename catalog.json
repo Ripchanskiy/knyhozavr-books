@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T18:38:08+00:00",
+ "generated_at": "2026-12-18T19:02:09+00:00",
  "books": [
+  {
+   "id": "friedrich-spielhagen-the-breaking-of-the-storm-s",
+   "version": 1,
+   "tag": "friedrich-spielhagen-the-breaking-of-the-storm-s-v1",
+   "fingerprint": "2257e01c8917ca06",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/friedrich-spielhagen-the-breaking-of-the-storm-s-v1",
+   "date": "2026-12-18T19:02:09Z",
+   "title": "Розбурхана буря",
+   "author": "Фрідріх Шпільгаґен",
+   "original": "Friedrich Spielhagen. The Breaking of the Storm",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/friedrich-spielhagen/the-breaking-of-the-storm/s-e-a-h-stephenson",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/friedrich-spielhagen-the-breaking-of-the-storm-s-v1/friedrich-spielhagen-the-breaking-of-the-storm-s.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "friedrich-spielhagen-the-breaking-of-the-storm-s.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/friedrich-spielhagen-the-breaking-of-the-storm-s-v1/friedrich-spielhagen-the-breaking-of-the-storm-s.uk.epub",
+     "size": 1230570
+    },
+    {
+     "ext": "md",
+     "name": "friedrich-spielhagen-the-breaking-of-the-storm-s.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/friedrich-spielhagen-the-breaking-of-the-storm-s-v1/friedrich-spielhagen-the-breaking-of-the-storm-s.uk.md",
+     "size": 2235419
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Опинившись на мілині на піщаній косі, Ельза фон Вербен, дочка знаменитого генерала фон Вербена, знайомиться з Рейнгольдом Шмідтом, капітаном торговельного судна. Їхнє зародження дружби отримує додатковий поштовх, коли Рейнгольд дізнається, що фон Вербени є сусідами дядька, в якого він зупинився в Берліні. Але дядько і генерал мають нещасливу історію та власні сімейні проблеми. Поки що життя триває у вирі світського життя та мистецтва, але люди грають у небезпечні ігри, і хмари згущуються.",
+    "«Злам бурі» — найвідоміший твір Фрідріха Шпільгаґена, в якому вигадані персонажі та взаємини переплітаються зі справжніми історичними подіями, зокрема з німецькою революцією 1848 року, повенями на Балтійському морі 1872 року та фінансовою панікою 1873 року."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "g-k-chesterton-heretics",
    "version": 1,
