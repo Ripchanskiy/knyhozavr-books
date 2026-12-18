@@ -6,27 +6,22 @@
    "id": "frank-belknap-long-short-fiction",
    "title": "Short Fiction",
    "author": "Frank Belknap Long",
-   "percent": 84
-  },
-  {
-   "id": "frank-hamilton-cushing-zuni-folktales",
-   "title": "Zuni Folktales",
-   "author": "Frank Hamilton Cushing",
-   "percent": 97
+   "percent": 86
   },
   {
    "id": "frank-norris-mcteague",
    "title": "McTeague",
    "author": "Frank Norris",
+   "percent": 3
+  },
+  {
+   "id": "frank-norris-the-octopus",
+   "title": "The Octopus",
+   "author": "Frank Norris",
    "percent": 0
   }
  ],
  "next": [
-  {
-   "id": "frank-norris-the-octopus",
-   "title": "The Octopus",
-   "author": "Frank Norris"
-  },
   {
    "id": "frank-norris-the-pit",
    "title": "The Pit",
@@ -158,6 +153,6 @@
    "author": "Freeman Wills Crofts"
   }
  ],
- "waiting": 27,
- "generated_at": "2026-12-18T01:42:09+00:00"
+ "waiting": 26,
+ "generated_at": "2026-12-18T01:46:21+00:00"
 }
