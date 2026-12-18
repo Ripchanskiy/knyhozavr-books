@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "frank-norris-the-octopus",
-   "title": "The Octopus",
-   "author": "Frank Norris",
-   "percent": 89
-  },
-  {
    "id": "franklin-w-dixon-hunting-for-hidden-gold",
    "title": "Hunting for Hidden Gold",
    "author": "Franklin W. Dixon",
-   "percent": 56
+   "percent": 83
   },
   {
    "id": "franklin-w-dixon-the-great-airport-mystery",
    "title": "The Great Airport Mystery",
    "author": "Franklin W. Dixon",
+   "percent": 25
+  },
+  {
+   "id": "franklin-w-dixon-the-house-on-the-cliff",
+   "title": "The House on the Cliff",
+   "author": "Franklin W. Dixon",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "franklin-w-dixon-the-house-on-the-cliff",
-   "title": "The House on the Cliff",
-   "author": "Franklin W. Dixon"
-  },
   {
    "id": "franklin-w-dixon-the-missing-chums",
    "title": "The Missing Chums",
@@ -138,6 +133,6 @@
    "author": "Freeman Wills Crofts"
   }
  ],
- "waiting": 23,
- "generated_at": "2026-12-18T04:43:27+00:00"
+ "waiting": 22,
+ "generated_at": "2026-12-18T05:04:43+00:00"
 }
