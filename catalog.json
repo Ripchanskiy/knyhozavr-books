@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T08:04:22+00:00",
+ "generated_at": "2026-12-18T09:22:45+00:00",
  "books": [
+  {
+   "id": "fred-m-white-the-midnight-guest",
+   "version": 1,
+   "tag": "fred-m-white-the-midnight-guest-v1",
+   "fingerprint": "261bb60287028652",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/fred-m-white-the-midnight-guest-v1",
+   "date": "2026-12-18T09:22:44Z",
+   "title": "Північний гість",
+   "author": "Фред М. Вайт",
+   "original": "Fred M. White. The Midnight Guest",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/fred-m-white/the-midnight-guest",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/fred-m-white-the-midnight-guest-v1/fred-m-white-the-midnight-guest.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "fred-m-white-the-midnight-guest.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/fred-m-white-the-midnight-guest-v1/fred-m-white-the-midnight-guest.uk.epub",
+     "size": 791468
+    },
+    {
+     "ext": "md",
+     "name": "fred-m-white-the-midnight-guest.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/fred-m-white-the-midnight-guest-v1/fred-m-white-the-midnight-guest.uk.md",
+     "size": 751140
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Лорд Рейвенспур — блискучий, улюблений усіма лорд, який живе мирним життям зі своїм небожем Волтером та прийомною донькою Верою, але коли місіс Делагей приходить до нього з новиною про вбивство її чоловіка, його життя робить крутий поворот на гірше. Волтер, непокоячись за безпеку свого дядька після численних інцидентів, таємно розслідує цю загадку всупереч попередженню дядька. Те, що він незабаром з’ясовує, — не лише приголомшлива правда про походження Вери, а й чутка про те, що його дядько не той, за кого себе видає.",
+    "У романі «Опівнічний гість» Фред М. Вайт зображує детективну історію, в якій увага зосереджена не стільки на самому вбивстві, скільки на прихованих мотивах персонажів. Кожен непохитно вірить у власну версію подій, але чия історія є правдою? Хоча Вайт був більш відомий своїми науково-фантастичними оповіданнями, «Опівнічний гість» залишається чудовим детективним романом завдяки своєму незвичному погляду на мотив раціонального мислення, який характеризує класичні детективні історії."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "franklin-w-dixon-the-secret-of-the-old-mill",
    "version": 1,
