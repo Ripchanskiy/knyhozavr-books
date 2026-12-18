@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T01:41:59+00:00",
+ "generated_at": "2026-12-18T01:46:11+00:00",
  "books": [
+  {
+   "id": "frank-hamilton-cushing-zuni-folktales",
+   "version": 1,
+   "tag": "frank-hamilton-cushing-zuni-folktales-v1",
+   "fingerprint": "f7b1e5074c720e70",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/frank-hamilton-cushing-zuni-folktales-v1",
+   "date": "2026-12-18T01:46:10Z",
+   "title": "Зунійські народні казки",
+   "author": "Френк Гамільтон Кушинг",
+   "original": "Frank Hamilton Cushing. Zuni Folktales",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [],
+   "source": "https://standardebooks.org/ebooks/frank-hamilton-cushing/zuni-folktales",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frank-hamilton-cushing-zuni-folktales-v1/frank-hamilton-cushing-zuni-folktales.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "frank-hamilton-cushing-zuni-folktales.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frank-hamilton-cushing-zuni-folktales-v1/frank-hamilton-cushing-zuni-folktales.uk.epub",
+     "size": 1143537
+    },
+    {
+     "ext": "md",
+     "name": "frank-hamilton-cushing-zuni-folktales.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frank-hamilton-cushing-zuni-folktales-v1/frank-hamilton-cushing-zuni-folktales.uk.md",
+     "size": 1110402
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Зунійські народні казки» — це збірка традиційних історій народу зуні, корінного американського народу, що проживає на південному заході Америки, переважно в сучасних штатах Нью-Мексико та Аризона.",
+    "Ці історії є частиною ширшої групи усної традиції. Відповідно, не існує «остаточних» версій цих казок, і ті, що вміщені в цій книзі, є лише однією з можливих версій історій.",
+    "Як і традиційні історії з інших культур, казки з цієї збірки часто прагнуть чогось навчити слухача: як поводитися, моральний урок або пояснення природних явищ.",
+    "Френк Гамільтон Кушинг був антропологом, який вирушив в експедицію для збору даних та артефактів з культур корінних американців, що привело його до значної роботи над культурою зуні. Казки, які він зібрав у цьому томі, були розказані йому представниками народу зуні."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "frances-noyes-hart-the-bellamy-trial",
    "version": 1,
