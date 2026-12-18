@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T18:10:38+00:00",
+ "generated_at": "2026-12-18T18:17:58+00:00",
  "books": [
+  {
+   "id": "g-d-h-cole-the-brooklyn-murders",
+   "version": 1,
+   "tag": "g-d-h-cole-the-brooklyn-murders-v1",
+   "fingerprint": "699c4a461fc3655f",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/g-d-h-cole-the-brooklyn-murders-v1",
+   "date": "2026-12-18T18:17:58Z",
+   "title": "Вбивства в Брукліні",
+   "author": "Г. Д. Г. Коул",
+   "original": "G. D. H. Cole. The Brooklyn Murders",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/g-d-h-cole/the-brooklyn-murders",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-d-h-cole-the-brooklyn-murders-v1/g-d-h-cole-the-brooklyn-murders.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "g-d-h-cole-the-brooklyn-murders.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-d-h-cole-the-brooklyn-murders-v1/g-d-h-cole-the-brooklyn-murders.uk.epub",
+     "size": 726184
+    },
+    {
+     "ext": "md",
+     "name": "g-d-h-cole-the-brooklyn-murders.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-d-h-cole-the-brooklyn-murders-v1/g-d-h-cole-the-brooklyn-murders.uk.md",
+     "size": 947968
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Сер Вернон Бруклін – успішний театральний імпресаріо, який у похилому віці склав заповіт, поділивши свій чималий статок між численними нащадками. Але щойно він оголошує спадкоємців, двох чоловіків, які мали отримати найбільше, знаходять убитими в різних місцях, – і всі докази вказують на те, що вони вбили одне одного.",
+    "Суперінтендант Вілсон зі Скотленд-Ярду береться за цю дивну справу, а тим часом племінниця Брукліна Джоан Коупер та її коханий Роберт Еллері розслідують її як аматори. Обидві сторони незабаром сходяться на можливому підозрюваному, – але чи зможуть вони знайти вбивцю, перш ніж слабке здоров’я Брукліна погіршиться?"
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "g-e-moore-principia-ethica",
    "version": 1,
