@@ -4067,6 +4067,15 @@
   "review": true,
   "tag": "friedrich-spielhagen-the-breaking-of-the-storm-s-v1"
  },
+ "fritz-leiber-short-fiction": {
+  "bytes": 4029942,
+  "chapters": 25,
+  "date": "2026-12-18",
+  "fingerprint": "295b4f702ccda6f9",
+  "rel": "fritz-leiber/short-fiction",
+  "review": true,
+  "tag": "fritz-leiber-short-fiction-v1"
+ },
  "fritz-leiber-the-big-time": {
   "bytes": 1170403,
   "chapters": 16,
