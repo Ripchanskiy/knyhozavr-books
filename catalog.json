@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T20:25:59+00:00",
+ "generated_at": "2026-12-18T20:49:15+00:00",
  "books": [
+  {
+   "id": "g-k-chesterton-the-napoleon-of-notting-hill",
+   "version": 1,
+   "tag": "g-k-chesterton-the-napoleon-of-notting-hill-v1",
+   "fingerprint": "860ac8d15e95235b",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/g-k-chesterton-the-napoleon-of-notting-hill-v1",
+   "date": "2026-12-18T20:49:15Z",
+   "title": "Наполеон із Ноттінг-Гілла",
+   "author": "Г. К. Честертон",
+   "original": "G. K. Chesterton. The Napoleon of Notting Hill",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/g-k-chesterton/the-napoleon-of-notting-hill",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-k-chesterton-the-napoleon-of-notting-hill-v1/g-k-chesterton-the-napoleon-of-notting-hill.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "g-k-chesterton-the-napoleon-of-notting-hill.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-k-chesterton-the-napoleon-of-notting-hill-v1/g-k-chesterton-the-napoleon-of-notting-hill.uk.epub",
+     "size": 678969
+    },
+    {
+     "ext": "md",
+     "name": "g-k-chesterton-the-napoleon-of-notting-hill.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-k-chesterton-the-napoleon-of-notting-hill-v1/g-k-chesterton-the-napoleon-of-notting-hill.uk.md",
+     "size": 534157
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Наполеон із Ноттінг-Гілла», як і багато інших романів Честертона, майстерно балансує між гумором і філософією. Дія відбувається в Лондоні, у далекому майбутньому 1984 року. Незбагненним чином, від початку століття не так вже й багато чого змінилося, за винятком того, що короля обирають навмання. Ситуація швидко погіршується, коли люди випадково обирають недоумка, який переймається лише вдалим жартом.",
+    "З новим королем-жартівником на троні, роман продовжується з дивовижною, сповненою дії легкістю, досліджуючи теми ідентичності, патріотизму, політики та влади."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "g-k-chesterton-the-man-who-was-thursday",
    "version": 1,
