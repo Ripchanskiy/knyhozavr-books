@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T09:22:45+00:00",
+ "generated_at": "2026-12-18T09:25:05+00:00",
  "books": [
+  {
+   "id": "frederic-mistral-mireio-harriet-waters-preston",
+   "version": 1,
+   "tag": "frederic-mistral-mireio-harriet-waters-preston-v1",
+   "fingerprint": "96c06fb7ba3879d7",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/frederic-mistral-mireio-harriet-waters-preston-v1",
+   "date": "2026-12-18T09:25:04Z",
+   "title": "Міре́йо",
+   "author": "Фредерік Містраль",
+   "original": "Frédéric Mistral. Mirèio",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Поезія"
+   ],
+   "source": "https://standardebooks.org/ebooks/frederic-mistral/mireio/harriet-waters-preston",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frederic-mistral-mireio-harriet-waters-preston-v1/frederic-mistral-mireio-harriet-waters-preston.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "frederic-mistral-mireio-harriet-waters-preston.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frederic-mistral-mireio-harriet-waters-preston-v1/frederic-mistral-mireio-harriet-waters-preston.uk.epub",
+     "size": 908619
+    },
+    {
+     "ext": "md",
+     "name": "frederic-mistral-mireio-harriet-waters-preston.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frederic-mistral-mireio-harriet-waters-preston-v1/frederic-mistral-mireio-harriet-waters-preston.uk.md",
+     "size": 462556
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Опублікована 1859 року з великим успіхом у французьких літературних колах, «Міре́йо» стала першою з чотирьох великих наративних поем, написаних французьким автором Фредеріком Містралем. Складена окситанською мовою, регіональною мовою, якою розмовляють на півдні Франції, «Міре́йо» постала з кола Фелібріжу, культурного руху, зосередженого навколо Містраля та його однодумців, які виступали за використання окситанської мови. Багата на посилання на місцеву провансальську культуру та географію, «Міре́йо» розповідає про радощі й печалі двох молодих закоханих: самої Міре́йо, дочки заможного фермера, та Венсена, бідного кошикаря. Хоч вони шалено закохані одне в одного, їх розділяє соціальний клас і несхвальне ставлення батьків Міре́йо.",
+    "Значною мірою завдяки «Міре́йо» Містраль отримав Нобелівську премію з літератури 1904 року, відзначений Нобелівським комітетом за його поезію та роботу як провансальського філолога. «Міре́йо» була широко перекладена, а також адаптована до французької опери «Міре́й» Шарлем Ґуно. І до сьогодні «Міре́йо» залишається відомим зображенням провансальської культури.",
+    "Це видання «Міре́йо» від Standard Ebooks доповнює переклад Гаррієт Вотерс Престон без приміток 1890 року примітками з її першого перекладу, опублікованого 1872 року."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "fred-m-white-the-midnight-guest",
    "version": 1,
