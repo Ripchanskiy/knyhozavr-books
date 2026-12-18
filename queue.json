@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "frances-noyes-hart-the-bellamy-trial",
-   "title": "The Bellamy Trial",
-   "author": "Frances Noyes Hart",
-   "percent": 99
-  },
-  {
    "id": "frank-belknap-long-short-fiction",
    "title": "Short Fiction",
    "author": "Frank Belknap Long",
-   "percent": 82
+   "percent": 84
   },
   {
    "id": "frank-hamilton-cushing-zuni-folktales",
    "title": "Zuni Folktales",
    "author": "Frank Hamilton Cushing",
-   "percent": 95
-  }
- ],
- "next": [
+   "percent": 97
+  },
   {
    "id": "frank-norris-mcteague",
    "title": "McTeague",
-   "author": "Frank Norris"
-  },
+   "author": "Frank Norris",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "frank-norris-the-octopus",
    "title": "The Octopus",
@@ -163,6 +158,6 @@
    "author": "Freeman Wills Crofts"
   }
  ],
- "waiting": 28,
- "generated_at": "2026-12-18T01:39:08+00:00"
+ "waiting": 27,
+ "generated_at": "2026-12-18T01:42:09+00:00"
 }
