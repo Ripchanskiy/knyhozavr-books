@@ -6,19 +6,19 @@
    "id": "frank-norris-mcteague",
    "title": "McTeague",
    "author": "Frank Norris",
-   "percent": 21
+   "percent": 68
   },
   {
    "id": "frank-norris-the-octopus",
    "title": "The Octopus",
    "author": "Frank Norris",
-   "percent": 13
+   "percent": 44
   },
   {
    "id": "frank-norris-the-pit",
    "title": "The Pit",
    "author": "Frank Norris",
-   "percent": 0
+   "percent": 42
   }
  ],
  "next": [
@@ -149,5 +149,5 @@
   }
  ],
  "waiting": 25,
- "generated_at": "2026-12-18T02:10:59+00:00"
+ "generated_at": "2026-12-18T03:14:11+00:00"
 }
