@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T20:54:34+00:00",
+ "generated_at": "2026-12-18T21:06:37+00:00",
  "books": [
+  {
+   "id": "g-k-chesterton-the-secret-of-father-brown",
+   "version": 1,
+   "tag": "g-k-chesterton-the-secret-of-father-brown-v1",
+   "fingerprint": "417828d8b712142a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/g-k-chesterton-the-secret-of-father-brown-v1",
+   "date": "2026-12-18T21:06:36Z",
+   "title": "Таємниця отця Брауна",
+   "author": "Г. К. Честертон",
+   "original": "G. K. Chesterton. The Secret of Father Brown",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/g-k-chesterton/the-secret-of-father-brown",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-k-chesterton-the-secret-of-father-brown-v1/g-k-chesterton-the-secret-of-father-brown.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "g-k-chesterton-the-secret-of-father-brown.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-k-chesterton-the-secret-of-father-brown-v1/g-k-chesterton-the-secret-of-father-brown.uk.epub",
+     "size": 674329
+    },
+    {
+     "ext": "md",
+     "name": "g-k-chesterton-the-secret-of-father-brown.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-k-chesterton-the-secret-of-father-brown-v1/g-k-chesterton-the-secret-of-father-brown.uk.md",
+     "size": 608954
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Отець Браун повертається у своїй четвертій збірці оповідань, а його помічник Фламбо також з’являється, хоча лише у двох обрамлювальних історіях на початку та в кінці збірки.",
+    "У десяти оповіданнях, що йдуть між ними, отець Браун діє самостійно, розслідуючи таємниці, пов’язані з такими різноманітними предметами, як дзеркала, золоті рибки (зроблені із золота) та лицарські обладунки. Як завжди, його розслідування також дають йому можливість розмірковувати про природу зла, відмінності між шарлатанським зображенням надприродного та справжнім, а також про можливості для злодіїв і вбивць покаятися у своїх вчинках."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "g-k-chesterton-whats-wrong-with-the-world",
    "version": 1,
