@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T03:58:26+00:00",
+ "generated_at": "2026-12-18T04:43:19+00:00",
  "books": [
+  {
+   "id": "frank-norris-the-pit",
+   "version": 1,
+   "tag": "frank-norris-the-pit-v1",
+   "fingerprint": "3bfd599674d6a36e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/frank-norris-the-pit-v1",
+   "date": "2026-12-18T04:43:19Z",
+   "title": "Яма",
+   "author": "Френк Норріс",
+   "original": "Frank Norris. The Pit",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/frank-norris/the-pit",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frank-norris-the-pit-v1/frank-norris-the-pit.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "frank-norris-the-pit.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frank-norris-the-pit-v1/frank-norris-the-pit.uk.epub",
+     "size": 803893
+    },
+    {
+     "ext": "md",
+     "name": "frank-norris-the-pit.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frank-norris-the-pit-v1/frank-norris-the-pit.uk.md",
+     "size": 1190497
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Лора Дірборн каже, що ніколи не вийде заміж. Живучи зі своєю сестрою та тіткою в Чикаго на зламі століть, вона задоволена своїм затишним, спокійним життям. Але з трьома залицяльниками, які прагнуть завоювати її любов, Лорі доведеться вирішити, яке з різних майбутніх, що їх вони можуть їй запропонувати, обрати, — і оскільки спекулянти борються за контроль над ринком у пшеничних ямах Чиказької товарної біржі, кожне з цих майбутніх висить на волосині.",
+    "Френк Норріс задумував «Яму» як другу частину своєї «Епопеї про пшеницю» — трилогії романів, що описують шлях партії пшениці від збору врожаю в Каліфорнії, через спекулятивні ями Чикаго і, нарешті, до споживання в охопленій голодом Західній Європі. На жаль, він не встиг її завершити; помер у 1902 році, а «Яма» була опублікована посмертно в 1903-му, залишивши трилогію незавершеною."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "frank-norris-mcteague",
    "version": 1,
