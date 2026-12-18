@@ -6,19 +6,19 @@
    "id": "frances-noyes-hart-the-bellamy-trial",
    "title": "The Bellamy Trial",
    "author": "Frances Noyes Hart",
-   "percent": 36
+   "percent": 68
   },
   {
    "id": "frank-belknap-long-short-fiction",
    "title": "Short Fiction",
    "author": "Frank Belknap Long",
-   "percent": 12
+   "percent": 47
   },
   {
    "id": "frank-hamilton-cushing-zuni-folktales",
    "title": "Zuni Folktales",
    "author": "Frank Hamilton Cushing",
-   "percent": 0
+   "percent": 47
   }
  ],
  "next": [
@@ -164,5 +164,5 @@
   }
  ],
  "waiting": 28,
- "generated_at": "2026-12-17T23:38:55+00:00"
+ "generated_at": "2026-12-18T00:39:05+00:00"
 }
