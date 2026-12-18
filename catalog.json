@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T06:30:45+00:00",
+ "generated_at": "2026-12-18T06:38:42+00:00",
  "books": [
+  {
+   "id": "franklin-w-dixon-the-missing-chums",
+   "version": 1,
+   "tag": "franklin-w-dixon-the-missing-chums-v1",
+   "fingerprint": "cbd33b0ce1c67819",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/franklin-w-dixon-the-missing-chums-v1",
+   "date": "2026-12-18T06:38:42Z",
+   "title": "Зниклі друзі",
+   "author": "Френклін В. Діксон",
+   "original": "Franklin W. Dixon. The Missing Chums",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив",
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/franklin-w-dixon/the-missing-chums",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/franklin-w-dixon-the-missing-chums-v1/franklin-w-dixon-the-missing-chums.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "franklin-w-dixon-the-missing-chums.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/franklin-w-dixon-the-missing-chums-v1/franklin-w-dixon-the-missing-chums.uk.epub",
+     "size": 547502
+    },
+    {
+     "ext": "md",
+     "name": "franklin-w-dixon-the-missing-chums.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/franklin-w-dixon-the-missing-chums-v1/franklin-w-dixon-the-missing-chums.uk.md",
+     "size": 394766
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "На заздрість друзям, Біфф і Чет планують морську подорож уздовж узбережжя. Радість від їхніх проводів незабаром змінюється тривогою, бо жоден із них не виходить на зв’язок із домом протягом кількох днів. Переконані, що з ними щось сталося, брати Гарді та їхні друзі вирушають на пошуки, сповнені пригод і небезпек, сподіваючись знайти своїх зниклих приятелів.",
+    "Це четверта книга серії про братів Гарді, вперше опублікована 1928 року. Хоча автором вказано Франкліна В. Діксона, насправді Леслі Макфарлейн та Едвард Стратемеєр є головними авторами ранніх томів, зокрема й цього. Це видання Standard Ebooks базується на оригінальному тексті 1928 року."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "franklin-w-dixon-the-house-on-the-cliff",
    "version": 1,
