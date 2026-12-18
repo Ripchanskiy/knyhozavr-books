@@ -4157,6 +4157,15 @@
   "review": true,
   "tag": "g-k-chesterton-the-everlasting-man-v1"
  },
+ "g-k-chesterton-the-incredulity-of-father-brown": {
+  "bytes": 1398191,
+  "chapters": 8,
+  "date": "2026-12-18",
+  "fingerprint": "23911defd1840e32",
+  "rel": "g-k-chesterton/the-incredulity-of-father-brown",
+  "review": true,
+  "tag": "g-k-chesterton-the-incredulity-of-father-brown-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
