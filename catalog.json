@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T19:05:03+00:00",
+ "generated_at": "2026-12-18T19:11:01+00:00",
  "books": [
+  {
+   "id": "g-k-chesterton-manalive",
+   "version": 1,
+   "tag": "g-k-chesterton-manalive-v1",
+   "fingerprint": "30d825060f23ba06",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/g-k-chesterton-manalive-v1",
+   "date": "2026-12-18T19:11:01Z",
+   "title": "Людина жива",
+   "author": "Г. К. Честертон",
+   "original": "G. K. Chesterton. Manalive",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив",
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/g-k-chesterton/manalive",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-k-chesterton-manalive-v1/g-k-chesterton-manalive.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "g-k-chesterton-manalive.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-k-chesterton-manalive-v1/g-k-chesterton-manalive.uk.epub",
+     "size": 450849
+    },
+    {
+     "ext": "md",
+     "name": "g-k-chesterton-manalive.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-k-chesterton-manalive-v1/g-k-chesterton-manalive.uk.md",
+     "size": 571791
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Чоловік незвичайно високого зросту й спритності прибуває до пансіону на вітрі — буквально — поки його нічого не підозрюючі мешканці спостерігають за цим у шоці. Чоловік, Іноцент Сміт, виконує комічні, ексцентричні та лиходійські вчинки, які розглядаються й виносяться на суд мешканцями та відомими експертами. Адвокати з обох боків питання про вину Іноцента Сміта приносять на суд викривальне листування.",
+    "У цій стрімкій комедії величезних масштабів Честертон досліджує сенс життя крізь призму релігійної ідеї «святого дурня». Іноцент Сміт суперечить усій логіці — але, можливо, саме цього й потребують його нові друзі."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "g-k-chesterton-orthodoxy",
    "version": 1,
