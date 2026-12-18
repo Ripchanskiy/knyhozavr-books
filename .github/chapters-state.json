@@ -3941,6 +3941,15 @@
   "review": true,
   "tag": "frederick-douglass-narrative-of-the-life-of-fred-v1"
  },
+ "frederik-pohl-plague-of-pythons": {
+  "bytes": 1155200,
+  "chapters": 15,
+  "date": "2026-12-18",
+  "fingerprint": "84379cfe04991d66",
+  "rel": "frederik-pohl/plague-of-pythons",
+  "review": true,
+  "tag": "frederik-pohl-plague-of-pythons-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
