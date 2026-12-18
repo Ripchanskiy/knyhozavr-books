@@ -18,7 +18,7 @@
    "id": "fred-m-white-the-midnight-guest",
    "title": "The Midnight Guest",
    "author": "Fred M. White",
-   "percent": 0
+   "percent": 1
   }
  ],
  "next": [
@@ -99,5 +99,5 @@
   }
  ],
  "waiting": 15,
- "generated_at": "2026-12-18T08:04:20+00:00"
+ "generated_at": "2026-12-18T08:04:34+00:00"
 }
