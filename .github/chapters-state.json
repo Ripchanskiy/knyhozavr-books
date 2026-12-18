@@ -3941,6 +3941,15 @@
   "review": true,
   "tag": "frederick-douglass-narrative-of-the-life-of-fred-v1"
  },
+ "frederick-rolfe-hadrian-the-seventh": {
+  "bytes": 2953614,
+  "chapters": 26,
+  "date": "2026-12-18",
+  "fingerprint": "1ff8923235dc1c38",
+  "rel": "frederick-rolfe/hadrian-the-seventh",
+  "review": true,
+  "tag": "frederick-rolfe-hadrian-the-seventh-v1"
+ },
  "frederik-pohl-c-m-kornbluth-search-the-sky": {
   "bytes": 1399257,
   "chapters": 14,
