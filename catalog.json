@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T22:26:21+00:00",
+ "generated_at": "2026-12-18T23:07:18+00:00",
  "books": [
+  {
+   "id": "george-bernard-shaw-arms-and-the-man",
+   "version": 1,
+   "tag": "george-bernard-shaw-arms-and-the-man-v1",
+   "fingerprint": "197b9c6b7c454a21",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-bernard-shaw-arms-and-the-man-v1",
+   "date": "2026-12-18T23:07:17Z",
+   "title": "Зброя і людина",
+   "author": "Джордж Бернард Шоу",
+   "original": "George Bernard Shaw. Arms and the Man",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Драма"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-bernard-shaw/arms-and-the-man",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-arms-and-the-man-v1/george-bernard-shaw-arms-and-the-man.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-bernard-shaw-arms-and-the-man.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-arms-and-the-man-v1/george-bernard-shaw-arms-and-the-man.uk.epub",
+     "size": 530540
+    },
+    {
+     "ext": "md",
+     "name": "george-bernard-shaw-arms-and-the-man.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-arms-and-the-man-v1/george-bernard-shaw-arms-and-the-man.uk.md",
+     "size": 246456
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У розпал сербсько-болгарської війни 1885 року, солдат противника рятується від кавалерійської атаки, залізши по водостічній трубі в кімнату Райни Петкової. Райна — дочка майора і заручена з іншим, але вона вирішує врятувати життя солдатові, переховуючи його.",
+    "«Зброя і людина», названа за початковими рядками Вергілієвої «Енеїди», — це п’єса, яка з гумором висвітлює лицемірство людства і безглуздість війни. Вона стала однією з перших комерційно успішних п’єс Джорджа Бернарда Шоу і була включена до збірки п’єс, які він назвав «Приємні п’єси», разом із «Кандідою», «Ви ніколи не можете знати» та «Людиною долі». Створивши термін «шоколадний солдат», п’єса неодноразово ставилася у лондонському Вест-Енді та на Бродвеї, а також була адаптована в оперету та фільм."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "gene-stratton-porter-freckles",
    "version": 1,
