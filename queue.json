@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "g-k-chesterton-the-napoleon-of-notting-hill",
-   "title": "The Napoleon of Notting Hill",
-   "author": "G. K. Chesterton",
-   "percent": 63
-  },
-  {
    "id": "g-k-chesterton-the-secret-of-father-brown",
    "title": "The Secret of Father Brown",
    "author": "G. K. Chesterton",
-   "percent": 40
+   "percent": 75
   },
   {
    "id": "g-k-chesterton-the-wisdom-of-father-brown",
    "title": "The Wisdom of Father Brown",
    "author": "G. K. Chesterton",
-   "percent": 17
+   "percent": 53
   },
   {
    "id": "g-k-chesterton-whats-wrong-with-the-world",
    "title": "What’s Wrong with the World",
    "author": "G. K. Chesterton",
-   "percent": 3
-  }
- ],
- "next": [
+   "percent": 83
+  },
   {
    "id": "gaston-leroux-the-mystery-of-the-yellow-room-bre",
    "title": "The Mystery of the Yellow Room",
-   "author": "Gaston Leroux"
-  },
+   "author": "Gaston Leroux",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "gene-stratton-porter-freckles",
    "title": "Freckles",
@@ -177,8 +172,13 @@
    "id": "george-gissing-new-grub-street",
    "title": "New Grub Street",
    "author": "George Gissing"
+  },
+  {
+   "id": "george-gissing-the-private-papers-of-henry-ryecr",
+   "title": "The Private Papers of Henry Ryecroft",
+   "author": "George Gissing"
   }
  ],
- "waiting": 56,
- "generated_at": "2026-12-18T20:26:11+00:00"
+ "waiting": 55,
+ "generated_at": "2026-12-18T20:49:28+00:00"
 }
