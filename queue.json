@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "gaston-leroux-the-mystery-of-the-yellow-room-bre",
-   "title": "The Mystery of the Yellow Room",
-   "author": "Gaston Leroux",
-   "percent": 69
-  },
-  {
    "id": "gene-stratton-porter-freckles",
    "title": "Freckles",
    "author": "Gene Stratton-Porter",
-   "percent": 66
+   "percent": 98
   },
   {
    "id": "geoffrey-chaucer-the-canterbury-tales",
    "title": "The Canterbury Tales",
    "author": "Geoffrey Chaucer",
-   "percent": 10
+   "percent": 17
   },
   {
    "id": "george-barr-mccutcheon-brewsters-millions",
    "title": "Brewster’s Millions",
    "author": "George Barr McCutcheon",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 39
+  },
   {
    "id": "george-bernard-shaw-arms-and-the-man",
    "title": "Arms and the Man",
-   "author": "George Bernard Shaw"
-  },
+   "author": "George Bernard Shaw",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "george-bernard-shaw-back-to-methuselah",
    "title": "Back to Methuselah",
@@ -177,8 +172,13 @@
    "id": "george-macdonald-lilith",
    "title": "Lilith",
    "author": "George MacDonald"
+  },
+  {
+   "id": "george-macdonald-phantastes",
+   "title": "Phantastes",
+   "author": "George MacDonald"
   }
  ],
- "waiting": 51,
- "generated_at": "2026-12-18T21:54:39+00:00"
+ "waiting": 50,
+ "generated_at": "2026-12-18T22:24:31+00:00"
 }
