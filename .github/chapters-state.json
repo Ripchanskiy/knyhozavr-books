@@ -3851,6 +3851,15 @@
   "review": true,
   "tag": "franklin-w-dixon-the-great-airport-mystery-v1"
  },
+ "franklin-w-dixon-the-house-on-the-cliff": {
+  "bytes": 1522843,
+  "chapters": 25,
+  "date": "2026-12-18",
+  "fingerprint": "922f922c41dc0f9d",
+  "rel": "franklin-w-dixon/the-house-on-the-cliff",
+  "review": true,
+  "tag": "franklin-w-dixon-the-house-on-the-cliff-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
