@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "franklin-w-dixon-the-tower-treasure",
-   "title": "The Tower Treasure",
-   "author": "Franklin W. Dixon",
-   "percent": 99
-  },
-  {
    "id": "frederick-douglass-narrative-of-the-life-of-fred",
    "title": "Narrative of the Life of Frederick Douglass",
    "author": "Frederick Douglass",
-   "percent": 37
+   "percent": 42
   },
   {
    "id": "frederick-rolfe-hadrian-the-seventh",
    "title": "Hadrian the Seventh",
    "author": "Frederick Rolfe",
-   "percent": 3
+   "percent": 4
   },
   {
    "id": "frederik-pohl-c-m-kornbluth-search-the-sky",
    "title": "Search the Sky",
    "author": "Frederik Pohl, C. M. Kornbluth",
+   "percent": 2
+  },
+  {
+   "id": "frederik-pohl-plague-of-pythons",
+   "title": "Plague of Pythons",
+   "author": "Frederik Pohl",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "frederik-pohl-plague-of-pythons",
-   "title": "Plague of Pythons",
-   "author": "Frederik Pohl"
-  },
   {
    "id": "frederik-pohl-short-fiction",
    "title": "Short Fiction",
@@ -177,8 +172,13 @@
    "id": "gene-stratton-porter-freckles",
    "title": "Freckles",
    "author": "Gene Stratton-Porter"
+  },
+  {
+   "id": "geoffrey-chaucer-the-canterbury-tales",
+   "title": "The Canterbury Tales",
+   "author": "Geoffrey Chaucer"
   }
  ],
- "waiting": 84,
- "generated_at": "2026-12-18T09:29:20+00:00"
+ "waiting": 83,
+ "generated_at": "2026-12-18T09:30:22+00:00"
 }
