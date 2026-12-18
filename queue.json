@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "g-k-chesterton-the-club-of-queer-trades",
-   "title": "The Club of Queer Trades",
-   "author": "G. K. Chesterton",
-   "percent": 82
-  },
-  {
    "id": "g-k-chesterton-the-incredulity-of-father-brown",
    "title": "The Incredulity of Father Brown",
    "author": "G. K. Chesterton",
-   "percent": 58
+   "percent": 75
   },
   {
    "id": "g-k-chesterton-the-man-who-was-thursday",
    "title": "The Man Who Was Thursday",
    "author": "G. K. Chesterton",
-   "percent": 46
+   "percent": 62
   },
   {
    "id": "g-k-chesterton-the-napoleon-of-notting-hill",
    "title": "The Napoleon of Notting Hill",
    "author": "G. K. Chesterton",
+   "percent": 19
+  },
+  {
+   "id": "g-k-chesterton-the-secret-of-father-brown",
+   "title": "The Secret of Father Brown",
+   "author": "G. K. Chesterton",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "g-k-chesterton-the-secret-of-father-brown",
-   "title": "The Secret of Father Brown",
-   "author": "G. K. Chesterton"
-  },
   {
    "id": "g-k-chesterton-the-wisdom-of-father-brown",
    "title": "The Wisdom of Father Brown",
@@ -177,8 +172,13 @@
    "id": "george-eliot-romola",
    "title": "Romola",
    "author": "George Eliot"
+  },
+  {
+   "id": "george-eliot-silas-marner",
+   "title": "Silas Marner",
+   "author": "George Eliot"
   }
  ],
- "waiting": 59,
- "generated_at": "2026-12-18T19:48:20+00:00"
+ "waiting": 58,
+ "generated_at": "2026-12-18T19:59:25+00:00"
 }
