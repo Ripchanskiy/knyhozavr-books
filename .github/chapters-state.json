@@ -3905,6 +3905,15 @@
   "review": true,
   "tag": "fred-m-white-the-midnight-guest-v1"
  },
+ "frederic-mistral-mireio-harriet-waters-preston": {
+  "bytes": 1264711,
+  "chapters": 14,
+  "date": "2026-12-18",
+  "fingerprint": "96c06fb7ba3879d7",
+  "rel": "frederic-mistral/mireio",
+  "review": true,
+  "tag": "frederic-mistral-mireio-harriet-waters-preston-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
