@@ -3815,6 +3815,15 @@
   "review": true,
   "tag": "frank-norris-mcteague-v1"
  },
+ "frank-norris-the-octopus": {
+  "bytes": 3777349,
+  "chapters": 18,
+  "date": "2026-12-18",
+  "fingerprint": "b88d80e22474e620",
+  "rel": "frank-norris/the-octopus",
+  "review": true,
+  "tag": "frank-norris-the-octopus-v1"
+ },
  "frank-norris-the-pit": {
   "bytes": 2425583,
   "chapters": 12,
