@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T18:17:58+00:00",
+ "generated_at": "2026-12-18T18:38:08+00:00",
  "books": [
+  {
+   "id": "g-k-chesterton-heretics",
+   "version": 1,
+   "tag": "g-k-chesterton-heretics-v1",
+   "fingerprint": "1f7f0ace86944820",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/g-k-chesterton-heretics-v1",
+   "date": "2026-12-18T18:38:07Z",
+   "title": "Єретики",
+   "author": "Г. К. Честертон",
+   "original": "G. K. Chesterton. Heretics",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/g-k-chesterton/heretics",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-k-chesterton-heretics-v1/g-k-chesterton-heretics.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "g-k-chesterton-heretics.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-k-chesterton-heretics-v1/g-k-chesterton-heretics.uk.epub",
+     "size": 607050
+    },
+    {
+     "ext": "md",
+     "name": "g-k-chesterton-heretics.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-k-chesterton-heretics-v1/g-k-chesterton-heretics.uk.md",
+     "size": 625040
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Ґ. К. Честертон був англійським письменником, журналістом, філософом, поетом і світським теологом. Він любив перевертати загальноприйняті істини з ніг на голову, щоб виявити те, що він вважав відсутністю змісту в «розмитому сучасному».",
+    "У книзі «Єретики» він торкається широкого кола тем, зокрема соціального дарвінізму, євгеніки, нігілізму та атеїзму, водночас перелічуючи недоліки, які він знаходить у творчості своїх сучасників-інтелектуалів, таких як Редьярд Кіплінг, Фрідріх Ніцше, Джордж Бернард Шоу та Герберт Веллс."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "g-d-h-cole-the-brooklyn-murders",
    "version": 1,
