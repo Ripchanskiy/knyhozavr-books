@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T06:38:42+00:00",
+ "generated_at": "2026-12-18T07:47:29+00:00",
  "books": [
+  {
+   "id": "franklin-w-dixon-the-mystery-of-cabin-island",
+   "version": 1,
+   "tag": "franklin-w-dixon-the-mystery-of-cabin-island-v1",
+   "fingerprint": "1bdcd559b7211df0",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/franklin-w-dixon-the-mystery-of-cabin-island-v1",
+   "date": "2026-12-18T07:47:28Z",
+   "title": "Таємниця острова Кабін",
+   "author": "Френклін В. Діксон",
+   "original": "Franklin W. Dixon. The Mystery of Cabin Island",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив",
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/franklin-w-dixon/the-mystery-of-cabin-island",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/franklin-w-dixon-the-mystery-of-cabin-island-v1/franklin-w-dixon-the-mystery-of-cabin-island.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "franklin-w-dixon-the-mystery-of-cabin-island.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/franklin-w-dixon-the-mystery-of-cabin-island-v1/franklin-w-dixon-the-mystery-of-cabin-island.uk.epub",
+     "size": 749180
+    },
+    {
+     "ext": "md",
+     "name": "franklin-w-dixon-the-mystery-of-cabin-island.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/franklin-w-dixon-the-mystery-of-cabin-island-v1/franklin-w-dixon-the-mystery-of-cabin-island.uk.md",
+     "size": 386285
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Намагаючись спланувати, чим зайнятися на зимові канікули, брати Гарді були щедро винагороджені за свою вправність у розкритті злочинів містером Джефферсоном, ексцентричним торговцем антикваріатом і жертвою викрадачів автомобілів з «Таємниці дороги на березі».",
+    "Містер Джефферсон дозволяє хлопцям і двом їхнім друзям провести канікули на його острові, але весела подорож незабаром набуває гіршого повороту: серед зниклих запасів, снігової бурі та підозрілої постаті на ім’я містер Генелей, який постійно намагається нав’язати свою владу над островом, хлопці розуміють, що в ексцентричного старого та його минулому може бути більше, ніж вони спочатку думали.",
+    "Ця книжка була опублікована 1929 року, а потім переписана 1966-го. Це видання Standard Ebooks відповідає оригінальній версії 1929 року."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "franklin-w-dixon-the-missing-chums",
    "version": 1,
