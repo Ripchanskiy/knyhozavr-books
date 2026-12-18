@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T13:55:35+00:00",
+ "generated_at": "2026-12-18T14:17:41+00:00",
  "books": [
+  {
+   "id": "freeman-wills-crofts-the-cask",
+   "version": 1,
+   "tag": "freeman-wills-crofts-the-cask-v1",
+   "fingerprint": "518db49755abc4bc",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/freeman-wills-crofts-the-cask-v1",
+   "date": "2026-12-18T14:17:40Z",
+   "title": "Діжка",
+   "author": "Фрімен Віллс Крофтс",
+   "original": "Freeman Wills Crofts. The Cask",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/freeman-wills-crofts/the-cask",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/freeman-wills-crofts-the-cask-v1/freeman-wills-crofts-the-cask.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "freeman-wills-crofts-the-cask.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/freeman-wills-crofts-the-cask-v1/freeman-wills-crofts-the-cask.uk.epub",
+     "size": 1028260
+    },
+    {
+     "ext": "md",
+     "name": "freeman-wills-crofts-the-cask.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/freeman-wills-crofts-the-cask-v1/freeman-wills-crofts-the-cask.uk.md",
+     "size": 1070729
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Під час розвантаження судна компанії «Інсулярна та Континентальна Пароплавна Навігація», що прибуло з Руана, «Шишкаря», бочка падає, розколюється і виявляє свій несподіваний вміст. Поки докери намагаються з’ясувати, що робити, прибуває пан Леон Фелікс і заявляє, що бочка належить йому. Його дії запускають складний ланцюг подій, за яким детективам лондонського Скотланд-Ярду та паризької Сюрете доведеться йти до кінця.",
+    "Фрімен Віллс Крофтс був одним із багатьох авторів, які писали детективну прозу у Великій Британії в 1920-х і 30-х роках, і був сучасником та знайомим як Агати Крісті, так і Реймонда Чандлера. «Бочка», його перший роман, був написаний під час відпустки з роботи інженера-залізничника, але його сприйняли настільки добре, що Крофтс продовжив писати ще тридцять детективних романів протягом своєї кар’єри письменника."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "freeman-wills-crofts-the-cheyne-mystery",
    "version": 1,
