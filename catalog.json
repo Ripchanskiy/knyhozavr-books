@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T09:29:09+00:00",
+ "generated_at": "2026-12-18T09:30:15+00:00",
  "books": [
+  {
+   "id": "franklin-w-dixon-the-tower-treasure",
+   "version": 1,
+   "tag": "franklin-w-dixon-the-tower-treasure-v1",
+   "fingerprint": "94692e58134025f0",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/franklin-w-dixon-the-tower-treasure-v1",
+   "date": "2026-12-18T09:30:14Z",
+   "title": "Вежовий скарб",
+   "author": "Френклін В. Діксон",
+   "original": "Franklin W. Dixon. The Tower Treasure",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив",
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/franklin-w-dixon/the-tower-treasure",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/franklin-w-dixon-the-tower-treasure-v1/franklin-w-dixon-the-tower-treasure.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "franklin-w-dixon-the-tower-treasure.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/franklin-w-dixon-the-tower-treasure-v1/franklin-w-dixon-the-tower-treasure.uk.epub",
+     "size": 641402
+    },
+    {
+     "ext": "md",
+     "name": "franklin-w-dixon-the-tower-treasure.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/franklin-w-dixon-the-tower-treasure-v1/franklin-w-dixon-the-tower-treasure.uk.md",
+     "size": 392521
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Їдучи на мотоциклах до міста, Френк і Джо Гарді ледь не з’їжджають з дороги, коли їх підрізає родстер, який вони згодом упізнають як машину свого друга Чета. Коли вони беруться розслідувати таємницю викраденого автомобіля, до маєтку Тауерів вдираються і грабують. Чи пов’язані ці злочини між собою? Брати Гарді зроблять усе можливе, щоб це з’ясувати.",
+    "Ця книга є першою в серії романів про братів Гарді, вперше опублікованою 1927 року. Її було оновлено та переписано 1959 року, але це видання Standard Ebooks відповідає тексту першого видання."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "franklin-w-dixon-the-shore-road-mystery",
    "version": 1,
