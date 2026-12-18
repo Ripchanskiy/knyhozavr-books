@@ -6,33 +6,28 @@
    "id": "frederick-rolfe-hadrian-the-seventh",
    "title": "Hadrian the Seventh",
    "author": "Frederick Rolfe",
-   "percent": 14
+   "percent": 40
   },
   {
    "id": "frederik-pohl-c-m-kornbluth-search-the-sky",
    "title": "Search the Sky",
    "author": "Frederik Pohl, C. M. Kornbluth",
-   "percent": 17
-  },
-  {
-   "id": "frederik-pohl-plague-of-pythons",
-   "title": "Plague of Pythons",
-   "author": "Frederik Pohl",
-   "percent": 27
+   "percent": 60
   },
   {
    "id": "frederik-pohl-short-fiction",
    "title": "Short Fiction",
    "author": "Frederik Pohl",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 16
+  },
   {
    "id": "friedrich-engels-the-condition-of-the-working-cl",
    "title": "The Condition of the Working Class in England",
-   "author": "Friedrich Engels"
-  },
+   "author": "Friedrich Engels",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "freeman-wills-crofts-inspector-frenchs-greatest",
    "title": "Inspector French’s Greatest Case",
@@ -177,8 +172,13 @@
    "id": "geoffrey-dennis-the-end-of-the-world",
    "title": "The End of the World",
    "author": "Geoffrey Dennis"
+  },
+  {
+   "id": "george-barr-mccutcheon-brewsters-millions",
+   "title": "Brewster’s Millions",
+   "author": "George Barr McCutcheon"
   }
  ],
- "waiting": 82,
- "generated_at": "2026-12-18T09:42:16+00:00"
+ "waiting": 81,
+ "generated_at": "2026-12-18T10:16:01+00:00"
 }
