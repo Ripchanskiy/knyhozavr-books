@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "g-k-chesterton-the-man-who-was-thursday",
-   "title": "The Man Who Was Thursday",
-   "author": "G. K. Chesterton",
-   "percent": 86
-  },
-  {
    "id": "g-k-chesterton-the-napoleon-of-notting-hill",
    "title": "The Napoleon of Notting Hill",
    "author": "G. K. Chesterton",
-   "percent": 46
+   "percent": 63
   },
   {
    "id": "g-k-chesterton-the-secret-of-father-brown",
    "title": "The Secret of Father Brown",
    "author": "G. K. Chesterton",
-   "percent": 25
+   "percent": 40
   },
   {
    "id": "g-k-chesterton-the-wisdom-of-father-brown",
    "title": "The Wisdom of Father Brown",
    "author": "G. K. Chesterton",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 17
+  },
   {
    "id": "g-k-chesterton-whats-wrong-with-the-world",
    "title": "What’s Wrong with the World",
-   "author": "G. K. Chesterton"
-  },
+   "author": "G. K. Chesterton",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "gaston-leroux-the-mystery-of-the-yellow-room-bre",
    "title": "The Mystery of the Yellow Room",
@@ -177,8 +172,13 @@
    "id": "george-eliot-the-mill-on-the-floss",
    "title": "The Mill on the Floss",
    "author": "George Eliot"
+  },
+  {
+   "id": "george-gissing-new-grub-street",
+   "title": "New Grub Street",
+   "author": "George Gissing"
   }
  ],
- "waiting": 57,
- "generated_at": "2026-12-18T20:15:52+00:00"
+ "waiting": 56,
+ "generated_at": "2026-12-18T20:26:11+00:00"
 }
