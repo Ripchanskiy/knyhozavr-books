@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T11:34:56+00:00",
+ "generated_at": "2026-12-18T12:19:17+00:00",
  "books": [
+  {
+   "id": "freeman-wills-crofts-inspector-frenchs-greatest",
+   "version": 1,
+   "tag": "freeman-wills-crofts-inspector-frenchs-greatest-v1",
+   "fingerprint": "33cdd7083db8755f",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/freeman-wills-crofts-inspector-frenchs-greatest-v1",
+   "date": "2026-12-18T12:19:17Z",
+   "title": "Найбільша справа інспектора Френча",
+   "author": "Фрімен Віллс Крофтс",
+   "original": "Freeman Wills Crofts. Inspector French’s Greatest Case",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/freeman-wills-crofts/inspector-frenchs-greatest-case",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/freeman-wills-crofts-inspector-frenchs-greatest-v1/freeman-wills-crofts-inspector-frenchs-greatest.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "freeman-wills-crofts-inspector-frenchs-greatest.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/freeman-wills-crofts-inspector-frenchs-greatest-v1/freeman-wills-crofts-inspector-frenchs-greatest.uk.epub",
+     "size": 662450
+    },
+    {
+     "ext": "md",
+     "name": "freeman-wills-crofts-inspector-frenchs-greatest.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/freeman-wills-crofts-inspector-frenchs-greatest-v1/freeman-wills-crofts-inspector-frenchs-greatest.uk.md",
+     "size": 780739
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Інспектора Френча викликає його начальник зі Скотланд-Ярду, щоб розслідувати нічне вбивство в офісі торговців діамантами з Хаттон-Ґарден. Прибувши на місце, він знаходить не лише труп, а й відчинений сейф, з якого зникли діаманти та гроші. Хоча спочатку докази здаються мізерними, Френч незабаром натрапляє на слід, що веде його до континентальної Європи і назад, поступово наближаючи до розгадки справи.",
+    "Це перший роман із довготривалої серії про інспектора Френча Фрімена Віллса Крофтса. Френч, чемний лондонський детектив, методично розплутує злочини, шар за шаром розкриваючи інтригу та таємниці, щоб виявити суть проблеми як для читача, так і для себе."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "frederick-rolfe-hadrian-the-seventh",
    "version": 1,
