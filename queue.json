@@ -6,33 +6,28 @@
    "id": "frederik-pohl-short-fiction",
    "title": "Short Fiction",
    "author": "Frederik Pohl",
-   "percent": 52
-  },
-  {
-   "id": "freeman-wills-crofts-inspector-frenchs-greatest",
-   "title": "Inspector French’s Greatest Case",
-   "author": "Freeman Wills Crofts",
-   "percent": 52
+   "percent": 73
   },
   {
    "id": "freeman-wills-crofts-the-box-office-murders",
    "title": "The Box Office Murders",
    "author": "Freeman Wills Crofts",
-   "percent": 21
+   "percent": 72
   },
   {
    "id": "freeman-wills-crofts-the-cask",
    "title": "The Cask",
    "author": "Freeman Wills Crofts",
+   "percent": 28
+  },
+  {
+   "id": "freeman-wills-crofts-the-cheyne-mystery",
+   "title": "The Cheyne Mystery",
+   "author": "Freeman Wills Crofts",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "freeman-wills-crofts-the-cheyne-mystery",
-   "title": "The Cheyne Mystery",
-   "author": "Freeman Wills Crofts"
-  },
   {
    "id": "freeman-wills-crofts-the-pit-prop-syndicate",
    "title": "The Pit-Prop Syndicate",
@@ -177,8 +172,13 @@
    "id": "george-bernard-shaw-candida",
    "title": "Candida",
    "author": "George Bernard Shaw"
+  },
+  {
+   "id": "george-bernard-shaw-fannys-first-play",
+   "title": "Fanny’s First Play",
+   "author": "George Bernard Shaw"
   }
  ],
- "waiting": 78,
- "generated_at": "2026-12-18T11:35:06+00:00"
+ "waiting": 77,
+ "generated_at": "2026-12-18T12:19:34+00:00"
 }
