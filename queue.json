@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "franklin-w-dixon-the-mystery-of-cabin-island",
-   "title": "The Mystery of Cabin Island",
-   "author": "Franklin W. Dixon",
-   "percent": 92
-  },
-  {
    "id": "franklin-w-dixon-the-secret-of-the-caves",
    "title": "The Secret of the Caves",
    "author": "Franklin W. Dixon",
-   "percent": 74
+   "percent": 83
   },
   {
    "id": "franklin-w-dixon-the-secret-of-the-old-mill",
    "title": "The Secret of the Old Mill",
    "author": "Franklin W. Dixon",
-   "percent": 71
-  }
- ],
- "next": [
+   "percent": 81
+  },
   {
    "id": "franklin-w-dixon-the-shore-road-mystery",
    "title": "The Shore Road Mystery",
-   "author": "Franklin W. Dixon"
-  },
+   "author": "Franklin W. Dixon",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "franklin-w-dixon-the-tower-treasure",
    "title": "The Tower Treasure",
@@ -113,6 +108,6 @@
    "author": "Freeman Wills Crofts"
   }
  ],
- "waiting": 18,
- "generated_at": "2026-12-18T07:39:18+00:00"
+ "waiting": 17,
+ "generated_at": "2026-12-18T07:47:41+00:00"
 }
