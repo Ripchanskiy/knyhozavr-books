@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T02:10:51+00:00",
+ "generated_at": "2026-12-18T03:58:26+00:00",
  "books": [
+  {
+   "id": "frank-norris-mcteague",
+   "version": 1,
+   "tag": "frank-norris-mcteague-v1",
+   "fingerprint": "bebff122f6e420df",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/frank-norris-mcteague-v1",
+   "date": "2026-12-18T03:58:25Z",
+   "title": "Мак-Тіґ",
+   "author": "Френк Норріс",
+   "original": "Frank Norris. McTeague",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/frank-norris/mcteague",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frank-norris-mcteague-v1/frank-norris-mcteague.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "frank-norris-mcteague.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frank-norris-mcteague-v1/frank-norris-mcteague.uk.epub",
+     "size": 854509
+    },
+    {
+     "ext": "md",
+     "name": "frank-norris-mcteague.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frank-norris-mcteague-v1/frank-norris-mcteague.uk.md",
+     "size": 1088748
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Мак-Тіґ — надзвичайно сильний, але тупуватий колишній шахтар, який тепер працює дантистом у Сан-Франциско наприкінці дев’ятнадцятого століття. Він закохується у Тріну, одну зі своїх пацієнток, і невдовзі після заручин вона виграє велику суму в лотерею. Все йде добре, поки Мак-Тіґа не зраджують, і вони поринають у життя дедалі більшої бідності та деградації.",
+    "Цей роман часто наводять як приклад американського натуралізму, де поведінка та досвід персонажів обмежені «природою» — як їхньою власною спадковою природою, так і ширшим соціальним середовищем.",
+    "«Мак-Тіґ» було опубліковано 1899 року як перший з основних романів Норріса."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "frank-belknap-long-short-fiction",
    "version": 1,
