@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T05:18:55+00:00",
+ "generated_at": "2026-12-18T06:11:44+00:00",
  "books": [
+  {
+   "id": "franklin-w-dixon-the-great-airport-mystery",
+   "version": 1,
+   "tag": "franklin-w-dixon-the-great-airport-mystery-v1",
+   "fingerprint": "a06494358fd0671c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/franklin-w-dixon-the-great-airport-mystery-v1",
+   "date": "2026-12-18T06:11:44Z",
+   "title": "Велика аеропортова таємниця",
+   "author": "Френклін В. Діксон",
+   "original": "Franklin W. Dixon. The Great Airport Mystery",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив",
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/franklin-w-dixon/the-great-airport-mystery",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/franklin-w-dixon-the-great-airport-mystery-v1/franklin-w-dixon-the-great-airport-mystery.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "franklin-w-dixon-the-great-airport-mystery.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/franklin-w-dixon-the-great-airport-mystery-v1/franklin-w-dixon-the-great-airport-mystery.uk.epub",
+     "size": 506917
+    },
+    {
+     "ext": "md",
+     "name": "franklin-w-dixon-the-great-airport-mystery.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/franklin-w-dixon-the-great-airport-mystery-v1/franklin-w-dixon-the-great-airport-mystery.uk.md",
+     "size": 377717
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Наближається кінець навчального року для братів Гарді та їхніх друзів. З іспитами та вступом до коледжу (або кар’єрою детективів) на горизонті, хлопці вирішують поїхати на екскурсію до новоспорудженого аеропорту. Проте їхня прогулянка швидко перетворюється на жахіття, коли розбивається літак, ледь не вбивши їх у процесі. Обурений свідченнями та доказами, що підтверджують слова хлопців, винний пілот, здається, сповнений бажання помсти. Питання в тому: як далеко він зайде?",
+    "Ця книжка була опублікована 1930 року, а потім переписана 1965-го. Це видання Standard Ebooks відповідає оригінальній версії 1930 року."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "franklin-w-dixon-hunting-for-hidden-gold",
    "version": 1,
