@@ -4238,6 +4238,24 @@
   "review": true,
   "tag": "geoffrey-dennis-the-end-of-the-world-v1"
  },
+ "george-barr-mccutcheon-brewsters-millions": {
+  "bytes": 2192464,
+  "chapters": 34,
+  "date": "2026-12-18",
+  "fingerprint": "2e0c4b66c1c19249",
+  "rel": "george-barr-mccutcheon/brewsters-millions",
+  "review": true,
+  "tag": "george-barr-mccutcheon-brewsters-millions-v1"
+ },
+ "george-bernard-shaw-arms-and-the-man": {
+  "bytes": 548076,
+  "chapters": 4,
+  "date": "2026-12-18",
+  "fingerprint": "197b9c6b7c454a21",
+  "rel": "george-bernard-shaw/arms-and-the-man",
+  "review": true,
+  "tag": "george-bernard-shaw-arms-and-the-man-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
