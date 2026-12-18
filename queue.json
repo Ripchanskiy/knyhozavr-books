@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "freeman-wills-crofts-the-sea-mystery",
-   "title": "The Sea Mystery",
-   "author": "Freeman Wills Crofts",
-   "percent": 70
-  },
-  {
    "id": "freeman-wills-crofts-the-starvel-hollow-tragedy",
    "title": "The Starvel Hollow Tragedy",
    "author": "Freeman Wills Crofts",
-   "percent": 55
+   "percent": 92
   },
   {
    "id": "friedrich-spielhagen-the-breaking-of-the-storm-s",
    "title": "The Breaking of the Storm",
    "author": "Friedrich Spielhagen",
-   "percent": 12
+   "percent": 25
   },
   {
    "id": "fritz-leiber-short-fiction",
    "title": "Short Fiction",
    "author": "Fritz Leiber",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 14
+  },
   {
    "id": "fritz-leiber-the-big-time",
    "title": "The Big Time",
-   "author": "Fritz Leiber"
-  },
+   "author": "Fritz Leiber",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "g-a-henty-beric-the-briton",
    "title": "Beric the Briton",
@@ -177,8 +172,13 @@
    "id": "george-bernard-shaw-mrs-warrens-profession",
    "title": "Mrs. Warren’s Profession",
    "author": "George Bernard Shaw"
+  },
+  {
+   "id": "george-bernard-shaw-saint-joan",
+   "title": "Saint Joan",
+   "author": "George Bernard Shaw"
   }
  ],
- "waiting": 71,
- "generated_at": "2026-12-18T15:08:53+00:00"
+ "waiting": 70,
+ "generated_at": "2026-12-18T15:42:12+00:00"
 }
