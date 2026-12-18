@@ -3932,6 +3932,15 @@
   "review": true,
   "tag": "frederic-mistral-mireio-harriet-waters-preston-v1"
  },
+ "frederick-douglass-narrative-of-the-life-of-fred": {
+  "bytes": 1131954,
+  "chapters": 15,
+  "date": "2026-12-18",
+  "fingerprint": "50f0f2d63f68f189",
+  "rel": "frederick-douglass/narrative-of-the-life-of-frederick-douglass",
+  "review": true,
+  "tag": "frederick-douglass-narrative-of-the-life-of-fred-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
