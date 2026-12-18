@@ -6,33 +6,28 @@
    "id": "geoffrey-chaucer-the-canterbury-tales",
    "title": "The Canterbury Tales",
    "author": "Geoffrey Chaucer",
-   "percent": 33
+   "percent": 47
   },
   {
    "id": "george-bernard-shaw-back-to-methuselah",
    "title": "Back to Methuselah",
    "author": "George Bernard Shaw",
-   "percent": 27
-  },
-  {
-   "id": "george-bernard-shaw-candida",
-   "title": "Candida",
-   "author": "George Bernard Shaw",
-   "percent": 12
+   "percent": 49
   },
   {
    "id": "george-bernard-shaw-fannys-first-play",
    "title": "Fanny’s First Play",
    "author": "George Bernard Shaw",
+   "percent": 68
+  },
+  {
+   "id": "george-bernard-shaw-getting-married",
+   "title": "Getting Married",
+   "author": "George Bernard Shaw",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "george-bernard-shaw-getting-married",
-   "title": "Getting Married",
-   "author": "George Bernard Shaw"
-  },
   {
    "id": "george-bernard-shaw-heartbreak-house",
    "title": "Heartbreak House",
@@ -177,8 +172,13 @@
    "id": "george-macdonald-the-portent",
    "title": "The Portent",
    "author": "George MacDonald"
+  },
+  {
+   "id": "george-macdonald-the-princess-and-curdie",
+   "title": "The Princess and Curdie",
+   "author": "George MacDonald"
   }
  ],
- "waiting": 47,
- "generated_at": "2026-12-18T23:11:50+00:00"
+ "waiting": 46,
+ "generated_at": "2026-12-18T23:48:09+00:00"
 }
