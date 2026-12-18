@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-17T23:38:48+00:00",
+ "generated_at": "2026-12-18T01:41:59+00:00",
  "books": [
+  {
+   "id": "frances-noyes-hart-the-bellamy-trial",
+   "version": 1,
+   "tag": "frances-noyes-hart-the-bellamy-trial-v1",
+   "fingerprint": "c5f14ae3f1477548",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/frances-noyes-hart-the-bellamy-trial-v1",
+   "date": "2026-12-18T01:41:59Z",
+   "title": "Справа Белламі",
+   "author": "Френсіс Ноєс Гарт",
+   "original": "Frances Noyes Hart. The Bellamy Trial",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/frances-noyes-hart/the-bellamy-trial",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frances-noyes-hart-the-bellamy-trial-v1/frances-noyes-hart-the-bellamy-trial.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "frances-noyes-hart-the-bellamy-trial.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frances-noyes-hart-the-bellamy-trial-v1/frances-noyes-hart-the-bellamy-trial.uk.epub",
+     "size": 680738
+    },
+    {
+     "ext": "md",
+     "name": "frances-noyes-hart-the-bellamy-trial.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frances-noyes-hart-the-bellamy-trial-v1/frances-noyes-hart-the-bellamy-trial.uk.md",
+     "size": 1035001
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Мімі Белламі мертва — її кілька разів ударили ножем, і тіло знайшли в покинутій хатині. Тепер двоє людей, близьких до неї, постали перед судом за її вбивство: її чоловік Стівен Белламі та її подруга Сью Айвз. Обвинувачення стверджує, що вони вбили її з помсти, нібито після того, як дізналися про її роман із чоловіком Сью, Патріком. Але захист має свою версію подій.",
+    "Протягом восьмиденного судового процесу свідчення дають члени родини, друзі, слуги та очевидці, і з кожним свідченням історія змінюється, з кожним одкровенням процес повертає в інший бік. Ми переживаємо все це очима рудоволосої письменниці, яка дебютує як судова репортерка, і досвідченого репортера, що сидить поруч із нею. Для обох них, і для нас, напруга триває до самого кінця: чи вбили Стівен і Сью Мімі?",
+    "У «Суді над Белламі» Френсіс Ноєс Гарт написала один із перших у своєму роді судових трилерів. Пишучи його, вона, безсумнівно, надихалася своїм чоловіком, адвокатом, якому присвятила цю книгу, але головним натхненням для «Суду над Белламі» стала справа про вбивство Голл–Міллз, процес, який широко висвітлювався в пресі на той час."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "francis-la-flesche-the-middle-five",
    "version": 1,
