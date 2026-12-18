@@ -6,33 +6,28 @@
    "id": "friedrich-spielhagen-the-breaking-of-the-storm-s",
    "title": "The Breaking of the Storm",
    "author": "Friedrich Spielhagen",
-   "percent": 28
+   "percent": 40
   },
   {
    "id": "fritz-leiber-short-fiction",
    "title": "Short Fiction",
    "author": "Fritz Leiber",
-   "percent": 17
-  },
-  {
-   "id": "fritz-leiber-the-big-time",
-   "title": "The Big Time",
-   "author": "Fritz Leiber",
-   "percent": 22
+   "percent": 30
   },
   {
    "id": "g-a-henty-beric-the-briton",
    "title": "Beric the Briton",
    "author": "G. A. Henty",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 33
+  },
   {
    "id": "g-d-h-cole-the-brooklyn-murders",
    "title": "The Brooklyn Murders",
-   "author": "G. D. H. Cole"
-  },
+   "author": "G. D. H. Cole",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "g-e-moore-principia-ethica",
    "title": "Principia Ethica",
@@ -177,8 +172,13 @@
    "id": "george-bernard-shaw-short-plays",
    "title": "Short Plays",
    "author": "George Bernard Shaw"
+  },
+  {
+   "id": "george-bernard-shaw-the-apple-cart",
+   "title": "The Apple Cart",
+   "author": "George Bernard Shaw"
   }
  ],
- "waiting": 69,
- "generated_at": "2026-12-18T15:50:21+00:00"
+ "waiting": 68,
+ "generated_at": "2026-12-18T16:22:57+00:00"
 }
