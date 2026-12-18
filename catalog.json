@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T21:20:31+00:00",
+ "generated_at": "2026-12-18T21:54:28+00:00",
  "books": [
+  {
+   "id": "geoffrey-dennis-the-end-of-the-world",
+   "version": 1,
+   "tag": "geoffrey-dennis-the-end-of-the-world-v1",
+   "fingerprint": "4b2f96eabeb8fc93",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/geoffrey-dennis-the-end-of-the-world-v1",
+   "date": "2026-12-18T21:54:28Z",
+   "title": "Кінець світу",
+   "author": "Джеффрі Денніс",
+   "original": "Geoffrey Dennis. The End of the World",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Філософія"
+   ],
+   "source": "https://standardebooks.org/ebooks/geoffrey-dennis/the-end-of-the-world",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/geoffrey-dennis-the-end-of-the-world-v1/geoffrey-dennis-the-end-of-the-world.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "geoffrey-dennis-the-end-of-the-world.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/geoffrey-dennis-the-end-of-the-world-v1/geoffrey-dennis-the-end-of-the-world.uk.epub",
+     "size": 593906
+    },
+    {
+     "ext": "md",
+     "name": "geoffrey-dennis-the-end-of-the-world.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/geoffrey-dennis-the-end-of-the-world-v1/geoffrey-dennis-the-end-of-the-world.uk.md",
+     "size": 416909
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У книжці «Кінець світу» Джефрі Денніс пише про швидкоплинне існування людського роду та про те, як створення й поширення пророцтв і передбачень може породжувати сум’яття, надихати благоговінням і вселяти дивне відчуття впевненості у своїх вірян. Потреба визначити невідоме й контролювати неконтрольоване, а також страх перед невизначеністю, сприяли розвитку знань, науки та культури; але вони також можуть слугувати засобом спрямування населення на користь певних соціальних і політичних інтересів.",
+    "Денніс подає ретельно створений та уявний погляд на трагічний кінець людства й планети, яку він називає домом, використовуючи структуру, що підкреслює чотири основні аспекти такої події: Як може настати кінець світу? Коли може виникнути така ситуація? Чи загине людство раніше, ніж сама Земля? Якими будуть наслідки такої неймовірної трагедії? На ці запитання немає однозначних відповідей, але Денніс пропонує висновки, ґрунтуючись на відомих на той час теоріях, релігійних тлумаченнях та історичних посиланнях, що охоплюють період від стародавнього Риму до тодішнього сьогодення.",
+    "Видана 1930 року, ця книжка є захопливим зразком жанру «екзистенційного ризику», адже це філософська критика, яка грається на тонкій межі між художньою вигадкою та фактичним аналізом. Вона використовує захопливий стиль письма, зосереджується на дослідженні та перегляді прогнозів і ідей, а також містить зрідка вкраплення гумору. Вона залишається цінним поглядом на потенційні долі Землі та людства незалежно від технологічного розвитку."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "g-k-chesterton-the-wisdom-of-father-brown",
    "version": 1,
