@@ -4022,6 +4022,15 @@
   "review": true,
   "tag": "freeman-wills-crofts-the-pit-prop-syndicate-v1"
  },
+ "freeman-wills-crofts-the-ponson-case": {
+  "bytes": 1918549,
+  "chapters": 16,
+  "date": "2026-12-18",
+  "fingerprint": "2eae6632f4e33477",
+  "rel": "freeman-wills-crofts/the-ponson-case",
+  "review": true,
+  "tag": "freeman-wills-crofts-the-ponson-case-v1"
+ },
  "friedrich-engels-the-condition-of-the-working-cl": {
   "bytes": 2471460,
   "chapters": 16,
