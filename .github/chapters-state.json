@@ -3941,6 +3941,15 @@
   "review": true,
   "tag": "frederick-douglass-narrative-of-the-life-of-fred-v1"
  },
+ "frederik-pohl-c-m-kornbluth-search-the-sky": {
+  "bytes": 1399257,
+  "chapters": 14,
+  "date": "2026-12-18",
+  "fingerprint": "736f50ec06b0d217",
+  "rel": "book/frederik-pohl-c-m-kornbluth-search-the-sky",
+  "review": true,
+  "tag": "frederik-pohl-c-m-kornbluth-search-the-sky-v1"
+ },
  "frederik-pohl-plague-of-pythons": {
   "bytes": 1155200,
   "chapters": 15,
