@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T22:24:22+00:00",
+ "generated_at": "2026-12-18T22:26:21+00:00",
  "books": [
+  {
+   "id": "gene-stratton-porter-freckles",
+   "version": 1,
+   "tag": "gene-stratton-porter-freckles-v1",
+   "fingerprint": "10a39702ddd61bca",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/gene-stratton-porter-freckles-v1",
+   "date": "2026-12-18T22:26:21Z",
+   "title": "Веснянки",
+   "author": "Джин Стреттон-Портер",
+   "original": "Gene Stratton-Porter. Freckles",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/gene-stratton-porter/freckles",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/gene-stratton-porter-freckles-v1/gene-stratton-porter-freckles.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "gene-stratton-porter-freckles.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/gene-stratton-porter-freckles-v1/gene-stratton-porter-freckles.uk.epub",
+     "size": 806163
+    },
+    {
+     "ext": "md",
+     "name": "gene-stratton-porter-freckles.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/gene-stratton-porter-freckles-v1/gene-stratton-porter-freckles.uk.md",
+     "size": 787541
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Головний герой, Веснянкуватий, — сирота без правої руки, який тікає з притулку, щоб самому вирішувати свою долю. Знайшовши дорогу до Лімберлосту — заболоченої місцевості в Індіані, — він влаштовується на роботу, поводиться гідно, знаходить кохання, сім’ю та радість. Однак болото таїть у собі небезпеки, і він мусить бути пильним, щоб захистити тих, хто йому дорогий.",
+    "Джин Стреттон-Портер мала великий успіх із книгою «Веснянкуватий» та її продовженням «Дівчина з Лімберлосту». «Веснянкуватий» було екранізовано п’ять разів, а також адаптовано у вигляді японської манґи «Sobakasu no Shōnen»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "gaston-leroux-the-mystery-of-the-yellow-room-bre",
    "version": 1,
