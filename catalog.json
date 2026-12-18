@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T23:07:18+00:00",
+ "generated_at": "2026-12-18T23:11:39+00:00",
  "books": [
+  {
+   "id": "george-barr-mccutcheon-brewsters-millions",
+   "version": 1,
+   "tag": "george-barr-mccutcheon-brewsters-millions-v1",
+   "fingerprint": "2e0c4b66c1c19249",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-barr-mccutcheon-brewsters-millions-v1",
+   "date": "2026-12-18T23:11:38Z",
+   "title": "Мільйони Брюстера",
+   "author": "Джордж Берр Маккатчеон",
+   "original": "George Barr McCutcheon. Brewster’s Millions",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-barr-mccutcheon/brewsters-millions",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-barr-mccutcheon-brewsters-millions-v1/george-barr-mccutcheon-brewsters-millions.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-barr-mccutcheon-brewsters-millions.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-barr-mccutcheon-brewsters-millions-v1/george-barr-mccutcheon-brewsters-millions.uk.epub",
+     "size": 757173
+    },
+    {
+     "ext": "md",
+     "name": "george-barr-mccutcheon-brewsters-millions.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-barr-mccutcheon-brewsters-millions-v1/george-barr-mccutcheon-brewsters-millions.uk.md",
+     "size": 609551
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Двадцятип’ятирічний Монтгомері Брюстер, осиротівши в ранньому віці, опинився під опікою свого старого й надзвичайно багатого дідуся. Тож звістка про смерть дідуся та отримання спадку в мільйон доларів не стала для Монті цілковитою несподіванкою. А от лист від адвокатів Ґранта і Ріплі з повідомленням про другий, значно більший спадок від дядька, про якого він зовсім забув, — це вже було дивно. Ще дивнішою виявилася умова: він отримає ці гроші лише тоді, коли зуміє стати абсолютно без копійки протягом року.",
+    "«Мільйони Брюстера» — другий роман Джорджа Берра Маккатчона, але сьогодні він, мабуть, більше відомий як історія, що лягла в основу численних кіно- та театральних адаптацій. Історія про молодого багатія, який прагне ще більших статків, можливо, більше відповідає Золотій добі, ніж наступним епохам, але ситуації, в які потрапляє Монті, зберігають свою невід’ємну комедійність."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-bernard-shaw-arms-and-the-man",
    "version": 1,
