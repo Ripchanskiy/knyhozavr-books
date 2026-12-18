@@ -4211,6 +4211,15 @@
   "review": true,
   "tag": "g-k-chesterton-whats-wrong-with-the-world-v1"
  },
+ "geoffrey-dennis-the-end-of-the-world": {
+  "bytes": 1240394,
+  "chapters": 17,
+  "date": "2026-12-18",
+  "fingerprint": "4b2f96eabeb8fc93",
+  "rel": "geoffrey-dennis/the-end-of-the-world",
+  "review": true,
+  "tag": "geoffrey-dennis-the-end-of-the-world-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
