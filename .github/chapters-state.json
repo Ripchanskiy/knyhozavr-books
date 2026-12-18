@@ -4139,6 +4139,15 @@
   "review": true,
   "tag": "g-k-chesterton-orthodoxy-v1"
  },
+ "g-k-chesterton-the-everlasting-man": {
+  "bytes": 2271371,
+  "chapters": 19,
+  "date": "2026-12-18",
+  "fingerprint": "93c6ece3b24c03f7",
+  "rel": "g-k-chesterton/the-everlasting-man",
+  "review": true,
+  "tag": "g-k-chesterton-the-everlasting-man-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
