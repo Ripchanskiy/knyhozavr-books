@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T09:42:07+00:00",
+ "generated_at": "2026-12-18T10:15:47+00:00",
  "books": [
+  {
+   "id": "frederik-pohl-plague-of-pythons",
+   "version": 1,
+   "tag": "frederik-pohl-plague-of-pythons-v1",
+   "fingerprint": "84379cfe04991d66",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/frederik-pohl-plague-of-pythons-v1",
+   "date": "2026-12-18T10:15:47Z",
+   "title": "Морова пошесть пітонів",
+   "author": "Фредерік Пол",
+   "original": "Frederik Pohl. Plague of Pythons",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/frederik-pohl/plague-of-pythons",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frederik-pohl-plague-of-pythons-v1/frederik-pohl-plague-of-pythons.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "frederik-pohl-plague-of-pythons.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frederik-pohl-plague-of-pythons-v1/frederik-pohl-plague-of-pythons.uk.epub",
+     "size": 744176
+    },
+    {
+     "ext": "md",
+     "name": "frederik-pohl-plague-of-pythons.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frederik-pohl-plague-of-pythons-v1/frederik-pohl-plague-of-pythons.uk.md",
+     "size": 394912
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Чендлер постає перед судом за зґвалтування та вбивство у світі, де такі злочини стали звичними через спонтанні, нез’ясовані демонічні «одержимості». Його суд визнано необхідним, оскільки місце, де він скоїв злочин, вважалося захищеним від таких одержимостей. Суд над Чендлером закінчується його вигнанням і тавруванням на чолі. Його досвід після суду закидає його далеко від дому і виводить на слід джерела цих таємничих одержимостей.",
+    "Вперше надрукований частинами в журналі «Galaxy Science Fiction» у 1962 році, роман Фредеріка Пола «Чума пітонів» згодом вийшов окремою книгою в 1965-му, а потім був додатково перероблений і перевиданий під назвою «Демон у черепі» в 1984-му. Це видання Standard Ebooks відповідає першій публікації в журналі «Galaxy»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "frederick-douglass-narrative-of-the-life-of-fred",
    "version": 1,
