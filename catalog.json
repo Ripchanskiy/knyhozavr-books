@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T21:54:28+00:00",
+ "generated_at": "2026-12-18T22:24:22+00:00",
  "books": [
+  {
+   "id": "gaston-leroux-the-mystery-of-the-yellow-room-bre",
+   "version": 1,
+   "tag": "gaston-leroux-the-mystery-of-the-yellow-room-bre-v1",
+   "fingerprint": "2f6734527549c030",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/gaston-leroux-the-mystery-of-the-yellow-room-bre-v1",
+   "date": "2026-12-18T22:24:21Z",
+   "title": "Таємниця жовтої кімнати",
+   "author": "Гастон Леру",
+   "original": "Gaston Leroux. The Mystery of the Yellow Room",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/gaston-leroux/the-mystery-of-the-yellow-room/brentanos",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/gaston-leroux-the-mystery-of-the-yellow-room-bre-v1/gaston-leroux-the-mystery-of-the-yellow-room-bre.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "gaston-leroux-the-mystery-of-the-yellow-room-bre.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/gaston-leroux-the-mystery-of-the-yellow-room-bre-v1/gaston-leroux-the-mystery-of-the-yellow-room-bre.uk.epub",
+     "size": 2099770
+    },
+    {
+     "ext": "md",
+     "name": "gaston-leroux-the-mystery-of-the-yellow-room-bre.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/gaston-leroux-the-mystery-of-the-yellow-room-bre-v1/gaston-leroux-the-mystery-of-the-yellow-room-bre.uk.md",
+     "size": 677779
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Мадемуазель Станжерсон зазнає нападу невідомого зловмисника, який потім тікає з її замкненої спальні, так і не будучи поміченим. Молодий і кмітливий репортер Жозеф Рультабіль зацікавлюється цією таємницею, намагаючись з’ясувати, що насправді сталося (і як!), перш ніж буде здійснено ще одну спробу на її життя.",
+    "«Таємниця жовтої кімнати» — один із перших романів у жанрі «замкненої кімнати», який допоміг визначити його як окремий жанр. Агата Крісті у своєму романі «Годинники» змусила свого вигаданого детектива Еркюля Пуаро назвати його шедевром. Джон Діксон Карр, якого часто вважають найкращим автором детективів, що спеціалізуються на таємницях замкнених кімнат, назвав його своїм особистим улюбленим прикладом цього жанру."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "geoffrey-dennis-the-end-of-the-world",
    "version": 1,
