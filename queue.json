@@ -6,25 +6,25 @@
    "id": "franklin-w-dixon-the-shore-road-mystery",
    "title": "The Shore Road Mystery",
    "author": "Franklin W. Dixon",
-   "percent": 31
+   "percent": 57
   },
   {
    "id": "franklin-w-dixon-the-tower-treasure",
    "title": "The Tower Treasure",
    "author": "Franklin W. Dixon",
-   "percent": 0
+   "percent": 48
   },
   {
    "id": "fred-m-white-the-midnight-guest",
    "title": "The Midnight Guest",
    "author": "Fred M. White",
-   "percent": 18
+   "percent": 52
   },
   {
    "id": "frederic-mistral-mireio-harriet-waters-preston",
    "title": "Mirèio",
    "author": "Frédéric Mistral",
-   "percent": 0
+   "percent": 31
   }
  ],
  "next": [
@@ -97,8 +97,88 @@
    "id": "freeman-wills-crofts-the-starvel-hollow-tragedy",
    "title": "The Starvel Hollow Tragedy",
    "author": "Freeman Wills Crofts"
+  },
+  {
+   "id": "friedrich-spielhagen-the-breaking-of-the-storm-s",
+   "title": "The Breaking of the Storm",
+   "author": "Friedrich Spielhagen"
+  },
+  {
+   "id": "fritz-leiber-short-fiction",
+   "title": "Short Fiction",
+   "author": "Fritz Leiber"
+  },
+  {
+   "id": "fritz-leiber-the-big-time",
+   "title": "The Big Time",
+   "author": "Fritz Leiber"
+  },
+  {
+   "id": "g-a-henty-beric-the-briton",
+   "title": "Beric the Briton",
+   "author": "G. A. Henty"
+  },
+  {
+   "id": "g-d-h-cole-the-brooklyn-murders",
+   "title": "The Brooklyn Murders",
+   "author": "G. D. H. Cole"
+  },
+  {
+   "id": "g-e-moore-principia-ethica",
+   "title": "Principia Ethica",
+   "author": "G. E. Moore"
+  },
+  {
+   "id": "g-k-chesterton-heretics",
+   "title": "Heretics",
+   "author": "G. K. Chesterton"
+  },
+  {
+   "id": "g-k-chesterton-manalive",
+   "title": "Manalive",
+   "author": "G. K. Chesterton"
+  },
+  {
+   "id": "g-k-chesterton-orthodoxy",
+   "title": "Orthodoxy",
+   "author": "G. K. Chesterton"
+  },
+  {
+   "id": "g-k-chesterton-the-club-of-queer-trades",
+   "title": "The Club of Queer Trades",
+   "author": "G. K. Chesterton"
+  },
+  {
+   "id": "g-k-chesterton-the-everlasting-man",
+   "title": "The Everlasting Man",
+   "author": "G. K. Chesterton"
+  },
+  {
+   "id": "g-k-chesterton-the-incredulity-of-father-brown",
+   "title": "The Incredulity of Father Brown",
+   "author": "G. K. Chesterton"
+  },
+  {
+   "id": "g-k-chesterton-the-man-who-was-thursday",
+   "title": "The Man Who Was Thursday",
+   "author": "G. K. Chesterton"
+  },
+  {
+   "id": "g-k-chesterton-the-napoleon-of-notting-hill",
+   "title": "The Napoleon of Notting Hill",
+   "author": "G. K. Chesterton"
+  },
+  {
+   "id": "g-k-chesterton-the-secret-of-father-brown",
+   "title": "The Secret of Father Brown",
+   "author": "G. K. Chesterton"
+  },
+  {
+   "id": "g-k-chesterton-the-wisdom-of-father-brown",
+   "title": "The Wisdom of Father Brown",
+   "author": "G. K. Chesterton"
   }
  ],
- "waiting": 14,
- "generated_at": "2026-12-18T08:17:47+00:00"
+ "waiting": 87,
+ "generated_at": "2026-12-18T08:46:06+00:00"
 }
