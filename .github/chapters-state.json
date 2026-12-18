@@ -4139,6 +4139,15 @@
   "review": true,
   "tag": "g-k-chesterton-orthodoxy-v1"
  },
+ "g-k-chesterton-the-club-of-queer-trades": {
+  "bytes": 928747,
+  "chapters": 6,
+  "date": "2026-12-18",
+  "fingerprint": "6ec05373b68dce58",
+  "rel": "g-k-chesterton/the-club-of-queer-trades",
+  "review": true,
+  "tag": "g-k-chesterton-the-club-of-queer-trades-v1"
+ },
  "g-k-chesterton-the-everlasting-man": {
   "bytes": 2271371,
   "chapters": 19,
