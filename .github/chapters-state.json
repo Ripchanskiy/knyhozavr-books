@@ -4094,6 +4094,15 @@
   "review": true,
   "tag": "g-e-moore-principia-ethica-v1"
  },
+ "g-k-chesterton-heretics": {
+  "bytes": 1670984,
+  "chapters": 20,
+  "date": "2026-12-18",
+  "fingerprint": "1f7f0ace86944820",
+  "rel": "g-k-chesterton/heretics",
+  "review": true,
+  "tag": "g-k-chesterton-heretics-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
