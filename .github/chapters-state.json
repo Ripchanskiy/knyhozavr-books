@@ -4256,6 +4256,15 @@
   "review": true,
   "tag": "george-bernard-shaw-arms-and-the-man-v1"
  },
+ "george-bernard-shaw-candida": {
+  "bytes": 488693,
+  "chapters": 3,
+  "date": "2026-12-18",
+  "fingerprint": "354b403384bc1507",
+  "rel": "george-bernard-shaw/candida",
+  "review": true,
+  "tag": "george-bernard-shaw-candida-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
