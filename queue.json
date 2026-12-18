@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "fritz-leiber-short-fiction",
-   "title": "Short Fiction",
-   "author": "Fritz Leiber",
-   "percent": 98
-  },
-  {
    "id": "g-k-chesterton-the-club-of-queer-trades",
    "title": "The Club of Queer Trades",
    "author": "G. K. Chesterton",
-   "percent": 17
+   "percent": 27
   },
   {
    "id": "g-k-chesterton-the-everlasting-man",
    "title": "The Everlasting Man",
    "author": "G. K. Chesterton",
-   "percent": 15
+   "percent": 28
   },
   {
    "id": "g-k-chesterton-the-incredulity-of-father-brown",
    "title": "The Incredulity of Father Brown",
    "author": "G. K. Chesterton",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 10
+  },
   {
    "id": "g-k-chesterton-the-man-who-was-thursday",
    "title": "The Man Who Was Thursday",
-   "author": "G. K. Chesterton"
-  },
+   "author": "G. K. Chesterton",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "g-k-chesterton-the-napoleon-of-notting-hill",
    "title": "The Napoleon of Notting Hill",
@@ -177,8 +172,13 @@
    "id": "george-eliot-daniel-deronda",
    "title": "Daniel Deronda",
    "author": "George Eliot"
+  },
+  {
+   "id": "george-eliot-middlemarch",
+   "title": "Middlemarch",
+   "author": "George Eliot"
   }
  ],
- "waiting": 61,
- "generated_at": "2026-12-18T19:11:13+00:00"
+ "waiting": 60,
+ "generated_at": "2026-12-18T19:17:05+00:00"
 }
