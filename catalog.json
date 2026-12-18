@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T10:15:47+00:00",
+ "generated_at": "2026-12-18T10:48:08+00:00",
  "books": [
+  {
+   "id": "frederik-pohl-c-m-kornbluth-search-the-sky",
+   "version": 1,
+   "tag": "frederik-pohl-c-m-kornbluth-search-the-sky-v1",
+   "fingerprint": "736f50ec06b0d217",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/frederik-pohl-c-m-kornbluth-search-the-sky-v1",
+   "date": "2026-12-18T10:48:08Z",
+   "title": "Шукай у небі",
+   "author": "Фредерік Пол, С. М. Корнблат",
+   "original": "Frederik Pohl, C. M. Kornbluth. Search the Sky",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика",
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/frederik-pohl_c-m-kornbluth/search-the-sky",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frederik-pohl-c-m-kornbluth-search-the-sky-v1/frederik-pohl-c-m-kornbluth-search-the-sky.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "frederik-pohl-c-m-kornbluth-search-the-sky.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frederik-pohl-c-m-kornbluth-search-the-sky-v1/frederik-pohl-c-m-kornbluth-search-the-sky.uk.epub",
+     "size": 601241
+    },
+    {
+     "ext": "md",
+     "name": "frederik-pohl-c-m-kornbluth-search-the-sky.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frederik-pohl-c-m-kornbluth-search-the-sky-v1/frederik-pohl-c-m-kornbluth-search-the-sky.uk.md",
+     "size": 552261
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Помітивши, що міжзоряні космічні кораблі оминають планети призначення, бо не можуть зв’язатися з мешканцями після прибуття, чоловіка відправляють розслідувати, що відбувається з людством. Подорожуючи швидше за світло, він відвідує кілька світів у спробі знайти відповідь, зокрема світ, де вік визначає ранг, світ, де жінки домінують, а чоловіків ув’язнюють довічно навіть за натяк на те, що статі мають бути рівними, світ, де всі навернулися до культу, присвяченого першому поселенцю планети, і саму Землю.",
+    "Вперше опублікована 1954 року, «Досліди небо» — друга співпраця Фредеріка Пола та С. М. Корнблута. Оповідання є сатиричною пересторогою, що гіперболізує тенденції, які автори спостерігали у власному світі. Згодом ця пара видала шість романів і кілька оповідань, перш ніж Корнблут помер 1958 року.",
+    "Сучасні критики позитивно сприйняли книжку, хоча загалом вважали, що перша співпраця пари, «Космічні комерсанти», є сильнішою. «Досліди небо» було перевидано 1977 року, після чого Спайдер Робінсон, пишучи в журналі Galaxy у вересні 1977 року, віддав належне Полу та Корнблуту за те, що вони надихнули «вибух» сатиричної наукової фантастики, додавши, що Пол і Корнблут «не винайшли ідею екстраполяції за межі точки абсурду, але вони зробили квантовий стрибок у її витонченості, актуальності, пов’язали її з набагато більш тонким соціальним усвідомленням і надали їй укус, як у розлюченої ланцюгової пилки»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "frederik-pohl-plague-of-pythons",
    "version": 1,
