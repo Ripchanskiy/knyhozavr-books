@@ -3788,6 +3788,15 @@
   "review": true,
   "tag": "francisco-de-quevedo-pablo-de-segovia-the-spanis-v1"
  },
+ "frank-hamilton-cushing-zuni-folktales": {
+  "bytes": 3113587,
+  "chapters": 35,
+  "date": "2026-12-18",
+  "fingerprint": "f7b1e5074c720e70",
+  "rel": "frank-hamilton-cushing/zuni-folktales",
+  "review": true,
+  "tag": "frank-hamilton-cushing-zuni-folktales-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
