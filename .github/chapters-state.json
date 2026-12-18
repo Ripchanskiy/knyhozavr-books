@@ -4220,6 +4220,15 @@
   "review": true,
   "tag": "gaston-leroux-the-mystery-of-the-yellow-room-bre-v1"
  },
+ "gene-stratton-porter-freckles": {
+  "bytes": 1975161,
+  "chapters": 20,
+  "date": "2026-12-18",
+  "fingerprint": "10a39702ddd61bca",
+  "rel": "gene-stratton-porter/freckles",
+  "review": true,
+  "tag": "gene-stratton-porter-freckles-v1"
+ },
  "geoffrey-dennis-the-end-of-the-world": {
   "bytes": 1240394,
   "chapters": 17,
