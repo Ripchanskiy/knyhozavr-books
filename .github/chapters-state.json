@@ -4184,6 +4184,15 @@
   "review": true,
   "tag": "g-k-chesterton-the-napoleon-of-notting-hill-v1"
  },
+ "g-k-chesterton-whats-wrong-with-the-world": {
+  "bytes": 2664726,
+  "chapters": 50,
+  "date": "2026-12-18",
+  "fingerprint": "f929d380a3a892e3",
+  "rel": "g-k-chesterton/whats-wrong-with-the-world",
+  "review": true,
+  "tag": "g-k-chesterton-whats-wrong-with-the-world-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
