@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "friedrich-spielhagen-the-breaking-of-the-storm-s",
-   "title": "The Breaking of the Storm",
-   "author": "Friedrich Spielhagen",
-   "percent": 91
-  },
-  {
    "id": "fritz-leiber-short-fiction",
    "title": "Short Fiction",
    "author": "Fritz Leiber",
-   "percent": 85
+   "percent": 94
   },
   {
    "id": "g-k-chesterton-manalive",
    "title": "Manalive",
    "author": "G. K. Chesterton",
-   "percent": 39
+   "percent": 84
   },
   {
    "id": "g-k-chesterton-orthodoxy",
    "title": "Orthodoxy",
    "author": "G. K. Chesterton",
-   "percent": 3
-  }
- ],
- "next": [
+   "percent": 91
+  },
   {
    "id": "g-k-chesterton-the-club-of-queer-trades",
    "title": "The Club of Queer Trades",
-   "author": "G. K. Chesterton"
-  },
+   "author": "G. K. Chesterton",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "g-k-chesterton-the-everlasting-man",
    "title": "The Everlasting Man",
@@ -177,8 +172,13 @@
    "id": "george-borrow-lavengro",
    "title": "Lavengro",
    "author": "George Borrow"
+  },
+  {
+   "id": "george-dilnot-the-lazy-detective",
+   "title": "The Lazy Detective",
+   "author": "George Dilnot"
   }
  ],
- "waiting": 64,
- "generated_at": "2026-12-18T18:38:21+00:00"
+ "waiting": 63,
+ "generated_at": "2026-12-18T19:02:23+00:00"
 }
