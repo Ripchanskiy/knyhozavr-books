@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T14:17:41+00:00",
+ "generated_at": "2026-12-18T14:38:18+00:00",
  "books": [
+  {
+   "id": "freeman-wills-crofts-the-pit-prop-syndicate",
+   "version": 1,
+   "tag": "freeman-wills-crofts-the-pit-prop-syndicate-v1",
+   "fingerprint": "631b1bc47bcb5918",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/freeman-wills-crofts-the-pit-prop-syndicate-v1",
+   "date": "2026-12-18T14:38:18Z",
+   "title": "Синдикат шахтних кріплень",
+   "author": "Фрімен Віллс Крофтс",
+   "original": "Freeman Wills Crofts. The Pit-Prop Syndicate",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/freeman-wills-crofts/the-pit-prop-syndicate",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/freeman-wills-crofts-the-pit-prop-syndicate-v1/freeman-wills-crofts-the-pit-prop-syndicate.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "freeman-wills-crofts-the-pit-prop-syndicate.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/freeman-wills-crofts-the-pit-prop-syndicate-v1/freeman-wills-crofts-the-pit-prop-syndicate.uk.epub",
+     "size": 1250934
+    },
+    {
+     "ext": "md",
+     "name": "freeman-wills-crofts-the-pit-prop-syndicate.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/freeman-wills-crofts-the-pit-prop-syndicate-v1/freeman-wills-crofts-the-pit-prop-syndicate.uk.md",
+     "size": 923219
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Синдикат з виготовлення стояків — це історія з початку золотої доби детективної літератури. Сеймур Меррімен, британський торговець вином, який перебуває у Франції у справах, натрапляє на синдикат, що виготовляє стояки — балки, які використовують для підпирання шахтних тунелів, — але його увагу привертає одна дивна деталь: номерний знак їхньої вантажівки таємниче змінюється. За допомогою свого друга Гілліарда з податкової інспекції вони копають глибше і викривають небезпечну змову.",
+    "Фрімен Віллз Крофтс був інженером-будівельником, який став автором детективної літератури. Хоча сьогодні його дещо забули, його стиль високо цінувався свого часу і досі знаходить шанувальників серед тих, хто любить головоломки, де всі кінці зв’язані. За свою кар’єру він написав понад тридцять детективних романів; «Синдикат з виготовлення стояків», виданий у 1922 році, був його третім."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "freeman-wills-crofts-the-cask",
    "version": 1,
