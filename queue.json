@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "frederik-pohl-short-fiction",
-   "title": "Short Fiction",
-   "author": "Frederik Pohl",
-   "percent": 85
-  },
-  {
    "id": "freeman-wills-crofts-the-cask",
    "title": "The Cask",
    "author": "Freeman Wills Crofts",
-   "percent": 45
+   "percent": 65
   },
   {
    "id": "freeman-wills-crofts-the-cheyne-mystery",
    "title": "The Cheyne Mystery",
    "author": "Freeman Wills Crofts",
-   "percent": 27
+   "percent": 62
   },
   {
    "id": "freeman-wills-crofts-the-pit-prop-syndicate",
    "title": "The Pit-Prop Syndicate",
    "author": "Freeman Wills Crofts",
+   "percent": 29
+  },
+  {
+   "id": "freeman-wills-crofts-the-ponson-case",
+   "title": "The Ponson Case",
+   "author": "Freeman Wills Crofts",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "freeman-wills-crofts-the-ponson-case",
-   "title": "The Ponson Case",
-   "author": "Freeman Wills Crofts"
-  },
   {
    "id": "freeman-wills-crofts-the-sea-mystery",
    "title": "The Sea Mystery",
@@ -177,8 +172,13 @@
    "id": "george-bernard-shaw-getting-married",
    "title": "Getting Married",
    "author": "George Bernard Shaw"
+  },
+  {
+   "id": "george-bernard-shaw-heartbreak-house",
+   "title": "Heartbreak House",
+   "author": "George Bernard Shaw"
   }
  ],
- "waiting": 76,
- "generated_at": "2026-12-18T12:47:40+00:00"
+ "waiting": 75,
+ "generated_at": "2026-12-18T13:20:26+00:00"
 }
