@@ -6,33 +6,28 @@
    "id": "frederick-rolfe-hadrian-the-seventh",
    "title": "Hadrian the Seventh",
    "author": "Frederick Rolfe",
-   "percent": 65
+   "percent": 87
   },
   {
    "id": "frederik-pohl-short-fiction",
    "title": "Short Fiction",
    "author": "Frederik Pohl",
-   "percent": 31
-  },
-  {
-   "id": "friedrich-engels-the-condition-of-the-working-cl",
-   "title": "The Condition of the Working Class in England",
-   "author": "Friedrich Engels",
-   "percent": 53
+   "percent": 44
   },
   {
    "id": "freeman-wills-crofts-inspector-frenchs-greatest",
    "title": "Inspector French’s Greatest Case",
    "author": "Freeman Wills Crofts",
+   "percent": 32
+  },
+  {
+   "id": "freeman-wills-crofts-the-box-office-murders",
+   "title": "The Box Office Murders",
+   "author": "Freeman Wills Crofts",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "freeman-wills-crofts-the-box-office-murders",
-   "title": "The Box Office Murders",
-   "author": "Freeman Wills Crofts"
-  },
   {
    "id": "freeman-wills-crofts-the-cask",
    "title": "The Cask",
@@ -177,8 +172,13 @@
    "id": "george-bernard-shaw-arms-and-the-man",
    "title": "Arms and the Man",
    "author": "George Bernard Shaw"
+  },
+  {
+   "id": "george-bernard-shaw-back-to-methuselah",
+   "title": "Back to Methuselah",
+   "author": "George Bernard Shaw"
   }
  ],
- "waiting": 80,
- "generated_at": "2026-12-18T10:48:21+00:00"
+ "waiting": 79,
+ "generated_at": "2026-12-18T11:17:21+00:00"
 }
