@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T06:11:44+00:00",
+ "generated_at": "2026-12-18T06:30:45+00:00",
  "books": [
+  {
+   "id": "franklin-w-dixon-the-house-on-the-cliff",
+   "version": 1,
+   "tag": "franklin-w-dixon-the-house-on-the-cliff-v1",
+   "fingerprint": "922f922c41dc0f9d",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/franklin-w-dixon-the-house-on-the-cliff-v1",
+   "date": "2026-12-18T06:30:44Z",
+   "title": "Будинок на скелі",
+   "author": "Френклін В. Діксон",
+   "original": "Franklin W. Dixon. The House on the Cliff",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив",
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/franklin-w-dixon/the-house-on-the-cliff",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/franklin-w-dixon-the-house-on-the-cliff-v1/franklin-w-dixon-the-house-on-the-cliff.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "franklin-w-dixon-the-house-on-the-cliff.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/franklin-w-dixon-the-house-on-the-cliff-v1/franklin-w-dixon-the-house-on-the-cliff.uk.epub",
+     "size": 588334
+    },
+    {
+     "ext": "md",
+     "name": "franklin-w-dixon-the-house-on-the-cliff.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/franklin-w-dixon-the-house-on-the-cliff-v1/franklin-w-dixon-the-house-on-the-cliff.uk.md",
+     "size": 377158
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "На канікулах з друзями брати Гарді вирішують завітати до місцевого будинку з привидами. Злякані криками та жалюгідним станом будівлі, компанія повертається додому. Проте, ледь не смертельна погоня на моторному човні в сусідній затоці змушує братів Гарді замислитися: чи справді в будинку водяться привиди, чи тут замішана нечиста гра?",
+    "Це друга книга серії про братів Гарді, вперше опублікована 1927 року. Її було переписано 1959 року; ця електронна книга містить оригінальний текст 1927 року."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "franklin-w-dixon-the-great-airport-mystery",
    "version": 1,
