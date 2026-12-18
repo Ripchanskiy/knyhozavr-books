@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "gene-stratton-porter-freckles",
-   "title": "Freckles",
-   "author": "Gene Stratton-Porter",
-   "percent": 98
-  },
-  {
    "id": "geoffrey-chaucer-the-canterbury-tales",
    "title": "The Canterbury Tales",
    "author": "Geoffrey Chaucer",
-   "percent": 17
+   "percent": 18
   },
   {
    "id": "george-barr-mccutcheon-brewsters-millions",
    "title": "Brewster’s Millions",
    "author": "George Barr McCutcheon",
-   "percent": 39
+   "percent": 41
   },
   {
    "id": "george-bernard-shaw-arms-and-the-man",
    "title": "Arms and the Man",
    "author": "George Bernard Shaw",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 6
+  },
   {
    "id": "george-bernard-shaw-back-to-methuselah",
    "title": "Back to Methuselah",
-   "author": "George Bernard Shaw"
-  },
+   "author": "George Bernard Shaw",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "george-bernard-shaw-candida",
    "title": "Candida",
@@ -177,8 +172,13 @@
    "id": "george-macdonald-phantastes",
    "title": "Phantastes",
    "author": "George MacDonald"
+  },
+  {
+   "id": "george-macdonald-poetry",
+   "title": "Poetry",
+   "author": "George MacDonald"
   }
  ],
- "waiting": 50,
- "generated_at": "2026-12-18T22:24:31+00:00"
+ "waiting": 49,
+ "generated_at": "2026-12-18T22:26:33+00:00"
 }
