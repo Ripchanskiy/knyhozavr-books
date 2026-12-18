@@ -4058,6 +4058,15 @@
   "review": true,
   "tag": "friedrich-engels-the-condition-of-the-working-cl-v1"
  },
+ "friedrich-spielhagen-the-breaking-of-the-storm-s": {
+  "bytes": 6340460,
+  "chapters": 74,
+  "date": "2026-12-18",
+  "fingerprint": "2257e01c8917ca06",
+  "rel": "friedrich-spielhagen/the-breaking-of-the-storm",
+  "review": true,
+  "tag": "friedrich-spielhagen-the-breaking-of-the-storm-s-v1"
+ },
  "fritz-leiber-the-big-time": {
   "bytes": 1170403,
   "chapters": 16,
