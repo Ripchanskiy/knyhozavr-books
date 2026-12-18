@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "franklin-w-dixon-the-shore-road-mystery",
-   "title": "The Shore Road Mystery",
-   "author": "Franklin W. Dixon",
-   "percent": 96
-  },
-  {
    "id": "franklin-w-dixon-the-tower-treasure",
    "title": "The Tower Treasure",
    "author": "Franklin W. Dixon",
-   "percent": 94
+   "percent": 99
   },
   {
    "id": "frederick-douglass-narrative-of-the-life-of-fred",
    "title": "Narrative of the Life of Frederick Douglass",
    "author": "Frederick Douglass",
-   "percent": 16
+   "percent": 37
   },
   {
    "id": "frederick-rolfe-hadrian-the-seventh",
    "title": "Hadrian the Seventh",
    "author": "Frederick Rolfe",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 3
+  },
   {
    "id": "frederik-pohl-c-m-kornbluth-search-the-sky",
    "title": "Search the Sky",
-   "author": "Frederik Pohl, C. M. Kornbluth"
-  },
+   "author": "Frederik Pohl, C. M. Kornbluth",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "frederik-pohl-plague-of-pythons",
    "title": "Plague of Pythons",
@@ -177,8 +172,13 @@
    "id": "gaston-leroux-the-mystery-of-the-yellow-room-bre",
    "title": "The Mystery of the Yellow Room",
    "author": "Gaston Leroux"
+  },
+  {
+   "id": "gene-stratton-porter-freckles",
+   "title": "Freckles",
+   "author": "Gene Stratton-Porter"
   }
  ],
- "waiting": 85,
- "generated_at": "2026-12-18T09:25:14+00:00"
+ "waiting": 84,
+ "generated_at": "2026-12-18T09:29:20+00:00"
 }
