@@ -4076,6 +4076,15 @@
   "review": true,
   "tag": "g-a-henty-beric-the-briton-v1"
  },
+ "g-d-h-cole-the-brooklyn-murders": {
+  "bytes": 2866201,
+  "chapters": 37,
+  "date": "2026-12-18",
+  "fingerprint": "699c4a461fc3655f",
+  "rel": "g-d-h-cole/the-brooklyn-murders",
+  "review": true,
+  "tag": "g-d-h-cole-the-brooklyn-murders-v1"
+ },
  "g-e-moore-principia-ethica": {
   "bytes": 1743024,
   "chapters": 9,
