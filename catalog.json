@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T23:11:39+00:00",
+ "generated_at": "2026-12-18T23:47:59+00:00",
  "books": [
+  {
+   "id": "george-bernard-shaw-candida",
+   "version": 1,
+   "tag": "george-bernard-shaw-candida-v1",
+   "fingerprint": "354b403384bc1507",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-bernard-shaw-candida-v1",
+   "date": "2026-12-18T23:47:59Z",
+   "title": "Кандіда",
+   "author": "Джордж Бернард Шоу",
+   "original": "George Bernard Shaw. Candida",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Драма"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-bernard-shaw/candida",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-candida-v1/george-bernard-shaw-candida.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-bernard-shaw-candida.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-candida-v1/george-bernard-shaw-candida.uk.epub",
+     "size": 599086
+    },
+    {
+     "ext": "md",
+     "name": "george-bernard-shaw-candida.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-candida-v1/george-bernard-shaw-candida.uk.md",
+     "size": 232908
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Преподобний Джеймс Мавор Морелл, шанований соціалістичний священник, проводить свої дні, читаючи лекції та проповідуючи, а його дружина, Кандіда, дбає про їхній затишний лондонський дім. Цей дім порушує спокій приїзд поета Юджина Марчбенкса, який закоханий у Кандіду й сповнений рішучості врятувати її від того, що він вважає неромантичним життям.",
+    "Шоу написав «Кандіду» як реакцію на соціальні драми Генріка Ібсена, особливо на «Ляльковий дім». Але якщо п’єса Ібсена похмура й жахлива, то відповідь Шоу набуває форми традиційної комедії у вітальні, з комічними персонажами у вигляді корінного капіталіста та запальної машиністки.",
+    "«Кандіда» полонила уяву публіки, відкинувши традиційне моральне обрамлення цього любовного трикутника з його вибором між пристрастю та обов’язком. Натомість Кандіда постає як нова героїня, скептично налаштована як до релігії свого чоловіка, так і до ідеалізму свого коханого.",
+    "П’єса набула такої популярності в Нью-Йорку, що одна газета описала це явище як «кандидоманію». Сам Шоу, як завжди, скаржився, що багато хто з одержимих п’єсою не зрозумів її суті, згодом висміявши самих «кандидоманів» у своїй короткій п’єсі «Як він збрехав її чоловікові»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-barr-mccutcheon-brewsters-millions",
    "version": 1,
