@@ -4067,6 +4067,15 @@
   "review": true,
   "tag": "fritz-leiber-the-big-time-v1"
  },
+ "g-a-henty-beric-the-briton": {
+  "bytes": 2930850,
+  "chapters": 22,
+  "date": "2026-12-18",
+  "fingerprint": "315bc59b01abf565",
+  "rel": "g-a-henty/beric-the-briton",
+  "review": true,
+  "tag": "g-a-henty-beric-the-briton-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
