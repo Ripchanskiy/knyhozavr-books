@@ -3887,6 +3887,24 @@
   "review": true,
   "tag": "franklin-w-dixon-the-secret-of-the-caves-v1"
  },
+ "franklin-w-dixon-the-secret-of-the-old-mill": {
+  "bytes": 1533585,
+  "chapters": 25,
+  "date": "2026-12-18",
+  "fingerprint": "04a535af14b16cdd",
+  "rel": "franklin-w-dixon/the-secret-of-the-old-mill",
+  "review": true,
+  "tag": "franklin-w-dixon-the-secret-of-the-old-mill-v1"
+ },
+ "fred-m-white-the-midnight-guest": {
+  "bytes": 2870373,
+  "chapters": 47,
+  "date": "2026-12-18",
+  "fingerprint": "261bb60287028652",
+  "rel": "fred-m-white/the-midnight-guest",
+  "review": true,
+  "tag": "fred-m-white-the-midnight-guest-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
