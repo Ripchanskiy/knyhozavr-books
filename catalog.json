@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T11:17:08+00:00",
+ "generated_at": "2026-12-18T11:34:56+00:00",
  "books": [
+  {
+   "id": "frederick-rolfe-hadrian-the-seventh",
+   "version": 1,
+   "tag": "frederick-rolfe-hadrian-the-seventh-v1",
+   "fingerprint": "1ff8923235dc1c38",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/frederick-rolfe-hadrian-the-seventh-v1",
+   "date": "2026-12-18T11:34:56Z",
+   "title": "Адріан VII",
+   "author": "Фредерік Рольф",
+   "original": "Frederick Rolfe. Hadrian the Seventh",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/frederick-rolfe/hadrian-the-seventh",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frederick-rolfe-hadrian-the-seventh-v1/frederick-rolfe-hadrian-the-seventh.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "frederick-rolfe-hadrian-the-seventh.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frederick-rolfe-hadrian-the-seventh-v1/frederick-rolfe-hadrian-the-seventh.uk.epub",
+     "size": 668445
+    },
+    {
+     "ext": "md",
+     "name": "frederick-rolfe-hadrian-the-seventh.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frederick-rolfe-hadrian-the-seventh-v1/frederick-rolfe-hadrian-the-seventh.uk.md",
+     "size": 1248868
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Джордж Артур Роуз прагнув священства, але після багатьох років знущань і зловживань з боку своїх католицьких братів, він розчарувався в людстві. Та саме тоді, коли таємний конклав у Римі зайшов у глухий кут у виборах наступного Папи, його знову відкривають для себе. Компроміс у виборах призводить до того, що Роуз обирають на цю посаду, і він називає себе Адріаном VII. Зі своєю новою владою він впроваджує церковні реформи та програму, щоб принести християнський порядок народам світу.",
+    "Фредеріка Ролфа вважали ексцентриком, що видно з його часто-ідіосинкратичного правопису («Xystine Chapel») та вигаданих слів, як-от «contortuplications» і «occession». «Адріан VII», написаний під псевдонімом «Барон Корво», — це роман про здійснення бажань, що відображає бачення Ролфа, як він хоче впорядкувати світ, маючи необмежену владу. Написаний до світових воєн і в період зростаючої секуляризації суспільства двадцятого століття, можливо, було майже правдоподібно думати, що релігійна постать зможе змусити всіх дотримуватися однієї програми лише за допомогою морального переконання."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "friedrich-engels-the-condition-of-the-working-cl",
    "version": 1,
