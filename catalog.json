@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T09:25:05+00:00",
+ "generated_at": "2026-12-18T09:29:09+00:00",
  "books": [
+  {
+   "id": "franklin-w-dixon-the-shore-road-mystery",
+   "version": 1,
+   "tag": "franklin-w-dixon-the-shore-road-mystery-v1",
+   "fingerprint": "330cc6b21441bf67",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/franklin-w-dixon-the-shore-road-mystery-v1",
+   "date": "2026-12-18T09:29:08Z",
+   "title": "Таємниця Шор-роуд",
+   "author": "Френклін В. Діксон",
+   "original": "Franklin W. Dixon. The Shore Road Mystery",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив",
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/franklin-w-dixon/the-shore-road-mystery",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/franklin-w-dixon-the-shore-road-mystery-v1/franklin-w-dixon-the-shore-road-mystery.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "franklin-w-dixon-the-shore-road-mystery.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/franklin-w-dixon-the-shore-road-mystery-v1/franklin-w-dixon-the-shore-road-mystery.uk.epub",
+     "size": 594097
+    },
+    {
+     "ext": "md",
+     "name": "franklin-w-dixon-the-shore-road-mystery.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/franklin-w-dixon-the-shore-road-mystery-v1/franklin-w-dixon-the-shore-road-mystery.uk.md",
+     "size": 375535
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Місто Бейпорт опинилося у владі банди викрадачів автомобілів! Протягом трьох тижнів машини зникали з жвавої Шор-роуд; зрештою, банда набралася зухвалості й почала переносити свої погляди на місто. Поліція і навіть Фентон Гарді наштовхнулися на глухий кут, і місто охопила паніка. Банда діє як добре змащений механізм: ніхто не бачить злодіїв, і машини ніби розчиняються в повітрі, незважаючи на патрулі на обох кінцях Шор-роуд. Заохочені другом, який став жертвою, брати Гарді сповнені рішучості розгромити банду… але якою ціною?",
+    "Це шоста книга серії про братів Гарді, вперше опублікована 1928 року, а потім переписана 1964-го. Хоча автором вказано Франкліна В. Діксона, насправді Леслі Макфарлейн та Едвард Стратемеєр є головними авторами оригінальних, ранніх томів, зокрема й цього. Девід Ґрембс є головним автором переробленої версії. Це видання Standard Ebooks базується на оригінальному тексті 1928 року."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "frederic-mistral-mireio-harriet-waters-preston",
    "version": 1,
