@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T19:59:15+00:00",
+ "generated_at": "2026-12-18T20:15:42+00:00",
  "books": [
+  {
+   "id": "g-k-chesterton-the-incredulity-of-father-brown",
+   "version": 1,
+   "tag": "g-k-chesterton-the-incredulity-of-father-brown-v1",
+   "fingerprint": "23911defd1840e32",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/g-k-chesterton-the-incredulity-of-father-brown-v1",
+   "date": "2026-12-18T20:15:41Z",
+   "title": "Неймовірність отця Брауна",
+   "author": "Г. К. Честертон",
+   "original": "G. K. Chesterton. The Incredulity of Father Brown",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/g-k-chesterton/the-incredulity-of-father-brown",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-k-chesterton-the-incredulity-of-father-brown-v1/g-k-chesterton-the-incredulity-of-father-brown.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "g-k-chesterton-the-incredulity-of-father-brown.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-k-chesterton-the-incredulity-of-father-brown-v1/g-k-chesterton-the-incredulity-of-father-brown.uk.epub",
+     "size": 692086
+    },
+    {
+     "ext": "md",
+     "name": "g-k-chesterton-the-incredulity-of-father-brown.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-k-chesterton-the-incredulity-of-father-brown-v1/g-k-chesterton-the-incredulity-of-father-brown.uk.md",
+     "size": 682218
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Отець Браун, католицький священник за основним фахом і детектив-аматор за сумісництвом, повертається в цій третій збірці коротких оповідань.",
+    "На відміну від перших двох збірок, цього разу отець Браун розслідує самостійно; його помічника, колишнього злочинця Фламбо, ніде не видно. Отцю Брауну доводиться розплутувати вбивство (зокрема й власне!) в кожній історії, і оскільки в кількох також нібито фігурує надприродне, він має достатньо можливостей висловити свої думки щодо цього. Як і в перших двох збірках, Честертон часто так само переймається мораллю історії, як і самою загадкою.",
+    "Більшість оповідань раніше публікувалися в журналі «The Pall Mall Magazine», хоча одне з’явилося в журналі «Cassell’s Magazine», а інше було написано спеціально для цієї збірки."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "g-k-chesterton-the-club-of-queer-trades",
    "version": 1,
