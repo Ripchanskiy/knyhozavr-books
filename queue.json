@@ -3,30 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "frank-belknap-long-short-fiction",
-   "title": "Short Fiction",
-   "author": "Frank Belknap Long",
-   "percent": 86
-  },
-  {
    "id": "frank-norris-mcteague",
    "title": "McTeague",
    "author": "Frank Norris",
-   "percent": 3
+   "percent": 21
   },
   {
    "id": "frank-norris-the-octopus",
    "title": "The Octopus",
    "author": "Frank Norris",
+   "percent": 13
+  },
+  {
+   "id": "frank-norris-the-pit",
+   "title": "The Pit",
+   "author": "Frank Norris",
    "percent": 0
   }
  ],
  "next": [
-  {
-   "id": "frank-norris-the-pit",
-   "title": "The Pit",
-   "author": "Frank Norris"
-  },
   {
    "id": "franklin-w-dixon-hunting-for-hidden-gold",
    "title": "Hunting for Hidden Gold",
@@ -153,6 +148,6 @@
    "author": "Freeman Wills Crofts"
   }
  ],
- "waiting": 26,
- "generated_at": "2026-12-18T01:46:21+00:00"
+ "waiting": 25,
+ "generated_at": "2026-12-18T02:10:59+00:00"
 }
