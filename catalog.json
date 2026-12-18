@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T15:41:58+00:00",
+ "generated_at": "2026-12-18T15:50:06+00:00",
  "books": [
+  {
+   "id": "freeman-wills-crofts-the-starvel-hollow-tragedy",
+   "version": 1,
+   "tag": "freeman-wills-crofts-the-starvel-hollow-tragedy-v1",
+   "fingerprint": "71cdd89f50f947de",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/freeman-wills-crofts-the-starvel-hollow-tragedy-v1",
+   "date": "2026-12-18T15:50:06Z",
+   "title": "Трагедія Старвел Голлоу",
+   "author": "Фрімен Віллс Крофтс",
+   "original": "Freeman Wills Crofts. The Starvel Hollow Tragedy",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/freeman-wills-crofts/the-starvel-hollow-tragedy",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/freeman-wills-crofts-the-starvel-hollow-tragedy-v1/freeman-wills-crofts-the-starvel-hollow-tragedy.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "freeman-wills-crofts-the-starvel-hollow-tragedy.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/freeman-wills-crofts-the-starvel-hollow-tragedy-v1/freeman-wills-crofts-the-starvel-hollow-tragedy.uk.epub",
+     "size": 575690
+    },
+    {
+     "ext": "md",
+     "name": "freeman-wills-crofts-the-starvel-hollow-tragedy.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/freeman-wills-crofts-the-starvel-hollow-tragedy-v1/freeman-wills-crofts-the-starvel-hollow-tragedy.uk.md",
+     "size": 843508
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Покинувши свій дім, самотню оселю на йоркширських пустках, що звалася «Зголодніла», Рут Еверіл вирушає погостювати до родички. Вона й гадки не має, що більше ніколи не побачить його: наступного вечора пожежа дощенту руйнує будівлю, вбиваючи її багатого та відлюдькуватого дядька разом із двома слугами. Спочатку це сприймають лише як жахливу трагедію — трагедію, яка поглиблюється, коли з’ясовується, що переважна більшість спадку Рут від дядька була паперовими грошима, які зберігалися у сейфі, що не пережив пожежі. Проте сейф мав репутацію вогнетривкого, і незабаром випадкова двадцятифунтова купюра виводить на сцену інспектора Френча.",
+    "Цей, третій у серії про інспектора Френча, був навіяний справжньою пожежею, що сталася неподалік від місця проживання Фрімена Віллса Крофтса; але багатошарова драма, що розгортається після неї, і рішучість інспектора Френча знайти наступний доказ, який розкриє всю таємницю, — це вигадка у класичному стилі Крофтса, але з невеликою допомогою його дружини."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "freeman-wills-crofts-the-sea-mystery",
    "version": 1,
