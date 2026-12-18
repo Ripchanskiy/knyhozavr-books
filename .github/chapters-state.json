@@ -4058,6 +4058,15 @@
   "review": true,
   "tag": "friedrich-engels-the-condition-of-the-working-cl-v1"
  },
+ "fritz-leiber-the-big-time": {
+  "bytes": 1170403,
+  "chapters": 16,
+  "date": "2026-12-18",
+  "fingerprint": "b1fac8e2ffe2d926",
+  "rel": "fritz-leiber/the-big-time",
+  "review": true,
+  "tag": "fritz-leiber-the-big-time-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
