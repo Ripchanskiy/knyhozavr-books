@@ -4166,6 +4166,24 @@
   "review": true,
   "tag": "g-k-chesterton-the-incredulity-of-father-brown-v1"
  },
+ "g-k-chesterton-the-man-who-was-thursday": {
+  "bytes": 1486953,
+  "chapters": 16,
+  "date": "2026-12-18",
+  "fingerprint": "f34717ae61c7603e",
+  "rel": "g-k-chesterton/the-man-who-was-thursday",
+  "review": true,
+  "tag": "g-k-chesterton-the-man-who-was-thursday-v1"
+ },
+ "g-k-chesterton-the-napoleon-of-notting-hill": {
+  "bytes": 1092230,
+  "chapters": 6,
+  "date": "2026-12-18",
+  "fingerprint": "860ac8d15e95235b",
+  "rel": "g-k-chesterton/the-napoleon-of-notting-hill",
+  "review": true,
+  "tag": "g-k-chesterton-the-napoleon-of-notting-hill-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
