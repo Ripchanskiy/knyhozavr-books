@@ -6,27 +6,22 @@
    "id": "frank-norris-the-octopus",
    "title": "The Octopus",
    "author": "Frank Norris",
-   "percent": 66
-  },
-  {
-   "id": "frank-norris-the-pit",
-   "title": "The Pit",
-   "author": "Frank Norris",
-   "percent": 71
+   "percent": 89
   },
   {
    "id": "franklin-w-dixon-hunting-for-hidden-gold",
    "title": "Hunting for Hidden Gold",
    "author": "Franklin W. Dixon",
+   "percent": 56
+  },
+  {
+   "id": "franklin-w-dixon-the-great-airport-mystery",
+   "title": "The Great Airport Mystery",
+   "author": "Franklin W. Dixon",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "franklin-w-dixon-the-great-airport-mystery",
-   "title": "The Great Airport Mystery",
-   "author": "Franklin W. Dixon"
-  },
   {
    "id": "franklin-w-dixon-the-house-on-the-cliff",
    "title": "The House on the Cliff",
@@ -143,6 +138,6 @@
    "author": "Freeman Wills Crofts"
   }
  ],
- "waiting": 24,
- "generated_at": "2026-12-18T03:58:35+00:00"
+ "waiting": 23,
+ "generated_at": "2026-12-18T04:43:27+00:00"
 }
