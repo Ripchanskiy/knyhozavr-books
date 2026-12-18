@@ -3968,6 +3968,15 @@
   "review": true,
   "tag": "frederik-pohl-plague-of-pythons-v1"
  },
+ "frederik-pohl-short-fiction": {
+  "bytes": 2806771,
+  "chapters": 14,
+  "date": "2026-12-18",
+  "fingerprint": "1b513ede51d80563",
+  "rel": "frederik-pohl/short-fiction",
+  "review": true,
+  "tag": "frederik-pohl-short-fiction-v1"
+ },
  "freeman-wills-crofts-inspector-frenchs-greatest": {
   "bytes": 2001140,
   "chapters": 20,
