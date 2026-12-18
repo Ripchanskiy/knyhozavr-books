@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "g-k-chesterton-the-wisdom-of-father-brown",
-   "title": "The Wisdom of Father Brown",
-   "author": "G. K. Chesterton",
-   "percent": 80
-  },
-  {
    "id": "gaston-leroux-the-mystery-of-the-yellow-room-bre",
    "title": "The Mystery of the Yellow Room",
    "author": "Gaston Leroux",
-   "percent": 19
+   "percent": 34
   },
   {
    "id": "gene-stratton-porter-freckles",
    "title": "Freckles",
    "author": "Gene Stratton-Porter",
-   "percent": 14
+   "percent": 29
   },
   {
    "id": "geoffrey-chaucer-the-canterbury-tales",
    "title": "The Canterbury Tales",
    "author": "Geoffrey Chaucer",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 3
+  },
   {
    "id": "geoffrey-dennis-the-end-of-the-world",
    "title": "The End of the World",
-   "author": "Geoffrey Dennis"
-  },
+   "author": "Geoffrey Dennis",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "george-barr-mccutcheon-brewsters-millions",
    "title": "Brewster’s Millions",
@@ -177,8 +172,13 @@
    "id": "george-macdonald-at-the-back-of-the-north-wind",
    "title": "At the Back of the North Wind",
    "author": "George MacDonald"
+  },
+  {
+   "id": "george-macdonald-if-i-had-a-father",
+   "title": "If I Had a Father",
+   "author": "George MacDonald"
   }
  ],
- "waiting": 53,
- "generated_at": "2026-12-18T21:06:50+00:00"
+ "waiting": 52,
+ "generated_at": "2026-12-18T21:20:44+00:00"
 }
