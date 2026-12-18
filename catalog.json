@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T14:38:18+00:00",
+ "generated_at": "2026-12-18T15:08:43+00:00",
  "books": [
+  {
+   "id": "freeman-wills-crofts-the-ponson-case",
+   "version": 1,
+   "tag": "freeman-wills-crofts-the-ponson-case-v1",
+   "fingerprint": "2eae6632f4e33477",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/freeman-wills-crofts-the-ponson-case-v1",
+   "date": "2026-12-18T15:08:42Z",
+   "title": "Справа Понсона",
+   "author": "Фрімен Віллс Крофтс",
+   "original": "Freeman Wills Crofts. The Ponson Case",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/freeman-wills-crofts/the-ponson-case",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/freeman-wills-crofts-the-ponson-case-v1/freeman-wills-crofts-the-ponson-case.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "freeman-wills-crofts-the-ponson-case.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/freeman-wills-crofts-the-ponson-case-v1/freeman-wills-crofts-the-ponson-case.uk.epub",
+     "size": 1044802
+    },
+    {
+     "ext": "md",
+     "name": "freeman-wills-crofts-the-ponson-case.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/freeman-wills-crofts-the-ponson-case-v1/freeman-wills-crofts-the-ponson-case.uk.md",
+     "size": 813414
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Коли сер Вільям Понсон не кличе вниз до свого дворецького за звичним вечірнім напоєм, цю незвичну зміну спочатку відкидають, але тривогу піднімають, коли його слуги виявляють, що він зник з дому. Лише наступного ранку, на дні порогів, знаходять пошкоджений човен — і його тіло. Спочатку смерть вважають жахливою випадковістю, але незабаром виявляють достатньо підозрілих доказів, щоб інспектор Таннер зі Скотланд-Ярду вирішив навідатися.",
+    "«Справа Понсона» — другий роман Фрімена Віллса Крофтса (після добре сприйнятого «Бочки») і наочно демонструє його вміння створювати ретельно продумані детективні історії, зокрема завдяки його енциклопедичним знанням залізничних станцій і розкладів, здобутим під час роботи за фахом інженера-залізничника."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "freeman-wills-crofts-the-pit-prop-syndicate",
    "version": 1,
