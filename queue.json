@@ -6,25 +6,25 @@
    "id": "friedrich-spielhagen-the-breaking-of-the-storm-s",
    "title": "The Breaking of the Storm",
    "author": "Friedrich Spielhagen",
-   "percent": 40
+   "percent": 64
   },
   {
    "id": "fritz-leiber-short-fiction",
    "title": "Short Fiction",
    "author": "Fritz Leiber",
-   "percent": 30
+   "percent": 56
   },
   {
    "id": "g-a-henty-beric-the-briton",
    "title": "Beric the Briton",
    "author": "G. A. Henty",
-   "percent": 33
+   "percent": 95
   },
   {
    "id": "g-d-h-cole-the-brooklyn-murders",
    "title": "The Brooklyn Murders",
    "author": "G. D. H. Cole",
-   "percent": 0
+   "percent": 55
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 68,
- "generated_at": "2026-12-18T16:22:57+00:00"
+ "generated_at": "2026-12-18T17:26:16+00:00"
 }
