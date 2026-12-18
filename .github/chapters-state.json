@@ -4193,6 +4193,15 @@
   "review": true,
   "tag": "g-k-chesterton-the-secret-of-father-brown-v1"
  },
+ "g-k-chesterton-the-wisdom-of-father-brown": {
+  "bytes": 1564339,
+  "chapters": 12,
+  "date": "2026-12-18",
+  "fingerprint": "316184855c7a236d",
+  "rel": "g-k-chesterton/the-wisdom-of-father-brown",
+  "review": true,
+  "tag": "g-k-chesterton-the-wisdom-of-father-brown-v1"
+ },
  "g-k-chesterton-whats-wrong-with-the-world": {
   "bytes": 2664726,
   "chapters": 50,
