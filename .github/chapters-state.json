@@ -4112,6 +4112,15 @@
   "review": true,
   "tag": "g-k-chesterton-heretics-v1"
  },
+ "g-k-chesterton-manalive": {
+  "bytes": 1274212,
+  "chapters": 10,
+  "date": "2026-12-18",
+  "fingerprint": "30d825060f23ba06",
+  "rel": "g-k-chesterton/manalive",
+  "review": true,
+  "tag": "g-k-chesterton-manalive-v1"
+ },
  "g-k-chesterton-orthodoxy": {
   "bytes": 1321927,
   "chapters": 10,
