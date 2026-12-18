@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T19:11:01+00:00",
+ "generated_at": "2026-12-18T19:16:51+00:00",
  "books": [
+  {
+   "id": "fritz-leiber-short-fiction",
+   "version": 1,
+   "tag": "fritz-leiber-short-fiction-v1",
+   "fingerprint": "295b4f702ccda6f9",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/fritz-leiber-short-fiction-v1",
+   "date": "2026-12-18T19:16:50Z",
+   "title": "Коротка проза",
+   "author": "Фріц Лайбер",
+   "original": "Fritz Leiber. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика",
+    "Оповідання"
+   ],
+   "source": "https://standardebooks.org/ebooks/fritz-leiber/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/fritz-leiber-short-fiction-v1/fritz-leiber-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "fritz-leiber-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/fritz-leiber-short-fiction-v1/fritz-leiber-short-fiction.uk.epub",
+     "size": 1130232
+    },
+    {
+     "ext": "md",
+     "name": "fritz-leiber-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/fritz-leiber-short-fiction-v1/fritz-leiber-short-fiction.uk.md",
+     "size": 1890461
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Фріц Лайбер найвідоміший своїми історіями про «Фафгрда й Сірого Мишеняти», але він також писав у багатьох інших жанрах. Між 1950 і 1963 роками він написав низку оповідань, що з’явилися в журналі Galaxy, зокрема одне в тому ж всесвіті, що й «Великий час» та історії про Війну Змін («Немає великої магії»)."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "g-k-chesterton-manalive",
    "version": 1,
