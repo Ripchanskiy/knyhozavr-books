@@ -6,33 +6,28 @@
    "id": "friedrich-spielhagen-the-breaking-of-the-storm-s",
    "title": "The Breaking of the Storm",
    "author": "Friedrich Spielhagen",
-   "percent": 84
+   "percent": 91
   },
   {
    "id": "fritz-leiber-short-fiction",
    "title": "Short Fiction",
    "author": "Fritz Leiber",
-   "percent": 77
-  },
-  {
-   "id": "g-k-chesterton-heretics",
-   "title": "Heretics",
-   "author": "G. K. Chesterton",
-   "percent": 30
+   "percent": 85
   },
   {
    "id": "g-k-chesterton-manalive",
    "title": "Manalive",
    "author": "G. K. Chesterton",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 39
+  },
   {
    "id": "g-k-chesterton-orthodoxy",
    "title": "Orthodoxy",
-   "author": "G. K. Chesterton"
-  },
+   "author": "G. K. Chesterton",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "g-k-chesterton-the-club-of-queer-trades",
    "title": "The Club of Queer Trades",
@@ -177,8 +172,13 @@
    "id": "george-bernard-shaw-you-never-can-tell",
    "title": "You Never Can Tell",
    "author": "George Bernard Shaw"
+  },
+  {
+   "id": "george-borrow-lavengro",
+   "title": "Lavengro",
+   "author": "George Borrow"
   }
  ],
- "waiting": 65,
- "generated_at": "2026-12-18T18:18:11+00:00"
+ "waiting": 64,
+ "generated_at": "2026-12-18T18:38:21+00:00"
 }
