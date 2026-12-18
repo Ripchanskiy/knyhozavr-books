@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T12:47:27+00:00",
+ "generated_at": "2026-12-18T13:20:13+00:00",
  "books": [
+  {
+   "id": "frederik-pohl-short-fiction",
+   "version": 1,
+   "tag": "frederik-pohl-short-fiction-v1",
+   "fingerprint": "1b513ede51d80563",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/frederik-pohl-short-fiction-v1",
+   "date": "2026-12-18T13:20:13Z",
+   "title": "Коротка проза",
+   "author": "Фредерік Пол",
+   "original": "Frederik Pohl. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика",
+    "Оповідання",
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/frederik-pohl/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frederik-pohl-short-fiction-v1/frederik-pohl-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "frederik-pohl-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frederik-pohl-short-fiction-v1/frederik-pohl-short-fiction.uk.epub",
+     "size": 829237
+    },
+    {
+     "ext": "md",
+     "name": "frederik-pohl-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frederik-pohl-short-fiction-v1/frederik-pohl-short-fiction.uk.md",
+     "size": 1364166
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Ця добірка науково-фантастичних оповідань Фредеріка Пола охоплює теми, починаючи з позатілесних переживань, візитів інопланетян, психологічних наслідків космічних подорожей і багато іншого. Оповідання були опубліковані між 1942 і 1962 роками, деякі з них розгортаються в епоху, що відчувається як та, в якій вони були написані. Творчість Пола дуже зосереджена на людині, часто з мінімальними футуристичними чи спекулятивними елементами.",
+    "Пол використовував псевдоніми для деяких із цих оповідань, зокрема Джеймса МакКрейга, Пола Флера та Дірка Вайлі."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "freeman-wills-crofts-the-box-office-murders",
    "version": 1,
