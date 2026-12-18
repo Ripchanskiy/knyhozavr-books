@@ -6,33 +6,28 @@
    "id": "friedrich-spielhagen-the-breaking-of-the-storm-s",
    "title": "The Breaking of the Storm",
    "author": "Friedrich Spielhagen",
-   "percent": 66
+   "percent": 81
   },
   {
    "id": "fritz-leiber-short-fiction",
    "title": "Short Fiction",
    "author": "Fritz Leiber",
-   "percent": 58
+   "percent": 74
   },
   {
    "id": "g-d-h-cole-the-brooklyn-murders",
    "title": "The Brooklyn Murders",
    "author": "G. D. H. Cole",
-   "percent": 60
+   "percent": 94
   },
-  {
-   "id": "g-e-moore-principia-ethica",
-   "title": "Principia Ethica",
-   "author": "G. E. Moore",
-   "percent": 2
-  }
- ],
- "next": [
   {
    "id": "g-k-chesterton-heretics",
    "title": "Heretics",
-   "author": "G. K. Chesterton"
-  },
+   "author": "G. K. Chesterton",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "g-k-chesterton-manalive",
    "title": "Manalive",
@@ -177,8 +172,13 @@
    "id": "george-bernard-shaw-the-doctors-dilemma",
    "title": "The Doctor’s Dilemma",
    "author": "George Bernard Shaw"
+  },
+  {
+   "id": "george-bernard-shaw-the-man-of-destiny",
+   "title": "The Man of Destiny",
+   "author": "George Bernard Shaw"
   }
  ],
- "waiting": 67,
- "generated_at": "2026-12-18T17:31:58+00:00"
+ "waiting": 66,
+ "generated_at": "2026-12-18T18:10:49+00:00"
 }
