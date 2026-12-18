@@ -3788,6 +3788,15 @@
   "review": true,
   "tag": "francisco-de-quevedo-pablo-de-segovia-the-spanis-v1"
  },
+ "frank-belknap-long-short-fiction": {
+  "bytes": 2537395,
+  "chapters": 21,
+  "date": "2026-12-18",
+  "fingerprint": "c67dcc868269edc7",
+  "rel": "frank-belknap-long/short-fiction",
+  "review": true,
+  "tag": "frank-belknap-long-short-fiction-v1"
+ },
  "frank-hamilton-cushing-zuni-folktales": {
   "bytes": 3113587,
   "chapters": 35,
