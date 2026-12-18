@@ -6,33 +6,28 @@
    "id": "friedrich-spielhagen-the-breaking-of-the-storm-s",
    "title": "The Breaking of the Storm",
    "author": "Friedrich Spielhagen",
-   "percent": 81
+   "percent": 84
   },
   {
    "id": "fritz-leiber-short-fiction",
    "title": "Short Fiction",
    "author": "Fritz Leiber",
-   "percent": 74
-  },
-  {
-   "id": "g-d-h-cole-the-brooklyn-murders",
-   "title": "The Brooklyn Murders",
-   "author": "G. D. H. Cole",
-   "percent": 94
+   "percent": 77
   },
   {
    "id": "g-k-chesterton-heretics",
    "title": "Heretics",
    "author": "G. K. Chesterton",
-   "percent": 3
-  }
- ],
- "next": [
+   "percent": 30
+  },
   {
    "id": "g-k-chesterton-manalive",
    "title": "Manalive",
-   "author": "G. K. Chesterton"
-  },
+   "author": "G. K. Chesterton",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "g-k-chesterton-orthodoxy",
    "title": "Orthodoxy",
@@ -177,8 +172,13 @@
    "id": "george-bernard-shaw-the-man-of-destiny",
    "title": "The Man of Destiny",
    "author": "George Bernard Shaw"
+  },
+  {
+   "id": "george-bernard-shaw-you-never-can-tell",
+   "title": "You Never Can Tell",
+   "author": "George Bernard Shaw"
   }
  ],
- "waiting": 66,
- "generated_at": "2026-12-18T18:10:49+00:00"
+ "waiting": 65,
+ "generated_at": "2026-12-18T18:18:11+00:00"
 }
