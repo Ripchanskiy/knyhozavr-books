@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T12:19:17+00:00",
+ "generated_at": "2026-12-18T12:47:27+00:00",
  "books": [
+  {
+   "id": "freeman-wills-crofts-the-box-office-murders",
+   "version": 1,
+   "tag": "freeman-wills-crofts-the-box-office-murders-v1",
+   "fingerprint": "ff0c6a1b35c9174e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/freeman-wills-crofts-the-box-office-murders-v1",
+   "date": "2026-12-18T12:47:26Z",
+   "title": "Вбивства в касі",
+   "author": "Фрімен Віллс Крофтс",
+   "original": "Freeman Wills Crofts. The Box Office Murders",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/freeman-wills-crofts/the-box-office-murders",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/freeman-wills-crofts-the-box-office-murders-v1/freeman-wills-crofts-the-box-office-murders.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "freeman-wills-crofts-the-box-office-murders.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/freeman-wills-crofts-the-box-office-murders-v1/freeman-wills-crofts-the-box-office-murders.uk.epub",
+     "size": 754353
+    },
+    {
+     "ext": "md",
+     "name": "freeman-wills-crofts-the-box-office-murders.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/freeman-wills-crofts-the-box-office-murders-v1/freeman-wills-crofts-the-box-office-murders.uk.md",
+     "size": 663354
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Тіло молодої жінки витягують з Ла-Маншу яхта, що пропливала повз, і воно відповідає опису жінки на ім’я Турза Дарк, яку надали в циркулярі інспектора Френча зі Скотленд-Ярду. Лише напередодні він сидів поруч із Турзою, слухаючи її розповідь про «самогубство» її подруги. Турза потрапила в шахрайську схему, організовану чоловіком із фіолетовою родимкою у формі серпа на зап’ясті, і зрозуміла, що це та сама людина, про яку згадувала її подруга незадовго до смерті. Маючи у своїх руках два потенційно пов’язані вбивства, інспектор Френч сповнений рішучості зупинити будь-які подальші кровопролиття.",
+    "П’ята книга в серії про інспектора Френча Фрімена Віллса Крофтса, де Френч виявляється більш спантеличеним, ніж зазвичай, через хибні сліди, які відводять його від розгадки, але важко надовго заплутати такого наполегливого детектива."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "freeman-wills-crofts-inspector-frenchs-greatest",
    "version": 1,
