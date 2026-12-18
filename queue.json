@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "freeman-wills-crofts-the-ponson-case",
-   "title": "The Ponson Case",
-   "author": "Freeman Wills Crofts",
-   "percent": 72
-  },
-  {
    "id": "freeman-wills-crofts-the-sea-mystery",
    "title": "The Sea Mystery",
    "author": "Freeman Wills Crofts",
-   "percent": 41
+   "percent": 70
   },
   {
    "id": "freeman-wills-crofts-the-starvel-hollow-tragedy",
    "title": "The Starvel Hollow Tragedy",
    "author": "Freeman Wills Crofts",
-   "percent": 22
+   "percent": 55
   },
   {
    "id": "friedrich-spielhagen-the-breaking-of-the-storm-s",
    "title": "The Breaking of the Storm",
    "author": "Friedrich Spielhagen",
+   "percent": 12
+  },
+  {
+   "id": "fritz-leiber-short-fiction",
+   "title": "Short Fiction",
+   "author": "Fritz Leiber",
    "percent": 0
   }
  ],
  "next": [
-  {
-   "id": "fritz-leiber-short-fiction",
-   "title": "Short Fiction",
-   "author": "Fritz Leiber"
-  },
   {
    "id": "fritz-leiber-the-big-time",
    "title": "The Big Time",
@@ -177,8 +172,13 @@
    "id": "george-bernard-shaw-misalliance",
    "title": "Misalliance",
    "author": "George Bernard Shaw"
+  },
+  {
+   "id": "george-bernard-shaw-mrs-warrens-profession",
+   "title": "Mrs. Warren’s Profession",
+   "author": "George Bernard Shaw"
   }
  ],
- "waiting": 72,
- "generated_at": "2026-12-18T14:38:32+00:00"
+ "waiting": 71,
+ "generated_at": "2026-12-18T15:08:53+00:00"
 }
