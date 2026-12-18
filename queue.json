@@ -6,33 +6,28 @@
    "id": "franklin-w-dixon-the-shore-road-mystery",
    "title": "The Shore Road Mystery",
    "author": "Franklin W. Dixon",
-   "percent": 57
+   "percent": 94
   },
   {
    "id": "franklin-w-dixon-the-tower-treasure",
    "title": "The Tower Treasure",
    "author": "Franklin W. Dixon",
-   "percent": 48
-  },
-  {
-   "id": "fred-m-white-the-midnight-guest",
-   "title": "The Midnight Guest",
-   "author": "Fred M. White",
-   "percent": 52
+   "percent": 92
   },
   {
    "id": "frederic-mistral-mireio-harriet-waters-preston",
    "title": "Mirèio",
    "author": "Frédéric Mistral",
-   "percent": 31
-  }
- ],
- "next": [
+   "percent": 97
+  },
   {
    "id": "frederick-douglass-narrative-of-the-life-of-fred",
    "title": "Narrative of the Life of Frederick Douglass",
-   "author": "Frederick Douglass"
-  },
+   "author": "Frederick Douglass",
+   "percent": 4
+  }
+ ],
+ "next": [
   {
    "id": "frederick-rolfe-hadrian-the-seventh",
    "title": "Hadrian the Seventh",
@@ -177,8 +172,13 @@
    "id": "g-k-chesterton-the-wisdom-of-father-brown",
    "title": "The Wisdom of Father Brown",
    "author": "G. K. Chesterton"
+  },
+  {
+   "id": "g-k-chesterton-whats-wrong-with-the-world",
+   "title": "What’s Wrong with the World",
+   "author": "G. K. Chesterton"
   }
  ],
- "waiting": 87,
- "generated_at": "2026-12-18T08:46:06+00:00"
+ "waiting": 86,
+ "generated_at": "2026-12-18T09:22:54+00:00"
 }
