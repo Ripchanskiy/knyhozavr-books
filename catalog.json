@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T19:48:08+00:00",
+ "generated_at": "2026-12-18T19:59:15+00:00",
  "books": [
+  {
+   "id": "g-k-chesterton-the-club-of-queer-trades",
+   "version": 1,
+   "tag": "g-k-chesterton-the-club-of-queer-trades-v1",
+   "fingerprint": "6ec05373b68dce58",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/g-k-chesterton-the-club-of-queer-trades-v1",
+   "date": "2026-12-18T19:59:15Z",
+   "title": "Клуб дивних ремесел",
+   "author": "Г. К. Честертон",
+   "original": "G. K. Chesterton. The Club of Queer Trades",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/g-k-chesterton/the-club-of-queer-trades",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-k-chesterton-the-club-of-queer-trades-v1/g-k-chesterton-the-club-of-queer-trades.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "g-k-chesterton-the-club-of-queer-trades.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-k-chesterton-the-club-of-queer-trades-v1/g-k-chesterton-the-club-of-queer-trades.uk.epub",
+     "size": 548271
+    },
+    {
+     "ext": "md",
+     "name": "g-k-chesterton-the-club-of-queer-trades.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/g-k-chesterton-the-club-of-queer-trades-v1/g-k-chesterton-the-club-of-queer-trades.uk.md",
+     "size": 432866
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Чарльз Свінберн і його друг, приватний детектив Руперт Ґрант, були вражені, коли майор Браун розповів їм про те, що з ним сталося того ранку. Разом із братом Руперта, колишнім суддею Бейзілом Ґрантом, вони кинулися у розслідування й виявили, що їхній противник є членом Клубу Дивних Професій. Упродовж шести коротких оповідань секрети Клубу розкриваються в несподіваний спосіб.",
+    "«Клуб Дивних Професій» — один із ранніх творів Ґ. К. Честертона, який спочатку друкувався частинами в журналі «Harper’s Weekly» у 1904 році, а вже у 1905-му вийшов окремою книгою. Останніми роками за ним було створено шестисерійну радіоп’єсу на BBC."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "g-k-chesterton-the-everlasting-man",
    "version": 1,
