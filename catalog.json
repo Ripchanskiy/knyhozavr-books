@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T13:24:54+00:00",
+ "generated_at": "2026-12-19T13:26:48+00:00",
  "books": [
+  {
+   "id": "george-macdonald-at-the-back-of-the-north-wind",
+   "version": 1,
+   "tag": "george-macdonald-at-the-back-of-the-north-wind-v1",
+   "fingerprint": "c84bbc87ebb424fa",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-macdonald-at-the-back-of-the-north-wind-v1",
+   "date": "2026-12-19T13:26:47Z",
+   "title": "На задньому боці Північного Вітру",
+   "author": "Джордж Макдональд",
+   "original": "George MacDonald. At the Back of the North Wind",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-macdonald/at-the-back-of-the-north-wind",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-macdonald-at-the-back-of-the-north-wind-v1/george-macdonald-at-the-back-of-the-north-wind.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-macdonald-at-the-back-of-the-north-wind.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-macdonald-at-the-back-of-the-north-wind-v1/george-macdonald-at-the-back-of-the-north-wind.uk.epub",
+     "size": 814999
+    },
+    {
+     "ext": "md",
+     "name": "george-macdonald-at-the-back-of-the-north-wind.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-macdonald-at-the-back-of-the-north-wind-v1/george-macdonald-at-the-back-of-the-north-wind.uk.md",
+     "size": 797414
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Поки бідний візник та його дружина ледь животіють у вікторіанському Лондоні, їхній маленький син, Даймонд, названий на честь коня батька, знайомиться з Північним Вітром. Подорожуючи з Північним Вітром, Даймонд багато дізнається про життя, а його візит до села, що лежить у неї «на спині», виявляється доленосним. Коли життя в Лондоні стає особливо важким, саме цей спогад дає Даймонду змогу торкнутися красою та правдою тих, хто його оточує.",
+    "Хоча «За Північним Вітром» було написано для дітей, у ньому Макдональд торкається глибоких тем, особливо потенціалу страждання бути спокутним і значення смерті."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-macdonald-if-i-had-a-father",
    "version": 1,
