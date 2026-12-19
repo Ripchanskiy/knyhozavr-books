@@ -4454,6 +4454,15 @@
   "review": true,
   "tag": "george-macdonald-the-princess-and-curdie-v1"
  },
+ "george-macdonald-the-princess-and-the-goblin": {
+  "bytes": 1894750,
+  "chapters": 32,
+  "date": "2026-12-19",
+  "fingerprint": "f242b963b36749ff",
+  "rel": "george-macdonald/the-princess-and-the-goblin",
+  "review": true,
+  "tag": "george-macdonald-the-princess-and-the-goblin-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
