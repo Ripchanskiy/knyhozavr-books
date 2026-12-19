@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T10:18:14+00:00",
+ "generated_at": "2026-12-19T10:24:32+00:00",
  "books": [
+  {
+   "id": "george-eliot-silas-marner",
+   "version": 1,
+   "tag": "george-eliot-silas-marner-v1",
+   "fingerprint": "a50edbd4c4b87478",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-eliot-silas-marner-v1",
+   "date": "2026-12-19T10:24:31Z",
+   "title": "Сайлас Марнер",
+   "author": "Джордж Еліот",
+   "original": "George Eliot. Silas Marner",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-eliot/silas-marner",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-eliot-silas-marner-v1/george-eliot-silas-marner.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-eliot-silas-marner.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-eliot-silas-marner-v1/george-eliot-silas-marner.uk.epub",
+     "size": 763956
+    },
+    {
+     "ext": "md",
+     "name": "george-eliot-silas-marner.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-eliot-silas-marner-v1/george-eliot-silas-marner.uk.md",
+     "size": 676863
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У романі «Сайлас Марнер» авторка Джордж Еліот (літературний псевдонім Мері Енн Еванс) знайомить нас із озлобленим ткачем, який після зради відходить від суспільства. Він замикається в собі, працюючи за ткацьким верстатом або перераховуючи свої накопичені золото й срібло. Раптова крадіжка його грошей кидає Марнера у відчай, який так само раптово переривається появою на його вогнищі покинутої немовляти. Марнер всиновлює й виховує дитину, знаходячи нове місце серед своїх земляків.",
+    "«Сайлас Марнер» був добре сприйнятий на час виходу завдяки своїй «казковій» чарівності, а згодом здобув визнання за те, як Еліот зобразила відчуженість, релігійні почуття та громаду. Від часу публікації він залишається популярним і неодноразово екранізувався та ставився на сцені."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-borrow-lavengro",
    "version": 1,
