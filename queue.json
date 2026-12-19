@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "george-eliot-the-mill-on-the-floss",
-   "title": "The Mill on the Floss",
-   "author": "George Eliot",
-   "percent": 66
-  },
-  {
    "id": "george-gissing-new-grub-street",
    "title": "New Grub Street",
    "author": "George Gissing",
-   "percent": 40
+   "percent": 61
   },
   {
    "id": "george-macdonald-at-the-back-of-the-north-wind",
    "title": "At the Back of the North Wind",
    "author": "George MacDonald",
-   "percent": 41
+   "percent": 87
   },
   {
    "id": "george-macdonald-if-i-had-a-father",
    "title": "If I Had a Father",
    "author": "George MacDonald",
+   "percent": 80
+  },
+  {
+   "id": "george-macdonald-lilith",
+   "title": "Lilith",
+   "author": "George MacDonald",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "george-macdonald-lilith",
-   "title": "Lilith",
-   "author": "George MacDonald"
-  },
   {
    "id": "george-macdonald-phantastes",
    "title": "Phantastes",
@@ -177,8 +172,13 @@
    "id": "gustave-le-bon-the-crowd-t-fisher-unwin-ltd",
    "title": "The Crowd",
    "author": "Gustave Le Bon"
+  },
+  {
+   "id": "guy-boothby-a-bid-for-fortune",
+   "title": "A Bid for Fortune",
+   "author": "Guy Boothby"
   }
  ],
- "waiting": 65,
- "generated_at": "2026-12-19T12:09:38+00:00"
+ "waiting": 64,
+ "generated_at": "2026-12-19T13:10:11+00:00"
 }
