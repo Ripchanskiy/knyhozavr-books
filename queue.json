@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "george-eliot-middlemarch",
-   "title": "Middlemarch",
-   "author": "George Eliot",
-   "percent": 92
-  },
-  {
    "id": "george-eliot-the-mill-on-the-floss",
    "title": "The Mill on the Floss",
    "author": "George Eliot",
-   "percent": 24
+   "percent": 37
   },
   {
    "id": "george-gissing-new-grub-street",
    "title": "New Grub Street",
    "author": "George Gissing",
-   "percent": 13
+   "percent": 21
   },
   {
    "id": "george-grey-polynesian-mythology",
    "title": "Polynesian Mythology",
    "author": "George Grey",
+   "percent": 32
+  },
+  {
+   "id": "george-macdonald-at-the-back-of-the-north-wind",
+   "title": "At the Back of the North Wind",
+   "author": "George MacDonald",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "george-macdonald-at-the-back-of-the-north-wind",
-   "title": "At the Back of the North Wind",
-   "author": "George MacDonald"
-  },
   {
    "id": "george-macdonald-if-i-had-a-father",
    "title": "If I Had a Father",
@@ -177,8 +172,13 @@
    "id": "gustave-flaubert-sentimental-education-m-walter",
    "title": "Sentimental Education",
    "author": "Gustave Flaubert"
+  },
+  {
+   "id": "gustave-flaubert-short-fiction-m-walter-dunne",
+   "title": "Short Fiction",
+   "author": "Gustave Flaubert"
   }
  ],
- "waiting": 67,
- "generated_at": "2026-12-19T10:55:05+00:00"
+ "waiting": 66,
+ "generated_at": "2026-12-19T11:18:11+00:00"
 }
