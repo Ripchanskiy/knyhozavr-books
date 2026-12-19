@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T18:13:48+00:00",
+ "generated_at": "2026-12-19T19:36:13+00:00",
  "books": [
+  {
+   "id": "georgette-heyer-beauvallet",
+   "version": 1,
+   "tag": "georgette-heyer-beauvallet-v1",
+   "fingerprint": "16f0b145bdefe06f",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/georgette-heyer-beauvallet-v1",
+   "date": "2026-12-19T19:36:12Z",
+   "title": "Бовальє",
+   "author": "Джорджетт Гейєр",
+   "original": "Georgette Heyer. Beauvallet",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Історичний роман",
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/georgette-heyer/beauvallet",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/georgette-heyer-beauvallet-v1/georgette-heyer-beauvallet.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "georgette-heyer-beauvallet.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/georgette-heyer-beauvallet-v1/georgette-heyer-beauvallet.uk.epub",
+     "size": 854686
+    },
+    {
+     "ext": "md",
+     "name": "georgette-heyer-beauvallet.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/georgette-heyer-beauvallet-v1/georgette-heyer-beauvallet.uk.md",
+     "size": 877001
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Наприкінці 1500-х років Англія та Іспанія змагаються за панування на морях. Сер Ніколас Бовальє командує англійським кораблем, коли його обстрілює іспанська галера. Він відповідає на атаку і веде своїх людей до блискучої перемоги. Але під час пограбування корабля сер Ніколас знаходить на борту прекрасну й волелюбну Домініку, яка подорожує зі своїм батьком, що помирає. Бовальє добре ставиться до них і, ризикуючи собою, повертає їх до Іспанії, але не раніше, ніж завойовує серце Домініки та клянеться повернутися за нею протягом року. Домініка, своєю чергою, приваблена його честю, мужністю та зухвалістю."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-sand-mauprat-stanley-young",
    "version": 1,
