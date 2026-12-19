@@ -6,25 +6,25 @@
    "id": "george-borrow-lavengro",
    "title": "Lavengro",
    "author": "George Borrow",
-   "percent": 63
+   "percent": 64
   },
   {
    "id": "george-eliot-daniel-deronda",
    "title": "Daniel Deronda",
    "author": "George Eliot",
-   "percent": 46
+   "percent": 47
   },
   {
    "id": "george-eliot-middlemarch",
    "title": "Middlemarch",
    "author": "George Eliot",
-   "percent": 24
+   "percent": 25
   },
   {
    "id": "george-eliot-romola",
    "title": "Romola",
    "author": "George Eliot",
-   "percent": 38
+   "percent": 39
   }
  ],
  "next": [
@@ -165,5 +165,5 @@
   }
  ],
  "waiting": 27,
- "generated_at": "2026-12-19T07:50:47+00:00"
+ "generated_at": "2026-12-19T07:52:20+00:00"
 }
