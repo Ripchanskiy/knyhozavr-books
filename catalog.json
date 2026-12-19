@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T03:12:23+00:00",
+ "generated_at": "2026-12-19T03:27:16+00:00",
  "books": [
+  {
+   "id": "george-bernard-shaw-the-apple-cart",
+   "version": 1,
+   "tag": "george-bernard-shaw-the-apple-cart-v1",
+   "fingerprint": "ee8bb7e68f6cc4e3",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-bernard-shaw-the-apple-cart-v1",
+   "date": "2026-12-19T03:27:16Z",
+   "title": "Яблучний візок",
+   "author": "Джордж Бернард Шоу",
+   "original": "George Bernard Shaw. The Apple Cart",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-bernard-shaw/the-apple-cart",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-the-apple-cart-v1/george-bernard-shaw-the-apple-cart.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-bernard-shaw-the-apple-cart.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-the-apple-cart-v1/george-bernard-shaw-the-apple-cart.uk.epub",
+     "size": 590927
+    },
+    {
+     "ext": "md",
+     "name": "george-bernard-shaw-the-apple-cart.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-the-apple-cart-v1/george-bernard-shaw-the-apple-cart.uk.md",
+     "size": 358626
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Минуло трохи часу, і короля Англії оточили його міністри, які вимагають, щоб він перестав висловлювати політичні погляди; навколо нього кружляють його коханка, королева, секретарі та американський посол. Те, що відбувається далі, — це битва умів за те, хто правитиме країною: король, прем’єр-міністр чи могутня корпорація «Брейкіджиз, Лімітед»?",
+    "«Візок із яблуками» представляє погляд у майбутнє, який часом є пророчим, екстраполюючи з економічних тенденцій до офшорингу праці та приватизації державних послуг. У передмові Шоу розширює деякі теми п’єси, обговорюючи природу демократії та труднощі, пов’язані зі спробами змусити населення відповідально керувати собою. Він порівнює недемократичну природу монархії з недемократичною природою корпоративного контролю або управління не обраною цивільною службою.",
+    "Шоу написав «Візок із яблуками» менш ніж за два місяці у 1928 році для театрального фестивалю в Малверні, але вперше п’єса була поставлена польською мовою у Варшаві, де мала критичний і популярний успіх. Згодом її показали у Вест-Енді та на Бродвеї, і відтоді вона неодноразово ставилася, а також була перекладена й адаптована для радіо та телебачення."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-bernard-shaw-man-and-superman",
    "version": 1,
