@@ -6,33 +6,28 @@
    "id": "george-bernard-shaw-short-plays",
    "title": "Short Plays",
    "author": "George Bernard Shaw",
-   "percent": 80
+   "percent": 81
   },
   {
    "id": "george-borrow-lavengro",
    "title": "Lavengro",
    "author": "George Borrow",
-   "percent": 31
-  },
-  {
-   "id": "george-dilnot-the-lazy-detective",
-   "title": "The Lazy Detective",
-   "author": "George Dilnot",
-   "percent": 99
+   "percent": 32
   },
   {
    "id": "george-du-maurier-trilby",
    "title": "Trilby",
    "author": "George du Maurier",
-   "percent": 53
-  }
- ],
- "next": [
+   "percent": 54
+  },
   {
    "id": "george-eliot-daniel-deronda",
    "title": "Daniel Deronda",
-   "author": "George Eliot"
-  },
+   "author": "George Eliot",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "george-eliot-middlemarch",
    "title": "Middlemarch",
@@ -177,8 +172,13 @@
    "id": "georgette-heyer-the-transformation-of-philip-jet",
    "title": "The Transformation of Philip Jettan",
    "author": "Georgette Heyer"
+  },
+  {
+   "id": "georgette-heyer-these-old-shades",
+   "title": "These Old Shades",
+   "author": "Georgette Heyer"
   }
  ],
- "waiting": 32,
- "generated_at": "2026-12-19T05:51:35+00:00"
+ "waiting": 31,
+ "generated_at": "2026-12-19T05:52:54+00:00"
 }
