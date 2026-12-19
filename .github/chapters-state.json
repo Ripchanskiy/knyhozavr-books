@@ -4346,6 +4346,15 @@
   "review": true,
   "tag": "george-bernard-shaw-saint-joan-v1"
  },
+ "george-bernard-shaw-short-plays": {
+  "bytes": 3385703,
+  "chapters": 17,
+  "date": "2026-12-19",
+  "fingerprint": "8f1f5416f8b2ca0e",
+  "rel": "george-bernard-shaw/short-plays",
+  "review": true,
+  "tag": "george-bernard-shaw-short-plays-v1"
+ },
  "george-bernard-shaw-the-apple-cart": {
   "bytes": 769000,
   "chapters": 5,
