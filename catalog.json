@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T06:46:49+00:00",
+ "generated_at": "2026-12-19T07:50:36+00:00",
  "books": [
   {
    "id": "george-du-maurier-trilby",
@@ -2441,6 +2441,7 @@
     }
    ],
    "versions": 1,
+   "verse": true,
    "review": true,
    "description": [
     "Опублікована 1859 року з великим успіхом у французьких літературних колах, «Міре́йо» стала першою з чотирьох великих наративних поем, написаних французьким автором Фредеріком Містралем. Складена окситанською мовою, регіональною мовою, якою розмовляють на півдні Франції, «Міре́йо» постала з кола Фелібріжу, культурного руху, зосередженого навколо Містраля та його однодумців, які виступали за використання окситанської мови. Багата на посилання на місцеву провансальську культуру та географію, «Міре́йо» розповідає про радощі й печалі двох молодих закоханих: самої Міре́йо, дочки заможного фермера, та Венсена, бідного кошикаря. Хоч вони шалено закохані одне в одного, їх розділяє соціальний клас і несхвальне ставлення батьків Міре́йо.",
@@ -3195,48 +3196,6 @@
    "description_lang": "uk"
   },
   {
-   "id": "frances-ellen-watkins-harper-poetry",
-   "version": 1,
-   "tag": "frances-ellen-watkins-harper-poetry-v1",
-   "fingerprint": "3898e9356af36864",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/frances-ellen-watkins-harper-poetry-v1",
-   "date": "2026-12-17T22:50:05Z",
-   "title": "Поезія",
-   "author": "Френсіс Еллен Воткінс Гарпер",
-   "original": "Frances Ellen Watkins Harper. Poetry",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Поезія"
-   ],
-   "source": "https://standardebooks.org/ebooks/frances-ellen-watkins-harper/poetry",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frances-ellen-watkins-harper-poetry-v1/frances-ellen-watkins-harper-poetry.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "frances-ellen-watkins-harper-poetry.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frances-ellen-watkins-harper-poetry-v1/frances-ellen-watkins-harper-poetry.uk.epub",
-     "size": 741056
-    },
-    {
-     "ext": "md",
-     "name": "frances-ellen-watkins-harper-poetry.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/frances-ellen-watkins-harper-poetry-v1/frances-ellen-watkins-harper-poetry.uk.md",
-     "size": 402260
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Народившись вільною кольоровою жінкою в Балтиморі 1825 року, Френсіс Еллен Воткінс Гарпер була поетесою-аболіціоністкою, активною в XIX та на початку XX століть. Як мандрівна лекторка Американського товариства проти рабства, Гарпер агітувала за звільнення поневолених людей перед Громадянською війною в Америці, а згодом працювала вчителькою на Півдні під час Реконструкції. Зміст багатьох її віршів, як-от «Поховайте мене у вільній землі», відображає її підтримку скасування рабства. Інші помітні теми, що з’являються у творчості Гарпер, особливо в пізніші періоди її кар’єри, включають перекази біблійних сюжетів і рух за тверезість."
-   ],
-   "description_lang": "uk"
-  },
-  {
    "id": "frances-ellen-watkins-harper-iola-leroy",
    "version": 1,
    "tag": "frances-ellen-watkins-harper-iola-leroy-v1",
@@ -3844,53 +3803,6 @@
    "description": [
     "Коли Фіц-Г’ю Ладлоу навчався в коледжі, він знайшов у своїй аптеці баночку екстракту канабісу, зрозумів, що це і є легендарний «гашиш», описаний у «Тисячі й одній ночі» та «Графі Монте-Крісто», і, піддавшись цікавості, проковтнув ложку. Його життя вже ніколи не буде колишнім.",
     "«Гашишний їдець» намагається описати дивні викривлення перспективи та уяви, які Ладлоу переживав під надзвичайно великими дозами канабісу. Оскільки канабіс був тоді маловідомий в англомовному світі, він не мав лексики, щоб описати свої «тріпи», і не міг очікувати, що його читачі матимуть подібний досвід для порівняння. Через це він випробовує межі метафори та творчого опису; і саме тому його праця залишається важливим документом як для розуміння, так і для поетичного розкриття феноменології канабісного сп’яніння."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "fernando-pessoa-poetry",
-   "version": 1,
-   "tag": "fernando-pessoa-poetry-v1",
-   "fingerprint": "91a9cca2ef9c5401",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/fernando-pessoa-poetry-v1",
-   "date": "2026-12-17T15:19:13Z",
-   "title": "Поезія",
-   "author": "Фернанду Пессоа",
-   "original": "Fernando Pessoa. Poetry",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Поезія"
-   ],
-   "source": "https://standardebooks.org/ebooks/fernando-pessoa/poetry",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/fernando-pessoa-poetry-v1/fernando-pessoa-poetry.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "fernando-pessoa-poetry.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/fernando-pessoa-poetry-v1/fernando-pessoa-poetry.uk.epub",
-     "size": 474007
-    },
-    {
-     "ext": "md",
-     "name": "fernando-pessoa-poetry.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/fernando-pessoa-poetry-v1/fernando-pessoa-poetry.uk.md",
-     "size": 112176
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Фернанду Пессоа найбільше відомий своїми гетеронімами, особами, під якими він написав деякі з найвідоміших прозових творів португальської літератури. Навчаючись в англомовній школі в Дурбані, Південна Африка, Пессоа досконало опанував англійську мову і продовжував писати нею приватно протягом усього життя.",
-    "Представлено тут ранні збірки Пессоа «35 сонетів» та «Англійські вірші», а також два вірші, опубліковані окремо в періодичних виданнях до 1929 року. Усі вони були написані та опубліковані англійською мовою під власним ім’ям Пессоа, і порівняно з його пізнішими творами португальською мовою, жоден з них особливо не шанується критиками.",
-    "У «35 сонетах» Пессоа прагне сягнути тих самих висот, яких Шекспір досяг у цій формі, але його зусилля сприймаються радше як пародія, ніж наближення до досягнень останнього. Серед напруги та викрутасів, що характеризують наслідування Пессоа єлизаветинської англійської, все ж трапляються спалахи лінгвістичної та метричної влучності, коли він розмірковує про теми відчаю, нерозділеного кохання, складності людських стосунків і таємниці всесвіту.",
-    "Сонети різко контрастують з віршами у другій збірці Пессоа «Англійські вірші» за тематикою. Перший з них, «Антіной», уявляє перспективу римського імператора Адріана на його стосунки з грецьким юнаком Антіноєм. Детально описуючи відданість Адріана Антіною після смерті останнього, його назвав найновіший біограф Пессоа Річард Зеніт «найбільш захопливим любовним віршем, який коли-небудь напише Пессоа». Вірш «Епіталамій» критиками розуміється як відповідь Пессоа на прочитання оди Спенсера «Епіталаміон». Сексуальні елементи, приховані у вірші Спенсера, у версії Пессоа стають агресивно відвертими.",
-    "У своїх листах Пессоа виділив два довші вірші у збірці «Англійські вірші» як «очевидно непристойні» та стверджував, що вони є єдиними його творами, які можна так кваліфікувати. Він пояснив своєму першому біографу, що написання їх було способом позбутися цих ідей у своїй голові. Біографічно цікаво, що вірші, які сам Пессоа вважав непристойними, є одними з небагатьох творів, публікацію яких він потурбувався самостійно профінансувати за життя; більше того, він був задоволений тим, що видав їх під власним ім’ям.",
-    "Попри те, що вірші цієї збірки не здобули визнання критиків, вони дають змогу зазирнути в ранні літературні зацікавлення Пессоа та свідчать про те, що початок його поетичної кар’єри був позначений інтенсивними амбіціями й зухвалою самовпевненістю."
    ],
    "description_lang": "uk"
   },
@@ -5371,6 +5283,7 @@
     }
    ],
    "versions": 1,
+   "verse": true,
    "review": true,
    "description": [
     "Калевала — фінський епічний вірш, який розповідає про створення світу та про те, як з’явилися герої, що його населяють, а також про легенди їхніх конфліктів і пригод. Розгорнутий на п’ятдесяти рунах, ми чуємо, як існування було створене з яйця качки, як ліси виросли з трісок світового дерева, зрубаного стародавнім чаклуном, як було створено могутній Сампо — різнобарвний млин достатку, — а згодом його викрадено, як з’явилися дев’ять жахливих хвороб, і багато інших подібних історій.",
@@ -5421,48 +5334,6 @@
     "Кренфорд уперше друкувався частинами в журналі Чарльза Дікенса «Домашні слова» між 1851 і 1853 роками. Безструктурність оповідань і той факт, що Ґаскелл була зайнята написанням свого роману «Рут» у той час, коли публікувалися новели про Кренфорд, свідчать про те, що вона спочатку не планувала зробити з Кренфорда цілісний роман.",
     "Короткі замальовки розповідають про життя суспільства у вигаданому маленькому англійському містечку Кренфорд. Ґаскелл черпала натхнення з власного дитинства в Кнутсфорді, щоб наділити свої місця дії та персонажів ностальгійною якістю в час, коли суспільства та стилі, які вона зобразила, вже виходили з моди.",
     "Хоча на час публікації «Кренфорд» особливої популярності не здобув, згодом він набув величезної кількості прихильників, зокрема було створено щонайменше три телевізійні екранізації."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "elizabeth-barrett-browning-sonnets-from-the-port",
-   "version": 1,
-   "tag": "elizabeth-barrett-browning-sonnets-from-the-port-v1",
-   "fingerprint": "11754c032ceeb90a",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/elizabeth-barrett-browning-sonnets-from-the-port-v1",
-   "date": "2026-12-16T11:20:40Z",
-   "title": "Сонети з португальської",
-   "author": "Елізабет Баррет Браунінг",
-   "original": "Elizabeth Barrett Browning. Sonnets from the Portuguese",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Поезія"
-   ],
-   "source": "https://standardebooks.org/ebooks/elizabeth-barrett-browning/sonnets-from-the-portuguese",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/elizabeth-barrett-browning-sonnets-from-the-port-v1/elizabeth-barrett-browning-sonnets-from-the-port.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "elizabeth-barrett-browning-sonnets-from-the-port.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/elizabeth-barrett-browning-sonnets-from-the-port-v1/elizabeth-barrett-browning-sonnets-from-the-port.uk.epub",
-     "size": 631728
-    },
-    {
-     "ext": "md",
-     "name": "elizabeth-barrett-browning-sonnets-from-the-port.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/elizabeth-barrett-browning-sonnets-from-the-port-v1/elizabeth-barrett-browning-sonnets-from-the-port.uk.md",
-     "size": 57919
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Сонети з португальської — це збірка з сорока чотирьох любовних сонетів. Незважаючи на те, що свідчить назва, Браунінґ насправді написала ці сонети англійською. Вона вирішила оформити їх як «переклади», бо хвилювалася, що вони можуть бути надто особистими для публікації. На щастя, її чоловік, Роберт Браунінґ, переконав її їх опублікувати, і вони стали одними з найвідоміших і найвище оцінених любовних сонетів до сьогодні."
    ],
    "description_lang": "uk"
   },
@@ -5599,50 +5470,6 @@
    "description_lang": "uk"
   },
   {
-   "id": "edward-thomas-poetry",
-   "version": 1,
-   "tag": "edward-thomas-poetry-v1",
-   "fingerprint": "cc6f5e93bbd3e0d8",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edward-thomas-poetry-v1",
-   "date": "2026-12-16T08:54:19Z",
-   "title": "Поезія",
-   "author": "Едвард Томас",
-   "original": "Edward Thomas. Poetry",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Поезія"
-   ],
-   "source": "https://standardebooks.org/ebooks/edward-thomas/poetry",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edward-thomas-poetry-v1/edward-thomas-poetry.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "edward-thomas-poetry.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edward-thomas-poetry-v1/edward-thomas-poetry.uk.epub",
-     "size": 526884
-    },
-    {
-     "ext": "md",
-     "name": "edward-thomas-poetry.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edward-thomas-poetry-v1/edward-thomas-poetry.uk.md",
-     "size": 228593
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Едвард Томас був літературним критиком, біографом і автором нарисів про подорожі та природу протягом десятиліть, перш ніж, за порадою свого близького друга Роберта Фроста, у віці тридцяти шести років він спробував себе в поезії.",
-    "Перша світова війна спалахнула невдовзі після цього рішення, і в 1915 році Томас вступив до армії. Його перша збірка поезій «Шість віршів» була опублікована в 1916 році. У 1917 році, коли готувалася до друку його наступна збірка «Вірші», він загинув у бою у Франції. Решта його поезій була опублікована посмертно, його кар’єра поета обірвалася лише через три роки.",
-    "Хоча сучасники знали його насамперед як літературного критика та прозаїка, його сучасна репутація цілком ґрунтується на його поезії. Навіть попри те, що багато з них були написані під час війни, лише деякі є відвертими воєнними віршами, оскільки Томас здебільшого віддавав перевагу писати про англійську сільську місцевість. Незважаючи на його короткий поетичний шлях, Томас мав великий вплив, його особистий голос і дослідження самотності та відчуження передбачили модерністський рух, який виник після закінчення війни."
-   ],
-   "description_lang": "uk"
-  },
-  {
    "id": "edward-payson-roe-barriers-burned-away",
    "version": 1,
    "tag": "edward-payson-roe-barriers-burned-away-v1",
@@ -5730,52 +5557,6 @@
    "description_lang": "uk"
   },
   {
-   "id": "edward-lear-nonsense-books",
-   "version": 1,
-   "tag": "edward-lear-nonsense-books-v1",
-   "fingerprint": "baae12c871ac7e23",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/edward-lear-nonsense-books-v1",
-   "date": "2026-12-16T07:22:39Z",
-   "title": "Нісенітниці",
-   "author": "Едвард Лір",
-   "original": "Edward Lear. Nonsense Books",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Гумор",
-    "Поезія",
-    "Дитяча література"
-   ],
-   "source": "https://standardebooks.org/ebooks/edward-lear/nonsense-books",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edward-lear-nonsense-books-v1/edward-lear-nonsense-books.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "edward-lear-nonsense-books.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edward-lear-nonsense-books-v1/edward-lear-nonsense-books.uk.epub",
-     "size": 46280988
-    },
-    {
-     "ext": "md",
-     "name": "edward-lear-nonsense-books.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/edward-lear-nonsense-books-v1/edward-lear-nonsense-books.uk.md",
-     "size": 344326
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Едвард Лір розпочав свою кар’єру як ілюстратор орнітологічних праць, ставши одним із перших видатних художників, які малювали птахів із живих натурників. У цей період його найняли, щоб він малював птахів із приватної звіринцю, що належав Едварду Стенлі, 13-му графу Дербі та одному з найближчих друзів Ліра. У 1837 році здоров’я Ліра почало погіршуватися. Погіршення зору та легенева недостатність змусили його відмовитися від детального малювання, необхідного для зображення птахів, і, за допомогою графа, він переїхав до Риму, де утвердився як поет літературної нісенітниці.",
-    "Коли Лір відвідував графа Дербі, він писав вірші та малював безглузді замальовки, щоб розважити дітей графа. У 1846 році він зібрав свої лімерики та ілюстрації й видав свою першу поетичну книжку під назвою «Книга нісенітниць», присвячену графу Дербі та його дітям. Він вирішив публікуватися під псевдонімом Деррі даун Деррі, але після того, як почав планувати нові книжки, перевидав їх під своїм справжнім ім’ям.",
-    "Його наступна книжка «Нісенітні пісні, історії, ботаніка та абетки» була видана лише через 24 роки, у 1870-му. Потім Лір випустив «Ще більше нісенітниць», що містить ще більше лімериків, у 1872 році, а в 1877-му — «Сміховинні ліричні вірші». Ця остання книжка серії містить багатьох найвідоміших фантастичних істот Ліра, таких як Кванґл Ванґл. Вплив поезії Ліра у двадцятому столітті можна побачити в таких стилях, як сюрреалізм і театр абсурду."
-   ],
-   "description_lang": "uk"
-  },
-  {
    "id": "edmund-spenser-the-faerie-queene",
    "version": 1,
    "tag": "edmund-spenser-the-faerie-queene-v1",
@@ -5811,6 +5592,7 @@
     }
    ],
    "versions": 1,
+   "verse": true,
    "review": true,
    "description": [
     "«Королева фей» — головний твір Едмунда Спенсера, написаний для королеви Єлизавети I. Епічна поема є незавершеною, оскільки лише шість із запланованих дванадцяти книг були опубліковані до його смерті. Попри це, вона залишається однією з найдовших поем англійською мовою.",
@@ -8621,6 +8403,7 @@
     }
    ],
    "versions": 1,
+   "verse": true,
    "review": true,
    "description": [
     "«Антологія ложок-річки» — це збірка коротких віршів, що розкриває справжню сутність мешканців вигаданого містечка в Іллінойсі. Кожен вірш — це відверта автобіографія вже померлого жителя, що спочиває на цвинтарі Оук-Гілл, — і часто викриває їхні найтемніші таємниці.",
@@ -11319,50 +11102,6 @@
     "Манґоґул, султан Конго (і алегорія на Людовіка XV), дедалі більше нудиться при дворі, а його улюблена наложниця, Мірзоза, вичерпала всі галантні оповіді про життя двору та міста, щоб його розважити. Її порада звернутися до джина Кукуфи за способом почути нові історії призводить до того, що він отримує магічне кільце, яке не тільки робить його невидимим, але й змушує будь-яку жіночу вагіну розкривати свою любовну історію, незалежно від бажання жінки.",
     "Протягом тридцяти «випробувань» Манґоґулу деякий час вдається розважати себе, водночас сіючи хаос при дворі. Його постійне використання кільця виявляє скандальні та захопливі сексуальні пригоди придворних, піддаючи їх сатиричному аналізу їхніх вад і бажань. У переплетінні зі скандалом ці одкровення також спонукають до філософських дискусій і роздумів про людство та релігію, а також до театральної та літературної критики.",
     "«Нерозсудливі коштовності» написані в стилі «Софи» Кребійона-сина; співчутливе ставлення до Мірзози мало заручитися підтримкою мадам де Помпадур, тодішньої улюбленої наложниці Людовіка XV, для енциклопедичного проєкту Дідро."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "david-park-barnitz-the-book-of-jade",
-   "version": 1,
-   "tag": "david-park-barnitz-the-book-of-jade-v1",
-   "fingerprint": "afe84912050fc1f6",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/david-park-barnitz-the-book-of-jade-v1",
-   "date": "2026-12-13T12:43:25Z",
-   "title": "Книга Нефритова",
-   "author": "Девід Парк Барніц",
-   "original": "David Park Barnitz. The Book of Jade",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Поезія"
-   ],
-   "source": "https://standardebooks.org/ebooks/david-park-barnitz/the-book-of-jade",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/david-park-barnitz-the-book-of-jade-v1/david-park-barnitz-the-book-of-jade.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "david-park-barnitz-the-book-of-jade.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/david-park-barnitz-the-book-of-jade-v1/david-park-barnitz-the-book-of-jade.uk.epub",
-     "size": 525032
-    },
-    {
-     "ext": "md",
-     "name": "david-park-barnitz-the-book-of-jade.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/david-park-barnitz-the-book-of-jade-v1/david-park-barnitz-the-book-of-jade.uk.md",
-     "size": 129940
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Будь-хто, хто прочитає «Книгу з нефриту», швидко помітить декілька речей: автор цієї збірки віршів має песимістичний, людиноненависницький погляд на життя, а його одержимості схиляються до макабричного, особливо зосереджуючись на темах смерті, темряви, могил, трупів і туги за спочинком серед черв’яків. Збірка представляє світ, де Бога зображено як дурня, інших людей як ідіотів, а долю померлих як щось, чого варто заздрити. Звісно, не легке для читання чтиво!",
-    "Хоча «Книга з нефриту» спочатку була опублікована анонімно, читачам не знадобилося багато часу, щоб дізнатися ім’я її автора, коли в некролозі Девіда Парка Барніца, молодого сходознавця, який помер лише через кілька тижнів після виходу книги, було визнано цей факт. Хоча якість твору дещо нерівномірна, він здобув захоплення таких постатей, як Г. Ф. Лавкрафт, Дональд Вандрай і Кларк Ештон Сміт, міцно закріпивши за собою місце в каноні декадентської літератури.",
-    "Це видання містить усі вірші з оригінального видання 1901 року, а також вірш «Потойбічне життя», який було опубліковано в журналі Overland Monthly."
    ],
    "description_lang": "uk"
   },
@@ -14679,50 +14418,6 @@
    "description_lang": "uk"
   },
   {
-   "id": "c-s-lewis-poetry",
-   "version": 1,
-   "tag": "c-s-lewis-poetry-v1",
-   "fingerprint": "188549eb467334e7",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/c-s-lewis-poetry-v1",
-   "date": "2026-12-10T18:08:50Z",
-   "title": "Поезія",
-   "author": "К. С. Льюїс",
-   "original": "C. S. Lewis. Poetry",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Поезія",
-    "Релігія"
-   ],
-   "source": "https://standardebooks.org/ebooks/c-s-lewis/poetry",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-s-lewis-poetry-v1/c-s-lewis-poetry.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "c-s-lewis-poetry.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-s-lewis-poetry-v1/c-s-lewis-poetry.uk.epub",
-     "size": 425442
-    },
-    {
-     "ext": "md",
-     "name": "c-s-lewis-poetry.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-s-lewis-poetry-v1/c-s-lewis-poetry.uk.md",
-     "size": 262795
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "К. С. Льюїс, мабуть, найбільше відомий своїми серіями дитячих романів і численними християнськими творами. Але до навернення до християнства він був переконаним агностиком і мав зовсім інший погляд на світ і духовність. Поезія, зібрана тут, представляє деякі з його найперших творів, більшість з яких написані до навернення. Як такі, вони пропонують цікавий контраст пізнішому, набагато відомішому літературному доробку Льюїса.",
-    "«Духи в неволі» був першим опублікованим твором Льюїса, який вийшов майже непоміченим. Це цикл віршів, що пропонує песимістичний погляд на світ, часто зображуючи природу жорстокою та байдужою. На противагу цьому, «Даймер» — це довга оповідна поема, яка розповідає трагічну історію долі головного героя, починаючи з його вигнання і закінчуючи стражданнями через випробування та спокуси, яких він ніколи раніше не уявляв."
-   ],
-   "description_lang": "uk"
-  },
-  {
    "id": "c-s-forester-brown-on-resolution",
    "version": 1,
    "tag": "c-s-forester-brown-on-resolution-v1",
@@ -16911,6 +16606,7 @@
     }
    ],
    "versions": 1,
+   "verse": true,
    "review": true,
    "description": [
     "«Аргонавтика» — епічна міфічна поема Аполлонія Родоського. Міф розповідає про те, як Ясон і його команда аргонавтів пливуть до Колхіди, на край світу, щоб здобути Золоте руно. Вони стикаються з багатьма небезпеками та просять грецьких богів допомогти їм на цьому шляху. Ці боги змушують Медею, дочку царя Колхіди, закохатися в Ясона, щоб вона була зобов’язана допомогти йому здобути руно. Подорож веде команду через Геллеспонт до Чорного моря, а потім знову назустріч подальшим пригодам у Середземномор’ї. Хоча персонажі вже були відомі давній публіці, це перша відома праця, яка розповідає цю конкретну історію в повному обсязі.",
@@ -18587,92 +18283,6 @@
    "description_lang": "uk"
   },
   {
-   "id": "ameen-rihani-poetry",
-   "version": 1,
-   "tag": "ameen-rihani-poetry-v1",
-   "fingerprint": "16d8f7ceadd01877",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ameen-rihani-poetry-v1",
-   "date": "2026-12-02T13:29:06Z",
-   "title": "Поезія",
-   "author": "Амін Ріхані",
-   "original": "Ameen Rihani. Poetry",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Поезія"
-   ],
-   "source": "https://standardebooks.org/ebooks/ameen-rihani/poetry",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ameen-rihani-poetry-v1/ameen-rihani-poetry.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "ameen-rihani-poetry.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ameen-rihani-poetry-v1/ameen-rihani-poetry.uk.epub",
-     "size": 604346
-    },
-    {
-     "ext": "md",
-     "name": "ameen-rihani-poetry.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ameen-rihani-poetry-v1/ameen-rihani-poetry.uk.md",
-     "size": 182679
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Народившись у Лівані та привезений до Сполучених Штатів батьком у підлітковому віці, Амін Ріхані був піонером літературного руху Махджар (арабської діаспори). За життя він опублікував два томи оригінальної англомовної поезії під назвами «Мирт і смирна» (1905) та «Спів містиків та інші вірші» (1921). Основними темами, які досліджував Ріхані у своїй поезії, є орієнталізм, містика та культурні зустрічі між Сходом і Заходом. Це видання Standard Ebooks представляє обидві поетичні збірки Ріхані в одному томі."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "ambrose-bierce-poetry",
-   "version": 1,
-   "tag": "ambrose-bierce-poetry-v1",
-   "fingerprint": "aaf0259151282107",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ambrose-bierce-poetry-v1",
-   "date": "2026-12-02T13:01:59Z",
-   "title": "Поезія",
-   "author": "Амброз Бірс",
-   "original": "Ambrose Bierce. Poetry",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Поезія"
-   ],
-   "source": "https://standardebooks.org/ebooks/ambrose-bierce/poetry",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ambrose-bierce-poetry-v1/ambrose-bierce-poetry.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "ambrose-bierce-poetry.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ambrose-bierce-poetry-v1/ambrose-bierce-poetry.uk.epub",
-     "size": 816375
-    },
-    {
-     "ext": "md",
-     "name": "ambrose-bierce-poetry.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ambrose-bierce-poetry-v1/ambrose-bierce-poetry.uk.md",
-     "size": 1210992
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Хоча Амброз Бірс більш відомий своїми оповіданнями та сатиричним «Словником диявола», американський журналіст також був плідним автором серйозної, комічної, сентиментальної та сатиричної поезії, віршів та епіграм.",
-    "Поезія Бірса містить схожі теми з багатьма іншими його творами. Його гіркий цинізм щодо людської природи втілено у віршах «Монтефіоре», «Невиліковний» та «Чоловік, народжений сліпим». Відлуння Громадянської війни в Америці, в якій Бірс воював на боці Союзу, з’являються у творах, таких як «На ‘Національному з’їзді’», «Смерть Ґранта» та «Ветеран, що вагається». Релігія не залишається осторонь, і він звертається до неї у віршах «Отче наш на монеті», «Релігія» та «Теософія». Він навіть написав кілька коротких сатиричних драм у віршах, присвячених, серед іншого, забороні («Метемпсихоз»), залізницям («Народження залізниці») та вигнанню китайців у Каліфорнії («‘Мирне вигнання’»). Його вірші, такі як «Видіння загибелі», «Авалон», «Минуле шоу» та «Заклик» (один із його найвідоміших віршів), передають його метафізичний погляд і песимізм. Він навіть пише чудову елегію своєму коту у вірші «Пам’яті».",
-    "Ця вичерпна збірка містить значну частину поетичної творчості Бірса з різних джерел: його ранні вірші та епіграми, опубліковані в «Задоволенні диявола» під псевдонімом «Дод Ґрайл»; його поетичні збірки «Форми глини» та «Чорні жуки в бурштині», відредаговані та переглянуті ним у його «Зібранні творів»; його різноманітні «посмертні» епітафії на честь людей, які ще не померли («На камені»); його збірку з сотень епіграм, також опубліковану в його «Зібранні творів»; і кілька неопублікованих віршів, надрукованих у різних газетах."
-   ],
-   "description_lang": "uk"
-  },
-  {
    "id": "ambrose-bierce-can-such-things-be",
    "version": 1,
    "tag": "ambrose-bierce-can-such-things-be-v1",
@@ -19332,6 +18942,7 @@
     }
    ],
    "versions": 1,
+   "verse": true,
    "review": true,
    "description": [
     "«Пісня про Нібелунгів» була першою героїчною епопеєю Німеччини, записаною на письмі. Томас Карлейль вважав її «дорогоцінним національним надбанням, віднайденим після шести століть нехтування, [яке] беззаперечно посідає місце серед священних книг німецької літератури». Через брак зацікавленості в переписуванні рукописів, твір було забуто, лише ледь пам’ятали як вплив на інші німецькі твори. Сьогодні було знайдено загалом 36 рукописів. Багато з них є лише уривками поеми, але три рукописи вважаються найбільш повними та автентичними версіями, що існують: ці рукописи позначаються як «А», «B» і «C».",
@@ -20961,6 +20572,7 @@
     }
    ],
    "versions": 1,
+   "verse": true,
    "review": true,
    "description": [
     "«Ідилії» — це серія з дванадцяти довгих віршів білим віршем Альфреда, лорда Теннісона, що розповідають історію Артура та його круглого столу. Хоча деякі з них — це історії про пригоди та відвагу, яких можна очікувати від артурівського епосу, багато з них мають похмуріший тон, розповідаючи про те, як Артура зрадили і як його королівство занепало та зрештою впало.",
@@ -21176,6 +20788,7 @@
     }
    ],
    "versions": 1,
+   "verse": true,
    "review": true,
    "description": [
     "Горо́тгар, король данів, запрошує воїнів із сусідніх королівств до своєї великої зали для бенкетів, сподіваючись, що хтось із них розв’яже його проблему. Монстр на ім’я Ґрендель тероризує землю й убиває його людей. Один із воїнів, який відгукується на цей заклик, — наш епічний герой Беовульф.",
