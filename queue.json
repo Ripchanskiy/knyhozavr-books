@@ -6,33 +6,28 @@
    "id": "geoffrey-chaucer-the-canterbury-tales",
    "title": "The Canterbury Tales",
    "author": "Geoffrey Chaucer",
-   "percent": 85
-  },
-  {
-   "id": "george-bernard-shaw-heartbreak-house",
-   "title": "Heartbreak House",
-   "author": "George Bernard Shaw",
-   "percent": 81
+   "percent": 93
   },
   {
    "id": "george-bernard-shaw-major-barbara",
    "title": "Major Barbara",
    "author": "George Bernard Shaw",
-   "percent": 5
+   "percent": 27
   },
   {
    "id": "george-bernard-shaw-man-and-superman",
    "title": "Man and Superman",
    "author": "George Bernard Shaw",
+   "percent": 13
+  },
+  {
+   "id": "george-bernard-shaw-misalliance",
+   "title": "Misalliance",
+   "author": "George Bernard Shaw",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "george-bernard-shaw-misalliance",
-   "title": "Misalliance",
-   "author": "George Bernard Shaw"
-  },
   {
    "id": "george-bernard-shaw-mrs-warrens-profession",
    "title": "Mrs. Warren’s Profession",
@@ -177,8 +172,13 @@
    "id": "george-macdonald-within-and-without",
    "title": "Within and Without",
    "author": "George MacDonald"
+  },
+  {
+   "id": "george-meredith-the-shaving-of-shagpat",
+   "title": "The Shaving of Shagpat",
+   "author": "George Meredith"
   }
  ],
- "waiting": 43,
- "generated_at": "2026-12-19T01:12:11+00:00"
+ "waiting": 42,
+ "generated_at": "2026-12-19T01:28:09+00:00"
 }
