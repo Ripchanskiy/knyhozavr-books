@@ -6,33 +6,28 @@
    "id": "georgette-heyer-the-great-roxhythe",
    "title": "The Great Roxhythe",
    "author": "Georgette Heyer",
-   "percent": 76
-  },
-  {
-   "id": "georgette-heyer-the-transformation-of-philip-jet",
-   "title": "The Transformation of Philip Jettan",
-   "author": "Georgette Heyer",
-   "percent": 60
+   "percent": 93
   },
   {
    "id": "georgette-heyer-these-old-shades",
    "title": "These Old Shades",
    "author": "Georgette Heyer",
-   "percent": 21
+   "percent": 42
   },
   {
    "id": "gertrude-stein-three-lives",
    "title": "Three Lives",
    "author": "Gertrude Stein",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 95
+  },
   {
    "id": "godfrey-r-benson-tracks-in-the-snow",
    "title": "Tracks in the Snow",
-   "author": "Godfrey R. Benson"
-  },
+   "author": "Godfrey R. Benson",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "graham-greene-the-man-within",
    "title": "The Man Within",
@@ -177,8 +172,13 @@
    "id": "h-g-wells-the-wonderful-visit",
    "title": "The Wonderful Visit",
    "author": "H. G. Wells"
+  },
+  {
+   "id": "h-g-wells-the-world-set-free",
+   "title": "The World Set Free",
+   "author": "H. G. Wells"
   }
  ],
- "waiting": 107,
- "generated_at": "2026-12-19T22:38:07+00:00"
+ "waiting": 106,
+ "generated_at": "2026-12-19T23:35:52+00:00"
 }
