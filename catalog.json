@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T13:09:58+00:00",
+ "generated_at": "2026-12-19T13:24:54+00:00",
  "books": [
+  {
+   "id": "george-macdonald-if-i-had-a-father",
+   "version": 1,
+   "tag": "george-macdonald-if-i-had-a-father-v1",
+   "fingerprint": "3e77573bedf774a0",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-macdonald-if-i-had-a-father-v1",
+   "date": "2026-12-19T13:24:54Z",
+   "title": "Якби в мене був батько",
+   "author": "Джордж Макдональд",
+   "original": "George MacDonald. If I Had a Father",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Драма",
+    "Релігія"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-macdonald/if-i-had-a-father",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-macdonald-if-i-had-a-father-v1/george-macdonald-if-i-had-a-father.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-macdonald-if-i-had-a-father.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-macdonald-if-i-had-a-father-v1/george-macdonald-if-i-had-a-father.uk.epub",
+     "size": 622476
+    },
+    {
+     "ext": "md",
+     "name": "george-macdonald-if-i-had-a-father.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-macdonald-if-i-had-a-father-v1/george-macdonald-if-i-had-a-father.uk.md",
+     "size": 267552
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Намагаючись заслужити любов свого відчуженого сина Артура, полковник Ґервейз найнявся до нього служником. Не знаючи справжньої особи полковника, відлюдькуватий і похмурий художник Артур прагне, щоб його залишили наодинці зі своєю останньою роботою: Психеєю, яку він ховає від будь-яких відвідувачів. Коли до студії Артура приходить нестримний і відчайдушний шотландець у пошуках власної відчуженої дитини, Метті, полковник Ґервейз отримує шанс не лише примирити Артура з батьком, а й Метті з її матір’ю."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-eliot-the-mill-on-the-floss",
    "version": 1,
