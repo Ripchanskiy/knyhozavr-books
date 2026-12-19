@@ -6,33 +6,28 @@
    "id": "george-gissing-new-grub-street",
    "title": "New Grub Street",
    "author": "George Gissing",
-   "percent": 61
+   "percent": 67
   },
   {
    "id": "george-macdonald-at-the-back-of-the-north-wind",
    "title": "At the Back of the North Wind",
    "author": "George MacDonald",
-   "percent": 87
-  },
-  {
-   "id": "george-macdonald-if-i-had-a-father",
-   "title": "If I Had a Father",
-   "author": "George MacDonald",
-   "percent": 80
+   "percent": 99
   },
   {
    "id": "george-macdonald-lilith",
    "title": "Lilith",
    "author": "George MacDonald",
+   "percent": 13
+  },
+  {
+   "id": "george-macdonald-phantastes",
+   "title": "Phantastes",
+   "author": "George MacDonald",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "george-macdonald-phantastes",
-   "title": "Phantastes",
-   "author": "George MacDonald"
-  },
   {
    "id": "george-macdonald-short-fiction",
    "title": "Short Fiction",
@@ -177,8 +172,13 @@
    "id": "guy-boothby-a-bid-for-fortune",
    "title": "A Bid for Fortune",
    "author": "Guy Boothby"
+  },
+  {
+   "id": "guy-de-maupassant-pierre-and-jean-clara-bell",
+   "title": "Pierre and Jean",
+   "author": "Guy de Maupassant"
   }
  ],
- "waiting": 64,
- "generated_at": "2026-12-19T13:10:11+00:00"
+ "waiting": 63,
+ "generated_at": "2026-12-19T13:25:02+00:00"
 }
