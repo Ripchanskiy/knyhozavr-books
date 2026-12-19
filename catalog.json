@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T02:29:36+00:00",
+ "generated_at": "2026-12-19T03:12:23+00:00",
  "books": [
+  {
+   "id": "george-bernard-shaw-man-and-superman",
+   "version": 1,
+   "tag": "george-bernard-shaw-man-and-superman-v1",
+   "fingerprint": "b9fedfddf1615ae2",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-bernard-shaw-man-and-superman-v1",
+   "date": "2026-12-19T03:12:23Z",
+   "title": "Людина і надлюдина",
+   "author": "Джордж Бернард Шоу",
+   "original": "George Bernard Shaw. Man and Superman",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Драма"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-bernard-shaw/man-and-superman",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-man-and-superman-v1/george-bernard-shaw-man-and-superman.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-bernard-shaw-man-and-superman.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-man-and-superman-v1/george-bernard-shaw-man-and-superman.uk.epub",
+     "size": 760285
+    },
+    {
+     "ext": "md",
+     "name": "george-bernard-shaw-man-and-superman.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-man-and-superman-v1/george-bernard-shaw-man-and-superman.uk.md",
+     "size": 847334
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Після смерті батька Анна Вайтфілд стає підопічною Джека Таннера та Робака Рамсдена; Джек — друг дитинства, автор «Посібника революціонера» та нащадок Дон Жуана, а Робак Рамсден — шанований друг її батька, який цілком протистоїть філософії Джека. У жалобі також Октавіус Робінсон, який відкрито закоханий в Анну, та його сестра Віолет, яка таємно вагітна. Так починається подорож, яка закине їх через Лондон, Європу і до Пекла.",
+    "Джордж Бернард Шоу написав «Людину і надлюдину» між 1901 і 1903 роками. Вперше її поставили в 1905 році з вирізаною третьою дією; частина цієї третьої дії, «Дон Жуан у пеклі», була поставлена в 1907 році. Повну п’єсу вперше показали цілком лише в 1915 році.",
+    "Шоу пояснює, що написав «Людину і надлюдину» після того, як його викликали на тему Дон Жуана. Колись описана як найбільш алюзивна п’єса Шоу, «Людина і надлюдина» посилається на концепцію Ніцше про Übermensch. Вона поєднує аргумент Ніцше про те, що людство еволюціонує до «надлюдини», з філософією Дон Жуана як спосіб представити його концепцію суспільства: а саме, що саме жінки є рушійною силою природного відбору та продовження роду. З цією метою Шоу включає як додаток «Посібник революціонера та кишеньковий супутник», написаний персонажем Джеком Таннером."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-bernard-shaw-misalliance",
    "version": 1,
