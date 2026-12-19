@@ -4337,6 +4337,15 @@
   "review": true,
   "tag": "george-bernard-shaw-mrs-warrens-profession-v1"
  },
+ "george-bernard-shaw-the-apple-cart": {
+  "bytes": 769000,
+  "chapters": 5,
+  "date": "2026-12-19",
+  "fingerprint": "ee8bb7e68f6cc4e3",
+  "rel": "george-bernard-shaw/the-apple-cart",
+  "review": true,
+  "tag": "george-bernard-shaw-the-apple-cart-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
