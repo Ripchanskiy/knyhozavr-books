@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T02:28:41+00:00",
+ "generated_at": "2026-12-19T02:29:36+00:00",
  "books": [
+  {
+   "id": "george-bernard-shaw-misalliance",
+   "version": 1,
+   "tag": "george-bernard-shaw-misalliance-v1",
+   "fingerprint": "d24535c37a09cc9b",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-bernard-shaw-misalliance-v1",
+   "date": "2026-12-19T02:29:36Z",
+   "title": "Непорозуміння",
+   "author": "Джордж Бернард Шоу",
+   "original": "George Bernard Shaw. Misalliance",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Драма"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-bernard-shaw/misalliance",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-misalliance-v1/george-bernard-shaw-misalliance.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-bernard-shaw-misalliance.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-misalliance-v1/george-bernard-shaw-misalliance.uk.epub",
+     "size": 598191
+    },
+    {
+     "ext": "md",
+     "name": "george-bernard-shaw-misalliance.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-misalliance-v1/george-bernard-shaw-misalliance.uk.md",
+     "size": 315647
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Гіпатія, дочка багатого виробника спідньої білизни Джона Тарлтона, вдома з батьками та старшим братом, приймає свого нареченого Бентлі та його батька лорда Саммергілла, колишнього губернатора британської колонії. Їхній післяобідній відпочинок двічі переривається: спочатку, коли літак врізається в дах їхнього будинку, на борту якого перебувають Джої Персіваль і Ліна Щепановська, вродливий друг Бентлі та циркова акробатка-екстремалка; а потім — невдоволений працівник магазину, який має намір убити Джона Тарлтона. Протягом літнього дня пропонують і обговорюють вісім пропозицій руки та серця. Яка з них може стати вдалим шлюбом, а яка — нерівним?",
+    "«Нерівний шлюб» продовжує справу Джорджа Бернарда Шоу, використовуючи сатиру для дослідження природи шлюбу, емансипації жінок і філософії сімейних стосунків. П’єсу вперше поставили в Лондоні 1910 року, відтоді її неодноразово ставили на Бродвеї та відновлювали."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-bernard-shaw-mrs-warrens-profession",
    "version": 1,
