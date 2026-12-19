@@ -4337,6 +4337,15 @@
   "review": true,
   "tag": "george-eliot-daniel-deronda-v1"
  },
+ "george-eliot-middlemarch": {
+  "bytes": 8051047,
+  "chapters": 88,
+  "date": "2026-12-19",
+  "fingerprint": "1f917955a95fc9b9",
+  "rel": "george-eliot/middlemarch",
+  "review": true,
+  "tag": "george-eliot-middlemarch-v1"
+ },
  "george-eliot-romola": {
   "bytes": 6086526,
   "chapters": 75,
