@@ -4418,6 +4418,15 @@
   "review": true,
   "tag": "george-macdonald-phantastes-v1"
  },
+ "george-macdonald-the-portent": {
+  "bytes": 1567285,
+  "chapters": 28,
+  "date": "2026-12-19",
+  "fingerprint": "782b16b5cb044f23",
+  "rel": "george-macdonald/the-portent",
+  "review": true,
+  "tag": "george-macdonald-the-portent-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
