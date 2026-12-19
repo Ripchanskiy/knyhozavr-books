@@ -6,33 +6,28 @@
    "id": "georgette-heyer-the-great-roxhythe",
    "title": "The Great Roxhythe",
    "author": "Georgette Heyer",
-   "percent": 66
+   "percent": 76
   },
   {
    "id": "georgette-heyer-the-transformation-of-philip-jet",
    "title": "The Transformation of Philip Jettan",
    "author": "Georgette Heyer",
-   "percent": 35
+   "percent": 60
   },
   {
    "id": "georgette-heyer-these-old-shades",
    "title": "These Old Shades",
    "author": "Georgette Heyer",
-   "percent": 7
+   "percent": 21
   },
-  {
-   "id": "geronimo-geronimos-story-of-his-life",
-   "title": "Geronimo’s Story of His Life",
-   "author": "Geronimo",
-   "percent": 2
-  }
- ],
- "next": [
   {
    "id": "gertrude-stein-three-lives",
    "title": "Three Lives",
-   "author": "Gertrude Stein"
-  },
+   "author": "Gertrude Stein",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "godfrey-r-benson-tracks-in-the-snow",
    "title": "Tracks in the Snow",
@@ -177,8 +172,13 @@
    "id": "h-g-wells-the-wheels-of-chance",
    "title": "The Wheels of Chance",
    "author": "H. G. Wells"
+  },
+  {
+   "id": "h-g-wells-the-wonderful-visit",
+   "title": "The Wonderful Visit",
+   "author": "H. G. Wells"
   }
  ],
- "waiting": 108,
- "generated_at": "2026-12-19T22:02:40+00:00"
+ "waiting": 107,
+ "generated_at": "2026-12-19T22:38:07+00:00"
 }
