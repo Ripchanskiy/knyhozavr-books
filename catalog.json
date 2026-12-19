@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T17:29:27+00:00",
+ "generated_at": "2026-12-19T17:44:22+00:00",
  "books": [
+  {
+   "id": "george-william-russell-the-national-being",
+   "version": 1,
+   "tag": "george-william-russell-the-national-being-v1",
+   "fingerprint": "921938d0450ed648",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-william-russell-the-national-being-v1",
+   "date": "2026-12-19T17:44:21Z",
+   "title": "Національна сутність",
+   "author": "Джордж Вільям Рассел",
+   "original": "George William Russell. The National Being",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-william-russell/the-national-being",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-william-russell-the-national-being-v1/george-william-russell-the-national-being.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-william-russell-the-national-being.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-william-russell-the-national-being-v1/george-william-russell-the-national-being.uk.epub",
+     "size": 436545
+    },
+    {
+     "ext": "md",
+     "name": "george-william-russell-the-national-being.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-william-russell-the-national-being-v1/george-william-russell-the-national-being.uk.md",
+     "size": 435535
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Джордж Вільям Рассел, також відомий під псевдонімом Æ, був видатним ірландським поліматом, який писав на багато тем, пов’язаних з ірландською незалежністю. У праці «Національне буття» Рассел окреслює бачення того, як незалежна Ірландія могла б створити об’єднувальний національний дух. Цей дух поважав би сільське коріння Ірландії та спирався б на ідеї кооперативного руху. Рассел дуже добре усвідомлює труднощі у вирішенні багатогранної проблеми створення нації, і він детально описує багато пасток, які можуть виникнути: від централізованої представницької демократії, що не поважає індивідуальні права, до преси, яка воліє розпалювати образи, ніж належним чином інформувати громадськість.",
+    "Рассел наголошує, що такий проєкт неможливо здійснити на основі ненависті, і що єдиний шлях до націєтворення — це піклування громадян майбутньої нації. Щоб досягти цього, необхідно переосмислити економічну систему, засновану на індивідуалізмі та егоїзмі. Він підкреслює необхідність для Ірландії обрати власну долю і не просто копіювати чи відкидати приклади інших країн."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-meredith-the-shaving-of-shagpat",
    "version": 1,
