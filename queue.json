@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "george-sand-mauprat-stanley-young",
-   "title": "Mauprat",
-   "author": "George Sand",
-   "percent": 89
-  },
-  {
    "id": "georgette-heyer-beauvallet",
    "title": "Beauvallet",
    "author": "Georgette Heyer",
-   "percent": 29
+   "percent": 38
   },
   {
    "id": "georgette-heyer-simon-the-coldheart",
    "title": "Simon the Coldheart",
    "author": "Georgette Heyer",
-   "percent": 9
+   "percent": 14
   },
   {
    "id": "georgette-heyer-the-black-moth",
    "title": "The Black Moth",
    "author": "Georgette Heyer",
+   "percent": 5
+  },
+  {
+   "id": "georgette-heyer-the-great-roxhythe",
+   "title": "The Great Roxhythe",
+   "author": "Georgette Heyer",
    "percent": 0
   }
  ],
  "next": [
-  {
-   "id": "georgette-heyer-the-great-roxhythe",
-   "title": "The Great Roxhythe",
-   "author": "Georgette Heyer"
-  },
   {
    "id": "georgette-heyer-the-masqueraders",
    "title": "The Masqueraders",
@@ -177,8 +172,13 @@
    "id": "h-de-vere-stacpoole-the-blue-lagoon",
    "title": "The Blue Lagoon",
    "author": "H. de Vere Stacpoole"
+  },
+  {
+   "id": "h-g-wells-in-the-days-of-the-comet",
+   "title": "In the Days of the Comet",
+   "author": "H. G. Wells"
   }
  ],
- "waiting": 49,
- "generated_at": "2026-12-19T18:03:04+00:00"
+ "waiting": 48,
+ "generated_at": "2026-12-19T18:14:00+00:00"
 }
