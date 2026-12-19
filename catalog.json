@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T07:52:09+00:00",
+ "generated_at": "2026-12-19T09:33:48+00:00",
  "books": [
+  {
+   "id": "george-eliot-romola",
+   "version": 1,
+   "tag": "george-eliot-romola-v1",
+   "fingerprint": "cf9bf898c9a92003",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-eliot-romola-v1",
+   "date": "2026-12-19T09:33:47Z",
+   "title": "Ромола",
+   "author": "Джордж Еліот",
+   "original": "George Eliot. Romola",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-eliot/romola",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-eliot-romola-v1/george-eliot-romola.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-eliot-romola.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-eliot-romola-v1/george-eliot-romola.uk.epub",
+     "size": 1180509
+    },
+    {
+     "ext": "md",
+     "name": "george-eliot-romola.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-eliot-romola-v1/george-eliot-romola.uk.md",
+     "size": 2147169
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Наприкінці XV століття до Флоренції, збентеженої смертю Лоренцо Медічі, прибиває кораблетроща грека на ім’я Тіто Мелема. Він швидко здобуває друзів і прихильність завдяки своєму гострому розуму, легкому вченню та привабливій зовнішності. Він привертає увагу сліпого старого вченого Бардо де’ Барді й стає його помічником. Це зводить Мелему з прекрасною молодою дочкою Бардо, Ромолою. І майже неминуче ці двоє, здавалося б, споріднених душ закохуються одне в одного.",
+    "Це час, коли релігія і політика ледь розрізняються у флорентійському житті: поки полум’яні проповіді Савонароли поглиблюють розколи, молодий Мак’явеллі бере активну участь у громадських справах. Це вибухонебезпечне тло становить небезпеку для Мелеми, адже він має приховане минуле, а також зрадницьке сьогодення; і виявляється, що родина Ромоли розколота релігійними розбіжностями.",
+    "Джордж Еліот надихнулася на написання «Ромоли» під час тривалого візиту до Флоренції зі своїм «чоловіком» Джорджем Льюїсом у 1860 році. Еліот занурилася в місто, коли почала уявляти собі інший вид історичного роману, ніж популярні бульварні романи її часу. Результатом стала ця глибоко досліджена та детально пророблена праця. Її критичні шанувальники вважають її одним із найважливіших романів Еліот, хоча він ніколи не мав великого популярного успіху. Можна побачити в динаміці «Ромоли» зародки ідей і тем, які згодом так по-різному розвинуться для Доротеї в «Міддлмарчі»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-du-maurier-trilby",
    "version": 1,
