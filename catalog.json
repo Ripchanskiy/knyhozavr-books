@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T12:09:26+00:00",
+ "generated_at": "2026-12-19T13:09:58+00:00",
  "books": [
+  {
+   "id": "george-eliot-the-mill-on-the-floss",
+   "version": 1,
+   "tag": "george-eliot-the-mill-on-the-floss-v1",
+   "fingerprint": "f083d2209b45379c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-eliot-the-mill-on-the-floss-v1",
+   "date": "2026-12-19T13:09:58Z",
+   "title": "Млин на Флосі",
+   "author": "Джордж Еліот",
+   "original": "George Eliot. The Mill on the Floss",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-eliot/the-mill-on-the-floss",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-eliot-the-mill-on-the-floss-v1/george-eliot-the-mill-on-the-floss.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-eliot-the-mill-on-the-floss.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-eliot-the-mill-on-the-floss-v1/george-eliot-the-mill-on-the-floss.uk.epub",
+     "size": 1271117
+    },
+    {
+     "ext": "md",
+     "name": "george-eliot-the-mill-on-the-floss.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-eliot-the-mill-on-the-floss-v1/george-eliot-the-mill-on-the-floss.uk.md",
+     "size": 1964842
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Опублікований 1860 року, «Млин на Флоссі» став другим романом, виданим під псевдонімом Джордж Еліот (справжнє ім’я — Мері Енн Еванс). Дія відбувається наприкінці 1820-х або на початку 1830-х років і розповідає про двох молодих людей, Тома та Меґґі Таллівер, від дитинства до ранньої юності. Їхній батько, Джеремі Таллівер, володіє млином Дорлкот на річці Флос, і діти зростають у відносному достатку. Проте містер Таллівер схильний до судових позовів і починає необдуману тяганину з місцевим повіреним, містером Вейкемом. Позов відхиляють, а пов’язані з ним витрати призводять до зубожіння родини Таллівер, і вони втрачають млин.",
+    "Головною героїнею роману є Меґґі Таллівер, розумна й пристрасна дитина та молода жінка, за чиїми розумовими, романтичними та моральними пошуками ми уважно стежимо. Як і в інших романах Еліот, авторка демонструє реалістичне та співчутливе розуміння людської поведінки.",
+    "«Млин на Флоссі» вважається класикою англійської літератури та був екранізований як у вигляді фільму, так і телесеріалу."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-grey-polynesian-mythology",
    "version": 1,
