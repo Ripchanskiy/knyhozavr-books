@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T23:35:39+00:00",
+ "generated_at": "2026-12-19T23:39:34+00:00",
  "books": [
+  {
+   "id": "gertrude-stein-three-lives",
+   "version": 1,
+   "tag": "gertrude-stein-three-lives-v1",
+   "fingerprint": "b6b01aa4a0583fb7",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/gertrude-stein-three-lives-v1",
+   "date": "2026-12-19T23:39:34Z",
+   "title": "Три життя",
+   "author": "Ґертруда Стайн",
+   "original": "Gertrude Stein. Three Lives",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/gertrude-stein/three-lives",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/gertrude-stein-three-lives-v1/gertrude-stein-three-lives.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "gertrude-stein-three-lives.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/gertrude-stein-three-lives-v1/gertrude-stein-three-lives.uk.epub",
+     "size": 531822
+    },
+    {
+     "ext": "md",
+     "name": "gertrude-stein-three-lives.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/gertrude-stein-three-lives-v1/gertrude-stein-three-lives.uk.md",
+     "size": 775038
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У «Трьох життях» ідеться про історії трьох робітниць із Бріджпойнта — міста, що вільно засноване на Балтиморі — початку двадцятого століття. Кожна розповідь розповідає про надії, кохання, романи та печалі жінок, коли вони живуть своїм життям.",
+    "Написані в нетрадиційному стилі, життя трьох жінок розкривається через їхні багатошарові розмови та взаємодії більше, ніж через детальні описи. Книга примітна своїми описами гомосексуального роману, що на той час у США не сприймалося (справді, Ґертруда Стайн переїхала зі своєю партнеркою до Парижа, щоб мати змогу жити відкрито).",
+    "«Три життя» — перша опублікована книга Ґертруди Стайн, і хоча продажі були не такими, як очікувалося, її загалом добре сприйняли критики. Сьогодні її вважають однією з найбільш доступних книг авторки, і вона регулярно входить до програм з англійської літератури."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "georgette-heyer-the-transformation-of-philip-jet",
    "version": 1,
