@@ -4364,6 +4364,15 @@
   "review": true,
   "tag": "george-eliot-silas-marner-v1"
  },
+ "george-eliot-the-mill-on-the-floss": {
+  "bytes": 5287920,
+  "chapters": 59,
+  "date": "2026-12-19",
+  "fingerprint": "f083d2209b45379c",
+  "rel": "george-eliot/the-mill-on-the-floss",
+  "review": true,
+  "tag": "george-eliot-the-mill-on-the-floss-v1"
+ },
  "george-gissing-the-private-papers-of-henry-ryecr": {
   "bytes": 4552574,
   "chapters": 104,
