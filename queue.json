@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "george-macdonald-lilith",
-   "title": "Lilith",
-   "author": "George MacDonald",
-   "percent": 87
-  },
-  {
    "id": "george-macdonald-short-fiction",
    "title": "Short Fiction",
    "author": "George MacDonald",
-   "percent": 45
+   "percent": 54
   },
   {
    "id": "george-macdonald-the-princess-and-curdie",
    "title": "The Princess and Curdie",
    "author": "George MacDonald",
-   "percent": 8
+   "percent": 40
   },
   {
    "id": "george-macdonald-the-princess-and-the-goblin",
    "title": "The Princess and the Goblin",
    "author": "George MacDonald",
+   "percent": 28
+  },
+  {
+   "id": "george-macdonald-unspoken-sermons",
+   "title": "Unspoken Sermons",
+   "author": "George MacDonald",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "george-macdonald-unspoken-sermons",
-   "title": "Unspoken Sermons",
-   "author": "George MacDonald"
-  },
   {
    "id": "george-macdonald-within-and-without",
    "title": "Within and Without",
@@ -177,8 +172,13 @@
    "id": "h-beam-piper-murder-in-the-gunroom",
    "title": "Murder in the Gunroom",
    "author": "H. Beam Piper"
+  },
+  {
+   "id": "h-beam-piper-short-fiction",
+   "title": "Short Fiction",
+   "author": "H. Beam Piper"
   }
  ],
- "waiting": 59,
- "generated_at": "2026-12-19T15:01:10+00:00"
+ "waiting": 58,
+ "generated_at": "2026-12-19T15:19:06+00:00"
 }
