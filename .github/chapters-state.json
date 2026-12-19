@@ -4526,6 +4526,15 @@
   "review": true,
   "tag": "george-william-russell-the-national-being-v1"
  },
+ "georgette-heyer-beauvallet": {
+  "bytes": 2382121,
+  "chapters": 27,
+  "date": "2026-12-19",
+  "fingerprint": "16f0b145bdefe06f",
+  "rel": "georgette-heyer/beauvallet",
+  "review": true,
+  "tag": "georgette-heyer-beauvallet-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
