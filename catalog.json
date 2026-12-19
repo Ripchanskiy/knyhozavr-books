@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T00:05:46+00:00",
+ "generated_at": "2026-12-19T01:08:04+00:00",
  "books": [
+  {
+   "id": "george-bernard-shaw-getting-married",
+   "version": 1,
+   "tag": "george-bernard-shaw-getting-married-v1",
+   "fingerprint": "4dea44eba340b2cf",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-bernard-shaw-getting-married-v1",
+   "date": "2026-12-19T01:08:04Z",
+   "title": "Одруження",
+   "author": "Джордж Бернард Шоу",
+   "original": "George Bernard Shaw. Getting Married",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Драма"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-bernard-shaw/getting-married",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-getting-married-v1/george-bernard-shaw-getting-married.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-bernard-shaw-getting-married.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-getting-married-v1/george-bernard-shaw-getting-married.uk.epub",
+     "size": 487155
+    },
+    {
+     "ext": "md",
+     "name": "george-bernard-shaw-getting-married.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-getting-married-v1/george-bernard-shaw-getting-married.uk.md",
+     "size": 609510
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Уранці, коли Едіт Брідженорт і Сесіл Сайкс мали одружитися, вони натомість читали брошури про небезпеки шлюбу. Батько Едіт, єпископ Челсі, пише книгу з історії шлюбу. На його кухні збирається решта родини й намагається вигадати кращу альтернативу шлюбу в його нинішньому вигляді. Серед них — Боксер, який пропонує Лесбії руку і серце вдесяте й востаннє, Реджинальд і Лео, які інсценували напад і роман, щоб отримати розлучення, нова кохана Лео, яка сумнівається у своїх почуттях до неї, та олдермен Коллінз, який забезпечує кейтеринг на весіллі, як і на всіх весіллях сестер Едіт.",
+    "«Одруження» — це водночас сімейна драма та сатирична комедія про інститут шлюбу, у якій Джордж Бернард Шоу викладає свої аргументи щодо вдосконалення законів про шлюб і розлучення, а також містить розлогий передмову, де викладено його погляди на майбутнє шлюбу."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-bernard-shaw-fannys-first-play",
    "version": 1,
