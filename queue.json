@@ -6,33 +6,28 @@
    "id": "george-sand-mauprat-stanley-young",
    "title": "Mauprat",
    "author": "George Sand",
-   "percent": 69
-  },
-  {
-   "id": "george-schuyler-black-no-more",
-   "title": "Black No More",
-   "author": "George Schuyler",
-   "percent": 74
+   "percent": 89
   },
   {
    "id": "georgette-heyer-beauvallet",
    "title": "Beauvallet",
    "author": "Georgette Heyer",
-   "percent": 13
+   "percent": 29
   },
   {
    "id": "georgette-heyer-simon-the-coldheart",
    "title": "Simon the Coldheart",
    "author": "Georgette Heyer",
+   "percent": 9
+  },
+  {
+   "id": "georgette-heyer-the-black-moth",
+   "title": "The Black Moth",
+   "author": "Georgette Heyer",
    "percent": 0
   }
  ],
  "next": [
-  {
-   "id": "georgette-heyer-the-black-moth",
-   "title": "The Black Moth",
-   "author": "Georgette Heyer"
-  },
   {
    "id": "georgette-heyer-the-great-roxhythe",
    "title": "The Great Roxhythe",
@@ -177,8 +172,13 @@
    "id": "h-c-mcneile-the-third-round",
    "title": "The Third Round",
    "author": "H. C. McNeile"
+  },
+  {
+   "id": "h-de-vere-stacpoole-the-blue-lagoon",
+   "title": "The Blue Lagoon",
+   "author": "H. de Vere Stacpoole"
   }
  ],
- "waiting": 50,
- "generated_at": "2026-12-19T17:44:37+00:00"
+ "waiting": 49,
+ "generated_at": "2026-12-19T18:03:04+00:00"
 }
