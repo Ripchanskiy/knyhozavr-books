@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T04:29:32+00:00",
+ "generated_at": "2026-12-19T04:50:00+00:00",
  "books": [
+  {
+   "id": "george-bernard-shaw-you-never-can-tell",
+   "version": 1,
+   "tag": "george-bernard-shaw-you-never-can-tell-v1",
+   "fingerprint": "862d5810fae47cba",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-bernard-shaw-you-never-can-tell-v1",
+   "date": "2026-12-19T04:50:00Z",
+   "title": "Ніколи не вгадаєш",
+   "author": "Джордж Бернард Шоу",
+   "original": "George Bernard Shaw. You Never Can Tell",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Драма",
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-bernard-shaw/you-never-can-tell",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-you-never-can-tell-v1/george-bernard-shaw-you-never-can-tell.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-bernard-shaw-you-never-can-tell.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-you-never-can-tell-v1/george-bernard-shaw-you-never-can-tell.uk.epub",
+     "size": 804920
+    },
+    {
+     "ext": "md",
+     "name": "george-bernard-shaw-you-never-can-tell.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-you-never-can-tell-v1/george-bernard-shaw-you-never-can-tell.uk.md",
+     "size": 357214
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Клендони — близнюки Доллі та Філ, старша сестра Глорія і їхня мати — повертаються з Мадейри до Англії та знайомляться з Валентайном, зуболікарником без копійки в кишені, який одразу закохується в Глорію. Коли вони запрошують його на обід, з’ясовується, що його домовласник — багатий чоловік, від якого місіс Клендон утекла багато років тому.",
+    "Далі розгортається комедія помилок і сатира як на вікторіанську мораль, так і на сучасні цінності. Згладжує ці проблеми старий офіціант, який роздає мудрі поради, наприклад: «ніколи не знаєш, як воно буде».",
+    "П’єсу «Ніколи не знаєш» було написано 1897 року, а прем’єра відбулася 1899 року в театрі «Роялті» в Лондоні, після першого комерційного успіху Шоу, але ще на початку його кар’єри. Її було опубліковано у збірці «Приємні п’єси»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-bernard-shaw-the-doctors-dilemma",
    "version": 1,
