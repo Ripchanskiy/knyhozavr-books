@@ -4301,6 +4301,15 @@
   "review": true,
   "tag": "george-bernard-shaw-heartbreak-house-v1"
  },
+ "george-bernard-shaw-major-barbara": {
+  "bytes": 933077,
+  "chapters": 4,
+  "date": "2026-12-19",
+  "fingerprint": "12833ca99276fc30",
+  "rel": "george-bernard-shaw/major-barbara",
+  "review": true,
+  "tag": "george-bernard-shaw-major-barbara-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
