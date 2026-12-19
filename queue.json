@@ -9,12 +9,6 @@
    "percent": 46
   },
   {
-   "id": "george-du-maurier-trilby",
-   "title": "Trilby",
-   "author": "George du Maurier",
-   "percent": 99
-  },
-  {
    "id": "george-eliot-daniel-deronda",
    "title": "Daniel Deronda",
    "author": "George Eliot",
@@ -24,15 +18,16 @@
    "id": "george-eliot-middlemarch",
    "title": "Middlemarch",
    "author": "George Eliot",
+   "percent": 1
+  },
+  {
+   "id": "george-eliot-romola",
+   "title": "Romola",
+   "author": "George Eliot",
    "percent": 0
   }
  ],
  "next": [
-  {
-   "id": "george-eliot-romola",
-   "title": "Romola",
-   "author": "George Eliot"
-  },
   {
    "id": "george-eliot-silas-marner",
    "title": "Silas Marner",
@@ -179,6 +174,6 @@
    "author": "Georgia Douglas Johnson"
   }
  ],
- "waiting": 30,
- "generated_at": "2026-12-19T06:46:11+00:00"
+ "waiting": 29,
+ "generated_at": "2026-12-19T06:47:02+00:00"
 }
