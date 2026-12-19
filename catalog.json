@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T03:27:16+00:00",
+ "generated_at": "2026-12-19T03:37:18+00:00",
  "books": [
+  {
+   "id": "george-bernard-shaw-saint-joan",
+   "version": 1,
+   "tag": "george-bernard-shaw-saint-joan-v1",
+   "fingerprint": "58cd987adfb115a0",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-bernard-shaw-saint-joan-v1",
+   "date": "2026-12-19T03:37:17Z",
+   "title": "Жанна д’Арк",
+   "author": "Джордж Бернард Шоу",
+   "original": "George Bernard Shaw. Saint Joan",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Драма",
+    "Релігія"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-bernard-shaw/saint-joan",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-saint-joan-v1/george-bernard-shaw-saint-joan.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-bernard-shaw-saint-joan.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-saint-joan-v1/george-bernard-shaw-saint-joan.uk.epub",
+     "size": 571125
+    },
+    {
+     "ext": "md",
+     "name": "george-bernard-shaw-saint-joan.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-saint-joan-v1/george-bernard-shaw-saint-joan.uk.md",
+     "size": 542366
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Жанна д’Арк вирізняється серед п’єс Джорджа Бернарда Шоу. Він найбільше відомий своїми вітальневими п’єсами, що досліджують соціальні проблеми; тут він пише щось ближче до шекспірівської історичної драми, яка розповідає про п’ятнадцятирічну французьку національну героїню Жанну д’Арк та її походи й подальшу долю.",
+    "У передмові до п’єси Шоу стверджує, що інші розповіді про історію Жанни роблять їй ведмежу послугу, ідеалізуючи її та демонізуючи її супротивників. Відмовляючись зображувати обвинувачів на суді Жанни як карикатурних лиходіїв, Шоу вносить справжню драму в те, що могло б легко перетворитися на дешеву мелодраму. А цілком людська Жанна Шоу — один із його найкращих творів, який приваблює чудових акторок до цієї ролі від 1920-х років і до сьогодні. Здебільшого завдяки цій глибокій характеризації дехто вважає цю п’єсу найвидатнішим твором Шоу."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-bernard-shaw-the-apple-cart",
    "version": 1,
