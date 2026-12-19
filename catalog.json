@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T14:16:39+00:00",
+ "generated_at": "2026-12-19T14:56:41+00:00",
  "books": [
+  {
+   "id": "george-macdonald-the-portent",
+   "version": 1,
+   "tag": "george-macdonald-the-portent-v1",
+   "fingerprint": "782b16b5cb044f23",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-macdonald-the-portent-v1",
+   "date": "2026-12-19T14:56:41Z",
+   "title": "Попередження",
+   "author": "Джордж Макдональд",
+   "original": "George MacDonald. The Portent",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Оповідання"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-macdonald/the-portent",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-macdonald-the-portent-v1/george-macdonald-the-portent.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-macdonald-the-portent.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-macdonald-the-portent-v1/george-macdonald-the-portent.uk.epub",
+     "size": 680279
+    },
+    {
+     "ext": "md",
+     "name": "george-macdonald-the-portent.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-macdonald-the-portent-v1/george-macdonald-the-portent.uk.md",
+     "size": 374701
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Данкан Кемпбел, молодий шотландець, обтяжений «другим зором» — спадковим даром, що проявляється як жахливе слухове передвістя коня з бовтаючим підковами, — шукає полегшення від цих надприродних страждань і приймає посаду репетитора в маєтку Гілтон-Голл на півночі Англії. Там він захоплюється дочкою господарів, жінкою, чиє неспання позначене дивною душевною порожнечею, але яка має глибоку й приховану душу, перебуваючи в стані сноходіння. Намагаючись подолати прірву між її двома іпостасями, Данкан розуміє, що його родова спадщина могла переслідувати його через кордон."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-macdonald-phantastes",
    "version": 1,
