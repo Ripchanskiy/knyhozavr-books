@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "george-borrow-lavengro",
-   "title": "Lavengro",
-   "author": "George Borrow",
-   "percent": 98
-  },
-  {
    "id": "george-eliot-middlemarch",
    "title": "Middlemarch",
    "author": "George Eliot",
-   "percent": 76
+   "percent": 79
   },
   {
    "id": "george-eliot-silas-marner",
    "title": "Silas Marner",
    "author": "George Eliot",
-   "percent": 75
+   "percent": 88
   },
   {
    "id": "george-eliot-the-mill-on-the-floss",
    "title": "The Mill on the Floss",
    "author": "George Eliot",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 4
+  },
   {
    "id": "george-gissing-new-grub-street",
    "title": "New Grub Street",
-   "author": "George Gissing"
-  },
+   "author": "George Gissing",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "george-gissing-the-private-papers-of-henry-ryecr",
    "title": "The Private Papers of Henry Ryecroft",
@@ -177,8 +172,13 @@
    "id": "grazia-deledda-after-the-divorce-maria-hornor-la",
    "title": "After the Divorce",
    "author": "Grazia Deledda"
+  },
+  {
+   "id": "gregory-of-nyssa-on-the-making-of-man-william-mo",
+   "title": "On the Making of Man",
+   "author": "Gregory of Nyssa"
   }
  ],
- "waiting": 70,
- "generated_at": "2026-12-19T10:11:53+00:00"
+ "waiting": 69,
+ "generated_at": "2026-12-19T10:18:24+00:00"
 }
