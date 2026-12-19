@@ -4490,6 +4490,15 @@
   "review": true,
   "tag": "george-meredith-the-shaving-of-shagpat-v1"
  },
+ "george-sand-mauprat-stanley-young": {
+  "bytes": 2972251,
+  "chapters": 33,
+  "date": "2026-12-19",
+  "fingerprint": "cc97a7b423eb17b2",
+  "rel": "george-sand/mauprat",
+  "review": true,
+  "tag": "george-sand-mauprat-stanley-young-v1"
+ },
  "george-sand-the-devils-pool-jane-minot-sedgwick": {
   "bytes": 1224078,
   "chapters": 19,
