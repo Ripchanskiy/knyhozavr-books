@@ -6,33 +6,28 @@
    "id": "george-borrow-lavengro",
    "title": "Lavengro",
    "author": "George Borrow",
-   "percent": 78
+   "percent": 88
   },
   {
    "id": "george-eliot-daniel-deronda",
    "title": "Daniel Deronda",
    "author": "George Eliot",
-   "percent": 71
+   "percent": 86
   },
   {
    "id": "george-eliot-middlemarch",
    "title": "Middlemarch",
    "author": "George Eliot",
-   "percent": 48
+   "percent": 62
   },
-  {
-   "id": "george-eliot-romola",
-   "title": "Romola",
-   "author": "George Eliot",
-   "percent": 77
-  }
- ],
- "next": [
   {
    "id": "george-eliot-silas-marner",
    "title": "Silas Marner",
-   "author": "George Eliot"
-  },
+   "author": "George Eliot",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "george-eliot-the-mill-on-the-floss",
    "title": "The Mill on the Floss",
@@ -177,8 +172,13 @@
    "id": "godfrey-r-benson-tracks-in-the-snow",
    "title": "Tracks in the Snow",
    "author": "Godfrey R. Benson"
+  },
+  {
+   "id": "graham-greene-the-man-within",
+   "title": "The Man Within",
+   "author": "Graham Greene"
   }
  ],
- "waiting": 72,
- "generated_at": "2026-12-19T08:55:15+00:00"
+ "waiting": 71,
+ "generated_at": "2026-12-19T09:33:59+00:00"
 }
