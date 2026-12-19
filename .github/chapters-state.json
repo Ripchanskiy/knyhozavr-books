@@ -4265,6 +4265,15 @@
   "review": true,
   "tag": "george-bernard-shaw-candida-v1"
  },
+ "george-bernard-shaw-fannys-first-play": {
+  "bytes": 640875,
+  "chapters": 6,
+  "date": "2026-12-19",
+  "fingerprint": "1208f4ac4069fc8b",
+  "rel": "george-bernard-shaw/fannys-first-play",
+  "review": true,
+  "tag": "george-bernard-shaw-fannys-first-play-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
