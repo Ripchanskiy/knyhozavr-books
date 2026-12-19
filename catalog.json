@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T15:00:54+00:00",
+ "generated_at": "2026-12-19T15:18:54+00:00",
  "books": [
+  {
+   "id": "george-macdonald-lilith",
+   "version": 1,
+   "tag": "george-macdonald-lilith-v1",
+   "fingerprint": "d8554b23d3066656",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-macdonald-lilith-v1",
+   "date": "2026-12-19T15:18:54Z",
+   "title": "Ліліт",
+   "author": "Джордж Макдональд",
+   "original": "George MacDonald. Lilith",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-macdonald/lilith",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-macdonald-lilith-v1/george-macdonald-lilith.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-macdonald-lilith.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-macdonald-lilith-v1/george-macdonald-lilith.uk.epub",
+     "size": 873964
+    },
+    {
+     "ext": "md",
+     "name": "george-macdonald-lilith.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-macdonald-lilith-v1/george-macdonald-lilith.uk.md",
+     "size": 872710
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Ліліт», вперше опублікована 1895 року, розповідає історію містера Вейна, власника бібліотеки, в якій, здається, живе привид — ворон, привид колишнього власника бібліотеки. Зрештою містер Вейн іде за цією дивною постаттю крізь дзеркало і потрапляє в інший світ, «регіон семи вимірів». Там Вейн зустрічає низку персонажів, зокрема біблійних, як-от Адам і його перша дружина Ліліт. Так починається битва добра зі злом, що відлунює крізь виміри. Оповідь переповнена християнською алегорією, і Макдональд використовує цей світ, щоб викласти свою християнську філософію універсалізму, водночас розповідаючи історію про життя, смерть і, зрештою, спасіння.",
+    "Критики вважають «Ліліт» одним із похмуріших творів Макдональда, але думки щодо нього розділилися. Попри це, деякі критики хвалять його за яскраві образи, а науковець Ніл Баррон стверджує, що цей роман є «очевидним батьком» «Подорожі до Арктура» Девіда Ліндсея, який сам є надзвичайно впливовим твором фентезі."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-gissing-new-grub-street",
    "version": 1,
