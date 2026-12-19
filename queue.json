@@ -6,33 +6,28 @@
    "id": "georgette-heyer-the-great-roxhythe",
    "title": "The Great Roxhythe",
    "author": "Georgette Heyer",
-   "percent": 93
+   "percent": 94
   },
   {
    "id": "georgette-heyer-these-old-shades",
    "title": "These Old Shades",
    "author": "Georgette Heyer",
-   "percent": 42
-  },
-  {
-   "id": "gertrude-stein-three-lives",
-   "title": "Three Lives",
-   "author": "Gertrude Stein",
-   "percent": 95
+   "percent": 43
   },
   {
    "id": "godfrey-r-benson-tracks-in-the-snow",
    "title": "Tracks in the Snow",
    "author": "Godfrey R. Benson",
-   "percent": 3
-  }
- ],
- "next": [
+   "percent": 16
+  },
   {
    "id": "graham-greene-the-man-within",
    "title": "The Man Within",
-   "author": "Graham Greene"
-  },
+   "author": "Graham Greene",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "grazia-deledda-after-the-divorce-maria-hornor-la",
    "title": "After the Divorce",
@@ -177,8 +172,13 @@
    "id": "h-g-wells-the-world-set-free",
    "title": "The World Set Free",
    "author": "H. G. Wells"
+  },
+  {
+   "id": "h-g-wells-tono-bungay",
+   "title": "Tono-Bungay",
+   "author": "H. G. Wells"
   }
  ],
- "waiting": 106,
- "generated_at": "2026-12-19T23:35:52+00:00"
+ "waiting": 105,
+ "generated_at": "2026-12-19T23:39:49+00:00"
 }
