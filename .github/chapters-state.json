@@ -4310,6 +4310,15 @@
   "review": true,
   "tag": "george-bernard-shaw-major-barbara-v1"
  },
+ "george-bernard-shaw-misalliance": {
+  "bytes": 569944,
+  "chapters": 1,
+  "date": "2026-12-19",
+  "fingerprint": "d24535c37a09cc9b",
+  "rel": "george-bernard-shaw/misalliance",
+  "review": true,
+  "tag": "george-bernard-shaw-misalliance-v1"
+ },
  "george-bernard-shaw-mrs-warrens-profession": {
   "bytes": 537231,
   "chapters": 4,
