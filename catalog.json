@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T18:02:47+00:00",
+ "generated_at": "2026-12-19T18:13:48+00:00",
  "books": [
+  {
+   "id": "george-sand-mauprat-stanley-young",
+   "version": 1,
+   "tag": "george-sand-mauprat-stanley-young-v1",
+   "fingerprint": "cc97a7b423eb17b2",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-sand-mauprat-stanley-young-v1",
+   "date": "2026-12-19T18:13:48Z",
+   "title": "Мопра.",
+   "author": "Жорж Санд",
+   "original": "George Sand. Mauprat",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-sand/mauprat/stanley-young",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-sand-mauprat-stanley-young-v1/george-sand-mauprat-stanley-young.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-sand-mauprat-stanley-young.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-sand-mauprat-stanley-young-v1/george-sand-mauprat-stanley-young.uk.epub",
+     "size": 789979
+    },
+    {
+     "ext": "md",
+     "name": "george-sand-mauprat-stanley-young.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-sand-mauprat-stanley-young-v1/george-sand-mauprat-stanley-young.uk.md",
+     "size": 1124807
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Бернар Мопрат — молодий нащадок сумнозвісного роду Мопратів, відомого своєю жорстокістю та безжальністю. Після смерті матері він переїжджає до маєтку свого діда Рош-Мопрат і за допомогою близьких родичів прилучається до брутального родинного життя.",
+    "Після загибелі дядьків у сутичці, молодого Мопрата беруть під опіку його прадідусь і кузина, які присвячують себе тому, щоб вирвати його з безодні пороків і гріхів, у яких він виріс.",
+    "Події роману розгортаються незадовго до Французької революції, а в центрі уваги — теми нерівності, жіночої самостійності та спокутної сили освіти."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-schuyler-black-no-more",
    "version": 1,
