@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T03:37:18+00:00",
+ "generated_at": "2026-12-19T03:54:10+00:00",
  "books": [
+  {
+   "id": "george-bernard-shaw-the-man-of-destiny",
+   "version": 1,
+   "tag": "george-bernard-shaw-the-man-of-destiny-v1",
+   "fingerprint": "1a0e39fd1c313f4f",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-bernard-shaw-the-man-of-destiny-v1",
+   "date": "2026-12-19T03:54:10Z",
+   "title": "Людина долі",
+   "author": "Джордж Бернард Шоу",
+   "original": "George Bernard Shaw. The Man of Destiny",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Драма"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-bernard-shaw/the-man-of-destiny",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-the-man-of-destiny-v1/george-bernard-shaw-the-man-of-destiny.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-bernard-shaw-the-man-of-destiny.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-the-man-of-destiny-v1/george-bernard-shaw-the-man-of-destiny.uk.epub",
+     "size": 470765
+    },
+    {
+     "ext": "md",
+     "name": "george-bernard-shaw-the-man-of-destiny.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-the-man-of-destiny-v1/george-bernard-shaw-the-man-of-destiny.uk.md",
+     "size": 163121
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Після битви при Лоді генерал Наполеон сидить у заїзді та вечеряє, коли прибуває лейтенант, щоб повідомити йому, що деякі його депеші було викрадено. Наполеон з’ясовує, що дивна пані, яка також зупинилася в заїзді, має їх у своєму розпорядженні, і таким чином починається битва умів за папери — і за філософію Наполеона.",
+    "П’єсу «Людина долі» було написано та вперше поставлено 1897 року, а згодом її було адаптовано для радіо й телебачення. Вперше вона була опублікована у збірці «Приємні п’єси»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-bernard-shaw-saint-joan",
    "version": 1,
