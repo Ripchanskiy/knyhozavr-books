@@ -4256,6 +4256,15 @@
   "review": true,
   "tag": "george-bernard-shaw-arms-and-the-man-v1"
  },
+ "george-bernard-shaw-back-to-methuselah": {
+  "bytes": 2185337,
+  "chapters": 10,
+  "date": "2026-12-19",
+  "fingerprint": "36079f575326d610",
+  "rel": "george-bernard-shaw/back-to-methuselah",
+  "review": true,
+  "tag": "george-bernard-shaw-back-to-methuselah-v1"
+ },
  "george-bernard-shaw-candida": {
   "bytes": 488693,
   "chapters": 3,
