@@ -4445,6 +4445,15 @@
   "review": true,
   "tag": "george-macdonald-the-portent-v1"
  },
+ "george-macdonald-the-princess-and-curdie": {
+  "bytes": 2048126,
+  "chapters": 35,
+  "date": "2026-12-19",
+  "fingerprint": "1493f8adc86cd012",
+  "rel": "george-macdonald/the-princess-and-curdie",
+  "review": true,
+  "tag": "george-macdonald-the-princess-and-curdie-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
