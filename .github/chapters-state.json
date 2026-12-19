@@ -4355,6 +4355,15 @@
   "review": true,
   "tag": "george-bernard-shaw-the-apple-cart-v1"
  },
+ "george-bernard-shaw-the-doctors-dilemma": {
+  "bytes": 1212985,
+  "chapters": 6,
+  "date": "2026-12-19",
+  "fingerprint": "7ab1c20680f4d312",
+  "rel": "george-bernard-shaw/the-doctors-dilemma",
+  "review": true,
+  "tag": "george-bernard-shaw-the-doctors-dilemma-v1"
+ },
  "george-bernard-shaw-the-man-of-destiny": {
   "bytes": 300071,
   "chapters": 1,
