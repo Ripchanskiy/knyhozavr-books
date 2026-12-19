@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T17:26:30+00:00",
+ "generated_at": "2026-12-19T17:29:27+00:00",
  "books": [
+  {
+   "id": "george-meredith-the-shaving-of-shagpat",
+   "version": 1,
+   "tag": "george-meredith-the-shaving-of-shagpat-v1",
+   "fingerprint": "f7a05a926cc1a4e3",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-meredith-the-shaving-of-shagpat-v1",
+   "date": "2026-12-19T17:29:27Z",
+   "title": "Гоління Шагпата",
+   "author": "Джордж Мередіт",
+   "original": "George Meredith. The Shaving of Shagpat",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-meredith/the-shaving-of-shagpat",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-meredith-the-shaving-of-shagpat-v1/george-meredith-the-shaving-of-shagpat.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-meredith-the-shaving-of-shagpat.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-meredith-the-shaving-of-shagpat-v1/george-meredith-the-shaving-of-shagpat.uk.epub",
+     "size": 646914
+    },
+    {
+     "ext": "md",
+     "name": "george-meredith-the-shaving-of-shagpat.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-meredith-the-shaving-of-shagpat-v1/george-meredith-the-shaving-of-shagpat.uk.md",
+     "size": 831595
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Збриття Шаґпата» — не лише перший опублікований роман Джорджа Мередіта, а й його єдина спроба у жанрі фентезі. Шаґпат погано продавався за життя автора, попри схвальні відгуки, і після невтішних продажів Мередіт вирішив зосередитися на написанні любовних романів. Попри слабкий фінансовий успіх, «Шаґпат» має добру сучасну репутацію та залишається класикою фентезійної літератури, а Джордж Еліот навіть назвала його «твором генія».",
+    "Дія роману відбувається у середньовічній фантазійній Персії, що нагадує «Тисячу й одну ніч» та інші східні романи. Шіблі Багараґ, бідний, але талановитий цирульник, зустрічає містичну стару жінку на ім’я Нурна. Разом вони вирушають у подорож, щоб врятувати місто Шаґпат від тирана, який тримає його під контролем завдяки магічній силі свого волосся. По дорозі вони б’ються з джинами та іфритами, рятують принцес, полюють за скарбами тощо.",
+    "Мова Мередіта навмисно пишна, вона відтворює багатство місця дії, а його часте використання цитат і афоризмів «поета» надає фентезі виразно літературного забарвлення."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-sand-the-devils-pool-jane-minot-sedgwick",
    "version": 1,
