@@ -4391,6 +4391,15 @@
   "review": true,
   "tag": "george-grey-polynesian-mythology-v1"
  },
+ "george-macdonald-if-i-had-a-father": {
+  "bytes": 613085,
+  "chapters": 4,
+  "date": "2026-12-19",
+  "fingerprint": "3e77573bedf774a0",
+  "rel": "george-macdonald/if-i-had-a-father",
+  "review": true,
+  "tag": "george-macdonald-if-i-had-a-father-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
