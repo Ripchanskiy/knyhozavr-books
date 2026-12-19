@@ -6,33 +6,28 @@
    "id": "george-bernard-shaw-man-and-superman",
    "title": "Man and Superman",
    "author": "George Bernard Shaw",
-   "percent": 64
-  },
-  {
-   "id": "george-bernard-shaw-misalliance",
-   "title": "Misalliance",
-   "author": "George Bernard Shaw",
-   "percent": 99
+   "percent": 65
   },
   {
    "id": "george-bernard-shaw-saint-joan",
    "title": "Saint Joan",
    "author": "George Bernard Shaw",
-   "percent": 10
+   "percent": 12
   },
   {
    "id": "george-bernard-shaw-short-plays",
    "title": "Short Plays",
    "author": "George Bernard Shaw",
    "percent": 0
-  }
- ],
- "next": [
+  },
   {
    "id": "george-bernard-shaw-the-apple-cart",
    "title": "The Apple Cart",
-   "author": "George Bernard Shaw"
-  },
+   "author": "George Bernard Shaw",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "george-bernard-shaw-the-doctors-dilemma",
    "title": "The Doctor’s Dilemma",
@@ -177,8 +172,13 @@
    "id": "george-schuyler-black-no-more",
    "title": "Black No More",
    "author": "George Schuyler"
+  },
+  {
+   "id": "george-william-russell-the-national-being",
+   "title": "The National Being",
+   "author": "George William Russell"
   }
  ],
- "waiting": 39,
- "generated_at": "2026-12-19T02:28:55+00:00"
+ "waiting": 38,
+ "generated_at": "2026-12-19T02:29:49+00:00"
 }
