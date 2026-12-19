@@ -4553,6 +4553,15 @@
   "review": true,
   "tag": "georgette-heyer-the-black-moth-v1"
  },
+ "georgette-heyer-the-masqueraders": {
+  "bytes": 2612018,
+  "chapters": 32,
+  "date": "2026-12-19",
+  "fingerprint": "02cbe06a27366eaf",
+  "rel": "georgette-heyer/the-masqueraders",
+  "review": true,
+  "tag": "georgette-heyer-the-masqueraders-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
