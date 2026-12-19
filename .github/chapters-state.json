@@ -4355,6 +4355,15 @@
   "review": true,
   "tag": "george-bernard-shaw-the-apple-cart-v1"
  },
+ "george-bernard-shaw-the-man-of-destiny": {
+  "bytes": 300071,
+  "chapters": 1,
+  "date": "2026-12-19",
+  "fingerprint": "1a0e39fd1c313f4f",
+  "rel": "george-bernard-shaw/the-man-of-destiny",
+  "review": true,
+  "tag": "george-bernard-shaw-the-man-of-destiny-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
