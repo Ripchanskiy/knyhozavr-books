@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T02:19:35+00:00",
+ "generated_at": "2026-12-19T02:28:41+00:00",
  "books": [
+  {
+   "id": "george-bernard-shaw-mrs-warrens-profession",
+   "version": 1,
+   "tag": "george-bernard-shaw-mrs-warrens-profession-v1",
+   "fingerprint": "ac640f68354ea1fb",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-bernard-shaw-mrs-warrens-profession-v1",
+   "date": "2026-12-19T02:28:41Z",
+   "title": "Професія місіс Воррен",
+   "author": "Джордж Бернард Шоу",
+   "original": "George Bernard Shaw. Mrs. Warren’s Profession",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Драма"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-bernard-shaw/mrs-warrens-profession",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-mrs-warrens-profession-v1/george-bernard-shaw-mrs-warrens-profession.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-bernard-shaw-mrs-warrens-profession.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-mrs-warrens-profession-v1/george-bernard-shaw-mrs-warrens-profession.uk.epub",
+     "size": 680848
+    },
+    {
+     "ext": "md",
+     "name": "george-bernard-shaw-mrs-warrens-profession.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-mrs-warrens-profession-v1/george-bernard-shaw-mrs-warrens-profession.uk.md",
+     "size": 342654
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Віві Воррен — освічена молода жінка з чіткими, безпристрасними планами на майбутнє життя та кар’єру. Протягом двох днів ці плани руйнуються, коли вона дізнається, як її мати заробила статки, на які вони обидві живуть.",
+    "П’єса «Професія місіс Воррен» шокувала публіку, для якої її написав Джордж Бернард Шоу в 1893 році; настільки, що її не можна було публічно ставити до 1925 року, а лондонська прем’єра 1902 року відбулася в приватному клубі з юридичних причин. Нью-йоркська прем’єра 1905 року була зупинена поліцією, а акторів заарештовано. Лондонська преса була обурена виставою 1902 року, і у відповідь Шоу написав нову передмову, включену до цього видання, люто критикуючи лицемірство своїх критиків, які хвалили п’єси на зразок «Дами з камеліями», що звеличували життя модних куртизанок, але засуджували його п’єсу за напад на брудну реальність вікторіанської проституції та злидні, які штовхали жінок до цього.",
+    "Делікатне поводження Шоу з контроверсійними темами проституції та інцесту може здатися сучасним читачам невинним або навіть пуританським; професія місіс Воррен так і не названа протягом усієї п’єси. Але в інших аспектах п’єса вражаюче сучасна. Боротьба Віві за узгодження своїх етичних принципів з реаліями навколишнього світу залишається актуальною й сьогодні, а центральні стосунки між місіс Воррен та її дочкою такі ж складні й нюансовані, як у будь-якій сучасній психологічній драмі. Зрештою, саме сила характерів, а не колись скандальний предмет, робить «Професію місіс Воррен» однією з найтриваліших п’єс Шоу."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-bernard-shaw-major-barbara",
    "version": 1,
