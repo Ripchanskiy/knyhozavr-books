@@ -6,33 +6,28 @@
    "id": "george-eliot-the-mill-on-the-floss",
    "title": "The Mill on the Floss",
    "author": "George Eliot",
-   "percent": 37
+   "percent": 66
   },
   {
    "id": "george-gissing-new-grub-street",
    "title": "New Grub Street",
    "author": "George Gissing",
-   "percent": 21
-  },
-  {
-   "id": "george-grey-polynesian-mythology",
-   "title": "Polynesian Mythology",
-   "author": "George Grey",
-   "percent": 32
+   "percent": 40
   },
   {
    "id": "george-macdonald-at-the-back-of-the-north-wind",
    "title": "At the Back of the North Wind",
    "author": "George MacDonald",
+   "percent": 41
+  },
+  {
+   "id": "george-macdonald-if-i-had-a-father",
+   "title": "If I Had a Father",
+   "author": "George MacDonald",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "george-macdonald-if-i-had-a-father",
-   "title": "If I Had a Father",
-   "author": "George MacDonald"
-  },
   {
    "id": "george-macdonald-lilith",
    "title": "Lilith",
@@ -177,8 +172,13 @@
    "id": "gustave-flaubert-short-fiction-m-walter-dunne",
    "title": "Short Fiction",
    "author": "Gustave Flaubert"
+  },
+  {
+   "id": "gustave-le-bon-the-crowd-t-fisher-unwin-ltd",
+   "title": "The Crowd",
+   "author": "Gustave Le Bon"
   }
  ],
- "waiting": 66,
- "generated_at": "2026-12-19T11:18:11+00:00"
+ "waiting": 65,
+ "generated_at": "2026-12-19T12:09:38+00:00"
 }
