@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T05:52:42+00:00",
+ "generated_at": "2026-12-19T06:45:58+00:00",
  "books": [
+  {
+   "id": "george-bernard-shaw-short-plays",
+   "version": 1,
+   "tag": "george-bernard-shaw-short-plays-v1",
+   "fingerprint": "8f1f5416f8b2ca0e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-bernard-shaw-short-plays-v1",
+   "date": "2026-12-19T06:45:57Z",
+   "title": "Короткі п’єси",
+   "author": "Джордж Бернард Шоу",
+   "original": "George Bernard Shaw. Short Plays",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор",
+    "Драма"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-bernard-shaw/short-plays",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-short-plays-v1/george-bernard-shaw-short-plays.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-bernard-shaw-short-plays.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-short-plays-v1/george-bernard-shaw-short-plays.uk.epub",
+     "size": 1085614
+    },
+    {
+     "ext": "md",
+     "name": "george-bernard-shaw-short-plays.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-short-plays-v1/george-bernard-shaw-short-plays.uk.md",
+     "size": 1630087
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Ірландський письменник Джордж Бернард Шоу розпочав свою кар’єру як романіст. Але найбільше його пам’ятають як одного з найвидатніших англомовних драматургів сучасної епохи.",
+    "Найвідоміші п’єси Шоу — це його масштабні, вечірні вистави, як-от «Людина і надлюдина». Але протягом своєї довгої кар’єри він також написав багато коротших творів.",
+    "Це видання містить короткі англомовні п’єси Шоу, опубліковані між 1901 і 1927 роками. Тут є історичні твори, як-от «Темна дама сонетів», що уявляє зустріч між Вільямом Шекспіром і королевою Єлизаветою I, та «Велика Катерина», дія якої відбувається в імперській Росії. Є короткі фарси, як-от «Як він збрехав її чоловікові» та «Зачаровувана підкидька», і політичні твори, як-от «Вирізки з преси» та «Август робить свій внесок». Також є серйозні роботи, як-от щемлива «Викриття Бланко Поснета» та екзистенційна драма «Погляд на реальність».",
+    "Там, де Шоу написав передмови до цих коротших п’єс, вони також включені сюди."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-dilnot-the-lazy-detective",
    "version": 1,
