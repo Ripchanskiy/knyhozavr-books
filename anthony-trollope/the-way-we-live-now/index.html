@@ -983,8 +983,9 @@ function bookInfo(b, q, card = false) {
     !card && last.models && !last.complete && el("p", { class: "meta", title: "Машинний переклад" }, shortModels(last.models)),
     last.reviewers.length ? el("p", { class: "meta" }, `Вичитали: ${last.reviewers.join(", ")}`) : null,
     last.thanks ? el("p", { class: "meta thanks" }, last.thanks) : null,
-    (reviewTag(last) || last.categories.length) ? el("p", { class: "tags" },
+    (reviewTag(last) || last.verse || last.categories.length) ? el("p", { class: "tags" },
       reviewTag(last),
+      last.verse && el("span", { class: "tag", title: "Машинний переклад поеми: зміст без рими й розміру" }, "Поема, дослівно"),
       ...last.categories.map((c) => el("span", { class: "tag" }, c))) : null,
     last.notes && el("p", { class: "notes" }, last.notes));
 }
@@ -1006,6 +1007,9 @@ function bookPage(one) {
     `${v.models ? ` моделлю ${shortModels(v.models).replace(/\s*\(([^()]+)\)/g, " $1")}` : " мовною моделлю"}, люди його ще вичитують. `,
     "Трапляються помилки й неоковирні фрази: знайшли таку — напишіть на ",
     el("a", { href: "mailto:hello@knyhozavr.org?subject=" + encodeURIComponent(`Помилка: ${v.title}`) }, "hello@knyhozavr.org"), "."));
+  if (v.verse) head.append(el("p", { class: "mt-note" },
+    el("b", {}, "Дослівний переклад віршів."),
+    " Це поема, а модель перекладає зміст рядок за рядком: історія й образи збережені, рими й розміру немає."));
   const files = fileButtons(v, true);
   files.classList.add("page-files");
   const hint = el("p", { class: "read-hint" },
@@ -1108,6 +1112,7 @@ function fromCatalog(catalog) {
       title: b.title || b.id, author: b.author || "", original: b.original || "", models: b.models || "",
       reviewed: Number(b.reviewed) || 0, categories: (b.categories || []).map(String),
       complete: b.complete === true, reviewers: (b.reviewers || []).map(String),
+      verse: b.verse === true, // a poem translated literally: the story, without rhyme and metre
       thanks: typeof b.thanks === "string" ? b.thanks : "",
       description: Array.isArray(b.description) ? b.description.map(String) : [],
       descriptionLang: typeof b.description_lang === "string" ? b.description_lang : "",
