@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T17:44:22+00:00",
+ "generated_at": "2026-12-19T18:02:47+00:00",
  "books": [
+  {
+   "id": "george-schuyler-black-no-more",
+   "version": 1,
+   "tag": "george-schuyler-black-no-more-v1",
+   "fingerprint": "0e6aeda835f005d5",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-schuyler-black-no-more-v1",
+   "date": "2026-12-19T18:02:47Z",
+   "title": "Більше не чорні",
+   "author": "Джордж Шуйлер",
+   "original": "George Schuyler. Black No More",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика",
+    "Гумор",
+    "Сатира"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-schuyler/black-no-more",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-schuyler-black-no-more-v1/george-schuyler-black-no-more.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-schuyler-black-no-more.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-schuyler-black-no-more-v1/george-schuyler-black-no-more.uk.epub",
+     "size": 501367
+    },
+    {
+     "ext": "md",
+     "name": "george-schuyler-black-no-more.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-schuyler-black-no-more-v1/george-schuyler-black-no-more.uk.md",
+     "size": 553981
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Після того як доктор Юніус Крукмен винаходить процес «Блек-Но-Мор», що дозволяє чорношкірим людям виглядати білими за допомогою «електричного харчування та контролю залоз», Сполучені Штати Америки охоплює соціальне потрясіння. Чорношкірі американці юрмляться до лікарень доктора Крукмена, бажаючи позбутися обмежень расового клейма та сегрегації, а організації білих расистів плетуть інтриги, щоб зберегти існуючий соціально-економічний лад. Одним із перших пацієнтів, які пройшли лікування доктора Крукмена, стає Макс Дішер, чорношкірий страховий агент, який закоханий у зарозумілу білу жінку з Атланти, яка відмовляє йому в танці через його расу.",
+    "«Блек-Но-Мор» — пікарескний роман, що розповідає про пригоди Макса Дішера та про те, як він використовує свою нову зовнішність у нестабільній політичній ситуації. Ця сатирична повість, що викриває як організації білих расистів, так і чорношкірих борців за громадянські права, вважається одним із перших творів афрофутуризму — естетичного руху, який досліджує культури африканської діаспори у зв’язку з досягненнями науки та технологій."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-william-russell-the-national-being",
    "version": 1,
