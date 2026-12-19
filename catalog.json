@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T16:55:08+00:00",
+ "generated_at": "2026-12-19T17:26:30+00:00",
  "books": [
+  {
+   "id": "george-sand-the-devils-pool-jane-minot-sedgwick",
+   "version": 1,
+   "tag": "george-sand-the-devils-pool-jane-minot-sedgwick-v1",
+   "fingerprint": "fa730cdd0f41575f",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-sand-the-devils-pool-jane-minot-sedgwick-v1",
+   "date": "2026-12-19T17:26:30Z",
+   "title": "Чортова Купіль",
+   "author": "Жорж Санд",
+   "original": "George Sand. The Devil’s Pool",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-sand/the-devils-pool/jane-minot-sedgwick_ellery-sedgwick",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-sand-the-devils-pool-jane-minot-sedgwick-v1/george-sand-the-devils-pool-jane-minot-sedgwick.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-sand-the-devils-pool-jane-minot-sedgwick.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-sand-the-devils-pool-jane-minot-sedgwick-v1/george-sand-the-devils-pool-jane-minot-sedgwick.uk.epub",
+     "size": 562336
+    },
+    {
+     "ext": "md",
+     "name": "george-sand-the-devils-pool-jane-minot-sedgwick.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-sand-the-devils-pool-jane-minot-sedgwick-v1/george-sand-the-devils-pool-jane-minot-sedgwick.uk.md",
+     "size": 345892
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Жермен, удівець років двадцяти з лишком, досі живе з родиною своєї покійної дружини. Тесть Жермена, Моріс, вирішує, що двох років жалоби цілком достатньо; Жермену потрібна дружина, а його дітям — мати. Моріс провів розслідування і знайшов, як він вважає, підхожу партію в сусідньому селі. Він відправляє Жермена знайомитися з жінкою, а дорогою висаджує підлітка на фермі, де вона щойно влаштувалася на роботу. Решта роману демонструє стару приказку про те, що «найкращі плани… часто йдуть шкереберть».",
+    "«Чортова купель» — перший із чотирьох пасторальних романів, які Жорж Санд спочатку планувала видати разом. На них її надихнула громада, в якій вона виросла."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-macdonald-short-fiction",
    "version": 1,
