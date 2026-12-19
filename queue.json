@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "george-meredith-the-shaving-of-shagpat",
-   "title": "The Shaving of Shagpat",
-   "author": "George Meredith",
-   "percent": 97
-  },
-  {
    "id": "george-sand-mauprat-stanley-young",
    "title": "Mauprat",
    "author": "George Sand",
-   "percent": 50
+   "percent": 52
   },
   {
    "id": "george-schuyler-black-no-more",
    "title": "Black No More",
    "author": "George Schuyler",
-   "percent": 47
+   "percent": 52
   },
   {
    "id": "george-william-russell-the-national-being",
    "title": "The National Being",
    "author": "George William Russell",
-   "percent": 5
-  }
- ],
- "next": [
+   "percent": 20
+  },
   {
    "id": "georgette-heyer-beauvallet",
    "title": "Beauvallet",
-   "author": "Georgette Heyer"
-  },
+   "author": "Georgette Heyer",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "georgette-heyer-simon-the-coldheart",
    "title": "Simon the Coldheart",
@@ -177,8 +172,13 @@
    "id": "h-c-mcneile-the-black-gang",
    "title": "The Black Gang",
    "author": "H. C. McNeile"
+  },
+  {
+   "id": "h-c-mcneile-the-final-count",
+   "title": "The Final Count",
+   "author": "H. C. McNeile"
   }
  ],
- "waiting": 52,
- "generated_at": "2026-12-19T17:26:47+00:00"
+ "waiting": 51,
+ "generated_at": "2026-12-19T17:29:43+00:00"
 }
