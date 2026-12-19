@@ -4535,6 +4535,15 @@
   "review": true,
   "tag": "georgette-heyer-beauvallet-v1"
  },
+ "georgette-heyer-simon-the-coldheart": {
+  "bytes": 2642476,
+  "chapters": 32,
+  "date": "2026-12-19",
+  "fingerprint": "3677029d250e09bc",
+  "rel": "georgette-heyer/simon-the-coldheart",
+  "review": true,
+  "tag": "georgette-heyer-simon-the-coldheart-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
