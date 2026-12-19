@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "george-macdonald-short-fiction",
-   "title": "Short Fiction",
-   "author": "George MacDonald",
-   "percent": 96
-  },
-  {
    "id": "george-meredith-the-shaving-of-shagpat",
    "title": "The Shaving of Shagpat",
    "author": "George Meredith",
-   "percent": 47
+   "percent": 59
   },
   {
    "id": "george-sand-mauprat-stanley-young",
    "title": "Mauprat",
    "author": "George Sand",
-   "percent": 4
+   "percent": 14
   },
   {
    "id": "george-sand-the-devils-pool-jane-minot-sedgwick",
    "title": "The Devil’s Pool",
    "author": "George Sand",
+   "percent": 24
+  },
+  {
+   "id": "george-schuyler-black-no-more",
+   "title": "Black No More",
+   "author": "George Schuyler",
    "percent": 2
   }
  ],
  "next": [
-  {
-   "id": "george-schuyler-black-no-more",
-   "title": "Black No More",
-   "author": "George Schuyler"
-  },
   {
    "id": "george-william-russell-the-national-being",
    "title": "The National Being",
@@ -177,8 +172,13 @@
    "id": "h-c-bailey-call-mr-fortune",
    "title": "Call Mr. Fortune",
    "author": "H. C. Bailey"
+  },
+  {
+   "id": "h-c-mcneile-bulldog-drummond",
+   "title": "Bulldog Drummond",
+   "author": "H. C. McNeile"
   }
  ],
- "waiting": 54,
- "generated_at": "2026-12-19T16:46:13+00:00"
+ "waiting": 53,
+ "generated_at": "2026-12-19T16:55:21+00:00"
 }
