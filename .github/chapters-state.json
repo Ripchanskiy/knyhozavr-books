@@ -4346,6 +4346,15 @@
   "review": true,
   "tag": "george-eliot-romola-v1"
  },
+ "george-eliot-silas-marner": {
+  "bytes": 1851800,
+  "chapters": 22,
+  "date": "2026-12-19",
+  "fingerprint": "a50edbd4c4b87478",
+  "rel": "george-eliot/silas-marner",
+  "review": true,
+  "tag": "george-eliot-silas-marner-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
