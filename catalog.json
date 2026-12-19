@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T06:45:58+00:00",
+ "generated_at": "2026-12-19T06:46:49+00:00",
  "books": [
+  {
+   "id": "george-du-maurier-trilby",
+   "version": 1,
+   "tag": "george-du-maurier-trilby-v1",
+   "fingerprint": "189536f2dd2e2bc3",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-du-maurier-trilby-v1",
+   "date": "2026-12-19T06:46:49Z",
+   "title": "Трілбі",
+   "author": "Джордж дю Мор'є",
+   "original": "George du Maurier. Trilby",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-du-maurier/trilby",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-du-maurier-trilby-v1/george-du-maurier-trilby.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-du-maurier-trilby.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-du-maurier-trilby-v1/george-du-maurier-trilby.uk.epub",
+     "size": 734622
+    },
+    {
+     "ext": "md",
+     "name": "george-du-maurier-trilby.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-du-maurier-trilby-v1/george-du-maurier-trilby.uk.md",
+     "size": 974918
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Троє чоловіків, які працюють художниками в Парижі, насолоджуються своїми днями та вечорами разом, займаючись мистецькою та музичною діяльністю. Таємничий персонаж на ім’я Свенгалі часто відвідує їхню майстерню та грає на піаніно. Він талановитий і надзвичайно високої думки про себе. Незабаром до гурту приєднується молода жінка на ім’я Трільбі О’Ферралл, модель художників, коли чує музику, що лунає з майстерні. Вона незвичайна, але чарівна, і полонить серця всіх чоловіків навколо. Проте незабаром лиходій Свенгалі починає здійснювати над нею таємничий вплив.",
+    "Джордж дю Мор’є розповідає історію переважно з погляду трьох чоловіків: Маленького Біллі, Лерда та Таффі. Його зображення Свенгалі згодом зазнало критики за антисемітизм, і відтоді слово «Свенгалі» стало означати людину, яка маніпулює іншою, часто з лихими намірами.",
+    "«Трільбі» була надзвичайно популярним твором у свій час, оскільки готичний жах переживав відродження. Вперше його було опубліковано як серію в журналі Harper’s New Monthly Magazine у 1894 році."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-bernard-shaw-short-plays",
    "version": 1,
