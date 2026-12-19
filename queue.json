@@ -6,33 +6,28 @@
    "id": "george-sand-mauprat-stanley-young",
    "title": "Mauprat",
    "author": "George Sand",
-   "percent": 52
+   "percent": 69
   },
   {
    "id": "george-schuyler-black-no-more",
    "title": "Black No More",
    "author": "George Schuyler",
-   "percent": 52
-  },
-  {
-   "id": "george-william-russell-the-national-being",
-   "title": "The National Being",
-   "author": "George William Russell",
-   "percent": 20
+   "percent": 74
   },
   {
    "id": "georgette-heyer-beauvallet",
    "title": "Beauvallet",
    "author": "Georgette Heyer",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 13
+  },
   {
    "id": "georgette-heyer-simon-the-coldheart",
    "title": "Simon the Coldheart",
-   "author": "Georgette Heyer"
-  },
+   "author": "Georgette Heyer",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "georgette-heyer-the-black-moth",
    "title": "The Black Moth",
@@ -177,8 +172,13 @@
    "id": "h-c-mcneile-the-final-count",
    "title": "The Final Count",
    "author": "H. C. McNeile"
+  },
+  {
+   "id": "h-c-mcneile-the-third-round",
+   "title": "The Third Round",
+   "author": "H. C. McNeile"
   }
  ],
- "waiting": 51,
- "generated_at": "2026-12-19T17:29:43+00:00"
+ "waiting": 50,
+ "generated_at": "2026-12-19T17:44:37+00:00"
 }
