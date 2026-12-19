@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T13:26:48+00:00",
+ "generated_at": "2026-12-19T14:16:39+00:00",
  "books": [
+  {
+   "id": "george-macdonald-phantastes",
+   "version": 1,
+   "tag": "george-macdonald-phantastes-v1",
+   "fingerprint": "a76f6dc84554a0ef",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-macdonald-phantastes-v1",
+   "date": "2026-12-19T14:16:39Z",
+   "title": "Фантаст",
+   "author": "Джордж Макдональд",
+   "original": "George MacDonald. Phantastes",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-macdonald/phantastes",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-macdonald-phantastes-v1/george-macdonald-phantastes.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-macdonald-phantastes.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-macdonald-phantastes-v1/george-macdonald-phantastes.uk.epub",
+     "size": 816724
+    },
+    {
+     "ext": "md",
+     "name": "george-macdonald-phantastes.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-macdonald-phantastes-v1/george-macdonald-phantastes.uk.md",
+     "size": 641602
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Фантастес» було опубліковано 1858 року. У ньому розповідається історія Анодоса, який, досягнувши повноліття, переглядає речі свого покійного батька. На його подив, він бачить там видіння феї, яка повідомляє йому, що в його жилах тече трохи феїної крові, і переносить його до Країни Фей.",
+    "У Країні Фей Анодос переживає довгу серію дивних пригод і духовних досвідів. Він часто перебуває в небезпеці, спочатку від злих дерев, а потім від власної злої Тіні. Якось він натрапляє на печеру Пігмаліона і бачить там прекрасну жінку, замкнену в прозорому алебастрі. Він миттєво закохується в цю жінку і намагається звільнити її з каменю, але вона тікає від нього. Пізніше він зустрічає артурівського лицаря сера Персіваля, який щойно вийшов переможеним із сутички зі злою Дівою з Вільхи. Зрештою, після багатьох випробувань і небезпек, Анодос знову зустрічає сера Персіваля і стає його зброєносцем. Разом вони здійснюють лицарські подвиги, перш ніж Анодос нарешті повертається до буденного світу.",
+    "«Фантастес» нині вважається класикою жанру фентезі та мав значний вплив на пізніші покоління письменників-фантастів, зокрема таких, як К. С. Льюїс."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-macdonald-at-the-back-of-the-north-wind",
    "version": 1,
