@@ -6,33 +6,28 @@
    "id": "george-gissing-new-grub-street",
    "title": "New Grub Street",
    "author": "George Gissing",
-   "percent": 67
+   "percent": 85
   },
   {
    "id": "george-macdonald-lilith",
    "title": "Lilith",
    "author": "George MacDonald",
-   "percent": 14
-  },
-  {
-   "id": "george-macdonald-phantastes",
-   "title": "Phantastes",
-   "author": "George MacDonald",
-   "percent": 5
+   "percent": 52
   },
   {
    "id": "george-macdonald-short-fiction",
    "title": "Short Fiction",
    "author": "George MacDonald",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 24
+  },
   {
    "id": "george-macdonald-the-portent",
    "title": "The Portent",
-   "author": "George MacDonald"
-  },
+   "author": "George MacDonald",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "george-macdonald-the-princess-and-curdie",
    "title": "The Princess and Curdie",
@@ -177,8 +172,13 @@
    "id": "guy-de-maupassant-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Guy de Maupassant"
+  },
+  {
+   "id": "h-beam-piper-four-day-planet",
+   "title": "Four-Day Planet",
+   "author": "H. Beam Piper"
   }
  ],
- "waiting": 62,
- "generated_at": "2026-12-19T13:27:03+00:00"
+ "waiting": 61,
+ "generated_at": "2026-12-19T14:16:50+00:00"
 }
