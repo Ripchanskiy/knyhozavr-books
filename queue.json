@@ -6,7 +6,7 @@
    "id": "george-borrow-lavengro",
    "title": "Lavengro",
    "author": "George Borrow",
-   "percent": 0
+   "percent": 63
   },
   {
    "id": "george-eliot-daniel-deronda",
@@ -71,11 +71,6 @@
   {
    "id": "george-macdonald-phantastes",
    "title": "Phantastes",
-   "author": "George MacDonald"
-  },
-  {
-   "id": "george-macdonald-poetry",
-   "title": "Poetry",
    "author": "George MacDonald"
   },
   {
@@ -167,13 +162,8 @@
    "id": "georgette-heyer-these-old-shades",
    "title": "These Old Shades",
    "author": "Georgette Heyer"
-  },
-  {
-   "id": "georgia-douglas-johnson-poetry",
-   "title": "Poetry",
-   "author": "Georgia Douglas Johnson"
   }
  ],
- "waiting": 29,
- "generated_at": "2026-12-19T07:50:13+00:00"
+ "waiting": 27,
+ "generated_at": "2026-12-19T07:50:47+00:00"
 }
