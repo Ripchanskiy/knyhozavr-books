@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T19:36:13+00:00",
+ "generated_at": "2026-12-19T21:13:37+00:00",
  "books": [
+  {
+   "id": "georgette-heyer-simon-the-coldheart",
+   "version": 1,
+   "tag": "georgette-heyer-simon-the-coldheart-v1",
+   "fingerprint": "3677029d250e09bc",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/georgette-heyer-simon-the-coldheart-v1",
+   "date": "2026-12-19T21:13:36Z",
+   "title": "Саймон Холодне Серце",
+   "author": "Джорджетт Гейєр",
+   "original": "Georgette Heyer. Simon the Coldheart",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/georgette-heyer/simon-the-coldheart",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/georgette-heyer-simon-the-coldheart-v1/georgette-heyer-simon-the-coldheart.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "georgette-heyer-simon-the-coldheart.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/georgette-heyer-simon-the-coldheart-v1/georgette-heyer-simon-the-coldheart.uk.epub",
+     "size": 852351
+    },
+    {
+     "ext": "md",
+     "name": "georgette-heyer-simon-the-coldheart.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/georgette-heyer-simon-the-coldheart-v1/georgette-heyer-simon-the-coldheart.uk.md",
+     "size": 864882
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "На початку 1400-х років триває Столітня війна між Англією та Францією. Сімон Бовальє — суворий і грізний воїн, чия крижана вдача та непохитні принципи роблять його людиною, яку бояться, захоплюються та поважають. Народжений байстрюком, але вихований своїм шляхетним дядьком, Сімон піднімається з простого зброєносця до шанованого лицаря завдяки винятковій майстерності, розуму та сумлінному виконанню обов’язку. Нестримна амбітність Сімона приводить його до захоплення замку та прихильності короля Генріха V, але його найбільший виклик настає, коли він зустрічає вогняну леді Маргарет, непокірну спадкоємицю своїх завойованих земель. Хоча їхнє протистояння починається з ворожості, несподівана терплячість Сімона та поступова прихильність Маргарет кують пристрасний зв’язок, доводячи, що навіть найхолодніше серце може розтанути від кохання."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "georgette-heyer-beauvallet",
    "version": 1,
