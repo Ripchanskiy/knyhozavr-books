@@ -6,33 +6,28 @@
    "id": "george-meredith-the-shaving-of-shagpat",
    "title": "The Shaving of Shagpat",
    "author": "George Meredith",
-   "percent": 59
+   "percent": 97
   },
   {
    "id": "george-sand-mauprat-stanley-young",
    "title": "Mauprat",
    "author": "George Sand",
-   "percent": 14
-  },
-  {
-   "id": "george-sand-the-devils-pool-jane-minot-sedgwick",
-   "title": "The Devil’s Pool",
-   "author": "George Sand",
-   "percent": 24
+   "percent": 50
   },
   {
    "id": "george-schuyler-black-no-more",
    "title": "Black No More",
    "author": "George Schuyler",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 47
+  },
   {
    "id": "george-william-russell-the-national-being",
    "title": "The National Being",
-   "author": "George William Russell"
-  },
+   "author": "George William Russell",
+   "percent": 5
+  }
+ ],
+ "next": [
   {
    "id": "georgette-heyer-beauvallet",
    "title": "Beauvallet",
@@ -177,8 +172,13 @@
    "id": "h-c-mcneile-bulldog-drummond",
    "title": "Bulldog Drummond",
    "author": "H. C. McNeile"
+  },
+  {
+   "id": "h-c-mcneile-the-black-gang",
+   "title": "The Black Gang",
+   "author": "H. C. McNeile"
   }
  ],
- "waiting": 53,
- "generated_at": "2026-12-19T16:55:21+00:00"
+ "waiting": 52,
+ "generated_at": "2026-12-19T17:26:47+00:00"
 }
