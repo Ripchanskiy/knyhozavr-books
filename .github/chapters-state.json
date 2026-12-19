@@ -4319,6 +4319,15 @@
   "review": true,
   "tag": "george-du-maurier-trilby-v1"
  },
+ "george-eliot-daniel-deronda": {
+  "bytes": 7392568,
+  "chapters": 72,
+  "date": "2026-12-19",
+  "fingerprint": "ab82c32c9b669c77",
+  "rel": "george-eliot/daniel-deronda",
+  "review": true,
+  "tag": "george-eliot-daniel-deronda-v1"
+ },
  "george-eliot-romola": {
   "bytes": 6086526,
   "chapters": 75,
