@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T01:28:00+00:00",
+ "generated_at": "2026-12-19T02:19:35+00:00",
  "books": [
+  {
+   "id": "george-bernard-shaw-major-barbara",
+   "version": 1,
+   "tag": "george-bernard-shaw-major-barbara-v1",
+   "fingerprint": "12833ca99276fc30",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-bernard-shaw-major-barbara-v1",
+   "date": "2026-12-19T02:19:35Z",
+   "title": "Майор Барбара",
+   "author": "Джордж Бернард Шоу",
+   "original": "George Bernard Shaw. Major Barbara",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив",
+    "Драма",
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-bernard-shaw/major-barbara",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-major-barbara-v1/george-bernard-shaw-major-barbara.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-bernard-shaw-major-barbara.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-major-barbara-v1/george-bernard-shaw-major-barbara.uk.epub",
+     "size": 564089
+    },
+    {
+     "ext": "md",
+     "name": "george-bernard-shaw-major-barbara.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-major-barbara-v1/george-bernard-shaw-major-barbara.uk.md",
+     "size": 477626
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Майор Барбара» — це п’єса на три дії, прем’єра якої відбулася в Театрі «Корт» 1905 року, а згодом її було опубліковано 1907-го. У ній зображено ідеалістку Барбару Андершафт, майора Армії порятунку, та її зустріч із давно відчуженим батьком, який нажив статки як «торговець смертю» у збройовій промисловості. Барбара не хоче мати нічого спільного з нечесно заробленим багатством батька, але не може завадити йому робити пожертви Армії порятунку і зрештою навернути її родину до його капіталістичних поглядів на те, як найкраще допомогти бідним.",
+    "У передмові Шоу звертається до своїх критиків і пояснює своє справжнє ставлення до Армії порятунку, на противагу ставленню та долям, зображеним його персонажами та відгукнутим критиками. Він продовжує обговорювати питання багатства й бідності, релігії та науки, і як вони всі вписуються в його погляди на суспільство.",
+    "«Майор Барбара» — одна з найбільш контроверсійних робіт Шоу, яку зустріли досить суперечливими відгуками, проте вона залишається однією з його найвідоміших п’єс."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-bernard-shaw-heartbreak-house",
    "version": 1,
