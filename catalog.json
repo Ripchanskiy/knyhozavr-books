@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T01:11:59+00:00",
+ "generated_at": "2026-12-19T01:28:00+00:00",
  "books": [
+  {
+   "id": "george-bernard-shaw-heartbreak-house",
+   "version": 1,
+   "tag": "george-bernard-shaw-heartbreak-house-v1",
+   "fingerprint": "f41ead0957823a5a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-bernard-shaw-heartbreak-house-v1",
+   "date": "2026-12-19T01:28:00Z",
+   "title": "Дім розбитих сердець",
+   "author": "Джордж Бернард Шоу",
+   "original": "George Bernard Shaw. Heartbreak House",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Драма"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-bernard-shaw/heartbreak-house",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-heartbreak-house-v1/george-bernard-shaw-heartbreak-house.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-bernard-shaw-heartbreak-house.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-heartbreak-house-v1/george-bernard-shaw-heartbreak-house.uk.epub",
+     "size": 502866
+    },
+    {
+     "ext": "md",
+     "name": "george-bernard-shaw-heartbreak-house.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-heartbreak-house-v1/george-bernard-shaw-heartbreak-house.uk.md",
+     "size": 467981
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Опублікована 1919 року, «Дім, де розбиваються серця» є дослідженням вад європейських класів дозвілля перед Першою світовою війною — вад, за які автор Джордж Бернард Шоу звинувачував війну, і які, на його думку, швидко призведуть до іншої, тривалішої війни.",
+    "Дія п’єси відбувається в англійському заміському будинку, де представники всіх типів англійського суспільства зібралися в домі, здавалося б, божевільного капітана Шотове́ра. Зашкарублі аристократи та витончені богеми, заможні капіталісти й радикальні ідеалісти, суворі моралісти та ледачі розпусники — всі вони виставлені на показ в одній із найпохмуріших і водночас найабсурдніших п’єс Шоу."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-bernard-shaw-back-to-methuselah",
    "version": 1,
