@@ -6,25 +6,25 @@
    "id": "george-bernard-shaw-short-plays",
    "title": "Short Plays",
    "author": "George Bernard Shaw",
-   "percent": 58
+   "percent": 80
   },
   {
    "id": "george-borrow-lavengro",
    "title": "Lavengro",
    "author": "George Borrow",
-   "percent": 15
+   "percent": 31
   },
   {
    "id": "george-dilnot-the-lazy-detective",
    "title": "The Lazy Detective",
    "author": "George Dilnot",
-   "percent": 25
+   "percent": 99
   },
   {
    "id": "george-du-maurier-trilby",
    "title": "Trilby",
    "author": "George du Maurier",
-   "percent": 0
+   "percent": 53
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 32,
- "generated_at": "2026-12-19T04:50:12+00:00"
+ "generated_at": "2026-12-19T05:51:35+00:00"
 }
