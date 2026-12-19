@@ -4301,6 +4301,15 @@
   "review": true,
   "tag": "george-bernard-shaw-you-never-can-tell-v1"
  },
+ "george-borrow-lavengro": {
+  "bytes": 11788226,
+  "chapters": 164,
+  "date": "2026-12-19",
+  "fingerprint": "59cd779359119eaa",
+  "rel": "george-borrow/lavengro",
+  "review": true,
+  "tag": "george-borrow-lavengro-v1"
+ },
  "george-dilnot-the-lazy-detective": {
   "bytes": 2135070,
   "chapters": 30,
