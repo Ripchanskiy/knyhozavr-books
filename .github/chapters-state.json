@@ -4382,6 +4382,15 @@
   "review": true,
   "tag": "george-bernard-shaw-you-never-can-tell-v1"
  },
+ "george-dilnot-the-lazy-detective": {
+  "bytes": 2135070,
+  "chapters": 30,
+  "date": "2026-12-19",
+  "fingerprint": "069375c25250d67a",
+  "rel": "george-dilnot/the-lazy-detective",
+  "review": true,
+  "tag": "george-dilnot-the-lazy-detective-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
