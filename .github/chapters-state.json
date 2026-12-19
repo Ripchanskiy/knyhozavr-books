@@ -4337,6 +4337,15 @@
   "review": true,
   "tag": "george-bernard-shaw-mrs-warrens-profession-v1"
  },
+ "george-bernard-shaw-saint-joan": {
+  "bytes": 1210877,
+  "chapters": 9,
+  "date": "2026-12-19",
+  "fingerprint": "58cd987adfb115a0",
+  "rel": "george-bernard-shaw/saint-joan",
+  "review": true,
+  "tag": "george-bernard-shaw-saint-joan-v1"
+ },
  "george-bernard-shaw-the-apple-cart": {
   "bytes": 769000,
   "chapters": 5,
