@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T10:54:52+00:00",
+ "generated_at": "2026-12-19T11:17:55+00:00",
  "books": [
+  {
+   "id": "george-eliot-middlemarch",
+   "version": 1,
+   "tag": "george-eliot-middlemarch-v1",
+   "fingerprint": "1f917955a95fc9b9",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-eliot-middlemarch-v1",
+   "date": "2026-12-19T11:17:55Z",
+   "title": "Міддлмарч",
+   "author": "Джордж Еліот",
+   "original": "George Eliot. Middlemarch",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-eliot/middlemarch",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-eliot-middlemarch-v1/george-eliot-middlemarch.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-eliot-middlemarch.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-eliot-middlemarch-v1/george-eliot-middlemarch.uk.epub",
+     "size": 1520350
+    },
+    {
+     "ext": "md",
+     "name": "george-eliot-middlemarch.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-eliot-middlemarch-v1/george-eliot-middlemarch.uk.md",
+     "size": 3083187
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Джордж Еліот» — це псевдонім Мері Енн Еванс, однієї з найвидатніших англійських романісток вікторіанської епохи. Її великий роман «Міддлмарч», підзаголовок якого — «Дослідження провінційного життя», зазвичай вважається її найкращим твором.",
+    "Опублікований вісьмома частинами між 1871 і 1872 роками, «Міддлмарч» розповідає переплетені історії різних людей, які живуть поблизу (вигаданого) містечка Міддлмарч у Мідлендсі на початку 1830-х років, у часи великого Реформаційного акту. Роман примітний реалістичним зображенням ситуацій, характерів і стосунків, а також демонструє точне знання автором політичних питань, медицини, політики та сільського господарства. Водночас він містить кілька гумористичних штрихів.",
+    "Головні герої роману: Доротея Брук, релігійна та дуже розумна молода жінка, яка виходить заміж за значно старшого чоловіка, вважаючи, що зможе допомагати йому в наукових дослідженнях; доктор Терцій Лайдгейт, лікар, який приїжджає до Міддлмарча, щоб просувати свої медичні дослідження та впроваджувати свої ідеї лікування, але чиї плани руйнуються через нерозважливий шлюб; Фред Вінсі, ледачий молодик, син міського голови, який вліз у борги; та ще декілька інших.",
+    "Перша реакція критиків на роман була неоднозначною, з низкою несхвальних відгуків, але з часом його репутація зросла, і «Міддлмарч» тепер загалом вважається одним із найкращих романів, коли-небудь написаних англійською мовою."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-gissing-the-private-papers-of-henry-ryecr",
    "version": 1,
