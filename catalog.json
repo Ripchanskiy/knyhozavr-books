@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T03:54:10+00:00",
+ "generated_at": "2026-12-19T04:29:32+00:00",
  "books": [
+  {
+   "id": "george-bernard-shaw-the-doctors-dilemma",
+   "version": 1,
+   "tag": "george-bernard-shaw-the-doctors-dilemma-v1",
+   "fingerprint": "7ab1c20680f4d312",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-bernard-shaw-the-doctors-dilemma-v1",
+   "date": "2026-12-19T04:29:32Z",
+   "title": "Дилема лікаря",
+   "author": "Джордж Бернард Шоу",
+   "original": "George Bernard Shaw. The Doctor’s Dilemma",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Драма"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-bernard-shaw/the-doctors-dilemma",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-the-doctors-dilemma-v1/george-bernard-shaw-the-doctors-dilemma.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-bernard-shaw-the-doctors-dilemma.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-the-doctors-dilemma-v1/george-bernard-shaw-the-doctors-dilemma.uk.epub",
+     "size": 492814
+    },
+    {
+     "ext": "md",
+     "name": "george-bernard-shaw-the-doctors-dilemma.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-the-doctors-dilemma-v1/george-bernard-shaw-the-doctors-dilemma.uk.md",
+     "size": 607962
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Сер Коленсо Ріджн — шанований лікар, який розробив новий засіб від туберкульозу. Його обмежені ресурси означають, що він може вилікувати лише кількох людей за раз, залишаючи йому вирішувати, хто житиме, а хто помре. Дилема, з якою він стикається, полягає в тому, чиє життя варте порятунку: талановитого, але аморального молодого художника, чи добросердечного державного службовця?",
+    "Ріджну в його рішенні допомагають друзі, всі лікарі, які представляють думку автора Джорджа Бернарда Шоу про лікарів його часу: хірург, який призначає операцію при кожній недузі; лікар загальної практики, який продає дешеві запатентовані ліки бідним лондонцям; багатий і успішний лікар для багатих і знаменитих, позбавлений будь-якого медичного таланту, але з чарівними манерами; і цинічний лікар на пенсії, який не терпить сучасної медичної науки.",
+    "Шоу використовує цей фон, щоб розкрити дві соціальні проблеми, які лежать в основі п’єси. Перша: що робить одну людину більш гідною ресурсів суспільства: особиста чеснота, художній талант чи гроші? Друга, і важливіша, п’єса підкреслює небезпеку медичної системи, де кожен лікар має стимул лікувати своїх пацієнтів, але не виліковувати їх."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-bernard-shaw-the-man-of-destiny",
    "version": 1,
