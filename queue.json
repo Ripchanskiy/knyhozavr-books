@@ -6,33 +6,28 @@
    "id": "george-borrow-lavengro",
    "title": "Lavengro",
    "author": "George Borrow",
-   "percent": 88
-  },
-  {
-   "id": "george-eliot-daniel-deronda",
-   "title": "Daniel Deronda",
-   "author": "George Eliot",
-   "percent": 86
+   "percent": 98
   },
   {
    "id": "george-eliot-middlemarch",
    "title": "Middlemarch",
    "author": "George Eliot",
-   "percent": 62
+   "percent": 76
   },
   {
    "id": "george-eliot-silas-marner",
    "title": "Silas Marner",
    "author": "George Eliot",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 75
+  },
   {
    "id": "george-eliot-the-mill-on-the-floss",
    "title": "The Mill on the Floss",
-   "author": "George Eliot"
-  },
+   "author": "George Eliot",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "george-gissing-new-grub-street",
    "title": "New Grub Street",
@@ -177,8 +172,13 @@
    "id": "graham-greene-the-man-within",
    "title": "The Man Within",
    "author": "Graham Greene"
+  },
+  {
+   "id": "grazia-deledda-after-the-divorce-maria-hornor-la",
+   "title": "After the Divorce",
+   "author": "Grazia Deledda"
   }
  ],
- "waiting": 71,
- "generated_at": "2026-12-19T09:33:59+00:00"
+ "waiting": 70,
+ "generated_at": "2026-12-19T10:11:53+00:00"
 }
