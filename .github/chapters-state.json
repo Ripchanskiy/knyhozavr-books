@@ -4373,6 +4373,15 @@
   "review": true,
   "tag": "george-gissing-the-private-papers-of-henry-ryecr-v1"
  },
+ "george-grey-polynesian-mythology": {
+  "bytes": 2403607,
+  "chapters": 28,
+  "date": "2026-12-19",
+  "fingerprint": "2e4156cb3d557013",
+  "rel": "george-grey/polynesian-mythology",
+  "review": true,
+  "tag": "george-grey-polynesian-mythology-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
