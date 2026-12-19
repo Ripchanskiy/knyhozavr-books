@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "georgette-heyer-beauvallet",
-   "title": "Beauvallet",
-   "author": "Georgette Heyer",
-   "percent": 90
-  },
-  {
    "id": "georgette-heyer-simon-the-coldheart",
    "title": "Simon the Coldheart",
    "author": "Georgette Heyer",
-   "percent": 43
+   "percent": 54
   },
   {
    "id": "georgette-heyer-the-black-moth",
    "title": "The Black Moth",
    "author": "Georgette Heyer",
-   "percent": 33
+   "percent": 43
   },
   {
    "id": "georgette-heyer-the-great-roxhythe",
    "title": "The Great Roxhythe",
    "author": "Georgette Heyer",
-   "percent": 18
-  }
- ],
- "next": [
+   "percent": 24
+  },
   {
    "id": "georgette-heyer-the-masqueraders",
    "title": "The Masqueraders",
-   "author": "Georgette Heyer"
-  },
+   "author": "Georgette Heyer",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "georgette-heyer-the-transformation-of-philip-jet",
    "title": "The Transformation of Philip Jettan",
@@ -177,8 +172,13 @@
    "id": "h-g-wells-in-the-days-of-the-comet",
    "title": "In the Days of the Comet",
    "author": "H. G. Wells"
+  },
+  {
+   "id": "h-g-wells-kipps",
+   "title": "Kipps",
+   "author": "H. G. Wells"
   }
  ],
- "waiting": 48,
- "generated_at": "2026-12-19T19:15:28+00:00"
+ "waiting": 111,
+ "generated_at": "2026-12-19T19:36:26+00:00"
 }
