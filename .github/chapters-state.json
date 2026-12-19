@@ -4310,6 +4310,15 @@
   "review": true,
   "tag": "george-bernard-shaw-major-barbara-v1"
  },
+ "george-bernard-shaw-man-and-superman": {
+  "bytes": 1690382,
+  "chapters": 8,
+  "date": "2026-12-19",
+  "fingerprint": "b9fedfddf1615ae2",
+  "rel": "george-bernard-shaw/man-and-superman",
+  "review": true,
+  "tag": "george-bernard-shaw-man-and-superman-v1"
+ },
  "george-bernard-shaw-misalliance": {
   "bytes": 569944,
   "chapters": 1,
