@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "george-bernard-shaw-saint-joan",
-   "title": "Saint Joan",
-   "author": "George Bernard Shaw",
-   "percent": 87
-  },
-  {
    "id": "george-bernard-shaw-short-plays",
    "title": "Short Plays",
    "author": "George Bernard Shaw",
-   "percent": 28
+   "percent": 32
   },
   {
    "id": "george-bernard-shaw-the-doctors-dilemma",
    "title": "The Doctor’s Dilemma",
    "author": "George Bernard Shaw",
-   "percent": 17
+   "percent": 31
   },
   {
    "id": "george-bernard-shaw-the-man-of-destiny",
    "title": "The Man of Destiny",
    "author": "George Bernard Shaw",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 38
+  },
   {
    "id": "george-bernard-shaw-you-never-can-tell",
    "title": "You Never Can Tell",
-   "author": "George Bernard Shaw"
-  },
+   "author": "George Bernard Shaw",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "george-borrow-lavengro",
    "title": "Lavengro",
@@ -177,8 +172,13 @@
    "id": "georgette-heyer-simon-the-coldheart",
    "title": "Simon the Coldheart",
    "author": "Georgette Heyer"
+  },
+  {
+   "id": "georgette-heyer-the-black-moth",
+   "title": "The Black Moth",
+   "author": "Georgette Heyer"
   }
  ],
- "waiting": 36,
- "generated_at": "2026-12-19T03:27:27+00:00"
+ "waiting": 35,
+ "generated_at": "2026-12-19T03:37:30+00:00"
 }
