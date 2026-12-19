@@ -4580,6 +4580,15 @@
   "review": true,
   "tag": "geronimo-geronimos-story-of-his-life-v1"
  },
+ "gertrude-stein-three-lives": {
+  "bytes": 1432435,
+  "chapters": 5,
+  "date": "2026-12-19",
+  "fingerprint": "b6b01aa4a0583fb7",
+  "rel": "gertrude-stein/three-lives",
+  "review": true,
+  "tag": "gertrude-stein-three-lives-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
