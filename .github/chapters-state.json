@@ -4319,6 +4319,15 @@
   "review": true,
   "tag": "george-du-maurier-trilby-v1"
  },
+ "george-eliot-romola": {
+  "bytes": 6086526,
+  "chapters": 75,
+  "date": "2026-12-19",
+  "fingerprint": "cf9bf898c9a92003",
+  "rel": "george-eliot/romola",
+  "review": true,
+  "tag": "george-eliot-romola-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
