@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T21:13:37+00:00",
+ "generated_at": "2026-12-19T21:43:16+00:00",
  "books": [
+  {
+   "id": "georgette-heyer-the-black-moth",
+   "version": 1,
+   "tag": "georgette-heyer-the-black-moth-v1",
+   "fingerprint": "8f5f7ab381f78980",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/georgette-heyer-the-black-moth-v1",
+   "date": "2026-12-19T21:43:16Z",
+   "title": "Чорний метелик",
+   "author": "Джорджетт Гейєр",
+   "original": "Georgette Heyer. The Black Moth",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Історичний роман",
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/georgette-heyer/the-black-moth",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/georgette-heyer-the-black-moth-v1/georgette-heyer-the-black-moth.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "georgette-heyer-the-black-moth.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/georgette-heyer-the-black-moth-v1/georgette-heyer-the-black-moth.uk.epub",
+     "size": 815861
+    },
+    {
+     "ext": "md",
+     "name": "georgette-heyer-the-black-moth.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/georgette-heyer-the-black-moth-v1/georgette-heyer-the-black-moth.uk.md",
+     "size": 917457
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Чорний метелик» розповідає про лорда Джека Карстейрса, графа XVIII століття, який віддалився від суспільства та став розбійником, узявши на себе провину за шахрайство в картах багато років тому. Він зустрічає нашу героїню, Діану Болей, коли рятує її від спроби викрадення герцогом Ендерським, і всі троє вирушають у великі пригоди. Опублікований у 1921 році, «Чорний метелик» — це перший роман Жоржетт Гейєр, який знаменує її дебют як однієї з основоположниць сучасного історичного любовного роману. Дія роману відбувається в грузинський період, і він містить багато елементів, характерних для творчості Гейєр: екшн, романтику та аристократичних персонажів в історичному антуражі, зосереджених на темах кохання та честі."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "georgette-heyer-simon-the-coldheart",
    "version": 1,
