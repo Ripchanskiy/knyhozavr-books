@@ -4274,6 +4274,15 @@
   "review": true,
   "tag": "george-bernard-shaw-fannys-first-play-v1"
  },
+ "george-bernard-shaw-getting-married": {
+  "bytes": 1076244,
+  "chapters": 2,
+  "date": "2026-12-19",
+  "fingerprint": "4dea44eba340b2cf",
+  "rel": "george-bernard-shaw/getting-married",
+  "review": true,
+  "tag": "george-bernard-shaw-getting-married-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
