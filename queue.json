@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "george-bernard-shaw-short-plays",
-   "title": "Short Plays",
-   "author": "George Bernard Shaw",
-   "percent": 81
-  },
-  {
    "id": "george-borrow-lavengro",
    "title": "Lavengro",
    "author": "George Borrow",
-   "percent": 32
+   "percent": 46
   },
   {
    "id": "george-du-maurier-trilby",
    "title": "Trilby",
    "author": "George du Maurier",
-   "percent": 54
+   "percent": 99
   },
   {
    "id": "george-eliot-daniel-deronda",
    "title": "Daniel Deronda",
    "author": "George Eliot",
+   "percent": 21
+  },
+  {
+   "id": "george-eliot-middlemarch",
+   "title": "Middlemarch",
+   "author": "George Eliot",
    "percent": 0
   }
  ],
  "next": [
-  {
-   "id": "george-eliot-middlemarch",
-   "title": "Middlemarch",
-   "author": "George Eliot"
-  },
   {
    "id": "george-eliot-romola",
    "title": "Romola",
@@ -177,8 +172,13 @@
    "id": "georgette-heyer-these-old-shades",
    "title": "These Old Shades",
    "author": "Georgette Heyer"
+  },
+  {
+   "id": "georgia-douglas-johnson-poetry",
+   "title": "Poetry",
+   "author": "Georgia Douglas Johnson"
   }
  ],
- "waiting": 31,
- "generated_at": "2026-12-19T05:52:54+00:00"
+ "waiting": 30,
+ "generated_at": "2026-12-19T06:46:11+00:00"
 }
