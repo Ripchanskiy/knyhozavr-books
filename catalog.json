@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T15:18:54+00:00",
+ "generated_at": "2026-12-19T15:52:26+00:00",
  "books": [
+  {
+   "id": "george-macdonald-the-princess-and-curdie",
+   "version": 1,
+   "tag": "george-macdonald-the-princess-and-curdie-v1",
+   "fingerprint": "1493f8adc86cd012",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-macdonald-the-princess-and-curdie-v1",
+   "date": "2026-12-19T15:52:26Z",
+   "title": "Принцеса і Керді",
+   "author": "Джордж Макдональд",
+   "original": "George MacDonald. The Princess and Curdie",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі",
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-macdonald/the-princess-and-curdie",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-macdonald-the-princess-and-curdie-v1/george-macdonald-the-princess-and-curdie.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-macdonald-the-princess-and-curdie.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-macdonald-the-princess-and-curdie-v1/george-macdonald-the-princess-and-curdie.uk.epub",
+     "size": 757080
+    },
+    {
+     "ext": "md",
+     "name": "george-macdonald-the-princess-and-curdie.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-macdonald-the-princess-and-curdie-v1/george-macdonald-the-princess-and-curdie.uk.md",
+     "size": 510432
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Після подій, описаних у книзі «Принцеса і гоблін», Керді повернувся до свого провінційного життя, сповненого важкої, але приємної праці разом із батьком у срібних копальнях короля. Коли юнацький прояв жорстокості приводить його до зустрічі з прапрабабусею принцеси Ірен, йому доручають таємниче завдання, яке вимагатиме сили, кмітливості та мужності.",
+    "Наділений надприродною здатністю, що має допомогти йому у виконанні місії, Керді та його новий лютий супутник вирушають до столиці, де принцеса Ірен і її батько, король, зіткнулися з серйозною загрозою для всього королівства."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-macdonald-lilith",
    "version": 1,
