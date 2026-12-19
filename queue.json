@@ -6,33 +6,28 @@
    "id": "george-bernard-shaw-man-and-superman",
    "title": "Man and Superman",
    "author": "George Bernard Shaw",
-   "percent": 57
+   "percent": 64
   },
   {
    "id": "george-bernard-shaw-misalliance",
    "title": "Misalliance",
    "author": "George Bernard Shaw",
-   "percent": 85
-  },
-  {
-   "id": "george-bernard-shaw-mrs-warrens-profession",
-   "title": "Mrs. Warren’s Profession",
-   "author": "George Bernard Shaw",
-   "percent": 81
+   "percent": 99
   },
   {
    "id": "george-bernard-shaw-saint-joan",
    "title": "Saint Joan",
    "author": "George Bernard Shaw",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 10
+  },
   {
    "id": "george-bernard-shaw-short-plays",
    "title": "Short Plays",
-   "author": "George Bernard Shaw"
-  },
+   "author": "George Bernard Shaw",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "george-bernard-shaw-the-apple-cart",
    "title": "The Apple Cart",
@@ -177,8 +172,13 @@
    "id": "george-sand-the-devils-pool-jane-minot-sedgwick",
    "title": "The Devil’s Pool",
    "author": "George Sand"
+  },
+  {
+   "id": "george-schuyler-black-no-more",
+   "title": "Black No More",
+   "author": "George Schuyler"
   }
  ],
- "waiting": 40,
- "generated_at": "2026-12-19T02:19:44+00:00"
+ "waiting": 39,
+ "generated_at": "2026-12-19T02:28:55+00:00"
 }
