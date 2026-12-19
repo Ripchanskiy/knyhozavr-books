@@ -4418,6 +4418,15 @@
   "review": true,
   "tag": "george-macdonald-if-i-had-a-father-v1"
  },
+ "george-macdonald-lilith": {
+  "bytes": 3101524,
+  "chapters": 48,
+  "date": "2026-12-19",
+  "fingerprint": "d8554b23d3066656",
+  "rel": "george-macdonald/lilith",
+  "review": true,
+  "tag": "george-macdonald-lilith-v1"
+ },
  "george-macdonald-phantastes": {
   "bytes": 1920142,
   "chapters": 26,
