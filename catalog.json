@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T16:09:47+00:00",
+ "generated_at": "2026-12-19T16:46:04+00:00",
  "books": [
+  {
+   "id": "george-macdonald-unspoken-sermons",
+   "version": 1,
+   "tag": "george-macdonald-unspoken-sermons-v1",
+   "fingerprint": "1cb130e5b5566a85",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-macdonald-unspoken-sermons-v1",
+   "date": "2026-12-19T16:46:04Z",
+   "title": "Невимовні проповіді",
+   "author": "Джордж Макдональд",
+   "original": "George MacDonald. Unspoken Sermons",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-macdonald/unspoken-sermons",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-macdonald-unspoken-sermons-v1/george-macdonald-unspoken-sermons.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-macdonald-unspoken-sermons.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-macdonald-unspoken-sermons-v1/george-macdonald-unspoken-sermons.uk.epub",
+     "size": 1230903
+    },
+    {
+     "ext": "md",
+     "name": "george-macdonald-unspoken-sermons.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-macdonald-unspoken-sermons-v1/george-macdonald-unspoken-sermons.uk.md",
+     "size": 1592044
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Джордж Макдональд був шотландським письменником, який також був християнським пастором. Хоча його письменницька кар’єра зосереджувалася переважно на фентезійних творах, він також написав кілька теологічних праць, зокрема «Невимовні проповіді», що вийшли у трьох томах з 1867 по 1889 рік.",
+    "У ній Макдональд викладає своє бачення Бога. На його думку, Бог є по суті люблячим батьком для всього людства, працюючи над очищенням людей від їхнього гріха, щоб вони стали такими ж добрими, як і Він сам. Наслідком цього є те, що всі люди зрештою будуть спасенні, — що було суперечливим вченням у церквах, де він проповідував, і зробило його непопулярним серед церковних лідерів.",
+    "В інших проповідях Макдональд торкається більш практичних тем, таких як багатство, молитва та боротьба з духовними сумнівами.",
+    "«Невисловлені проповіді» мали глибокий вплив на К. С. Льюїса, який сказав: «Мій власний борг перед цією книгою майже такий великий, як може бути борг однієї людини перед іншою: і майже всі серйозні шукачі, яким я її представив, визнають, що вона надала їм велику допомогу — іноді просто незамінну допомогу на шляху до прийняття християнської віри»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-macdonald-the-princess-and-the-goblin",
    "version": 1,
