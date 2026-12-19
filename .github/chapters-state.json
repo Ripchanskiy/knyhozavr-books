@@ -4409,6 +4409,15 @@
   "review": true,
   "tag": "george-macdonald-if-i-had-a-father-v1"
  },
+ "george-macdonald-phantastes": {
+  "bytes": 1920142,
+  "chapters": 26,
+  "date": "2026-12-19",
+  "fingerprint": "a76f6dc84554a0ef",
+  "rel": "george-macdonald/phantastes",
+  "review": true,
+  "tag": "george-macdonald-phantastes-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
