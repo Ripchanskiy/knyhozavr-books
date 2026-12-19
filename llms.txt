@@ -6,7 +6,7 @@
 
 Free Ukrainian translations of public-domain classics: read online by chapter or download EPUB/Markdown.
 
-- Книжок: 503, авторів: 208; оновлено 2026-12-19.
+- Книжок: 504, авторів: 208; оновлено 2026-12-19.
 - Переклад машинний (MamayLM, модель для української від INSAIT). Біля кожної книжки сказано, чи її вже
   повністю вичитали люди; кожна нова версія містить схвалені правки.
 - Оригінали в суспільному надбанні; переклади вільні (CC0), їх можна читати, копіювати й поширювати.
@@ -421,6 +421,7 @@ Free Ukrainian translations of public-domain classics: read online by chapter or
 
 ### [Джордж Ґіссінґ](https://knyhozavr.org/george-gissing/)
 
+- [Нова Ґраб-стріт](https://knyhozavr.org/george-gissing/new-grub-street/): оригінал: George Gissing. New Grub Street; художня проза; читати онлайн: 37 розд.; машинний переклад
 - [Приватні записи Генрі Раєкрофта](https://knyhozavr.org/george-gissing/the-private-papers-of-henry-ryecroft/): оригінал: George Gissing. The Private Papers of Henry Ryecroft; художня проза; читати онлайн: 104 розд.; машинний переклад
 
 ### [Дорнфорд Єйтс](https://knyhozavr.org/dornford-yates/)

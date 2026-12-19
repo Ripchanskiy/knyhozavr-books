@@ -4373,6 +4373,15 @@
   "review": true,
   "tag": "george-eliot-the-mill-on-the-floss-v1"
  },
+ "george-gissing-new-grub-street": {
+  "bytes": 4304435,
+  "chapters": 37,
+  "date": "2026-12-19",
+  "fingerprint": "231552a5361b1c07",
+  "rel": "george-gissing/new-grub-street",
+  "review": true,
+  "tag": "george-gissing-new-grub-street-v1"
+ },
  "george-gissing-the-private-papers-of-henry-ryecr": {
   "bytes": 4552574,
   "chapters": 104,
