@@ -4463,6 +4463,15 @@
   "review": true,
   "tag": "george-macdonald-the-princess-and-the-goblin-v1"
  },
+ "george-macdonald-unspoken-sermons": {
+  "bytes": 3818130,
+  "chapters": 37,
+  "date": "2026-12-19",
+  "fingerprint": "1cb130e5b5566a85",
+  "rel": "george-macdonald/unspoken-sermons",
+  "review": true,
+  "tag": "george-macdonald-unspoken-sermons-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
