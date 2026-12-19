@@ -6,17 +6,11 @@
    "id": "geoffrey-chaucer-the-canterbury-tales",
    "title": "The Canterbury Tales",
    "author": "Geoffrey Chaucer",
-   "percent": 83
+   "percent": 84
   },
   {
    "id": "george-bernard-shaw-back-to-methuselah",
    "title": "Back to Methuselah",
-   "author": "George Bernard Shaw",
-   "percent": 97
-  },
-  {
-   "id": "george-bernard-shaw-getting-married",
-   "title": "Getting Married",
    "author": "George Bernard Shaw",
    "percent": 98
   },
@@ -24,15 +18,16 @@
    "id": "george-bernard-shaw-heartbreak-house",
    "title": "Heartbreak House",
    "author": "George Bernard Shaw",
-   "percent": 74
-  }
- ],
- "next": [
+   "percent": 76
+  },
   {
    "id": "george-bernard-shaw-major-barbara",
    "title": "Major Barbara",
-   "author": "George Bernard Shaw"
-  },
+   "author": "George Bernard Shaw",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "george-bernard-shaw-man-and-superman",
    "title": "Man and Superman",
@@ -177,8 +172,13 @@
    "id": "george-macdonald-the-princess-and-the-goblin",
    "title": "The Princess and the Goblin",
    "author": "George MacDonald"
+  },
+  {
+   "id": "george-macdonald-unspoken-sermons",
+   "title": "Unspoken Sermons",
+   "author": "George MacDonald"
   }
  ],
- "waiting": 45,
- "generated_at": "2026-12-19T01:06:27+00:00"
+ "waiting": 44,
+ "generated_at": "2026-12-19T01:08:15+00:00"
 }
