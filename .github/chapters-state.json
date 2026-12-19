@@ -4544,6 +4544,15 @@
   "review": true,
   "tag": "georgette-heyer-simon-the-coldheart-v1"
  },
+ "georgette-heyer-the-black-moth": {
+  "bytes": 2694943,
+  "chapters": 31,
+  "date": "2026-12-19",
+  "fingerprint": "8f5f7ab381f78980",
+  "rel": "georgette-heyer/the-black-moth",
+  "review": true,
+  "tag": "georgette-heyer-the-black-moth-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
