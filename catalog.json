@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T22:02:30+00:00",
+ "generated_at": "2026-12-19T22:37:52+00:00",
  "books": [
+  {
+   "id": "geronimo-geronimos-story-of-his-life",
+   "version": 1,
+   "tag": "geronimo-geronimos-story-of-his-life-v1",
+   "fingerprint": "93aff55bfa342cad",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/geronimo-geronimos-story-of-his-life-v1",
+   "date": "2026-12-19T22:37:51Z",
+   "title": "Історія життя Геронімо",
+   "author": "Джеронімо",
+   "original": "Geronimo. Geronimo’s Story of His Life",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/geronimo/geronimos-story-of-his-life",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/geronimo-geronimos-story-of-his-life-v1/geronimo-geronimos-story-of-his-life.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "geronimo-geronimos-story-of-his-life.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/geronimo-geronimos-story-of-his-life-v1/geronimo-geronimos-story-of-his-life.uk.epub",
+     "size": 1624457
+    },
+    {
+     "ext": "md",
+     "name": "geronimo-geronimos-story-of-his-life.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/geronimo-geronimos-story-of-his-life-v1/geronimo-geronimos-story-of-his-life.uk.md",
+     "size": 352338
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У середині 1800-х років мало яке ім’я могло вселити стільки страху в серця поселенців на Заході США, як ім’я Джеронімо, знаменитого вождя апачів. Він народився на території, яка тоді була Мексикою, а нині є сучасним штатом Нью-Мексико, і виріс у традиціях апачів. Коли він був молодим, група мексиканських солдатів напала на його табір, убивши його дружину та дітей і вселивши в нього довічну ненависть до мексиканців.",
+    "Наступні роки свого життя Джеронімо провів, очолюючи напади на своїх ворогів — мексиканців, а після того, як США анексували мексиканську територію в кінці Американо-мексиканської війни, — і на нових американських поселенців. Лише після того, як уряд США почав примусово переселяти корінних американців у резервації та залучив понад 5000 військових для боротьби з опором апачів, Джеронімо нарешті здався. Решту свого життя він залишався військовополоненим США.",
+    "Ця автобіографія, розказана від першої особи, була переказана Джеронімо С. М. Барретту, суперінтенданту освіти Лотона, штат Оклахома, після того, як Барретт звернувся до президента Рузвельта з проханням дозволити розповісти цю історію. Джеронімо, говорячи через перекладача, диктував свою розповідь точно, відмовляючись відповідати на запитання або змінювати те, що він сказав. Оскільки Джеронімо відверто висловлював свою низьку думку про багатьох американських посадовців, з якими він мав справу (і які були ще живі на час публікації книги), Барретт часто додає примітки в кінці, в яких уточнює, що ці слова належать Джеронімо, а не є його власною думкою.",
+    "Ця розповідь є захопливим поглядом на спосіб життя, переконання та мотивацію однієї з найвідоміших постатей в історії західних штатів США."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "georgette-heyer-the-masqueraders",
    "version": 1,
