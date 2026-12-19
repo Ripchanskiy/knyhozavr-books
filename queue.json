@@ -6,33 +6,28 @@
    "id": "george-bernard-shaw-short-plays",
    "title": "Short Plays",
    "author": "George Bernard Shaw",
-   "percent": 50
-  },
-  {
-   "id": "george-bernard-shaw-you-never-can-tell",
-   "title": "You Never Can Tell",
-   "author": "George Bernard Shaw",
-   "percent": 72
+   "percent": 58
   },
   {
    "id": "george-borrow-lavengro",
    "title": "Lavengro",
    "author": "George Borrow",
-   "percent": 9
+   "percent": 15
   },
   {
    "id": "george-dilnot-the-lazy-detective",
    "title": "The Lazy Detective",
    "author": "George Dilnot",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 25
+  },
   {
    "id": "george-du-maurier-trilby",
    "title": "Trilby",
-   "author": "George du Maurier"
-  },
+   "author": "George du Maurier",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "george-eliot-daniel-deronda",
    "title": "Daniel Deronda",
@@ -177,8 +172,13 @@
    "id": "georgette-heyer-the-masqueraders",
    "title": "The Masqueraders",
    "author": "Georgette Heyer"
+  },
+  {
+   "id": "georgette-heyer-the-transformation-of-philip-jet",
+   "title": "The Transformation of Philip Jettan",
+   "author": "Georgette Heyer"
   }
  ],
- "waiting": 33,
- "generated_at": "2026-12-19T04:29:43+00:00"
+ "waiting": 32,
+ "generated_at": "2026-12-19T04:50:12+00:00"
 }
