@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T21:43:16+00:00",
+ "generated_at": "2026-12-19T22:02:30+00:00",
  "books": [
+  {
+   "id": "georgette-heyer-the-masqueraders",
+   "version": 1,
+   "tag": "georgette-heyer-the-masqueraders-v1",
+   "fingerprint": "02cbe06a27366eaf",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/georgette-heyer-the-masqueraders-v1",
+   "date": "2026-12-19T22:02:29Z",
+   "title": "Маскарад",
+   "author": "Джорджетт Гейєр",
+   "original": "Georgette Heyer. The Masqueraders",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Історичний роман",
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/georgette-heyer/the-masqueraders",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/georgette-heyer-the-masqueraders-v1/georgette-heyer-the-masqueraders.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "georgette-heyer-the-masqueraders.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/georgette-heyer-the-masqueraders-v1/georgette-heyer-the-masqueraders.uk.epub",
+     "size": 652285
+    },
+    {
+     "ext": "md",
+     "name": "georgette-heyer-the-masqueraders.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/georgette-heyer-the-masqueraders-v1/georgette-heyer-the-masqueraders.uk.md",
+     "size": 886295
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У Лондоні XVIII століття двоє братів і сестер, Пруденс і Робін Мерріот, змушені переховуватися після того, як ледь уникли небезпечної політичної ситуації. Пруденс перевтілюється на чарівного юнака на ім’я Пітер, а її брат Робін видає себе за модну жінку на ім’я Кейт. Намагаючись вписатися в лондонське суспільство, вони потрапляють у низку непорозумінь і любовних зв’язків. Зрештою, справжні особистості братів і сестер Мерріот стає дедалі важче приховувати, особливо коли вони обидва закохуються в людей, які не підозрюють про їхнє перевдягання."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "georgette-heyer-the-black-moth",
    "version": 1,
