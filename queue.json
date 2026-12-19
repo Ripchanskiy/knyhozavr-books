@@ -3,41 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "geoffrey-chaucer-the-canterbury-tales",
-   "title": "The Canterbury Tales",
-   "author": "Geoffrey Chaucer",
-   "percent": 93
-  },
-  {
-   "id": "george-bernard-shaw-major-barbara",
-   "title": "Major Barbara",
-   "author": "George Bernard Shaw",
-   "percent": 27
-  },
-  {
    "id": "george-bernard-shaw-man-and-superman",
    "title": "Man and Superman",
    "author": "George Bernard Shaw",
-   "percent": 13
+   "percent": 57
   },
   {
    "id": "george-bernard-shaw-misalliance",
    "title": "Misalliance",
    "author": "George Bernard Shaw",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 85
+  },
   {
    "id": "george-bernard-shaw-mrs-warrens-profession",
    "title": "Mrs. Warren’s Profession",
-   "author": "George Bernard Shaw"
+   "author": "George Bernard Shaw",
+   "percent": 81
   },
   {
    "id": "george-bernard-shaw-saint-joan",
    "title": "Saint Joan",
-   "author": "George Bernard Shaw"
-  },
+   "author": "George Bernard Shaw",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "george-bernard-shaw-short-plays",
    "title": "Short Plays",
@@ -177,8 +167,18 @@
    "id": "george-meredith-the-shaving-of-shagpat",
    "title": "The Shaving of Shagpat",
    "author": "George Meredith"
+  },
+  {
+   "id": "george-sand-mauprat-stanley-young",
+   "title": "Mauprat",
+   "author": "George Sand"
+  },
+  {
+   "id": "george-sand-the-devils-pool-jane-minot-sedgwick",
+   "title": "The Devil’s Pool",
+   "author": "George Sand"
   }
  ],
- "waiting": 42,
- "generated_at": "2026-12-19T01:28:09+00:00"
+ "waiting": 40,
+ "generated_at": "2026-12-19T02:19:44+00:00"
 }
