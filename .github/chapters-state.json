@@ -4292,6 +4292,15 @@
   "review": true,
   "tag": "george-bernard-shaw-getting-married-v1"
  },
+ "george-bernard-shaw-heartbreak-house": {
+  "bytes": 932765,
+  "chapters": 4,
+  "date": "2026-12-19",
+  "fingerprint": "f41ead0957823a5a",
+  "rel": "george-bernard-shaw/heartbreak-house",
+  "review": true,
+  "tag": "george-bernard-shaw-heartbreak-house-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
