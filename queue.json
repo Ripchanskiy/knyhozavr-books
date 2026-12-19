@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "george-gissing-new-grub-street",
-   "title": "New Grub Street",
-   "author": "George Gissing",
-   "percent": 99
-  },
-  {
    "id": "george-macdonald-lilith",
    "title": "Lilith",
    "author": "George MacDonald",
-   "percent": 83
+   "percent": 87
   },
   {
    "id": "george-macdonald-short-fiction",
    "title": "Short Fiction",
    "author": "George MacDonald",
-   "percent": 43
+   "percent": 45
   },
   {
    "id": "george-macdonald-the-princess-and-curdie",
    "title": "The Princess and Curdie",
    "author": "George MacDonald",
+   "percent": 8
+  },
+  {
+   "id": "george-macdonald-the-princess-and-the-goblin",
+   "title": "The Princess and the Goblin",
+   "author": "George MacDonald",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "george-macdonald-the-princess-and-the-goblin",
-   "title": "The Princess and the Goblin",
-   "author": "George MacDonald"
-  },
   {
    "id": "george-macdonald-unspoken-sermons",
    "title": "Unspoken Sermons",
@@ -177,8 +172,13 @@
    "id": "h-beam-piper-little-fuzzy",
    "title": "Little Fuzzy",
    "author": "H. Beam Piper"
+  },
+  {
+   "id": "h-beam-piper-murder-in-the-gunroom",
+   "title": "Murder in the Gunroom",
+   "author": "H. Beam Piper"
   }
  ],
- "waiting": 60,
- "generated_at": "2026-12-19T14:56:55+00:00"
+ "waiting": 59,
+ "generated_at": "2026-12-19T15:01:10+00:00"
 }
