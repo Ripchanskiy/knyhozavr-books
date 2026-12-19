@@ -6,25 +6,25 @@
    "id": "geoffrey-chaucer-the-canterbury-tales",
    "title": "The Canterbury Tales",
    "author": "Geoffrey Chaucer",
-   "percent": 55
+   "percent": 83
   },
   {
    "id": "george-bernard-shaw-back-to-methuselah",
    "title": "Back to Methuselah",
    "author": "George Bernard Shaw",
-   "percent": 60
+   "percent": 97
   },
   {
    "id": "george-bernard-shaw-getting-married",
    "title": "Getting Married",
    "author": "George Bernard Shaw",
-   "percent": 20
+   "percent": 98
   },
   {
    "id": "george-bernard-shaw-heartbreak-house",
    "title": "Heartbreak House",
    "author": "George Bernard Shaw",
-   "percent": 1
+   "percent": 74
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 45,
- "generated_at": "2026-12-19T00:05:55+00:00"
+ "generated_at": "2026-12-19T01:06:27+00:00"
 }
