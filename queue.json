@@ -6,33 +6,28 @@
    "id": "george-macdonald-short-fiction",
    "title": "Short Fiction",
    "author": "George MacDonald",
-   "percent": 70
-  },
-  {
-   "id": "george-macdonald-the-princess-and-the-goblin",
-   "title": "The Princess and the Goblin",
-   "author": "George MacDonald",
-   "percent": 76
+   "percent": 79
   },
   {
    "id": "george-macdonald-unspoken-sermons",
    "title": "Unspoken Sermons",
    "author": "George MacDonald",
-   "percent": 41
+   "percent": 61
   },
   {
    "id": "george-macdonald-within-and-without",
    "title": "Within and Without",
    "author": "George MacDonald",
+   "percent": 36
+  },
+  {
+   "id": "george-meredith-the-shaving-of-shagpat",
+   "title": "The Shaving of Shagpat",
+   "author": "George Meredith",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "george-meredith-the-shaving-of-shagpat",
-   "title": "The Shaving of Shagpat",
-   "author": "George Meredith"
-  },
   {
    "id": "george-sand-mauprat-stanley-young",
    "title": "Mauprat",
@@ -177,8 +172,13 @@
    "id": "h-beam-piper-space-viking",
    "title": "Space Viking",
    "author": "H. Beam Piper"
+  },
+  {
+   "id": "h-beam-piper-the-cosmic-computer",
+   "title": "The Cosmic Computer",
+   "author": "H. Beam Piper"
   }
  ],
- "waiting": 57,
- "generated_at": "2026-12-19T15:52:38+00:00"
+ "waiting": 56,
+ "generated_at": "2026-12-19T16:09:59+00:00"
 }
