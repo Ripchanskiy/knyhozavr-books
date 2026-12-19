@@ -4481,6 +4481,15 @@
   "review": true,
   "tag": "george-macdonald-unspoken-sermons-v1"
  },
+ "george-sand-the-devils-pool-jane-minot-sedgwick": {
+  "bytes": 1224078,
+  "chapters": 19,
+  "date": "2026-12-19",
+  "fingerprint": "fa730cdd0f41575f",
+  "rel": "george-sand/the-devils-pool",
+  "review": true,
+  "tag": "george-sand-the-devils-pool-jane-minot-sedgwick-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
