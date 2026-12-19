@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T04:50:00+00:00",
+ "generated_at": "2026-12-19T05:52:42+00:00",
  "books": [
+  {
+   "id": "george-dilnot-the-lazy-detective",
+   "version": 1,
+   "tag": "george-dilnot-the-lazy-detective-v1",
+   "fingerprint": "069375c25250d67a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-dilnot-the-lazy-detective-v1",
+   "date": "2026-12-19T05:52:41Z",
+   "title": "Лінивий детектив",
+   "author": "Джордж Ділнóт",
+   "original": "George Dilnot. The Lazy Detective",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-dilnot/the-lazy-detective",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-dilnot-the-lazy-detective-v1/george-dilnot-the-lazy-detective.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-dilnot-the-lazy-detective.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-dilnot-the-lazy-detective-v1/george-dilnot-the-lazy-detective.uk.epub",
+     "size": 619897
+    },
+    {
+     "ext": "md",
+     "name": "george-dilnot-the-lazy-detective.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-dilnot-the-lazy-detective-v1/george-dilnot-the-lazy-detective.uk.md",
+     "size": 662949
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Гаррі Лабар — ледар, принаймні він так вважає, та й його колеги з відділу Грейп-стріт теж. Його начальник натякав на ранній вихід на пенсію, якщо Гаррі не покращить показники розкриття злочинів. Але показники Гаррі гальмує Ларрі Г’юз, недоторканний кримінальний авторитет, якого підозрюють в організації більшості місцевих злочинів.",
+    "Коли мільйонера Соллі Ґертстайна обкрадають, викравши коштовні прикраси та витвори мистецтва, злочин має всі ознаки роботи Ларрі Г’юза. Г’юз не з тих, хто бруднить руки, тому Гаррі потрібно докласти зусиль, щоб зібрати достатньо доказів, які б пов’язали злочин із Г’юзом, і водночас намагатися приборкати свої романтичні почуття до однієї зі свідків, міс Пенелопи Ноелсон…"
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-bernard-shaw-you-never-can-tell",
    "version": 1,
