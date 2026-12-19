@@ -1338,9 +1338,12 @@ document.getElementById("q").addEventListener("input", () => {
 
 let category = new URLSearchParams(location.search).get("category") || ""; // a shareable filter: ?category=Детектив
 
+const NO_FILTER = new Set(["Поезія"]); // categories that get no chip in the genre filter
+
 function renderCategories() {
   const counts = new Map();
-  for (const b of allBooks) for (const c of b.versions[0].categories) counts.set(c, (counts.get(c) || 0) + 1);
+  // no "Поезія" filter: lyric poetry is not translated by machine, the few poems left are marked on their own
+  for (const b of allBooks) for (const c of b.versions[0].categories) if (!NO_FILTER.has(c)) counts.set(c, (counts.get(c) || 0) + 1);
   const box = document.getElementById("cats");
   if (category && !counts.has(category)) category = "";
   // one category for everything filters nothing; a book's or an author's own page has no genre filter
