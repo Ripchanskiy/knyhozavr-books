@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T22:37:52+00:00",
+ "generated_at": "2026-12-19T23:35:39+00:00",
  "books": [
+  {
+   "id": "georgette-heyer-the-transformation-of-philip-jet",
+   "version": 1,
+   "tag": "georgette-heyer-the-transformation-of-philip-jet-v1",
+   "fingerprint": "cb405cc330ea979c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/georgette-heyer-the-transformation-of-philip-jet-v1",
+   "date": "2026-12-19T23:35:39Z",
+   "title": "Перетворення Філіпа Джеттана",
+   "author": "Джорджетт Гейєр",
+   "original": "Georgette Heyer. The Transformation of Philip Jettan",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/georgette-heyer/the-transformation-of-philip-jettan",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/georgette-heyer-the-transformation-of-philip-jet-v1/georgette-heyer-the-transformation-of-philip-jet.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "georgette-heyer-the-transformation-of-philip-jet.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/georgette-heyer-the-transformation-of-philip-jet-v1/georgette-heyer-the-transformation-of-philip-jet.uk.epub",
+     "size": 867076
+    },
+    {
+     "ext": "md",
+     "name": "georgette-heyer-the-transformation-of-philip-jet.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/georgette-heyer-the-transformation-of-philip-jet-v1/georgette-heyer-the-transformation-of-philip-jet.uk.md",
+     "size": 480864
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Перетворення Філіпа Джеттана відбувається в Англії та Франції у 1750-х роках. Головний герой, Філіп Джеттан, — недосвідчений молодий сільський джентльмен, закоханий у Клеону. Клеона також кохає його, але хотіла б, щоб він був більш витонченим. Через погане порозуміння та невпевненість з обох боків вона відкидає його, і він вирушає спробувати перетворитися на модного джентльмена, яким вона його уявляє.",
+    "«Перетворення» є прикладом раннього любовного роману. Це єдиний роман, який Гейєр опублікувала під псевдонімом (як «Стелла Мартін»), і, за одним джерелом, він був написаний лише за три тижні. У 1930 році його було перевидано під назвою «Пудра і латка», але без останнього розділу."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "geronimo-geronimos-story-of-his-life",
    "version": 1,
