@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T10:24:32+00:00",
+ "generated_at": "2026-12-19T10:54:52+00:00",
  "books": [
+  {
+   "id": "george-gissing-the-private-papers-of-henry-ryecr",
+   "version": 1,
+   "tag": "george-gissing-the-private-papers-of-henry-ryecr-v1",
+   "fingerprint": "2b4f181a750fad6e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-gissing-the-private-papers-of-henry-ryecr-v1",
+   "date": "2026-12-19T10:54:52Z",
+   "title": "Приватні записи Генрі Раєкрофта",
+   "author": "Джордж Ґіссінґ",
+   "original": "George Gissing. The Private Papers of Henry Ryecroft",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-gissing/the-private-papers-of-henry-ryecroft",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-gissing-the-private-papers-of-henry-ryecr-v1/george-gissing-the-private-papers-of-henry-ryecr.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-gissing-the-private-papers-of-henry-ryecr.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-gissing-the-private-papers-of-henry-ryecr-v1/george-gissing-the-private-papers-of-henry-ryecr.uk.epub",
+     "size": 748092
+    },
+    {
+     "ext": "md",
+     "name": "george-gissing-the-private-papers-of-henry-ryecr.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-gissing-the-private-papers-of-henry-ryecr-v1/george-gissing-the-private-papers-of-henry-ryecr.uk.md",
+     "size": 599327
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Генрі Раєкрофт — літній англійський літератор, який, успадкувавши невеликий спадок, виходить на пенсію та оселяється в маленькому котеджі в сільській місцевості. Там він веде щоденник, свої «особисті записи», які, за словами Джорджа Ґіссінґа, було відредаговано та опубліковано в цьому томі.",
+    "Насправді Раєкрофт — вигаданий персонаж, а його щоденник — напівавтобіографічний опис власної кар’єри Ґіссінґа як автора та літературного критика, а також його особистих філософських роздумів. Його любов до природи, англійського пейзажу та англійського національного характеру очевидна протягом усієї книги, хоча Ґіссінґ, у своїй прихильності до сільської Англії минулого, не уникає критики сучасного суспільства — наприклад, непевного фінансового становища, в якому опиняється багато освічених літераторів.",
+    "«Особисті записи» стали його найпопулярнішим твором за життя, хоча сьогодні їх затьмарили деякі інші його книги, як-от «Нова Ґраб-стріт». Книга здобула дивовижно широке коло шанувальників у Японії на межі XIX і XX століть, де її ліричні описи природного світу в поєднанні з простим стилем зробили її доступною для студентів і науковців."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-eliot-silas-marner",
    "version": 1,
