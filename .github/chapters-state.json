@@ -4436,6 +4436,15 @@
   "review": true,
   "tag": "george-macdonald-phantastes-v1"
  },
+ "george-macdonald-short-fiction": {
+  "bytes": 4036814,
+  "chapters": 19,
+  "date": "2026-12-19",
+  "fingerprint": "02da359036fe83bc",
+  "rel": "george-macdonald/short-fiction",
+  "review": true,
+  "tag": "george-macdonald-short-fiction-v1"
+ },
  "george-macdonald-the-portent": {
   "bytes": 1567285,
   "chapters": 28,
