@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "georgette-heyer-the-black-moth",
-   "title": "The Black Moth",
-   "author": "Georgette Heyer",
-   "percent": 87
-  },
-  {
    "id": "georgette-heyer-the-great-roxhythe",
    "title": "The Great Roxhythe",
    "author": "Georgette Heyer",
-   "percent": 52
+   "percent": 60
   },
   {
    "id": "georgette-heyer-the-masqueraders",
    "title": "The Masqueraders",
    "author": "Georgette Heyer",
-   "percent": 67
+   "percent": 87
   },
   {
    "id": "georgette-heyer-the-transformation-of-philip-jet",
    "title": "The Transformation of Philip Jettan",
    "author": "Georgette Heyer",
+   "percent": 21
+  },
+  {
+   "id": "georgette-heyer-these-old-shades",
+   "title": "These Old Shades",
+   "author": "Georgette Heyer",
    "percent": 0
   }
  ],
  "next": [
-  {
-   "id": "georgette-heyer-these-old-shades",
-   "title": "These Old Shades",
-   "author": "Georgette Heyer"
-  },
   {
    "id": "geronimo-geronimos-story-of-his-life",
    "title": "Geronimo’s Story of His Life",
@@ -177,8 +172,13 @@
    "id": "h-g-wells-mr-britling-sees-it-through",
    "title": "Mr. Britling Sees It Through",
    "author": "H. G. Wells"
+  },
+  {
+   "id": "h-g-wells-short-fiction",
+   "title": "Short Fiction",
+   "author": "H. G. Wells"
   }
  ],
- "waiting": 110,
- "generated_at": "2026-12-19T21:13:49+00:00"
+ "waiting": 109,
+ "generated_at": "2026-12-19T21:43:28+00:00"
 }
