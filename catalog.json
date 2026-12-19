@@ -1,7 +1,55 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T16:46:04+00:00",
+ "generated_at": "2026-12-19T16:55:08+00:00",
  "books": [
+  {
+   "id": "george-macdonald-short-fiction",
+   "version": 1,
+   "tag": "george-macdonald-short-fiction-v1",
+   "fingerprint": "02da359036fe83bc",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-macdonald-short-fiction-v1",
+   "date": "2026-12-19T16:55:07Z",
+   "title": "Коротка проза",
+   "author": "Джордж Макдональд",
+   "original": "George MacDonald. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі",
+    "Любовний роман",
+    "Оповідання",
+    "Дитяча література",
+    "Релігія"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-macdonald/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-macdonald-short-fiction-v1/george-macdonald-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-macdonald-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-macdonald-short-fiction-v1/george-macdonald-short-fiction.uk.epub",
+     "size": 1221160
+    },
+    {
+     "ext": "md",
+     "name": "george-macdonald-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-macdonald-short-fiction-v1/george-macdonald-short-fiction.uk.md",
+     "size": 2024529
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Шотландський письменник і християнський священник Джордж Макдональд широко вважається дідусем сучасної літератури фентезі, адже його творча уява заклала основу для цього жанру. Хоча він написав чимало реалістичних романів, що змальовують життя шотландської провінції, його тривала спадщина пов’язана з казками та фантастичними історіями, які глибоко вплинули на таких літературних велетнів, як В. Г. Оден, Дж. Р. Р. Толкін, Мадлен Л’Енґл, і, мабуть, найвідомішого, К. С. Льюїса. Льюїс прославився тим, що вважав Макдональда своїм «учителем», віддаючи йому належне за те, що він «охрестив його уяву».",
+    "Творчість Макдональда характеризується особливим поєднанням міфу, теології та сюрреалізму. На відміну від суворої моралізаторської літератури для дітей, поширеної у вікторіанську епоху, Макдональд вірив, що уява — це богоданний дар, який потрібно досліджувати. Його історії часто діють за логікою снів, оминаючи інтелект, щоб говорити безпосередньо до підсвідомості.",
+    "Ця збірка, впорядкована за датою першої публікації, містить усі короткі оповідання Джорджа Макдональда. Серед цих творів — «Перехресні цілі», примхлива казка, в якій королева Феї, стомившись від своїх слухняних підданих, посилає граційну фею та пустотливого гобліна, щоб привести до її двору смертних дітей — підприємство, яке призводить до несподіваних зустрічей і чарівних пригод. Також включено «Тіні» — моторошну й алегоричну оповідь, що уособлює тіні як мудрих, сповнених смутку істот, які супроводжують і навчають самотнього чоловіка, пропонуючи глибокі роздуми про людське існування, страждання та спокуту. Узявши їх разом, ці історії дають вичерпний огляд творчості письменника, чий доробок залишається наріжним каменем фантастичного."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-macdonald-unspoken-sermons",
    "version": 1,
