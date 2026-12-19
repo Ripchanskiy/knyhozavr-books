@@ -6,25 +6,25 @@
    "id": "georgette-heyer-simon-the-coldheart",
    "title": "Simon the Coldheart",
    "author": "Georgette Heyer",
-   "percent": 54
+   "percent": 84
   },
   {
    "id": "georgette-heyer-the-black-moth",
    "title": "The Black Moth",
    "author": "Georgette Heyer",
-   "percent": 43
+   "percent": 72
   },
   {
    "id": "georgette-heyer-the-great-roxhythe",
    "title": "The Great Roxhythe",
    "author": "Georgette Heyer",
-   "percent": 24
+   "percent": 42
   },
   {
    "id": "georgette-heyer-the-masqueraders",
    "title": "The Masqueraders",
    "author": "Georgette Heyer",
-   "percent": 1
+   "percent": 44
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 111,
- "generated_at": "2026-12-19T19:36:26+00:00"
+ "generated_at": "2026-12-19T20:40:31+00:00"
 }
