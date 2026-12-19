@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T11:17:55+00:00",
+ "generated_at": "2026-12-19T12:09:26+00:00",
  "books": [
+  {
+   "id": "george-grey-polynesian-mythology",
+   "version": 1,
+   "tag": "george-grey-polynesian-mythology-v1",
+   "fingerprint": "2e4156cb3d557013",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-grey-polynesian-mythology-v1",
+   "date": "2026-12-19T12:09:25Z",
+   "title": "Полінезійська міфологія",
+   "author": "Джордж Ґрей",
+   "original": "George Grey. Polynesian Mythology",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-grey/polynesian-mythology",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-grey-polynesian-mythology-v1/george-grey-polynesian-mythology.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-grey-polynesian-mythology.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-grey-polynesian-mythology-v1/george-grey-polynesian-mythology.uk.epub",
+     "size": 1247332
+    },
+    {
+     "ext": "md",
+     "name": "george-grey-polynesian-mythology.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-grey-polynesian-mythology-v1/george-grey-polynesian-mythology.uk.md",
+     "size": 853477
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Полінезійська міфологія – одна з найдавніших друкованих збірок традиційної міфології маорі, яку деякі науковці вважають найавторитетнішою та найрепрезентативнішою. Спочатку укладена мовою маорі як «Ko ngā mahinga a ngā tūpuna Māori», «Діяння предків», вона була перекладена Джорджем Ґреєм, третім губернатором Нової Зеландії, у 1855 році. Основним джерелом Ґрея був Те Ранґікахе з племені Нґаті Ранґівевегі, який протягом кількох років жив у Ґрея з метою навчити його мови та звичаїв маорі. Ґрей ніколи не визнавав внесок Те Ранґікахе і вніс чимало змін.",
+    "Ця збірка міфології маорі охоплює період від початку Всесвіту до розселення племен маорі Північним островом Нової Зеландії. Ці історії, як частина усної традиції, варіювалися залежно від регіону. Цей том, укладений з низки джерел, у деяких випадках є мозаїкою, що представляє консенсус, який не є правдивим відображенням традицій жодного конкретного регіону. Додатковими джерелами були Гогепа Параоне з Те Нґае, мешканці Мокоя, Матені Те Віхві, Горі Патара з Нґаті Тоа, Пірі Кавау з Аті Ава та кілька невідомих авторів."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-eliot-middlemarch",
    "version": 1,
