@@ -6,33 +6,28 @@
    "id": "george-bernard-shaw-short-plays",
    "title": "Short Plays",
    "author": "George Bernard Shaw",
-   "percent": 32
+   "percent": 37
   },
   {
    "id": "george-bernard-shaw-the-doctors-dilemma",
    "title": "The Doctor’s Dilemma",
    "author": "George Bernard Shaw",
-   "percent": 31
-  },
-  {
-   "id": "george-bernard-shaw-the-man-of-destiny",
-   "title": "The Man of Destiny",
-   "author": "George Bernard Shaw",
-   "percent": 38
+   "percent": 53
   },
   {
    "id": "george-bernard-shaw-you-never-can-tell",
    "title": "You Never Can Tell",
    "author": "George Bernard Shaw",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 24
+  },
   {
    "id": "george-borrow-lavengro",
    "title": "Lavengro",
-   "author": "George Borrow"
-  },
+   "author": "George Borrow",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "george-dilnot-the-lazy-detective",
    "title": "The Lazy Detective",
@@ -177,8 +172,13 @@
    "id": "georgette-heyer-the-black-moth",
    "title": "The Black Moth",
    "author": "Georgette Heyer"
+  },
+  {
+   "id": "georgette-heyer-the-great-roxhythe",
+   "title": "The Great Roxhythe",
+   "author": "Georgette Heyer"
   }
  ],
- "waiting": 35,
- "generated_at": "2026-12-19T03:37:30+00:00"
+ "waiting": 34,
+ "generated_at": "2026-12-19T03:54:20+00:00"
 }
