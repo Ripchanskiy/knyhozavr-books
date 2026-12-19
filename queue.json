@@ -6,38 +6,28 @@
    "id": "george-macdonald-short-fiction",
    "title": "Short Fiction",
    "author": "George MacDonald",
-   "percent": 79
-  },
-  {
-   "id": "george-macdonald-unspoken-sermons",
-   "title": "Unspoken Sermons",
-   "author": "George MacDonald",
-   "percent": 61
-  },
-  {
-   "id": "george-macdonald-within-and-without",
-   "title": "Within and Without",
-   "author": "George MacDonald",
-   "percent": 36
+   "percent": 96
   },
   {
    "id": "george-meredith-the-shaving-of-shagpat",
    "title": "The Shaving of Shagpat",
    "author": "George Meredith",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 47
+  },
   {
    "id": "george-sand-mauprat-stanley-young",
    "title": "Mauprat",
-   "author": "George Sand"
+   "author": "George Sand",
+   "percent": 4
   },
   {
    "id": "george-sand-the-devils-pool-jane-minot-sedgwick",
    "title": "The Devil’s Pool",
-   "author": "George Sand"
-  },
+   "author": "George Sand",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "george-schuyler-black-no-more",
    "title": "Black No More",
@@ -177,8 +167,18 @@
    "id": "h-beam-piper-the-cosmic-computer",
    "title": "The Cosmic Computer",
    "author": "H. Beam Piper"
+  },
+  {
+   "id": "h-beam-piper-uller-uprising",
+   "title": "Uller Uprising",
+   "author": "H. Beam Piper"
+  },
+  {
+   "id": "h-c-bailey-call-mr-fortune",
+   "title": "Call Mr. Fortune",
+   "author": "H. C. Bailey"
   }
  ],
- "waiting": 56,
- "generated_at": "2026-12-19T16:09:59+00:00"
+ "waiting": 54,
+ "generated_at": "2026-12-19T16:46:13+00:00"
 }
