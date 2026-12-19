@@ -413,15 +413,6 @@
   "review": true,
   "tag": "ambrose-bierce-can-such-things-be-v1"
  },
- "ambrose-bierce-poetry": {
-  "bytes": 2435156,
-  "chapters": 10,
-  "date": "2026-12-02",
-  "fingerprint": "aaf0259151282107",
-  "rel": "ambrose-bierce/poetry",
-  "review": true,
-  "tag": "ambrose-bierce-poetry-v1"
- },
  "ambrose-bierce-the-devils-dictionary": {
   "bytes": 2014486,
   "chapters": 27,
@@ -430,15 +421,6 @@
   "rel": "ambrose-bierce/the-devils-dictionary",
   "review": true,
   "tag": "ambrose-bierce-the-devils-dictionary-v1"
- },
- "ameen-rihani-poetry": {
-  "bytes": 406032,
-  "chapters": 3,
-  "date": "2026-12-02",
-  "fingerprint": "16d8f7ceadd01877",
-  "rel": "ameen-rihani/poetry",
-  "review": true,
-  "tag": "ameen-rihani-poetry-v1"
  },
  "ameen-rihani-the-book-of-khalid": {
   "bytes": 2525642,
@@ -1502,15 +1484,6 @@
   "review": true,
   "tag": "c-s-forester-payment-deferred-v1"
  },
- "c-s-lewis-poetry": {
-  "bytes": 2092197,
-  "chapters": 50,
-  "date": "2026-12-10",
-  "fingerprint": "188549eb467334e7",
-  "rel": "c-s-lewis/poetry",
-  "review": true,
-  "tag": "c-s-lewis-poetry-v1"
- },
  "calvin-coolidge-the-autobiography-of-calvin-cool": {
   "bytes": 944745,
   "chapters": 7,
@@ -2122,15 +2095,6 @@
   "rel": "david-lindsay/a-voyage-to-arcturus",
   "review": true,
   "tag": "david-lindsay-a-voyage-to-arcturus-v1"
- },
- "david-park-barnitz-the-book-of-jade": {
-  "bytes": 368795,
-  "chapters": 4,
-  "date": "2026-12-13",
-  "fingerprint": "afe84912050fc1f6",
-  "rel": "david-park-barnitz/the-book-of-jade",
-  "review": true,
-  "tag": "david-park-barnitz-the-book-of-jade-v1"
  },
  "denis-diderot-the-indiscreet-jewels-r-freeman": {
   "bytes": 3012547,
@@ -3257,15 +3221,6 @@
   "review": true,
   "tag": "edward-gibbon-the-history-of-the-decline-and-fal-v1"
  },
- "edward-lear-nonsense-books": {
-  "bytes": 681554,
-  "chapters": 6,
-  "date": "2026-12-16",
-  "fingerprint": "baae12c871ac7e23",
-  "rel": "edward-lear/nonsense-books",
-  "review": true,
-  "tag": "edward-lear-nonsense-books-v1"
- },
  "edward-payson-roe-barriers-burned-away": {
   "bytes": 4063332,
   "chapters": 51,
@@ -3283,15 +3238,6 @@
   "rel": "edward-payson-roe/driven-back-to-eden",
   "review": true,
   "tag": "edward-payson-roe-driven-back-to-eden-v1"
- },
- "edward-thomas-poetry": {
-  "bytes": 411371,
-  "chapters": 1,
-  "date": "2026-12-16",
-  "fingerprint": "cc6f5e93bbd3e0d8",
-  "rel": "edward-thomas/poetry",
-  "review": true,
-  "tag": "edward-thomas-poetry-v1"
  },
  "edward-whymper-scrambles-amongst-the-alps-in-the": {
   "bytes": 3664824,
@@ -3328,15 +3274,6 @@
   "rel": "elias-lonnrot/the-kalevala",
   "review": true,
   "tag": "elias-lonnrot-the-kalevala-john-martin-crawford-v1"
- },
- "elizabeth-barrett-browning-sonnets-from-the-port": {
-  "bytes": 119819,
-  "chapters": 1,
-  "date": "2026-12-16",
-  "fingerprint": "11754c032ceeb90a",
-  "rel": "elizabeth-barrett-browning/sonnets-from-the-portuguese",
-  "review": true,
-  "tag": "elizabeth-barrett-browning-sonnets-from-the-port-v1"
  },
  "elizabeth-gaskell-cranford": {
   "bytes": 1630366,
@@ -3653,15 +3590,6 @@
   "review": true,
   "tag": "fergus-hume-the-mystery-of-a-hansom-cab-v1"
  },
- "fernando-pessoa-poetry": {
-  "bytes": 283616,
-  "chapters": 3,
-  "date": "2026-12-17",
-  "fingerprint": "91a9cca2ef9c5401",
-  "rel": "fernando-pessoa/poetry",
-  "review": true,
-  "tag": "fernando-pessoa-poetry-v1"
- },
  "fitz-hugh-ludlow-the-hashish-eater": {
   "bytes": 2672994,
   "chapters": 31,
@@ -3751,15 +3679,6 @@
   "rel": "frances-ellen-watkins-harper/iola-leroy",
   "review": true,
   "tag": "frances-ellen-watkins-harper-iola-leroy-v1"
- },
- "frances-ellen-watkins-harper-poetry": {
-  "bytes": 730157,
-  "chapters": 1,
-  "date": "2026-12-17",
-  "fingerprint": "3898e9356af36864",
-  "rel": "frances-ellen-watkins-harper/poetry",
-  "review": true,
-  "tag": "frances-ellen-watkins-harper-poetry-v1"
  },
  "frances-noyes-hart-the-bellamy-trial": {
   "bytes": 2127314,
