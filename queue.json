@@ -6,33 +6,28 @@
    "id": "george-bernard-shaw-saint-joan",
    "title": "Saint Joan",
    "author": "George Bernard Shaw",
-   "percent": 68
+   "percent": 87
   },
   {
    "id": "george-bernard-shaw-short-plays",
    "title": "Short Plays",
    "author": "George Bernard Shaw",
-   "percent": 22
-  },
-  {
-   "id": "george-bernard-shaw-the-apple-cart",
-   "title": "The Apple Cart",
-   "author": "George Bernard Shaw",
-   "percent": 74
+   "percent": 28
   },
   {
    "id": "george-bernard-shaw-the-doctors-dilemma",
    "title": "The Doctor’s Dilemma",
    "author": "George Bernard Shaw",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 17
+  },
   {
    "id": "george-bernard-shaw-the-man-of-destiny",
    "title": "The Man of Destiny",
-   "author": "George Bernard Shaw"
-  },
+   "author": "George Bernard Shaw",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "george-bernard-shaw-you-never-can-tell",
    "title": "You Never Can Tell",
@@ -177,8 +172,13 @@
    "id": "georgette-heyer-beauvallet",
    "title": "Beauvallet",
    "author": "Georgette Heyer"
+  },
+  {
+   "id": "georgette-heyer-simon-the-coldheart",
+   "title": "Simon the Coldheart",
+   "author": "Georgette Heyer"
   }
  ],
- "waiting": 37,
- "generated_at": "2026-12-19T03:12:31+00:00"
+ "waiting": 36,
+ "generated_at": "2026-12-19T03:27:27+00:00"
 }
