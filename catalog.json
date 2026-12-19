@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T15:52:26+00:00",
+ "generated_at": "2026-12-19T16:09:47+00:00",
  "books": [
+  {
+   "id": "george-macdonald-the-princess-and-the-goblin",
+   "version": 1,
+   "tag": "george-macdonald-the-princess-and-the-goblin-v1",
+   "fingerprint": "f242b963b36749ff",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-macdonald-the-princess-and-the-goblin-v1",
+   "date": "2026-12-19T16:09:47Z",
+   "title": "Принцеса і Ґоблін",
+   "author": "Джордж Макдональд",
+   "original": "George MacDonald. The Princess and the Goblin",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі",
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-macdonald/the-princess-and-the-goblin",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-macdonald-the-princess-and-the-goblin-v1/george-macdonald-the-princess-and-the-goblin.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-macdonald-the-princess-and-the-goblin.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-macdonald-the-princess-and-the-goblin-v1/george-macdonald-the-princess-and-the-goblin.uk.epub",
+     "size": 702489
+    },
+    {
+     "ext": "md",
+     "name": "george-macdonald-the-princess-and-the-goblin.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-macdonald-the-princess-and-the-goblin-v1/george-macdonald-the-princess-and-the-goblin.uk.md",
+     "size": 466038
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Принцеса та гоблін» — це дитячий фентезійний роман у дусі найкращих класичних казок. Проста оповідь стежить за принцесою Ірен, яка відкриває для себе примарну родичку, що живе у вежі замку, до якої має доступ лише вона. Під час прогулянки на вулиці одного дня вона стикається із загрозою лігва гоблінів, що живуть поблизу замку, — і зустрічає нового друга, молодого шахтаря на ім’я Керді. Вона та Керді повинні зупинити гоблінську загрозу, перш ніж вони зможуть здійснити свій злий задум."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-macdonald-the-princess-and-curdie",
    "version": 1,
