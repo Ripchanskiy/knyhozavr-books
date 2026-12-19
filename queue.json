@@ -6,25 +6,25 @@
    "id": "george-borrow-lavengro",
    "title": "Lavengro",
    "author": "George Borrow",
-   "percent": 64
+   "percent": 78
   },
   {
    "id": "george-eliot-daniel-deronda",
    "title": "Daniel Deronda",
    "author": "George Eliot",
-   "percent": 47
+   "percent": 71
   },
   {
    "id": "george-eliot-middlemarch",
    "title": "Middlemarch",
    "author": "George Eliot",
-   "percent": 25
+   "percent": 48
   },
   {
    "id": "george-eliot-romola",
    "title": "Romola",
    "author": "George Eliot",
-   "percent": 39
+   "percent": 77
   }
  ],
  "next": [
@@ -162,8 +162,23 @@
    "id": "georgette-heyer-these-old-shades",
    "title": "These Old Shades",
    "author": "Georgette Heyer"
+  },
+  {
+   "id": "geronimo-geronimos-story-of-his-life",
+   "title": "Geronimo’s Story of His Life",
+   "author": "Geronimo"
+  },
+  {
+   "id": "gertrude-stein-three-lives",
+   "title": "Three Lives",
+   "author": "Gertrude Stein"
+  },
+  {
+   "id": "godfrey-r-benson-tracks-in-the-snow",
+   "title": "Tracks in the Snow",
+   "author": "Godfrey R. Benson"
   }
  ],
- "waiting": 27,
- "generated_at": "2026-12-19T07:52:20+00:00"
+ "waiting": 72,
+ "generated_at": "2026-12-19T08:55:15+00:00"
 }
