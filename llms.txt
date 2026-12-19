@@ -6,7 +6,7 @@
 
 Free Ukrainian translations of public-domain classics: read online by chapter or download EPUB/Markdown.
 
-- Книжок: 495, авторів: 205; оновлено 2026-12-19.
+- Книжок: 496, авторів: 206; оновлено 2026-12-19.
 - Переклад машинний (MamayLM, модель для української від INSAIT). Біля кожної книжки сказано, чи її вже
   повністю вичитали люди; кожна нова версія містить схвалені правки.
 - Оригінали в суспільному надбанні; переклади вільні (CC0), їх можна читати, копіювати й поширювати.
@@ -405,6 +405,10 @@ Free Ukrainian translations of public-domain classics: read online by chapter or
 - [Даніель Деронда](https://knyhozavr.org/george-eliot/daniel-deronda/): оригінал: George Eliot. Daniel Deronda; художня проза; читати онлайн: 72 розд.; машинний переклад
 - [Ромола](https://knyhozavr.org/george-eliot/romola/): оригінал: George Eliot. Romola; історичний роман; читати онлайн: 75 розд.; машинний переклад
 - [Сайлас Марнер](https://knyhozavr.org/george-eliot/silas-marner/): оригінал: George Eliot. Silas Marner; дитяча література; читати онлайн: 22 розд.; машинний переклад
+
+### [Джордж Ґіссінґ](https://knyhozavr.org/george-gissing/)
+
+- [Приватні записи Генрі Раєкрофта](https://knyhozavr.org/george-gissing/the-private-papers-of-henry-ryecroft/): оригінал: George Gissing. The Private Papers of Henry Ryecroft; художня проза; читати онлайн: 104 розд.; машинний переклад
 
 ### [Дорнфорд Єйтс](https://knyhozavr.org/dornford-yates/)
 
