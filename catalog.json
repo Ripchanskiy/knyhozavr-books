@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-18T23:47:59+00:00",
+ "generated_at": "2026-12-19T00:05:46+00:00",
  "books": [
+  {
+   "id": "george-bernard-shaw-fannys-first-play",
+   "version": 1,
+   "tag": "george-bernard-shaw-fannys-first-play-v1",
+   "fingerprint": "1208f4ac4069fc8b",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/george-bernard-shaw-fannys-first-play-v1",
+   "date": "2026-12-19T00:05:45Z",
+   "title": "Перша вистава Фанні",
+   "author": "Джордж Бернард Шоу",
+   "original": "George Bernard Shaw. Fanny’s First Play",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Драма"
+   ],
+   "source": "https://standardebooks.org/ebooks/george-bernard-shaw/fannys-first-play",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-fannys-first-play-v1/george-bernard-shaw-fannys-first-play.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "george-bernard-shaw-fannys-first-play.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-fannys-first-play-v1/george-bernard-shaw-fannys-first-play.uk.epub",
+     "size": 551228
+    },
+    {
+     "ext": "md",
+     "name": "george-bernard-shaw-fannys-first-play.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/george-bernard-shaw-fannys-first-play-v1/george-bernard-shaw-fannys-first-play.uk.md",
+     "size": 255600
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Граф О’Доуда, ненависник того, що він вважає сучасною вульгарністю Англії, наймає професійного режисера та акторів, щоб поставити п’єсу у своєму заміському маєтку, а потім запрошує професійних критиків відвідати її. Але невідомо йому, що його дочка Фанні, студентка Кембриджа та член Фабіанського товариства, написала цю п’єсу з наміром морально шокувати батька, і вона сподівається, що присутність професійних критиків переконає його в її мистецькій цінності.",
+    "У межах цієї рамки п’єса в п’єсі стосується родин Ґілбі та Нокс. Обидві вони надзвичайно шановані, і обидві їхні дитини таємно провели два тижні у в’язниці за напад на поліцейського. Родинам, разом зі шляхетним лакеєм, сумнівною жінкою та французьким морським лейтенантом, доводиться з’ясовувати, що означає бути шанованим в очах суспільства, і що насправді становить шляхетну поведінку.",
+    "«Перша п’єса Фанні» — це сатира не лише на суспільство та мораль, але й на театральне мистецтво того часу та на конкретну критику, яку викликали твори Джорджа Бернарда Шоу. Персонажі театральних критиків створені на основі реальних критиків того часу, а інші твори Шоу вони зневажливо обговорюють. Спочатку її ставили, тримаючи авторство в таємниці, але глядачі та критики невдовзі впізнали в ній руку Шоу. Таємниця навколо авторства була гарною рекламою, і вона стала найтривалішою та найпопулярнішою роботою Шоу."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "george-bernard-shaw-candida",
    "version": 1,
