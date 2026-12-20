@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T19:25:26+00:00",
+ "generated_at": "2026-12-20T19:48:36+00:00",
  "books": [
+  {
+   "id": "h-rider-haggard-allan-quatermain-stories",
+   "version": 1,
+   "tag": "h-rider-haggard-allan-quatermain-stories-v1",
+   "fingerprint": "73a6cd2698d03127",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/h-rider-haggard-allan-quatermain-stories-v1",
+   "date": "2026-12-20T19:48:35Z",
+   "title": "Оповідання про Аллана Квотермейна",
+   "author": "Г. Райдер Гаґард",
+   "original": "H. Rider Haggard. Allan Quatermain Stories",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/h-rider-haggard/allan-quatermain-stories",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-rider-haggard-allan-quatermain-stories-v1/h-rider-haggard-allan-quatermain-stories.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "h-rider-haggard-allan-quatermain-stories.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-rider-haggard-allan-quatermain-stories-v1/h-rider-haggard-allan-quatermain-stories.uk.epub",
+     "size": 452281
+    },
+    {
+     "ext": "md",
+     "name": "h-rider-haggard-allan-quatermain-stories.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-rider-haggard-allan-quatermain-stories-v1/h-rider-haggard-allan-quatermain-stories.uk.md",
+     "size": 273417
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Опубліковані в різних журналах протягом сорока років, короткі оповідання Аллана Квотермейна занурюють читача в саме серце нещадних африканських джунглів. Ці короткі замальовки розповідають про різні пригоди титульного мисливця, розказані від його імені за вечерею або зі старих щоденників. Від буйволів до левів, від міжплемінних битв до шрамів і розповідей Квотермейна, які доводять, що він має мужність і влучний постріл, щоб подолати те, на що інші чоловіки ніколи б не наважилися."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "h-p-lovecraft-the-case-of-charles-dexter-ward",
    "version": 1,
