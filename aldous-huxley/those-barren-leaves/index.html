@@ -398,6 +398,7 @@ footer .brand-mini { flex-basis: 100%; text-align: center; font-size: 13px; } /*
 .toc-part { margin-top: 8px; font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
 .toc-more { margin-top: 10px; padding: 0; border: 0; background: none; color: var(--accent); font: inherit; cursor: pointer; min-height: 40px; }
 .read-hint { margin: 10px 0 0; font-size: 14px; color: var(--muted); max-width: 72ch; }
+.book-page-head .aka { margin: 6px 0 0; font-size: 14px; color: var(--muted); }
 footer nav { display: flex; flex-wrap: wrap; gap: 4px 18px; }
 footer nav a { display: inline-flex; align-items: center; gap: 5px; min-height: 44px; color: var(--muted); }
 footer nav a:hover { color: var(--accent); }
@@ -753,7 +754,7 @@ function sourceName(url) {
 
 function searchText(b) {
   const v = b.versions[0];
-  return norm([v.title, v.author, v.original, ...v.categories].join(" "));
+  return norm([v.title, v.author, v.original, ...v.categories, ...v.akaTitles, ...v.akaAuthors].join(" "));
 }
 
 /** Text with every occurrence of the query marked (case-insensitive, same length after norm). */
@@ -934,12 +935,20 @@ function bookInfo(b, q, card = false) {
 
 // A book's own page: on the left only its cover; on the right what the card says, the description, the files
 // and more books
+function akaText(v) {
+  const bits = [];
+  if (v.akaTitles.length) bits.push(`Трапляється також як ${v.akaTitles.map((t) => `«${t}»`).join(", ")}`);
+  if (v.akaAuthors.length) bits.push(`Автора пишуть також ${v.akaAuthors.join(", ")}`);
+  return bits.join(". ") + ".";
+}
+
 function bookPage(one) {
   const [v] = one.versions;
   const cover = one.versions.find((x) => x.cover)?.cover;
   const left = cover ? [el("article", { class: "book page-cover", id: one.id }, coverImage(cover.url, `Обкладинка: ${v.title}`))] : [];
   const head = bookInfo(one, "");
   head.className = "book-page-head";
+  if (v.akaTitles.length || v.akaAuthors.length) head.append(el("p", { class: "aka" }, akaText(v))); // as prerender.py's aka_text
   if (gone) head.append(el("p", { class: "mt-note gone", role: "status" },
     el("b", {}, `Розділ ${gone} зараз не відкривається онлайн.`),
     " Спробуйте трохи згодом або завантажте книжку в EPUB нижче."));
@@ -1055,6 +1064,8 @@ function fromCatalog(catalog) {
       reviewed: Number(b.reviewed) || 0, categories: (b.categories || []).map(String),
       complete: b.complete === true, reviewers: (b.reviewers || []).map(String),
       verse: b.verse === true, // a poem translated literally: the story, without rhyme and metre
+      // other names of the book and its author elsewhere («Принцеса і Курді»): on its page and found by search
+      akaTitles: (b.aka_titles || []).map(String), akaAuthors: (b.aka_authors || []).map(String),
       thanks: typeof b.thanks === "string" ? b.thanks : "",
       description: Array.isArray(b.description) ? b.description.map(String) : [],
       descriptionLang: typeof b.description_lang === "string" ? b.description_lang : "",
@@ -1513,7 +1524,7 @@ function showAuthors(q) {
       if (!slug) continue;
       const v = b.versions[0];
       const english = v.original.includes(". ") ? v.original.split(". ")[0] : "";
-      if (!norm(`${v.author} ${english} ${slug.replace(/-/g, " ")}`).includes(q)) continue;
+      if (!norm(`${v.author} ${english} ${slug.replace(/-/g, " ")} ${v.akaAuthors.join(" ")}`).includes(q)) continue;
       const a = found.get(slug) || { name: v.author || english || slug, n: 0 };
       a.n += 1;
       found.set(slug, a);
