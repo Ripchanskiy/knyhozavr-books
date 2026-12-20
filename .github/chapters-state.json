@@ -4850,6 +4850,15 @@
   "review": true,
   "tag": "h-g-wells-short-fiction-v1"
  },
+ "h-g-wells-the-history-of-mr-polly": {
+  "bytes": 1520279,
+  "chapters": 10,
+  "date": "2026-12-20",
+  "fingerprint": "b311400d0d209ecb",
+  "rel": "h-g-wells/the-history-of-mr-polly",
+  "review": true,
+  "tag": "h-g-wells-the-history-of-mr-polly-v1"
+ },
  "h-g-wells-the-wheels-of-chance": {
   "bytes": 1823480,
   "chapters": 26,
