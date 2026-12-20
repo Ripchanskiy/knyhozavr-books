@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T03:29:07+00:00",
+ "generated_at": "2026-12-20T03:59:48+00:00",
  "books": [
+  {
+   "id": "guy-boothby-a-bid-for-fortune",
+   "version": 1,
+   "tag": "guy-boothby-a-bid-for-fortune-v1",
+   "fingerprint": "ef449567e1c3d76c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/guy-boothby-a-bid-for-fortune-v1",
+   "date": "2026-12-20T03:59:47Z",
+   "title": "Ставка на удачу",
+   "author": "Гай Бутбі",
+   "original": "Guy Boothby. A Bid for Fortune",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/guy-boothby/a-bid-for-fortune",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/guy-boothby-a-bid-for-fortune-v1/guy-boothby-a-bid-for-fortune.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "guy-boothby-a-bid-for-fortune.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/guy-boothby-a-bid-for-fortune-v1/guy-boothby-a-bid-for-fortune.uk.epub",
+     "size": 588039
+    },
+    {
+     "ext": "md",
+     "name": "guy-boothby-a-bid-for-fortune.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/guy-boothby-a-bid-for-fortune-v1/guy-boothby-a-bid-for-fortune.uk.md",
+     "size": 803656
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Гай Ньюелл Бутбі, який народився в Аделаїді, був одним із найпопулярніших австралійських авторів кінця XIX — початку XX століття, написавши десятки романів сенсаційної белетристики.",
+    "«Битва за статки, або Помста доктора Ніколи» — це перший із п’яти романів серії, головним героєм якої є зловісний геній доктор Нікола, персонаж готичної зовнішності, якого зазвичай супроводжує великий чорний кіт, і який володіє гіпнотичними здібностями.",
+    "У цьому першому романі головним героєм є молодий австралієць Річард Гатеррас, який зробив невеликий статок на видобутку перлів на островах Торсдей. Маючи гроші в кишені, він вирішує подорожувати. Відвідавши Сідней перед відплиттям до Англії, він зустрічає та закохується в дочку колоніального секретаря Сильвестра Ветерелла. З розвитком сюжету з’ясовується, що Ветерелл потрапив у немилість до злого доктора Ніколи, який розробив підступний план, щоб змусити Ветерелла підкоритися його вимогам і віддати йому таємничий східний артефакт, який він здобув. Життя та свобода коханої Гатерраса опиняються під загрозою, коли план Ніколи набирає обертів, і Гатеррасу доводиться докласти чималих зусиль, щоб знайти та звільнити її.",
+    "Романи Бутбі, особливо книги про доктора Ніколу, мали значний популярний успіх, особливо в його рідній Австралії. Дослідження бібліотечних запозичень на початку XX століття показало, що твори Бутбі в Австралії майже так само часто брали, як твори Чарльза Дікенса та Генрі Райдера Гаґарда."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "guy-de-maupassant-pierre-and-jean-clara-bell",
    "version": 1,
