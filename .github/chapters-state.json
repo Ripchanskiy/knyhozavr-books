@@ -4598,6 +4598,15 @@
   "review": true,
   "tag": "gertrude-stein-three-lives-v1"
  },
+ "godfrey-r-benson-tracks-in-the-snow": {
+  "bytes": 1644635,
+  "chapters": 23,
+  "date": "2026-12-20",
+  "fingerprint": "2e0cb900afc69b14",
+  "rel": "godfrey-r-benson/tracks-in-the-snow",
+  "review": true,
+  "tag": "godfrey-r-benson-tracks-in-the-snow-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
