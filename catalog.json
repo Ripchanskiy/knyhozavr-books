@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T02:11:49+00:00",
+ "generated_at": "2026-12-20T02:13:57+00:00",
  "books": [
+  {
+   "id": "gustave-flaubert-salammbo-j-s-chartres",
+   "version": 1,
+   "tag": "gustave-flaubert-salammbo-j-s-chartres-v1",
+   "fingerprint": "4190f8ffa2963a1c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/gustave-flaubert-salammbo-j-s-chartres-v1",
+   "date": "2026-12-20T02:13:57Z",
+   "title": "Саламбо",
+   "author": "Ґюстав Флобер",
+   "original": "Gustave Flaubert. Salammbô",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/gustave-flaubert/salammbo/j-s-chartres",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/gustave-flaubert-salammbo-j-s-chartres-v1/gustave-flaubert-salammbo-j-s-chartres.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "gustave-flaubert-salammbo-j-s-chartres.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/gustave-flaubert-salammbo-j-s-chartres-v1/gustave-flaubert-salammbo-j-s-chartres.uk.epub",
+     "size": 725458
+    },
+    {
+     "ext": "md",
+     "name": "gustave-flaubert-salammbo-j-s-chartres.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/gustave-flaubert-salammbo-j-s-chartres-v1/gustave-flaubert-salammbo-j-s-chartres.uk.md",
+     "size": 971170
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Боротьба Карфагена — а точніше, боротьба його найманих вояків — проти ворогів у Першій Пунічній війні закінчилася успіхом. Але тепер найманці чекають на свою платню, а Карфаген не бажає або не може покрити свої борги. Обурені, найманці легко піддаються на заклики до повстання від двох своїх ватажків, кожен з яких має власні причини для нападу. Спендій утік з рабства в Карфагені й прагне завдати нищівного удару могутній державі, а Мато зачарований загадковою й неземною жрицею Саламбо.",
+    "Бачення Флобером Війни найманців загалом узгоджується з історичними джерелами, але ніколи не дозволяє точності завадити добрій історії. Хоча такі персонажі, як Мато, Спендій і Гамількар існували й добре задокументовані в джерелах, як-от «Історії» Полібія, Саламбо як персонаж, разом з її оточенням, дозволяє Флоберу змалювати більш чуттєвий погляд на карфагенські ритуали та розпусту. Він також не стримувався у своїх описах інтенсивного насильства як битв, так і жертв, яких вимагали боги.",
+    "«Саламбо» вийшла після «Пані Боварі» й ознаменувала відхід Флобера від попереднього стилю. Проте, це був черговий комерційний успіх, який призвів до нового захоплення французького суспільства місцем дії роману. З того часу історію неодноразово переробляли для різних медіа, а персонаж Саламбо навіть з’являється в класичному фільмі «Громадянин Кейн»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "georgette-heyer-these-old-shades",
    "version": 1,
