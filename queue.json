@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "guy-de-maupassant-short-fiction-various-translat",
-   "title": "Short Fiction",
-   "author": "Guy de Maupassant",
-   "percent": 99
-  },
-  {
    "id": "h-rider-haggard-when-the-world-shook",
    "title": "When the World Shook",
    "author": "H. Rider Haggard",
-   "percent": 85
+   "percent": 91
   },
   {
    "id": "harold-frederic-the-damnation-of-theron-ware",
    "title": "The Damnation of Theron Ware",
    "author": "Harold Frederic",
-   "percent": 43
+   "percent": 51
   },
   {
    "id": "harriet-e-wilson-our-nig",
    "title": "Our Nig",
    "author": "Harriet E. Wilson",
-   "percent": 3
-  }
- ],
- "next": [
+   "percent": 27
+  },
   {
    "id": "harry-harrison-planet-of-the-damned",
    "title": "Planet of the Damned",
-   "author": "Harry Harrison"
-  },
+   "author": "Harry Harrison",
+   "percent": 5
+  }
+ ],
+ "next": [
   {
    "id": "harry-harrison-short-fiction",
    "title": "Short Fiction",
@@ -177,8 +172,13 @@
    "id": "henry-wade-the-duke-of-yorks-steps",
    "title": "The Duke of York’s Steps",
    "author": "Henry Wade"
+  },
+  {
+   "id": "herbert-gorman-the-place-called-dagon",
+   "title": "The Place Called Dagon",
+   "author": "Herbert Gorman"
   }
  ],
- "waiting": 61,
- "generated_at": "2026-12-20T22:38:22+00:00"
+ "waiting": 60,
+ "generated_at": "2026-12-20T22:45:33+00:00"
 }
