@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T12:12:44+00:00",
+ "generated_at": "2026-12-20T12:45:11+00:00",
  "books": [
+  {
+   "id": "h-de-vere-stacpoole-the-blue-lagoon",
+   "version": 1,
+   "tag": "h-de-vere-stacpoole-the-blue-lagoon-v1",
+   "fingerprint": "401339668669ccb8",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/h-de-vere-stacpoole-the-blue-lagoon-v1",
+   "date": "2026-12-20T12:45:10Z",
+   "title": "Блакитна лагуна",
+   "author": "Г. де Вер Стакпул",
+   "original": "H. de Vere Stacpoole. The Blue Lagoon",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/h-de-vere-stacpoole/the-blue-lagoon",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-de-vere-stacpoole-the-blue-lagoon-v1/h-de-vere-stacpoole-the-blue-lagoon.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "h-de-vere-stacpoole-the-blue-lagoon.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-de-vere-stacpoole-the-blue-lagoon-v1/h-de-vere-stacpoole-the-blue-lagoon.uk.epub",
+     "size": 869580
+    },
+    {
+     "ext": "md",
+     "name": "h-de-vere-stacpoole-the-blue-lagoon.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-de-vere-stacpoole-the-blue-lagoon-v1/h-de-vere-stacpoole-the-blue-lagoon.uk.md",
+     "size": 574023
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Після корабельної аварії в Південній частині Тихого океану кузени Дік та Еммелін Лестрендж опиняються на безлюдному острові, на щастя, багатому на ресурси та красу природи. Завдяки порадам корабельного кухаря, єдиного іншого вцілілого, вони вчаться жити за рахунок того, що дає земля, відмовляючись від свого цивілізованого виховання та приймаючи більш примітивний спосіб життя. Звісно, разом із цим середовищем та його насолодами приходить безліч небезпек: від нападів тварин до небезпечної погоди, і, дорослішаючи, Дік та Еммелін відчувають на собі одну з найсильніших сил природи: кохання.",
+    "Натхненний безсонною ніччю, під час якої він розмірковував про первісну людину та її можливу реакцію на природні дива, Г. де Вер Стакпул написав і опублікував «Блакитну лагуну» в 1908 році, здобувши велику похвалу та визнання за чарівні описи однойменної лагуни, а також за розвиток характерів Діка та Еммелін, коли їхній роман розквітає. Ця любов не згасла: у десятиліття після публікації було створено два продовження та низку адаптацій для сцени та екрану."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "h-beam-piper-short-fiction",
    "version": 1,
