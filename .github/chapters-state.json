@@ -4805,6 +4805,15 @@
   "review": true,
   "tag": "h-c-mcneile-the-third-round-v1"
  },
+ "h-de-vere-stacpoole-the-blue-lagoon": {
+  "bytes": 2660029,
+  "chapters": 49,
+  "date": "2026-12-20",
+  "fingerprint": "401339668669ccb8",
+  "rel": "h-de-vere-stacpoole/the-blue-lagoon",
+  "review": true,
+  "tag": "h-de-vere-stacpoole-the-blue-lagoon-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
