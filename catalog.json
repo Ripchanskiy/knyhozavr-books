@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T18:26:10+00:00",
+ "generated_at": "2026-12-20T18:34:09+00:00",
  "books": [
+  {
+   "id": "h-g-wells-tono-bungay",
+   "version": 1,
+   "tag": "h-g-wells-tono-bungay-v1",
+   "fingerprint": "c6a748ead39d0902",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/h-g-wells-tono-bungay-v1",
+   "date": "2026-12-20T18:34:09Z",
+   "title": "Тоно-Бунгай",
+   "author": "Г. Дж. Веллс",
+   "original": "H. G. Wells. Tono-Bungay",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Сатира"
+   ],
+   "source": "https://standardebooks.org/ebooks/h-g-wells/tono-bungay",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-g-wells-tono-bungay-v1/h-g-wells-tono-bungay.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "h-g-wells-tono-bungay.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-g-wells-tono-bungay-v1/h-g-wells-tono-bungay.uk.epub",
+     "size": 1224725
+    },
+    {
+     "ext": "md",
+     "name": "h-g-wells-tono-bungay.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-g-wells-tono-bungay-v1/h-g-wells-tono-bungay.uk.md",
+     "size": 1338570
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Тоно-Бунгай», виданий 1909 року, — напівавтобіографічний роман Г. Дж. Веллса. Хоча в ньому є деякі фантастичні та абсурдистські елементи, це реалістичний роман, а не один із «наукових романів» Веллса.",
+    "Роман написаний від першої особи, від імені Джорджа Пондерево, сина економки у великому маєтку. Він відчуває свою неповноцінність, коли його виганяють після бійки з сином одного з аристократичних родичів власника, і відправляють жити до своїх бідних, але релігійно відданих родичів. Він не може терпіти чи погоджуватися з їхніми релігійними поглядами і повертається до матері, яка відправляє його жити до дядька, Едварда Пондерево, тоді місцевого фармацевта в невеликому містечку. Однак дядько Пондерево має великі плани і зрештою робить статки, продаючи шарлатанський запатентований лік, який він називає «Тоно-Бунгай». Джордж приєднується до нього в цій справі і сам стає багатим, зрештою звертаючи свої інтереси до нової науки аеронавтики. Тим часом схема «Тоно-Бунгай» надзвичайно розширюється і починає хилитися до власного краху.",
+    "Упродовж усього роману Джордж цинічно коментує класову систему Англії, ницість комерції та брехню в рекламі. Ми також стежимо за його нещасливим особистим життям, його нерозумним шлюбом, розлученням і, зрештою, відновленням зв’язку з жінкою, яку він кохав у дитинстві.",
+    "«Тоно-Бунгай» мав неоднозначний прийом після першої публікації, але згодом його почали вважати, можливо, найкращим реалістичним романом Веллса, з чим сам Веллс був згоден."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "h-g-wells-the-history-of-mr-polly",
    "version": 1,
