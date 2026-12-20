@@ -6,33 +6,28 @@
    "id": "guy-de-maupassant-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Guy de Maupassant",
-   "percent": 96
+   "percent": 99
   },
   {
    "id": "h-rider-haggard-when-the-world-shook",
    "title": "When the World Shook",
    "author": "H. Rider Haggard",
-   "percent": 54
-  },
-  {
-   "id": "hans-jakob-christoffel-von-grimmelshausen-the-ad",
-   "title": "The Adventurous Simplicissimus",
-   "author": "Hans Jakob Christoffel von Grimmelshausen",
-   "percent": 51
+   "percent": 85
   },
   {
    "id": "harold-frederic-the-damnation-of-theron-ware",
    "title": "The Damnation of Theron Ware",
    "author": "Harold Frederic",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 43
+  },
   {
    "id": "harriet-e-wilson-our-nig",
    "title": "Our Nig",
-   "author": "Harriet E. Wilson"
-  },
+   "author": "Harriet E. Wilson",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "harry-harrison-planet-of-the-damned",
    "title": "Planet of the Damned",
@@ -177,8 +172,13 @@
    "id": "henry-van-dyke-jr-the-house-of-rimmon",
    "title": "The House of Rimmon",
    "author": "Henry van Dyke Jr."
+  },
+  {
+   "id": "henry-wade-the-duke-of-yorks-steps",
+   "title": "The Duke of York’s Steps",
+   "author": "Henry Wade"
   }
  ],
- "waiting": 62,
- "generated_at": "2026-12-20T21:59:03+00:00"
+ "waiting": 61,
+ "generated_at": "2026-12-20T22:38:22+00:00"
 }
