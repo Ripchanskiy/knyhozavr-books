@@ -6,33 +6,28 @@
    "id": "gustave-flaubert-sentimental-education-m-walter",
    "title": "Sentimental Education",
    "author": "Gustave Flaubert",
-   "percent": 29
-  },
-  {
-   "id": "gustave-le-bon-the-crowd-t-fisher-unwin-ltd",
-   "title": "The Crowd",
-   "author": "Gustave Le Bon",
-   "percent": 9
+   "percent": 41
   },
   {
    "id": "guy-boothby-a-bid-for-fortune",
    "title": "A Bid for Fortune",
    "author": "Guy Boothby",
-   "percent": 3
+   "percent": 32
   },
   {
    "id": "guy-de-maupassant-pierre-and-jean-clara-bell",
    "title": "Pierre and Jean",
    "author": "Guy de Maupassant",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 42
+  },
   {
    "id": "guy-de-maupassant-short-fiction-various-translat",
    "title": "Short Fiction",
-   "author": "Guy de Maupassant"
-  },
+   "author": "Guy de Maupassant",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "h-beam-piper-four-day-planet",
    "title": "Four-Day Planet",
@@ -177,8 +172,13 @@
    "id": "h-rider-haggard-cleopatra",
    "title": "Cleopatra",
    "author": "H. Rider Haggard"
+  },
+  {
+   "id": "h-rider-haggard-maiwas-revenge",
+   "title": "Maiwa’s Revenge",
+   "author": "H. Rider Haggard"
   }
  ],
- "waiting": 97,
- "generated_at": "2026-12-20T02:14:09+00:00"
+ "waiting": 96,
+ "generated_at": "2026-12-20T02:45:29+00:00"
 }
