@@ -4913,6 +4913,15 @@
   "review": true,
   "tag": "h-p-lovecraft-at-the-mountains-of-madness-v1"
  },
+ "h-p-lovecraft-the-case-of-charles-dexter-ward": {
+  "bytes": 896468,
+  "chapters": 5,
+  "date": "2026-12-20",
+  "fingerprint": "f8499f686cc08240",
+  "rel": "h-p-lovecraft/the-case-of-charles-dexter-ward",
+  "review": true,
+  "tag": "h-p-lovecraft-the-case-of-charles-dexter-ward-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
