@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T20:27:08+00:00",
+ "generated_at": "2026-12-20T20:37:37+00:00",
  "books": [
+  {
+   "id": "h-rider-haggard-allan-quatermain",
+   "version": 1,
+   "tag": "h-rider-haggard-allan-quatermain-v1",
+   "fingerprint": "0f279fa8839b07af",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/h-rider-haggard-allan-quatermain-v1",
+   "date": "2026-12-20T20:37:37Z",
+   "title": "Алан Квотермейн",
+   "author": "Г. Райдер Гаґард",
+   "original": "H. Rider Haggard. Allan Quatermain",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/h-rider-haggard/allan-quatermain",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-rider-haggard-allan-quatermain-v1/h-rider-haggard-allan-quatermain.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "h-rider-haggard-allan-quatermain.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-rider-haggard-allan-quatermain-v1/h-rider-haggard-allan-quatermain.uk.epub",
+     "size": 803079
+    },
+    {
+     "ext": "md",
+     "name": "h-rider-haggard-allan-quatermain.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-rider-haggard-allan-quatermain-v1/h-rider-haggard-allan-quatermain.uk.md",
+     "size": 970009
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Алан Квотермейн, продовження «Копалень царя Соломона», вперше друкувався з продовженням у журналі «Longman’s Magazine» у Великій Британії, а згодом вийшов окремою книгою 1887 року. У ній ми бачимо головного героя, який знову зустрічається зі своїми супутниками, щоб вирушити до Африки у небезпечну та сповнену пригод подорож, аби знайти легендарне плем’я білошкірих людей — зу-венді. Відкривши їхню віддалену та ізольовану країну, Квотермейн і його команда втягуються у внутрішні справи племені, що виливається у запеклу та криваву громадянську війну."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "h-p-lovecraft-short-fiction",
    "version": 1,
