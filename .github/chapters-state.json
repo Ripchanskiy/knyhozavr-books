@@ -4742,6 +4742,15 @@
   "review": true,
   "tag": "h-beam-piper-the-cosmic-computer-v1"
  },
+ "h-beam-piper-uller-uprising": {
+  "bytes": 1481961,
+  "chapters": 17,
+  "date": "2026-12-20",
+  "fingerprint": "c1e2911c96e8c024",
+  "rel": "h-beam-piper/uller-uprising",
+  "review": true,
+  "tag": "h-beam-piper-uller-uprising-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
