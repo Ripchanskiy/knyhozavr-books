@@ -18,13 +18,13 @@
    "id": "gustave-le-bon-the-crowd-t-fisher-unwin-ltd",
    "title": "The Crowd",
    "author": "Gustave Le Bon",
-   "percent": 2
+   "percent": 3
   },
   {
    "id": "guy-boothby-a-bid-for-fortune",
    "title": "A Bid for Fortune",
    "author": "Guy Boothby",
-   "percent": 0
+   "percent": 1
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 98,
- "generated_at": "2026-12-20T02:11:34+00:00"
+ "generated_at": "2026-12-20T02:12:00+00:00"
 }
