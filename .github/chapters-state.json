@@ -4688,6 +4688,15 @@
   "review": true,
   "tag": "guy-de-maupassant-pierre-and-jean-clara-bell-v1"
  },
+ "h-beam-piper-four-day-planet": {
+  "bytes": 1605527,
+  "chapters": 20,
+  "date": "2026-12-20",
+  "fingerprint": "7565a83d6412e7c7",
+  "rel": "h-beam-piper/four-day-planet",
+  "review": true,
+  "tag": "h-beam-piper-four-day-planet-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
