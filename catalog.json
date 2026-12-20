@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T21:58:49+00:00",
+ "generated_at": "2026-12-20T22:38:06+00:00",
  "books": [
+  {
+   "id": "hans-jakob-christoffel-von-grimmelshausen-the-ad",
+   "version": 1,
+   "tag": "hans-jakob-christoffel-von-grimmelshausen-the-ad-v1",
+   "fingerprint": "97b8d2ab12173e66",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/hans-jakob-christoffel-von-grimmelshausen-the-ad-v1",
+   "date": "2026-12-20T22:38:06Z",
+   "title": "Пригоди Сімпліціссімуса",
+   "author": "Ганс Якоб Крістоффель фон Ґріммельсгаузен",
+   "original": "Hans Jakob Christoffel von Grimmelshausen. The Adventurous Simplicissimus",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/hans-jakob-christoffel-von-grimmelshausen/the-adventurous-simplicissimus/alfred-thomas-scrope-goodrick",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/hans-jakob-christoffel-von-grimmelshausen-the-ad-v1/hans-jakob-christoffel-von-grimmelshausen-the-ad.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "hans-jakob-christoffel-von-grimmelshausen-the-ad.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/hans-jakob-christoffel-von-grimmelshausen-the-ad-v1/hans-jakob-christoffel-von-grimmelshausen-the-ad.uk.epub",
+     "size": 1578388
+    },
+    {
+     "ext": "md",
+     "name": "hans-jakob-christoffel-von-grimmelshausen-the-ad.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/hans-jakob-christoffel-von-grimmelshausen-the-ad-v1/hans-jakob-christoffel-von-grimmelshausen-the-ad.uk.md",
+     "size": 1453923
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Жахи Тридцятилітньої війни ще не торкнулися життя юнака, який мешкав у Шпессарті в Німеччині XVII століття, але коли він випадково приводить загін ландскнехтів до родинної ферми, трапляється лихо, і він залишається бездомним, блукаючи лісом. Випадкова зустріч із відлюдником дарує йому ім’я — Симпліціус Симпліціссімус — і нове розуміння християнської віри; але цей відносний спокій — лише коротка передишка перед тим, як його знову втягують у широкий контекст війни, що триває. Тепер уже солдат, Симпліціссімус потрапляє з однієї пригоди в іншу, кожна з яких неймовірніша за попередню.",
+    "Виданий у 1668 та 1669 роках, «Пригоди Симпліціссімуса» залишив по собі тривалу спадщину як сатиричний пікарескний роман, так і як історичне згадування про несправедливості Тридцятилітньої війни. Ганс Якоб Крістоффель фон Ґріммельсгаузен був солдатом під час цього конфлікту, але в подальшому житті став магістратом, що дало йому можливість писати та розмірковувати про власний досвід — те, що також є ключовою частиною підходу самого Симпліціссімуса.",
+    "Ці історії протягом багатьох років отримували високу оцінку і навіть вважалися початком жанру пригодницького роману. Томас Манн був шанувальником його «мимовільної величі», а Йоганн Штраус адаптував цю історію в оперету.",
+    "1912 року, представлений тут, дещо своєрідний: Ґудрік, здається, просто вирішив не перекладати ті кілька частин, які вважав найбільш нудними або скандальними, і вилучив більшість шостої книги як «монотонну», за винятком додатка, що містить останні кілька розділів, у яких Симпліціссімус опиняється на незаселеному острові. Знадобилося ще п’ятдесят років, щоб було опубліковано нецензурований англійський переклад."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "h-rider-haggard-she",
    "version": 1,
