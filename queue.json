@@ -6,33 +6,28 @@
    "id": "guy-de-maupassant-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Guy de Maupassant",
-   "percent": 78
-  },
-  {
-   "id": "h-g-wells-tono-bungay",
-   "title": "Tono-Bungay",
-   "author": "H. G. Wells",
-   "percent": 95
+   "percent": 79
   },
   {
    "id": "h-m-tomlinson-gallions-reach",
    "title": "Gallions Reach",
    "author": "H. M. Tomlinson",
-   "percent": 22
+   "percent": 33
   },
   {
    "id": "h-p-lovecraft-at-the-mountains-of-madness",
    "title": "At the Mountains of Madness",
    "author": "H. P. Lovecraft",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 25
+  },
   {
    "id": "h-p-lovecraft-short-fiction",
    "title": "Short Fiction",
-   "author": "H. P. Lovecraft"
-  },
+   "author": "H. P. Lovecraft",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "h-p-lovecraft-the-case-of-charles-dexter-ward",
    "title": "The Case of Charles Dexter Ward",
@@ -177,8 +172,13 @@
    "id": "henry-james-the-turn-of-the-screw",
    "title": "The Turn of the Screw",
    "author": "Henry James"
+  },
+  {
+   "id": "henry-james-the-wings-of-the-dove",
+   "title": "The Wings of the Dove",
+   "author": "Henry James"
   }
  ],
- "waiting": 72,
- "generated_at": "2026-12-20T18:26:28+00:00"
+ "waiting": 71,
+ "generated_at": "2026-12-20T18:34:21+00:00"
 }
