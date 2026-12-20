@@ -4787,6 +4787,15 @@
   "review": true,
   "tag": "h-c-mcneile-the-final-count-v1"
  },
+ "h-c-mcneile-the-third-round": {
+  "bytes": 1735384,
+  "chapters": 13,
+  "date": "2026-12-20",
+  "fingerprint": "caf12183e828f140",
+  "rel": "h-c-mcneile/the-third-round",
+  "review": true,
+  "tag": "h-c-mcneile-the-third-round-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
