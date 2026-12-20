@@ -6,33 +6,28 @@
    "id": "guy-de-maupassant-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Guy de Maupassant",
-   "percent": 89
+   "percent": 90
   },
   {
    "id": "h-rider-haggard-cleopatra",
    "title": "Cleopatra",
    "author": "H. Rider Haggard",
-   "percent": 54
-  },
-  {
-   "id": "h-rider-haggard-maiwas-revenge",
-   "title": "Maiwa’s Revenge",
-   "author": "H. Rider Haggard",
-   "percent": 44
+   "percent": 70
   },
   {
    "id": "h-rider-haggard-she",
    "title": "She",
    "author": "H. Rider Haggard",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 19
+  },
   {
    "id": "h-rider-haggard-when-the-world-shook",
    "title": "When the World Shook",
-   "author": "H. Rider Haggard"
-  },
+   "author": "H. Rider Haggard",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "hans-jakob-christoffel-von-grimmelshausen-the-ad",
    "title": "The Adventurous Simplicissimus",
@@ -177,8 +172,13 @@
    "id": "henry-seton-merriman-the-sowers",
    "title": "The Sowers",
    "author": "Henry Seton Merriman"
+  },
+  {
+   "id": "henry-seton-merriman-the-vultures",
+   "title": "The Vultures",
+   "author": "Henry Seton Merriman"
   }
  ],
- "waiting": 65,
- "generated_at": "2026-12-20T20:37:50+00:00"
+ "waiting": 64,
+ "generated_at": "2026-12-20T20:52:00+00:00"
 }
