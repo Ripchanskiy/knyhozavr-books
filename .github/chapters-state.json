@@ -4778,6 +4778,15 @@
   "review": true,
   "tag": "h-c-mcneile-the-black-gang-v1"
  },
+ "h-c-mcneile-the-final-count": {
+  "bytes": 1700208,
+  "chapters": 14,
+  "date": "2026-12-20",
+  "fingerprint": "fb542a8d8674b5d9",
+  "rel": "h-c-mcneile/the-final-count",
+  "review": true,
+  "tag": "h-c-mcneile-the-final-count-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
