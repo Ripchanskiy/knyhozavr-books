@@ -6,33 +6,28 @@
    "id": "guy-de-maupassant-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Guy de Maupassant",
-   "percent": 30
+   "percent": 34
   },
   {
    "id": "h-beam-piper-short-fiction",
    "title": "Short Fiction",
    "author": "H. Beam Piper",
-   "percent": 52
-  },
-  {
-   "id": "h-c-mcneile-bulldog-drummond",
-   "title": "Bulldog Drummond",
-   "author": "H. C. McNeile",
-   "percent": 66
+   "percent": 62
   },
   {
    "id": "h-c-mcneile-the-black-gang",
    "title": "The Black Gang",
    "author": "H. C. McNeile",
+   "percent": 44
+  },
+  {
+   "id": "h-c-mcneile-the-final-count",
+   "title": "The Final Count",
+   "author": "H. C. McNeile",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "h-c-mcneile-the-final-count",
-   "title": "The Final Count",
-   "author": "H. C. McNeile"
-  },
   {
    "id": "h-c-mcneile-the-third-round",
    "title": "The Third Round",
@@ -177,8 +172,13 @@
    "id": "helen-keller-the-story-of-my-life",
    "title": "The Story of My Life",
    "author": "Helen Keller"
+  },
+  {
+   "id": "henrik-ibsen-ghosts-william-archer",
+   "title": "Ghosts",
+   "author": "Henrik Ibsen"
   }
  ],
- "waiting": 86,
- "generated_at": "2026-12-20T08:52:47+00:00"
+ "waiting": 85,
+ "generated_at": "2026-12-20T09:32:35+00:00"
 }
