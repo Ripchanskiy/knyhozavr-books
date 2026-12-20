@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T23:43:56+00:00",
+ "generated_at": "2026-12-20T23:55:19+00:00",
  "books": [
+  {
+   "id": "harry-harrison-short-fiction",
+   "version": 1,
+   "tag": "harry-harrison-short-fiction-v1",
+   "fingerprint": "c0723eb8c0c82d37",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/harry-harrison-short-fiction-v1",
+   "date": "2026-12-20T23:55:19Z",
+   "title": "Коротка проза",
+   "author": "Гаррі Гаррісон",
+   "original": "Harry Harrison. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика",
+    "Оповідання"
+   ],
+   "source": "https://standardebooks.org/ebooks/harry-harrison/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/harry-harrison-short-fiction-v1/harry-harrison-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "harry-harrison-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/harry-harrison-short-fiction-v1/harry-harrison-short-fiction.uk.epub",
+     "size": 842594
+    },
+    {
+     "ext": "md",
+     "name": "harry-harrison-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/harry-harrison-short-fiction-v1/harry-harrison-short-fiction.uk.md",
+     "size": 465099
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Гаррі Гаррісон був автором наукової фантастики з довгою кар’єрою, що тривала з 1950-х років і до початку двадцять першого століття. Його романи та оповідання поєднують наукову фантастику й пригодницький жанр, завжди з акцентом на персонажах, а не на технологіях. Любов Гаррісона до жанру спонукала його написати понад сто оповідань і п’ятдесят романів, а також попрацювати редактором антологій і автором історії наукової фантастики.",
+    "Часто теми, які досліджує Гаррісон, добре знайомі: історії про роботів, зв’язаних внутрішніми законами («Оксамитова рукавичка», «Рука закону»), суспільні зміни як наука («К-фактор») і паралельні всесвіти («Земля внизу»). Але саме його герої, зі своїм швидким мисленням і неконформістською мораллю, опиняються в центрі уваги.",
+    "У цій збірці представлені короткі оповідання Гаррісона, які наразі відомо, що перейшли до суспільного надбання в США, розташовані в порядку публікації, за винятком «Щура з нержавіючої сталі» та «Не на своєму місці лінкора», які пізніше були об’єднані, щоб стати основою роману «Щур з нержавіючої сталі»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "harry-harrison-planet-of-the-damned",
    "version": 1,
