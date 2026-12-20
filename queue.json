@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "gustave-flaubert-sentimental-education-m-walter",
-   "title": "Sentimental Education",
-   "author": "Gustave Flaubert",
-   "percent": 97
-  },
-  {
    "id": "guy-de-maupassant-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Guy de Maupassant",
-   "percent": 12
+   "percent": 13
   },
   {
    "id": "h-beam-piper-murder-in-the-gunroom",
    "title": "Murder in the Gunroom",
    "author": "H. Beam Piper",
-   "percent": 53
+   "percent": 63
   },
   {
    "id": "h-beam-piper-short-fiction",
    "title": "Short Fiction",
    "author": "H. Beam Piper",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 2
+  },
   {
    "id": "h-beam-piper-space-viking",
    "title": "Space Viking",
-   "author": "H. Beam Piper"
-  },
+   "author": "H. Beam Piper",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "h-beam-piper-the-cosmic-computer",
    "title": "The Cosmic Computer",
@@ -177,8 +172,13 @@
    "id": "harold-frederic-the-damnation-of-theron-ware",
    "title": "The Damnation of Theron Ware",
    "author": "Harold Frederic"
+  },
+  {
+   "id": "harriet-e-wilson-our-nig",
+   "title": "Our Nig",
+   "author": "Harriet E. Wilson"
   }
  ],
- "waiting": 92,
- "generated_at": "2026-12-20T05:14:44+00:00"
+ "waiting": 91,
+ "generated_at": "2026-12-20T05:22:19+00:00"
 }
