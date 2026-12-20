@@ -4859,6 +4859,15 @@
   "review": true,
   "tag": "h-g-wells-the-wonderful-visit-v1"
  },
+ "h-g-wells-the-world-set-free": {
+  "bytes": 1295384,
+  "chapters": 7,
+  "date": "2026-12-20",
+  "fingerprint": "70092dc6304767a0",
+  "rel": "h-g-wells/the-world-set-free",
+  "review": true,
+  "tag": "h-g-wells-the-world-set-free-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
