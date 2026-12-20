@@ -6,33 +6,28 @@
    "id": "guy-de-maupassant-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Guy de Maupassant",
-   "percent": 77
+   "percent": 78
   },
   {
    "id": "h-g-wells-tono-bungay",
    "title": "Tono-Bungay",
    "author": "H. G. Wells",
-   "percent": 84
-  },
-  {
-   "id": "h-g-wells-the-history-of-mr-polly",
-   "title": "The History of Mr. Polly",
-   "author": "H. G. Wells",
-   "percent": 86
+   "percent": 95
   },
   {
    "id": "h-m-tomlinson-gallions-reach",
    "title": "Gallions Reach",
    "author": "H. M. Tomlinson",
+   "percent": 22
+  },
+  {
+   "id": "h-p-lovecraft-at-the-mountains-of-madness",
+   "title": "At the Mountains of Madness",
+   "author": "H. P. Lovecraft",
    "percent": 2
   }
  ],
  "next": [
-  {
-   "id": "h-p-lovecraft-at-the-mountains-of-madness",
-   "title": "At the Mountains of Madness",
-   "author": "H. P. Lovecraft"
-  },
   {
    "id": "h-p-lovecraft-short-fiction",
    "title": "Short Fiction",
@@ -177,8 +172,13 @@
    "id": "henry-james-the-portrait-of-a-lady",
    "title": "The Portrait of a Lady",
    "author": "Henry James"
+  },
+  {
+   "id": "henry-james-the-turn-of-the-screw",
+   "title": "The Turn of the Screw",
+   "author": "Henry James"
   }
  ],
- "waiting": 73,
- "generated_at": "2026-12-20T18:10:40+00:00"
+ "waiting": 72,
+ "generated_at": "2026-12-20T18:26:28+00:00"
 }
