@@ -6,33 +6,28 @@
    "id": "guy-de-maupassant-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Guy de Maupassant",
-   "percent": 43
+   "percent": 46
   },
   {
    "id": "h-beam-piper-short-fiction",
    "title": "Short Fiction",
    "author": "H. Beam Piper",
-   "percent": 88
-  },
-  {
-   "id": "h-c-mcneile-the-third-round",
-   "title": "The Third Round",
-   "author": "H. C. McNeile",
-   "percent": 56
+   "percent": 99
   },
   {
    "id": "h-de-vere-stacpoole-the-blue-lagoon",
    "title": "The Blue Lagoon",
    "author": "H. de Vere Stacpoole",
+   "percent": 52
+  },
+  {
+   "id": "h-g-wells-in-the-days-of-the-comet",
+   "title": "In the Days of the Comet",
+   "author": "H. G. Wells",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "h-g-wells-in-the-days-of-the-comet",
-   "title": "In the Days of the Comet",
-   "author": "H. G. Wells"
-  },
   {
    "id": "h-g-wells-kipps",
    "title": "Kipps",
@@ -177,8 +172,13 @@
    "id": "henry-adams-democracy",
    "title": "Democracy",
    "author": "Henry Adams"
+  },
+  {
+   "id": "henry-blake-fuller-bertram-copes-year",
+   "title": "Bertram Cope’s Year",
+   "author": "Henry Blake Fuller"
   }
  ],
- "waiting": 83,
- "generated_at": "2026-12-20T11:21:00+00:00"
+ "waiting": 82,
+ "generated_at": "2026-12-20T12:05:35+00:00"
 }
