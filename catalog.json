@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T05:14:32+00:00",
+ "generated_at": "2026-12-20T05:22:07+00:00",
  "books": [
+  {
+   "id": "gustave-flaubert-sentimental-education-m-walter",
+   "version": 1,
+   "tag": "gustave-flaubert-sentimental-education-m-walter-v1",
+   "fingerprint": "9af0b49f28a225eb",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/gustave-flaubert-sentimental-education-m-walter-v1",
+   "date": "2026-12-20T05:22:06Z",
+   "title": "Виховання почуттів",
+   "author": "Ґюстав Флобер",
+   "original": "Gustave Flaubert. Sentimental Education",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/gustave-flaubert/sentimental-education/m-walter-dunne",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/gustave-flaubert-sentimental-education-m-walter-v1/gustave-flaubert-sentimental-education-m-walter.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "gustave-flaubert-sentimental-education-m-walter.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/gustave-flaubert-sentimental-education-m-walter-v1/gustave-flaubert-sentimental-education-m-walter.uk.epub",
+     "size": 1040882
+    },
+    {
+     "ext": "md",
+     "name": "gustave-flaubert-sentimental-education-m-walter.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/gustave-flaubert-sentimental-education-m-walter-v1/gustave-flaubert-sentimental-education-m-walter.uk.md",
+     "size": 1571575
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Молодий Фредерік Моро вирушає до Парижа, щоб розпочати кар’єру, маючи рекомендаційного листа до банкіра та адресу друга. Але коли його знайомство не вдається, він опиняється в крамниці артдилера Жака Арну, де зустрічає дружину Арну. Так починається романтичне одержимість Фредеріка старшою, недосяжною мадам Арну, одержимість, що розгортається на тлі барвистого калейдоскопа персонажів і революції 1848 року.",
+    "Хоча «Виховання почуттів» і залишається переважно в тіні «Мадам Боварі», цей роман отримав схвальні відгуки від таких авторів, як Жорж Санд та Еміль Золя. Фредеріка, якого вважають прототипом самого Флобера, можна назвати своєрідним антигероєм у тому сенсі, що його персонаж не викликає симпатії та є пасивним; таким чином, роман насправді рухається вперед завдяки другорядним персонажам, яких безліч і які представляють широкий спектр особистостей і соціальних класів. Флобер використовує їх, щоб проілюструвати своє бачення характеру та моральної сутності свого покоління."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "h-beam-piper-little-fuzzy",
    "version": 1,
