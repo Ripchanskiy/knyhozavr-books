@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T09:32:23+00:00",
+ "generated_at": "2026-12-20T10:25:18+00:00",
  "books": [
+  {
+   "id": "h-c-mcneile-the-black-gang",
+   "version": 1,
+   "tag": "h-c-mcneile-the-black-gang-v1",
+   "fingerprint": "ca54486ec095edbe",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/h-c-mcneile-the-black-gang-v1",
+   "date": "2026-12-20T10:25:17Z",
+   "title": "Чорна банда",
+   "author": "Г. К. Макнейл",
+   "original": "H. C. McNeile. The Black Gang",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/h-c-mcneile/the-black-gang",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-c-mcneile-the-black-gang-v1/h-c-mcneile-the-black-gang.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "h-c-mcneile-the-black-gang.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-c-mcneile-the-black-gang-v1/h-c-mcneile-the-black-gang.uk.epub",
+     "size": 642652
+    },
+    {
+     "ext": "md",
+     "name": "h-c-mcneile-the-black-gang.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-c-mcneile-the-black-gang-v1/h-c-mcneile-the-black-gang.uk.md",
+     "size": 730197
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Щойно переживши жахи Першої світової війни, Велика Британія стикається з новою, підступнішою загрозою: по всій країні таємні групи радикалів здійснюють акти саботажу та терору, маючи за мету спричинити комуністичну революцію в Британії. Але ці терористи стикаються з новим жахом, оскільки їхні плани зриваються, їхні зустрічі розганяються, а їхніх членів викрадають — усе це таємнича банда чоловіків, одягнених у чорне. Хто стоїть за так званою «Чорною бандою»? Терористи не мають жодного уявлення, як і Скотланд-Ярд чи преса. Чи може лідером бути герой війни, а нині джентльмен-детектив Г’ю «Бульдог» Драммонд, який продовжує боротьбу зі своїм заклятим ворогом Карлом Петерсоном?"
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "h-c-mcneile-bulldog-drummond",
    "version": 1,
