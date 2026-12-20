@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T00:03:01+00:00",
+ "generated_at": "2026-12-20T00:30:41+00:00",
  "books": [
+  {
+   "id": "gregory-of-nyssa-on-the-making-of-man-william-mo",
+   "version": 1,
+   "tag": "gregory-of-nyssa-on-the-making-of-man-william-mo-v1",
+   "fingerprint": "1fddb581a3a27f87",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/gregory-of-nyssa-on-the-making-of-man-william-mo-v1",
+   "date": "2026-12-20T00:30:41Z",
+   "title": "Про створення людини",
+   "author": "Григорій Ніський",
+   "original": "Gregory of Nyssa. On the Making of Man",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Релігія"
+   ],
+   "source": "https://standardebooks.org/ebooks/gregory-of-nyssa/on-the-making-of-man/william-moore_henry-austin-wilson",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/gregory-of-nyssa-on-the-making-of-man-william-mo-v1/gregory-of-nyssa-on-the-making-of-man-william-mo.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "gregory-of-nyssa-on-the-making-of-man-william-mo.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/gregory-of-nyssa-on-the-making-of-man-william-mo-v1/gregory-of-nyssa-on-the-making-of-man-william-mo.uk.epub",
+     "size": 719962
+    },
+    {
+     "ext": "md",
+     "name": "gregory-of-nyssa-on-the-making-of-man-william-mo.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/gregory-of-nyssa-on-the-making-of-man-william-mo-v1/gregory-of-nyssa-on-the-making-of-man-william-mo.uk.md",
+     "size": 368067
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Про створення людини — це ранній трактат з теологічної антропології, галузі християнського богослов’я, яка досліджує людську природу у зв’язку з Богом. У трактаті єпископ і теолог IV століття Григорій Ніський тлумачить розповідь про створення, що міститься в перших трьох розділах Книги Буття. Зокрема, він роз’яснює вірш Буття 1:27, текстову основу християнського вчення про образ Божий (тобто те, що людство створене за образом Божим). Він стверджує, що, будучи створеними за подобою божественного суверенітету, люди мають властиву гідність. Ця подібність до Бога полягає в здатності людства володіти богоподібними чеснотами, такими як чистота і свобода від пристрастей. Щоб спростувати протилежні християнські та нехристиянські погляди на людську природу, Григорій розмірковує про зв’язок душі з тілом, стверджуючи, що ні тіло, ні душа не передували одне одному, а що обидва були створені одночасно. Він також обґрунтовує можливість універсального відновлення творіння до досконалості (суперечливе вчення, відоме як апокатастасис) на основі скінченності зла."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "godfrey-r-benson-tracks-in-the-snow",
    "version": 1,
