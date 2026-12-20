@@ -4661,6 +4661,15 @@
   "review": true,
   "tag": "gustave-flaubert-short-fiction-m-walter-dunne-v1"
  },
+ "gustave-le-bon-the-crowd-t-fisher-unwin-ltd": {
+  "bytes": 1428318,
+  "chapters": 16,
+  "date": "2026-12-20",
+  "fingerprint": "ebdc236a0d01b293",
+  "rel": "gustave-le-bon/the-crowd",
+  "review": true,
+  "tag": "gustave-le-bon-the-crowd-t-fisher-unwin-ltd-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
