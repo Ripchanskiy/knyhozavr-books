@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T23:07:44+00:00",
+ "generated_at": "2026-12-20T23:30:59+00:00",
  "books": [
+  {
+   "id": "harold-frederic-the-damnation-of-theron-ware",
+   "version": 1,
+   "tag": "harold-frederic-the-damnation-of-theron-ware-v1",
+   "fingerprint": "cdb8f619c68c297a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/harold-frederic-the-damnation-of-theron-ware-v1",
+   "date": "2026-12-20T23:30:58Z",
+   "title": "Загибель Терона Вера",
+   "author": "Гарольд Фредерік",
+   "original": "Harold Frederic. The Damnation of Theron Ware",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/harold-frederic/the-damnation-of-theron-ware",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/harold-frederic-the-damnation-of-theron-ware-v1/harold-frederic-the-damnation-of-theron-ware.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "harold-frederic-the-damnation-of-theron-ware.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/harold-frederic-the-damnation-of-theron-ware-v1/harold-frederic-the-damnation-of-theron-ware.uk.epub",
+     "size": 900048
+    },
+    {
+     "ext": "md",
+     "name": "harold-frederic-the-damnation-of-theron-ware.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/harold-frederic-the-damnation-of-theron-ware-v1/harold-frederic-the-damnation-of-theron-ware.uk.md",
+     "size": 1132485
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Терон Вейр — молодий методистський пастор, вихований у суворих релігійних традиціях і без особливої світської освіти. На початку своєї кар’єри його швидко перепризначають до парафії в Октавіусі, маленькому містечку в Адірондаках. Коли Вейр і його дружина влаштовуються на нових місцях у провінційній Америці, він знайомиться з Селією, юною дівчиною, захопленою музикою, поезією та літературою, і швидко опиняється в боротьбі як із плотською спокусою, так і зі світом досвіду за межами релігії.",
+    "«Засудження Терона Вейра» (видана у Великій Британії під назвою «Осяяння») — найвідоміший роман Фредеріка. Його реалістичний стиль — Фредерік змалював вигаданий Октавіус за зразком Ютики, штат Нью-Йорк — створює багатогранний портрет релігійного життя в маленьких містечках Америки тієї епохи. Книга була сприйнята дуже позитивно, ставши п’ятою за популярністю в США 1896 року, а такі видання, як «Чикаго триб’юн», заявляли, що «це книга, яку повинен прочитати кожен, хто хоче брати участь у популярних літературних дискусіях». Вона отримала літературні алюзії у творах, як-от «Головна вулиця»; подібно до «Головної вулиці», «Засудження Терона Вейра» висміює життя в маленьких містечках, але, на відміну від «Головної вулиці», її основна увага зосереджена на релігії. Вона також отримала згадку від Френсіса Скотта Фіцджеральда, який у листі написав, що колись вважав її найкращим американським романом."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "harriet-e-wilson-our-nig",
    "version": 1,
