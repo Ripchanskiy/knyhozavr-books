@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T12:45:11+00:00",
+ "generated_at": "2026-12-20T13:26:07+00:00",
  "books": [
+  {
+   "id": "h-g-wells-in-the-days-of-the-comet",
+   "version": 1,
+   "tag": "h-g-wells-in-the-days-of-the-comet-v1",
+   "fingerprint": "84a686ce35e22e11",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/h-g-wells-in-the-days-of-the-comet-v1",
+   "date": "2026-12-20T13:26:07Z",
+   "title": "За часів комети",
+   "author": "Г. Дж. Веллс",
+   "original": "H. G. Wells. In the Days of the Comet",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/h-g-wells/in-the-days-of-the-comet",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-g-wells-in-the-days-of-the-comet-v1/h-g-wells-in-the-days-of-the-comet.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "h-g-wells-in-the-days-of-the-comet.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-g-wells-in-the-days-of-the-comet-v1/h-g-wells-in-the-days-of-the-comet.uk.epub",
+     "size": 671036
+    },
+    {
+     "ext": "md",
+     "name": "h-g-wells-in-the-days-of-the-comet.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-g-wells-in-the-days-of-the-comet-v1/h-g-wells-in-the-days-of-the-comet.uk.md",
+     "size": 796703
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У дні комети, вперше опублікована 1906 року, є одним із «наукових романів» Герберта Веллса. Хоча це, безумовно, науково-фантастичний твір, оскільки в ньому йдеться про зіткнення величезної комети із Землею, він має більший, ніж зазвичай, акцент на типових для Веллса соціальних коментарях і критиці.",
+    "Основна історія подана як мемуари, які пише старий чоловік у вежі. Вона починається з розповіді про молодого чоловіка, нещасливого в коханні. Докладно описано похмурі умови праці та соціальні умови кінця ХІХ століття. Після зіткнення з кометою, ефекти зелених випарів, які вона розповсюджує, стають центральними пунктами сюжету другої та третьої частин. Вони якимось чином змінюють людську свідомість у такий спосіб, що люди одразу ж усвідомлюють як вади своєї попередньої поведінки, так і нерівність суспільних структур. З цією новою свідомістю людство починає переробляти світ.",
+    "Публікація «У дні комети» викликала певний шок і скандал, оскільки вона завершується схваленням ідеї поліамурних стосунків, де оповідач перебуває у щасливих відносинах із чотирма партнерами. Навіть прогресивне Фабіанське товариство, одним із перших членів якого був Веллс, було обурене кінцівкою книги."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "h-de-vere-stacpoole-the-blue-lagoon",
    "version": 1,
