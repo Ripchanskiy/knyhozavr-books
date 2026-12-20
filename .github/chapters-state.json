@@ -4724,6 +4724,15 @@
   "review": true,
   "tag": "h-beam-piper-murder-in-the-gunroom-v1"
  },
+ "h-beam-piper-space-viking": {
+  "bytes": 2042896,
+  "chapters": 27,
+  "date": "2026-12-20",
+  "fingerprint": "1bbf6e1444bbfd40",
+  "rel": "h-beam-piper/space-viking",
+  "review": true,
+  "tag": "h-beam-piper-space-viking-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
