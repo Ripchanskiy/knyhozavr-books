@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T18:10:29+00:00",
+ "generated_at": "2026-12-20T18:26:10+00:00",
  "books": [
+  {
+   "id": "h-g-wells-the-history-of-mr-polly",
+   "version": 1,
+   "tag": "h-g-wells-the-history-of-mr-polly-v1",
+   "fingerprint": "b311400d0d209ecb",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/h-g-wells-the-history-of-mr-polly-v1",
+   "date": "2026-12-20T18:26:09Z",
+   "title": "Історія містера Поллі",
+   "author": "Г. Дж. Веллс",
+   "original": "H. G. Wells. The History of Mr. Polly",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/h-g-wells/the-history-of-mr-polly",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-g-wells-the-history-of-mr-polly-v1/h-g-wells-the-history-of-mr-polly.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "h-g-wells-the-history-of-mr-polly.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-g-wells-the-history-of-mr-polly-v1/h-g-wells-the-history-of-mr-polly.uk.epub",
+     "size": 797697
+    },
+    {
+     "ext": "md",
+     "name": "h-g-wells-the-history-of-mr-polly.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-g-wells-the-history-of-mr-polly-v1/h-g-wells-the-history-of-mr-polly.uk.md",
+     "size": 699379
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Цей твір Г. Дж. Веллса вперше було опубліковано 1910 року. На відміну від ранніх науково-фантастичних творів Веллса, як-от «Машина часу», це комічний роман, дія якого розгортається у звичайному світі пізньої вікторіанської та ранньої едвардіанської Англії. Попри не надто щасливу життєву історію містера Полі, це весела книжка, пожвавлювана винахідливим ставленням Полі до англійської мови.",
+    "Коли Альфреду Полі виповнюється лише сім років, помирає його мати, і його виховують батько та сувора тітка. Він отримує посередню освіту і в ранньому підлітковому віці починає працювати помічником у крамниці тканин. З роками він дедалі більше розчаровується у своїй професії, але вже запізно щось змінювати. Зрештою помирає його батько і залишає йому спадок, якого може вистачити, щоб відкрити власну справу. Він відкриває власну крамницю в невеликому містечку і випадково одружується з нещасливою жінкою. Бізнес не приносить прибутку, і в середньому віці, нещасний та з розладом шлунку, містер Полі вигадує спосіб покінчити зі своїми проблемами. Однак, усе йде не за планом і призводить до несподіваного результату.",
+    "У пізніших творах Веллса часто виявляється його пристрасть до соціальних реформ. Тут ця пристрасть менш очевидна, проте він демонструє своє співчуття до людей середнього класу, вихованих, як містер Полі, з поганою освітою і загнаних або в безперспективні роботи, або в збиткові роздрібні підприємства.",
+    "«Історія містера Полі» була добре сприйнята критиками на час публікації, а згодом була екранізована у вигляді фільму та двох різних телесеріалів BBC."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "h-g-wells-short-fiction",
    "version": 1,
