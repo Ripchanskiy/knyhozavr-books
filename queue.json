@@ -6,33 +6,28 @@
    "id": "guy-de-maupassant-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Guy de Maupassant",
-   "percent": 81
-  },
-  {
-   "id": "h-m-tomlinson-gallions-reach",
-   "title": "Gallions Reach",
-   "author": "H. M. Tomlinson",
-   "percent": 69
+   "percent": 83
   },
   {
    "id": "h-p-lovecraft-short-fiction",
    "title": "Short Fiction",
    "author": "H. P. Lovecraft",
-   "percent": 25
+   "percent": 45
   },
   {
    "id": "h-p-lovecraft-the-case-of-charles-dexter-ward",
    "title": "The Case of Charles Dexter Ward",
    "author": "H. P. Lovecraft",
-   "percent": 3
-  }
- ],
- "next": [
+   "percent": 98
+  },
   {
    "id": "h-rider-haggard-allan-quatermain",
    "title": "Allan Quatermain",
-   "author": "H. Rider Haggard"
-  },
+   "author": "H. Rider Haggard",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "h-rider-haggard-allan-quatermain-stories",
    "title": "Allan Quatermain Stories",
@@ -177,8 +172,13 @@
    "id": "henry-james-washington-square",
    "title": "Washington Square",
    "author": "Henry James"
+  },
+  {
+   "id": "henry-kuttner-short-fiction",
+   "title": "Short Fiction",
+   "author": "Henry Kuttner"
   }
  ],
- "waiting": 70,
- "generated_at": "2026-12-20T19:00:56+00:00"
+ "waiting": 69,
+ "generated_at": "2026-12-20T19:24:38+00:00"
 }
