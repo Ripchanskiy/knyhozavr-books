@@ -4760,6 +4760,15 @@
   "review": true,
   "tag": "h-c-bailey-call-mr-fortune-v1"
  },
+ "h-c-mcneile-bulldog-drummond": {
+  "bytes": 1818482,
+  "chapters": 14,
+  "date": "2026-12-20",
+  "fingerprint": "b05e2cf7680eb734",
+  "rel": "h-c-mcneile/bulldog-drummond",
+  "review": true,
+  "tag": "h-c-mcneile-bulldog-drummond-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
