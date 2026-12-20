@@ -6,33 +6,28 @@
    "id": "guy-de-maupassant-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Guy de Maupassant",
-   "percent": 50
-  },
-  {
-   "id": "h-g-wells-in-the-days-of-the-comet",
-   "title": "In the Days of the Comet",
-   "author": "H. G. Wells",
-   "percent": 49
+   "percent": 53
   },
   {
    "id": "h-g-wells-kipps",
    "title": "Kipps",
    "author": "H. G. Wells",
-   "percent": 22
+   "percent": 49
   },
   {
    "id": "h-g-wells-mr-britling-sees-it-through",
    "title": "Mr. Britling Sees It Through",
    "author": "H. G. Wells",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 30
+  },
   {
    "id": "h-g-wells-short-fiction",
    "title": "Short Fiction",
-   "author": "H. G. Wells"
-  },
+   "author": "H. G. Wells",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "h-g-wells-the-wheels-of-chance",
    "title": "The Wheels of Chance",
@@ -177,8 +172,13 @@
    "id": "henry-david-thoreau-essays",
    "title": "Essays",
    "author": "Henry David Thoreau"
+  },
+  {
+   "id": "henry-david-thoreau-walden",
+   "title": "Walden",
+   "author": "Henry David Thoreau"
   }
  ],
- "waiting": 80,
- "generated_at": "2026-12-20T12:45:26+00:00"
+ "waiting": 79,
+ "generated_at": "2026-12-20T13:26:24+00:00"
 }
