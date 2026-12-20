@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T10:25:18+00:00",
+ "generated_at": "2026-12-20T11:20:48+00:00",
  "books": [
+  {
+   "id": "h-c-mcneile-the-final-count",
+   "version": 1,
+   "tag": "h-c-mcneile-the-final-count-v1",
+   "fingerprint": "fb542a8d8674b5d9",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/h-c-mcneile-the-final-count-v1",
+   "date": "2026-12-20T11:20:48Z",
+   "title": "Останній рахунок",
+   "author": "Г. К. Макнейл",
+   "original": "H. C. McNeile. The Final Count",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/h-c-mcneile/the-final-count",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-c-mcneile-the-final-count-v1/h-c-mcneile-the-final-count.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "h-c-mcneile-the-final-count.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-c-mcneile-the-final-count-v1/h-c-mcneile-the-final-count.uk.epub",
+     "size": 453525
+    },
+    {
+     "ext": "md",
+     "name": "h-c-mcneile-the-final-count.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-c-mcneile-the-final-count-v1/h-c-mcneile-the-final-count.uk.md",
+     "size": 712092
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Хімік Робін Ґонт вважає, що відкрив ключ до тривалого світового миру — у вигляді жахливого отруйного газу, який він щойно вдосконалив. Ґонт певен, що як тільки британський уряд отримає формулу, жодна держава не наважиться розпочати війну, побоюючись наслідків. Але Ґонт зникає, перш ніж встигає передати формулу, і люди починають гинути — жертви якогось невідомого отруєння.",
+    "Не минає багато часу, як до справи береться Бульдог Драммонд — і не минає багато часу, як він розуміє, що за викраденнями та вбивствами стоїть його заклятий ворог Карл Петерсон. Це призводить до фінальної сутички, гідної фільму про Бонда, коли герой і злий геній стикаються на борту гігантського дирижабля, завантаженого смертоносним токсином."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "h-c-mcneile-the-black-gang",
    "version": 1,
