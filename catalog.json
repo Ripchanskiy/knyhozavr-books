@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T22:45:18+00:00",
+ "generated_at": "2026-12-20T22:57:45+00:00",
  "books": [
+  {
+   "id": "h-rider-haggard-when-the-world-shook",
+   "version": 1,
+   "tag": "h-rider-haggard-when-the-world-shook-v1",
+   "fingerprint": "ad7d3c247db99103",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/h-rider-haggard-when-the-world-shook-v1",
+   "date": "2026-12-20T22:57:45Z",
+   "title": "Коли здригнувся світ",
+   "author": "Г. Райдер Гаґард",
+   "original": "H. Rider Haggard. When the World Shook",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/h-rider-haggard/when-the-world-shook",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-rider-haggard-when-the-world-shook-v1/h-rider-haggard-when-the-world-shook.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "h-rider-haggard-when-the-world-shook.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-rider-haggard-when-the-world-shook-v1/h-rider-haggard-when-the-world-shook.uk.epub",
+     "size": 873898
+    },
+    {
+     "ext": "md",
+     "name": "h-rider-haggard-when-the-world-shook.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-rider-haggard-when-the-world-shook-v1/h-rider-haggard-when-the-world-shook.uk.md",
+     "size": 1108006
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Коли світ захитався розповідає історію Гамфрі Арбутнота, автора пригодницьких оповідань, та смертної обіцянки його дружини, що вони знову зустрінуться.",
+    "Арбутнот разом зі своїми друзями Біклі та Бастіном вирушає в Тихий океан, де вони одразу потрапляють у шторм і покидають корабель. Коли вони прокидаються, то опиняються на острові Орофена, де розгнівають місцевих жителів і незабаром змушені тікати після приголомшливого відкриття."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "guy-de-maupassant-short-fiction-various-translat",
    "version": 1,
