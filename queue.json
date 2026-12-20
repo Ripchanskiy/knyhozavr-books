@@ -6,33 +6,28 @@
    "id": "guy-de-maupassant-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Guy de Maupassant",
-   "percent": 61
+   "percent": 65
   },
   {
    "id": "h-g-wells-short-fiction",
    "title": "Short Fiction",
    "author": "H. G. Wells",
-   "percent": 34
-  },
-  {
-   "id": "h-g-wells-the-wheels-of-chance",
-   "title": "The Wheels of Chance",
-   "author": "H. G. Wells",
-   "percent": 28
+   "percent": 51
   },
   {
    "id": "h-g-wells-the-wonderful-visit",
    "title": "The Wonderful Visit",
    "author": "H. G. Wells",
+   "percent": 74
+  },
+  {
+   "id": "h-g-wells-the-world-set-free",
+   "title": "The World Set Free",
+   "author": "H. G. Wells",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "h-g-wells-the-world-set-free",
-   "title": "The World Set Free",
-   "author": "H. G. Wells"
-  },
   {
    "id": "h-g-wells-tono-bungay",
    "title": "Tono-Bungay",
@@ -177,8 +172,13 @@
    "id": "henry-george-progress-and-poverty",
    "title": "Progress and Poverty",
    "author": "Henry George"
+  },
+  {
+   "id": "henry-handel-richardson-the-getting-of-wisdom",
+   "title": "The Getting of Wisdom",
+   "author": "Henry Handel Richardson"
   }
  ],
- "waiting": 77,
- "generated_at": "2026-12-20T15:03:04+00:00"
+ "waiting": 76,
+ "generated_at": "2026-12-20T15:50:19+00:00"
 }
