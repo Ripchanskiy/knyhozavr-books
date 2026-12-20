@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T00:57:33+00:00",
+ "generated_at": "2026-12-20T01:28:51+00:00",
  "books": [
+  {
+   "id": "grazia-deledda-after-the-divorce-maria-hornor-la",
+   "version": 1,
+   "tag": "grazia-deledda-after-the-divorce-maria-hornor-la-v1",
+   "fingerprint": "def769ca1bcd877d",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/grazia-deledda-after-the-divorce-maria-hornor-la-v1",
+   "date": "2026-12-20T01:28:50Z",
+   "title": "Після розлучення",
+   "author": "Грація Деледда",
+   "original": "Grazia Deledda. After the Divorce",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/grazia-deledda/after-the-divorce/maria-hornor-lansdale",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/grazia-deledda-after-the-divorce-maria-hornor-la-v1/grazia-deledda-after-the-divorce-maria-hornor-la.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "grazia-deledda-after-the-divorce-maria-hornor-la.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/grazia-deledda-after-the-divorce-maria-hornor-la-v1/grazia-deledda-after-the-divorce-maria-hornor-la.uk.epub",
+     "size": 751428
+    },
+    {
+     "ext": "md",
+     "name": "grazia-deledda-after-the-divorce-maria-hornor-la.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/grazia-deledda-after-the-divorce-maria-hornor-la-v1/grazia-deledda-after-the-divorce-maria-hornor-la.uk.md",
+     "size": 729656
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Джованна та Костантіно Ледда — щасливе молоде подружжя з Сардинії, яке живе задоволеним сільським життям зі своєю маленькою дитиною та великою родиною. Але після того, як Костантіно помилково засуджують за вбивство свого дядька та ув’язнюють, збідніла Джованна неохоче розлучається з ним згідно з нещодавно прийнятим законом про розлучення та виходить заміж за Бронту Деяса, заможного, але жорстокого п’яницю, який завжди жадав її. Переживаючи існування рабині в цьому новому шлюбі, а також зневагу громади, яка називає її «дружиною з двома чоловіками», згорьована Джованна несподівано зустрічається з озлобленим Костантіно після його виправдання та дострокового звільнення з в’язниці, і вони відновлюють свої тепер уже незаконні стосунки.",
+    "Дослідження лицемірства, спокути та людського порушення надприродного порядку, який невблаганно відновлює себе, «Після розлучення» розгортається в ізольованому суспільстві з давніми релігійними коренями, що бореться з вторгненням сучасних, світських соціальних норм і є одним із перших серйозних творів, на яких базується літературна репутація Ґрації Деледди. Деледда — перша італійська жінка, яка отримала Нобелівську премію з літератури, — критикувала соціальні норми своєї рідної Сардинії через веристські зображення боротьби нижчих класів, у які вона вплітала елементи власних особистих трагедій."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "graham-greene-the-man-within",
    "version": 1,
