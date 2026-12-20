@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T22:38:06+00:00",
+ "generated_at": "2026-12-20T22:45:18+00:00",
  "books": [
+  {
+   "id": "guy-de-maupassant-short-fiction-various-translat",
+   "version": 1,
+   "tag": "guy-de-maupassant-short-fiction-various-translat-v1",
+   "fingerprint": "13baa129276dc795",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/guy-de-maupassant-short-fiction-various-translat-v1",
+   "date": "2026-12-20T22:45:17Z",
+   "title": "Коротка проза",
+   "author": "Гі де Мопассан",
+   "original": "Guy de Maupassant. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Оповідання"
+   ],
+   "source": "https://standardebooks.org/ebooks/guy-de-maupassant/short-fiction/various-translators",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/guy-de-maupassant-short-fiction-various-translat-v1/guy-de-maupassant-short-fiction-various-translat.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "guy-de-maupassant-short-fiction-various-translat.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/guy-de-maupassant-short-fiction-various-translat-v1/guy-de-maupassant-short-fiction-various-translat.uk.epub",
+     "size": 3362852
+    },
+    {
+     "ext": "md",
+     "name": "guy-de-maupassant-short-fiction-various-translat.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/guy-de-maupassant-short-fiction-various-translat-v1/guy-de-maupassant-short-fiction-various-translat.uk.md",
+     "size": 7513559
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Ґі де Мопассан вважається одним із найвидатніших письменників у царині короткого оповідання. За трохи більше ніж десятиліття він створив майже триста оповідань, багато з яких («Куля», «Маленький солдат») вважаються класикою жанру.",
+    "Як протеже Флобера та сучасник Золя, Мопассан був одним із перших практиків натуралізму, і його оповідання часто відображають суворий, безжальний погляд, характерний для цього руху. Жорстокість — щодо жінок, внаслідок війни або просто як прояв ницості людства — є спільною темою. Проте такі оповідання, як «Біля ліжка» та «Сільські суди», свідчать про те, що він мав і почуття гумору. Але незалежно від теми, те, що вирізняє оповідання Мопассана, — це його безпомилкова здатність змальовувати деталі місця дії та учасників так, що читач відчуває себе частиною подій.",
+    "Це видання містить усі оповідання Мопассана, які відомо, що були перекладені англійською мовою, включно з п’ятьма, що не з’являлися в жодній іншій англомовній збірці. Воно не містить шістдесяти шести так званих «фальшивих» Мопассанів, оповідань, які приписувалися Мопассану, але не були ним написані, і які з’явилися в кількох англійських збірках на початку двадцятого століття."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "hans-jakob-christoffel-von-grimmelshausen-the-ad",
    "version": 1,
