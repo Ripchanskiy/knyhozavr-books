@@ -6,33 +6,28 @@
    "id": "gustave-flaubert-sentimental-education-m-walter",
    "title": "Sentimental Education",
    "author": "Gustave Flaubert",
-   "percent": 57
-  },
-  {
-   "id": "guy-boothby-a-bid-for-fortune",
-   "title": "A Bid for Fortune",
-   "author": "Guy Boothby",
-   "percent": 72
+   "percent": 69
   },
   {
    "id": "guy-de-maupassant-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Guy de Maupassant",
-   "percent": 4
+   "percent": 6
   },
   {
    "id": "h-beam-piper-four-day-planet",
    "title": "Four-Day Planet",
    "author": "H. Beam Piper",
+   "percent": 48
+  },
+  {
+   "id": "h-beam-piper-little-fuzzy",
+   "title": "Little Fuzzy",
+   "author": "H. Beam Piper",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "h-beam-piper-little-fuzzy",
-   "title": "Little Fuzzy",
-   "author": "H. Beam Piper"
-  },
   {
    "id": "h-beam-piper-murder-in-the-gunroom",
    "title": "Murder in the Gunroom",
@@ -177,8 +172,13 @@
    "id": "h-rider-haggard-she",
    "title": "She",
    "author": "H. Rider Haggard"
+  },
+  {
+   "id": "h-rider-haggard-when-the-world-shook",
+   "title": "When the World Shook",
+   "author": "H. Rider Haggard"
   }
  ],
- "waiting": 95,
- "generated_at": "2026-12-20T03:29:19+00:00"
+ "waiting": 94,
+ "generated_at": "2026-12-20T04:00:01+00:00"
 }
