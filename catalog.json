@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T13:53:57+00:00",
+ "generated_at": "2026-12-20T14:44:06+00:00",
  "books": [
+  {
+   "id": "h-g-wells-kipps",
+   "version": 1,
+   "tag": "h-g-wells-kipps-v1",
+   "fingerprint": "18ae2ab549fb4602",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/h-g-wells-kipps-v1",
+   "date": "2026-12-20T14:44:06Z",
+   "title": "Кіпс",
+   "author": "Г. Дж. Веллс",
+   "original": "H. G. Wells. Kipps",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/h-g-wells/kipps",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-g-wells-kipps-v1/h-g-wells-kipps.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "h-g-wells-kipps.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-g-wells-kipps-v1/h-g-wells-kipps.uk.epub",
+     "size": 772375
+    },
+    {
+     "ext": "md",
+     "name": "h-g-wells-kipps.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-g-wells-kipps-v1/h-g-wells-kipps.uk.md",
+     "size": 1093379
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Кіпс — це історія про Артура «Арті» Кіпса, незаконнонародженого сироту, вихованого тіткою та дядьком на південному узбережжі Англії в містечку Нью-Ромні. Кіпс закохується в сусідську дівчину Анну Порнік, але незабаром втрачає з нею зв’язок, коли починає навчання в крамниці тканин у портовому містечку Фолкстоун. Після п’яної ночі з новим другом Чітерлоу, драматургом-початківцем, Кіпс дізнається, що має успадкувати будинок і значний дохід від свого діда. Кіпс тоді намагається зрозуміти, що означає його новознайдене багатство з точки зору його місця в суспільстві та особистого життя.",
+    "Хоча сьогодні Г. Дж. Веллс найбільше відомий своїми «науковими романами», такими як «Машина часу» та «Острів доктора Моро», сам Веллс вважав «Кіпса» своїм улюбленим твором. Веллс тісно співпрацював (а дехто каже, що дошкуляв) своєму видавцеві Macmillan, щоб використовувати креативні рекламні схеми, і завдяки дешевому виданню продажі зросли до понад 200 000 примірників протягом перших двох десятиліть публікації. Саме в цей період його попередні футуристичні твори стали більш доступними та популярними серед американської аудиторії."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "h-g-wells-in-the-days-of-the-comet",
    "version": 1,
