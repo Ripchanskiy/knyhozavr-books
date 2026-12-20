@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T23:55:19+00:00",
+ "generated_at": "2026-12-20T23:56:21+00:00",
  "books": [
+  {
+   "id": "harry-harrison-the-stainless-steel-rat",
+   "version": 1,
+   "tag": "harry-harrison-the-stainless-steel-rat-v1",
+   "fingerprint": "1ce1823f5e8fcf3a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/harry-harrison-the-stainless-steel-rat-v1",
+   "date": "2026-12-20T23:56:21Z",
+   "title": "Щур зі сталі",
+   "author": "Гаррі Гаррісон",
+   "original": "Harry Harrison. The Stainless Steel Rat",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/harry-harrison/the-stainless-steel-rat",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/harry-harrison-the-stainless-steel-rat-v1/harry-harrison-the-stainless-steel-rat.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "harry-harrison-the-stainless-steel-rat.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/harry-harrison-the-stainless-steel-rat-v1/harry-harrison-the-stainless-steel-rat.uk.epub",
+     "size": 739286
+    },
+    {
+     "ext": "md",
+     "name": "harry-harrison-the-stainless-steel-rat.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/harry-harrison-the-stainless-steel-rat-v1/harry-harrison-the-stainless-steel-rat.uk.md",
+     "size": 501532
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Джеймс «Слизький Джим» діГріз — злочинець у галактиці, де злочинність майже викорінено. Його власними словами, він — пацюк у панелях суспільства, а тепер, коли суспільство складається з феробетону та нержавіючої сталі, лише пацюк з нержавіючої сталі може знайти шпарини. Попри нюх на вигідні справи та здорову параноїдальну інстинктивну обережність, удача Джіма мусить колись закінчитися, — і коли це стається, йому пропонують не тюремну камеру, а роботу у Спеціальному Корпусі.",
+    "«Пацюк з нержавіючої сталі» — складений роман, створений на основі двох попередніх оповідань для журналу «Astounding», — перший у довгій серії книг Гаррі Гаррісона, головним героєм яких є антигерой. Він ніколи не буває менш захопливим, з поворотами та несподіванками на кожному кроці. Окрім дванадцяти романів і додаткових оповідань, «Пацюк з нержавіючої сталі» з’являвся в численних коміксах та іграх протягом багатьох років і став найвідомішим персонажем Гаррісона."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "harry-harrison-short-fiction",
    "version": 1,
