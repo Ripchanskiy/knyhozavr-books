@@ -4553,6 +4553,15 @@
   "review": true,
   "tag": "georgette-heyer-the-black-moth-v1"
  },
+ "georgette-heyer-the-great-roxhythe": {
+  "bytes": 3763275,
+  "chapters": 49,
+  "date": "2026-12-20",
+  "fingerprint": "0ab71bca8c13861b",
+  "rel": "georgette-heyer/the-great-roxhythe",
+  "review": true,
+  "tag": "georgette-heyer-the-great-roxhythe-v1"
+ },
  "georgette-heyer-the-masqueraders": {
   "bytes": 2612018,
   "chapters": 32,
