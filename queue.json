@@ -6,25 +6,25 @@
    "id": "guy-de-maupassant-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Guy de Maupassant",
-   "percent": 67
+   "percent": 68
   },
   {
    "id": "h-g-wells-short-fiction",
    "title": "Short Fiction",
    "author": "H. G. Wells",
-   "percent": 57
+   "percent": 63
   },
   {
    "id": "h-g-wells-the-world-set-free",
    "title": "The World Set Free",
    "author": "H. G. Wells",
-   "percent": 33
+   "percent": 68
   },
   {
    "id": "h-g-wells-tono-bungay",
    "title": "Tono-Bungay",
    "author": "H. G. Wells",
-   "percent": 0
+   "percent": 12
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 75,
- "generated_at": "2026-12-20T16:07:49+00:00"
+ "generated_at": "2026-12-20T16:25:55+00:00"
 }
