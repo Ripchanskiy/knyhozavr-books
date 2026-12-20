@@ -6,33 +6,28 @@
    "id": "guy-de-maupassant-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Guy de Maupassant",
-   "percent": 85
-  },
-  {
-   "id": "h-p-lovecraft-short-fiction",
-   "title": "Short Fiction",
-   "author": "H. P. Lovecraft",
-   "percent": 66
+   "percent": 88
   },
   {
    "id": "h-rider-haggard-allan-quatermain",
    "title": "Allan Quatermain",
    "author": "H. Rider Haggard",
-   "percent": 34
+   "percent": 86
   },
   {
    "id": "h-rider-haggard-cleopatra",
    "title": "Cleopatra",
    "author": "H. Rider Haggard",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 42
+  },
   {
    "id": "h-rider-haggard-maiwas-revenge",
    "title": "Maiwa’s Revenge",
-   "author": "H. Rider Haggard"
-  },
+   "author": "H. Rider Haggard",
+   "percent": 4
+  }
+ ],
+ "next": [
   {
    "id": "h-rider-haggard-she",
    "title": "She",
@@ -177,8 +172,13 @@
    "id": "henry-seton-merriman-barlasch-of-the-guard",
    "title": "Barlasch of the Guard",
    "author": "Henry Seton Merriman"
+  },
+  {
+   "id": "henry-seton-merriman-suspense",
+   "title": "Suspense",
+   "author": "Henry Seton Merriman"
   }
  ],
- "waiting": 67,
- "generated_at": "2026-12-20T19:48:47+00:00"
+ "waiting": 66,
+ "generated_at": "2026-12-20T20:27:21+00:00"
 }
