@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T18:34:09+00:00",
+ "generated_at": "2026-12-20T19:00:43+00:00",
  "books": [
+  {
+   "id": "h-p-lovecraft-at-the-mountains-of-madness",
+   "version": 1,
+   "tag": "h-p-lovecraft-at-the-mountains-of-madness-v1",
+   "fingerprint": "6f29103b5781340d",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/h-p-lovecraft-at-the-mountains-of-madness-v1",
+   "date": "2026-12-20T19:00:43Z",
+   "title": "У горах божевілля",
+   "author": "Г. Ф. Лавкрафт",
+   "original": "H. P. Lovecraft. At the Mountains of Madness",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі",
+    "Жахи"
+   ],
+   "source": "https://standardebooks.org/ebooks/h-p-lovecraft/at-the-mountains-of-madness",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-p-lovecraft-at-the-mountains-of-madness-v1/h-p-lovecraft-at-the-mountains-of-madness.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "h-p-lovecraft-at-the-mountains-of-madness.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-p-lovecraft-at-the-mountains-of-madness-v1/h-p-lovecraft-at-the-mountains-of-madness.uk.epub",
+     "size": 602115
+    },
+    {
+     "ext": "md",
+     "name": "h-p-lovecraft-at-the-mountains-of-madness.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-p-lovecraft-at-the-mountains-of-madness-v1/h-p-lovecraft-at-the-mountains-of-madness.uk.md",
+     "size": 440924
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Доктор Вільям Даєр з університету Міскатонік Нової Англії розповідає про свій досвід під час антарктичної експедиції, яка привела його до дивних, величезних гір у глибині замерзлого континенту, де ховаються долюдські жахи, згадані лише в езотеричних томах.",
+    "Відображаючи зацікавленість Г. Ф. Лавкрафта Антарктидою — континентом, який у 1930-х роках ще був дуже невідомим, — ця історія дає детальний опис геології та історії всесвіту Лавкрафта. Сухий, науковий текст поступово стає більш напруженим, коли експедиція відкриває все більше й більше космічних жахів, якими прославився Лавкрафт.",
+    "Надихаючись «Артуром Гордоном Пимом» Едгара Аллана По та геологічними відкриттями свого часу, а також спираючись на світ, створений у попередніх творах, «У горах безумства» розгортає історію, яка відповідає природному відчуттю таємниці, викликаному замерзлим і незаселеним найпівденнішим континентом."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "h-g-wells-tono-bungay",
    "version": 1,
