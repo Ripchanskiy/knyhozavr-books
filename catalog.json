@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T01:28:51+00:00",
+ "generated_at": "2026-12-20T02:11:20+00:00",
  "books": [
+  {
+   "id": "gustave-flaubert-short-fiction-m-walter-dunne",
+   "version": 1,
+   "tag": "gustave-flaubert-short-fiction-m-walter-dunne-v1",
+   "fingerprint": "ca9995377e8be6b9",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/gustave-flaubert-short-fiction-m-walter-dunne-v1",
+   "date": "2026-12-20T02:11:20Z",
+   "title": "Коротка проза",
+   "author": "Ґюстав Флобер",
+   "original": "Gustave Flaubert. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/gustave-flaubert/short-fiction/m-walter-dunne",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/gustave-flaubert-short-fiction-m-walter-dunne-v1/gustave-flaubert-short-fiction-m-walter-dunne.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "gustave-flaubert-short-fiction-m-walter-dunne.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/gustave-flaubert-short-fiction-m-walter-dunne-v1/gustave-flaubert-short-fiction-m-walter-dunne.uk.epub",
+     "size": 681365
+    },
+    {
+     "ext": "md",
+     "name": "gustave-flaubert-short-fiction-m-walter-dunne.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/gustave-flaubert-short-fiction-m-walter-dunne-v1/gustave-flaubert-short-fiction-m-walter-dunne.uk.md",
+     "size": 360451
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Ґюстав Флобер був впливовим романістом, який мав риси як романтика, так і реаліста. Оповідання в цій збірці демонструють цю дихотомію.",
+    "Перше оповідання, «Танець смерті», Флобер написав, коли йому було лише 17 років. Воно написане у формі п’єси — хоча іноді його називають прозовим віршем — і містить розмову між Смертю, Сатаною та Нероном. «Легенда про святого Юліана Гостинника» — це історія про Юліана Гостинника, чоловіка, який має деякі спільні риси з Едіпом; «Проста душа» розповідає історію служниці на ім’я Фелісіте; а насамкінець «Іродіада» переповідає історію про обезголовлення святого Івана Хрестителя."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "grazia-deledda-after-the-divorce-maria-hornor-la",
    "version": 1,
