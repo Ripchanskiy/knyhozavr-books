@@ -6,33 +6,28 @@
    "id": "guy-de-maupassant-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Guy de Maupassant",
-   "percent": 29
+   "percent": 30
   },
   {
    "id": "h-beam-piper-short-fiction",
    "title": "Short Fiction",
    "author": "H. Beam Piper",
-   "percent": 49
-  },
-  {
-   "id": "h-c-bailey-call-mr-fortune",
-   "title": "Call Mr. Fortune",
-   "author": "H. C. Bailey",
-   "percent": 89
+   "percent": 52
   },
   {
    "id": "h-c-mcneile-bulldog-drummond",
    "title": "Bulldog Drummond",
    "author": "H. C. McNeile",
-   "percent": 56
-  }
- ],
- "next": [
+   "percent": 66
+  },
   {
    "id": "h-c-mcneile-the-black-gang",
    "title": "The Black Gang",
-   "author": "H. C. McNeile"
-  },
+   "author": "H. C. McNeile",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "h-c-mcneile-the-final-count",
    "title": "The Final Count",
@@ -177,8 +172,13 @@
    "id": "heinrich-kramer-malleus-maleficarum-montague-sum",
    "title": "Malleus Maleficarum",
    "author": "Heinrich Kramer"
+  },
+  {
+   "id": "helen-keller-the-story-of-my-life",
+   "title": "The Story of My Life",
+   "author": "Helen Keller"
   }
  ],
- "waiting": 87,
- "generated_at": "2026-12-20T08:40:47+00:00"
+ "waiting": 86,
+ "generated_at": "2026-12-20T08:52:47+00:00"
 }
