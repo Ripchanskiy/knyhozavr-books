@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "h-rider-haggard-when-the-world-shook",
-   "title": "When the World Shook",
-   "author": "H. Rider Haggard",
-   "percent": 91
-  },
-  {
    "id": "harold-frederic-the-damnation-of-theron-ware",
    "title": "The Damnation of Theron Ware",
    "author": "Harold Frederic",
-   "percent": 51
+   "percent": 64
   },
   {
    "id": "harriet-e-wilson-our-nig",
    "title": "Our Nig",
    "author": "Harriet E. Wilson",
-   "percent": 27
+   "percent": 69
   },
   {
    "id": "harry-harrison-planet-of-the-damned",
    "title": "Planet of the Damned",
    "author": "Harry Harrison",
-   "percent": 5
-  }
- ],
- "next": [
+   "percent": 25
+  },
   {
    "id": "harry-harrison-short-fiction",
    "title": "Short Fiction",
-   "author": "Harry Harrison"
-  },
+   "author": "Harry Harrison",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "harry-harrison-the-stainless-steel-rat",
    "title": "The Stainless Steel Rat",
@@ -177,8 +172,13 @@
    "id": "herbert-gorman-the-place-called-dagon",
    "title": "The Place Called Dagon",
    "author": "Herbert Gorman"
+  },
+  {
+   "id": "herman-melville-short-fiction",
+   "title": "Short Fiction",
+   "author": "Herman Melville"
   }
  ],
- "waiting": 60,
- "generated_at": "2026-12-20T22:45:33+00:00"
+ "waiting": 59,
+ "generated_at": "2026-12-20T22:58:01+00:00"
 }
