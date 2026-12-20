@@ -4769,6 +4769,15 @@
   "review": true,
   "tag": "h-c-mcneile-bulldog-drummond-v1"
  },
+ "h-c-mcneile-the-black-gang": {
+  "bytes": 1848920,
+  "chapters": 18,
+  "date": "2026-12-20",
+  "fingerprint": "ca54486ec095edbe",
+  "rel": "h-c-mcneile/the-black-gang",
+  "review": true,
+  "tag": "h-c-mcneile-the-black-gang-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
