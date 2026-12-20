@@ -4895,6 +4895,15 @@
   "review": true,
   "tag": "h-g-wells-tono-bungay-v1"
  },
+ "h-p-lovecraft-at-the-mountains-of-madness": {
+  "bytes": 1111155,
+  "chapters": 12,
+  "date": "2026-12-20",
+  "fingerprint": "6f29103b5781340d",
+  "rel": "h-p-lovecraft/at-the-mountains-of-madness",
+  "review": true,
+  "tag": "h-p-lovecraft-at-the-mountains-of-madness-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
