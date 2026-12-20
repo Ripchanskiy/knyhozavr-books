@@ -6,33 +6,28 @@
    "id": "guy-de-maupassant-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Guy de Maupassant",
-   "percent": 60
-  },
-  {
-   "id": "h-g-wells-mr-britling-sees-it-through",
-   "title": "Mr. Britling Sees It Through",
-   "author": "H. G. Wells",
-   "percent": 87
+   "percent": 61
   },
   {
    "id": "h-g-wells-short-fiction",
    "title": "Short Fiction",
    "author": "H. G. Wells",
-   "percent": 28
+   "percent": 34
   },
   {
    "id": "h-g-wells-the-wheels-of-chance",
    "title": "The Wheels of Chance",
    "author": "H. G. Wells",
+   "percent": 28
+  },
+  {
+   "id": "h-g-wells-the-wonderful-visit",
+   "title": "The Wonderful Visit",
+   "author": "H. G. Wells",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "h-g-wells-the-wonderful-visit",
-   "title": "The Wonderful Visit",
-   "author": "H. G. Wells"
-  },
   {
    "id": "h-g-wells-the-world-set-free",
    "title": "The World Set Free",
@@ -177,8 +172,13 @@
    "id": "henry-fielding-the-history-of-tom-jones-a-foundl",
    "title": "The History of Tom Jones, a Foundling",
    "author": "Henry Fielding"
+  },
+  {
+   "id": "henry-george-progress-and-poverty",
+   "title": "Progress and Poverty",
+   "author": "Henry George"
   }
  ],
- "waiting": 78,
- "generated_at": "2026-12-20T14:44:22+00:00"
+ "waiting": 77,
+ "generated_at": "2026-12-20T15:03:04+00:00"
 }
