@@ -6,33 +6,28 @@
    "id": "georgette-heyer-these-old-shades",
    "title": "These Old Shades",
    "author": "Georgette Heyer",
-   "percent": 62
-  },
-  {
-   "id": "graham-greene-the-man-within",
-   "title": "The Man Within",
-   "author": "Graham Greene",
-   "percent": 66
+   "percent": 72
   },
   {
    "id": "grazia-deledda-after-the-divorce-maria-hornor-la",
    "title": "After the Divorce",
    "author": "Grazia Deledda",
-   "percent": 34
+   "percent": 65
   },
   {
    "id": "gustave-flaubert-salammbo-j-s-chartres",
    "title": "Salammbô",
    "author": "Gustave Flaubert",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 27
+  },
   {
    "id": "gustave-flaubert-sentimental-education-m-walter",
    "title": "Sentimental Education",
-   "author": "Gustave Flaubert"
-  },
+   "author": "Gustave Flaubert",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "gustave-flaubert-short-fiction-m-walter-dunne",
    "title": "Short Fiction",
@@ -177,8 +172,13 @@
    "id": "h-p-lovecraft-at-the-mountains-of-madness",
    "title": "At the Mountains of Madness",
    "author": "H. P. Lovecraft"
+  },
+  {
+   "id": "h-p-lovecraft-short-fiction",
+   "title": "Short Fiction",
+   "author": "H. P. Lovecraft"
   }
  ],
- "waiting": 102,
- "generated_at": "2026-12-20T00:30:54+00:00"
+ "waiting": 101,
+ "generated_at": "2026-12-20T00:57:48+00:00"
 }
