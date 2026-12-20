@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T00:30:41+00:00",
+ "generated_at": "2026-12-20T00:57:33+00:00",
  "books": [
+  {
+   "id": "graham-greene-the-man-within",
+   "version": 1,
+   "tag": "graham-greene-the-man-within-v1",
+   "fingerprint": "4d7ca00502208f1d",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/graham-greene-the-man-within-v1",
+   "date": "2026-12-20T00:57:33Z",
+   "title": "Людина всередині",
+   "author": "Ґрем Ґрін",
+   "original": "Graham Greene. The Man Within",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/graham-greene/the-man-within",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/graham-greene-the-man-within-v1/graham-greene-the-man-within.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "graham-greene-the-man-within.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/graham-greene-the-man-within-v1/graham-greene-the-man-within.uk.epub",
+     "size": 493568
+    },
+    {
+     "ext": "md",
+     "name": "graham-greene-the-man-within.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/graham-greene-the-man-within-v1/graham-greene-the-man-within.uk.md",
+     "size": 662519
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У романі «Людина всередині» Ґрем Ґрін розповідає історію про зраду, страх і боротьбу за спокуту. У центрі сюжету — Френсіс Ендрюс, молодий контрабандист, який зраджує своїх товаришів. Переслідуваний почуттям провини та страху, він тікає в сільську місцевість, відчайдушно намагаючись вислизнути від нових ворогів. Притулок він знаходить у віддаленій хатині, де мешкає самотня молода жінка. У той час як його вороги наближаються, Ендрюс мусить зіткнутися з власною боягузтвом і внутрішніми демонами, а також із наслідками своїх дій.",
+    "Роман досліджує теми провини, спокути, сутності мужності та боягузтва, а також складні взаємини між внутрішніми переконаннями людини та її зовнішніми діями. На тлі англійської провінції «Людина всередині» пропонує дослідження людської природи, вибору та наслідків, а також можливості знайти спокуту навіть у найтемніших обставинах."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "gregory-of-nyssa-on-the-making-of-man-william-mo",
    "version": 1,
