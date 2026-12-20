@@ -6,33 +6,28 @@
    "id": "georgette-heyer-these-old-shades",
    "title": "These Old Shades",
    "author": "Georgette Heyer",
-   "percent": 72
-  },
-  {
-   "id": "grazia-deledda-after-the-divorce-maria-hornor-la",
-   "title": "After the Divorce",
-   "author": "Grazia Deledda",
-   "percent": 65
+   "percent": 84
   },
   {
    "id": "gustave-flaubert-salammbo-j-s-chartres",
    "title": "Salammbô",
    "author": "Gustave Flaubert",
-   "percent": 27
+   "percent": 57
   },
   {
    "id": "gustave-flaubert-sentimental-education-m-walter",
    "title": "Sentimental Education",
    "author": "Gustave Flaubert",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 12
+  },
   {
    "id": "gustave-flaubert-short-fiction-m-walter-dunne",
    "title": "Short Fiction",
-   "author": "Gustave Flaubert"
-  },
+   "author": "Gustave Flaubert",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "gustave-le-bon-the-crowd-t-fisher-unwin-ltd",
    "title": "The Crowd",
@@ -177,8 +172,13 @@
    "id": "h-p-lovecraft-short-fiction",
    "title": "Short Fiction",
    "author": "H. P. Lovecraft"
+  },
+  {
+   "id": "h-p-lovecraft-the-case-of-charles-dexter-ward",
+   "title": "The Case of Charles Dexter Ward",
+   "author": "H. P. Lovecraft"
   }
  ],
- "waiting": 101,
- "generated_at": "2026-12-20T00:57:48+00:00"
+ "waiting": 100,
+ "generated_at": "2026-12-20T01:29:04+00:00"
 }
