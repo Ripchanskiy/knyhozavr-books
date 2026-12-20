@@ -6,33 +6,28 @@
    "id": "guy-de-maupassant-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Guy de Maupassant",
-   "percent": 75
-  },
-  {
-   "id": "h-g-wells-short-fiction",
-   "title": "Short Fiction",
-   "author": "H. G. Wells",
-   "percent": 94
+   "percent": 77
   },
   {
    "id": "h-g-wells-tono-bungay",
    "title": "Tono-Bungay",
    "author": "H. G. Wells",
-   "percent": 71
+   "percent": 84
   },
   {
    "id": "h-g-wells-the-history-of-mr-polly",
    "title": "The History of Mr. Polly",
    "author": "H. G. Wells",
-   "percent": 67
-  }
- ],
- "next": [
+   "percent": 86
+  },
   {
    "id": "h-m-tomlinson-gallions-reach",
    "title": "Gallions Reach",
-   "author": "H. M. Tomlinson"
-  },
+   "author": "H. M. Tomlinson",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "h-p-lovecraft-at-the-mountains-of-madness",
    "title": "At the Mountains of Madness",
@@ -177,8 +172,13 @@
    "id": "henry-james-the-golden-bowl",
    "title": "The Golden Bowl",
    "author": "Henry James"
+  },
+  {
+   "id": "henry-james-the-portrait-of-a-lady",
+   "title": "The Portrait of a Lady",
+   "author": "Henry James"
   }
  ],
- "waiting": 74,
- "generated_at": "2026-12-20T17:51:57+00:00"
+ "waiting": 73,
+ "generated_at": "2026-12-20T18:10:40+00:00"
 }
