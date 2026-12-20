@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T14:44:06+00:00",
+ "generated_at": "2026-12-20T15:02:53+00:00",
  "books": [
+  {
+   "id": "h-g-wells-mr-britling-sees-it-through",
+   "version": 1,
+   "tag": "h-g-wells-mr-britling-sees-it-through-v1",
+   "fingerprint": "c417a8266e0c377f",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/h-g-wells-mr-britling-sees-it-through-v1",
+   "date": "2026-12-20T15:02:52Z",
+   "title": "Пан Брітлінг доводить справу до кінця",
+   "author": "Г. Дж. Веллс",
+   "original": "H. G. Wells. Mr. Britling Sees It Through",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/h-g-wells/mr-britling-sees-it-through",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-g-wells-mr-britling-sees-it-through-v1/h-g-wells-mr-britling-sees-it-through.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "h-g-wells-mr-britling-sees-it-through.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-g-wells-mr-britling-sees-it-through-v1/h-g-wells-mr-britling-sees-it-through.uk.epub",
+     "size": 1119707
+    },
+    {
+     "ext": "md",
+     "name": "h-g-wells-mr-britling-sees-it-through.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-g-wells-mr-britling-sees-it-through-v1/h-g-wells-mr-britling-sees-it-through.uk.md",
+     "size": 1381223
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Життя в маєтку письменника містера Брітлінга в ессекській глибинці ідилічне. Прибувають гості, грають в ігри, розігруються невеликі любовні історії. На початку літа 1914 року говорять про Німеччину, але розмови про війну відкидають як фантастичні та менш важливі, ніж ситуація, що відбувається водночас в Ірландії.",
+    "Початок війни все змінює. Декого з чоловіків відправляють воювати, а колись прекрасна сільська місцевість стає плацдармом для британських військ, і німецькі дирижаблі атакують узбережжя Ессексу. Настрій коливається між ейфорією та зневірою. Дружба руйнується, гинуть кохані, і суспільство починає розпадатися, коли стає очевидною некомпетентність і жорстокість лідерів з усіх боків. Попри все, містер Брітлінг намагається зрозуміти війну. Невже вона мусить мати якусь мету?",
+    "Вперше опублікований у 1916 році, коли ціна війни ставала очевидною, навіть якщо її результат ще залишався під сумнівом, «Містер Брітлінг бачить це до кінця» — це панегірик Г. Дж. Веллса світові, що руйнується. Він використовує війну як спосіб дослідити ідеї про релігію, суспільство та людство, а також про життя і красу."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "h-g-wells-kipps",
    "version": 1,
