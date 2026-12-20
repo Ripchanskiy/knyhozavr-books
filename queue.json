@@ -6,25 +6,25 @@
    "id": "guy-de-maupassant-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Guy de Maupassant",
-   "percent": 53
+   "percent": 0
   },
   {
    "id": "h-g-wells-kipps",
    "title": "Kipps",
    "author": "H. G. Wells",
-   "percent": 49
+   "percent": 67
   },
   {
    "id": "h-g-wells-mr-britling-sees-it-through",
    "title": "Mr. Britling Sees It Through",
    "author": "H. G. Wells",
-   "percent": 30
+   "percent": 50
   },
   {
    "id": "h-g-wells-short-fiction",
    "title": "Short Fiction",
    "author": "H. G. Wells",
-   "percent": 0
+   "percent": 10
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 79,
- "generated_at": "2026-12-20T13:26:24+00:00"
+ "generated_at": "2026-12-20T13:53:25+00:00"
 }
