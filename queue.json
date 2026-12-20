@@ -6,33 +6,28 @@
    "id": "guy-de-maupassant-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Guy de Maupassant",
-   "percent": 19
+   "percent": 22
   },
   {
    "id": "h-beam-piper-short-fiction",
    "title": "Short Fiction",
    "author": "H. Beam Piper",
-   "percent": 21
-  },
-  {
-   "id": "h-beam-piper-the-cosmic-computer",
-   "title": "The Cosmic Computer",
-   "author": "H. Beam Piper",
-   "percent": 63
+   "percent": 28
   },
   {
    "id": "h-beam-piper-uller-uprising",
    "title": "Uller Uprising",
    "author": "H. Beam Piper",
+   "percent": 58
+  },
+  {
+   "id": "h-c-bailey-call-mr-fortune",
+   "title": "Call Mr. Fortune",
+   "author": "H. C. Bailey",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "h-c-bailey-call-mr-fortune",
-   "title": "Call Mr. Fortune",
-   "author": "H. C. Bailey"
-  },
   {
    "id": "h-c-mcneile-bulldog-drummond",
    "title": "Bulldog Drummond",
@@ -177,8 +172,13 @@
    "id": "harry-harrison-short-fiction",
    "title": "Short Fiction",
    "author": "Harry Harrison"
+  },
+  {
+   "id": "harry-harrison-the-stainless-steel-rat",
+   "title": "The Stainless Steel Rat",
+   "author": "Harry Harrison"
   }
  ],
- "waiting": 89,
- "generated_at": "2026-12-20T06:42:20+00:00"
+ "waiting": 88,
+ "generated_at": "2026-12-20T07:13:09+00:00"
 }
