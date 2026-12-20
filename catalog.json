@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T21:18:30+00:00",
+ "generated_at": "2026-12-20T21:58:49+00:00",
  "books": [
+  {
+   "id": "h-rider-haggard-she",
+   "version": 1,
+   "tag": "h-rider-haggard-she-v1",
+   "fingerprint": "2248dde227805445",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/h-rider-haggard-she-v1",
+   "date": "2026-12-20T21:58:49Z",
+   "title": "Вона",
+   "author": "Г. Райдер Гаґард",
+   "original": "H. Rider Haggard. She",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Фентезі",
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/h-rider-haggard/she",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-rider-haggard-she-v1/h-rider-haggard-she.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "h-rider-haggard-she.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-rider-haggard-she-v1/h-rider-haggard-she.uk.epub",
+     "size": 1251636
+    },
+    {
+     "ext": "md",
+     "name": "h-rider-haggard-she.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-rider-haggard-she-v1/h-rider-haggard-she.uk.md",
+     "size": 1018554
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Професора благає вмираючий колега взяти під опіку його п’ятирічного сина, виховати його до повноліття, а тоді передати йому скриню. Професор так і робить, і коли дитина досягає повноліття, а скриню відкрито, вона веде їх у пригоду до Африки. Там вони зустрічають молоду королеву зниклого народу, яка стверджує, що їй понад дві тисячі років, і робить не менш приголомшливу заяву про юнака.",
+    "Г. Райдер Гаґґард започаткував жанр «загубленого світу» у художній літературі з «Копалень царя Соломона», а в «Вона» продовжив цю тему, додавши трохи романтики. Гаґґард написав книгу за шість місяців «у білій гарячці» й передав рукопис своєму агентові зі словами: «Ось те, чим мене запам’ятають». Гаґґард мав рацію: з місцем дії в найтемнішій Африці та жінкою в центрі, описаною як найпрекрасніша у світі, «Вона» викликала сенсацію після виходу, ніколи не переставала видаватися і продалася накладом понад 100 мільйонів примірників."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "h-rider-haggard-cleopatra",
    "version": 1,
