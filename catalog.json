@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T00:01:16+00:00",
+ "generated_at": "2026-12-20T00:03:01+00:00",
  "books": [
+  {
+   "id": "godfrey-r-benson-tracks-in-the-snow",
+   "version": 1,
+   "tag": "godfrey-r-benson-tracks-in-the-snow-v1",
+   "fingerprint": "2e0cb900afc69b14",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/godfrey-r-benson-tracks-in-the-snow-v1",
+   "date": "2026-12-20T00:03:00Z",
+   "title": "Сліди на снігу",
+   "author": "Ґодфрі Р. Бенсон",
+   "original": "Godfrey R. Benson. Tracks in the Snow",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/godfrey-r-benson/tracks-in-the-snow",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/godfrey-r-benson-tracks-in-the-snow-v1/godfrey-r-benson-tracks-in-the-snow.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "godfrey-r-benson-tracks-in-the-snow.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/godfrey-r-benson-tracks-in-the-snow-v1/godfrey-r-benson-tracks-in-the-snow.uk.epub",
+     "size": 1159834
+    },
+    {
+     "ext": "md",
+     "name": "godfrey-r-benson-tracks-in-the-snow.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/godfrey-r-benson-tracks-in-the-snow-v1/godfrey-r-benson-tracks-in-the-snow.uk.md",
+     "size": 542373
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Наступного дня після відвідин свого друга Пітерса ректор Драйвер дізнається, що Пітерса вбито. Головний підозрюваний очевидний: алкоголік-садівник Третеві, який має мотив, можливість і знаряддя вбивства. Але коли ректору приходить дивний лист щодо долі корабля «Елеонор», адресований його покійному другу, він розуміє, що таємниця вбивства складніша, ніж здається.",
+    "Твори Ґодфрі Р. Бенсона складаються переважно з політичних есе та біографій історичних постатей. «Сліди на снігу» вирізняється як його єдиний художній твір. У романі простежуються риси його публіцистичного стилю, з акцентом на ілюстрації хитрого розуму вбивці, а не на зображенні логічної головоломки, як це було поширено в тогочасній детективній літературі."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "georgette-heyer-the-great-roxhythe",
    "version": 1,
