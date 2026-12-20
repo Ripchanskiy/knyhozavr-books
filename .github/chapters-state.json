@@ -4841,6 +4841,15 @@
   "review": true,
   "tag": "h-g-wells-mr-britling-sees-it-through-v1"
  },
+ "h-g-wells-short-fiction": {
+  "bytes": 6821553,
+  "chapters": 58,
+  "date": "2026-12-20",
+  "fingerprint": "d0135ed2ba680773",
+  "rel": "h-g-wells/short-fiction",
+  "review": true,
+  "tag": "h-g-wells-short-fiction-v1"
+ },
  "h-g-wells-the-wheels-of-chance": {
   "bytes": 1823480,
   "chapters": 26,
