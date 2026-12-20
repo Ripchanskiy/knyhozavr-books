@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T05:50:46+00:00",
+ "generated_at": "2026-12-20T06:42:08+00:00",
  "books": [
+  {
+   "id": "h-beam-piper-space-viking",
+   "version": 1,
+   "tag": "h-beam-piper-space-viking-v1",
+   "fingerprint": "1bbf6e1444bbfd40",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/h-beam-piper-space-viking-v1",
+   "date": "2026-12-20T06:42:08Z",
+   "title": "Космічний вікінг",
+   "author": "Г. Бім Пайпер",
+   "original": "H. Beam Piper. Space Viking",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/h-beam-piper/space-viking",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-beam-piper-space-viking-v1/h-beam-piper-space-viking.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "h-beam-piper-space-viking.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-beam-piper-space-viking-v1/h-beam-piper-space-viking.uk.epub",
+     "size": 683034
+    },
+    {
+     "ext": "md",
+     "name": "h-beam-piper-space-viking.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-beam-piper-space-viking-v1/h-beam-piper-space-viking.uk.md",
+     "size": 682583
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Спочатку публікувався частинами в журналі «Аналог» між 1962 та 1963 роками, «Космічний вікінг» розгортається після подій, описаних у попередній серіалізації Г. Біма Пайпера «Космічний комп’ютер». «Космічний вікінг» — це класична космічна опера: те, що починається як міжзоряна історія помсти, перетворюється на пригодницьку розповідь, а згодом — на роздуми про розбудову імперії та галактичне управління з прямими алюзіями на нашу сучасну історію.",
+    "Ця насиченість змістом робить «Космічного вікінга» унікальним твором. Читач починає очікувати легковажної науково-фантастичної пригоди, і спочатку сюжет відповідає цим очікуванням; але в міру розвитку подій читача вправно відводять від сцен дії до більш тонкого обговорення управління та людської природи."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "h-beam-piper-murder-in-the-gunroom",
    "version": 1,
