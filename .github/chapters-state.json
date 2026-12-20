@@ -4886,6 +4886,15 @@
   "review": true,
   "tag": "h-g-wells-the-world-set-free-v1"
  },
+ "h-g-wells-tono-bungay": {
+  "bytes": 2694421,
+  "chapters": 14,
+  "date": "2026-12-20",
+  "fingerprint": "c6a748ead39d0902",
+  "rel": "h-g-wells/tono-bungay",
+  "review": true,
+  "tag": "h-g-wells-tono-bungay-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
