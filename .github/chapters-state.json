@@ -4751,6 +4751,15 @@
   "review": true,
   "tag": "h-beam-piper-uller-uprising-v1"
  },
+ "h-c-bailey-call-mr-fortune": {
+  "bytes": 1134741,
+  "chapters": 6,
+  "date": "2026-12-20",
+  "fingerprint": "4798cf00e0003666",
+  "rel": "h-c-bailey/call-mr-fortune",
+  "review": true,
+  "tag": "h-c-bailey-call-mr-fortune-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
