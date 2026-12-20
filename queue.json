@@ -6,33 +6,28 @@
    "id": "guy-de-maupassant-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Guy de Maupassant",
-   "percent": 55
-  },
-  {
-   "id": "h-g-wells-kipps",
-   "title": "Kipps",
-   "author": "H. G. Wells",
-   "percent": 67
+   "percent": 60
   },
   {
    "id": "h-g-wells-mr-britling-sees-it-through",
    "title": "Mr. Britling Sees It Through",
    "author": "H. G. Wells",
-   "percent": 50
+   "percent": 87
   },
   {
    "id": "h-g-wells-short-fiction",
    "title": "Short Fiction",
    "author": "H. G. Wells",
-   "percent": 10
-  }
- ],
- "next": [
+   "percent": 28
+  },
   {
    "id": "h-g-wells-the-wheels-of-chance",
    "title": "The Wheels of Chance",
-   "author": "H. G. Wells"
-  },
+   "author": "H. G. Wells",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "h-g-wells-the-wonderful-visit",
    "title": "The Wonderful Visit",
@@ -177,8 +172,13 @@
    "id": "henry-david-thoreau-walden",
    "title": "Walden",
    "author": "Henry David Thoreau"
+  },
+  {
+   "id": "henry-fielding-the-history-of-tom-jones-a-foundl",
+   "title": "The History of Tom Jones, a Foundling",
+   "author": "Henry Fielding"
   }
  ],
- "waiting": 79,
- "generated_at": "2026-12-20T13:54:12+00:00"
+ "waiting": 78,
+ "generated_at": "2026-12-20T14:44:22+00:00"
 }
