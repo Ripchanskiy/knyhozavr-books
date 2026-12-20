@@ -6,33 +6,28 @@
    "id": "guy-de-maupassant-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Guy de Maupassant",
-   "percent": 83
+   "percent": 85
   },
   {
    "id": "h-p-lovecraft-short-fiction",
    "title": "Short Fiction",
    "author": "H. P. Lovecraft",
-   "percent": 45
+   "percent": 66
   },
   {
    "id": "h-rider-haggard-allan-quatermain",
    "title": "Allan Quatermain",
    "author": "H. Rider Haggard",
-   "percent": 2
+   "percent": 34
   },
-  {
-   "id": "h-rider-haggard-allan-quatermain-stories",
-   "title": "Allan Quatermain Stories",
-   "author": "H. Rider Haggard",
-   "percent": 2
-  }
- ],
- "next": [
   {
    "id": "h-rider-haggard-cleopatra",
    "title": "Cleopatra",
-   "author": "H. Rider Haggard"
-  },
+   "author": "H. Rider Haggard",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "h-rider-haggard-maiwas-revenge",
    "title": "Maiwa’s Revenge",
@@ -177,8 +172,13 @@
    "id": "henry-lawson-while-the-billy-boils",
    "title": "While the Billy Boils",
    "author": "Henry Lawson"
+  },
+  {
+   "id": "henry-seton-merriman-barlasch-of-the-guard",
+   "title": "Barlasch of the Guard",
+   "author": "Henry Seton Merriman"
   }
  ],
- "waiting": 68,
- "generated_at": "2026-12-20T19:25:38+00:00"
+ "waiting": 67,
+ "generated_at": "2026-12-20T19:48:47+00:00"
 }
