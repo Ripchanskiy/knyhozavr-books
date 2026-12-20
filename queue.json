@@ -6,33 +6,28 @@
    "id": "harold-frederic-the-damnation-of-theron-ware",
    "title": "The Damnation of Theron Ware",
    "author": "Harold Frederic",
-   "percent": 64
-  },
-  {
-   "id": "harriet-e-wilson-our-nig",
-   "title": "Our Nig",
-   "author": "Harriet E. Wilson",
-   "percent": 69
+   "percent": 75
   },
   {
    "id": "harry-harrison-planet-of-the-damned",
    "title": "Planet of the Damned",
    "author": "Harry Harrison",
-   "percent": 25
+   "percent": 42
   },
   {
    "id": "harry-harrison-short-fiction",
    "title": "Short Fiction",
    "author": "Harry Harrison",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 19
+  },
   {
    "id": "harry-harrison-the-stainless-steel-rat",
    "title": "The Stainless Steel Rat",
-   "author": "Harry Harrison"
-  },
+   "author": "Harry Harrison",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "heinrich-kramer-malleus-maleficarum-montague-sum",
    "title": "Malleus Maleficarum",
@@ -177,8 +172,13 @@
    "id": "herman-melville-short-fiction",
    "title": "Short Fiction",
    "author": "Herman Melville"
+  },
+  {
+   "id": "herman-melville-typee",
+   "title": "Typee",
+   "author": "Herman Melville"
   }
  ],
- "waiting": 59,
- "generated_at": "2026-12-20T22:58:01+00:00"
+ "waiting": 58,
+ "generated_at": "2026-12-20T23:07:59+00:00"
 }
