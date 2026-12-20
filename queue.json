@@ -6,33 +6,28 @@
    "id": "guy-de-maupassant-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Guy de Maupassant",
-   "percent": 22
+   "percent": 24
   },
   {
    "id": "h-beam-piper-short-fiction",
    "title": "Short Fiction",
    "author": "H. Beam Piper",
-   "percent": 28
-  },
-  {
-   "id": "h-beam-piper-uller-uprising",
-   "title": "Uller Uprising",
-   "author": "H. Beam Piper",
-   "percent": 58
+   "percent": 34
   },
   {
    "id": "h-c-bailey-call-mr-fortune",
    "title": "Call Mr. Fortune",
    "author": "H. C. Bailey",
+   "percent": 25
+  },
+  {
+   "id": "h-c-mcneile-bulldog-drummond",
+   "title": "Bulldog Drummond",
+   "author": "H. C. McNeile",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "h-c-mcneile-bulldog-drummond",
-   "title": "Bulldog Drummond",
-   "author": "H. C. McNeile"
-  },
   {
    "id": "h-c-mcneile-the-black-gang",
    "title": "The Black Gang",
@@ -177,8 +172,13 @@
    "id": "harry-harrison-the-stainless-steel-rat",
    "title": "The Stainless Steel Rat",
    "author": "Harry Harrison"
+  },
+  {
+   "id": "heinrich-kramer-malleus-maleficarum-montague-sum",
+   "title": "Malleus Maleficarum",
+   "author": "Heinrich Kramer"
   }
  ],
- "waiting": 88,
- "generated_at": "2026-12-20T07:13:09+00:00"
+ "waiting": 87,
+ "generated_at": "2026-12-20T07:37:01+00:00"
 }
