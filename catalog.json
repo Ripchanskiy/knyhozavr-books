@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T05:22:07+00:00",
+ "generated_at": "2026-12-20T05:50:46+00:00",
  "books": [
+  {
+   "id": "h-beam-piper-murder-in-the-gunroom",
+   "version": 1,
+   "tag": "h-beam-piper-murder-in-the-gunroom-v1",
+   "fingerprint": "6bfff660445bab84",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/h-beam-piper-murder-in-the-gunroom-v1",
+   "date": "2026-12-20T05:50:46Z",
+   "title": "Вбивство в збройовій кімнаті",
+   "author": "Г. Бім Пайпер",
+   "original": "H. Beam Piper. Murder in the Gunroom",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/h-beam-piper/murder-in-the-gunroom",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-beam-piper-murder-in-the-gunroom-v1/h-beam-piper-murder-in-the-gunroom.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "h-beam-piper-murder-in-the-gunroom.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-beam-piper-murder-in-the-gunroom-v1/h-beam-piper-murder-in-the-gunroom.uk.epub",
+     "size": 712613
+    },
+    {
+     "ext": "md",
+     "name": "h-beam-piper-murder-in-the-gunroom.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-beam-piper-murder-in-the-gunroom-v1/h-beam-piper-murder-in-the-gunroom.uk.md",
+     "size": 676843
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Джефф Ренд, приватний детектив, ставиться скептично, коли його наймає Ґледіс Флемінґ, щоб оцінити її нещодавно придбану колекцію зброї, в якій випадково зберігається темна таємниця. Що більше фактів він розкриває, то цікавішою стає історія. Торговці зброєю, камердинери, дружини та поліцейські стають підозрюваними в розслідуванні таємничої смерті. Книга багата на детальні описи багатьох різних видів зброї, які відіграють головну роль у цій історії. Це єдиний детектив, написаний Пайпером, який здебільшого був відомий своїми науково-фантастичними романами."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "gustave-flaubert-sentimental-education-m-walter",
    "version": 1,
