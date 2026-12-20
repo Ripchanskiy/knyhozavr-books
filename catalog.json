@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T19:48:36+00:00",
+ "generated_at": "2026-12-20T20:27:08+00:00",
  "books": [
+  {
+   "id": "h-p-lovecraft-short-fiction",
+   "version": 1,
+   "tag": "h-p-lovecraft-short-fiction-v1",
+   "fingerprint": "6856aa1481196ad9",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/h-p-lovecraft-short-fiction-v1",
+   "date": "2026-12-20T20:27:07Z",
+   "title": "Коротка проза",
+   "author": "Г. Ф. Лавкрафт",
+   "original": "H. P. Lovecraft. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі",
+    "Жахи"
+   ],
+   "source": "https://standardebooks.org/ebooks/h-p-lovecraft/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-p-lovecraft-short-fiction-v1/h-p-lovecraft-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "h-p-lovecraft-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-p-lovecraft-short-fiction-v1/h-p-lovecraft-short-fiction.uk.epub",
+     "size": 1087349
+    },
+    {
+     "ext": "md",
+     "name": "h-p-lovecraft-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-p-lovecraft-short-fiction-v1/h-p-lovecraft-short-fiction.uk.md",
+     "size": 2150165
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Говард Філіпс Лавкрафт був одним із найвпливовіших авторів жахів початку XX століття. Його слава прийшла переважно посмертно: за життя його публікували лише в дешевих журналах, і він ніколи не зазнав фінансового успіху. Попри це, унікальне поєднання готики, жахів і надприродного, дія якого відбувається в уявній, але моторошно реальній Новій Англії, стало золотим стандартом для літератури жахів на десятиліття після його смерті.",
+    "Читачі сучасної фентезійної та жахливої літератури неодмінно впізнають Ктулху, бога з щупальцями замість рота, який спить у затоплених руїнах Атлантиди; Некрономікон, гримуар незбагненної сили та жаху, написаний «божевільним арабом» Абдулом Альхазредом; і похмуру, звивисту сільську місцевість Нової Англії в долині Міскатонік. Ці та інші риси набувають форми в оповіданнях Лавкрафта, створюючи тло дивного та злого за, здавалося б, повсякденним життям. Нитка космічного жаху невдовзі перетворює все нормальне на безумство.",
+    "Це видання містить значну частину короткої прози Лавкрафта, проте підтвердження статусу суспільного надбання його творчого доробку в США є складним, якщо не неможливим, академічним завданням, а пошук першодруків для транскрибування також ускладнений. Це видання буде оновлюватися в міру верифікації та появи нових транскрипцій.",
+    "До цього видання включено деякі з ранніх творів Лавкрафта — зокрема, «Алхімік» було написано, коли йому було лише сімнадцять або вісімнадцять років."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "h-rider-haggard-allan-quatermain-stories",
    "version": 1,
