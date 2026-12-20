@@ -4652,6 +4652,15 @@
   "review": true,
   "tag": "gustave-flaubert-salammbo-j-s-chartres-v1"
  },
+ "gustave-flaubert-sentimental-education-m-walter": {
+  "bytes": 3510791,
+  "chapters": 21,
+  "date": "2026-12-20",
+  "fingerprint": "9af0b49f28a225eb",
+  "rel": "gustave-flaubert/sentimental-education",
+  "review": true,
+  "tag": "gustave-flaubert-sentimental-education-m-walter-v1"
+ },
  "gustave-flaubert-short-fiction-m-walter-dunne": {
   "bytes": 739973,
   "chapters": 4,
