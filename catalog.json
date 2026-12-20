@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-19T23:39:34+00:00",
+ "generated_at": "2026-12-20T00:01:16+00:00",
  "books": [
+  {
+   "id": "georgette-heyer-the-great-roxhythe",
+   "version": 1,
+   "tag": "georgette-heyer-the-great-roxhythe-v1",
+   "fingerprint": "0ab71bca8c13861b",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/georgette-heyer-the-great-roxhythe-v1",
+   "date": "2026-12-20T00:01:16Z",
+   "title": "Великий Роксіт",
+   "author": "Джорджетт Гейєр",
+   "original": "Georgette Heyer. The Great Roxhythe",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/georgette-heyer/the-great-roxhythe",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/georgette-heyer-the-great-roxhythe-v1/georgette-heyer-the-great-roxhythe.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "georgette-heyer-the-great-roxhythe.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/georgette-heyer-the-great-roxhythe-v1/georgette-heyer-the-great-roxhythe.uk.epub",
+     "size": 665685
+    },
+    {
+     "ext": "md",
+     "name": "georgette-heyer-the-great-roxhythe.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/georgette-heyer-the-great-roxhythe-v1/georgette-heyer-the-great-roxhythe.uk.md",
+     "size": 1140751
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Величний Роксіт розгортається у блискучому, але підступному дворі Карла II, де блискучий і багатий маркіз Роксіт носить маску цинічного, корисливого придворного, дозволяючи навіть друзям вважати його холодним і невірним. Проте цей публічний фасад — його найбільша жертва; таємно він спустошує власні статки та заплямовує власне ім’я, щоб діяти як найдовіреніший шпигун і захисник короля. Історія є трагедією відданості, залишаючи Роксіта зовсім самотнім, його величезна вірність і страждання — мовчазним тягарем, відомим лише суверену, якому він так цілковито служить."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "gertrude-stein-three-lives",
    "version": 1,
