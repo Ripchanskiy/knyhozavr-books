@@ -6,33 +6,28 @@
    "id": "guy-de-maupassant-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Guy de Maupassant",
-   "percent": 68
+   "percent": 70
   },
   {
    "id": "h-g-wells-short-fiction",
    "title": "Short Fiction",
    "author": "H. G. Wells",
-   "percent": 63
-  },
-  {
-   "id": "h-g-wells-the-world-set-free",
-   "title": "The World Set Free",
-   "author": "H. G. Wells",
-   "percent": 68
+   "percent": 69
   },
   {
    "id": "h-g-wells-tono-bungay",
    "title": "Tono-Bungay",
    "author": "H. G. Wells",
-   "percent": 12
-  }
- ],
- "next": [
+   "percent": 24
+  },
   {
    "id": "h-g-wells-the-history-of-mr-polly",
    "title": "The History of Mr. Polly",
-   "author": "H. G. Wells"
-  },
+   "author": "H. G. Wells",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "h-m-tomlinson-gallions-reach",
    "title": "Gallions Reach",
@@ -177,8 +172,13 @@
    "id": "henry-james-the-ambassadors",
    "title": "The Ambassadors",
    "author": "Henry James"
+  },
+  {
+   "id": "henry-james-the-golden-bowl",
+   "title": "The Golden Bowl",
+   "author": "Henry James"
   }
  ],
- "waiting": 75,
- "generated_at": "2026-12-20T16:25:55+00:00"
+ "waiting": 74,
+ "generated_at": "2026-12-20T16:42:57+00:00"
 }
