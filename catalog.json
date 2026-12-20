@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T16:07:37+00:00",
+ "generated_at": "2026-12-20T16:42:46+00:00",
  "books": [
+  {
+   "id": "h-g-wells-the-world-set-free",
+   "version": 1,
+   "tag": "h-g-wells-the-world-set-free-v1",
+   "fingerprint": "70092dc6304767a0",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/h-g-wells-the-world-set-free-v1",
+   "date": "2026-12-20T16:42:45Z",
+   "title": "Світ звільнений",
+   "author": "Г. Дж. Веллс",
+   "original": "H. G. Wells. The World Set Free",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/h-g-wells/the-world-set-free",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-g-wells-the-world-set-free-v1/h-g-wells-the-world-set-free.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "h-g-wells-the-world-set-free.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-g-wells-the-world-set-free-v1/h-g-wells-the-world-set-free.uk.epub",
+     "size": 452465
+    },
+    {
+     "ext": "md",
+     "name": "h-g-wells-the-world-set-free.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-g-wells-the-world-set-free-v1/h-g-wells-the-world-set-free.uk.md",
+     "size": 648711
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Після того, як Г. Дж. Веллс ознайомився з атомною фізикою, він почав розмірковувати про її потенційний вплив на людське суспільство. У романі «Світ звільнений» атомна енергія спричиняє масове безробіття, підриваючи й без того крихкий соціальний порядок. Амбітні держави світу вирішують скористатися нагодою, щоб позмагатися за панування, і спалахує світова війна, яка перегукується з Великою війною, що ось-ось мала вибухнути 1914 року. Прокинувшись до катастрофи, людство починає важкий пошук шляху до кращого майбутнього. Роман простежує шлях солдата, колишнього короля, деспота та мудреця крізь глибоку трансформацію людського суспільства, і ми отримуємо можливість зазирнути у власні думки та сподівання Веллса.",
+    "Одним пророчим помахом Веллс дає перше детальне зображення атомної енергії та її потенційної руйнівної сили, а також передбачає використання повітряних сил у сучасній війні. Можливо, він навіть безпосередньо вплинув на розробку ядерної зброї, адже фізик Лео Сілард, невдовзі після прочитання роману в 1932 році, висунув ідею використання ланцюгової реакції нейтронів, критично важливої для створення атомної бомби."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "h-g-wells-the-wonderful-visit",
    "version": 1,
