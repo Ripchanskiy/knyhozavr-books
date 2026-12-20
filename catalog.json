@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T15:02:53+00:00",
+ "generated_at": "2026-12-20T15:50:07+00:00",
  "books": [
+  {
+   "id": "h-g-wells-the-wheels-of-chance",
+   "version": 1,
+   "tag": "h-g-wells-the-wheels-of-chance-v1",
+   "fingerprint": "413651cf897d0622",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/h-g-wells-the-wheels-of-chance-v1",
+   "date": "2026-12-20T15:50:07Z",
+   "title": "Колесо фортуни",
+   "author": "Г. Дж. Веллс",
+   "original": "H. G. Wells. The Wheels of Chance",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/h-g-wells/the-wheels-of-chance",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-g-wells-the-wheels-of-chance-v1/h-g-wells-the-wheels-of-chance.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "h-g-wells-the-wheels-of-chance.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-g-wells-the-wheels-of-chance-v1/h-g-wells-the-wheels-of-chance.uk.epub",
+     "size": 888656
+    },
+    {
+     "ext": "md",
+     "name": "h-g-wells-the-wheels-of-chance.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-g-wells-the-wheels-of-chance-v1/h-g-wells-the-wheels-of-chance.uk.md",
+     "size": 563129
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Колеса фортуни» — один із комічних романів Герберта Веллса, виданий 1896 року. У ньому висміюється захоплення велосипедами, що охопило Британію невдовзі після того, як велосипеди стали легкодоступними та дешевими, і ще до появи автомобілів.",
+    "У романі йдеться про пригоди скромного помічника крамаря, містера Гупдрайвера, який купує вживаний велосипед і вирушає у веломандрівку. По дорозі він зустрічає привабливу молоду жінку в спортивному одязі для велоїзди: тобто в штанах, а не в спідниці. Коли здається, що молода леді потрапила в халепу, Гупдрайвер приходить на допомогу, і починається низка кумедних подій. Як частина своєї комедії, книга робить гострі спостереження щодо британської класової структури.",
+    "«Колеса фортуни» було видано невдовзі після першої спроби Веллса у жанрі наукової фантастики — «Машини часу». Оскільки обидва твори були невеликими, деякі ранні видання об’єднували їх в одному томі."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "h-g-wells-mr-britling-sees-it-through",
    "version": 1,
