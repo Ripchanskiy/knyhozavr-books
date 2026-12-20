@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T15:50:07+00:00",
+ "generated_at": "2026-12-20T16:07:37+00:00",
  "books": [
+  {
+   "id": "h-g-wells-the-wonderful-visit",
+   "version": 1,
+   "tag": "h-g-wells-the-wonderful-visit-v1",
+   "fingerprint": "d88ab781a19ae8b2",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/h-g-wells-the-wonderful-visit-v1",
+   "date": "2026-12-20T16:07:36Z",
+   "title": "Дивовижний візит",
+   "author": "Г. Дж. Веллс",
+   "original": "H. G. Wells. The Wonderful Visit",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/h-g-wells/the-wonderful-visit",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-g-wells-the-wonderful-visit-v1/h-g-wells-the-wonderful-visit.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "h-g-wells-the-wonderful-visit.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-g-wells-the-wonderful-visit-v1/h-g-wells-the-wonderful-visit.uk.epub",
+     "size": 763890
+    },
+    {
+     "ext": "md",
+     "name": "h-g-wells-the-wonderful-visit.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-g-wells-the-wonderful-visit-v1/h-g-wells-the-wonderful-visit.uk.md",
+     "size": 382900
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Чудовий візит — ранній твір Г. Дж. Веллса, виданий того ж року, що й «Машина часу». Він використовує лагідний, напівкомічний підхід до деяких соціальних проблем Веллса, застосовуючи прийом ангела, що впав у наш світ із Країни Снів. Цей зовнішній спостерігач, здебільшого необізнаний зі звичаями людей і нашого суспільства, здатний неупереджено поглянути на наші вади.",
+    "Розповідь починається з дивного сяйва над маленьким селом Сіддерфорд однієї ночі, яке помітили лише декілька людей. Але потім з’являються повідомлення про те, що в лісі бачили Дивного Птаха. Реверенд Гілієр, вікарій Сіддерфорда, — завзятий орнітолог. Він бере свою рушницю і йде на полювання за цим незвичайним екземпляром для своєї колекції. Він справді бачить дивну літаючу істоту, стріляє в неї і збиває. На його жах, він виявляє, що застрелив і поранив людиноподібну істоту з крилами — власне, Ангела.",
+    "Вікарій повертає Ангела до здоров’я, але виявляє, що не може переконати інших у тому, що ця людина насправді є ангелом. Постійні зіткнення ідеалістичних поглядів Ангела з суворою реальністю людського світу є основою цієї розповіді.",
+    "«Дивовижний візит» був добре сприйнятий критиками та сучасниками Веллса. Джозеф Конрад похвалив його за оригінальний підхід в особистому листі до Веллса."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "h-g-wells-the-wheels-of-chance",
    "version": 1,
