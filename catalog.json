@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T03:59:48+00:00",
+ "generated_at": "2026-12-20T04:34:41+00:00",
  "books": [
+  {
+   "id": "h-beam-piper-four-day-planet",
+   "version": 1,
+   "tag": "h-beam-piper-four-day-planet-v1",
+   "fingerprint": "7565a83d6412e7c7",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/h-beam-piper-four-day-planet-v1",
+   "date": "2026-12-20T04:34:41Z",
+   "title": "Планета чотирьох днів",
+   "author": "Г. Бім Пайпер",
+   "original": "H. Beam Piper. Four-Day Planet",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/h-beam-piper/four-day-planet",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-beam-piper-four-day-planet-v1/h-beam-piper-four-day-planet.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "h-beam-piper-four-day-planet.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-beam-piper-four-day-planet-v1/h-beam-piper-four-day-planet.uk.epub",
+     "size": 484834
+    },
+    {
+     "ext": "md",
+     "name": "h-beam-piper-four-day-planet.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-beam-piper-four-day-planet-v1/h-beam-piper-four-day-planet.uk.md",
+     "size": 556438
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Нагадуючи старі історії про китобійний промисел, «Планета чотирьох днів» розповідає про Волтера Бойда, запального 17-річного репортера, який працює на свого батька в газеті «Порт-Сандор Таймс». Волт вплутується в пригоди мисливців на морських чудовиськ на Фенрісі — планеті, яка ледь придатна для життя, з 2000-годинним днем. Найціннішим — і єдиним — товаром на Фенрісі є талово-віск, дивовижний матеріал, що видобувається з небезпечних морів планети.",
+    "Попри те, що події розгортаються у великому науково-фантастичному всесвіті, у книзі більше йдеться про інтриги, зраду та витривалість, необхідну для виживання на задвірках Федерації. Згодом книгу було перевидано як «два в одному» з «Планетою самотньої зірки» (яка спочатку мала назву «Планета для техасців»)."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "guy-boothby-a-bid-for-fortune",
    "version": 1,
