@@ -6,33 +6,28 @@
    "id": "guy-de-maupassant-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Guy de Maupassant",
-   "percent": 38
+   "percent": 43
   },
   {
    "id": "h-beam-piper-short-fiction",
    "title": "Short Fiction",
    "author": "H. Beam Piper",
-   "percent": 75
-  },
-  {
-   "id": "h-c-mcneile-the-final-count",
-   "title": "The Final Count",
-   "author": "H. C. McNeile",
-   "percent": 49
+   "percent": 88
   },
   {
    "id": "h-c-mcneile-the-third-round",
    "title": "The Third Round",
    "author": "H. C. McNeile",
+   "percent": 56
+  },
+  {
+   "id": "h-de-vere-stacpoole-the-blue-lagoon",
+   "title": "The Blue Lagoon",
+   "author": "H. de Vere Stacpoole",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "h-de-vere-stacpoole-the-blue-lagoon",
-   "title": "The Blue Lagoon",
-   "author": "H. de Vere Stacpoole"
-  },
   {
    "id": "h-g-wells-in-the-days-of-the-comet",
    "title": "In the Days of the Comet",
@@ -177,8 +172,13 @@
    "id": "henrik-ibsen-hedda-gabler-edmund-gosse-william-a",
    "title": "Hedda Gabler",
    "author": "Henrik Ibsen"
+  },
+  {
+   "id": "henry-adams-democracy",
+   "title": "Democracy",
+   "author": "Henry Adams"
   }
  ],
- "waiting": 84,
- "generated_at": "2026-12-20T10:25:29+00:00"
+ "waiting": 83,
+ "generated_at": "2026-12-20T11:21:00+00:00"
 }
