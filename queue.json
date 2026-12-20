@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "georgette-heyer-the-great-roxhythe",
-   "title": "The Great Roxhythe",
-   "author": "Georgette Heyer",
-   "percent": 94
-  },
-  {
    "id": "georgette-heyer-these-old-shades",
    "title": "These Old Shades",
    "author": "Georgette Heyer",
-   "percent": 43
+   "percent": 51
   },
   {
    "id": "godfrey-r-benson-tracks-in-the-snow",
    "title": "Tracks in the Snow",
    "author": "Godfrey R. Benson",
-   "percent": 16
+   "percent": 95
   },
   {
    "id": "graham-greene-the-man-within",
    "title": "The Man Within",
    "author": "Graham Greene",
+   "percent": 28
+  },
+  {
+   "id": "grazia-deledda-after-the-divorce-maria-hornor-la",
+   "title": "After the Divorce",
+   "author": "Grazia Deledda",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "grazia-deledda-after-the-divorce-maria-hornor-la",
-   "title": "After the Divorce",
-   "author": "Grazia Deledda"
-  },
   {
    "id": "gregory-of-nyssa-on-the-making-of-man-william-mo",
    "title": "On the Making of Man",
@@ -177,8 +172,13 @@
    "id": "h-g-wells-tono-bungay",
    "title": "Tono-Bungay",
    "author": "H. G. Wells"
+  },
+  {
+   "id": "h-g-wells-the-history-of-mr-polly",
+   "title": "The History of Mr. Polly",
+   "author": "H. G. Wells"
   }
  ],
- "waiting": 105,
- "generated_at": "2026-12-19T23:39:49+00:00"
+ "waiting": 104,
+ "generated_at": "2026-12-20T00:01:31+00:00"
 }
