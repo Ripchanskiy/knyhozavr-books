@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T20:51:50+00:00",
+ "generated_at": "2026-12-20T21:18:30+00:00",
  "books": [
+  {
+   "id": "h-rider-haggard-cleopatra",
+   "version": 1,
+   "tag": "h-rider-haggard-cleopatra-v1",
+   "fingerprint": "d618d9c7aa19b856",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/h-rider-haggard-cleopatra-v1",
+   "date": "2026-12-20T21:18:29Z",
+   "title": "Клеопатра",
+   "author": "Г. Райдер Гаґард",
+   "original": "H. Rider Haggard. Cleopatra",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/h-rider-haggard/cleopatra",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-rider-haggard-cleopatra-v1/h-rider-haggard-cleopatra.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "h-rider-haggard-cleopatra.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-rider-haggard-cleopatra-v1/h-rider-haggard-cleopatra.uk.epub",
+     "size": 772220
+    },
+    {
+     "ext": "md",
+     "name": "h-rider-haggard-cleopatra.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-rider-haggard-cleopatra-v1/h-rider-haggard-cleopatra.uk.md",
+     "size": 929137
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Фантастична, вигадана версія смерті Клеопатри, ця однойменна повість Г. Райдера Гаґґарда розказана з точки зору єгипетського жерця Гармахіса, який прагне її повалення, щоб звільнити свою націю від тиранії македонської грецької династії. Розказана у звичному для Гаґґарда пригодницькому стилі, з потрібною кількістю магії та фантазії, ми стежимо за Гармахісом, коли він зростає до ролі підпільного лідера свого народу, коли його поміщають до двору Клеопатри, і коли він розповідає про різні випробування та негаразди, що супроводжують його змови проти Клеопатри, яку він називає «Істотою Полум’я, подібної до якої не було жодної жінки і ніколи не буде».",
+    "Кілька частин цієї повісті були адаптовані для використання у німому фільмі «Клеопатра» 1917 року."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "h-rider-haggard-maiwas-revenge",
    "version": 1,
