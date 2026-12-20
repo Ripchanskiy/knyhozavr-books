@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T02:45:17+00:00",
+ "generated_at": "2026-12-20T03:29:07+00:00",
  "books": [
+  {
+   "id": "guy-de-maupassant-pierre-and-jean-clara-bell",
+   "version": 1,
+   "tag": "guy-de-maupassant-pierre-and-jean-clara-bell-v1",
+   "fingerprint": "9eced9032b3441d0",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/guy-de-maupassant-pierre-and-jean-clara-bell-v1",
+   "date": "2026-12-20T03:29:06Z",
+   "title": "П’єр і Жан",
+   "author": "Гі де Мопассан",
+   "original": "Guy de Maupassant. Pierre and Jean",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/guy-de-maupassant/pierre-and-jean/clara-bell",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/guy-de-maupassant-pierre-and-jean-clara-bell-v1/guy-de-maupassant-pierre-and-jean-clara-bell.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "guy-de-maupassant-pierre-and-jean-clara-bell.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/guy-de-maupassant-pierre-and-jean-clara-bell-v1/guy-de-maupassant-pierre-and-jean-clara-bell.uk.epub",
+     "size": 823136
+    },
+    {
+     "ext": "md",
+     "name": "guy-de-maupassant-pierre-and-jean-clara-bell.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/guy-de-maupassant-pierre-and-jean-clara-bell-v1/guy-de-maupassant-pierre-and-jean-clara-bell.uk.md",
+     "size": 476500
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Сини родини Роланів, П’єр і Жан, повертаються додому в затишшя між закінченням навчання та початком професійної кар’єри, знову збираючи родину Роланів разом, так би мовити. Однак цей спокій порушується, коли молодший брат Жан отримує від Марешеля, давнього сімейного друга, спадок, що змінює життя, а П’єр не отримує нічого. Попри радість в решті родини, у П’єра починають гризти душу невирішені питання.",
+    "«П’єр і Жан» — найкоротший роман Гі де Мопассана, який часто вважають його найкращим. Дія роману розгортається на тлі краєвидів дитинства де Мопассана, і, відповідно, вони яскраво описані. Він публікувався частинами в журналі Nouvelle Revue у 1887 році, перш ніж вийти окремою книгою в 1888-му; це видання базується на перекладі Клари Белл 1902 року."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "gustave-le-bon-the-crowd-t-fisher-unwin-ltd",
    "version": 1,
