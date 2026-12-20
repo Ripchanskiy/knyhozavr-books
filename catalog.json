@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T04:34:41+00:00",
+ "generated_at": "2026-12-20T05:14:32+00:00",
  "books": [
+  {
+   "id": "h-beam-piper-little-fuzzy",
+   "version": 1,
+   "tag": "h-beam-piper-little-fuzzy-v1",
+   "fingerprint": "0841eadf3c815f01",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/h-beam-piper-little-fuzzy-v1",
+   "date": "2026-12-20T05:14:31Z",
+   "title": "Маленький Пухнастик",
+   "author": "Г. Бім Пайпер",
+   "original": "H. Beam Piper. Little Fuzzy",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/h-beam-piper/little-fuzzy",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-beam-piper-little-fuzzy-v1/h-beam-piper-little-fuzzy.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "h-beam-piper-little-fuzzy.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-beam-piper-little-fuzzy-v1/h-beam-piper-little-fuzzy.uk.epub",
+     "size": 784463
+    },
+    {
+     "ext": "md",
+     "name": "h-beam-piper-little-fuzzy.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-beam-piper-little-fuzzy-v1/h-beam-piper-little-fuzzy.uk.md",
+     "size": 595865
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Маленький Пухнастик — науково-фантастичний роман, дія якого розгортається на планеті Заратустра, світі, багатому на природні ресурси, що розробляються величезною хартійською компанією з Землі. Джек Голлоуей — незалежний старатель сонячного каменю, який працює на околицях цивілізації, коли натрапляє на маленьку пухнасту тваринку, що виявляється надзвичайно розумною. Незабаром він починає підозрювати, що «Маленький Пухнастик» і його родина — це не просто кмітливі тварини, а насправді новий розумний вид інопланетян. Така пропозиція безпосередньо суперечить інтересам хартійської компанії Заратустра, і виникає конфлікт.",
+    "Опублікований у 1962 році, «Маленький Пухнастик» швидко здобув популярність завдяки чарівній природі маленьких інопланетян і добре продуманим напруженим моментам сюжету. Сьогодні його вважають класикою жанру, хоча, можливо, він належить до категорії юнацької літератури. У 1964 році вийшло продовження — «Пухнасті Сапієнси»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "h-beam-piper-four-day-planet",
    "version": 1,
