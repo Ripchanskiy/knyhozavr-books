@@ -5030,6 +5030,15 @@
   "review": true,
   "tag": "harry-harrison-planet-of-the-damned-v1"
  },
+ "harry-harrison-short-fiction": {
+  "bytes": 1036969,
+  "chapters": 8,
+  "date": "2026-12-20",
+  "fingerprint": "c0723eb8c0c82d37",
+  "rel": "harry-harrison/short-fiction",
+  "review": true,
+  "tag": "harry-harrison-short-fiction-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
