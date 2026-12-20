@@ -6,33 +6,28 @@
    "id": "guy-de-maupassant-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Guy de Maupassant",
-   "percent": 13
-  },
-  {
-   "id": "h-beam-piper-murder-in-the-gunroom",
-   "title": "Murder in the Gunroom",
-   "author": "H. Beam Piper",
-   "percent": 63
+   "percent": 15
   },
   {
    "id": "h-beam-piper-short-fiction",
    "title": "Short Fiction",
    "author": "H. Beam Piper",
-   "percent": 2
+   "percent": 9
   },
   {
    "id": "h-beam-piper-space-viking",
    "title": "Space Viking",
    "author": "H. Beam Piper",
+   "percent": 37
+  },
+  {
+   "id": "h-beam-piper-the-cosmic-computer",
+   "title": "The Cosmic Computer",
+   "author": "H. Beam Piper",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "h-beam-piper-the-cosmic-computer",
-   "title": "The Cosmic Computer",
-   "author": "H. Beam Piper"
-  },
   {
    "id": "h-beam-piper-uller-uprising",
    "title": "Uller Uprising",
@@ -177,8 +172,13 @@
    "id": "harriet-e-wilson-our-nig",
    "title": "Our Nig",
    "author": "Harriet E. Wilson"
+  },
+  {
+   "id": "harry-harrison-planet-of-the-damned",
+   "title": "Planet of the Damned",
+   "author": "Harry Harrison"
   }
  ],
- "waiting": 91,
- "generated_at": "2026-12-20T05:22:19+00:00"
+ "waiting": 90,
+ "generated_at": "2026-12-20T05:50:57+00:00"
 }
