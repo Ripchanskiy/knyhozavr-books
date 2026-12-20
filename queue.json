@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "harry-harrison-short-fiction",
-   "title": "Short Fiction",
-   "author": "Harry Harrison",
-   "percent": 81
-  },
-  {
    "id": "harry-harrison-the-stainless-steel-rat",
    "title": "The Stainless Steel Rat",
    "author": "Harry Harrison",
-   "percent": 75
+   "percent": 99
   },
   {
    "id": "heinrich-kramer-malleus-maleficarum-montague-sum",
    "title": "Malleus Maleficarum",
    "author": "Heinrich Kramer",
-   "percent": 9
+   "percent": 17
   },
   {
    "id": "helen-keller-the-story-of-my-life",
    "title": "The Story of My Life",
    "author": "Helen Keller",
+   "percent": 12
+  },
+  {
+   "id": "henrik-ibsen-ghosts-william-archer",
+   "title": "Ghosts",
+   "author": "Henrik Ibsen",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "henrik-ibsen-ghosts-william-archer",
-   "title": "Ghosts",
-   "author": "Henrik Ibsen"
-  },
   {
    "id": "henrik-ibsen-hedda-gabler-edmund-gosse-william-a",
    "title": "Hedda Gabler",
@@ -177,8 +172,13 @@
    "id": "herminie-templeton-kavanagh-darby-ogill-and-the",
    "title": "Darby O’Gill and the Good People",
    "author": "Herminie Templeton Kavanagh"
+  },
+  {
+   "id": "hilaire-belloc-the-cruise-of-the-nona",
+   "title": "The Cruise of the Nona",
+   "author": "Hilaire Belloc"
   }
  ],
- "waiting": 56,
- "generated_at": "2026-12-20T23:44:11+00:00"
+ "waiting": 55,
+ "generated_at": "2026-12-20T23:55:35+00:00"
 }
