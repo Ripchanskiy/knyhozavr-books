@@ -6,25 +6,25 @@
    "id": "guy-de-maupassant-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Guy de Maupassant",
-   "percent": 24
+   "percent": 29
   },
   {
    "id": "h-beam-piper-short-fiction",
    "title": "Short Fiction",
    "author": "H. Beam Piper",
-   "percent": 34
+   "percent": 49
   },
   {
    "id": "h-c-bailey-call-mr-fortune",
    "title": "Call Mr. Fortune",
    "author": "H. C. Bailey",
-   "percent": 25
+   "percent": 89
   },
   {
    "id": "h-c-mcneile-bulldog-drummond",
    "title": "Bulldog Drummond",
    "author": "H. C. McNeile",
-   "percent": 1
+   "percent": 56
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 87,
- "generated_at": "2026-12-20T07:37:01+00:00"
+ "generated_at": "2026-12-20T08:40:47+00:00"
 }
