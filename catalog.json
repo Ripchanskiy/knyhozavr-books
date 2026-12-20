@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T06:42:08+00:00",
+ "generated_at": "2026-12-20T07:12:56+00:00",
  "books": [
+  {
+   "id": "h-beam-piper-the-cosmic-computer",
+   "version": 1,
+   "tag": "h-beam-piper-the-cosmic-computer-v1",
+   "fingerprint": "a884bab27cecb205",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/h-beam-piper-the-cosmic-computer-v1",
+   "date": "2026-12-20T07:12:56Z",
+   "title": "Космічний комп’ютер",
+   "author": "Г. Бім Пайпер",
+   "original": "H. Beam Piper. The Cosmic Computer",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/h-beam-piper/the-cosmic-computer",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-beam-piper-the-cosmic-computer-v1/h-beam-piper-the-cosmic-computer.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "h-beam-piper-the-cosmic-computer.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-beam-piper-the-cosmic-computer-v1/h-beam-piper-the-cosmic-computer.uk.epub",
+     "size": 815008
+    },
+    {
+     "ext": "md",
+     "name": "h-beam-piper-the-cosmic-computer.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-beam-piper-the-cosmic-computer-v1/h-beam-piper-the-cosmic-computer.uk.md",
+     "size": 655431
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Космічний комп’ютер — науково-фантастичний роман 1963 року авторства Г. Біма Пайпера, написаний на основі його оповідання «Кладовище мрій», опублікованого у лютневому номері журналу Galaxy Magazine за 1958 рік.",
+    "Дія переважно відбувається на планеті Пуатесме, яка всіяна покинутими військовими об’єктами та технікою, — звідси й первісна назва роману «Планета звалища». Молодий Конн Максвелл повертається із Землі з довгоочікуваною новиною про Мерліна, військовий комп’ютер із божественними здібностями, про якого давно ходили чутки, що він захований десь на Пуатесме. Хоча Конн і його батько переконані, що це лише міф, вони використовують нібито пошуки Мерліна, щоб стимулювати відродження економіки планети. У процесі вони відкривають значно більше, ніж очікували.",
+    "Як і було типово для науково-фантастичних романів епохи дешевих журналів, тут мало уваги приділено розвитку персонажів, а жінки відіграють другорядну роль, а романтичній лінії присвячено лише формальну увагу. Акцент зроблено на конфліктах через здобич планети та запеклому змаганні в пошуках титульного «космічного комп’ютера»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "h-beam-piper-space-viking",
    "version": 1,
