@@ -4697,6 +4697,15 @@
   "review": true,
   "tag": "h-beam-piper-four-day-planet-v1"
  },
+ "h-beam-piper-little-fuzzy": {
+  "bytes": 1568971,
+  "chapters": 17,
+  "date": "2026-12-20",
+  "fingerprint": "0841eadf3c815f01",
+  "rel": "h-beam-piper/little-fuzzy",
+  "review": true,
+  "tag": "h-beam-piper-little-fuzzy-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
