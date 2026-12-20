@@ -6,33 +6,28 @@
    "id": "guy-de-maupassant-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Guy de Maupassant",
-   "percent": 0
+   "percent": 67
   },
   {
    "id": "h-g-wells-short-fiction",
    "title": "Short Fiction",
    "author": "H. G. Wells",
-   "percent": 55
-  },
-  {
-   "id": "h-g-wells-the-wonderful-visit",
-   "title": "The Wonderful Visit",
-   "author": "H. G. Wells",
-   "percent": 92
+   "percent": 57
   },
   {
    "id": "h-g-wells-the-world-set-free",
    "title": "The World Set Free",
    "author": "H. G. Wells",
-   "percent": 23
-  }
- ],
- "next": [
+   "percent": 33
+  },
   {
    "id": "h-g-wells-tono-bungay",
    "title": "Tono-Bungay",
-   "author": "H. G. Wells"
-  },
+   "author": "H. G. Wells",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "h-g-wells-the-history-of-mr-polly",
    "title": "The History of Mr. Polly",
@@ -177,8 +172,13 @@
    "id": "henry-handel-richardson-the-getting-of-wisdom",
    "title": "The Getting of Wisdom",
    "author": "Henry Handel Richardson"
+  },
+  {
+   "id": "henry-james-the-ambassadors",
+   "title": "The Ambassadors",
+   "author": "Henry James"
   }
  ],
- "waiting": 76,
- "generated_at": "2026-12-20T16:02:35+00:00"
+ "waiting": 75,
+ "generated_at": "2026-12-20T16:07:49+00:00"
 }
