@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T11:20:48+00:00",
+ "generated_at": "2026-12-20T12:05:20+00:00",
  "books": [
+  {
+   "id": "h-c-mcneile-the-third-round",
+   "version": 1,
+   "tag": "h-c-mcneile-the-third-round-v1",
+   "fingerprint": "caf12183e828f140",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/h-c-mcneile-the-third-round-v1",
+   "date": "2026-12-20T12:05:20Z",
+   "title": "Третій раунд",
+   "author": "Г. К. Макнейл",
+   "original": "H. C. McNeile. The Third Round",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/h-c-mcneile/the-third-round",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-c-mcneile-the-third-round-v1/h-c-mcneile-the-third-round.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "h-c-mcneile-the-third-round.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-c-mcneile-the-third-round-v1/h-c-mcneile-the-third-round.uk.epub",
+     "size": 745287
+    },
+    {
+     "ext": "md",
+     "name": "h-c-mcneile-the-third-round.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-c-mcneile-the-third-round-v1/h-c-mcneile-the-third-round.uk.md",
+     "size": 762177
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Професор Ґудмен, ексцентричний хімік, зробив прорив усього життя: він відкрив спосіб недорого виготовляти бездоганні діаманти в лабораторії. Для Ґудмена це відкриття — те, чим варто поділитися з науковою спільнотою та світом; але для очільників англійського діамантового картелю це відкриття означає крах їхнього бізнесу та втрату їхніх статків. У паніці вони наймають майстра злочинного світу Карла Петерсона, щоб він подбав про те, аби світ ніколи не дізнався про формулу професора Ґудмена. Петерсон, звісно, хоче отримати формулу для власних диявольських цілей. Є лише одна людина, яка може врятувати професора та не допустити, щоб його формула потрапила в не ті руки, — джентльмен-авантюрист Бульдог Драммонд."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "h-c-mcneile-the-final-count",
    "version": 1,
