@@ -4931,6 +4931,15 @@
   "review": true,
   "tag": "h-p-lovecraft-the-case-of-charles-dexter-ward-v1"
  },
+ "h-rider-haggard-allan-quatermain": {
+  "bytes": 2547812,
+  "chapters": 28,
+  "date": "2026-12-20",
+  "fingerprint": "0f279fa8839b07af",
+  "rel": "h-rider-haggard/allan-quatermain",
+  "review": true,
+  "tag": "h-rider-haggard-allan-quatermain-v1"
+ },
  "h-rider-haggard-allan-quatermain-stories": {
   "bytes": 616404,
   "chapters": 5,
