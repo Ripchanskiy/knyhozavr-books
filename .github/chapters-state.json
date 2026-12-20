@@ -5039,6 +5039,15 @@
   "review": true,
   "tag": "harry-harrison-short-fiction-v1"
  },
+ "harry-harrison-the-stainless-steel-rat": {
+  "bytes": 1461246,
+  "chapters": 19,
+  "date": "2026-12-20",
+  "fingerprint": "1ce1823f5e8fcf3a",
+  "rel": "harry-harrison/the-stainless-steel-rat",
+  "review": true,
+  "tag": "harry-harrison-the-stainless-steel-rat-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
