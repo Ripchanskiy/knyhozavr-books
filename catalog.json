@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T12:05:20+00:00",
+ "generated_at": "2026-12-20T12:12:44+00:00",
  "books": [
+  {
+   "id": "h-beam-piper-short-fiction",
+   "version": 1,
+   "tag": "h-beam-piper-short-fiction-v1",
+   "fingerprint": "1a0ab8d62649d358",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/h-beam-piper-short-fiction-v1",
+   "date": "2026-12-20T12:12:43Z",
+   "title": "Коротка проза",
+   "author": "Г. Бім Пайпер",
+   "original": "H. Beam Piper. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика",
+    "Оповідання",
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/h-beam-piper/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-beam-piper-short-fiction-v1/h-beam-piper-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "h-beam-piper-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-beam-piper-short-fiction-v1/h-beam-piper-short-fiction.uk.epub",
+     "size": 1495744
+    },
+    {
+     "ext": "md",
+     "name": "h-beam-piper-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-beam-piper-short-fiction-v1/h-beam-piper-short-fiction.uk.md",
+     "size": 3795720
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Г. Бім Пайпер був шанованим і популярним американським автором наукової фантастики, який працював у 1940-х, 1950-х і на початку 1960-х років, і опублікував багато науково-фантастичних оповідань, новел, повістей і романів. Однією з основних ліній у його творчості є уявлення про майбутню історію, засновану на розширенні людської цивілізації по всій галактиці, з доволі патерналістським підходом до розумних інопланетних видів. Іншою важливою темою була концепція Пайпера «Паратайм»: ідея про те, що існують численні паралельні часові лінії, які розгалужуються одна від одної, і що можливо — за наявності відповідних технологій — переміщатися, а навіть здійснювати торгівлю, між цими різними часовими лініями. Багато з цих історій також часто містять доволі іронічний гумор.",
+    "Ця збірка охоплює широкий спектр його короткої прози, майже вся з якої була опублікована в різних американських журналах наукової фантастики. Однак одне додаткове оповідання, включене до цієї збірки, «Повстанський рейдер», не є науковою фантастикою чи фентезі, а злегка вигаданим описом подій Громадянської війни в США. Кілька оповідань були написані у співавторстві з Джоном Дж. Макґваєром."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "h-c-mcneile-the-third-round",
    "version": 1,
