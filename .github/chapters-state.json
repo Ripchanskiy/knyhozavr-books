@@ -4715,6 +4715,15 @@
   "review": true,
   "tag": "h-beam-piper-little-fuzzy-v1"
  },
+ "h-beam-piper-murder-in-the-gunroom": {
+  "bytes": 1842033,
+  "chapters": 21,
+  "date": "2026-12-20",
+  "fingerprint": "6bfff660445bab84",
+  "rel": "h-beam-piper/murder-in-the-gunroom",
+  "review": true,
+  "tag": "h-beam-piper-murder-in-the-gunroom-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
