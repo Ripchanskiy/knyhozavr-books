@@ -4724,6 +4724,15 @@
   "review": true,
   "tag": "h-beam-piper-murder-in-the-gunroom-v1"
  },
+ "h-beam-piper-short-fiction": {
+  "bytes": 7319572,
+  "chapters": 28,
+  "date": "2026-12-20",
+  "fingerprint": "1a0ab8d62649d358",
+  "rel": "h-beam-piper/short-fiction",
+  "review": true,
+  "tag": "h-beam-piper-short-fiction-v1"
+ },
  "h-beam-piper-space-viking": {
   "bytes": 2042896,
   "chapters": 27,
