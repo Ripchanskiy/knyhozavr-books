@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "harry-harrison-the-stainless-steel-rat",
-   "title": "The Stainless Steel Rat",
-   "author": "Harry Harrison",
-   "percent": 99
-  },
-  {
    "id": "heinrich-kramer-malleus-maleficarum-montague-sum",
    "title": "Malleus Maleficarum",
    "author": "Heinrich Kramer",
-   "percent": 17
+   "percent": 18
   },
   {
    "id": "helen-keller-the-story-of-my-life",
    "title": "The Story of My Life",
    "author": "Helen Keller",
-   "percent": 12
+   "percent": 14
   },
   {
    "id": "henrik-ibsen-ghosts-william-archer",
    "title": "Ghosts",
    "author": "Henrik Ibsen",
+   "percent": 2
+  },
+  {
+   "id": "henrik-ibsen-hedda-gabler-edmund-gosse-william-a",
+   "title": "Hedda Gabler",
+   "author": "Henrik Ibsen",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "henrik-ibsen-hedda-gabler-edmund-gosse-william-a",
-   "title": "Hedda Gabler",
-   "author": "Henrik Ibsen"
-  },
   {
    "id": "henry-adams-democracy",
    "title": "Democracy",
@@ -177,8 +172,13 @@
    "id": "hilaire-belloc-the-cruise-of-the-nona",
    "title": "The Cruise of the Nona",
    "author": "Hilaire Belloc"
+  },
+  {
+   "id": "hilaire-belloc-the-four-men",
+   "title": "The Four Men",
+   "author": "Hilaire Belloc"
   }
  ],
- "waiting": 55,
- "generated_at": "2026-12-20T23:55:35+00:00"
+ "waiting": 54,
+ "generated_at": "2026-12-20T23:56:37+00:00"
 }
