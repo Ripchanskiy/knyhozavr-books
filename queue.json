@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "harold-frederic-the-damnation-of-theron-ware",
-   "title": "The Damnation of Theron Ware",
-   "author": "Harold Frederic",
-   "percent": 75
-  },
-  {
    "id": "harry-harrison-planet-of-the-damned",
    "title": "Planet of the Damned",
    "author": "Harry Harrison",
-   "percent": 42
+   "percent": 80
   },
   {
    "id": "harry-harrison-short-fiction",
    "title": "Short Fiction",
    "author": "Harry Harrison",
-   "percent": 19
+   "percent": 59
   },
   {
    "id": "harry-harrison-the-stainless-steel-rat",
    "title": "The Stainless Steel Rat",
    "author": "Harry Harrison",
+   "percent": 49
+  },
+  {
+   "id": "heinrich-kramer-malleus-maleficarum-montague-sum",
+   "title": "Malleus Maleficarum",
+   "author": "Heinrich Kramer",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "heinrich-kramer-malleus-maleficarum-montague-sum",
-   "title": "Malleus Maleficarum",
-   "author": "Heinrich Kramer"
-  },
   {
    "id": "helen-keller-the-story-of-my-life",
    "title": "The Story of My Life",
@@ -177,8 +172,13 @@
    "id": "herman-melville-typee",
    "title": "Typee",
    "author": "Herman Melville"
+  },
+  {
+   "id": "herman-whitaker-the-mystery-of-the-barranca",
+   "title": "The Mystery of the Barranca",
+   "author": "Herman Whitaker"
   }
  ],
- "waiting": 58,
- "generated_at": "2026-12-20T23:07:59+00:00"
+ "waiting": 57,
+ "generated_at": "2026-12-20T23:31:14+00:00"
 }
