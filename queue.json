@@ -6,25 +6,25 @@
    "id": "guy-de-maupassant-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Guy de Maupassant",
-   "percent": 65
+   "percent": 0
   },
   {
    "id": "h-g-wells-short-fiction",
    "title": "Short Fiction",
    "author": "H. G. Wells",
-   "percent": 51
+   "percent": 55
   },
   {
    "id": "h-g-wells-the-wonderful-visit",
    "title": "The Wonderful Visit",
    "author": "H. G. Wells",
-   "percent": 74
+   "percent": 92
   },
   {
    "id": "h-g-wells-the-world-set-free",
    "title": "The World Set Free",
    "author": "H. G. Wells",
-   "percent": 1
+   "percent": 23
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 76,
- "generated_at": "2026-12-20T15:50:19+00:00"
+ "generated_at": "2026-12-20T16:02:35+00:00"
 }
