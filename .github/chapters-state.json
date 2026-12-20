@@ -4922,6 +4922,15 @@
   "review": true,
   "tag": "h-p-lovecraft-the-case-of-charles-dexter-ward-v1"
  },
+ "h-rider-haggard-allan-quatermain-stories": {
+  "bytes": 616404,
+  "chapters": 5,
+  "date": "2026-12-20",
+  "fingerprint": "73a6cd2698d03127",
+  "rel": "h-rider-haggard/allan-quatermain-stories",
+  "review": true,
+  "tag": "h-rider-haggard-allan-quatermain-stories-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
