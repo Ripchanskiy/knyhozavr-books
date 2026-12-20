@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T19:24:23+00:00",
+ "generated_at": "2026-12-20T19:25:26+00:00",
  "books": [
+  {
+   "id": "h-p-lovecraft-the-case-of-charles-dexter-ward",
+   "version": 1,
+   "tag": "h-p-lovecraft-the-case-of-charles-dexter-ward-v1",
+   "fingerprint": "f8499f686cc08240",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/h-p-lovecraft-the-case-of-charles-dexter-ward-v1",
+   "date": "2026-12-20T19:25:26Z",
+   "title": "Справа Чарльза Декстера Ворда",
+   "author": "Г. Ф. Лавкрафт",
+   "original": "H. P. Lovecraft. The Case of Charles Dexter Ward",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі",
+    "Жахи"
+   ],
+   "source": "https://standardebooks.org/ebooks/h-p-lovecraft/the-case-of-charles-dexter-ward",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-p-lovecraft-the-case-of-charles-dexter-ward-v1/h-p-lovecraft-the-case-of-charles-dexter-ward.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "h-p-lovecraft-the-case-of-charles-dexter-ward.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-p-lovecraft-the-case-of-charles-dexter-ward-v1/h-p-lovecraft-the-case-of-charles-dexter-ward.uk.epub",
+     "size": 694799
+    },
+    {
+     "ext": "md",
+     "name": "h-p-lovecraft-the-case-of-charles-dexter-ward.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-p-lovecraft-the-case-of-charles-dexter-ward-v1/h-p-lovecraft-the-case-of-charles-dexter-ward.uk.md",
+     "size": 457198
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Чарльз Декстер Ворд — спадкоємець багатої родини з Провіденса, штат Род-Айленд, чиї статки дозволяють йому присвятити себе науковим пошукам. У юності він починає досліджувати антикваріат і архітектуру.",
+    "Під час генеалогічних досліджень він натрапляє на ім’я Джозефа Кервена, людини, яка жила на початку XVIII століття, і з’ясовує, що він є його родичем. Заглибившись у життя та діяльність Кервена, Ворд усвідомлює, що померлий чаклун набагато могутніший, ніж він вважав спочатку.",
+    "Написаний у 1928 році, але так і не опублікований за життя Г. Ф. Лавкрафта, «Справа Чарльза Декстера Ворда» вперше був надрукований частинами у журналі «Weird Tales» у 1941 році, а згодом, у розширеному виданні, у 1943-му. Це видання базується на оригінальній публікації в журналі «Weird Tales»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "h-m-tomlinson-gallions-reach",
    "version": 1,
