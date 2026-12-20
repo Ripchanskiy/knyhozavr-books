@@ -6,33 +6,28 @@
    "id": "guy-de-maupassant-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Guy de Maupassant",
-   "percent": 47
-  },
-  {
-   "id": "h-de-vere-stacpoole-the-blue-lagoon",
-   "title": "The Blue Lagoon",
-   "author": "H. de Vere Stacpoole",
-   "percent": 61
+   "percent": 50
   },
   {
    "id": "h-g-wells-in-the-days-of-the-comet",
    "title": "In the Days of the Comet",
    "author": "H. G. Wells",
-   "percent": 9
+   "percent": 49
   },
   {
    "id": "h-g-wells-kipps",
    "title": "Kipps",
    "author": "H. G. Wells",
+   "percent": 22
+  },
+  {
+   "id": "h-g-wells-mr-britling-sees-it-through",
+   "title": "Mr. Britling Sees It Through",
+   "author": "H. G. Wells",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "h-g-wells-mr-britling-sees-it-through",
-   "title": "Mr. Britling Sees It Through",
-   "author": "H. G. Wells"
-  },
   {
    "id": "h-g-wells-short-fiction",
    "title": "Short Fiction",
@@ -177,8 +172,13 @@
    "id": "henry-david-thoreau-a-week-on-the-concord-and-me",
    "title": "A Week on the Concord and Merrimack Rivers",
    "author": "Henry David Thoreau"
+  },
+  {
+   "id": "henry-david-thoreau-essays",
+   "title": "Essays",
+   "author": "Henry David Thoreau"
   }
  ],
- "waiting": 81,
- "generated_at": "2026-12-20T12:12:57+00:00"
+ "waiting": 80,
+ "generated_at": "2026-12-20T12:45:26+00:00"
 }
