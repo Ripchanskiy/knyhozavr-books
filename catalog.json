@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T16:42:46+00:00",
+ "generated_at": "2026-12-20T18:10:29+00:00",
  "books": [
+  {
+   "id": "h-g-wells-short-fiction",
+   "version": 1,
+   "tag": "h-g-wells-short-fiction-v1",
+   "fingerprint": "d0135ed2ba680773",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/h-g-wells-short-fiction-v1",
+   "date": "2026-12-20T18:10:28Z",
+   "title": "Коротка проза",
+   "author": "Г. Дж. Веллс",
+   "original": "H. G. Wells. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика",
+    "Оповідання"
+   ],
+   "source": "https://standardebooks.org/ebooks/h-g-wells/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-g-wells-short-fiction-v1/h-g-wells-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "h-g-wells-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-g-wells-short-fiction-v1/h-g-wells-short-fiction.uk.epub",
+     "size": 1475166
+    },
+    {
+     "ext": "md",
+     "name": "h-g-wells-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-g-wells-short-fiction-v1/h-g-wells-short-fiction.uk.md",
+     "size": 2909081
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Г. Дж. Веллс, мабуть, найбільше відомий своїми масштабними та винахідливими творами, такими як романи «Війна світів» і «Людина-невидимка»; але він також був надзвичайно плідним автором коротких оповідань. Це видання Standard Ebooks його короткої прози містить п’ятдесят п’ять оповідань Веллса, написаних між 1894 і 1909 роками та зібраних із таких збірок, як «Вкрадений бацил та інші випадки» (1895), «Історія Платтнера та інші» (1897), «Казки часу й простору» (1899), «Дванадцять оповідань і сон» (1903), «Країна сліпих та інші оповідання» (1911) та з інших джерел. Вони представлені тут у приблизному порядку першої публікації.",
+    "Оповідання разюче відрізняються за жанром і тематикою, варіюючись від історій про побутовий роман, до оповідей про привидів і тропічні пригоди, до наукової фантастики про далеке майбутнє. Цікаво, що багато з цих історій торкаються захопливої, але водночас і страшної перспективи польотів на апаратах, важчих за повітря, та повітряної війни, і варто зазначити, що ці історії були написані за кілька років до того, як брати Райт вперше піднялися в небо."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "h-g-wells-the-world-set-free",
    "version": 1,
