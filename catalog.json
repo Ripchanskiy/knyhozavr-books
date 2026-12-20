@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T08:52:33+00:00",
+ "generated_at": "2026-12-20T09:32:23+00:00",
  "books": [
+  {
+   "id": "h-c-mcneile-bulldog-drummond",
+   "version": 1,
+   "tag": "h-c-mcneile-bulldog-drummond-v1",
+   "fingerprint": "b05e2cf7680eb734",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/h-c-mcneile-bulldog-drummond-v1",
+   "date": "2026-12-20T09:32:23Z",
+   "title": "Булдог Драммонд",
+   "author": "Г. К. Макнейл",
+   "original": "H. C. McNeile. Bulldog Drummond",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/h-c-mcneile/bulldog-drummond",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-c-mcneile-bulldog-drummond-v1/h-c-mcneile-bulldog-drummond.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "h-c-mcneile-bulldog-drummond.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-c-mcneile-bulldog-drummond-v1/h-c-mcneile-bulldog-drummond.uk.epub",
+     "size": 640906
+    },
+    {
+     "ext": "md",
+     "name": "h-c-mcneile-bulldog-drummond.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-c-mcneile-bulldog-drummond-v1/h-c-mcneile-bulldog-drummond.uk.md",
+     "size": 785370
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Капітан Г’ю Драммонд, кавалер ордена «За видатні заслуги» та Військового Хреста, повернувся з війни і нудьгує. Шукаючи пригод, він подає оголошення в газету, пропонуючи свої послуги в обмін на захопливі події, і відповідь від жінки, яка потребує допомоги, викликає його зацікавлення. Далі розгортається протистояння з тіньовою злочинною клікою, яка прагне дестабілізувати британський істеблішмент і нажитися на цьому. На щастя для Британії, «Бульдог» Драммонд готовий до боротьби.",
+    "«Бульдог Драммонд» — перша з десяти книг Г. С. Макнейла (який писав під псевдонімом «Сапер»), присвячених однойменному герою; серію, яку згодом було розширено до дев’ятнадцяти романів і багатьох інших п’єс, фільмів та оповідань пізнішими авторами. Роман мав миттєвий успіх, поєднанням джентльменської відваги та високої мелодрами зачепивши струни душі публіки того часу. Привабливість Драммонда для сучасної аудиторії згасла: він персонаж свого часу, з поглядами, що відображають мислення Британської імперії 1920-х років. Проте його вплив живе в пізніших героях пригод, зокрема Джеймсі Бонді та Біґлзі."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "h-c-bailey-call-mr-fortune",
    "version": 1,
