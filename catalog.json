@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T07:36:46+00:00",
+ "generated_at": "2026-12-20T08:52:33+00:00",
  "books": [
+  {
+   "id": "h-c-bailey-call-mr-fortune",
+   "version": 1,
+   "tag": "h-c-bailey-call-mr-fortune-v1",
+   "fingerprint": "4798cf00e0003666",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/h-c-bailey-call-mr-fortune-v1",
+   "date": "2026-12-20T08:52:33Z",
+   "title": "Зателефонуйте містерові Форчуну",
+   "author": "Г. С. Бейлі",
+   "original": "H. C. Bailey. Call Mr. Fortune",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/h-c-bailey/call-mr-fortune",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-c-bailey-call-mr-fortune-v1/h-c-bailey-call-mr-fortune.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "h-c-bailey-call-mr-fortune.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-c-bailey-call-mr-fortune-v1/h-c-bailey-call-mr-fortune.uk.epub",
+     "size": 386254
+    },
+    {
+     "ext": "md",
+     "name": "h-c-bailey-call-mr-fortune.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-c-bailey-call-mr-fortune-v1/h-c-bailey-call-mr-fortune.uk.md",
+     "size": 541930
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Викличте містера Фортуна» — це перша збірка оповідань, головним героєм якої є Реджі Фортун, детектив, що розкриває таємниці, використовуючи свій медичний талант і «неперевершену розсудливість». У першій справі він підозрює, що його пацієнт міг стати жертвою невдалого замаху. В оповіданні «Венера-готтентотка» розслідування містером Фортуном деяких інцидентів у школі-інтернаті для дівчат, знайомої йому, призводить його до скрутного становища; тим часом те, що здається звичайним витоком інформації в «Міністрі бізнесу», незабаром ускладнюється виявленням мертвого тіла, яке, здається, не пов’язане з витоком, але містить ключ до істини. Кожна зі справ у збірці характеризує містера Фортуна не лише як надзвичайного детектива, а й як чудового лікаря."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "h-beam-piper-uller-uprising",
    "version": 1,
