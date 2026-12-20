@@ -4733,6 +4733,15 @@
   "review": true,
   "tag": "h-beam-piper-space-viking-v1"
  },
+ "h-beam-piper-the-cosmic-computer": {
+  "bytes": 1839094,
+  "chapters": 22,
+  "date": "2026-12-20",
+  "fingerprint": "a884bab27cecb205",
+  "rel": "h-beam-piper/the-cosmic-computer",
+  "review": true,
+  "tag": "h-beam-piper-the-cosmic-computer-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
