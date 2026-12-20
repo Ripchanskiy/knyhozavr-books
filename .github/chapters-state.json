@@ -4634,6 +4634,15 @@
   "review": true,
   "tag": "gregory-of-nyssa-on-the-making-of-man-william-mo-v1"
  },
+ "gustave-flaubert-short-fiction-m-walter-dunne": {
+  "bytes": 739973,
+  "chapters": 4,
+  "date": "2026-12-20",
+  "fingerprint": "ca9995377e8be6b9",
+  "rel": "gustave-flaubert/short-fiction",
+  "review": true,
+  "tag": "gustave-flaubert-short-fiction-m-walter-dunne-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
