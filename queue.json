@@ -6,33 +6,28 @@
    "id": "guy-de-maupassant-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Guy de Maupassant",
-   "percent": 90
-  },
-  {
-   "id": "h-rider-haggard-cleopatra",
-   "title": "Cleopatra",
-   "author": "H. Rider Haggard",
-   "percent": 70
+   "percent": 93
   },
   {
    "id": "h-rider-haggard-she",
    "title": "She",
    "author": "H. Rider Haggard",
-   "percent": 19
+   "percent": 51
   },
   {
    "id": "h-rider-haggard-when-the-world-shook",
    "title": "When the World Shook",
    "author": "H. Rider Haggard",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 21
+  },
   {
    "id": "hans-jakob-christoffel-von-grimmelshausen-the-ad",
    "title": "The Adventurous Simplicissimus",
-   "author": "Hans Jakob Christoffel von Grimmelshausen"
-  },
+   "author": "Hans Jakob Christoffel von Grimmelshausen",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "harold-frederic-the-damnation-of-theron-ware",
    "title": "The Damnation of Theron Ware",
@@ -177,8 +172,13 @@
    "id": "henry-seton-merriman-the-vultures",
    "title": "The Vultures",
    "author": "Henry Seton Merriman"
+  },
+  {
+   "id": "henry-seton-merriman-with-edged-tools",
+   "title": "With Edged Tools",
+   "author": "Henry Seton Merriman"
   }
  ],
- "waiting": 64,
- "generated_at": "2026-12-20T20:52:00+00:00"
+ "waiting": 63,
+ "generated_at": "2026-12-20T21:18:43+00:00"
 }
