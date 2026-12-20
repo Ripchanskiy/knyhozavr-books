@@ -6,33 +6,28 @@
    "id": "guy-de-maupassant-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Guy de Maupassant",
-   "percent": 15
+   "percent": 19
   },
   {
    "id": "h-beam-piper-short-fiction",
    "title": "Short Fiction",
    "author": "H. Beam Piper",
-   "percent": 9
-  },
-  {
-   "id": "h-beam-piper-space-viking",
-   "title": "Space Viking",
-   "author": "H. Beam Piper",
-   "percent": 37
+   "percent": 21
   },
   {
    "id": "h-beam-piper-the-cosmic-computer",
    "title": "The Cosmic Computer",
    "author": "H. Beam Piper",
+   "percent": 63
+  },
+  {
+   "id": "h-beam-piper-uller-uprising",
+   "title": "Uller Uprising",
+   "author": "H. Beam Piper",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "h-beam-piper-uller-uprising",
-   "title": "Uller Uprising",
-   "author": "H. Beam Piper"
-  },
   {
    "id": "h-c-bailey-call-mr-fortune",
    "title": "Call Mr. Fortune",
@@ -177,8 +172,13 @@
    "id": "harry-harrison-planet-of-the-damned",
    "title": "Planet of the Damned",
    "author": "Harry Harrison"
+  },
+  {
+   "id": "harry-harrison-short-fiction",
+   "title": "Short Fiction",
+   "author": "Harry Harrison"
   }
  ],
- "waiting": 90,
- "generated_at": "2026-12-20T05:50:57+00:00"
+ "waiting": 89,
+ "generated_at": "2026-12-20T06:42:20+00:00"
 }
