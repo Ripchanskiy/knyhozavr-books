@@ -45,6 +45,8 @@ def book_html(b: dict, full: bool = False) -> str:
         lines.append(f'<p class="pre-author">{who}</p>')
     if b.get("original"):
         lines.append(f'<p class="pre-original" lang="en">Оригінал: {e(b["original"])}</p>')
+    if full and (b.get("aka_titles") or b.get("aka_authors")):
+        lines.append(f'<p class="pre-aka">{e(aka_text(b))}</p>')
     if full and b.get("description"):
         # Google saw only the site's intro on a book's page (the description is drawn by the script) and left
         # 112 of them "crawled, not indexed" as near copies of one another (Search Console, 2026-12-17)
@@ -112,12 +114,22 @@ def books_html(books: list[dict]) -> str:
     return head + "\n" + "\n".join(book_html(b) for b in books)
 
 
+def aka_text(b: dict) -> str:
+    """The other names of the book and its author, as the book's page says them (the same words as index.html)."""
+    bits = [f"Трапляється також як {', '.join(f'«{t}»' for t in b['aka_titles'])}"] if b.get("aka_titles") else []
+    bits += [f"Автора пишуть також {', '.join(b['aka_authors'])}"] if b.get("aka_authors") else []
+    return ". ".join(bits) + "."
+
+
 def book_ld(b: dict) -> dict:
     book = {"@type": "Book", "name": b["title"], "inLanguage": "uk", "url": book_url(b),
             "bookFormat": "https://schema.org/EBook", "isAccessibleForFree": True,
             "license": "https://creativecommons.org/publicdomain/zero/1.0/"}
+    if b.get("aka_titles"):  # «Принцеса і Курді» elsewhere for «Принцеса і Керді»: a search for it finds the book
+        book["alternateName"] = b["aka_titles"]
     if b.get("author"):
-        book["author"] = {"@type": "Person", "name": b["author"]}
+        book["author"] = {"@type": "Person", "name": b["author"],
+                          **({"alternateName": b["aka_authors"]} if b.get("aka_authors") else {})}
     if b.get("cover"):
         book["image"] = b["cover"]
     if b.get("categories"):
@@ -298,6 +310,7 @@ def llms_txt(books: list[dict], updated: str) -> str:
         lines += ["", f"### {head}", ""]
         for b in sorted(theirs, key=lambda b: b["title"].casefold()):
             bits = [f"оригінал: {b['original']}"] if b.get("original") else []
+            bits += [f"інші назви: {', '.join(b['aka_titles'])}"] if b.get("aka_titles") else []
             bits += [", ".join(b["categories"]).lower()] if b.get("categories") else []
             if b["id"] in online:
                 bits.append(f"читати онлайн: {online[b['id']]} розд.")
