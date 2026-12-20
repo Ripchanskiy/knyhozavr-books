@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T07:12:56+00:00",
+ "generated_at": "2026-12-20T07:36:46+00:00",
  "books": [
+  {
+   "id": "h-beam-piper-uller-uprising",
+   "version": 1,
+   "tag": "h-beam-piper-uller-uprising-v1",
+   "fingerprint": "c1e2911c96e8c024",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/h-beam-piper-uller-uprising-v1",
+   "date": "2026-12-20T07:36:45Z",
+   "title": "Повстання Уллера",
+   "author": "Г. Бім Пайпер",
+   "original": "H. Beam Piper. Uller Uprising",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/h-beam-piper/uller-uprising",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-beam-piper-uller-uprising-v1/h-beam-piper-uller-uprising.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "h-beam-piper-uller-uprising.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-beam-piper-uller-uprising-v1/h-beam-piper-uller-uprising.uk.epub",
+     "size": 811276
+    },
+    {
+     "ext": "md",
+     "name": "h-beam-piper-uller-uprising.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-beam-piper-uller-uprising-v1/h-beam-piper-uller-uprising.uk.md",
+     "size": 550134
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Генерал Карлос фон Шліхтен керує операціями Хартійного Уллерського товариства на колоніальному світі Уллер, коли між корінними уллеранцями та колоністами-терранами спалахує жорстокий бунт. У міру того, як конфлікт переростає у повномасштабне повстання, він мусить відновити порядок на планеті, водночас керуючи складною політичною динамікою між різними інопланетними фракціями.",
+    "Опубліковане 1952 року, «Повстання на Уллері» — це перший роман Г. Біма Пайпера, який започатковує його всесвіт «Теро-Людське майбутнє»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "h-beam-piper-the-cosmic-computer",
    "version": 1,
