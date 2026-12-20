@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T19:00:43+00:00",
+ "generated_at": "2026-12-20T19:24:23+00:00",
  "books": [
+  {
+   "id": "h-m-tomlinson-gallions-reach",
+   "version": 1,
+   "tag": "h-m-tomlinson-gallions-reach-v1",
+   "fingerprint": "7f04d6da3ff01239",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/h-m-tomlinson-gallions-reach-v1",
+   "date": "2026-12-20T19:24:23Z",
+   "title": "Ґалліонс-Річ",
+   "author": "Г. М. Томлінсон",
+   "original": "H. M. Tomlinson. Gallions Reach",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/h-m-tomlinson/gallions-reach",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-m-tomlinson-gallions-reach-v1/h-m-tomlinson-gallions-reach.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "h-m-tomlinson-gallions-reach.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-m-tomlinson-gallions-reach-v1/h-m-tomlinson-gallions-reach.uk.epub",
+     "size": 727301
+    },
+    {
+     "ext": "md",
+     "name": "h-m-tomlinson-gallions-reach.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/h-m-tomlinson-gallions-reach-v1/h-m-tomlinson-gallions-reach.uk.md",
+     "size": 711985
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Джим Колет — клерк у лондонській судноплавній компанії, розчарований своєю роботою та тиранічним босом, містером Перріамом. Якось, після чергового образливого вибуху Перріама, Колет зривається і б’є його по обличчю, — тільки-но Перріам падає на підлогу, мертвий як камінь.",
+    "Колета охоплює почуття провини, але замість того, щоб здатися, він вирішує сховатися на пароплаві, що прямує до колоніальної Малайї. Капітан не радий виявити безбілетника, але він також знайомий із жорстокістю Перріама; і після того, як Колет зізнається у злочині, капітан пропонує йому посаду суднового касира.",
+    "Так починається пригода Колета на пароплаві «Альтаїр», де на нього чекає безліч небезпек на шляху до, і в, найвіддаленіших східних рубежах Британської імперії. Але весь цей час привид його злочину переслідує його, і він бореться з непереборним бажанням повернутися до сірих причалів Лондона."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "h-p-lovecraft-at-the-mountains-of-madness",
    "version": 1,
