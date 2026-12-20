@@ -4823,6 +4823,15 @@
   "review": true,
   "tag": "h-g-wells-in-the-days-of-the-comet-v1"
  },
+ "h-g-wells-kipps": {
+  "bytes": 2458575,
+  "chapters": 18,
+  "date": "2026-12-20",
+  "fingerprint": "18ae2ab549fb4602",
+  "rel": "h-g-wells/kipps",
+  "review": true,
+  "tag": "h-g-wells-kipps-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
