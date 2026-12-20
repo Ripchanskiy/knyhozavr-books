@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T22:57:45+00:00",
+ "generated_at": "2026-12-20T23:07:44+00:00",
  "books": [
+  {
+   "id": "harriet-e-wilson-our-nig",
+   "version": 1,
+   "tag": "harriet-e-wilson-our-nig-v1",
+   "fingerprint": "2d3c8c945419eca2",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/harriet-e-wilson-our-nig-v1",
+   "date": "2026-12-20T23:07:43Z",
+   "title": "Наша Ніґ",
+   "author": "Гаррієт Е. Вілсон",
+   "original": "Harriet E. Wilson. Our Nig",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Мемуари"
+   ],
+   "source": "https://standardebooks.org/ebooks/harriet-e-wilson/our-nig",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/harriet-e-wilson-our-nig-v1/harriet-e-wilson-our-nig.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "harriet-e-wilson-our-nig.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/harriet-e-wilson-our-nig-v1/harriet-e-wilson-our-nig.uk.epub",
+     "size": 732029
+    },
+    {
+     "ext": "md",
+     "name": "harriet-e-wilson-our-nig.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/harriet-e-wilson-our-nig-v1/harriet-e-wilson-our-nig.uk.md",
+     "size": 258277
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Наша Ніґ» — автобіографічний роман Гаррієт Е. Вілсон, її єдиний опублікований твір. Він був написаний не для задоволення, а щоб фінансово забезпечити життя авторки та її хворої дитини. Тривалий час його вважали першим романом, опублікованим афроамериканською жінкою в Сполучених Штатах, але останні дослідження ставлять це твердження під сумнів.",
+    "Фрадо, народжена від білої матері та чорного батька, у віці шести років була покинута батьками й віддана на виховання родині Беллмонтів. Хоча Беллмонти живуть у північних штатах, матріарх родини, місіс Беллмонт, ненавидить її за темний колір шкіри. Вона змушує Фрадо (яку прозвали «Ніґ») виконувати всю хатню роботу під загрозою побиття сирицею та шмагання. Проте не всі згодні з тим, як місіс Беллмонт ставиться до нової членкині їхньої родини."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "h-rider-haggard-when-the-world-shook",
    "version": 1,
