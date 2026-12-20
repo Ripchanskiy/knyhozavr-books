@@ -4913,6 +4913,15 @@
   "review": true,
   "tag": "h-p-lovecraft-at-the-mountains-of-madness-v1"
  },
+ "h-p-lovecraft-short-fiction": {
+  "bytes": 4850860,
+  "chapters": 41,
+  "date": "2026-12-20",
+  "fingerprint": "6856aa1481196ad9",
+  "rel": "h-p-lovecraft/short-fiction",
+  "review": true,
+  "tag": "h-p-lovecraft-short-fiction-v1"
+ },
  "h-p-lovecraft-the-case-of-charles-dexter-ward": {
   "bytes": 896468,
   "chapters": 5,
