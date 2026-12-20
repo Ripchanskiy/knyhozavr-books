@@ -15,24 +15,19 @@
    "percent": 45
   },
   {
-   "id": "h-p-lovecraft-the-case-of-charles-dexter-ward",
-   "title": "The Case of Charles Dexter Ward",
-   "author": "H. P. Lovecraft",
-   "percent": 98
-  },
-  {
    "id": "h-rider-haggard-allan-quatermain",
    "title": "Allan Quatermain",
    "author": "H. Rider Haggard",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 2
+  },
   {
    "id": "h-rider-haggard-allan-quatermain-stories",
    "title": "Allan Quatermain Stories",
-   "author": "H. Rider Haggard"
-  },
+   "author": "H. Rider Haggard",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "h-rider-haggard-cleopatra",
    "title": "Cleopatra",
@@ -177,8 +172,13 @@
    "id": "henry-kuttner-short-fiction",
    "title": "Short Fiction",
    "author": "Henry Kuttner"
+  },
+  {
+   "id": "henry-lawson-while-the-billy-boils",
+   "title": "While the Billy Boils",
+   "author": "Henry Lawson"
   }
  ],
- "waiting": 69,
- "generated_at": "2026-12-20T19:24:38+00:00"
+ "waiting": 68,
+ "generated_at": "2026-12-20T19:25:38+00:00"
 }
