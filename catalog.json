@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T23:30:59+00:00",
+ "generated_at": "2026-12-20T23:43:56+00:00",
  "books": [
+  {
+   "id": "harry-harrison-planet-of-the-damned",
+   "version": 1,
+   "tag": "harry-harrison-planet-of-the-damned-v1",
+   "fingerprint": "4ea3e9fb6a10f944",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/harry-harrison-planet-of-the-damned-v1",
+   "date": "2026-12-20T23:43:55Z",
+   "title": "Планета проклятих",
+   "author": "Гаррі Гаррісон",
+   "original": "Harry Harrison. Planet of the Damned",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/harry-harrison/planet-of-the-damned",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/harry-harrison-planet-of-the-damned-v1/harry-harrison-planet-of-the-damned.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "harry-harrison-planet-of-the-damned.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/harry-harrison-planet-of-the-damned-v1/harry-harrison-planet-of-the-damned.uk.epub",
+     "size": 871632
+    },
+    {
+     "ext": "md",
+     "name": "harry-harrison-planet-of-the-damned.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/harry-harrison-planet-of-the-damned-v1/harry-harrison-planet-of-the-damned.uk.md",
+     "size": 550173
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Вершиною досягнень на планеті Анвар є перемога у Двадцятках — їхніх щорічних фізичних та розумових іграх. Бріон Брендд виснажив себе до краю, щоб здобути трофей, але його післяуспішне відновлення перериває попередній Переможець на ім’я Іхель, який прибув із місією. Розповідь Іхеля про майбутнє взаємне знищення двох планет у далекій системі, у поєднанні з тонким емоційним маніпулюванням, переконує Бріона, що в нього з’явилася непередбачена раніше робота — рятувати людські життя.",
+    "Гаррі Гаррісон був ще на початку своєї кар’єри, коли написав цю історію, яка спочатку публікувалася частинами в журналі «Аналог: Наука-Фантастика і Факти» у 1961 році. Вона була добре сприйнята і номінована на премію «Г’юго» за найкращий роман у 1962 році."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "harold-frederic-the-damnation-of-theron-ware",
    "version": 1,
