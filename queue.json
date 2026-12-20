@@ -6,33 +6,28 @@
    "id": "gustave-flaubert-sentimental-education-m-walter",
    "title": "Sentimental Education",
    "author": "Gustave Flaubert",
-   "percent": 82
+   "percent": 97
   },
   {
    "id": "guy-de-maupassant-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Guy de Maupassant",
-   "percent": 9
-  },
-  {
-   "id": "h-beam-piper-little-fuzzy",
-   "title": "Little Fuzzy",
-   "author": "H. Beam Piper",
-   "percent": 48
+   "percent": 12
   },
   {
    "id": "h-beam-piper-murder-in-the-gunroom",
    "title": "Murder in the Gunroom",
    "author": "H. Beam Piper",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 53
+  },
   {
    "id": "h-beam-piper-short-fiction",
    "title": "Short Fiction",
-   "author": "H. Beam Piper"
-  },
+   "author": "H. Beam Piper",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "h-beam-piper-space-viking",
    "title": "Space Viking",
@@ -177,8 +172,13 @@
    "id": "hans-jakob-christoffel-von-grimmelshausen-the-ad",
    "title": "The Adventurous Simplicissimus",
    "author": "Hans Jakob Christoffel von Grimmelshausen"
+  },
+  {
+   "id": "harold-frederic-the-damnation-of-theron-ware",
+   "title": "The Damnation of Theron Ware",
+   "author": "Harold Frederic"
   }
  ],
- "waiting": 93,
- "generated_at": "2026-12-20T04:34:54+00:00"
+ "waiting": 92,
+ "generated_at": "2026-12-20T05:14:44+00:00"
 }
