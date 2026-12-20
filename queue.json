@@ -6,33 +6,28 @@
    "id": "guy-de-maupassant-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Guy de Maupassant",
-   "percent": 79
+   "percent": 81
   },
   {
    "id": "h-m-tomlinson-gallions-reach",
    "title": "Gallions Reach",
    "author": "H. M. Tomlinson",
-   "percent": 33
-  },
-  {
-   "id": "h-p-lovecraft-at-the-mountains-of-madness",
-   "title": "At the Mountains of Madness",
-   "author": "H. P. Lovecraft",
-   "percent": 25
+   "percent": 69
   },
   {
    "id": "h-p-lovecraft-short-fiction",
    "title": "Short Fiction",
    "author": "H. P. Lovecraft",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 25
+  },
   {
    "id": "h-p-lovecraft-the-case-of-charles-dexter-ward",
    "title": "The Case of Charles Dexter Ward",
-   "author": "H. P. Lovecraft"
-  },
+   "author": "H. P. Lovecraft",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "h-rider-haggard-allan-quatermain",
    "title": "Allan Quatermain",
@@ -177,8 +172,13 @@
    "id": "henry-james-the-wings-of-the-dove",
    "title": "The Wings of the Dove",
    "author": "Henry James"
+  },
+  {
+   "id": "henry-james-washington-square",
+   "title": "Washington Square",
+   "author": "Henry James"
   }
  ],
- "waiting": 71,
- "generated_at": "2026-12-20T18:34:21+00:00"
+ "waiting": 70,
+ "generated_at": "2026-12-20T19:00:56+00:00"
 }
