@@ -4670,6 +4670,15 @@
   "review": true,
   "tag": "gustave-le-bon-the-crowd-t-fisher-unwin-ltd-v1"
  },
+ "guy-de-maupassant-pierre-and-jean-clara-bell": {
+  "bytes": 1150531,
+  "chapters": 10,
+  "date": "2026-12-20",
+  "fingerprint": "9eced9032b3441d0",
+  "rel": "guy-de-maupassant/pierre-and-jean",
+  "review": true,
+  "tag": "guy-de-maupassant-pierre-and-jean-clara-bell-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
