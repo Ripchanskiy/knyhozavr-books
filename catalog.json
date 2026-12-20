@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T02:11:20+00:00",
+ "generated_at": "2026-12-20T02:11:49+00:00",
  "books": [
+  {
+   "id": "georgette-heyer-these-old-shades",
+   "version": 1,
+   "tag": "georgette-heyer-these-old-shades-v1",
+   "fingerprint": "4632a4b0db9105c6",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/georgette-heyer-these-old-shades-v1",
+   "date": "2026-12-20T02:11:48Z",
+   "title": "Ці старі тіні",
+   "author": "Джорджетт Гейєр",
+   "original": "Georgette Heyer. These Old Shades",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Історичний роман",
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/georgette-heyer/these-old-shades",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/georgette-heyer-these-old-shades-v1/georgette-heyer-these-old-shades.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "georgette-heyer-these-old-shades.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/georgette-heyer-these-old-shades-v1/georgette-heyer-these-old-shades.uk.epub",
+     "size": 783251
+    },
+    {
+     "ext": "md",
+     "name": "georgette-heyer-these-old-shades.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/georgette-heyer-these-old-shades-v1/georgette-heyer-these-old-shades.uk.md",
+     "size": 1015040
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Джастін «Сатанас» Аластер, відлюдькуватий герцог Ейвон, відомий своєю безжальною репутацією та темним минулим. Однієї ночі, перебуваючи в Парижі, герцог зустрічає знедоленого вуличного хлопчика на ім’я Леон Боннар. Зглянувшись над дитиною, герцог купує його та робить пажем, не підозрюючи, що Леон насправді є молодою жінкою на ім’я Леоні, дочкою графа де Сен-Вір, який колись образив його. Аластер планує використати свого нового особистого слугу, щоб помститися старому ворогові."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "gustave-flaubert-short-fiction-m-walter-dunne",
    "version": 1,
