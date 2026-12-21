@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T15:59:38+00:00",
+ "generated_at": "2026-12-21T16:12:42+00:00",
  "books": [
+  {
+   "id": "hilaire-belloc-the-four-men",
+   "version": 1,
+   "tag": "hilaire-belloc-the-four-men-v1",
+   "fingerprint": "ab9ef3faba8f4462",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/hilaire-belloc-the-four-men-v1",
+   "date": "2026-12-21T16:12:42Z",
+   "title": "Четверо чоловіків",
+   "author": "Гілер Беллок",
+   "original": "Hilaire Belloc. The Four Men",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/hilaire-belloc/the-four-men",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/hilaire-belloc-the-four-men-v1/hilaire-belloc-the-four-men.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "hilaire-belloc-the-four-men.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/hilaire-belloc-the-four-men-v1/hilaire-belloc-the-four-men.uk.epub",
+     "size": 4539696
+    },
+    {
+     "ext": "md",
+     "name": "hilaire-belloc-the-four-men.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/hilaire-belloc-the-four-men-v1/hilaire-belloc-the-four-men.uk.md",
+     "size": 511460
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Фарраго» — це «безладне змішання», влучний підзаголовок для цього напіввигаданого путівника та любовної пісні рідному графству Гілера Беллока Сассекс 1911 року. Він переповнений гумором, піснями (часто з нотами), промовами, малюнками, байками, відступами, поезією та легендами, часто частково або повністю вигаданими, але все це заради глибокої віри Беллока в «характер речей, що витримали випробування часом».",
+    "Протягом п’яти днів 1902 року, включно з Днем усіх святих, Днем поминання померлих і завершуючи Днем мертвих, Беллок пішки проходить від східного краю графства Сассекс до західного, зрештою прибуваючи до рідної домівки свого дитинства. «Четверо Чоловіків», кожен з яких є аспектом особистості Беллока, подорожують разом: Я, Грізліборода, Моряк і Поет. Вони розповідають історії, проповідують, віршують, бенкетують і співають у дорозі, розмірковуючи на такі теми, як: святий Дунстан, який тягне Диявола за ніс; чому всі шкури тварин вкриті шерстю (і чому Я радий, що він не такий); пелагіанська єресь (як розповідається в пісні); всі шинки світу та їхнє пиво (і як Олександр пробивався до Інду в пошуках одного з них); історії про перше кохання кожного чоловіка (Морякові трохи не щастить з його); і, нарешті, завершуючи чудовим віршем про «спосіб, у який наша земля та ми змішуємося разом і є частиною одного й того ж»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "hilaire-belloc-the-cruise-of-the-nona",
    "version": 1,
