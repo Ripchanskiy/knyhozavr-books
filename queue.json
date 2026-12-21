@@ -6,33 +6,28 @@
    "id": "hilaire-belloc-the-mercy-of-allah",
    "title": "The Mercy of Allah",
    "author": "Hilaire Belloc",
-   "percent": 70
+   "percent": 95
   },
   {
    "id": "hilaire-belloc-the-path-to-rome",
    "title": "The Path to Rome",
    "author": "Hilaire Belloc",
-   "percent": 44
-  },
-  {
-   "id": "hjalmar-soderberg-martin-bircks-youth-charles-wh",
-   "title": "Martin Birck’s Youth",
-   "author": "Hjalmar Söderberg",
-   "percent": 55
+   "percent": 57
   },
   {
    "id": "hjalmar-soderberg-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Hjalmar Söderberg",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 55
+  },
   {
    "id": "homer-the-iliad-william-cullen-bryant",
    "title": "The Iliad",
-   "author": "Homer"
-  },
+   "author": "Homer",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "homer-the-odyssey-william-cullen-bryant",
    "title": "The Odyssey",
@@ -177,8 +172,13 @@
    "id": "j-b-priestley-the-good-companions",
    "title": "The Good Companions",
    "author": "J. B. Priestley"
+  },
+  {
+   "id": "j-j-connington-murder-in-the-maze",
+   "title": "Murder in the Maze",
+   "author": "J. J. Connington"
   }
  ],
- "waiting": 62,
- "generated_at": "2026-12-21T16:30:37+00:00"
+ "waiting": 61,
+ "generated_at": "2026-12-21T16:46:24+00:00"
 }
