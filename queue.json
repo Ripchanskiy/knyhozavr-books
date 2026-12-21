@@ -6,33 +6,28 @@
    "id": "heinrich-kramer-malleus-maleficarum-montague-sum",
    "title": "Malleus Maleficarum",
    "author": "Heinrich Kramer",
-   "percent": 77
-  },
-  {
-   "id": "henrik-ibsen-hedda-gabler-edmund-gosse-william-a",
-   "title": "Hedda Gabler",
-   "author": "Henrik Ibsen",
    "percent": 86
   },
   {
    "id": "henry-adams-democracy",
    "title": "Democracy",
    "author": "Henry Adams",
-   "percent": 35
+   "percent": 61
   },
   {
    "id": "henry-blake-fuller-bertram-copes-year",
    "title": "Bertram Cope’s Year",
    "author": "Henry Blake Fuller",
+   "percent": 14
+  },
+  {
+   "id": "henry-david-thoreau-a-week-on-the-concord-and-me",
+   "title": "A Week on the Concord and Merrimack Rivers",
+   "author": "Henry David Thoreau",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "henry-david-thoreau-a-week-on-the-concord-and-me",
-   "title": "A Week on the Concord and Merrimack Rivers",
-   "author": "Henry David Thoreau"
-  },
   {
    "id": "henry-david-thoreau-essays",
    "title": "Essays",
@@ -177,8 +172,13 @@
    "id": "hilaire-belloc-the-path-to-rome",
    "title": "The Path to Rome",
    "author": "Hilaire Belloc"
+  },
+  {
+   "id": "hilaire-belloc-the-servile-state",
+   "title": "The Servile State",
+   "author": "Hilaire Belloc"
   }
  ],
- "waiting": 52,
- "generated_at": "2026-12-21T01:16:24+00:00"
+ "waiting": 51,
+ "generated_at": "2026-12-21T01:29:20+00:00"
 }
