@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T08:46:35+00:00",
+ "generated_at": "2026-12-21T09:18:07+00:00",
  "books": [
+  {
+   "id": "henry-james-the-wings-of-the-dove",
+   "version": 1,
+   "tag": "henry-james-the-wings-of-the-dove-v1",
+   "fingerprint": "f8247e70407d8cf7",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/henry-james-the-wings-of-the-dove-v1",
+   "date": "2026-12-21T09:18:07Z",
+   "title": "Крила голубки",
+   "author": "Генрі Джеймс",
+   "original": "Henry James. The Wings of the Dove",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/henry-james/the-wings-of-the-dove",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-james-the-wings-of-the-dove-v1/henry-james-the-wings-of-the-dove.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "henry-james-the-wings-of-the-dove.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-james-the-wings-of-the-dove-v1/henry-james-the-wings-of-the-dove.uk.epub",
+     "size": 1028035
+    },
+    {
+     "ext": "md",
+     "name": "henry-james-the-wings-of-the-dove.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-james-the-wings-of-the-dove-v1/henry-james-the-wings-of-the-dove.uk.md",
+     "size": 1851158
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Крила голубки, мабуть, найвідоміший роман Генрі Джеймса. Вперше опублікований у 1902 році, він розповідає про Кейт Крой і Мертона Деншера, пару закоханих у пізньовікторіанському Лондоні, які зустрічають Міллі Тіл, багату американську спадкоємицю.",
+    "Міллі, хоч і молода та жвава, обтяжена смертельною хворобою. Вона прагне провести останні дні у щасливих пригодах Європою, і її іскриста особистість, яка не згасає попри наближення смерті, швидко робить її улюбленицею лондонського світського товариства. Плануючи подорож до Венеції, Кейт і Мертон, які надто бідні, щоб одружитися та зберегти свій соціальний статус, замислюють обманом виманити в Міллі її спадок.",
+    "Персонаж Міллі частково заснований на Мінні Темпл, кузині Джеймса, яка померла в молодому віці від туберкульозу. Пізніше він писав, що роман був його спробою увічнити її пам’ять, і що він витратив роки на розробку основної ідеї книги, перш ніж викласти її на папері. Цей роман — Джеймс на вершині своєї майстерності: запаморочливо складна проза переплітає багаті, імпресіоністичні дослідження характерів, сповнені символізму та алюзій, на тлі розкішного лондонського вищого світу та занепаду венеційської величі."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "henry-james-the-portrait-of-a-lady",
    "version": 1,
