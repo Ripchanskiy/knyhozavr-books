@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-20T23:56:21+00:00",
+ "generated_at": "2026-12-21T00:58:58+00:00",
  "books": [
+  {
+   "id": "henrik-ibsen-ghosts-william-archer",
+   "version": 1,
+   "tag": "henrik-ibsen-ghosts-william-archer-v1",
+   "fingerprint": "1abe634ec9a97a42",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/henrik-ibsen-ghosts-william-archer-v1",
+   "date": "2026-12-21T00:58:57Z",
+   "title": "Привиди",
+   "author": "Генрік Ібсен",
+   "original": "Henrik Ibsen. Ghosts",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Драма"
+   ],
+   "source": "https://standardebooks.org/ebooks/henrik-ibsen/ghosts/william-archer",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henrik-ibsen-ghosts-william-archer-v1/henrik-ibsen-ghosts-william-archer.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "henrik-ibsen-ghosts-william-archer.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henrik-ibsen-ghosts-william-archer-v1/henrik-ibsen-ghosts-william-archer.uk.epub",
+     "size": 565823
+    },
+    {
+     "ext": "md",
+     "name": "henrik-ibsen-ghosts-william-archer.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henrik-ibsen-ghosts-william-archer-v1/henrik-ibsen-ghosts-william-archer.uk.md",
+     "size": 240647
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Написана 1881 року, коли мелодрама та фарс були на піку популярності, «Привиди» Ібсена — це триактна трагедія, яка досліджує незручні, навіть заборонені теми. Це також надзвичайно критичний коментар щодо моралі того часу. П’єса зосереджується навколо вдови видатного норвезького морського капітана, чий син повертається додому і, з трагічними наслідками, воскрешає привидів минулого, які вона так довго намагалася поховати.",
+    "«Привиди» одразу стали джерелом суперечок через порушення таких тем, як венеричні хвороби, інцест та евтаназія, і протягом багатьох років були заборонені до показу в Англії. Їхня поява знаменує зміну в природі театру, і, незважаючи на негативну критику, п’єсу було перекладено іншими мовами та поставлено у Швеції, Німеччині та Нью-Йорку протягом кількох років після її прем’єри. Нині вона вважається одним із творів, що започаткували еру сучасної драми."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "harry-harrison-the-stainless-steel-rat",
    "version": 1,
