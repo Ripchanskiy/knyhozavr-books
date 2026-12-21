@@ -12,19 +12,19 @@
    "id": "henry-james-the-wings-of-the-dove",
    "title": "The Wings of the Dove",
    "author": "Henry James",
-   "percent": 58
+   "percent": 60
   },
   {
    "id": "henry-james-washington-square",
    "title": "Washington Square",
    "author": "Henry James",
-   "percent": 83
+   "percent": 86
   },
   {
    "id": "henry-kuttner-short-fiction",
    "title": "Short Fiction",
    "author": "Henry Kuttner",
-   "percent": 24
+   "percent": 25
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 39,
- "generated_at": "2026-12-21T08:11:43+00:00"
+ "generated_at": "2026-12-21T08:14:42+00:00"
 }
