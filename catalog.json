@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T14:01:09+00:00",
+ "generated_at": "2026-12-21T14:38:16+00:00",
  "books": [
+  {
+   "id": "henry-seton-merriman-with-edged-tools",
+   "version": 1,
+   "tag": "henry-seton-merriman-with-edged-tools-v1",
+   "fingerprint": "286310445c397b84",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/henry-seton-merriman-with-edged-tools-v1",
+   "date": "2026-12-21T14:38:15Z",
+   "title": "З гострими інструментами",
+   "author": "Генрі Сетон Меррімен",
+   "original": "Henry Seton Merriman. With Edged Tools",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/henry-seton-merriman/with-edged-tools",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-seton-merriman-with-edged-tools-v1/henry-seton-merriman-with-edged-tools.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "henry-seton-merriman-with-edged-tools.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-seton-merriman-with-edged-tools-v1/henry-seton-merriman-with-edged-tools.uk.epub",
+     "size": 963470
+    },
+    {
+     "ext": "md",
+     "name": "henry-seton-merriman-with-edged-tools.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-seton-merriman-with-edged-tools-v1/henry-seton-merriman-with-edged-tools.uk.md",
+     "size": 1014830
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Джек Мередіт — нащадок шанованої родини та взірець лондонського товариства; Гай Оскар обрав покинути це товариство заради самотнього життя мисливця на велику дичину. Тепер обох веде до Західної Африки любов і гордість, щоб здобути там своє щастя, де вони об’єднуються в партнерство для постачання найрідкісніших у світі ліків — препарату, виготовленого з листя рослини, яка росте лише на одному плато в глибині однієї з найбільш недоступних і небезпечних місцин на Землі. Ці двоє винахідливих чоловіків, такі різні на вигляд, об’єднані силою характеру та спільним почуттям честі. Незабаром між ними виникає дружба, здатна витримати будь-який виклик — чи то ворожі племена, невблаганна сила природи, хвороби, чи то нестатки, — але яку може зруйнувати таємниця, що чекає на них удома.",
+    "Роман «З гострим знаряддям» певною мірою зробив ім’я Генрі Сетона Меррімена як одного з провідних романістів вікторіанської епохи. Він демонструє його здатність поєднувати кілька жанрів — реалізм, романтику, пригоди, інтригу, соціальний коментар — у цілісну, стрімку розповідь, яка легко переміщується з місця на місце та від персонажа до персонажа. На відміну від багатьох сучасних романістів, Меррімен умів створювати другорядних персонажів і теми, які були такими ж незабутніми, як і головні, і в «З гострим знаряддям» йому вдається підкреслити напруженість між старими класовими структурами Англії та її зростаючою комерційною класовою свідомістю. На цьому тлі розгортається драма, в якій ті, хто уособлює старі звичаї, і ті, хто приймає нові, демонструють, що сила характеру та почуття честі виходять за межі будь-якого вузького класового розуміння."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "henry-wade-the-duke-of-yorks-steps",
    "version": 1,
