@@ -5102,6 +5102,15 @@
   "review": true,
   "tag": "henry-adams-the-education-of-henry-adams-v1"
  },
+ "henry-david-thoreau-walden": {
+  "bytes": 2218614,
+  "chapters": 18,
+  "date": "2026-12-21",
+  "fingerprint": "61cc862dce20d935",
+  "rel": "henry-david-thoreau/walden",
+  "review": true,
+  "tag": "henry-david-thoreau-walden-v1"
+ },
  "joseph-conrad-ford-madox-ford-romance": {
   "bytes": 3677934,
   "chapters": 34,
