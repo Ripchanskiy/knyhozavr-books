@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T16:59:40+00:00",
+ "generated_at": "2026-12-21T17:30:56+00:00",
  "books": [
+  {
+   "id": "hilaire-belloc-the-path-to-rome",
+   "version": 1,
+   "tag": "hilaire-belloc-the-path-to-rome-v1",
+   "fingerprint": "7e59d3e3bf3bee4a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/hilaire-belloc-the-path-to-rome-v1",
+   "date": "2026-12-21T17:30:56Z",
+   "title": "Шлях до Риму",
+   "author": "Гілер Беллок",
+   "original": "Hilaire Belloc. The Path to Rome",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/hilaire-belloc/the-path-to-rome",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/hilaire-belloc-the-path-to-rome-v1/hilaire-belloc-the-path-to-rome.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "hilaire-belloc-the-path-to-rome.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/hilaire-belloc-the-path-to-rome-v1/hilaire-belloc-the-path-to-rome.uk.epub",
+     "size": 18675015
+    },
+    {
+     "ext": "md",
+     "name": "hilaire-belloc-the-path-to-rome.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/hilaire-belloc-the-path-to-rome-v1/hilaire-belloc-the-path-to-rome.uk.md",
+     "size": 925379
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Шлях до Риму — це перший дорожній нарис британсько-французького письменника та історика Гілера Беллока. У ньому описується паломництво, яке він здійснив до Риму внаслідок обітниці, даної під час відвідин рідного міста Туль, у Лотарингії, Франція. У власному примірнику книги, датованому 29 травня 1904 року, він зазначає: «Я написав цю книгу на славу Божу».",
+    "Беллок пройшов «дві з половиною сотні льє» до Риму за двадцять два дні й прибув вчасно, щоб почути месу на свято святих Петра і Павла. Під час подорожі він швидко переконується, як важко дотриматися кожної обітниці, даної перед початком, адже дні довгі, гори круті, а фінанси під загрозою. Але ця книга — значно більше, ніж простий дорожній нарис; поруч з оповіддю про подорож Беллок заглиблюється в такі різноманітні теми, як мистецтво письма, життя у війську, його католицька віра, середній клас, літературна критика, музика, поезія та багато іншого. Його унікальні політичні погляди й особистість сяють у численних відступах і ремарках.",
+    "Шлях до Риму мав великий успіх, і багато критиків вважають, що саме ця книга зробила Беллока відомим. Його близький друг Ґ. К. Честертон сказав про неї у The World: «Шлях до Риму — це плід справжньої та щирої бадьорості й безтурботності багатої інтелектуальної натури…»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "hjalmar-soderberg-short-fiction-various-translat",
    "version": 1,
