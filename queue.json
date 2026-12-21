@@ -6,33 +6,28 @@
    "id": "homer-the-iliad-william-cullen-bryant",
    "title": "The Iliad",
    "author": "Homer",
-   "percent": 43
+   "percent": 82
   },
   {
    "id": "homer-the-odyssey-william-cullen-bryant",
    "title": "The Odyssey",
    "author": "Homer",
-   "percent": 48
-  },
-  {
-   "id": "honore-de-balzac-a-daughter-of-eve-ellen-marriag",
-   "title": "A Daughter of Eve",
-   "author": "Honoré de Balzac",
-   "percent": 10
+   "percent": 96
   },
   {
    "id": "honore-de-balzac-a-marriage-settlement-clara-bel",
    "title": "A Marriage Settlement",
    "author": "Honoré de Balzac",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 22
+  },
   {
    "id": "honore-de-balzac-a-start-in-life-clara-bell",
    "title": "A Start in Life",
-   "author": "Honoré de Balzac"
-  },
+   "author": "Honoré de Balzac",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "honore-de-balzac-a-woman-of-thirty-ellen-marriag",
    "title": "A Woman of Thirty",
@@ -177,8 +172,13 @@
    "id": "j-j-connington-the-case-with-nine-solutions",
    "title": "The Case with Nine Solutions",
    "author": "J. J. Connington"
+  },
+  {
+   "id": "j-j-connington-tragedy-at-ravensthorpe",
+   "title": "Tragedy at Ravensthorpe",
+   "author": "J. J. Connington"
   }
  ],
- "waiting": 58,
- "generated_at": "2026-12-21T17:31:11+00:00"
+ "waiting": 57,
+ "generated_at": "2026-12-21T18:08:52+00:00"
 }
