@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T16:49:52+00:00",
+ "generated_at": "2026-12-21T16:59:40+00:00",
  "books": [
+  {
+   "id": "hjalmar-soderberg-short-fiction-various-translat",
+   "version": 1,
+   "tag": "hjalmar-soderberg-short-fiction-various-translat-v1",
+   "fingerprint": "0fd30413726d29a5",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/hjalmar-soderberg-short-fiction-various-translat-v1",
+   "date": "2026-12-21T16:59:39Z",
+   "title": "Коротка проза",
+   "author": "Г’яльмар Седерберг",
+   "original": "Hjalmar Söderberg. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Оповідання"
+   ],
+   "source": "https://standardebooks.org/ebooks/hjalmar-soderberg/short-fiction/various-translators",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/hjalmar-soderberg-short-fiction-various-translat-v1/hjalmar-soderberg-short-fiction-various-translat.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "hjalmar-soderberg-short-fiction-various-translat.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/hjalmar-soderberg-short-fiction-various-translat-v1/hjalmar-soderberg-short-fiction-various-translat.uk.epub",
+     "size": 649477
+    },
+    {
+     "ext": "md",
+     "name": "hjalmar-soderberg-short-fiction-various-translat.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/hjalmar-soderberg-short-fiction-various-translat-v1/hjalmar-soderberg-short-fiction-various-translat.uk.md",
+     "size": 226051
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Г’яльмар Седерберг був шведським письменником, який працював з кінця дев’ятнадцятого століття аж до 1930-х років. Хоча сьогодні він найбільше відомий своїм романом «Доктор Ґлас» — улюбленим твором Марґарет Етвуд, — він також писав інші книги, п’єси та кілька збірок оповідань.",
+    "У його оповіданнях є кілька спільних тем: людське бажання та самообман, нездатність людей по-справжньому зрозуміти одне одного та солодко-гіркі спогади про минуле. Мешканець Стокгольма більшу частину свого життя, він черпав натхнення для своїх творів з цього міста та його соціальних структур.",
+    "Цю збірку малої прози переважно переклав Чарльз Вортон Сторк, який був головним популяризатором шведської літератури в міжвоєнний період."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "hilaire-belloc-the-mercy-of-allah",
    "version": 1,
