@@ -6,7 +6,7 @@
    "id": "henry-kuttner-short-fiction",
    "title": "Short Fiction",
    "author": "Henry Kuttner",
-   "percent": 47
+   "percent": 0
   },
   {
    "id": "henry-lawson-while-the-billy-boils",
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 36,
- "generated_at": "2026-12-21T09:18:24+00:00"
+ "generated_at": "2026-12-21T09:18:48+00:00"
 }
