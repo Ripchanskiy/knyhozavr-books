@@ -12,21 +12,22 @@
    "id": "henry-wade-the-duke-of-yorks-steps",
    "title": "The Duke of York’s Steps",
    "author": "Henry Wade",
-   "percent": 72
+   "percent": 82
   },
   {
    "id": "herbert-gorman-the-place-called-dagon",
    "title": "The Place Called Dagon",
    "author": "Herbert Gorman",
-   "percent": 72
-  }
- ],
- "next": [
+   "percent": 86
+  },
   {
    "id": "herman-melville-short-fiction",
    "title": "Short Fiction",
-   "author": "Herman Melville"
-  },
+   "author": "Herman Melville",
+   "percent": 18
+  }
+ ],
+ "next": [
   {
    "id": "herman-melville-typee",
    "title": "Typee",
@@ -171,8 +172,13 @@
    "id": "honore-de-balzac-ursule-mirouet-clara-bell",
    "title": "Ursule Mirouët",
    "author": "Honoré de Balzac"
+  },
+  {
+   "id": "hope-mirrlees-lud-in-the-mist",
+   "title": "Lud-in-the-Mist",
+   "author": "Hope Mirrlees"
   }
  ],
- "waiting": 73,
- "generated_at": "2026-12-21T13:31:48+00:00"
+ "waiting": 72,
+ "generated_at": "2026-12-21T13:41:58+00:00"
 }
