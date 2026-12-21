@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T09:18:07+00:00",
+ "generated_at": "2026-12-21T10:11:27+00:00",
  "books": [
+  {
+   "id": "henry-lawson-while-the-billy-boils",
+   "version": 1,
+   "tag": "henry-lawson-while-the-billy-boils-v1",
+   "fingerprint": "020bb4b1335a6966",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/henry-lawson-while-the-billy-boils-v1",
+   "date": "2026-12-21T10:11:27Z",
+   "title": "Поки кипить чайник",
+   "author": "Генрі Ловсон",
+   "original": "Henry Lawson. While the Billy Boils",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Оповідання"
+   ],
+   "source": "https://standardebooks.org/ebooks/henry-lawson/while-the-billy-boils",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-lawson-while-the-billy-boils-v1/henry-lawson-while-the-billy-boils.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "henry-lawson-while-the-billy-boils.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-lawson-while-the-billy-boils-v1/henry-lawson-while-the-billy-boils.uk.epub",
+     "size": 792548
+    },
+    {
+     "ext": "md",
+     "name": "henry-lawson-while-the-billy-boils.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-lawson-while-the-billy-boils-v1/henry-lawson-while-the-billy-boils.uk.md",
+     "size": 781069
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Поки «Біллі Бойл» збирає найвідоміші оповідання Генрі Лоусона 1890-х років, які спочатку друкувалися в різних австралійських і новозеландських газетах, найчастіше — у «Сіднейському віснику», Лоусон подає сатиричне й часом емоційне дослідження життя на фронтирі пізньої колоніальної Австралії та персонажів, які в ньому живуть."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "henry-james-the-wings-of-the-dove",
    "version": 1,
