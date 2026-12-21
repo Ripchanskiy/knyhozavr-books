@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T20:27:47+00:00",
+ "generated_at": "2026-12-21T20:38:42+00:00",
  "books": [
+  {
+   "id": "honore-de-balzac-beatrix-james-waring",
+   "version": 1,
+   "tag": "honore-de-balzac-beatrix-james-waring-v1",
+   "fingerprint": "8763c1e955b38e75",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/honore-de-balzac-beatrix-james-waring-v1",
+   "date": "2026-12-21T20:38:42Z",
+   "title": "Беатріс",
+   "author": "Оноре де Бальзак",
+   "original": "Honoré de Balzac. Béatrix",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/honore-de-balzac/beatrix/james-waring",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-beatrix-james-waring-v1/honore-de-balzac-beatrix-james-waring.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "honore-de-balzac-beatrix-james-waring.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-beatrix-james-waring-v1/honore-de-balzac-beatrix-james-waring.uk.epub",
+     "size": 777202
+    },
+    {
+     "ext": "md",
+     "name": "honore-de-balzac-beatrix-james-waring.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-beatrix-james-waring-v1/honore-de-balzac-beatrix-james-waring.uk.md",
+     "size": 1148574
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Родина дю Ґеніків – одна з найдавніших у Бретані, і Каліст – двадцятиоднорічний єдиний син патріарха. Давня родинна подруга має намір видати за нього заміж одну зі своїх племінниць, але він закоханий у сорокарічну жінку. Хоча Камілла й тішиться увагою чоловіка вдвічі молодшого за неї, вона розуміє безперспективність його почуттів. Вона вирішує познайомити його зі своєю подругою Беатрікс, двадцятивосьмирічною жінкою світу, що матиме далекосяжні наслідки для всіх причетних.",
+    "Яскраві характери Бальзака створюють захопливе тло для історії про перше кохання Каліста. «Беатрікс», як її було написано й опубліковано спочатку, містила лише перші дві частини цього роману; третю частину Бальзак додав лише через кілька років."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "honore-de-balzac-letters-of-two-brides-r-s-scott",
    "version": 1,
