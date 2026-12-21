@@ -5471,6 +5471,15 @@
   "review": true,
   "tag": "honore-de-balzac-albert-savarus-ellen-marriage-v1"
  },
+ "honore-de-balzac-eugenie-grandet-clara-bell": {
+  "bytes": 1214021,
+  "chapters": 1,
+  "date": "2026-12-21",
+  "fingerprint": "c9a987b6370ced6f",
+  "rel": "honore-de-balzac/eugenie-grandet",
+  "review": true,
+  "tag": "honore-de-balzac-eugenie-grandet-clara-bell-v1"
+ },
  "joseph-conrad-ford-madox-ford-romance": {
   "bytes": 3677934,
   "chapters": 34,
