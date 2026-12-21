@@ -5201,6 +5201,15 @@
   "review": true,
   "tag": "henry-james-the-turn-of-the-screw-v1"
  },
+ "henry-james-the-wings-of-the-dove": {
+  "bytes": 4337087,
+  "chapters": 38,
+  "date": "2026-12-21",
+  "fingerprint": "f8247e70407d8cf7",
+  "rel": "henry-james/the-wings-of-the-dove",
+  "review": true,
+  "tag": "henry-james-the-wings-of-the-dove-v1"
+ },
  "henry-james-washington-square": {
   "bytes": 2225831,
   "chapters": 35,
