@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "hilaire-belloc-the-path-to-rome",
-   "title": "The Path to Rome",
-   "author": "Hilaire Belloc",
-   "percent": 72
-  },
-  {
    "id": "homer-the-iliad-william-cullen-bryant",
    "title": "The Iliad",
    "author": "Homer",
-   "percent": 9
+   "percent": 43
   },
   {
    "id": "homer-the-odyssey-william-cullen-bryant",
    "title": "The Odyssey",
    "author": "Homer",
-   "percent": 9
+   "percent": 48
   },
   {
    "id": "honore-de-balzac-a-daughter-of-eve-ellen-marriag",
    "title": "A Daughter of Eve",
    "author": "Honoré de Balzac",
+   "percent": 10
+  },
+  {
+   "id": "honore-de-balzac-a-marriage-settlement-clara-bel",
+   "title": "A Marriage Settlement",
+   "author": "Honoré de Balzac",
    "percent": 0
   }
  ],
  "next": [
-  {
-   "id": "honore-de-balzac-a-marriage-settlement-clara-bel",
-   "title": "A Marriage Settlement",
-   "author": "Honoré de Balzac"
-  },
   {
    "id": "honore-de-balzac-a-start-in-life-clara-bell",
    "title": "A Start in Life",
@@ -177,8 +172,13 @@
    "id": "j-j-connington-nordenholts-million",
    "title": "Nordenholt’s Million",
    "author": "J. J. Connington"
+  },
+  {
+   "id": "j-j-connington-the-case-with-nine-solutions",
+   "title": "The Case with Nine Solutions",
+   "author": "J. J. Connington"
   }
  ],
- "waiting": 59,
- "generated_at": "2026-12-21T17:00:04+00:00"
+ "waiting": 58,
+ "generated_at": "2026-12-21T17:31:11+00:00"
 }
