@@ -5435,6 +5435,15 @@
   "review": true,
   "tag": "honore-de-balzac-a-daughter-of-eve-ellen-marriag-v1"
  },
+ "honore-de-balzac-a-marriage-settlement-clara-bel": {
+  "bytes": 838520,
+  "chapters": 1,
+  "date": "2026-12-21",
+  "fingerprint": "3be36ae4600b2618",
+  "rel": "honore-de-balzac/a-marriage-settlement",
+  "review": true,
+  "tag": "honore-de-balzac-a-marriage-settlement-clara-bel-v1"
+ },
  "joseph-conrad-ford-madox-ford-romance": {
   "bytes": 3677934,
   "chapters": 34,
