@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "henry-james-the-wings-of-the-dove",
-   "title": "The Wings of the Dove",
-   "author": "Henry James",
-   "percent": 80
-  },
-  {
    "id": "henry-kuttner-short-fiction",
    "title": "Short Fiction",
    "author": "Henry Kuttner",
-   "percent": 36
+   "percent": 47
   },
   {
    "id": "henry-lawson-while-the-billy-boils",
    "title": "While the Billy Boils",
    "author": "Henry Lawson",
-   "percent": 19
+   "percent": 49
   },
   {
    "id": "henry-seton-merriman-barlasch-of-the-guard",
    "title": "Barlasch of the Guard",
    "author": "Henry Seton Merriman",
+   "percent": 31
+  },
+  {
+   "id": "henry-seton-merriman-suspense",
+   "title": "Suspense",
+   "author": "Henry Seton Merriman",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "henry-seton-merriman-suspense",
-   "title": "Suspense",
-   "author": "Henry Seton Merriman"
-  },
   {
    "id": "henry-seton-merriman-the-sowers",
    "title": "The Sowers",
@@ -177,8 +172,13 @@
    "id": "honore-de-balzac-lost-illusions-ellen-marriage",
    "title": "Lost Illusions",
    "author": "Honoré de Balzac"
+  },
+  {
+   "id": "honore-de-balzac-modeste-mignon-clara-bell",
+   "title": "Modeste Mignon",
+   "author": "Honoré de Balzac"
   }
  ],
- "waiting": 37,
- "generated_at": "2026-12-21T08:46:50+00:00"
+ "waiting": 36,
+ "generated_at": "2026-12-21T09:18:24+00:00"
 }
