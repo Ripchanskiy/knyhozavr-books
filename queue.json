@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "henry-james-the-golden-bowl",
-   "title": "The Golden Bowl",
-   "author": "Henry James",
-   "percent": 99
-  },
-  {
    "id": "henry-james-the-portrait-of-a-lady",
    "title": "The Portrait of a Lady",
    "author": "Henry James",
-   "percent": 60
+   "percent": 61
   },
   {
    "id": "henry-james-the-wings-of-the-dove",
    "title": "The Wings of the Dove",
    "author": "Henry James",
-   "percent": 14
+   "percent": 16
   },
   {
    "id": "henry-james-washington-square",
    "title": "Washington Square",
    "author": "Henry James",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 3
+  },
   {
    "id": "henry-kuttner-short-fiction",
    "title": "Short Fiction",
-   "author": "Henry Kuttner"
-  },
+   "author": "Henry Kuttner",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "henry-lawson-while-the-billy-boils",
    "title": "While the Billy Boils",
@@ -177,8 +172,13 @@
    "id": "honore-de-balzac-eugenie-grandet-clara-bell",
    "title": "Eugénie Grandet",
    "author": "Honoré de Balzac"
+  },
+  {
+   "id": "honore-de-balzac-father-goriot-ellen-marriage",
+   "title": "Father Goriot",
+   "author": "Honoré de Balzac"
   }
  ],
- "waiting": 40,
- "generated_at": "2026-12-21T06:59:34+00:00"
+ "waiting": 39,
+ "generated_at": "2026-12-21T07:02:19+00:00"
 }
