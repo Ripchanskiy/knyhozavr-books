@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T01:50:04+00:00",
+ "generated_at": "2026-12-21T02:40:07+00:00",
  "books": [
+  {
+   "id": "henry-david-thoreau-walden",
+   "version": 1,
+   "tag": "henry-david-thoreau-walden-v1",
+   "fingerprint": "61cc862dce20d935",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/henry-david-thoreau-walden-v1",
+   "date": "2026-12-21T02:40:06Z",
+   "title": "Волден, або Життя в лісах",
+   "author": "Генрі Девід Торо",
+   "original": "Henry David Thoreau. Walden",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/henry-david-thoreau/walden",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-david-thoreau-walden-v1/henry-david-thoreau-walden.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "henry-david-thoreau-walden.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-david-thoreau-walden-v1/henry-david-thoreau-walden.uk.epub",
+     "size": 1064828
+    },
+    {
+     "ext": "md",
+     "name": "henry-david-thoreau-walden.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-david-thoreau-walden-v1/henry-david-thoreau-walden.uk.md",
+     "size": 1004476
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Волден — один із найвідоміших трактатів трансценденталізму в сучасній американській літературі. Вперше опублікований 1854 року, «Волден» — це опис знаменитого експерименту Торо із самотністю: понад два роки, прожиті наодинці в хатині біля дикої природи.",
+    "«Волден» розбито на розділи, що розмірковують про окремі теми: економію, читання, звуки, самотність, відвідувачів тощо. Стиль складний, він переплітає просту, домашню прозу зі складною алегорією, метафорою та алюзіями. Це робить «Волден» цікавим для читання, адже хоча на поверхні він може здаватися доступним, це книга, яка потребує глибокого та багаторазового прочитання, щоб сповна оцінити її численні складності."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "henry-adams-democracy",
    "version": 1,
