@@ -5309,6 +5309,15 @@
   "review": true,
   "tag": "herbert-gorman-the-place-called-dagon-v1"
  },
+ "herman-melville-short-fiction": {
+  "bytes": 3496234,
+  "chapters": 19,
+  "date": "2026-12-21",
+  "fingerprint": "d3916f0e9bc03362",
+  "rel": "herman-melville/short-fiction",
+  "review": true,
+  "tag": "herman-melville-short-fiction-v1"
+ },
  "herman-melville-typee": {
   "bytes": 3081646,
   "chapters": 39,
