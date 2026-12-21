@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T15:46:15+00:00",
+ "generated_at": "2026-12-21T15:49:13+00:00",
  "books": [
+  {
+   "id": "herman-melville-short-fiction",
+   "version": 1,
+   "tag": "herman-melville-short-fiction-v1",
+   "fingerprint": "d3916f0e9bc03362",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/herman-melville-short-fiction-v1",
+   "date": "2026-12-21T15:49:13Z",
+   "title": "Коротка проза",
+   "author": "Герман Мелвілл",
+   "original": "Herman Melville. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Оповідання"
+   ],
+   "source": "https://standardebooks.org/ebooks/herman-melville/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/herman-melville-short-fiction-v1/herman-melville-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "herman-melville-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/herman-melville-short-fiction-v1/herman-melville-short-fiction.uk.epub",
+     "size": 940905
+    },
+    {
+     "ext": "md",
+     "name": "herman-melville-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/herman-melville-short-fiction-v1/herman-melville-short-fiction.uk.md",
+     "size": 1734953
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У цій збірці оповідань і новел перо Мелвілла сягає далеко й широко, охоплюючи такі теми, як віддалений гірський готель, чудовий півень, стіл з привидами та, звісно, неповторного писаря Бартлбі, чия історія тепер вважається одним із найвидатніших англійських оповідань. Хоча його ранні романи були добре сприйняті, на той час у його кар’єрі його зірка вже згасла, і лише на початку двадцятого століття його творчість, зокрема ці оповідання, почала отримувати визнання, яким вона й досі користується.",
+    "Цей том містить оповідання Мелвілла, зібрані в тому порядку, в якому вони вперше були опубліковані в журналах Harper’s New Monthly Magazine і Putnam’s Monthly Magazine (а також «Тераса», написана для збірки «Оповідання з тераси»). Він також включає три оповідання (зокрема «Біллі Бад, боцман»), які були відредаговані та надруковані посмертно Реймондом Вівером за оригінальними рукописами Мелвілла. Расизм, виявлений у «Беніто Серено» щодо африканських рабів, дещо шокує сучасних читачів, враховуючи наше краще розуміння їхньої історії, але був звичним явищем у середині дев’ятнадцятого століття."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "herminie-templeton-kavanagh-darby-ogill-and-the",
    "version": 1,
