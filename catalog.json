@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T13:05:22+00:00",
+ "generated_at": "2026-12-21T13:53:04+00:00",
  "books": [
+  {
+   "id": "herbert-gorman-the-place-called-dagon",
+   "version": 1,
+   "tag": "herbert-gorman-the-place-called-dagon-v1",
+   "fingerprint": "94dc1a66b4f0b1ad",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/herbert-gorman-the-place-called-dagon-v1",
+   "date": "2026-12-21T13:53:04Z",
+   "title": "Місце, що зветься Даґон",
+   "author": "Герберт Ґорман",
+   "original": "Herbert Gorman. The Place Called Dagon",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/herbert-gorman/the-place-called-dagon",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/herbert-gorman-the-place-called-dagon-v1/herbert-gorman-the-place-called-dagon.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "herbert-gorman-the-place-called-dagon.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/herbert-gorman-the-place-called-dagon-v1/herbert-gorman-the-place-called-dagon.uk.epub",
+     "size": 699411
+    },
+    {
+     "ext": "md",
+     "name": "herbert-gorman-the-place-called-dagon.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/herbert-gorman-the-place-called-dagon-v1/herbert-gorman-the-place-called-dagon.uk.md",
+     "size": 718102
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Деніел Дрім — лікар, який веде практику в маленькій та відлюдній громаді Марлборо, штат Массачусетс. Але його ідилічне життя повертає в бік темряви, коли він дізнається, що в містечку існує стародавній культ, який поклоняється Сатані як своєму справжньому богові.",
+    "«Місце, що зветься Даґон» — твір у жанрі «фолк-горор», сюжет якого заснований на псевдоісторичній «гіпотезі про відьомський культ», що стверджує про таємну практику чаклунства в ранньомодерну добу. Книга, ймовірно, стала джерелом натхнення для деяких пізніших творів Г. Ф. Лавкрафта, особливо для «Тіні над Інсмутом», яка має спільне загальне географічне розташування та багато сюжетних точок."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "henry-seton-merriman-the-sowers",
    "version": 1,
