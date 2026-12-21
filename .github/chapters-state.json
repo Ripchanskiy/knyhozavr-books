@@ -5363,6 +5363,15 @@
   "review": true,
   "tag": "hilaire-belloc-the-four-men-v1"
  },
+ "hilaire-belloc-the-servile-state": {
+  "bytes": 1116178,
+  "chapters": 13,
+  "date": "2026-12-21",
+  "fingerprint": "8345f07ec522a818",
+  "rel": "hilaire-belloc/the-servile-state",
+  "review": true,
+  "tag": "hilaire-belloc-the-servile-state-v1"
+ },
  "joseph-conrad-ford-madox-ford-romance": {
   "bytes": 3677934,
   "chapters": 34,
