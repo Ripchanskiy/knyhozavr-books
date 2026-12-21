@@ -5219,6 +5219,15 @@
   "review": true,
   "tag": "henry-james-washington-square-v1"
  },
+ "henry-kuttner-short-fiction": {
+  "bytes": 3517413,
+  "chapters": 19,
+  "date": "2026-12-21",
+  "fingerprint": "19ee2235aee7d085",
+  "rel": "henry-kuttner/short-fiction",
+  "review": true,
+  "tag": "henry-kuttner-short-fiction-v1"
+ },
  "henry-lawson-while-the-billy-boils": {
   "bytes": 3140116,
   "chapters": 53,
