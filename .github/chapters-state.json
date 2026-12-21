@@ -5363,6 +5363,15 @@
   "review": true,
   "tag": "hilaire-belloc-the-four-men-v1"
  },
+ "hilaire-belloc-the-mercy-of-allah": {
+  "bytes": 1740875,
+  "chapters": 14,
+  "date": "2026-12-21",
+  "fingerprint": "54ea3222b2a9f10a",
+  "rel": "hilaire-belloc/the-mercy-of-allah",
+  "review": true,
+  "tag": "hilaire-belloc-the-mercy-of-allah-v1"
+ },
  "hilaire-belloc-the-servile-state": {
   "bytes": 1116178,
   "chapters": 13,
