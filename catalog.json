@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T02:41:21+00:00",
+ "generated_at": "2026-12-21T02:57:14+00:00",
  "books": [
+  {
+   "id": "henry-blake-fuller-bertram-copes-year",
+   "version": 1,
+   "tag": "henry-blake-fuller-bertram-copes-year-v1",
+   "fingerprint": "2cbac7ed6918f443",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/henry-blake-fuller-bertram-copes-year-v1",
+   "date": "2026-12-21T02:57:14Z",
+   "title": "Рік Бертрама Коупа",
+   "author": "Генрі Блейк Фуллер",
+   "original": "Henry Blake Fuller. Bertram Cope’s Year",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/henry-blake-fuller/bertram-copes-year",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-blake-fuller-bertram-copes-year-v1/henry-blake-fuller-bertram-copes-year.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "henry-blake-fuller-bertram-copes-year.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-blake-fuller-bertram-copes-year-v1/henry-blake-fuller-bertram-copes-year.uk.epub",
+     "size": 711631
+    },
+    {
+     "ext": "md",
+     "name": "henry-blake-fuller-bertram-copes-year.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-blake-fuller-bertram-copes-year-v1/henry-blake-fuller-bertram-copes-year.uk.md",
+     "size": 720218
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Рік Бертрама Коупа розповідає про досвід Бертрама Коупа, молодого викладача літератури, який прибуває до вигаданого містечка Черчтон, щоб продовжити навчання в аспірантурі. Дія роману відбувається в Америці початку XX століття, і в ньому досліджуються взаємини Коупа з мешканцями містечка, де його харизма й чарівність швидко полонять усіх навколо.",
+    "Поки Коуп бере участь у світських заходах і зав’язує близькі стосунки, зокрема з другом Артуром Лемойном, оповідь тонко досліджує теми товариськості, кохання та суспільних очікувань. Письмо Фуллера вирізняється дотепними діалогами та влучними соціальними коментарями, пропонуючи критику американських суспільних норм того періоду.",
+    "Опублікований у 1919 році, «Рік Бертрама Коупа» визнаний за раннє зображення одностатевих стосунків у літературі, змальованих з тонкістю та чутливістю, незвичними для того часу. Роман запрошує читачів поміркувати над складнощами ідентичності та стосунків у суспільстві, що розвивається."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "henry-david-thoreau-a-week-on-the-concord-and-me",
    "version": 1,
