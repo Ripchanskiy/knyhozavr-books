@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "henry-blake-fuller-bertram-copes-year",
-   "title": "Bertram Cope’s Year",
-   "author": "Henry Blake Fuller",
-   "percent": 85
-  },
-  {
    "id": "henry-david-thoreau-essays",
    "title": "Essays",
    "author": "Henry David Thoreau",
-   "percent": 44
+   "percent": 55
   },
   {
    "id": "henry-fielding-the-history-of-tom-jones-a-foundl",
    "title": "The History of Tom Jones, a Foundling",
    "author": "Henry Fielding",
-   "percent": 1
+   "percent": 9
   },
   {
    "id": "henry-george-progress-and-poverty",
    "title": "Progress and Poverty",
    "author": "Henry George",
+   "percent": 17
+  },
+  {
+   "id": "henry-handel-richardson-the-getting-of-wisdom",
+   "title": "The Getting of Wisdom",
+   "author": "Henry Handel Richardson",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "henry-handel-richardson-the-getting-of-wisdom",
-   "title": "The Getting of Wisdom",
-   "author": "Henry Handel Richardson"
-  },
   {
    "id": "henry-james-the-ambassadors",
    "title": "The Ambassadors",
@@ -177,8 +172,13 @@
    "id": "homer-the-odyssey-william-cullen-bryant",
    "title": "The Odyssey",
    "author": "Homer"
+  },
+  {
+   "id": "honore-de-balzac-a-daughter-of-eve-ellen-marriag",
+   "title": "A Daughter of Eve",
+   "author": "Honoré de Balzac"
   }
  ],
- "waiting": 47,
- "generated_at": "2026-12-21T02:41:35+00:00"
+ "waiting": 46,
+ "generated_at": "2026-12-21T02:57:26+00:00"
 }
