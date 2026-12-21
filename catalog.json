@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T02:40:07+00:00",
+ "generated_at": "2026-12-21T02:41:21+00:00",
  "books": [
+  {
+   "id": "henry-david-thoreau-a-week-on-the-concord-and-me",
+   "version": 1,
+   "tag": "henry-david-thoreau-a-week-on-the-concord-and-me-v1",
+   "fingerprint": "e95cb137a9e57f07",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/henry-david-thoreau-a-week-on-the-concord-and-me-v1",
+   "date": "2026-12-21T02:41:21Z",
+   "title": "Тиждень на річках Конкорд і Меррімак",
+   "author": "Генрі Девід Торо",
+   "original": "Henry David Thoreau. A Week on the Concord and Merrimack Rivers",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/henry-david-thoreau/a-week-on-the-concord-and-merrimack-rivers",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-david-thoreau-a-week-on-the-concord-and-me-v1/henry-david-thoreau-a-week-on-the-concord-and-me.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "henry-david-thoreau-a-week-on-the-concord-and-me.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-david-thoreau-a-week-on-the-concord-and-me-v1/henry-david-thoreau-a-week-on-the-concord-and-me.uk.epub",
+     "size": 912666
+    },
+    {
+     "ext": "md",
+     "name": "henry-david-thoreau-a-week-on-the-concord-and-me.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-david-thoreau-a-week-on-the-concord-and-me-v1/henry-david-thoreau-a-week-on-the-concord-and-me.uk.md",
+     "size": 1099732
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "1839 року Торо та його брат здійснили невелику подорож вгору річкою й назад. Через кілька років, перебуваючи у своїй хатині біля ставу Волден, він зібрав нотатки з тієї подорожі та інші записи зі своїх щоденників і склав цю, свою першу книгу.",
+    "Як і річки, що їх описує, книга звивається різними територіями та кліматами. Він пише про природне оточення, яке вони зустрічають, та про історію краю, але також робить довгі й дивовижні відступи до таких тем, як дружба, історія, порівняння християнства та індуїзму, ведична література, уряд і сумління, філософія літератури Торо, пам’ятники та кладовища, поезія (зокрема Осіан, Чосер і деякі другорядні грецькі поети), а також сатири Авла Персія Флакка. Торо також включає кілька власних віршів.",
+    "Торо видав перший наклад цієї книги власним коштом, і спочатку їй було важко знайти читача. «Тепер у мене бібліотека майже в 900 томів, — зауважив він одного разу, — понад 700 з яких я написав сам»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "henry-david-thoreau-walden",
    "version": 1,
