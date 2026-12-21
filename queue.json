@@ -6,33 +6,28 @@
    "id": "henry-fielding-the-history-of-tom-jones-a-foundl",
    "title": "The History of Tom Jones, a Foundling",
    "author": "Henry Fielding",
-   "percent": 36
-  },
-  {
-   "id": "henry-george-progress-and-poverty",
-   "title": "Progress and Poverty",
-   "author": "Henry George",
-   "percent": 79
+   "percent": 45
   },
   {
    "id": "henry-handel-richardson-the-getting-of-wisdom",
    "title": "The Getting of Wisdom",
    "author": "Henry Handel Richardson",
-   "percent": 71
+   "percent": 96
   },
   {
    "id": "henry-james-the-ambassadors",
    "title": "The Ambassadors",
    "author": "Henry James",
+   "percent": 12
+  },
+  {
+   "id": "henry-james-the-golden-bowl",
+   "title": "The Golden Bowl",
+   "author": "Henry James",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "henry-james-the-golden-bowl",
-   "title": "The Golden Bowl",
-   "author": "Henry James"
-  },
   {
    "id": "henry-james-the-portrait-of-a-lady",
    "title": "The Portrait of a Lady",
@@ -177,8 +172,13 @@
    "id": "honore-de-balzac-a-marriage-settlement-clara-bel",
    "title": "A Marriage Settlement",
    "author": "Honoré de Balzac"
+  },
+  {
+   "id": "honore-de-balzac-a-start-in-life-clara-bell",
+   "title": "A Start in Life",
+   "author": "Honoré de Balzac"
   }
  ],
- "waiting": 45,
- "generated_at": "2026-12-21T03:53:56+00:00"
+ "waiting": 44,
+ "generated_at": "2026-12-21T04:13:48+00:00"
 }
