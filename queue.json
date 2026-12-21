@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "henry-adams-democracy",
-   "title": "Democracy",
-   "author": "Henry Adams",
-   "percent": 97
-  },
-  {
    "id": "henry-blake-fuller-bertram-copes-year",
    "title": "Bertram Cope’s Year",
    "author": "Henry Blake Fuller",
-   "percent": 32
+   "percent": 34
   },
   {
    "id": "henry-david-thoreau-a-week-on-the-concord-and-me",
    "title": "A Week on the Concord and Merrimack Rivers",
    "author": "Henry David Thoreau",
-   "percent": 27
+   "percent": 30
   },
   {
    "id": "henry-david-thoreau-essays",
    "title": "Essays",
    "author": "Henry David Thoreau",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 2
+  },
   {
    "id": "henry-david-thoreau-walden",
    "title": "Walden",
-   "author": "Henry David Thoreau"
-  },
+   "author": "Henry David Thoreau",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "henry-fielding-the-history-of-tom-jones-a-foundl",
    "title": "The History of Tom Jones, a Foundling",
@@ -177,8 +172,13 @@
    "id": "hjalmar-soderberg-martin-bircks-youth-charles-wh",
    "title": "Martin Birck’s Youth",
    "author": "Hjalmar Söderberg"
+  },
+  {
+   "id": "hjalmar-soderberg-short-fiction-various-translat",
+   "title": "Short Fiction",
+   "author": "Hjalmar Söderberg"
   }
  ],
- "waiting": 50,
- "generated_at": "2026-12-21T01:48:19+00:00"
+ "waiting": 49,
+ "generated_at": "2026-12-21T01:50:18+00:00"
 }
