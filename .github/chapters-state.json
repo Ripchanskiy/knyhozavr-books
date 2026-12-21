@@ -5444,6 +5444,15 @@
   "review": true,
   "tag": "honore-de-balzac-a-marriage-settlement-clara-bel-v1"
  },
+ "honore-de-balzac-a-start-in-life-clara-bell": {
+  "bytes": 991572,
+  "chapters": 1,
+  "date": "2026-12-21",
+  "fingerprint": "9387d08c77a41484",
+  "rel": "honore-de-balzac/a-start-in-life",
+  "review": true,
+  "tag": "honore-de-balzac-a-start-in-life-clara-bell-v1"
+ },
  "honore-de-balzac-a-woman-of-thirty-ellen-marriag": {
   "bytes": 1311041,
   "chapters": 6,
