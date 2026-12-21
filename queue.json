@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "hilaire-belloc-the-cruise-of-the-nona",
-   "title": "The Cruise of the Nona",
-   "author": "Hilaire Belloc",
-   "percent": 84
-  },
-  {
    "id": "hilaire-belloc-the-four-men",
    "title": "The Four Men",
    "author": "Hilaire Belloc",
-   "percent": 66
+   "percent": 82
   },
   {
    "id": "hilaire-belloc-the-mercy-of-allah",
    "title": "The Mercy of Allah",
    "author": "Hilaire Belloc",
-   "percent": 6
+   "percent": 22
   },
   {
    "id": "hilaire-belloc-the-path-to-rome",
    "title": "The Path to Rome",
    "author": "Hilaire Belloc",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 11
+  },
   {
    "id": "hilaire-belloc-the-servile-state",
    "title": "The Servile State",
-   "author": "Hilaire Belloc"
-  },
+   "author": "Hilaire Belloc",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "hjalmar-soderberg-martin-bircks-youth-charles-wh",
    "title": "Martin Birck’s Youth",
@@ -177,8 +172,13 @@
    "id": "israel-zangwill-the-big-bow-mystery",
    "title": "The Big Bow Mystery",
    "author": "Israel Zangwill"
+  },
+  {
+   "id": "italo-svevo-confessions-of-zeno-beryl-de-zoete",
+   "title": "Confessions of Zeno",
+   "author": "Italo Svevo"
   }
  ],
- "waiting": 65,
- "generated_at": "2026-12-21T15:49:33+00:00"
+ "waiting": 64,
+ "generated_at": "2026-12-21T15:59:55+00:00"
 }
