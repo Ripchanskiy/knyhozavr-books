@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "henry-james-the-portrait-of-a-lady",
-   "title": "The Portrait of a Lady",
-   "author": "Henry James",
-   "percent": 0
-  },
-  {
    "id": "henry-james-the-wings-of-the-dove",
    "title": "The Wings of the Dove",
    "author": "Henry James",
-   "percent": 0
+   "percent": 80
   },
   {
    "id": "henry-kuttner-short-fiction",
    "title": "Short Fiction",
    "author": "Henry Kuttner",
-   "percent": 33
+   "percent": 36
   },
   {
    "id": "henry-lawson-while-the-billy-boils",
    "title": "While the Billy Boils",
    "author": "Henry Lawson",
-   "percent": 10
-  }
- ],
- "next": [
+   "percent": 19
+  },
   {
    "id": "henry-seton-merriman-barlasch-of-the-guard",
    "title": "Barlasch of the Guard",
-   "author": "Henry Seton Merriman"
-  },
+   "author": "Henry Seton Merriman",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "henry-seton-merriman-suspense",
    "title": "Suspense",
@@ -177,8 +172,13 @@
    "id": "honore-de-balzac-letters-of-two-brides-r-s-scott",
    "title": "Letters of Two Brides",
    "author": "Honoré de Balzac"
+  },
+  {
+   "id": "honore-de-balzac-lost-illusions-ellen-marriage",
+   "title": "Lost Illusions",
+   "author": "Honoré de Balzac"
   }
  ],
- "waiting": 38,
- "generated_at": "2026-12-21T08:37:44+00:00"
+ "waiting": 37,
+ "generated_at": "2026-12-21T08:46:50+00:00"
 }
