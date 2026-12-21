@@ -6,25 +6,25 @@
    "id": "henry-fielding-the-history-of-tom-jones-a-foundl",
    "title": "The History of Tom Jones, a Foundling",
    "author": "Henry Fielding",
-   "percent": 47
+   "percent": 78
   },
   {
    "id": "henry-james-the-ambassadors",
    "title": "The Ambassadors",
    "author": "Henry James",
-   "percent": 15
+   "percent": 55
   },
   {
    "id": "henry-james-the-golden-bowl",
    "title": "The Golden Bowl",
    "author": "Henry James",
-   "percent": 3
+   "percent": 42
   },
   {
    "id": "henry-james-the-portrait-of-a-lady",
    "title": "The Portrait of a Lady",
    "author": "Henry James",
-   "percent": 0
+   "percent": 24
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 43,
- "generated_at": "2026-12-21T04:17:43+00:00"
+ "generated_at": "2026-12-21T05:22:15+00:00"
 }
