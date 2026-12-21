@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T19:14:22+00:00",
+ "generated_at": "2026-12-21T19:19:02+00:00",
  "books": [
+  {
+   "id": "honore-de-balzac-a-start-in-life-clara-bell",
+   "version": 1,
+   "tag": "honore-de-balzac-a-start-in-life-clara-bell-v1",
+   "fingerprint": "9387d08c77a41484",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/honore-de-balzac-a-start-in-life-clara-bell-v1",
+   "date": "2026-12-21T19:19:02Z",
+   "title": "Старт у житті",
+   "author": "Оноре де Бальзак",
+   "original": "Honoré de Balzac. A Start in Life",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/honore-de-balzac/a-start-in-life/clara-bell",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-a-start-in-life-clara-bell-v1/honore-de-balzac-a-start-in-life-clara-bell.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "honore-de-balzac-a-start-in-life-clara-bell.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-a-start-in-life-clara-bell-v1/honore-de-balzac-a-start-in-life-clara-bell.uk.epub",
+     "size": 538555
+    },
+    {
+     "ext": "md",
+     "name": "honore-de-balzac-a-start-in-life-clara-bell.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-a-start-in-life-clara-bell-v1/honore-de-balzac-a-start-in-life-clara-bell.uk.md",
+     "size": 570127
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Оскар Гуссон — молодий чоловік із надмірно розвиненим почуттям власної гідності. Його мати, яка надмірно його балувала, відправляє його диліжансом до своєї знайомої, щоб подивитися, чи можна покращити його перспективи, але Оскар примудряється осоромитися. Потерпаючи від наслідків свого приниження, його мати використовує інші зв’язки, щоб влаштувати його на менш престижну роботу, де Оскар зрештою знову зазнає невдачі. Змушений обставинами та відсутністю інших перспектив, він вступає до армії і, нарешті, спокутує свою провину.",
+    "У своїй основі «Старт у житті» — це роман виховання, сповнений тих другорядних персонажів, які населяють кожну історію Бальзака: багатіїв, тих, хто намагається здаватися багатими, звичайних чоловіків і жінок. Роман починається з тривалої подорожі французьким диліжансом і задушливої розмови, що відбувається між пасажирами; він закінчується іншою, схожою, подорожжю через багато років, у якій беруть участь більшість тих самих мандрівників. Між цими подорожами — численні інтриги за участю Оскара, написані в яскравому стилі, яким відомий Бальзак."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "honore-de-balzac-a-woman-of-thirty-ellen-marriag",
    "version": 1,
