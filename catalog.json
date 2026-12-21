@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T19:04:52+00:00",
+ "generated_at": "2026-12-21T19:14:22+00:00",
  "books": [
+  {
+   "id": "honore-de-balzac-a-woman-of-thirty-ellen-marriag",
+   "version": 1,
+   "tag": "honore-de-balzac-a-woman-of-thirty-ellen-marriag-v1",
+   "fingerprint": "58641473654662b4",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/honore-de-balzac-a-woman-of-thirty-ellen-marriag-v1",
+   "date": "2026-12-21T19:14:22Z",
+   "title": "Жінка тридцяти років",
+   "author": "Оноре де Бальзак",
+   "original": "Honoré de Balzac. A Woman of Thirty",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/honore-de-balzac/a-woman-of-thirty/ellen-marriage",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-a-woman-of-thirty-ellen-marriag-v1/honore-de-balzac-a-woman-of-thirty-ellen-marriag.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "honore-de-balzac-a-woman-of-thirty-ellen-marriag.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-a-woman-of-thirty-ellen-marriag-v1/honore-de-balzac-a-woman-of-thirty-ellen-marriag.uk.epub",
+     "size": 655044
+    },
+    {
+     "ext": "md",
+     "name": "honore-de-balzac-a-woman-of-thirty-ellen-marriag.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-a-woman-of-thirty-ellen-marriag-v1/honore-de-balzac-a-woman-of-thirty-ellen-marriag.uk.md",
+     "size": 667498
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Жінка тридцяти років незвичайна тим, що головна героїня досягає тридцятирічного віку лише в одній з шести новел, які складають роман. На початку твору Жюлі — молода дівчина наприкінці підліткового віку. Вона та її батько їдуть подивитися на Наполеона та його армію, які вирушають у похід, що закінчився його поразкою під Лейпцигом. Жюлі закохана в полковника, що стає неприємною несподіванкою для її батька. Він попереджає її про численні вади цього чоловіка та каже, що вона не готова до сімейного життя — і точно не до сімейного життя з ним.",
+    "Як і більшість молодих жінок того віку, вона не слухає і швидко опиняється в шлюбі з чоловіком, який не відповідає її уявленням. У решті п’яти новелах ми зазираємо в життя Жюлі в різні моменти, бачимо, як вона дає собі раду з реаліями свого становища: з чоловіком, дітьми та різними іншими людьми, які входять у їхнє життя.",
+    "Історія Жюлі д’Еглемон була для Бальзака тривалішим проєктом, ніж більшість інших оповідань «Людської комедії»: її було написано протягом шістнадцяти років."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "honore-de-balzac-albert-savarus-ellen-marriage",
    "version": 1,
