@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T10:11:27+00:00",
+ "generated_at": "2026-12-21T10:31:11+00:00",
  "books": [
+  {
+   "id": "henry-seton-merriman-barlasch-of-the-guard",
+   "version": 1,
+   "tag": "henry-seton-merriman-barlasch-of-the-guard-v1",
+   "fingerprint": "08f42ac1d6de9b34",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/henry-seton-merriman-barlasch-of-the-guard-v1",
+   "date": "2026-12-21T10:31:11Z",
+   "title": "Барлаш із варти",
+   "author": "Генрі Сетон Меррімен",
+   "original": "Henry Seton Merriman. Barlasch of the Guard",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/henry-seton-merriman/barlasch-of-the-guard",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-seton-merriman-barlasch-of-the-guard-v1/henry-seton-merriman-barlasch-of-the-guard.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "henry-seton-merriman-barlasch-of-the-guard.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-seton-merriman-barlasch-of-the-guard-v1/henry-seton-merriman-barlasch-of-the-guard.uk.epub",
+     "size": 671337
+    },
+    {
+     "ext": "md",
+     "name": "henry-seton-merriman-barlasch-of-the-guard.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-seton-merriman-barlasch-of-the-guard-v1/henry-seton-merriman-barlasch-of-the-guard.uk.md",
+     "size": 713703
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Один із найпопулярніших і найвідоміших романів Генрі Сетона Меррімена, «Барлаш із гвардії» досліджує ідеали та недоліки людей, великих і малих, під незбагненним тиском життя в облозі, знемагаючи від руйнівних сил людини та природи.",
+    "Події розгортаються в місяці до, під час і після вторгнення та катастрофічної втечі Великої армії Наполеона з Росії у 1812 році, внаслідок яких загинуло приблизно мільйон солдатів і цивільних осіб, що ознаменувало кінець наполеонівської кампанії із завоювання Європи та початок його неминучого падіння. У центрі оповіді — малоймовірна дружба між Дезіре Себастіан, бідною, але освіченою молодою жінкою, вихованою в Данцигу (сучасний Гданськ, Польща), стратегічно важливому «вільному місті», окупованому наполеонівською армією, та «Папою» Барлашем, грубуватим, низького походження, ветераном-сержантом Старої гвардії Наполеона, який опиняється розквартированим у будинку Себастіанів у день весілля Дезіре. Їх оточують яскраво змальовані другорядні персонажі: новий чоловік Дезіре, французький офіцер; його кузен, капітан, який служить під англійським прапором; його покровитель, офіцер наполеонівської таємної служби; її батько, загадковий французький емігрант; і її сестра, чия розважлива натура контрастує з вільнодумним світоглядом Дезіре.",
+    "«Барлаш» має спільні риси з іншими романами Меррімана — складний сюжет і увага до деталей, зумовлені власними численними подорожами автора, але відрізняється від деяких його інших творів використанням часто жорстоких історичних і військових подробиць на службі глибинного романтизму. Проте, зрештою, це дуже людська драма, зосереджена не на пересуваннях армій, а на змінах, які вони спричиняють у житті солдатів і цивільних, захоплених у вир епічних подій."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "henry-lawson-while-the-billy-boils",
    "version": 1,
