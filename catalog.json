@@ -1,7 +1,55 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T11:44:01+00:00",
+ "generated_at": "2026-12-21T11:52:35+00:00",
  "books": [
+  {
+   "id": "henry-kuttner-short-fiction",
+   "version": 1,
+   "tag": "henry-kuttner-short-fiction-v1",
+   "fingerprint": "19ee2235aee7d085",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/henry-kuttner-short-fiction-v1",
+   "date": "2026-12-21T11:52:35Z",
+   "title": "Коротка проза",
+   "author": "Генрі Каттнер",
+   "original": "Henry Kuttner. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив",
+    "Наукова фантастика",
+    "Фентезі",
+    "Жахи",
+    "Оповідання"
+   ],
+   "source": "https://standardebooks.org/ebooks/henry-kuttner/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-kuttner-short-fiction-v1/henry-kuttner-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "henry-kuttner-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-kuttner-short-fiction-v1/henry-kuttner-short-fiction.uk.epub",
+     "size": 837479
+    },
+    {
+     "ext": "md",
+     "name": "henry-kuttner-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-kuttner-short-fiction-v1/henry-kuttner-short-fiction.uk.md",
+     "size": 1663572
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Генрі Каттнер був плідним автором наукової фантастики та жахів. Його перше оповідання було опубліковано 1936 року, і з того часу він писав під низкою псевдонімів велику кількість оповідань, романів та коміксів аж до своєї ранньої смерті 1958 року. Багато його творів було написано у співавторстві з його дружиною К. Л. Мур, але її ім’я не завжди зазначали.",
+    "Каттнер був другом Г. Ф. Лавкрафта — він написав низку оповідань, спеціально вписаних у міфологію Ктулху, — і хоча він був передусім автором наукової фантастики, у більшості його творів простежується лавкрафтівська похмурість. Навіть у найоптимістичніших його історіях герої часто отримують більше проблем, ніж очікували, — або принаймні закінчують нещасливішими, ніж були.",
+    "Оповідання в цій збірці — це ті, що наразі відомі як такі, що перейшли в суспільне надбання в США, розташовані в порядку публікації."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "henry-seton-merriman-suspense",
    "version": 1,
