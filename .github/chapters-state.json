@@ -5048,6 +5048,15 @@
   "review": true,
   "tag": "harry-harrison-the-stainless-steel-rat-v1"
  },
+ "heinrich-kramer-malleus-maleficarum-montague-sum": {
+  "bytes": 6676281,
+  "chapters": 86,
+  "date": "2026-12-21",
+  "fingerprint": "a37cc1b5652ae380",
+  "rel": "heinrich-kramer/malleus-maleficarum",
+  "review": true,
+  "tag": "heinrich-kramer-malleus-maleficarum-montague-sum-v1"
+ },
  "helen-keller-the-story-of-my-life": {
   "bytes": 3170883,
   "chapters": 32,
