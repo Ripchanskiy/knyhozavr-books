@@ -5138,6 +5138,15 @@
   "review": true,
   "tag": "henry-david-thoreau-walden-v1"
  },
+ "henry-george-progress-and-poverty": {
+  "bytes": 4610661,
+  "chapters": 52,
+  "date": "2026-12-21",
+  "fingerprint": "d2bfcf64f707c31d",
+  "rel": "henry-george/progress-and-poverty",
+  "review": true,
+  "tag": "henry-george-progress-and-poverty-v1"
+ },
  "joseph-conrad-ford-madox-ford-romance": {
   "bytes": 3677934,
   "chapters": 34,
