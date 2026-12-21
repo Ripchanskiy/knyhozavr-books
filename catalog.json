@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T01:29:06+00:00",
+ "generated_at": "2026-12-21T01:48:06+00:00",
  "books": [
+  {
+   "id": "heinrich-kramer-malleus-maleficarum-montague-sum",
+   "version": 1,
+   "tag": "heinrich-kramer-malleus-maleficarum-montague-sum-v1",
+   "fingerprint": "a37cc1b5652ae380",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/heinrich-kramer-malleus-maleficarum-montague-sum-v1",
+   "date": "2026-12-21T01:48:06Z",
+   "title": "Молот відьом",
+   "author": "Генріх Крамер",
+   "original": "Heinrich Kramer. Malleus Maleficarum",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/heinrich-kramer/malleus-maleficarum/montague-summers",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/heinrich-kramer-malleus-maleficarum-montague-sum-v1/heinrich-kramer-malleus-maleficarum-montague-sum.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "heinrich-kramer-malleus-maleficarum-montague-sum.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/heinrich-kramer-malleus-maleficarum-montague-sum-v1/heinrich-kramer-malleus-maleficarum-montague-sum.uk.epub",
+     "size": 1179826
+    },
+    {
+     "ext": "md",
+     "name": "heinrich-kramer-malleus-maleficarum-montague-sum.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/heinrich-kramer-malleus-maleficarum-montague-sum-v1/heinrich-kramer-malleus-maleficarum-montague-sum.uk.md",
+     "size": 2270406
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Молот відьом, часто перекладається як «Молот відьом», — це трактат про чаклунство Генріха Крамера, виданий 1486 року. На той час у реальність чаклунства мало хто вірив, і переслідування були рідкістю. Багато церковників вважали це досить нешкідливим марновірством, а будь-яке реальне покарання було легким. Крамер вважав, що небезпеку відьом слід сприймати серйозніше, і тому відповів цим посібником із полювання на відьом.",
+    "У першій частині пояснюється, чому чаклунство є реальною та постійною небезпекою, наводяться цитати філософів і церковних отців від Арістотеля до святого Августина та святого Томи Аквінського. Друга частина присвячена методам і наслідкам чаклунства, а також способам протидії цим наслідкам. У третій частині наведено процедури звинувачення та суду над відьмами, як можна використовувати тортури для отримання зізнань, і, нарешті, як виносити та виконувати вироки щодо винних. Текст варіюється між тонкими нюансами теології та канонічного права й сенсаційними описами сексуальних зв’язків із дияволом.",
+    "Міркування Крамера ґрунтуються на церковному канонічному праві та католицькій теології, але його погляди не поділяла більшість церкви, і він навіть зіткнувся з певним опором. Проте він отримав папську буллу від Інокентія VIII, яка схвалювала його працю. Крамер також включає «лист схвалення» від університетського факультету, який нібито підтримав його роботу, хоча вважається, що цей лист є підробленим.",
+    "Цей переклад, виданий 1928 року, містить розлогий вступ Монтег’ю Саммерса, який, здається, співчуває тексту. Він додав безліч приміток, що дають певний контекст до давніх і середньовічних посилань. Також включено папську буллу та бібліографію історії видання цієї книги."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "henrik-ibsen-hedda-gabler-edmund-gosse-william-a",
    "version": 1,
