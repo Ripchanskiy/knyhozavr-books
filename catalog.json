@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T16:30:22+00:00",
+ "generated_at": "2026-12-21T16:46:12+00:00",
  "books": [
+  {
+   "id": "hjalmar-soderberg-martin-bircks-youth-charles-wh",
+   "version": 1,
+   "tag": "hjalmar-soderberg-martin-bircks-youth-charles-wh-v1",
+   "fingerprint": "3946748142bc3222",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/hjalmar-soderberg-martin-bircks-youth-charles-wh-v1",
+   "date": "2026-12-21T16:46:12Z",
+   "title": "Юність Мартіна Бірка",
+   "author": "Г’яльмар Седерберг",
+   "original": "Hjalmar Söderberg. Martin Birck’s Youth",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/hjalmar-soderberg/martin-bircks-youth/charles-wharton-stork",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/hjalmar-soderberg-martin-bircks-youth-charles-wh-v1/hjalmar-soderberg-martin-bircks-youth-charles-wh.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "hjalmar-soderberg-martin-bircks-youth-charles-wh.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/hjalmar-soderberg-martin-bircks-youth-charles-wh-v1/hjalmar-soderberg-martin-bircks-youth-charles-wh.uk.epub",
+     "size": 771753
+    },
+    {
+     "ext": "md",
+     "name": "hjalmar-soderberg-martin-bircks-youth-charles-wh.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/hjalmar-soderberg-martin-bircks-youth-charles-wh-v1/hjalmar-soderberg-martin-bircks-youth-charles-wh.uk.md",
+     "size": 391237
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Розказане у серії замальовок, дитинство Мартіна Бірка в Стокгольмі сповнене радощів і розчарувань, притаманних усім дітям. З віком його ідеалізм зникає внаслідок низки дрібних потрясінь: історії про місцеві вбивства, розказані старшим другом, необхідність відстоювати себе в школі, дедалі більша недовіра до християнської віри, яку прищепила йому мати. Усе це, разом із його власним баченням майбутнього, призводить до приголомшливого одкровення: «Отож, це і є життя».",
+    "Написана 1901 року, «Юність Мартіна Бірка» поділена на три частини, що охоплюють досвід Мартіна як дитини, пізнього підлітка та молодого чоловіка. Здається, вона принаймні частково заснована на власному житті Г’яльмара Седерберга та має спільні теми з його іншими творами, зокрема глибокий інтерес до психології персонажів і всепроникне відчуття меланхолії. Нині її вважають одним із головних творів Седерберга, поряд із «Доктором Гласом» і «Серйозною грою»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "hilaire-belloc-the-servile-state",
    "version": 1,
