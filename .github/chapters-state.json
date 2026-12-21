@@ -5165,6 +5165,15 @@
   "review": true,
   "tag": "henry-handel-richardson-the-getting-of-wisdom-v1"
  },
+ "henry-james-the-ambassadors": {
+  "bytes": 3852971,
+  "chapters": 37,
+  "date": "2026-12-21",
+  "fingerprint": "080ac28390d526dd",
+  "rel": "henry-james/the-ambassadors",
+  "review": true,
+  "tag": "henry-james-the-ambassadors-v1"
+ },
  "joseph-conrad-ford-madox-ford-romance": {
   "bytes": 3677934,
   "chapters": 34,
