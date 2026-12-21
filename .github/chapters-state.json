@@ -5183,6 +5183,15 @@
   "review": true,
   "tag": "henry-james-the-golden-bowl-v1"
  },
+ "henry-james-the-portrait-of-a-lady": {
+  "bytes": 5642863,
+  "chapters": 56,
+  "date": "2026-12-21",
+  "fingerprint": "6a5c483521a22046",
+  "rel": "henry-james/the-portrait-of-a-lady",
+  "review": true,
+  "tag": "henry-james-the-portrait-of-a-lady-v1"
+ },
  "henry-james-the-turn-of-the-screw": {
   "bytes": 1512869,
   "chapters": 25,
