@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "honore-de-balzac-a-marriage-settlement-clara-bel",
-   "title": "A Marriage Settlement",
-   "author": "Honoré de Balzac",
-   "percent": 59
-  },
-  {
    "id": "honore-de-balzac-a-start-in-life-clara-bell",
    "title": "A Start in Life",
    "author": "Honoré de Balzac",
-   "percent": 25
+   "percent": 54
   },
   {
    "id": "honore-de-balzac-a-woman-of-thirty-ellen-marriag",
    "title": "A Woman of Thirty",
    "author": "Honoré de Balzac",
-   "percent": 23
+   "percent": 55
   },
   {
    "id": "honore-de-balzac-albert-savarus-ellen-marriage",
    "title": "Albert Savarus",
    "author": "Honoré de Balzac",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 53
+  },
   {
    "id": "honore-de-balzac-beatrix-james-waring",
    "title": "Béatrix",
-   "author": "Honoré de Balzac"
-  },
+   "author": "Honoré de Balzac",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "honore-de-balzac-eugenie-grandet-clara-bell",
    "title": "Eugénie Grandet",
@@ -177,8 +172,13 @@
    "id": "j-k-huysmans-la-bas-keene-wallace",
    "title": "Là-Bas",
    "author": "J.-K. Huysmans"
+  },
+  {
+   "id": "j-m-barrie-the-little-white-bird",
+   "title": "The Little White Bird",
+   "author": "J. M. Barrie"
   }
  ],
- "waiting": 55,
- "generated_at": "2026-12-21T18:25:58+00:00"
+ "waiting": 54,
+ "generated_at": "2026-12-21T18:46:18+00:00"
 }
