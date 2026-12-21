@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T01:48:06+00:00",
+ "generated_at": "2026-12-21T01:50:04+00:00",
  "books": [
+  {
+   "id": "henry-adams-democracy",
+   "version": 1,
+   "tag": "henry-adams-democracy-v1",
+   "fingerprint": "f5c112966f3b6be4",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/henry-adams-democracy-v1",
+   "date": "2026-12-21T01:50:04Z",
+   "title": "Демократія",
+   "author": "Генрі Адамс",
+   "original": "Henry Adams. Democracy",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/henry-adams/democracy",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-adams-democracy-v1/henry-adams-democracy.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "henry-adams-democracy.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-adams-democracy-v1/henry-adams-democracy.uk.epub",
+     "size": 692297
+    },
+    {
+     "ext": "md",
+     "name": "henry-adams-democracy.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-adams-democracy-v1/henry-adams-democracy.uk.md",
+     "size": 701396
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У тридцять років Мадлен Лі, заможна, знатного походження вдова, втомилася від Нью-Йорка епохи Позолоченого віку та його поверхового суспільства. Вона вирішує провести зиму у Вашингтоні зі своєю сестрою, орендувавши будинок на площі Лафайєт, у межах легкої досяжності від усіх інтенсивних вечірок, політичних торгів та інших заходів, які вимагає політика.",
+    "Заводячи друзів (і ворогів) серед місцевих, одне питання залишається найголовнішим у думках Мадлен Лі: «Хто ж тоді має рацію? Як ми всі можемо мати рацію? Половина наших мудреців заявляє, що світ прямує просто до загибелі; інша половина — що він швидко стає досконалим. Обидва не можуть мати рацію. Є лише одна річ у житті, яку я мушу і буду мати, перш ніж помру. Я мушу знати, чи Америка має рацію, чи ні».",
+    "Вона відвідує Білий дім, маєток Джорджа Вашингтона та нещодавно заснований Арлінгтонський цвинтар, у супроводі політиків, дипломатів, аристократів і новоспечених багатіїв. Але лише після пропозиції руки і серця від амбітного сенатора все досягає критичної точки. Пані Лі мусить вирішити, на що вона готова, а на що ні, щоб задовольнити власні амбіції щодо влади, і чи може вона довіряти собі, щоб використати цю владу на добро.",
+    "Роман «Демократія: Американська новела» вперше був опублікований анонімно в день сміху, 1 квітня 1880 року. Той факт, що Адамс приховав свою особу, допоміг йому стати бестселером, оскільки читачі намагалися вгадати, хто був настільки близький до вашингтонського суспільства, щоб так влучно — і злостиво — його зобразити.",
+    "Лише через два роки після смерті Адамса його видавець назвав його автором роману."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "heinrich-kramer-malleus-maleficarum-montague-sum",
    "version": 1,
