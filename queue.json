@@ -6,33 +6,28 @@
    "id": "heinrich-kramer-malleus-maleficarum-montague-sum",
    "title": "Malleus Maleficarum",
    "author": "Heinrich Kramer",
-   "percent": 62
+   "percent": 64
   },
   {
    "id": "helen-keller-the-story-of-my-life",
    "title": "The Story of My Life",
    "author": "Helen Keller",
-   "percent": 81
-  },
-  {
-   "id": "henrik-ibsen-ghosts-william-archer",
-   "title": "Ghosts",
-   "author": "Henrik Ibsen",
-   "percent": 97
+   "percent": 83
   },
   {
    "id": "henrik-ibsen-hedda-gabler-edmund-gosse-william-a",
    "title": "Hedda Gabler",
    "author": "Henrik Ibsen",
-   "percent": 66
-  }
- ],
- "next": [
+   "percent": 68
+  },
   {
    "id": "henry-adams-democracy",
    "title": "Democracy",
-   "author": "Henry Adams"
-  },
+   "author": "Henry Adams",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "henry-blake-fuller-bertram-copes-year",
    "title": "Bertram Cope’s Year",
@@ -177,8 +172,13 @@
    "id": "hilaire-belloc-the-four-men",
    "title": "The Four Men",
    "author": "Hilaire Belloc"
+  },
+  {
+   "id": "hilaire-belloc-the-mercy-of-allah",
+   "title": "The Mercy of Allah",
+   "author": "Hilaire Belloc"
   }
  ],
- "waiting": 54,
- "generated_at": "2026-12-21T00:57:08+00:00"
+ "waiting": 53,
+ "generated_at": "2026-12-21T00:59:12+00:00"
 }
