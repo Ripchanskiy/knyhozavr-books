@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T01:16:14+00:00",
+ "generated_at": "2026-12-21T01:29:06+00:00",
  "books": [
+  {
+   "id": "henrik-ibsen-hedda-gabler-edmund-gosse-william-a",
+   "version": 1,
+   "tag": "henrik-ibsen-hedda-gabler-edmund-gosse-william-a-v1",
+   "fingerprint": "49f97a2085ff2de4",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/henrik-ibsen-hedda-gabler-edmund-gosse-william-a-v1",
+   "date": "2026-12-21T01:29:05Z",
+   "title": "Гедда Ґаблер",
+   "author": "Генрік Ібсен",
+   "original": "Henrik Ibsen. Hedda Gabler",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Драма"
+   ],
+   "source": "https://standardebooks.org/ebooks/henrik-ibsen/hedda-gabler/edmund-gosse_william-archer",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henrik-ibsen-hedda-gabler-edmund-gosse-william-a-v1/henrik-ibsen-hedda-gabler-edmund-gosse-william-a.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "henrik-ibsen-hedda-gabler-edmund-gosse-william-a.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henrik-ibsen-hedda-gabler-edmund-gosse-william-a-v1/henrik-ibsen-hedda-gabler-edmund-gosse-william-a.uk.epub",
+     "size": 557110
+    },
+    {
+     "ext": "md",
+     "name": "henrik-ibsen-hedda-gabler-edmund-gosse-william-a.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henrik-ibsen-hedda-gabler-edmund-gosse-william-a-v1/henrik-ibsen-hedda-gabler-edmund-gosse-william-a.uk.md",
+     "size": 289951
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Гедда, горда й волелюбна дочка генерала Габлера, щойно повернулася з медового місяця до Норвегії разом зі своїм новоспеченим чоловіком Ґеорґом Тесманом. Вона обурюється перспективою нудного життя в нещасливому шлюбі, аж поки не з’являється її колишній коханець Ейлерт Льовборґ і не руйнує їхнє фінансове майбутнє. Поява старої знайомої Гедди, Теї, яка прагне перевиховати Льовборґа, та судді Брака, який хоче мати Гедду у своїй владі, залишають її у боротьбі за життя, якого вона прагне.",
+    "«Гедда Габлер» вперше була поставлена в Мюнхені 1891 року, і вже за кілька місяців вистави з’явилися в Берліні, Копенгагені, Лондоні та Нью-Йорку. Це була перша п’єса Ібсена, перекладена з коректурних відбитків до її виконання чи публікації. Вистави за цією п’єсою отримали дві премії «Олів’є» та транслювалися в багатьох країнах світу; з 1917 року її було екранізовано більш ніж у десяток повнометражних фільмів майже такою ж кількістю мов."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "helen-keller-the-story-of-my-life",
    "version": 1,
