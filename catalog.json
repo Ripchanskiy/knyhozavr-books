@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T18:46:05+00:00",
+ "generated_at": "2026-12-21T19:04:52+00:00",
  "books": [
+  {
+   "id": "honore-de-balzac-albert-savarus-ellen-marriage",
+   "version": 1,
+   "tag": "honore-de-balzac-albert-savarus-ellen-marriage-v1",
+   "fingerprint": "579061b50a776998",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/honore-de-balzac-albert-savarus-ellen-marriage-v1",
+   "date": "2026-12-21T19:04:51Z",
+   "title": "Альбер Саварус",
+   "author": "Оноре де Бальзак",
+   "original": "Honoré de Balzac. Albert Savarus",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/honore-de-balzac/albert-savarus/ellen-marriage",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-albert-savarus-ellen-marriage-v1/honore-de-balzac-albert-savarus-ellen-marriage.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "honore-de-balzac-albert-savarus-ellen-marriage.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-albert-savarus-ellen-marriage-v1/honore-de-balzac-albert-savarus-ellen-marriage.uk.epub",
+     "size": 511319
+    },
+    {
+     "ext": "md",
+     "name": "honore-de-balzac-albert-savarus-ellen-marriage.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-albert-savarus-ellen-marriage-v1/honore-de-balzac-albert-savarus-ellen-marriage.uk.md",
+     "size": 408340
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Безансон не має потреби в чужинцях, принаймні поки не з’являється адвокат Альбер Саварон. Перш ніж хтось встигає отямитися, він виграє кілька справ — зокрема, гучну для місцевої єпархії — і засновує газету. Раптом його ім’я на вустах у всіх, і значна частина розмов точиться навколо того, чому цей загадковий адвокат приїхав у їхнє маленьке містечко.",
+    "Прочитавши повість, що друкувалася в його газеті, і відчувши, що вона, можливо, принаймні частково автобіографічна, дочка найвидатнішої жінки в Безансоні вирішує, що мусить розгадати таємницю Альбера. За цим іде справжній Бальзак, де найкращі плани рідко здійснюються так, як задумувалося."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "honore-de-balzac-a-marriage-settlement-clara-bel",
    "version": 1,
