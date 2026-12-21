@@ -6,33 +6,28 @@
    "id": "henry-blake-fuller-bertram-copes-year",
    "title": "Bertram Cope’s Year",
    "author": "Henry Blake Fuller",
-   "percent": 34
+   "percent": 83
   },
   {
    "id": "henry-david-thoreau-a-week-on-the-concord-and-me",
    "title": "A Week on the Concord and Merrimack Rivers",
    "author": "Henry David Thoreau",
-   "percent": 30
+   "percent": 99
   },
   {
    "id": "henry-david-thoreau-essays",
    "title": "Essays",
    "author": "Henry David Thoreau",
-   "percent": 2
+   "percent": 43
   },
-  {
-   "id": "henry-david-thoreau-walden",
-   "title": "Walden",
-   "author": "Henry David Thoreau",
-   "percent": 2
-  }
- ],
- "next": [
   {
    "id": "henry-fielding-the-history-of-tom-jones-a-foundl",
    "title": "The History of Tom Jones, a Foundling",
-   "author": "Henry Fielding"
-  },
+   "author": "Henry Fielding",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "henry-george-progress-and-poverty",
    "title": "Progress and Poverty",
@@ -177,8 +172,13 @@
    "id": "hjalmar-soderberg-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Hjalmar Söderberg"
+  },
+  {
+   "id": "homer-the-iliad-william-cullen-bryant",
+   "title": "The Iliad",
+   "author": "Homer"
   }
  ],
- "waiting": 49,
- "generated_at": "2026-12-21T01:50:18+00:00"
+ "waiting": 48,
+ "generated_at": "2026-12-21T02:40:21+00:00"
 }
