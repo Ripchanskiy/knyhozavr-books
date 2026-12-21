@@ -5471,6 +5471,15 @@
   "review": true,
   "tag": "honore-de-balzac-albert-savarus-ellen-marriage-v1"
  },
+ "honore-de-balzac-beatrix-james-waring": {
+  "bytes": 2045961,
+  "chapters": 4,
+  "date": "2026-12-21",
+  "fingerprint": "8763c1e955b38e75",
+  "rel": "honore-de-balzac/beatrix",
+  "review": true,
+  "tag": "honore-de-balzac-beatrix-james-waring-v1"
+ },
  "honore-de-balzac-eugenie-grandet-clara-bell": {
   "bytes": 1214021,
   "chapters": 1,
