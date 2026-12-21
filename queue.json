@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "henry-fielding-the-history-of-tom-jones-a-foundl",
-   "title": "The History of Tom Jones, a Foundling",
-   "author": "Henry Fielding",
-   "percent": 78
-  },
-  {
    "id": "henry-james-the-ambassadors",
    "title": "The Ambassadors",
    "author": "Henry James",
-   "percent": 55
+   "percent": 86
   },
   {
    "id": "henry-james-the-golden-bowl",
    "title": "The Golden Bowl",
    "author": "Henry James",
-   "percent": 42
+   "percent": 71
   },
   {
    "id": "henry-james-the-portrait-of-a-lady",
    "title": "The Portrait of a Lady",
    "author": "Henry James",
-   "percent": 24
-  }
- ],
- "next": [
+   "percent": 43
+  },
   {
    "id": "henry-james-the-turn-of-the-screw",
    "title": "The Turn of the Screw",
-   "author": "Henry James"
-  },
+   "author": "Henry James",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "henry-james-the-wings-of-the-dove",
    "title": "The Wings of the Dove",
@@ -177,8 +172,13 @@
    "id": "honore-de-balzac-a-woman-of-thirty-ellen-marriag",
    "title": "A Woman of Thirty",
    "author": "Honoré de Balzac"
+  },
+  {
+   "id": "honore-de-balzac-albert-savarus-ellen-marriage",
+   "title": "Albert Savarus",
+   "author": "Honoré de Balzac"
   }
  ],
- "waiting": 43,
- "generated_at": "2026-12-21T05:22:15+00:00"
+ "waiting": 42,
+ "generated_at": "2026-12-21T06:11:46+00:00"
 }
