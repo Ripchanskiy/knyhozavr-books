@@ -6,33 +6,28 @@
    "id": "honore-de-balzac-beatrix-james-waring",
    "title": "Béatrix",
    "author": "Honoré de Balzac",
-   "percent": 89
+   "percent": 91
   },
   {
    "id": "honore-de-balzac-father-goriot-ellen-marriage",
    "title": "Father Goriot",
    "author": "Honoré de Balzac",
-   "percent": 70
-  },
-  {
-   "id": "honore-de-balzac-letters-of-two-brides-r-s-scott",
-   "title": "Letters of Two Brides",
-   "author": "Honoré de Balzac",
-   "percent": 98
+   "percent": 72
   },
   {
    "id": "honore-de-balzac-lost-illusions-ellen-marriage",
    "title": "Lost Illusions",
    "author": "Honoré de Balzac",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 1
+  },
   {
    "id": "honore-de-balzac-modeste-mignon-clara-bell",
    "title": "Modeste Mignon",
-   "author": "Honoré de Balzac"
-  },
+   "author": "Honoré de Balzac",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "honore-de-balzac-parisians-in-the-country-ellen",
    "title": "Parisians in the Country",
@@ -177,8 +172,13 @@
    "id": "j-p-jacobsen-niels-lyhne-hanna-astrup-larsen",
    "title": "Niels Lyhne",
    "author": "J. P. Jacobsen"
+  },
+  {
+   "id": "j-s-fletcher-scarhaven-keep",
+   "title": "Scarhaven Keep",
+   "author": "J. S. Fletcher"
   }
  ],
- "waiting": 50,
- "generated_at": "2026-12-21T20:26:19+00:00"
+ "waiting": 49,
+ "generated_at": "2026-12-21T20:28:04+00:00"
 }
