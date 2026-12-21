@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T11:52:35+00:00",
+ "generated_at": "2026-12-21T12:17:56+00:00",
  "books": [
+  {
+   "id": "henry-van-dyke-jr-the-house-of-rimmon",
+   "version": 1,
+   "tag": "henry-van-dyke-jr-the-house-of-rimmon-v1",
+   "fingerprint": "1652d8966476dcdf",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/henry-van-dyke-jr-the-house-of-rimmon-v1",
+   "date": "2026-12-21T12:17:56Z",
+   "title": "Дім Ріммона",
+   "author": "Генрі ван Дайк-молодший",
+   "original": "Henry van Dyke Jr.. The House of Rimmon",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Драма",
+    "Релігія"
+   ],
+   "source": "https://standardebooks.org/ebooks/henry-van-dyke-jr/the-house-of-rimmon",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-van-dyke-jr-the-house-of-rimmon-v1/henry-van-dyke-jr-the-house-of-rimmon.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "henry-van-dyke-jr-the-house-of-rimmon.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-van-dyke-jr-the-house-of-rimmon-v1/henry-van-dyke-jr-the-house-of-rimmon.uk.epub",
+     "size": 518177
+    },
+    {
+     "ext": "md",
+     "name": "henry-van-dyke-jr-the-house-of-rimmon.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-van-dyke-jr-the-house-of-rimmon-v1/henry-van-dyke-jr-the-house-of-rimmon.uk.md",
+     "size": 139724
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Зраджений коханою дружиною, командувач сирійського війська Нааман знаходить порятунок у полонянки Руамахи. Проклятий проказою своїм богом, Нааман за порадою Руамахи звертається до Єлисея, пророка бога її народу. На цьому шляху Нааман стикається з власними переконаннями щодо віри, честі та його країни.",
+    "У цій драматичній адаптації історії про Наамана та Єлисея Генрі ван Дайк висвітлює короткий, але захопливий біблійний сюжет, переплітаючи теми кохання, патріотизму та вірності."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "henry-kuttner-short-fiction",
    "version": 1,
