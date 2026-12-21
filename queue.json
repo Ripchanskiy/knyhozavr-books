@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "henry-seton-merriman-with-edged-tools",
-   "title": "With Edged Tools",
-   "author": "Henry Seton Merriman",
-   "percent": 78
-  },
-  {
    "id": "herman-melville-short-fiction",
    "title": "Short Fiction",
    "author": "Herman Melville",
-   "percent": 31
+   "percent": 55
   },
   {
    "id": "herman-melville-typee",
    "title": "Typee",
    "author": "Herman Melville",
-   "percent": 13
+   "percent": 70
   },
   {
    "id": "herman-whitaker-the-mystery-of-the-barranca",
    "title": "The Mystery of the Barranca",
    "author": "Herman Whitaker",
+   "percent": 57
+  },
+  {
+   "id": "herminie-templeton-kavanagh-darby-ogill-and-the",
+   "title": "Darby O’Gill and the Good People",
+   "author": "Herminie Templeton Kavanagh",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "herminie-templeton-kavanagh-darby-ogill-and-the",
-   "title": "Darby O’Gill and the Good People",
-   "author": "Herminie Templeton Kavanagh"
-  },
   {
    "id": "hilaire-belloc-the-cruise-of-the-nona",
    "title": "The Cruise of the Nona",
@@ -177,8 +172,13 @@
    "id": "hugh-lofting-the-story-of-doctor-dolittle",
    "title": "The Story of Doctor Dolittle",
    "author": "Hugh Lofting"
+  },
+  {
+   "id": "hugh-lofting-the-voyages-of-doctor-dolittle",
+   "title": "The Voyages of Doctor Dolittle",
+   "author": "Hugh Lofting"
   }
  ],
- "waiting": 70,
- "generated_at": "2026-12-21T14:01:21+00:00"
+ "waiting": 69,
+ "generated_at": "2026-12-21T14:38:29+00:00"
 }
