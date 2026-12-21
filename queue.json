@@ -6,33 +6,28 @@
    "id": "henry-kuttner-short-fiction",
    "title": "Short Fiction",
    "author": "Henry Kuttner",
-   "percent": 0
-  },
-  {
-   "id": "henry-lawson-while-the-billy-boils",
-   "title": "While the Billy Boils",
-   "author": "Henry Lawson",
-   "percent": 49
+   "percent": 66
   },
   {
    "id": "henry-seton-merriman-barlasch-of-the-guard",
    "title": "Barlasch of the Guard",
    "author": "Henry Seton Merriman",
-   "percent": 31
+   "percent": 82
   },
   {
    "id": "henry-seton-merriman-suspense",
    "title": "Suspense",
    "author": "Henry Seton Merriman",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 37
+  },
   {
    "id": "henry-seton-merriman-the-sowers",
    "title": "The Sowers",
-   "author": "Henry Seton Merriman"
-  },
+   "author": "Henry Seton Merriman",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "henry-seton-merriman-the-vultures",
    "title": "The Vultures",
@@ -177,8 +172,13 @@
    "id": "honore-de-balzac-modeste-mignon-clara-bell",
    "title": "Modeste Mignon",
    "author": "Honoré de Balzac"
+  },
+  {
+   "id": "honore-de-balzac-parisians-in-the-country-ellen",
+   "title": "Parisians in the Country",
+   "author": "Honoré de Balzac"
   }
  ],
- "waiting": 36,
- "generated_at": "2026-12-21T09:18:48+00:00"
+ "waiting": 35,
+ "generated_at": "2026-12-21T10:11:42+00:00"
 }
