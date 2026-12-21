@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T22:02:37+00:00",
+ "generated_at": "2026-12-21T23:24:46+00:00",
  "books": [
+  {
+   "id": "honore-de-balzac-the-jealousies-of-a-country-tow",
+   "version": 1,
+   "tag": "honore-de-balzac-the-jealousies-of-a-country-tow-v1",
+   "fingerprint": "572c3eabfaf8eede",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/honore-de-balzac-the-jealousies-of-a-country-tow-v1",
+   "date": "2026-12-21T23:24:45Z",
+   "title": "Заздрощі провінційного містечка",
+   "author": "Оноре де Бальзак",
+   "original": "Honoré de Balzac. The Jealousies of a Country Town",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/honore-de-balzac/the-jealousies-of-a-country-town/ellen-marriage",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-the-jealousies-of-a-country-tow-v1/honore-de-balzac-the-jealousies-of-a-country-tow.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "honore-de-balzac-the-jealousies-of-a-country-tow.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-the-jealousies-of-a-country-tow-v1/honore-de-balzac-the-jealousies-of-a-country-tow.uk.epub",
+     "size": 781091
+    },
+    {
+     "ext": "md",
+     "name": "honore-de-balzac-the-jealousies-of-a-country-tow.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-the-jealousies-of-a-country-tow-v1/honore-de-balzac-the-jealousies-of-a-country-tow.uk.md",
+     "size": 1040034
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Стара діва» розповідає історію про трьох чоловіків, які всі домагаються руки однієї й тієї ж багатої старої діви, мадемуазель Кормон, у місті Алансон. Шевальє де Валуа — представник старого режиму, який полюбляє нюхальний тютюн. Дю Боск’є — колишній фінансист, який збіднів після того, як його звільнив Наполеон, і якому мадемуазель Кормон уже відмовила. Обом цим чоловікам за п’ятдесят, і їхній інтерес до мадемуазель Кормон, якій трохи за сорок, зумовлений скоріше фінансовими, ніж романтичними міркуваннями. Третій залицяльник — Атанас Грансон, двадцятитрьохрічний юнак, який безтямно закохався в мадемуазель Кормон, подругу своєї матері. Поки кожен із трьох вигадує способи, як завоювати її руку, її думки зайняті зовсім іншою людиною: паном де Труавілем, чоловіком, який хоче осісти в Алансоні.",
+    "«Колекція старожитностей» — так ті, кого не пускають до салону маркіза д’Ескріньйона, називають його вітальню. Серед них і згаданий вище Дю Боск’є, якого Бальзак з незрозумілих причин перейменовує на «Дю Круазьє» в цій історії. Син маркіза, Віктюр’єн, був страшенно розпещений своєю тіткою, сестрою маркіза, яка виховувала його разом із братом після смерті матері. Розпусний Віктюр’єн знову й знову рятується від розорення завдяки вірному нотаріусу маркіза. Через власну легковажність і підступність сімейного ворога він зрештою опиняється в ситуації, яка загрожує не лише його добробуту, а й добробуту всієї його родини."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "honore-de-balzac-parisians-in-the-country-ellen",
    "version": 1,
