@@ -6,25 +6,25 @@
    "id": "henry-seton-merriman-with-edged-tools",
    "title": "With Edged Tools",
    "author": "Henry Seton Merriman",
-   "percent": 45
+   "percent": 0
   },
   {
    "id": "henry-wade-the-duke-of-yorks-steps",
    "title": "The Duke of York’s Steps",
    "author": "Henry Wade",
-   "percent": 47
+   "percent": 67
   },
   {
    "id": "herbert-gorman-the-place-called-dagon",
    "title": "The Place Called Dagon",
    "author": "Herbert Gorman",
-   "percent": 38
+   "percent": 67
   },
   {
    "id": "herman-melville-short-fiction",
    "title": "Short Fiction",
    "author": "Herman Melville",
-   "percent": 0
+   "percent": 15
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 72,
- "generated_at": "2026-12-21T13:05:35+00:00"
+ "generated_at": "2026-12-21T13:27:14+00:00"
 }
