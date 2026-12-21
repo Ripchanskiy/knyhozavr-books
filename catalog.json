@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T12:17:56+00:00",
+ "generated_at": "2026-12-21T12:36:23+00:00",
  "books": [
+  {
+   "id": "henry-seton-merriman-the-vultures",
+   "version": 1,
+   "tag": "henry-seton-merriman-the-vultures-v1",
+   "fingerprint": "e75e409aafc68eb6",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/henry-seton-merriman-the-vultures-v1",
+   "date": "2026-12-21T12:36:23Z",
+   "title": "Стерв’ятники",
+   "author": "Генрі Сетон Меррімен",
+   "original": "Henry Seton Merriman. The Vultures",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/henry-seton-merriman/the-vultures",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-seton-merriman-the-vultures-v1/henry-seton-merriman-the-vultures.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "henry-seton-merriman-the-vultures.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-seton-merriman-the-vultures-v1/henry-seton-merriman-the-vultures.uk.epub",
+     "size": 718313
+    },
+    {
+     "ext": "md",
+     "name": "henry-seton-merriman-the-vultures.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-seton-merriman-the-vultures-v1/henry-seton-merriman-the-vultures.uk.md",
+     "size": 876516
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У «Стерв’ятниках» Генрі Сетон Меррімен розгортає напружену, стрімку історію міжнародної інтриги, яка здається написаною в сучасну епоху, а не у вікторіанську.",
+    "Реджинальд Картонер, британський агент, і його колега з французької служби, Поль Делен, працювали разом і проти одне одного протягом багатьох років, вибудовуючи взаємну професійну повагу та обережну дружбу. Їх та американця Джозефа Менглза політичні інсайдери знають як «стерв’ятників» — людей, чия раптова поява в, здавалося б, мирному місці віщує кінець цьому спокою та початок кризи, яка приверне увагу всього світу. Усі троє щойно прибули до Варшави, головного міста колишньої вільної Польської держави, яка тепер жорстоко контролюється Російською імперією царя Олександра II.",
+    "Князь Букати, його син князь Мартин і його дочка княжна Ванда, чию владу та багатство було відібрано росіянами десятиліття тому, підтримують свої зв’язки по всій Європі та таємно готують ґрунт для повстання; до них приєднується радикал Космарофф, чиє походження таке ж загадкове, як і його методи безжальні. У той час як польський народ чекає на поштовх до революції, вони не впевнені, чи трьох стерв’ятників було послано, щоб допомогти, протистояти чи просто спостерігати за ними, чи навіть чи ці троє співпрацюють, чи діють один проти одного. Коли особисті зв’язки між усіма учасниками напружуються через суперечливі обов’язки та національну відданість, їхнє становище в Польщі стає дедалі небезпечнішим з кожною миттю."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "henry-van-dyke-jr-the-house-of-rimmon",
    "version": 1,
