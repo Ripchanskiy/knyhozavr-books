@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T06:35:30+00:00",
+ "generated_at": "2026-12-21T06:59:21+00:00",
  "books": [
+  {
+   "id": "henry-james-the-turn-of-the-screw",
+   "version": 1,
+   "tag": "henry-james-the-turn-of-the-screw-v1",
+   "fingerprint": "37b7c0797583f344",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/henry-james-the-turn-of-the-screw-v1",
+   "date": "2026-12-21T06:59:21Z",
+   "title": "Поворот гвинта",
+   "author": "Генрі Джеймс",
+   "original": "Henry James. The Turn of the Screw",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/henry-james/the-turn-of-the-screw",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-james-the-turn-of-the-screw-v1/henry-james-the-turn-of-the-screw.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "henry-james-the-turn-of-the-screw.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-james-the-turn-of-the-screw-v1/henry-james-the-turn-of-the-screw.uk.epub",
+     "size": 612333
+    },
+    {
+     "ext": "md",
+     "name": "henry-james-the-turn-of-the-screw.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-james-the-turn-of-the-screw-v1/henry-james-the-turn-of-the-screw.uk.md",
+     "size": 403079
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Одне з найвідоміших оповідань про привидів у літературі, «Поворот гвинта», здобуло собі місце в анналах впливових англійських новел не завдяки своїм якостям готичної історії про привидів, а скоріше завдяки численним складним і тонким способам, якими читач може дійти до протилежних висновків щодо самої суті оповіді. Чи справжні привиди, яких бачить гувернантка, чи це плід її тихого божевілля?",
+    "«Поворот гвинта» спочатку публікувався як серіал, а пізніше зазнав багатьох редакцій самого Джеймса. Хоча немає жодних прямих натяків на те, що Джеймс мав намір зробити свою новелу чимось більшим, ніж просто історією про привидів, неоднозначність у розповіді захопила уяву поколінь читачів і критиків."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "henry-james-the-ambassadors",
    "version": 1,
