@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T07:02:06+00:00",
+ "generated_at": "2026-12-21T08:27:18+00:00",
  "books": [
+  {
+   "id": "henry-james-washington-square",
+   "version": 1,
+   "tag": "henry-james-washington-square-v1",
+   "fingerprint": "e93bc4128943c436",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/henry-james-washington-square-v1",
+   "date": "2026-12-21T08:27:18Z",
+   "title": "Вашингтон-сквер",
+   "author": "Генрі Джеймс",
+   "original": "Henry James. Washington Square",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/henry-james/washington-square",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-james-washington-square-v1/henry-james-washington-square.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "henry-james-washington-square.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-james-washington-square-v1/henry-james-washington-square.uk.epub",
+     "size": 618389
+    },
+    {
+     "ext": "md",
+     "name": "henry-james-washington-square.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-james-washington-square-v1/henry-james-washington-square.uk.md",
+     "size": 614415
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Кетрін Слопер — сором’язлива, неприваблива й не надто розумна молода пані. Вона живе зі своїм овдовілим батьком, шанованим лікарем, на Вашингтон-сквер, у досить новому районі Ґрінвіч-Віллидж. Кетрін має чималий дохід, залишений їй матір’ю, і має успадкувати статки від батька. Чоловіки не звертають на неї особливої уваги, аж поки вона не зустрічає містера Тавнсенда.",
+    "Вони швидко зацікавлюються одне одним, але батько Кетрін не схвалює цього вибору. Він переконаний, що Тавнсенд — ледар і дбає лише про гроші Кетрін. Кетрін відмовляється відмовитися від Тавнсенда і залишається такою ж непохитною у своїх почуттях до нього, як її батько — проти нього. Її надокучлива тітка, місіс Пеннімен, надмірно втручається, намагаючись керувати кожним із них згідно зі своїми дурними й романтичними уявленнями.",
+    "Генрі Джеймс вважав «Вашингтон-сквер» одним зі своїх найгірших романів і вважав, що Кетрін — єдина вдала частина твору. Пізніші критики сприйняли його більш прихильно. У 1947 році за ним було створено п’єсу «Спадкоємиця», а невдовзі й однойменний фільм."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "henry-james-the-golden-bowl",
    "version": 1,
