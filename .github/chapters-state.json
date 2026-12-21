@@ -5345,6 +5345,15 @@
   "review": true,
   "tag": "herminie-templeton-kavanagh-darby-ogill-and-the-v1"
  },
+ "hilaire-belloc-the-cruise-of-the-nona": {
+  "bytes": 1775749,
+  "chapters": 2,
+  "date": "2026-12-21",
+  "fingerprint": "547f57e478ef1445",
+  "rel": "hilaire-belloc/the-cruise-of-the-nona",
+  "review": true,
+  "tag": "hilaire-belloc-the-cruise-of-the-nona-v1"
+ },
  "joseph-conrad-ford-madox-ford-romance": {
   "bytes": 3677934,
   "chapters": 34,
