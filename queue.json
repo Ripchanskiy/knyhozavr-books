@@ -6,33 +6,28 @@
    "id": "hilaire-belloc-the-mercy-of-allah",
    "title": "The Mercy of Allah",
    "author": "Hilaire Belloc",
-   "percent": 43
+   "percent": 70
   },
   {
    "id": "hilaire-belloc-the-path-to-rome",
    "title": "The Path to Rome",
    "author": "Hilaire Belloc",
-   "percent": 25
-  },
-  {
-   "id": "hilaire-belloc-the-servile-state",
-   "title": "The Servile State",
-   "author": "Hilaire Belloc",
-   "percent": 45
+   "percent": 44
   },
   {
    "id": "hjalmar-soderberg-martin-bircks-youth-charles-wh",
    "title": "Martin Birck’s Youth",
    "author": "Hjalmar Söderberg",
-   "percent": 4
-  }
- ],
- "next": [
+   "percent": 55
+  },
   {
    "id": "hjalmar-soderberg-short-fiction-various-translat",
    "title": "Short Fiction",
-   "author": "Hjalmar Söderberg"
-  },
+   "author": "Hjalmar Söderberg",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "homer-the-iliad-william-cullen-bryant",
    "title": "The Iliad",
@@ -177,8 +172,13 @@
    "id": "ivy-compton-burnett-pastors-and-masters",
    "title": "Pastors and Masters",
    "author": "Ivy Compton-Burnett"
+  },
+  {
+   "id": "j-b-priestley-the-good-companions",
+   "title": "The Good Companions",
+   "author": "J. B. Priestley"
   }
  ],
- "waiting": 63,
- "generated_at": "2026-12-21T16:13:09+00:00"
+ "waiting": 62,
+ "generated_at": "2026-12-21T16:30:37+00:00"
 }
