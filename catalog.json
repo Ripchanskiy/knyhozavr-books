@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T00:58:58+00:00",
+ "generated_at": "2026-12-21T01:16:14+00:00",
  "books": [
+  {
+   "id": "helen-keller-the-story-of-my-life",
+   "version": 1,
+   "tag": "helen-keller-the-story-of-my-life-v1",
+   "fingerprint": "0d75d663c6ad8b9e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/helen-keller-the-story-of-my-life-v1",
+   "date": "2026-12-21T01:16:13Z",
+   "title": "Історія мого життя",
+   "author": "Гелен Келлер",
+   "original": "Helen Keller. The Story of My Life",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/helen-keller/the-story-of-my-life",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/helen-keller-the-story-of-my-life-v1/helen-keller-the-story-of-my-life.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "helen-keller-the-story-of-my-life.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/helen-keller-the-story-of-my-life-v1/helen-keller-the-story-of-my-life.uk.epub",
+     "size": 1066167
+    },
+    {
+     "ext": "md",
+     "name": "helen-keller-the-story-of-my-life.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/helen-keller-the-story-of-my-life-v1/helen-keller-the-story-of-my-life.uk.md",
+     "size": 1276612
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Гелен Келлер було лише дев’ятнадцять місяців, коли в 1882 році вона захворіла на недугу, яка зробила її глухою, сліпою та нездатною спілкуватися, окрім як за допомогою найпростіших жестів. Коли їй виповнилося сім, приїзд Енн Салліван, вчительки з частковою втратою зору, прискорив навчання Гелен і створив абсолютно новий спосіб навчання глухонімих дітей. У «Історії мого життя», написаній, коли Гелен було двадцять три роки, вона розповідає про своє дитинство та дива зростаючого розуміння світу навколо неї, а також про свої зусилля стати першою глухонімою людиною, яка здобула ступінь бакалавра.",
+    "Цей том також містить багато її листів, а також підкріплений власними записами та листуванням Енн Салліван про навчання Гелен, разом із численними іншими розповідями. Згодом ця історія була адаптована для театру та кіно кілька разів під назвою «Дивотворець», як Марк Твен назвав Енн Салліван."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "henrik-ibsen-ghosts-william-archer",
    "version": 1,
