@@ -6,25 +6,25 @@
    "id": "henry-james-the-portrait-of-a-lady",
    "title": "The Portrait of a Lady",
    "author": "Henry James",
-   "percent": 61
+   "percent": 0
   },
   {
    "id": "henry-james-the-wings-of-the-dove",
    "title": "The Wings of the Dove",
    "author": "Henry James",
-   "percent": 16
+   "percent": 43
   },
   {
    "id": "henry-james-washington-square",
    "title": "Washington Square",
    "author": "Henry James",
-   "percent": 3
+   "percent": 56
   },
   {
    "id": "henry-kuttner-short-fiction",
    "title": "Short Fiction",
    "author": "Henry Kuttner",
-   "percent": 0
+   "percent": 16
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 39,
- "generated_at": "2026-12-21T07:02:19+00:00"
+ "generated_at": "2026-12-21T07:48:32+00:00"
 }
