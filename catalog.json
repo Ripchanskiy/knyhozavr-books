@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T20:56:53+00:00",
+ "generated_at": "2026-12-21T21:55:30+00:00",
  "books": [
+  {
+   "id": "honore-de-balzac-modeste-mignon-clara-bell",
+   "version": 1,
+   "tag": "honore-de-balzac-modeste-mignon-clara-bell-v1",
+   "fingerprint": "e076330b15532001",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/honore-de-balzac-modeste-mignon-clara-bell-v1",
+   "date": "2026-12-21T21:55:30Z",
+   "title": "Модеста Міньйон",
+   "author": "Оноре де Бальзак",
+   "original": "Honoré de Balzac. Modeste Mignon",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/honore-de-balzac/modeste-mignon/clara-bell",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-modeste-mignon-clara-bell-v1/honore-de-balzac-modeste-mignon-clara-bell.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "honore-de-balzac-modeste-mignon-clara-bell.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-modeste-mignon-clara-bell-v1/honore-de-balzac-modeste-mignon-clara-bell.uk.epub",
+     "size": 1297748
+    },
+    {
+     "ext": "md",
+     "name": "honore-de-balzac-modeste-mignon-clara-bell.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-modeste-mignon-clara-bell-v1/honore-de-balzac-modeste-mignon-clara-bell.uk.md",
+     "size": 903739
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Модест Міньйон — молода жінка, яка живе з матір’ю-інвалідкою, за якою доглядають дворецький її відсутнього батька та його дружина. Вони сповнені рішучості захистити її від чоловіків, аж до повернення батька з довгої морської подорожі. На вигляд вона — ідеальна дочка, але її мати вірить, що Модест зберігає таємницю: вона закохана! Спроби з’ясувати, чи це правда, та їхні наслідки — це Бальзак у всій своїй дотепності. Проте, навіть попри те, що вона може здаватися ідеальною дочкою, Модест дещо бунтівна, не згодна з панівними на той час уявленнями про те, як має поводитися юна дівчина.",
+    "«Модест Міньйон», написаний 1844 року, є одним з останніх доповнень Бальзака до «Людської комедії»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "honore-de-balzac-father-goriot-ellen-marriage",
    "version": 1,
