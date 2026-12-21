@@ -6,33 +6,28 @@
    "id": "heinrich-kramer-malleus-maleficarum-montague-sum",
    "title": "Malleus Maleficarum",
    "author": "Heinrich Kramer",
-   "percent": 64
-  },
-  {
-   "id": "helen-keller-the-story-of-my-life",
-   "title": "The Story of My Life",
-   "author": "Helen Keller",
-   "percent": 83
+   "percent": 77
   },
   {
    "id": "henrik-ibsen-hedda-gabler-edmund-gosse-william-a",
    "title": "Hedda Gabler",
    "author": "Henrik Ibsen",
-   "percent": 68
+   "percent": 86
   },
   {
    "id": "henry-adams-democracy",
    "title": "Democracy",
    "author": "Henry Adams",
+   "percent": 35
+  },
+  {
+   "id": "henry-blake-fuller-bertram-copes-year",
+   "title": "Bertram Cope’s Year",
+   "author": "Henry Blake Fuller",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "henry-blake-fuller-bertram-copes-year",
-   "title": "Bertram Cope’s Year",
-   "author": "Henry Blake Fuller"
-  },
   {
    "id": "henry-david-thoreau-a-week-on-the-concord-and-me",
    "title": "A Week on the Concord and Merrimack Rivers",
@@ -177,8 +172,13 @@
    "id": "hilaire-belloc-the-mercy-of-allah",
    "title": "The Mercy of Allah",
    "author": "Hilaire Belloc"
+  },
+  {
+   "id": "hilaire-belloc-the-path-to-rome",
+   "title": "The Path to Rome",
+   "author": "Hilaire Belloc"
   }
  ],
- "waiting": 53,
- "generated_at": "2026-12-21T00:59:12+00:00"
+ "waiting": 52,
+ "generated_at": "2026-12-21T01:16:24+00:00"
 }
