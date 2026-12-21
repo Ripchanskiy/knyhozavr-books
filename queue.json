@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "honore-de-balzac-a-start-in-life-clara-bell",
-   "title": "A Start in Life",
-   "author": "Honoré de Balzac",
-   "percent": 94
-  },
-  {
    "id": "honore-de-balzac-beatrix-james-waring",
    "title": "Béatrix",
    "author": "Honoré de Balzac",
-   "percent": 24
+   "percent": 28
   },
   {
    "id": "honore-de-balzac-eugenie-grandet-clara-bell",
    "title": "Eugénie Grandet",
    "author": "Honoré de Balzac",
-   "percent": 11
+   "percent": 17
   },
   {
    "id": "honore-de-balzac-father-goriot-ellen-marriage",
    "title": "Father Goriot",
    "author": "Honoré de Balzac",
+   "percent": 5
+  },
+  {
+   "id": "honore-de-balzac-letters-of-two-brides-r-s-scott",
+   "title": "Letters of Two Brides",
+   "author": "Honoré de Balzac",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "honore-de-balzac-letters-of-two-brides-r-s-scott",
-   "title": "Letters of Two Brides",
-   "author": "Honoré de Balzac"
-  },
   {
    "id": "honore-de-balzac-lost-illusions-ellen-marriage",
    "title": "Lost Illusions",
@@ -177,8 +172,13 @@
    "id": "j-m-synge-the-playboy-of-the-western-world",
    "title": "The Playboy of the Western World",
    "author": "J. M. Synge"
+  },
+  {
+   "id": "j-m-synge-the-well-of-the-saints",
+   "title": "The Well of the Saints",
+   "author": "J. M. Synge"
   }
  ],
- "waiting": 52,
- "generated_at": "2026-12-21T19:14:38+00:00"
+ "waiting": 51,
+ "generated_at": "2026-12-21T19:19:16+00:00"
 }
