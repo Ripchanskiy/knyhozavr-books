@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "hilaire-belloc-the-mercy-of-allah",
-   "title": "The Mercy of Allah",
-   "author": "Hilaire Belloc",
-   "percent": 95
-  },
-  {
    "id": "hilaire-belloc-the-path-to-rome",
    "title": "The Path to Rome",
    "author": "Hilaire Belloc",
-   "percent": 57
+   "percent": 61
   },
   {
    "id": "hjalmar-soderberg-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Hjalmar Söderberg",
-   "percent": 55
+   "percent": 68
   },
   {
    "id": "homer-the-iliad-william-cullen-bryant",
    "title": "The Iliad",
    "author": "Homer",
+   "percent": 1
+  },
+  {
+   "id": "homer-the-odyssey-william-cullen-bryant",
+   "title": "The Odyssey",
+   "author": "Homer",
    "percent": 0
   }
  ],
  "next": [
-  {
-   "id": "homer-the-odyssey-william-cullen-bryant",
-   "title": "The Odyssey",
-   "author": "Homer"
-  },
   {
    "id": "honore-de-balzac-a-daughter-of-eve-ellen-marriag",
    "title": "A Daughter of Eve",
@@ -177,8 +172,13 @@
    "id": "j-j-connington-murder-in-the-maze",
    "title": "Murder in the Maze",
    "author": "J. J. Connington"
+  },
+  {
+   "id": "j-j-connington-mystery-at-lynden-sands",
+   "title": "Mystery at Lynden Sands",
+   "author": "J. J. Connington"
   }
  ],
- "waiting": 61,
- "generated_at": "2026-12-21T16:46:24+00:00"
+ "waiting": 60,
+ "generated_at": "2026-12-21T16:50:07+00:00"
 }
