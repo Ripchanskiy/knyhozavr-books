@@ -6,25 +6,25 @@
    "id": "henry-kuttner-short-fiction",
    "title": "Short Fiction",
    "author": "Henry Kuttner",
-   "percent": 72
+   "percent": 94
   },
   {
    "id": "henry-seton-merriman-suspense",
    "title": "Suspense",
    "author": "Henry Seton Merriman",
-   "percent": 50
+   "percent": 93
   },
   {
    "id": "henry-seton-merriman-the-sowers",
    "title": "The Sowers",
    "author": "Henry Seton Merriman",
-   "percent": 12
+   "percent": 47
   },
   {
    "id": "henry-seton-merriman-the-vultures",
    "title": "The Vultures",
    "author": "Henry Seton Merriman",
-   "percent": 1
+   "percent": 50
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 34,
- "generated_at": "2026-12-21T10:31:26+00:00"
+ "generated_at": "2026-12-21T11:33:52+00:00"
 }
