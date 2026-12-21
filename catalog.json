@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T04:13:36+00:00",
+ "generated_at": "2026-12-21T04:17:29+00:00",
  "books": [
+  {
+   "id": "henry-handel-richardson-the-getting-of-wisdom",
+   "version": 1,
+   "tag": "henry-handel-richardson-the-getting-of-wisdom-v1",
+   "fingerprint": "ab6596229bc45d7c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/henry-handel-richardson-the-getting-of-wisdom-v1",
+   "date": "2026-12-21T04:17:29Z",
+   "title": "Здобуття мудрості",
+   "author": "Генрі Гендель Річардсон",
+   "original": "Henry Handel Richardson. The Getting of Wisdom",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Мемуари"
+   ],
+   "source": "https://standardebooks.org/ebooks/henry-handel-richardson/the-getting-of-wisdom",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-handel-richardson-the-getting-of-wisdom-v1/henry-handel-richardson-the-getting-of-wisdom.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "henry-handel-richardson-the-getting-of-wisdom.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-handel-richardson-the-getting-of-wisdom-v1/henry-handel-richardson-the-getting-of-wisdom.uk.epub",
+     "size": 831411
+    },
+    {
+     "ext": "md",
+     "name": "henry-handel-richardson-the-getting-of-wisdom.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-handel-richardson-the-getting-of-wisdom-v1/henry-handel-richardson-the-getting-of-wisdom.uk.md",
+     "size": 697364
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Дванадцятирічна Лора та її троє молодших братів і сестер живуть у сільській місцевості штату Вікторія, Австралія. Їхній батько помер, а мати утримує сім’ю, шиючи та вишиваючи. За фінансової підтримки хрещеної матері Лору відправляють до престижного пансіону для дівчат «Ледіз Коледж» у столиці штату Мельбурні. Там вона стикається з упередженням заможніших і більш досвідчених однокласниць і починає соромитися свого простого походження, особливо того, що її мати «працює руками». Яку мудрість вона здобуде в новому середовищі, де панують цінності зовнішності та конформізму?",
+    "«Здобуття мудрості» — це роман про дорослішання, який зображує матеріальні та моральні обмеження австралійського суспільства кінця дев’ятнадцятого століття, зокрема деякі його расистські погляди. Головними темами твору є класове упередження, брехня та соціальна «показуха».",
+    "«Генрі Гендель Річардсон» — це псевдонім письменниці Етель Флоренс Ліндсей Річардсон, яка стверджувала, що «Здобуття мудрості» є «досить правдивим описом» її власних років навчання в пресвітеріанському пансіоні для дівчат у Мельбурні. Вона заявляла, що школа відмовила їй у вступі, коли вона повернулася туди з візитом у 1912 році, через те, як вона її зобразила в романі.",
+    "Г. Дж. Веллс високо оцінив цей твір як одну з найкращих шкільних історій, які він коли-небудь зустрічав. Австралійська феміністка Жермен Ґрір та критик Кетрін Пратт пізніше несхвально порівняли його з напівавтобіографічним романом Джеймса Джойса «Портрет митця замолоду», який також розповідає про роки головного героя в пансіоні. Хоча Ґрір відкидає деякі твердження Річардсон щодо Лаури як молодої мисткині, Пратт визнає за «Здобуттям мудрості» місце в жанрі «Кюнстлерроман», зазначаючи вплив роману норвезького автора Б’єрнстьєрне Б’єрнсона «Рибалка» на Річардсон.",
+    "«Здобуття мудрості» також має борг перед Ніцше, що виражено в деяких епіграфах до розділів та в його головній темі правди, брехні та «історій». Незважаючи на це, а також на елементи мемуарів у художній формі та соціальної критики, його часто класифікують як дитячу книгу."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "henry-george-progress-and-poverty",
    "version": 1,
