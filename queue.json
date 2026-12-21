@@ -6,19 +6,19 @@
    "id": "hilaire-belloc-the-path-to-rome",
    "title": "The Path to Rome",
    "author": "Hilaire Belloc",
-   "percent": 61
+   "percent": 0
   },
   {
    "id": "hjalmar-soderberg-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Hjalmar Söderberg",
-   "percent": 68
+   "percent": 77
   },
   {
    "id": "homer-the-iliad-william-cullen-bryant",
    "title": "The Iliad",
    "author": "Homer",
-   "percent": 1
+   "percent": 4
   },
   {
    "id": "homer-the-odyssey-william-cullen-bryant",
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 60,
- "generated_at": "2026-12-21T16:50:07+00:00"
+ "generated_at": "2026-12-21T16:52:52+00:00"
 }
