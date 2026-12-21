@@ -6,33 +6,28 @@
    "id": "herman-melville-short-fiction",
    "title": "Short Fiction",
    "author": "Herman Melville",
-   "percent": 0
-  },
-  {
-   "id": "herminie-templeton-kavanagh-darby-ogill-and-the",
-   "title": "Darby O’Gill and the Good People",
-   "author": "Herminie Templeton Kavanagh",
-   "percent": 85
+   "percent": 98
   },
   {
    "id": "hilaire-belloc-the-cruise-of-the-nona",
    "title": "The Cruise of the Nona",
    "author": "Hilaire Belloc",
-   "percent": 62
+   "percent": 79
   },
   {
    "id": "hilaire-belloc-the-four-men",
    "title": "The Four Men",
    "author": "Hilaire Belloc",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 61
+  },
   {
    "id": "hilaire-belloc-the-mercy-of-allah",
    "title": "The Mercy of Allah",
-   "author": "Hilaire Belloc"
-  },
+   "author": "Hilaire Belloc",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "hilaire-belloc-the-path-to-rome",
    "title": "The Path to Rome",
@@ -177,8 +172,13 @@
    "id": "hugh-walpole-the-secret-city",
    "title": "The Secret City",
    "author": "Hugh Walpole"
+  },
+  {
+   "id": "isaac-asimov-short-science-fiction",
+   "title": "Short Science Fiction",
+   "author": "Isaac Asimov"
   }
  ],
- "waiting": 67,
- "generated_at": "2026-12-21T15:36:07+00:00"
+ "waiting": 66,
+ "generated_at": "2026-12-21T15:46:30+00:00"
 }
