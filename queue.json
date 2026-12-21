@@ -6,33 +6,28 @@
    "id": "herman-melville-short-fiction",
    "title": "Short Fiction",
    "author": "Herman Melville",
-   "percent": 55
-  },
-  {
-   "id": "herman-melville-typee",
-   "title": "Typee",
-   "author": "Herman Melville",
-   "percent": 70
+   "percent": 68
   },
   {
    "id": "herman-whitaker-the-mystery-of-the-barranca",
    "title": "The Mystery of the Barranca",
    "author": "Herman Whitaker",
-   "percent": 57
+   "percent": 88
   },
   {
    "id": "herminie-templeton-kavanagh-darby-ogill-and-the",
    "title": "Darby O’Gill and the Good People",
    "author": "Herminie Templeton Kavanagh",
+   "percent": 31
+  },
+  {
+   "id": "hilaire-belloc-the-cruise-of-the-nona",
+   "title": "The Cruise of the Nona",
+   "author": "Hilaire Belloc",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "hilaire-belloc-the-cruise-of-the-nona",
-   "title": "The Cruise of the Nona",
-   "author": "Hilaire Belloc"
-  },
   {
    "id": "hilaire-belloc-the-four-men",
    "title": "The Four Men",
@@ -177,8 +172,13 @@
    "id": "hugh-lofting-the-voyages-of-doctor-dolittle",
    "title": "The Voyages of Doctor Dolittle",
    "author": "Hugh Lofting"
+  },
+  {
+   "id": "hugh-walpole-the-dark-forest",
+   "title": "The Dark Forest",
+   "author": "Hugh Walpole"
   }
  ],
- "waiting": 69,
- "generated_at": "2026-12-21T14:38:29+00:00"
+ "waiting": 68,
+ "generated_at": "2026-12-21T14:59:06+00:00"
 }
