@@ -5048,6 +5048,15 @@
   "review": true,
   "tag": "harry-harrison-the-stainless-steel-rat-v1"
  },
+ "henrik-ibsen-ghosts-william-archer": {
+  "bytes": 592308,
+  "chapters": 5,
+  "date": "2026-12-21",
+  "fingerprint": "1abe634ec9a97a42",
+  "rel": "henrik-ibsen/ghosts",
+  "review": true,
+  "tag": "henrik-ibsen-ghosts-william-archer-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
