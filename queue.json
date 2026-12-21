@@ -6,33 +6,28 @@
    "id": "henry-seton-merriman-with-edged-tools",
    "title": "With Edged Tools",
    "author": "Henry Seton Merriman",
-   "percent": 0
+   "percent": 73
   },
   {
    "id": "henry-wade-the-duke-of-yorks-steps",
    "title": "The Duke of York’s Steps",
    "author": "Henry Wade",
-   "percent": 82
-  },
-  {
-   "id": "herbert-gorman-the-place-called-dagon",
-   "title": "The Place Called Dagon",
-   "author": "Herbert Gorman",
-   "percent": 86
+   "percent": 93
   },
   {
    "id": "herman-melville-short-fiction",
    "title": "Short Fiction",
    "author": "Herman Melville",
-   "percent": 18
-  }
- ],
- "next": [
+   "percent": 25
+  },
   {
    "id": "herman-melville-typee",
    "title": "Typee",
-   "author": "Herman Melville"
-  },
+   "author": "Herman Melville",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "herman-whitaker-the-mystery-of-the-barranca",
    "title": "The Mystery of the Barranca",
@@ -177,8 +172,13 @@
    "id": "hope-mirrlees-lud-in-the-mist",
    "title": "Lud-in-the-Mist",
    "author": "Hope Mirrlees"
+  },
+  {
+   "id": "horatio-alger-jr-ragged-dick",
+   "title": "Ragged Dick",
+   "author": "Horatio Alger Jr."
   }
  ],
- "waiting": 72,
- "generated_at": "2026-12-21T13:41:58+00:00"
+ "waiting": 71,
+ "generated_at": "2026-12-21T13:53:17+00:00"
 }
