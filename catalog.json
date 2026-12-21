@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T18:25:43+00:00",
+ "generated_at": "2026-12-21T18:46:05+00:00",
  "books": [
+  {
+   "id": "honore-de-balzac-a-marriage-settlement-clara-bel",
+   "version": 1,
+   "tag": "honore-de-balzac-a-marriage-settlement-clara-bel-v1",
+   "fingerprint": "3be36ae4600b2618",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/honore-de-balzac-a-marriage-settlement-clara-bel-v1",
+   "date": "2026-12-21T18:46:04Z",
+   "title": "Шлюбний контракт",
+   "author": "Оноре де Бальзак",
+   "original": "Honoré de Balzac. A Marriage Settlement",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/honore-de-balzac/a-marriage-settlement/clara-bell",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-a-marriage-settlement-clara-bel-v1/honore-de-balzac-a-marriage-settlement-clara-bel.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "honore-de-balzac-a-marriage-settlement-clara-bel.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-a-marriage-settlement-clara-bel-v1/honore-de-balzac-a-marriage-settlement-clara-bel.uk.epub",
+     "size": 787390
+    },
+    {
+     "ext": "md",
+     "name": "honore-de-balzac-a-marriage-settlement-clara-bel.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-a-marriage-settlement-clara-bel-v1/honore-de-balzac-a-marriage-settlement-clara-bel.uk.md",
+     "size": 490932
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Поль де Манервіль — нащадок відомої та багатої родини з Бордо. Після смерті батька він покидає родинний маєток і кілька років працює на різних посадах у відомих містах Європи. Попри те, що багато подорожував, Поль не надто обізнаний зі світом і людьми в ньому. Тож коли він вирішує, що хоче знайти собі дружину, його близький друг рішуче відмовляє його від цього. Як і всі чоловіки, що надмірно високої думки про себе, Поль ігнорує свого друга й незабаром звертає увагу на Наталі Евангелісту, доньку багатого іспанця та його креолки-дружини, які оселилися в Бордо на початку століття. Її батько помер, коли вона була дитиною, і її виховувала мати.",
+    "Усе йде добре, аж поки не доходить до переговорів щодо шлюбного контракту. Мати Наталі витратила більшу частину грошей, які Наталі належать від батьківського спадку, тому вона залучає свого адвоката, щоб той вів переговори так, аби приховати цей факт. Адвокат Поля значно старший і значно досвідченіший, тож починається битва умів.",
+    "Основна частина цього короткого роману складається з цих переговорів, а також їхніх наслідків для стосунків усіх трьох залучених: Поля, Наталі та її матері."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "homer-the-iliad-william-cullen-bryant",
    "version": 1,
