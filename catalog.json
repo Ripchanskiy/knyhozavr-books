@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T14:58:54+00:00",
+ "generated_at": "2026-12-21T15:06:54+00:00",
  "books": [
+  {
+   "id": "herman-whitaker-the-mystery-of-the-barranca",
+   "version": 1,
+   "tag": "herman-whitaker-the-mystery-of-the-barranca-v1",
+   "fingerprint": "f073da45b11d51bb",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/herman-whitaker-the-mystery-of-the-barranca-v1",
+   "date": "2026-12-21T15:06:54Z",
+   "title": "Таємниця Баранки",
+   "author": "Герман Вітекер",
+   "original": "Herman Whitaker. The Mystery of the Barranca",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/herman-whitaker/the-mystery-of-the-barranca",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/herman-whitaker-the-mystery-of-the-barranca-v1/herman-whitaker-the-mystery-of-the-barranca.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "herman-whitaker-the-mystery-of-the-barranca.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/herman-whitaker-the-mystery-of-the-barranca-v1/herman-whitaker-the-mystery-of-the-barranca.uk.epub",
+     "size": 663464
+    },
+    {
+     "ext": "md",
+     "name": "herman-whitaker-the-mystery-of-the-barranca.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/herman-whitaker-the-mystery-of-the-barranca-v1/herman-whitaker-the-mystery-of-the-barranca.uk.md",
+     "size": 632984
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Вільям Торнтон і Роберт Сейд — двоє американських друзів, яких об’єднує інтерес до гірничої справи. Вони домовляються, що той, хто знайде перспективне родовище, має зв’язатися з іншим, щоб разом розробляти копальню. Нарешті настає день, коли Роберт знаходить багате мідне родовище в Ґерреро, Мексика, і мусить виконати свою обіцянку.",
+    "Дорогою до копальні Вільям вражений красою елегантної молодої жінки, яку супроводжує великий сибірський вовкодав, на місцевій залізничній станції. Коли наближається потяг, пес вистрибує на колію. Роберт, діючи швидко, рятує тварину в останню мить. Супутник дівчини — племінник генерала, якому належить земля під копальнею, — пропонує американцям людей і мулів, щоб перевезти їхнє обладнання до місця призначення.",
+    "Те, що здавалося удачею, обертається передвісником нескінченної низки випробувань, адже лихі знаки, пов’язані з копальнею, та ворожість генерала до американців загрожують завести Вільяма й Роберта на шлях зради й темряви."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "herman-melville-typee",
    "version": 1,
