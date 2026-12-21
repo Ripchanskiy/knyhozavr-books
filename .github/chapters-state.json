@@ -5066,6 +5066,15 @@
   "review": true,
   "tag": "henrik-ibsen-ghosts-william-archer-v1"
  },
+ "henrik-ibsen-hedda-gabler-edmund-gosse-william-a": {
+  "bytes": 732105,
+  "chapters": 6,
+  "date": "2026-12-21",
+  "fingerprint": "49f97a2085ff2de4",
+  "rel": "henrik-ibsen/hedda-gabler",
+  "review": true,
+  "tag": "henrik-ibsen-hedda-gabler-edmund-gosse-william-a-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
