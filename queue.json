@@ -6,33 +6,28 @@
    "id": "henry-james-the-portrait-of-a-lady",
    "title": "The Portrait of a Lady",
    "author": "Henry James",
-   "percent": 0
+   "percent": 93
   },
   {
    "id": "henry-james-the-wings-of-the-dove",
    "title": "The Wings of the Dove",
    "author": "Henry James",
-   "percent": 65
-  },
-  {
-   "id": "henry-james-washington-square",
-   "title": "Washington Square",
-   "author": "Henry James",
-   "percent": 96
+   "percent": 68
   },
   {
    "id": "henry-kuttner-short-fiction",
    "title": "Short Fiction",
    "author": "Henry Kuttner",
-   "percent": 28
-  }
- ],
- "next": [
+   "percent": 30
+  },
   {
    "id": "henry-lawson-while-the-billy-boils",
    "title": "While the Billy Boils",
-   "author": "Henry Lawson"
-  },
+   "author": "Henry Lawson",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "henry-seton-merriman-barlasch-of-the-guard",
    "title": "Barlasch of the Guard",
@@ -177,8 +172,13 @@
    "id": "honore-de-balzac-father-goriot-ellen-marriage",
    "title": "Father Goriot",
    "author": "Honoré de Balzac"
+  },
+  {
+   "id": "honore-de-balzac-letters-of-two-brides-r-s-scott",
+   "title": "Letters of Two Brides",
+   "author": "Honoré de Balzac"
   }
  ],
- "waiting": 39,
- "generated_at": "2026-12-21T08:23:27+00:00"
+ "waiting": 38,
+ "generated_at": "2026-12-21T08:27:33+00:00"
 }
