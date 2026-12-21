@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T17:30:56+00:00",
+ "generated_at": "2026-12-21T18:08:34+00:00",
  "books": [
+  {
+   "id": "honore-de-balzac-a-daughter-of-eve-ellen-marriag",
+   "version": 1,
+   "tag": "honore-de-balzac-a-daughter-of-eve-ellen-marriag-v1",
+   "fingerprint": "41cfe634ecc6ee65",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/honore-de-balzac-a-daughter-of-eve-ellen-marriag-v1",
+   "date": "2026-12-21T18:08:34Z",
+   "title": "Дочка Єви",
+   "author": "Оноре де Бальзак",
+   "original": "Honoré de Balzac. A Daughter of Eve",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/honore-de-balzac/a-daughter-of-eve/ellen-marriage",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-a-daughter-of-eve-ellen-marriag-v1/honore-de-balzac-a-daughter-of-eve-ellen-marriag.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "honore-de-balzac-a-daughter-of-eve-ellen-marriag.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-a-daughter-of-eve-ellen-marriag-v1/honore-de-balzac-a-daughter-of-eve-ellen-marriag.uk.epub",
+     "size": 712659
+    },
+    {
+     "ext": "md",
+     "name": "honore-de-balzac-a-daughter-of-eve-ellen-marriag.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-a-daughter-of-eve-ellen-marriag-v1/honore-de-balzac-a-daughter-of-eve-ellen-marriag.uk.md",
+     "size": 448343
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Марі-Анжелік і Марі-Ежені — дві сестри, виховані в дуже суворій родині, які вийшли заміж за зовсім різних чоловіків: перша — за безжального банкіра, друга — за чоловіка, який дав дружині все, чого вона потребувала, крім грошей, але якому бракує будь-якої авантюрності в душі. Коротше кажучи, він нудний. Це призводить Марі-Ежені до прийняття неправильних рішень, і для того, щоб її врятувати від неминучої катастрофи, знадобляться швидке мислення та сміливі дії.",
+    "Хоча «Дочка Єви» — один із коротших романів Бальзака, він сповнений яскравих персонажів, які є його візитівкою, і демонструє менше цинізму, ніж зазвичай зустрічається в його «Людській комедії»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "hilaire-belloc-the-path-to-rome",
    "version": 1,
