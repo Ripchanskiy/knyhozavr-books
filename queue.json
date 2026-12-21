@@ -6,33 +6,28 @@
    "id": "honore-de-balzac-beatrix-james-waring",
    "title": "Béatrix",
    "author": "Honoré de Balzac",
-   "percent": 86
-  },
-  {
-   "id": "honore-de-balzac-eugenie-grandet-clara-bell",
-   "title": "Eugénie Grandet",
-   "author": "Honoré de Balzac",
-   "percent": 96
+   "percent": 89
   },
   {
    "id": "honore-de-balzac-father-goriot-ellen-marriage",
    "title": "Father Goriot",
    "author": "Honoré de Balzac",
-   "percent": 67
+   "percent": 70
   },
   {
    "id": "honore-de-balzac-letters-of-two-brides-r-s-scott",
    "title": "Letters of Two Brides",
    "author": "Honoré de Balzac",
-   "percent": 94
-  }
- ],
- "next": [
+   "percent": 98
+  },
   {
    "id": "honore-de-balzac-lost-illusions-ellen-marriage",
    "title": "Lost Illusions",
-   "author": "Honoré de Balzac"
-  },
+   "author": "Honoré de Balzac",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "honore-de-balzac-modeste-mignon-clara-bell",
    "title": "Modeste Mignon",
@@ -177,8 +172,13 @@
    "id": "j-m-synge-the-well-of-the-saints",
    "title": "The Well of the Saints",
    "author": "J. M. Synge"
+  },
+  {
+   "id": "j-p-jacobsen-niels-lyhne-hanna-astrup-larsen",
+   "title": "Niels Lyhne",
+   "author": "J. P. Jacobsen"
   }
  ],
- "waiting": 51,
- "generated_at": "2026-12-21T20:22:56+00:00"
+ "waiting": 50,
+ "generated_at": "2026-12-21T20:26:19+00:00"
 }
