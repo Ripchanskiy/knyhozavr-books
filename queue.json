@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "herman-melville-short-fiction",
-   "title": "Short Fiction",
-   "author": "Herman Melville",
-   "percent": 98
-  },
-  {
    "id": "hilaire-belloc-the-cruise-of-the-nona",
    "title": "The Cruise of the Nona",
    "author": "Hilaire Belloc",
-   "percent": 79
+   "percent": 84
   },
   {
    "id": "hilaire-belloc-the-four-men",
    "title": "The Four Men",
    "author": "Hilaire Belloc",
-   "percent": 61
+   "percent": 66
   },
   {
    "id": "hilaire-belloc-the-mercy-of-allah",
    "title": "The Mercy of Allah",
    "author": "Hilaire Belloc",
+   "percent": 6
+  },
+  {
+   "id": "hilaire-belloc-the-path-to-rome",
+   "title": "The Path to Rome",
+   "author": "Hilaire Belloc",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "hilaire-belloc-the-path-to-rome",
-   "title": "The Path to Rome",
-   "author": "Hilaire Belloc"
-  },
   {
    "id": "hilaire-belloc-the-servile-state",
    "title": "The Servile State",
@@ -177,8 +172,13 @@
    "id": "isaac-asimov-short-science-fiction",
    "title": "Short Science Fiction",
    "author": "Isaac Asimov"
+  },
+  {
+   "id": "israel-zangwill-the-big-bow-mystery",
+   "title": "The Big Bow Mystery",
+   "author": "Israel Zangwill"
   }
  ],
- "waiting": 66,
- "generated_at": "2026-12-21T15:46:30+00:00"
+ "waiting": 65,
+ "generated_at": "2026-12-21T15:49:33+00:00"
 }
