@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T18:08:34+00:00",
+ "generated_at": "2026-12-21T18:11:59+00:00",
  "books": [
+  {
+   "id": "homer-the-odyssey-william-cullen-bryant",
+   "version": 1,
+   "tag": "homer-the-odyssey-william-cullen-bryant-v1",
+   "fingerprint": "cce16ba05506d41e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/homer-the-odyssey-william-cullen-bryant-v1",
+   "date": "2026-12-21T18:11:59Z",
+   "title": "Одіссея",
+   "author": "Гомер",
+   "original": "Homer. The Odyssey",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Поезія"
+   ],
+   "source": "https://standardebooks.org/ebooks/homer/the-odyssey/william-cullen-bryant",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/homer-the-odyssey-william-cullen-bryant-v1/homer-the-odyssey-william-cullen-bryant.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "homer-the-odyssey-william-cullen-bryant.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/homer-the-odyssey-william-cullen-bryant-v1/homer-the-odyssey-william-cullen-bryant.uk.epub",
+     "size": 1033048
+    },
+    {
+     "ext": "md",
+     "name": "homer-the-odyssey-william-cullen-bryant.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/homer-the-odyssey-william-cullen-bryant-v1/homer-the-odyssey-william-cullen-bryant.uk.md",
+     "size": 1113678
+    }
+   ],
+   "versions": 1,
+   "verse": true,
+   "review": true,
+   "description": [
+    "«Одіссея» — одна з найдавніших пам’яток західної літератури, що сягає часів античності. Епічна поема Гомера належить до збірки, яка називається Епічним циклом, і включає «Іліаду». Спочатку вона була написана давньогрецькою мовою з використанням дактилічного гекзаметра. Хоча ця рима звучить красиво в рідній мові, в сучасній англійській вона може звучати незграбно і, як жартівливо описує Ерік Макміллан, нагадує «гарбузи, що котяться по підлозі сараю». Вільям Каллен Браянт уник цієї проблеми, склавши свій переклад білим віршем, рима, яка звучить природно англійською.",
+    "Ця епічна поема розповідає про Одіссея, одного з грецьких вождів, які поклали край десятирічній Троянській війні. Прагнучи додому, він мандрує Середземним морем, щоб повернутися до свого царства в Ітаці; на жаль, наш герой примудряється розгнівати Нептуна, бога моря, що робить його подорож додому болісно повільною та надзвичайно небезпечною. Поки Одіссей намагається повернутися додому, його сім’я в Ітаці також у небезпеці. Наречені прибули до дому Одіссея, щоб одружитися з його дружиною Пенелопою, вважаючи, що її чоловік не пережив війну. Ці чоловіки готові вбити будь-кого, хто стане в них на шляху."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "honore-de-balzac-a-daughter-of-eve-ellen-marriag",
    "version": 1,
