@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T10:31:11+00:00",
+ "generated_at": "2026-12-21T11:44:01+00:00",
  "books": [
+  {
+   "id": "henry-seton-merriman-suspense",
+   "version": 1,
+   "tag": "henry-seton-merriman-suspense-v1",
+   "fingerprint": "df6edd8be7e17a30",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/henry-seton-merriman-suspense-v1",
+   "date": "2026-12-21T11:44:00Z",
+   "title": "Напруга",
+   "author": "Генрі Сетон Меррімен",
+   "original": "Henry Seton Merriman. Suspense",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/henry-seton-merriman/suspense",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-seton-merriman-suspense-v1/henry-seton-merriman-suspense.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "henry-seton-merriman-suspense.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-seton-merriman-suspense-v1/henry-seton-merriman-suspense.uk.epub",
+     "size": 854284
+    },
+    {
+     "ext": "md",
+     "name": "henry-seton-merriman-suspense.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-seton-merriman-suspense-v1/henry-seton-merriman-suspense.uk.md",
+     "size": 1101807
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Тео Тріст і Бренда Ґілголм знають одне одного з дитинства. Тріст став відомим воєнним кореспондентом впливових лондонських і паризьких газет, його відправляють у найнебезпечніші куточки світу, щоб повідомляти про найжахливіші події, які тільки можна уявити. Бренда, досі в тіні своєї сестри, знаменитої красуні світського товариства, жила життям розуму, занурюючись у вивчення мов, математики, теології та політичної економії — життя, яке вікторіанське суспільство не цінує для своїх дочок, але яке Тріст захоплює в спостережливій та аналітичній Бренді. Місіс Вайлі, спільна подруга, яка підтримувала кожного з них протягом їхніх юнацьких років, знає, що їхній інтелект, а також почуття честі, обов’язку та самопожертви, вирізняють їх з-поміж однолітків і спонукають їх якнайкраще реалізувати себе. Ті самі якості також розділяють і віддаляють їх одне від одного — і, як знає місіс Вайлі, час ні на чиєму боці.",
+    "«Напруга» — один із більш філософських романів Генрі Сетона Меррімена. У метакоментарях автор відверто висловлює своє прийняття вікторіанських поглядів на соціальні ролі, очікування та обов’язки, водночас відзначаючи тих, хто досить сміливий, щоб відійти від цього суспільства й жити власним життям. Хоча це один із ранніх творів Меррімена, він усе ще демонструє складну фабулу, розвиток персонажів, а також увагу до місця дії та історії, що є характерними для його пізніших робіт. Хоча його розповідь і діалоги цілком вписуються в рамки сучасної вікторіанської прози, «Напруга» все ж таки демонструє найкраще з цієї структури, навіть коли Меррімен у своїх наступних творах показує своє бажання та здатність піднятися над нею."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "henry-seton-merriman-barlasch-of-the-guard",
    "version": 1,
