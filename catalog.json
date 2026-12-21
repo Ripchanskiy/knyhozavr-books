@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T06:59:21+00:00",
+ "generated_at": "2026-12-21T07:02:06+00:00",
  "books": [
+  {
+   "id": "henry-james-the-golden-bowl",
+   "version": 1,
+   "tag": "henry-james-the-golden-bowl-v1",
+   "fingerprint": "cb746f456d0d5397",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/henry-james-the-golden-bowl-v1",
+   "date": "2026-12-21T07:02:06Z",
+   "title": "Золота чаша",
+   "author": "Генрі Джеймс",
+   "original": "Henry James. The Golden Bowl",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/henry-james/the-golden-bowl",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-james-the-golden-bowl-v1/henry-james-the-golden-bowl.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "henry-james-the-golden-bowl.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-james-the-golden-bowl-v1/henry-james-the-golden-bowl.uk.epub",
+     "size": 918765
+    },
+    {
+     "ext": "md",
+     "name": "henry-james-the-golden-bowl.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-james-the-golden-bowl-v1/henry-james-the-golden-bowl.uk.md",
+     "size": 1997127
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У «Золотій чаші» збіднілий італійський аристократ приїздить до Лондона, щоб одружитися з багатою американкою, але зустрічає свою колишню коханку перед весіллям і проводить з нею час, допомагаючи їй вибрати весільний подарунок. Після одруження його дружина підтримує близькі стосунки зі своїм батьком, а їхні власні стосунки стають напруженими.",
+    "Завершений у 1904 році, сам Генрі Джеймс вважав «Золоту чашу» одним зі своїх найкращих романів, і він залишається одним із улюблених критиків. Разом із «Крилами голубки» та «Послами» цей роман представляє «великий період» Джеймса, коли він повернувся до вивчення американців за кордоном, що домінувало в його ранній кар’єрі. Роман майже повністю зосереджується на чотирьох головних персонажах і досліджує теми шлюбу та подружньої зради в складному психологічному дослідженні, яке, на думку деяких критиків, навіть передбачає стиль письма «потоку свідомості»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "henry-james-the-turn-of-the-screw",
    "version": 1,
