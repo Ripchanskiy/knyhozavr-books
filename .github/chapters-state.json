@@ -5192,6 +5192,15 @@
   "review": true,
   "tag": "henry-james-the-turn-of-the-screw-v1"
  },
+ "henry-james-washington-square": {
+  "bytes": 2225831,
+  "chapters": 35,
+  "date": "2026-12-21",
+  "fingerprint": "e93bc4128943c436",
+  "rel": "henry-james/washington-square",
+  "review": true,
+  "tag": "henry-james-washington-square-v1"
+ },
  "joseph-conrad-ford-madox-ford-romance": {
   "bytes": 3677934,
   "chapters": 34,
