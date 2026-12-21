@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T02:57:14+00:00",
+ "generated_at": "2026-12-21T03:53:44+00:00",
  "books": [
+  {
+   "id": "henry-david-thoreau-essays",
+   "version": 1,
+   "tag": "henry-david-thoreau-essays-v1",
+   "fingerprint": "141b9a781d532a7f",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/henry-david-thoreau-essays-v1",
+   "date": "2026-12-21T03:53:44Z",
+   "title": "Есеї",
+   "author": "Генрі Девід Торо",
+   "original": "Henry David Thoreau. Essays",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія",
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/henry-david-thoreau/essays",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-david-thoreau-essays-v1/henry-david-thoreau-essays.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "henry-david-thoreau-essays.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-david-thoreau-essays-v1/henry-david-thoreau-essays.uk.epub",
+     "size": 1437734
+    },
+    {
+     "ext": "md",
+     "name": "henry-david-thoreau-essays.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-david-thoreau-essays-v1/henry-david-thoreau-essays.uk.md",
+     "size": 2240026
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Хоча Генрі Девід Торо, можливо, найбільше відомий завдяки «Волдену», він також був плідним есеїстом. Багато його есе торкаються тем, схожих на його знамениту книгу: тривалі прогулянки на природі, речі, знайдені в місячному світлі, невидимі й нечутні вдень, його перевага диких яблук над домашніми. У багатьох відношеннях він передбачив екологізм, висловлюючи свою любов до незайманої природи та оплакуючи те, що робили з нею вторгнення людини й міст.",
+    "Він також мав тверді переконання з багатьох інших питань. Одне з його найвідоміших есе, «Про обов’язок громадянської непокори», було написано внаслідок його ув’язнення за відмову сплачувати кількарічний податок на виборців. Однією з головних причин його відмови була зневага до уряду за його підтримку рабства, а кілька інших його есе висловлюють підтримку та захоплення Джоном Брауном, який планував підняти повстання рабів, коли напав на Гарперс-Феррі в 1859 році.",
+    "Незалежно від того, чи йдеться про дерева в лісі, рабство, чи про твори Томаса Карлайла, есе Торо глибоко особисті та сповнені проникливих спостережень, часто поетичною мовою. Вони дають відчуття, що людина, яка їх висловлює, є значно більшою, ніж погляди, що висловлюються."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "henry-blake-fuller-bertram-copes-year",
    "version": 1,
