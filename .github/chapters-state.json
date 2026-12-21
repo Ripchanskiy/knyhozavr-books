@@ -5120,6 +5120,15 @@
   "review": true,
   "tag": "henry-david-thoreau-a-week-on-the-concord-and-me-v1"
  },
+ "henry-david-thoreau-essays": {
+  "bytes": 4605726,
+  "chapters": 29,
+  "date": "2026-12-21",
+  "fingerprint": "141b9a781d532a7f",
+  "rel": "henry-david-thoreau/essays",
+  "review": true,
+  "tag": "henry-david-thoreau-essays-v1"
+ },
  "henry-david-thoreau-walden": {
   "bytes": 2218614,
   "chapters": 18,
