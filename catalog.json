@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T06:11:33+00:00",
+ "generated_at": "2026-12-21T06:35:30+00:00",
  "books": [
+  {
+   "id": "henry-james-the-ambassadors",
+   "version": 1,
+   "tag": "henry-james-the-ambassadors-v1",
+   "fingerprint": "080ac28390d526dd",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/henry-james-the-ambassadors-v1",
+   "date": "2026-12-21T06:35:30Z",
+   "title": "Посли",
+   "author": "Генрі Джеймс",
+   "original": "Henry James. The Ambassadors",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/henry-james/the-ambassadors",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-james-the-ambassadors-v1/henry-james-the-ambassadors.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "henry-james-the-ambassadors.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-james-the-ambassadors-v1/henry-james-the-ambassadors.uk.epub",
+     "size": 993003
+    },
+    {
+     "ext": "md",
+     "name": "henry-james-the-ambassadors.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-james-the-ambassadors-v1/henry-james-the-ambassadors.uk.md",
+     "size": 1565408
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Середнього віку чоловіка на ім’я Ламберт Стретер відправляє до Парижа його заможна майбутня дружина, щоб переконати її сина Чеда повернутися додому в Америку й очолити прибутковий родинний бізнес. Виявляється, це набагато легше сказати, ніж зробити, адже Стретер бачить, що Чед набагато краще пристосувався до європейського життя, ніж хтось міг очікувати.",
+    "Характерно густа проза Джеймса доповнена цілою низкою тонко прописаних персонажів, які рідко кажуть саме те, що мають на увазі. Широко визнаний одним із найкращих романів Джеймса, «Посли» досліджують теми кохання, обов’язку та старіння, усе це розказано очима чоловіка, який розмірковує, чи не минуло його життя.",
+    "Ця електронна книга відповідає виданню 1909 року з Нью-Йорка, за одним важливим винятком: з 1950 року загальноприйнято вважати, що в нью-йоркському виданні було неправильно впорядковано перші два розділи одинадцятої книги. Цей текст дотримується традиції більшості видань з того часу, і розділи повернуто до того порядку, який, як вважають, був задуманий Джеймсом."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "henry-fielding-the-history-of-tom-jones-a-foundl",
    "version": 1,
