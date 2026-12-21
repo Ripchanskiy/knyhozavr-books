@@ -5525,6 +5525,15 @@
   "review": true,
   "tag": "honore-de-balzac-parisians-in-the-country-ellen-v1"
  },
+ "honore-de-balzac-the-jealousies-of-a-country-tow": {
+  "bytes": 1819450,
+  "chapters": 3,
+  "date": "2026-12-21",
+  "fingerprint": "572c3eabfaf8eede",
+  "rel": "honore-de-balzac/the-jealousies-of-a-country-town",
+  "review": true,
+  "tag": "honore-de-balzac-the-jealousies-of-a-country-tow-v1"
+ },
  "joseph-conrad-ford-madox-ford-romance": {
   "bytes": 3677934,
   "chapters": 34,
