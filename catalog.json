@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T20:26:06+00:00",
+ "generated_at": "2026-12-21T20:27:47+00:00",
  "books": [
+  {
+   "id": "honore-de-balzac-letters-of-two-brides-r-s-scott",
+   "version": 1,
+   "tag": "honore-de-balzac-letters-of-two-brides-r-s-scott-v1",
+   "fingerprint": "0c0e9d2e0a606162",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/honore-de-balzac-letters-of-two-brides-r-s-scott-v1",
+   "date": "2026-12-21T20:27:47Z",
+   "title": "Листи двох наречених",
+   "author": "Оноре де Бальзак",
+   "original": "Honoré de Balzac. Letters of Two Brides",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/honore-de-balzac/letters-of-two-brides/r-s-scott",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-letters-of-two-brides-r-s-scott-v1/honore-de-balzac-letters-of-two-brides-r-s-scott.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "honore-de-balzac-letters-of-two-brides-r-s-scott.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-letters-of-two-brides-r-s-scott-v1/honore-de-balzac-letters-of-two-brides-r-s-scott.uk.epub",
+     "size": 936936
+    },
+    {
+     "ext": "md",
+     "name": "honore-de-balzac-letters-of-two-brides-r-s-scott.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-letters-of-two-brides-r-s-scott-v1/honore-de-balzac-letters-of-two-brides-r-s-scott.uk.md",
+     "size": 786142
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Листи двох наречених» — епістолярний роман, що складається переважно з листів між двома жінками, які потоваришували в монастирі в юності. Вони починають листування, коли покидають чернечий орден молодими жінками та вирушають у життя в різних куточках Франції. Луїза — жінка пристрасті, любителька кохання, якій конче потрібен великий роман, щоб почуватися щасливою. Рене — розважлива, жінка розуму, яка прагне кохання, що триватиме все життя, а не (на її думку) згасне, як комета. У кількох своїх листах кожна дорікає іншій за її підхід до життя та кохання. З плином років і розвитком їхніх шлюбів стає очевидним, на чиєму боці симпатії Бальзака.",
+    "«Листи двох наречених», одне з пізніших доповнень до «Людської комедії», спочатку публікувалося (і зазнало значної цензури) у французькому журналі La Presse 1841 року в трьох частинах, а не двох. Лише в другому виданні роману його було поділено на теперішній вигляд."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "honore-de-balzac-eugenie-grandet-clara-bell",
    "version": 1,
