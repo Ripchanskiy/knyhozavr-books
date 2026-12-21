@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T18:11:59+00:00",
+ "generated_at": "2026-12-21T18:25:43+00:00",
  "books": [
+  {
+   "id": "homer-the-iliad-william-cullen-bryant",
+   "version": 1,
+   "tag": "homer-the-iliad-william-cullen-bryant-v1",
+   "fingerprint": "174e4f9c4f8e4fc6",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/homer-the-iliad-william-cullen-bryant-v1",
+   "date": "2026-12-21T18:25:43Z",
+   "title": "Іліада",
+   "author": "Гомер",
+   "original": "Homer. The Iliad",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Поезія"
+   ],
+   "source": "https://standardebooks.org/ebooks/homer/the-iliad/william-cullen-bryant",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/homer-the-iliad-william-cullen-bryant-v1/homer-the-iliad-william-cullen-bryant.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "homer-the-iliad-william-cullen-bryant.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/homer-the-iliad-william-cullen-bryant-v1/homer-the-iliad-william-cullen-bryant.uk.epub",
+     "size": 874297
+    },
+    {
+     "ext": "md",
+     "name": "homer-the-iliad-william-cullen-bryant.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/homer-the-iliad-william-cullen-bryant-v1/homer-the-iliad-william-cullen-bryant.uk.md",
+     "size": 1468259
+    }
+   ],
+   "versions": 1,
+   "verse": true,
+   "review": true,
+   "description": [
+    "«Іліада» — один із найдавніших творів західної літератури, що сягає часів античності. Епічна поема Гомера належить до збірки, яка називається Епічним циклом, до якого входить також «Одіссея». Написані ранньою літературною формою давньогрецької мови, обидві поеми спочатку були складені гекзаметром. Цей розмір прекрасний в оригіналі, але може звучати незграбно сучасною англійською; Ерік Макміллан жартома описав його як схожий на «гарбузи, що котяться по підлозі клуні». У перекладі, представленому тут, Вільям Каллен Браянт уникає цієї проблеми, використовуючи ямбічний пентаметр, більш звичний розмір для вірша англійською мовою.",
+    "Ця епічна поема починається з того, що військо ахейців захоплює місто Хрису та бере в полон двох дівчат як воєнні трофеї. Одну з дівчат, Хрисеїду, віддають Агамемнону, ватажку ахейців, а іншу дівчину, Брісеїду, — найкращому воїну війська, Ахіллесу. Батько Хрисеїди, жрець міста, молиться богові Аполлону та просить наслати на військо ахейців чуму. Щоб зупинити цю чуму, Агамемнон повертає Хрисеїду її батькові, але потім наказує Ахіллесу віддати йому Брісеїду як компенсацію. Ахіллес відмовляється."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "homer-the-odyssey-william-cullen-bryant",
    "version": 1,
