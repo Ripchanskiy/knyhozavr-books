@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T21:55:30+00:00",
+ "generated_at": "2026-12-21T22:02:37+00:00",
  "books": [
+  {
+   "id": "honore-de-balzac-parisians-in-the-country-ellen",
+   "version": 1,
+   "tag": "honore-de-balzac-parisians-in-the-country-ellen-v1",
+   "fingerprint": "2928000be28d64a4",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/honore-de-balzac-parisians-in-the-country-ellen-v1",
+   "date": "2026-12-21T22:02:37Z",
+   "title": "Парижани в селі",
+   "author": "Оноре де Бальзак",
+   "original": "Honoré de Balzac. Parisians in the Country",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/honore-de-balzac/parisians-in-the-country/ellen-marriage",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-parisians-in-the-country-ellen-v1/honore-de-balzac-parisians-in-the-country-ellen.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "honore-de-balzac-parisians-in-the-country-ellen.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-parisians-in-the-country-ellen-v1/honore-de-balzac-parisians-in-the-country-ellen.uk.epub",
+     "size": 887594
+    },
+    {
+     "ext": "md",
+     "name": "honore-de-balzac-parisians-in-the-country-ellen.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-parisians-in-the-country-ellen-v1/honore-de-balzac-parisians-in-the-country-ellen.uk.md",
+     "size": 744904
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Парижани в провінції складається, як свідчить назва, з двох історій про парижан та їхні взаємини й переживання у французькій провінції.",
+    "Ґодісар — мандрівний торговець, добре знаний, шанований і загалом визнаний одним із найкращих, звідси й його прізвисько «Ґодісар Великий». Коли він в’їжджає в маленьке містечко, він залучає до співпраці одного з місцевих достойників. Достойник, який не так вражений торговою пропозицією Ґодісара, як той думає, відправляє Ґодісара до іншого відомого чоловіка в місті, і зустріч, що відбувається, є одним із найкумедніших епізодів у творчості Бальзака.",
+    "У «Музі департаменту» «видатна жінка» в Сансері одружена з чоловіком, якого цікавлять лише гроші. Протягом багатьох років її залицяються троє місцевих чоловіків, усім яким вона відмовляє, не вважаючи жодного гідним себе. Коли з’являється журналіст із Парижа і виявляє до неї інтерес, на який вона жваво відповідає взаємністю, готується сцена для чиєїсь розплати; але чиєї саме, залишається незрозумілим протягом більшої частини історії."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "honore-de-balzac-modeste-mignon-clara-bell",
    "version": 1,
