@@ -6,33 +6,28 @@
    "id": "honore-de-balzac-lost-illusions-ellen-marriage",
    "title": "Lost Illusions",
    "author": "Honoré de Balzac",
-   "percent": 40
-  },
-  {
-   "id": "honore-de-balzac-parisians-in-the-country-ellen",
-   "title": "Parisians in the Country",
-   "author": "Honoré de Balzac",
-   "percent": 92
+   "percent": 43
   },
   {
    "id": "honore-de-balzac-shorts-from-scenes-from-private",
    "title": "Shorts from Scenes from Private Life",
    "author": "Honoré de Balzac",
-   "percent": 21
+   "percent": 23
   },
   {
    "id": "honore-de-balzac-the-celibates-clara-bell",
    "title": "The Celibates",
    "author": "Honoré de Balzac",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 4
+  },
   {
    "id": "honore-de-balzac-the-jealousies-of-a-country-tow",
    "title": "The Jealousies of a Country Town",
-   "author": "Honoré de Balzac"
-  },
+   "author": "Honoré de Balzac",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "honore-de-balzac-the-lily-of-the-valley-james-wa",
    "title": "The Lily of the Valley",
@@ -177,8 +172,13 @@
    "id": "j-s-fletcher-the-middle-of-things",
    "title": "The Middle of Things",
    "author": "J. S. Fletcher"
+  },
+  {
+   "id": "j-s-fletcher-the-middle-temple-murder",
+   "title": "The Middle Temple Murder",
+   "author": "J. S. Fletcher"
   }
  ],
- "waiting": 46,
- "generated_at": "2026-12-21T21:55:45+00:00"
+ "waiting": 45,
+ "generated_at": "2026-12-21T22:02:51+00:00"
 }
