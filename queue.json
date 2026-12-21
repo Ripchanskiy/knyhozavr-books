@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "henry-james-the-ambassadors",
-   "title": "The Ambassadors",
-   "author": "Henry James",
-   "percent": 86
-  },
-  {
    "id": "henry-james-the-golden-bowl",
    "title": "The Golden Bowl",
    "author": "Henry James",
-   "percent": 71
+   "percent": 85
   },
   {
    "id": "henry-james-the-portrait-of-a-lady",
    "title": "The Portrait of a Lady",
    "author": "Henry James",
-   "percent": 43
+   "percent": 52
   },
   {
    "id": "henry-james-the-turn-of-the-screw",
    "title": "The Turn of the Screw",
    "author": "Henry James",
-   "percent": 3
-  }
- ],
- "next": [
+   "percent": 52
+  },
   {
    "id": "henry-james-the-wings-of-the-dove",
    "title": "The Wings of the Dove",
-   "author": "Henry James"
-  },
+   "author": "Henry James",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "henry-james-washington-square",
    "title": "Washington Square",
@@ -177,8 +172,13 @@
    "id": "honore-de-balzac-albert-savarus-ellen-marriage",
    "title": "Albert Savarus",
    "author": "Honoré de Balzac"
+  },
+  {
+   "id": "honore-de-balzac-beatrix-james-waring",
+   "title": "Béatrix",
+   "author": "Honoré de Balzac"
   }
  ],
- "waiting": 42,
- "generated_at": "2026-12-21T06:11:46+00:00"
+ "waiting": 41,
+ "generated_at": "2026-12-21T06:35:43+00:00"
 }
