@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T15:49:13+00:00",
+ "generated_at": "2026-12-21T15:59:38+00:00",
  "books": [
+  {
+   "id": "hilaire-belloc-the-cruise-of-the-nona",
+   "version": 1,
+   "tag": "hilaire-belloc-the-cruise-of-the-nona-v1",
+   "fingerprint": "547f57e478ef1445",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/hilaire-belloc-the-cruise-of-the-nona-v1",
+   "date": "2026-12-21T15:59:38Z",
+   "title": "Круїз «Нони»",
+   "author": "Гілер Беллок",
+   "original": "Hilaire Belloc. The Cruise of the Nona",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/hilaire-belloc/the-cruise-of-the-nona",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/hilaire-belloc-the-cruise-of-the-nona-v1/hilaire-belloc-the-cruise-of-the-nona.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "hilaire-belloc-the-cruise-of-the-nona.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/hilaire-belloc-the-cruise-of-the-nona-v1/hilaire-belloc-the-cruise-of-the-nona.uk.epub",
+     "size": 783357
+    },
+    {
+     "ext": "md",
+     "name": "hilaire-belloc-the-cruise-of-the-nona.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/hilaire-belloc-the-cruise-of-the-nona-v1/hilaire-belloc-the-cruise-of-the-nona.uk.md",
+     "size": 1055797
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Опублікована 1925 року «Круїз на „Ноні“» — одна з подорожніх книжок британсько-французького письменника Гілера Беллока, подібна до його попередніх «Шлях до Риму» та «Четверо чоловіків». «Круїз на „Ноні“» починається в Голігеді, Уельс, і зрештою закінчується в його рідному графстві Сассекс. Круїз дає Беллоку можливість використати свій досвід мореплавства, моря та краєвидів на суші, щоб поміркувати на різні теми. Під час плавання він пише про релігійні переконання, державне керівництво, англійський характер, молодь, дурнів, літературу, письменників і багато іншого. Беллок пише з гумором і дотепністю та критично оцінює значну частину життя, політики, культури та релігії початку двадцятого століття."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "herman-melville-short-fiction",
    "version": 1,
