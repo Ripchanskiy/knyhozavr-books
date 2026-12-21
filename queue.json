@@ -6,33 +6,28 @@
    "id": "henry-kuttner-short-fiction",
    "title": "Short Fiction",
    "author": "Henry Kuttner",
-   "percent": 66
-  },
-  {
-   "id": "henry-seton-merriman-barlasch-of-the-guard",
-   "title": "Barlasch of the Guard",
-   "author": "Henry Seton Merriman",
-   "percent": 82
+   "percent": 72
   },
   {
    "id": "henry-seton-merriman-suspense",
    "title": "Suspense",
    "author": "Henry Seton Merriman",
-   "percent": 37
+   "percent": 50
   },
   {
    "id": "henry-seton-merriman-the-sowers",
    "title": "The Sowers",
    "author": "Henry Seton Merriman",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 12
+  },
   {
    "id": "henry-seton-merriman-the-vultures",
    "title": "The Vultures",
-   "author": "Henry Seton Merriman"
-  },
+   "author": "Henry Seton Merriman",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "henry-seton-merriman-with-edged-tools",
    "title": "With Edged Tools",
@@ -177,8 +172,13 @@
    "id": "honore-de-balzac-parisians-in-the-country-ellen",
    "title": "Parisians in the Country",
    "author": "Honoré de Balzac"
+  },
+  {
+   "id": "honore-de-balzac-shorts-from-scenes-from-private",
+   "title": "Shorts from Scenes from Private Life",
+   "author": "Honoré de Balzac"
   }
  ],
- "waiting": 35,
- "generated_at": "2026-12-21T10:11:42+00:00"
+ "waiting": 34,
+ "generated_at": "2026-12-21T10:31:26+00:00"
 }
