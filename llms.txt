@@ -6,7 +6,7 @@
 
 Free Ukrainian translations of public-domain classics: read online by chapter or download EPUB/Markdown.
 
-- Книжок: 576, авторів: 238; оновлено 2026-12-21.
+- Книжок: 577, авторів: 238; оновлено 2026-12-21.
 - Переклад машинний (MamayLM, модель для української від INSAIT). Біля кожної книжки сказано, чи її вже
   повністю вичитали люди; кожна нова версія містить схвалені правки.
 - Оригінали в суспільному надбанні; переклади вільні (CC0), їх можна читати, копіювати й поширювати.
@@ -385,6 +385,7 @@ Free Ukrainian translations of public-domain classics: read online by chapter or
 
 ### [Генрі Адамс](https://knyhozavr.org/henry-adams/)
 
+- [Демократія](https://knyhozavr.org/henry-adams/democracy/): оригінал: Henry Adams. Democracy; художня проза; читати онлайн: 14 розд.; машинний переклад
 - [Освіта Генрі Адамса](https://knyhozavr.org/henry-adams/the-education-of-henry-adams/): оригінал: Henry Adams. The Education of Henry Adams; біографія; читати онлайн: 37 розд.; машинний переклад
 
 ### [Генрік Ібсен](https://knyhozavr.org/henrik-ibsen/)

@@ -5084,6 +5084,15 @@
   "review": true,
   "tag": "henrik-ibsen-hedda-gabler-edmund-gosse-william-a-v1"
  },
+ "henry-adams-democracy": {
+  "bytes": 1601750,
+  "chapters": 14,
+  "date": "2026-12-21",
+  "fingerprint": "f5c112966f3b6be4",
+  "rel": "henry-adams/democracy",
+  "review": true,
+  "tag": "henry-adams-democracy-v1"
+ },
  "henry-adams-the-education-of-henry-adams": {
   "bytes": 4137880,
   "chapters": 37,
