@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T14:38:16+00:00",
+ "generated_at": "2026-12-21T14:58:54+00:00",
  "books": [
+  {
+   "id": "herman-melville-typee",
+   "version": 1,
+   "tag": "herman-melville-typee-v1",
+   "fingerprint": "5bc39fb422c530f0",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/herman-melville-typee-v1",
+   "date": "2026-12-21T14:58:54Z",
+   "title": "Тайпі",
+   "author": "Герман Мелвілл",
+   "original": "Herman Melville. Typee",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди"
+   ],
+   "source": "https://standardebooks.org/ebooks/herman-melville/typee",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/herman-melville-typee-v1/herman-melville-typee.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "herman-melville-typee.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/herman-melville-typee-v1/herman-melville-typee.uk.epub",
+     "size": 886763
+    },
+    {
+     "ext": "md",
+     "name": "herman-melville-typee.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/herman-melville-typee-v1/herman-melville-typee.uk.md",
+     "size": 1071006
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Том і його товариш-моряк Тобі тікають з корабля, що полює на китів, і потрапляють до дикунів на Нукугеві (Нуку-Гіва) Маркізьких островів. Острів’яни радо вітають їх у своєму тропічному раю, але двом утікачам доведеться бути напоготові, щоб з’ясувати, чи ці дикуни справді друзі, чи вороги.",
+    "«Тайпі» був першим романом Мелвілла, написаним після його власних подорожей і вражень на китобійному судні до Маркізьких островів і далі. Том був альтер-его самого автора, чиї детальні описи острів’ян та їхнього способу життя в цьому романі зробили його неоціненним путівником для мандрівників, які відвідували Маркізькі острови.",
+    "Ця морська пригода одразу здобула визнання, і, за нею пішли інші романи про його подальші подорожі, що допомогло розпочати письменницьку кар’єру Мелвілла.",
+    "Тут представлено видання 1892 року, яке містить уривки, вилучені з попередніх видань, що критикували деякі аспекти християнських місій на Полінезійські острови та не були добре сприйняті сучасниками."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "henry-seton-merriman-with-edged-tools",
    "version": 1,
