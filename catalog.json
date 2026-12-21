@@ -1,7 +1,48 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T16:12:42+00:00",
+ "generated_at": "2026-12-21T16:30:22+00:00",
  "books": [
+  {
+   "id": "hilaire-belloc-the-servile-state",
+   "version": 1,
+   "tag": "hilaire-belloc-the-servile-state-v1",
+   "fingerprint": "8345f07ec522a818",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/hilaire-belloc-the-servile-state-v1",
+   "date": "2026-12-21T16:30:22Z",
+   "title": "Держава-Раб",
+   "author": "Гілер Беллок",
+   "original": "Hilaire Belloc. The Servile State",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [],
+   "source": "https://standardebooks.org/ebooks/hilaire-belloc/the-servile-state",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/hilaire-belloc-the-servile-state-v1/hilaire-belloc-the-servile-state.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "hilaire-belloc-the-servile-state.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/hilaire-belloc-the-servile-state-v1/hilaire-belloc-the-servile-state.uk.epub",
+     "size": 430567
+    },
+    {
+     "ext": "md",
+     "name": "hilaire-belloc-the-servile-state.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/hilaire-belloc-the-servile-state-v1/hilaire-belloc-the-servile-state.uk.md",
+     "size": 417346
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У книзі «Рабська держава» британсько-французький письменник і історик Гілер Беллок висуває провокаційну тезу, що капіталізм неминуче рухатиметься до відновлення рабства. Ця теза є основою довічної діяльності Беллока як прихильника реформ чинної соціально-економічної системи в напрямку того, що він називає «дистрибутизмом».",
+    "Як критик і соціалізму, і капіталізму, а також ревний католик, Беллок викладає історію Європи, де протягом поколінь язичницьке рабство Римської імперії перетворилося на «дистрибутивну» модель Середньовіччя. Але, стверджує він, ця модель була зруйнована з піднесенням капіталізму в Англії за часів правління Генріха VIII. Відтоді капіталізм неухильно рухається до рабської держави: відновлення статусу замість контракту та величезний пролетаріат найманих робітників з кількома неймовірно багатими власниками."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "hilaire-belloc-the-four-men",
    "version": 1,
