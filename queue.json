@@ -6,33 +6,28 @@
    "id": "henry-kuttner-short-fiction",
    "title": "Short Fiction",
    "author": "Henry Kuttner",
-   "percent": 94
-  },
-  {
-   "id": "henry-seton-merriman-suspense",
-   "title": "Suspense",
-   "author": "Henry Seton Merriman",
-   "percent": 93
+   "percent": 97
   },
   {
    "id": "henry-seton-merriman-the-sowers",
    "title": "The Sowers",
    "author": "Henry Seton Merriman",
-   "percent": 47
+   "percent": 53
   },
   {
    "id": "henry-seton-merriman-the-vultures",
    "title": "The Vultures",
    "author": "Henry Seton Merriman",
-   "percent": 50
-  }
- ],
- "next": [
+   "percent": 59
+  },
   {
    "id": "henry-seton-merriman-with-edged-tools",
    "title": "With Edged Tools",
-   "author": "Henry Seton Merriman"
-  },
+   "author": "Henry Seton Merriman",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "henry-van-dyke-jr-the-house-of-rimmon",
    "title": "The House of Rimmon",
@@ -177,8 +172,13 @@
    "id": "honore-de-balzac-shorts-from-scenes-from-private",
    "title": "Shorts from Scenes from Private Life",
    "author": "Honoré de Balzac"
+  },
+  {
+   "id": "honore-de-balzac-the-celibates-clara-bell",
+   "title": "The Celibates",
+   "author": "Honoré de Balzac"
   }
  ],
- "waiting": 34,
- "generated_at": "2026-12-21T11:33:52+00:00"
+ "waiting": 33,
+ "generated_at": "2026-12-21T11:44:13+00:00"
 }
