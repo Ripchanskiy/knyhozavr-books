@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "henry-david-thoreau-essays",
-   "title": "Essays",
-   "author": "Henry David Thoreau",
-   "percent": 55
-  },
-  {
    "id": "henry-fielding-the-history-of-tom-jones-a-foundl",
    "title": "The History of Tom Jones, a Foundling",
    "author": "Henry Fielding",
-   "percent": 9
+   "percent": 36
   },
   {
    "id": "henry-george-progress-and-poverty",
    "title": "Progress and Poverty",
    "author": "Henry George",
-   "percent": 17
+   "percent": 79
   },
   {
    "id": "henry-handel-richardson-the-getting-of-wisdom",
    "title": "The Getting of Wisdom",
    "author": "Henry Handel Richardson",
+   "percent": 71
+  },
+  {
+   "id": "henry-james-the-ambassadors",
+   "title": "The Ambassadors",
+   "author": "Henry James",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "henry-james-the-ambassadors",
-   "title": "The Ambassadors",
-   "author": "Henry James"
-  },
   {
    "id": "henry-james-the-golden-bowl",
    "title": "The Golden Bowl",
@@ -177,8 +172,13 @@
    "id": "honore-de-balzac-a-daughter-of-eve-ellen-marriag",
    "title": "A Daughter of Eve",
    "author": "Honoré de Balzac"
+  },
+  {
+   "id": "honore-de-balzac-a-marriage-settlement-clara-bel",
+   "title": "A Marriage Settlement",
+   "author": "Honoré de Balzac"
   }
  ],
- "waiting": 46,
- "generated_at": "2026-12-21T02:57:26+00:00"
+ "waiting": 45,
+ "generated_at": "2026-12-21T03:53:56+00:00"
 }
