@@ -5138,6 +5138,15 @@
   "review": true,
   "tag": "henry-david-thoreau-walden-v1"
  },
+ "henry-fielding-the-history-of-tom-jones-a-foundl": {
+  "bytes": 12553450,
+  "chapters": 210,
+  "date": "2026-12-21",
+  "fingerprint": "7c695a7f623f8d95",
+  "rel": "henry-fielding/the-history-of-tom-jones-a-foundling",
+  "review": true,
+  "tag": "henry-fielding-the-history-of-tom-jones-a-foundl-v1"
+ },
  "henry-george-progress-and-poverty": {
   "bytes": 4610661,
   "chapters": 52,
