@@ -5174,6 +5174,15 @@
   "review": true,
   "tag": "henry-james-the-ambassadors-v1"
  },
+ "henry-james-the-golden-bowl": {
+  "bytes": 4708044,
+  "chapters": 42,
+  "date": "2026-12-21",
+  "fingerprint": "cb746f456d0d5397",
+  "rel": "henry-james/the-golden-bowl",
+  "review": true,
+  "tag": "henry-james-the-golden-bowl-v1"
+ },
  "henry-james-the-turn-of-the-screw": {
   "bytes": 1512869,
   "chapters": 25,
