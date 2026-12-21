@@ -6,33 +6,28 @@
    "id": "honore-de-balzac-lost-illusions-ellen-marriage",
    "title": "Lost Illusions",
    "author": "Honoré de Balzac",
-   "percent": 14
-  },
-  {
-   "id": "honore-de-balzac-modeste-mignon-clara-bell",
-   "title": "Modeste Mignon",
-   "author": "Honoré de Balzac",
-   "percent": 34
+   "percent": 40
   },
   {
    "id": "honore-de-balzac-parisians-in-the-country-ellen",
    "title": "Parisians in the Country",
    "author": "Honoré de Balzac",
-   "percent": 23
+   "percent": 92
   },
   {
    "id": "honore-de-balzac-shorts-from-scenes-from-private",
    "title": "Shorts from Scenes from Private Life",
    "author": "Honoré de Balzac",
+   "percent": 21
+  },
+  {
+   "id": "honore-de-balzac-the-celibates-clara-bell",
+   "title": "The Celibates",
+   "author": "Honoré de Balzac",
    "percent": 0
   }
  ],
  "next": [
-  {
-   "id": "honore-de-balzac-the-celibates-clara-bell",
-   "title": "The Celibates",
-   "author": "Honoré de Balzac"
-  },
   {
    "id": "honore-de-balzac-the-jealousies-of-a-country-tow",
    "title": "The Jealousies of a Country Town",
@@ -177,8 +172,13 @@
    "id": "j-s-fletcher-the-charing-cross-mystery",
    "title": "The Charing Cross Mystery",
    "author": "J. S. Fletcher"
+  },
+  {
+   "id": "j-s-fletcher-the-middle-of-things",
+   "title": "The Middle of Things",
+   "author": "J. S. Fletcher"
   }
  ],
- "waiting": 47,
- "generated_at": "2026-12-21T20:57:07+00:00"
+ "waiting": 46,
+ "generated_at": "2026-12-21T21:55:45+00:00"
 }
