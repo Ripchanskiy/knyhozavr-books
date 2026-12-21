@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T19:19:02+00:00",
+ "generated_at": "2026-12-21T20:26:06+00:00",
  "books": [
+  {
+   "id": "honore-de-balzac-eugenie-grandet-clara-bell",
+   "version": 1,
+   "tag": "honore-de-balzac-eugenie-grandet-clara-bell-v1",
+   "fingerprint": "c9a987b6370ced6f",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/honore-de-balzac-eugenie-grandet-clara-bell-v1",
+   "date": "2026-12-21T20:26:06Z",
+   "title": "Ежені Гранде",
+   "author": "Оноре де Бальзак",
+   "original": "Honoré de Balzac. Eugénie Grandet",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/honore-de-balzac/eugenie-grandet/clara-bell",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-eugenie-grandet-clara-bell-v1/honore-de-balzac-eugenie-grandet-clara-bell.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "honore-de-balzac-eugenie-grandet-clara-bell.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-eugenie-grandet-clara-bell-v1/honore-de-balzac-eugenie-grandet-clara-bell.uk.epub",
+     "size": 677654
+    },
+    {
+     "ext": "md",
+     "name": "honore-de-balzac-eugenie-grandet-clara-bell.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-eugenie-grandet-clara-bell-v1/honore-de-balzac-eugenie-grandet-clara-bell.uk.md",
+     "size": 696799
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "М. Гранде, виноградар, землевласник і безжальний ділок, найбагатша людина в місті Сомюр. Він також скнара: живе в напівзруйнованому будинку, відміряє цукор і яйця так, ніби їх ніколи не поповнять, і ввечері в салоні запалює лише одну свічку. Він володіє мільйонами, але він і його родина живуть як жебраки.",
+    "Його дочка, Ежені, не має жодного уявлення про їхні статки; вона знає лише суворість. Але приїзд вродливого, зубожілого кузена з Парижа і кохання, яке вона до нього відчуває, змушують її подивитися на речі по-іншому. Коли вона вирішує допомогти кузенові, реакція її батька призводить родину до кризи, і невідомо, чи її взагалі можна буде розв’язати."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "honore-de-balzac-a-start-in-life-clara-bell",
    "version": 1,
