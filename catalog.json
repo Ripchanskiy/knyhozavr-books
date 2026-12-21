@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T16:46:12+00:00",
+ "generated_at": "2026-12-21T16:49:52+00:00",
  "books": [
+  {
+   "id": "hilaire-belloc-the-mercy-of-allah",
+   "version": 1,
+   "tag": "hilaire-belloc-the-mercy-of-allah-v1",
+   "fingerprint": "54ea3222b2a9f10a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/hilaire-belloc-the-mercy-of-allah-v1",
+   "date": "2026-12-21T16:49:52Z",
+   "title": "Милосердя Аллаха",
+   "author": "Гілер Беллок",
+   "original": "Hilaire Belloc. The Mercy of Allah",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Сатира"
+   ],
+   "source": "https://standardebooks.org/ebooks/hilaire-belloc/the-mercy-of-allah",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/hilaire-belloc-the-mercy-of-allah-v1/hilaire-belloc-the-mercy-of-allah.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "hilaire-belloc-the-mercy-of-allah.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/hilaire-belloc-the-mercy-of-allah-v1/hilaire-belloc-the-mercy-of-allah.uk.epub",
+     "size": 713682
+    },
+    {
+     "ext": "md",
+     "name": "hilaire-belloc-the-mercy-of-allah.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/hilaire-belloc-the-mercy-of-allah-v1/hilaire-belloc-the-mercy-of-allah.uk.md",
+     "size": 774603
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Милосердя Аллаха – гумористичний, сатиричний роман про методи, якими торговець Махмуд підіймається від скромного початку до величезних статків. Дія розгортається у вигаданій країні Близького Сходу, що дає глибоко католицькому автору Гілеру Беллоку «далеку землю», в якій він може атакувати те, що він вважав хижацькою природою британських бізнесменів, промисловців і банкірів свого часу.",
+    "Кожен епізод життя Махмуда висміює жадібність: від дрібних шахрайств і відвертих крадіжок до маніпулювання ринком, друкування грошей і фінансування обох сторін у тривалій війні. Махмуд виправдовує всі свої оборудки тим, що так влаштовано світ: «Бо Аллах, у своєму незбагненному виборі, хмуриться на одних і усміхається іншим. Перших він прирікає на зневагу, тривогу, вимоги, рахунки, суди, раптові зміни місця проживання і навіть підземелля; другим він дарує розкішні засоби пересування, смачний шербет і величезні будинки, як мій».",
+    "Вперше опублікований у 1922 році, цей сатиричний твір вписується в дедалі більшу підтримку Гілером Беллоком економічної та соціальної філософії «дистрибутизму». Його було обрано як одну з чотирьох книг Беллока для впливової праці Арнольда Беннета та Френка Свіннертона «Літературний смак: як його сформувати»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "hjalmar-soderberg-martin-bircks-youth-charles-wh",
    "version": 1,
