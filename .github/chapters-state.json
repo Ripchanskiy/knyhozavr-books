@@ -5408,6 +5408,15 @@
   "review": true,
   "tag": "hjalmar-soderberg-short-fiction-various-translat-v1"
  },
+ "homer-the-odyssey-william-cullen-bryant": {
+  "bytes": 2739631,
+  "chapters": 25,
+  "date": "2026-12-21",
+  "fingerprint": "cce16ba05506d41e",
+  "rel": "homer/the-odyssey",
+  "review": true,
+  "tag": "homer-the-odyssey-william-cullen-bryant-v1"
+ },
  "honore-de-balzac-a-daughter-of-eve-ellen-marriag": {
   "bytes": 1106062,
   "chapters": 11,
