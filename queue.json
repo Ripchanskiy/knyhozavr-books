@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "henry-kuttner-short-fiction",
-   "title": "Short Fiction",
-   "author": "Henry Kuttner",
-   "percent": 97
-  },
-  {
    "id": "henry-seton-merriman-the-sowers",
    "title": "The Sowers",
    "author": "Henry Seton Merriman",
-   "percent": 53
+   "percent": 58
   },
   {
    "id": "henry-seton-merriman-the-vultures",
    "title": "The Vultures",
    "author": "Henry Seton Merriman",
-   "percent": 59
+   "percent": 65
   },
   {
    "id": "henry-seton-merriman-with-edged-tools",
    "title": "With Edged Tools",
    "author": "Henry Seton Merriman",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 6
+  },
   {
    "id": "henry-van-dyke-jr-the-house-of-rimmon",
    "title": "The House of Rimmon",
-   "author": "Henry van Dyke Jr."
-  },
+   "author": "Henry van Dyke Jr.",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "henry-wade-the-duke-of-yorks-steps",
    "title": "The Duke of York’s Steps",
@@ -177,8 +172,13 @@
    "id": "honore-de-balzac-the-celibates-clara-bell",
    "title": "The Celibates",
    "author": "Honoré de Balzac"
+  },
+  {
+   "id": "honore-de-balzac-the-jealousies-of-a-country-tow",
+   "title": "The Jealousies of a Country Town",
+   "author": "Honoré de Balzac"
   }
  ],
- "waiting": 33,
- "generated_at": "2026-12-21T11:44:13+00:00"
+ "waiting": 32,
+ "generated_at": "2026-12-21T11:52:49+00:00"
 }
