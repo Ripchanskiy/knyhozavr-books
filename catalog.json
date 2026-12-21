@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T20:38:42+00:00",
+ "generated_at": "2026-12-21T20:56:53+00:00",
  "books": [
+  {
+   "id": "honore-de-balzac-father-goriot-ellen-marriage",
+   "version": 1,
+   "tag": "honore-de-balzac-father-goriot-ellen-marriage-v1",
+   "fingerprint": "fd80802ab445fa9d",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/honore-de-balzac-father-goriot-ellen-marriage-v1",
+   "date": "2026-12-21T20:56:52Z",
+   "title": "Батько Горіо",
+   "author": "Оноре де Бальзак",
+   "original": "Honoré de Balzac. Father Goriot",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/honore-de-balzac/father-goriot/ellen-marriage",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-father-goriot-ellen-marriage-v1/honore-de-balzac-father-goriot-ellen-marriage.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "honore-de-balzac-father-goriot-ellen-marriage.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-father-goriot-ellen-marriage-v1/honore-de-balzac-father-goriot-ellen-marriage.uk.epub",
+     "size": 723018
+    },
+    {
+     "ext": "md",
+     "name": "honore-de-balzac-father-goriot-ellen-marriage.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-father-goriot-ellen-marriage-v1/honore-de-balzac-father-goriot-ellen-marriage.uk.md",
+     "size": 941727
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Батько Горіо, який сьогодні вважається одним із найважливіших творів Бальзака, є частиною його романічної послідовності «Людська комедія». Це перший роман Бальзака, в якому з’являються повторювані персонажі, техніку, яку він згодом знаменито розвинув у своїх наступних творах.",
+    "Події роману «Батько Горіо», що розгортаються в Парижі в період Реставрації Бурбонів на початку 1800-х років, розповідають про Ежена де Растіньяка, студента, народженого в шляхетній, але бідній родині, який намагається піднятися соціальними сходами в Парижі. Збіднілий Горіо зупиняється в тому ж пансіоні, що й Растіньяк, і Растіньяк бачить можливість у багатих, одружених і елегантних доньках Горіо.",
+    "Роман отримав широке визнання за реалістичне зображення паризького життя різних соціальних класів, і його глибокий вплив на французьку літературу відчувається й донині. Хоча під час першої публікації в періодиці він мав поділи на розділи, Бальзак видалив їх, коли укладав остаточне видання «Людської комедії», зміна, яка збережена і в цьому виданні."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "honore-de-balzac-beatrix-james-waring",
    "version": 1,
