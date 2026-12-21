@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "honore-de-balzac-beatrix-james-waring",
-   "title": "Béatrix",
-   "author": "Honoré de Balzac",
-   "percent": 91
-  },
-  {
    "id": "honore-de-balzac-father-goriot-ellen-marriage",
    "title": "Father Goriot",
    "author": "Honoré de Balzac",
-   "percent": 72
+   "percent": 83
   },
   {
    "id": "honore-de-balzac-lost-illusions-ellen-marriage",
    "title": "Lost Illusions",
    "author": "Honoré de Balzac",
-   "percent": 1
+   "percent": 6
   },
   {
    "id": "honore-de-balzac-modeste-mignon-clara-bell",
    "title": "Modeste Mignon",
    "author": "Honoré de Balzac",
+   "percent": 13
+  },
+  {
+   "id": "honore-de-balzac-parisians-in-the-country-ellen",
+   "title": "Parisians in the Country",
+   "author": "Honoré de Balzac",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "honore-de-balzac-parisians-in-the-country-ellen",
-   "title": "Parisians in the Country",
-   "author": "Honoré de Balzac"
-  },
   {
    "id": "honore-de-balzac-shorts-from-scenes-from-private",
    "title": "Shorts from Scenes from Private Life",
@@ -177,8 +172,13 @@
    "id": "j-s-fletcher-scarhaven-keep",
    "title": "Scarhaven Keep",
    "author": "J. S. Fletcher"
+  },
+  {
+   "id": "j-s-fletcher-the-borough-treasurer",
+   "title": "The Borough Treasurer",
+   "author": "J. S. Fletcher"
   }
  ],
- "waiting": 49,
- "generated_at": "2026-12-21T20:28:04+00:00"
+ "waiting": 48,
+ "generated_at": "2026-12-21T20:38:55+00:00"
 }
