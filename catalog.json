@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T15:06:54+00:00",
+ "generated_at": "2026-12-21T15:46:15+00:00",
  "books": [
+  {
+   "id": "herminie-templeton-kavanagh-darby-ogill-and-the",
+   "version": 1,
+   "tag": "herminie-templeton-kavanagh-darby-ogill-and-the-v1",
+   "fingerprint": "dd83a098fe63ed5e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/herminie-templeton-kavanagh-darby-ogill-and-the-v1",
+   "date": "2026-12-21T15:46:15Z",
+   "title": "Дарбі О’Ґілл і добрий народ",
+   "author": "Герміні Темплтон Каванаґ",
+   "original": "Herminie Templeton Kavanagh. Darby O’Gill and the Good People",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/herminie-templeton-kavanagh/darby-ogill-and-the-good-people",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/herminie-templeton-kavanagh-darby-ogill-and-the-v1/herminie-templeton-kavanagh-darby-ogill-and-the.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "herminie-templeton-kavanagh-darby-ogill-and-the.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/herminie-templeton-kavanagh-darby-ogill-and-the-v1/herminie-templeton-kavanagh-darby-ogill-and-the.uk.epub",
+     "size": 709123
+    },
+    {
+     "ext": "md",
+     "name": "herminie-templeton-kavanagh-darby-ogill-and-the.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/herminie-templeton-kavanagh-darby-ogill-and-the-v1/herminie-templeton-kavanagh-darby-ogill-and-the.uk.md",
+     "size": 522281
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Коли чоловік із Тіпперері Дербі О’Ґілл потрапляє в полон до фей зі Слайв-на-Мон у їхній оселі під порожнистою горою, він зав’язує тривалу дружбу з їхнім королем Браяном Коннорсом. За допомогою голосу місцевого оповідача Герміні Темплтон Каванаг ділиться цією серією казок про пригоди Дербі та короля Браяна. Ми стежимо за Браяном, коли його фей виганяють із Небес за те, що вони не стали на жоден бік, коли ангели воюють один проти одного, і ми стежимо за Дербі, який вирушає зустрітися з Банші в Кроагма, царстві привидів і кінцевому пункті призначення примарного похоронного екіпажу, запряженого безголовим вершником. Ми приєднуємося до Дербі, коли він змагається в кмітливості з хитрим лепреконом, і до короля Браяна, коли він дискутує про філософію з парафіяльним священиком отцем Кессіді. Набожне християнство, марновірство та язичницький фольклор є однаково реальними й важливими елементами життя та світу Дербі. Примирення їх — це постійна тема в оповіданнях Каванаг, тема, яка значною мірою була відсутня в класичному дитячому фільмі, що його надихнув."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "herman-whitaker-the-mystery-of-the-barranca",
    "version": 1,
