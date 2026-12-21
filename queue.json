@@ -6,25 +6,25 @@
    "id": "honore-de-balzac-lost-illusions-ellen-marriage",
    "title": "Lost Illusions",
    "author": "Honoré de Balzac",
-   "percent": 43
+   "percent": 71
   },
   {
    "id": "honore-de-balzac-shorts-from-scenes-from-private",
    "title": "Shorts from Scenes from Private Life",
    "author": "Honoré de Balzac",
-   "percent": 23
+   "percent": 45
   },
   {
    "id": "honore-de-balzac-the-celibates-clara-bell",
    "title": "The Celibates",
    "author": "Honoré de Balzac",
-   "percent": 4
+   "percent": 39
   },
   {
    "id": "honore-de-balzac-the-jealousies-of-a-country-tow",
    "title": "The Jealousies of a Country Town",
    "author": "Honoré de Balzac",
-   "percent": 1
+   "percent": 73
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 45,
- "generated_at": "2026-12-21T22:02:51+00:00"
+ "generated_at": "2026-12-21T23:03:01+00:00"
 }
