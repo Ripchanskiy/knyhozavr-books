@@ -5489,6 +5489,15 @@
   "review": true,
   "tag": "honore-de-balzac-eugenie-grandet-clara-bell-v1"
  },
+ "honore-de-balzac-father-goriot-ellen-marriage": {
+  "bytes": 1623996,
+  "chapters": 1,
+  "date": "2026-12-21",
+  "fingerprint": "fd80802ab445fa9d",
+  "rel": "honore-de-balzac/father-goriot",
+  "review": true,
+  "tag": "honore-de-balzac-father-goriot-ellen-marriage-v1"
+ },
  "honore-de-balzac-letters-of-two-brides-r-s-scott": {
   "bytes": 3251944,
   "chapters": 57,
