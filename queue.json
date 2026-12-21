@@ -6,25 +6,25 @@
    "id": "honore-de-balzac-beatrix-james-waring",
    "title": "Béatrix",
    "author": "Honoré de Balzac",
-   "percent": 28
+   "percent": 86
   },
   {
    "id": "honore-de-balzac-eugenie-grandet-clara-bell",
    "title": "Eugénie Grandet",
    "author": "Honoré de Balzac",
-   "percent": 17
+   "percent": 96
   },
   {
    "id": "honore-de-balzac-father-goriot-ellen-marriage",
    "title": "Father Goriot",
    "author": "Honoré de Balzac",
-   "percent": 5
+   "percent": 67
   },
   {
    "id": "honore-de-balzac-letters-of-two-brides-r-s-scott",
    "title": "Letters of Two Brides",
    "author": "Honoré de Balzac",
-   "percent": 1
+   "percent": 94
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 51,
- "generated_at": "2026-12-21T19:19:16+00:00"
+ "generated_at": "2026-12-21T20:22:56+00:00"
 }
