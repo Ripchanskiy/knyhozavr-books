@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "honore-de-balzac-father-goriot-ellen-marriage",
-   "title": "Father Goriot",
-   "author": "Honoré de Balzac",
-   "percent": 83
-  },
-  {
    "id": "honore-de-balzac-lost-illusions-ellen-marriage",
    "title": "Lost Illusions",
    "author": "Honoré de Balzac",
-   "percent": 6
+   "percent": 14
   },
   {
    "id": "honore-de-balzac-modeste-mignon-clara-bell",
    "title": "Modeste Mignon",
    "author": "Honoré de Balzac",
-   "percent": 13
+   "percent": 34
   },
   {
    "id": "honore-de-balzac-parisians-in-the-country-ellen",
    "title": "Parisians in the Country",
    "author": "Honoré de Balzac",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 23
+  },
   {
    "id": "honore-de-balzac-shorts-from-scenes-from-private",
    "title": "Shorts from Scenes from Private Life",
-   "author": "Honoré de Balzac"
-  },
+   "author": "Honoré de Balzac",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "honore-de-balzac-the-celibates-clara-bell",
    "title": "The Celibates",
@@ -177,8 +172,13 @@
    "id": "j-s-fletcher-the-borough-treasurer",
    "title": "The Borough Treasurer",
    "author": "J. S. Fletcher"
+  },
+  {
+   "id": "j-s-fletcher-the-charing-cross-mystery",
+   "title": "The Charing Cross Mystery",
+   "author": "J. S. Fletcher"
   }
  ],
- "waiting": 48,
- "generated_at": "2026-12-21T20:38:55+00:00"
+ "waiting": 47,
+ "generated_at": "2026-12-21T20:57:07+00:00"
 }
