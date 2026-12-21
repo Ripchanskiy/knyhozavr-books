@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T13:53:04+00:00",
+ "generated_at": "2026-12-21T14:01:09+00:00",
  "books": [
+  {
+   "id": "henry-wade-the-duke-of-yorks-steps",
+   "version": 1,
+   "tag": "henry-wade-the-duke-of-yorks-steps-v1",
+   "fingerprint": "4f6be4fc4c898b43",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/henry-wade-the-duke-of-yorks-steps-v1",
+   "date": "2026-12-21T14:01:08Z",
+   "title": "Сходи герцога Йоркського",
+   "author": "Генрі Вейд",
+   "original": "Henry Wade. The Duke of York’s Steps",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/henry-wade/the-duke-of-yorks-steps",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-wade-the-duke-of-yorks-steps-v1/henry-wade-the-duke-of-yorks-steps.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "henry-wade-the-duke-of-yorks-steps.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-wade-the-duke-of-yorks-steps-v1/henry-wade-the-duke-of-yorks-steps.uk.epub",
+     "size": 901578
+    },
+    {
+     "ext": "md",
+     "name": "henry-wade-the-duke-of-yorks-steps.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-wade-the-duke-of-yorks-steps-v1/henry-wade-the-duke-of-yorks-steps.uk.md",
+     "size": 782865
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Попри благання лікаря, родини та друзів зважити на його аневризму, сер Ґарт Фраттен, заможний банкір, відмовляється скорочувати свій робочий графік. Тож нікого не дивує, коли він раптово й драматично помирає на сходах герцога Йоркського, — за винятком Інез, його доньки, яка не вірить, що він помер від природних причин. На її прохання детектив-інспектор Джон Пул знову береться за справу, розкриваючи сімейні таємниці та підозрілі фінансові оборудки. Чи міг Фраттена вбити?"
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "herbert-gorman-the-place-called-dagon",
    "version": 1,
