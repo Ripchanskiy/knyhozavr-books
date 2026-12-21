@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T03:53:44+00:00",
+ "generated_at": "2026-12-21T04:13:36+00:00",
  "books": [
+  {
+   "id": "henry-george-progress-and-poverty",
+   "version": 1,
+   "tag": "henry-george-progress-and-poverty-v1",
+   "fingerprint": "d2bfcf64f707c31d",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/henry-george-progress-and-poverty-v1",
+   "date": "2026-12-21T04:13:36Z",
+   "title": "Прогрес і бідність",
+   "author": "Генрі Джордж",
+   "original": "Henry George. Progress and Poverty",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/henry-george/progress-and-poverty",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-george-progress-and-poverty-v1/henry-george-progress-and-poverty.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "henry-george-progress-and-poverty.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-george-progress-and-poverty-v1/henry-george-progress-and-poverty.uk.epub",
+     "size": 1099581
+    },
+    {
+     "ext": "md",
+     "name": "henry-george-progress-and-poverty.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-george-progress-and-poverty-v1/henry-george-progress-and-poverty.uk.md",
+     "size": 1755072
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Прогрес і бідність», вперше опублікована 1879 року, була найпопулярнішою книгою американського політичного економіста Генрі Джорджа. У ній досліджується, чому економіка середини-кінця 1800-х років спостерігала одночасне економічне зростання та збільшення бідності. Привабливість книги полягала в її балансі моральних та економічних аргументів, які кидали виклик популярній думці про те, що бідні, через неконтрольоване зростання населення, самі відповідальні за свої біди. Натхненний роками життя в Сан-Франциско та власним досвідом нестатків, Джордж натомість стверджує, що бідність зросла через спекуляції та монополізацію землі, оскільки землевласники привласнювали збільшення зростання, інвестицій та продуктивності через зростання вартості оренди.",
+    "Щоб розв’язати цю проблему, Джордж пропонує повністю оподатковувати не поліпшену вартість землі, таким чином повертаючи суспільству вартість землі, створену завдяки її розташуванню. Це рішення стимулювало б людей продуктивно використовувати землю, якою вони володіють, і усунуло б тенденцію до спекуляцій на зростанні її вартості. Аргумент Джорджа був глибоко ліберальним, оскільки окремі особи зберігають право володіти землею та користуватися прибутками, отриманими від виробництва на ній.",
+    "«Прогрес і бідність» була надзвичайно популярною в 1890-х роках, поступаючись за продажами лише Біблії. Вона надихнула рух «Єдиний податок» і вплинула на широке коло інтелектуалів та політиків на початку 1900-х років, зокрема на Льва Толстого, Альберта Ейнштейна та Вінстона Черчилля."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "henry-david-thoreau-essays",
    "version": 1,
