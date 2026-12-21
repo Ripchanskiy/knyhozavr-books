@@ -5480,6 +5480,15 @@
   "review": true,
   "tag": "honore-de-balzac-eugenie-grandet-clara-bell-v1"
  },
+ "honore-de-balzac-letters-of-two-brides-r-s-scott": {
+  "bytes": 3251944,
+  "chapters": 57,
+  "date": "2026-12-21",
+  "fingerprint": "0c0e9d2e0a606162",
+  "rel": "honore-de-balzac/letters-of-two-brides",
+  "review": true,
+  "tag": "honore-de-balzac-letters-of-two-brides-r-s-scott-v1"
+ },
  "joseph-conrad-ford-madox-ford-romance": {
   "bytes": 3677934,
   "chapters": 34,
