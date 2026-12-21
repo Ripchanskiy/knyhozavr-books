@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T04:17:29+00:00",
+ "generated_at": "2026-12-21T06:11:33+00:00",
  "books": [
+  {
+   "id": "henry-fielding-the-history-of-tom-jones-a-foundl",
+   "version": 1,
+   "tag": "henry-fielding-the-history-of-tom-jones-a-foundl-v1",
+   "fingerprint": "7c695a7f623f8d95",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/henry-fielding-the-history-of-tom-jones-a-foundl-v1",
+   "date": "2026-12-21T06:11:31Z",
+   "title": "Історія Тома Джонса, знайди",
+   "author": "Генрі Філдінг",
+   "original": "Henry Fielding. The History of Tom Jones, a Foundling",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/henry-fielding/the-history-of-tom-jones-a-foundling",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-fielding-the-history-of-tom-jones-a-foundl-v1/henry-fielding-the-history-of-tom-jones-a-foundl.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "henry-fielding-the-history-of-tom-jones-a-foundl.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-fielding-the-history-of-tom-jones-a-foundl-v1/henry-fielding-the-history-of-tom-jones-a-foundl.uk.epub",
+     "size": 1713299
+    },
+    {
+     "ext": "md",
+     "name": "henry-fielding-the-history-of-tom-jones-a-foundl.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/henry-fielding-the-history-of-tom-jones-a-foundl-v1/henry-fielding-the-history-of-tom-jones-a-foundl.uk.md",
+     "size": 3253374
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У ліжко сквайра Олверті, заможного вдівця в грузинській Англії, підкидають немовля. Дитині дають ім’я Том Джонс і віддають на виховання сестрі Олверті, яка живе в нього. Незабаром вона виходить заміж і народжує власного сина, і двох хлопчиків виховують разом, зі звичними для будь-якої родини суперництвом і ревнощами. Коли Тому виповнюється близько вісімнадцяти, він відкриває для себе декількох молодих леді, які його оточують, але особливо ту, що живе по сусідству. Зрештою обставини призводять до того, що Тома виганяють з дому Олверті, і основна частина роману присвячена його подальшим пригодам та пошукам коханої Софії.",
+    "«Том Джонс» — це багато що: історія дорослішання, роман, пікарескний роман, але передусім — комедія. Це також один із перших англійських романів, який мав величезний успіх після виходу, витримавши чотири видання протягом першого року. Філдінг використовував перший розділ кожної з вісімнадцяти «книг», щоб висловитися з найрізноманітніших питань — від критики до релігії, — і його оповідач є таким же важливим персонажем роману, як і сам Том. Високо шанований і надзвичайно популярний, він досі видається через три з половиною століття після свого першого успіху."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "henry-handel-richardson-the-getting-of-wisdom",
    "version": 1,
