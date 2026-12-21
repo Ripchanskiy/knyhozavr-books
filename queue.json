@@ -6,25 +6,25 @@
    "id": "henry-james-the-portrait-of-a-lady",
    "title": "The Portrait of a Lady",
    "author": "Henry James",
-   "percent": 93
+   "percent": 0
   },
   {
    "id": "henry-james-the-wings-of-the-dove",
    "title": "The Wings of the Dove",
    "author": "Henry James",
-   "percent": 68
+   "percent": 0
   },
   {
    "id": "henry-kuttner-short-fiction",
    "title": "Short Fiction",
    "author": "Henry Kuttner",
-   "percent": 30
+   "percent": 33
   },
   {
    "id": "henry-lawson-while-the-billy-boils",
    "title": "While the Billy Boils",
    "author": "Henry Lawson",
-   "percent": 1
+   "percent": 10
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 38,
- "generated_at": "2026-12-21T08:27:33+00:00"
+ "generated_at": "2026-12-21T08:37:44+00:00"
 }
