@@ -6,25 +6,25 @@
    "id": "jack-black-you-cant-win",
    "title": "You Can’t Win",
    "author": "Jack Black",
-   "percent": 37
+   "percent": 38
   },
   {
    "id": "jack-london-the-son-of-the-wolf",
    "title": "The Son of the Wolf",
    "author": "Jack London",
-   "percent": 29
+   "percent": 30
   },
   {
    "id": "jack-london-when-god-laughs",
    "title": "When God Laughs",
    "author": "Jack London",
-   "percent": 3
+   "percent": 4
   },
   {
    "id": "jacob-grimm-wilhelm-grimm-household-tales-margar",
    "title": "Household Tales",
    "author": "Jacob Grimm, Wilhelm Grimm",
-   "percent": 0
+   "percent": 1
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 42,
- "generated_at": "2026-12-22T18:21:16+00:00"
+ "generated_at": "2026-12-22T18:22:00+00:00"
 }
