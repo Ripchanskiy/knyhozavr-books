@@ -5534,6 +5534,15 @@
   "review": true,
   "tag": "honore-de-balzac-parisians-in-the-country-ellen-v1"
  },
+ "honore-de-balzac-shorts-from-scenes-from-private": {
+  "bytes": 5909991,
+  "chapters": 21,
+  "date": "2026-12-22",
+  "fingerprint": "e40f918d70803795",
+  "rel": "honore-de-balzac/shorts-from-scenes-from-private-life",
+  "review": true,
+  "tag": "honore-de-balzac-shorts-from-scenes-from-private-v1"
+ },
  "honore-de-balzac-the-celibates-clara-bell": {
   "bytes": 3146924,
   "chapters": 6,
