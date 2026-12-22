@@ -5921,6 +5921,15 @@
   "review": true,
   "tag": "jack-london-before-adam-v1"
  },
+ "jack-london-lost-face": {
+  "bytes": 867717,
+  "chapters": 7,
+  "date": "2026-12-22",
+  "fingerprint": "da06200b70aebb3c",
+  "rel": "jack-london/lost-face",
+  "review": true,
+  "tag": "jack-london-lost-face-v1"
+ },
  "jacob-riis-how-the-other-half-lives": {
   "bytes": 2314294,
   "chapters": 30,
