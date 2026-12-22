@@ -6,7 +6,7 @@
    "id": "j-s-fletcher-the-charing-cross-mystery",
    "title": "The Charing Cross Mystery",
    "author": "J. S. Fletcher",
-   "percent": 92
+   "percent": 93
   },
   {
    "id": "j-s-fletcher-the-middle-of-things",
@@ -24,7 +24,7 @@
    "id": "j-s-fletcher-the-paradise-mystery",
    "title": "The Paradise Mystery",
    "author": "J. S. Fletcher",
-   "percent": 12
+   "percent": 13
   }
  ],
  "next": [
@@ -154,31 +154,31 @@
    "author": "James Hogg"
   },
   {
-   "id": "james-joyce-a-portrait-of-the-artist-as-a-young",
-   "title": "A Portrait of the Artist as a Young Man",
-   "author": "James Joyce"
-  },
-  {
-   "id": "james-joyce-dubliners",
-   "title": "Dubliners",
-   "author": "James Joyce"
-  },
-  {
    "id": "james-joyce-exiles",
    "title": "Exiles",
-   "author": "James Joyce"
-  },
-  {
-   "id": "james-joyce-ulysses",
-   "title": "Ulysses",
    "author": "James Joyce"
   },
   {
    "id": "james-stephens-irish-fairy-tales",
    "title": "Irish Fairy Tales",
    "author": "James Stephens"
+  },
+  {
+   "id": "james-stephens-mary-mary",
+   "title": "Mary, Mary",
+   "author": "James Stephens"
+  },
+  {
+   "id": "james-stephens-the-crock-of-gold",
+   "title": "The Crock of Gold",
+   "author": "James Stephens"
+  },
+  {
+   "id": "james-stephens-the-demi-gods",
+   "title": "The Demi-Gods",
+   "author": "James Stephens"
   }
  ],
- "waiting": 33,
- "generated_at": "2026-12-22T11:08:16+00:00"
+ "waiting": 30,
+ "generated_at": "2026-12-22T11:08:56+00:00"
 }
