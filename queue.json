@@ -6,33 +6,28 @@
    "id": "jacob-grimm-wilhelm-grimm-household-tales-margar",
    "title": "Household Tales",
    "author": "Jacob Grimm, Wilhelm Grimm",
-   "percent": 79
+   "percent": 82
   },
   {
    "id": "james-branch-cabell-jurgen",
    "title": "Jurgen",
    "author": "James Branch Cabell",
-   "percent": 92
-  },
-  {
-   "id": "james-branch-cabell-the-cords-of-vanity",
-   "title": "The Cords of Vanity",
-   "author": "James Branch Cabell",
-   "percent": 95
+   "percent": 97
   },
   {
    "id": "james-branch-cabell-the-line-of-love",
    "title": "The Line of Love",
    "author": "James Branch Cabell",
+   "percent": 8
+  },
+  {
+   "id": "james-de-mille-a-strange-manuscript-found-in-a-c",
+   "title": "A Strange Manuscript Found in a Copper Cylinder",
+   "author": "James De Mille",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "james-de-mille-a-strange-manuscript-found-in-a-c",
-   "title": "A Strange Manuscript Found in a Copper Cylinder",
-   "author": "James De Mille"
-  },
   {
    "id": "james-hogg-the-private-memoirs-and-confessions-o",
    "title": "The Private Memoirs and Confessions of a Justified Sinner",
@@ -177,8 +172,13 @@
    "id": "john-buchan-the-thirty-nine-steps",
    "title": "The Thirty-Nine Steps",
    "author": "John Buchan"
+  },
+  {
+   "id": "john-buchan-the-three-hostages",
+   "title": "The Three Hostages",
+   "author": "John Buchan"
   }
  ],
- "waiting": 35,
- "generated_at": "2026-12-22T21:34:21+00:00"
+ "waiting": 34,
+ "generated_at": "2026-12-22T21:39:38+00:00"
 }
