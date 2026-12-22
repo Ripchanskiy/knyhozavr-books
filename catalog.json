@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T16:13:59+00:00",
+ "generated_at": "2026-12-22T16:21:29+00:00",
  "books": [
+  {
+   "id": "j-sheridan-le-fanu-the-wyvern-mystery",
+   "version": 1,
+   "tag": "j-sheridan-le-fanu-the-wyvern-mystery-v1",
+   "fingerprint": "2bbb1b5404c894e9",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/j-sheridan-le-fanu-the-wyvern-mystery-v1",
+   "date": "2026-12-22T16:21:29Z",
+   "title": "Загадка Вайверна",
+   "author": "Дж. Шерідан Ле Фаню",
+   "original": "J. Sheridan Le Fanu. The Wyvern Mystery",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/j-sheridan-le-fanu/the-wyvern-mystery",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-sheridan-le-fanu-the-wyvern-mystery-v1/j-sheridan-le-fanu-the-wyvern-mystery.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "j-sheridan-le-fanu-the-wyvern-mystery.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-sheridan-le-fanu-the-wyvern-mystery-v1/j-sheridan-le-fanu-the-wyvern-mystery.uk.epub",
+     "size": 870087
+    },
+    {
+     "ext": "md",
+     "name": "j-sheridan-le-fanu-the-wyvern-mystery.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-sheridan-le-fanu-the-wyvern-mystery-v1/j-sheridan-le-fanu-the-wyvern-mystery.uk.md",
+     "size": 1191924
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Аліса Мейбелл — молода сирота, яка виросла в маєтку Вайверн разом зі старим капітаном Ферфілдом і його двома синами. Вона виросла в чарівну молоду жінку з блискучим майбутнім; але її шлюб і таємниця її чоловіка заведуть її на темний шлях.",
+    "Сьогодні ірландського письменника Дж. Шерідана Ле Фаню згадують як раннього майстра жахів. За його життя він вважав би, що його твори належать до різних жанрів: його улюблені читачами історії про привидів, як-от «Зелений чай», — до одного жанру, а «сенсаційні романи», як-от «Дядько Сайлас», — до іншого.",
+    "У «Загадці Вайверна» напруга створюється не готикою чи макабричністю, а цілком прозаїчною таємницею, яку приховує чоловік Аліси, і тим, як вона загрожує їхньому майбутньому."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "j-storer-clouston-simon",
    "version": 1,
