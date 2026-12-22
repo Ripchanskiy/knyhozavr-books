@@ -5534,6 +5534,15 @@
   "review": true,
   "tag": "honore-de-balzac-parisians-in-the-country-ellen-v1"
  },
+ "honore-de-balzac-the-celibates-clara-bell": {
+  "bytes": 3146924,
+  "chapters": 6,
+  "date": "2026-12-22",
+  "fingerprint": "492a1ddcf833eb88",
+  "rel": "honore-de-balzac/the-celibates",
+  "review": true,
+  "tag": "honore-de-balzac-the-celibates-clara-bell-v1"
+ },
  "honore-de-balzac-the-jealousies-of-a-country-tow": {
   "bytes": 1819450,
   "chapters": 3,
