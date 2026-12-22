@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T10:54:38+00:00",
+ "generated_at": "2026-12-22T10:55:10+00:00",
  "books": [
+  {
+   "id": "hugh-lofting-the-story-of-doctor-dolittle",
+   "version": 1,
+   "tag": "hugh-lofting-the-story-of-doctor-dolittle-v1",
+   "fingerprint": "cf7a12121ecec2c4",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/hugh-lofting-the-story-of-doctor-dolittle-v1",
+   "date": "2026-12-22T10:55:10Z",
+   "title": "Історія доктора Дуліттла",
+   "author": "Г’ю Лофтінг",
+   "original": "Hugh Lofting. The Story of Doctor Dolittle",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі",
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/hugh-lofting/the-story-of-doctor-dolittle",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/hugh-lofting-the-story-of-doctor-dolittle-v1/hugh-lofting-the-story-of-doctor-dolittle.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "hugh-lofting-the-story-of-doctor-dolittle.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/hugh-lofting-the-story-of-doctor-dolittle-v1/hugh-lofting-the-story-of-doctor-dolittle.uk.epub",
+     "size": 539025
+    },
+    {
+     "ext": "md",
+     "name": "hugh-lofting-the-story-of-doctor-dolittle.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/hugh-lofting-the-story-of-doctor-dolittle-v1/hugh-lofting-the-story-of-doctor-dolittle.uk.md",
+     "size": 232529
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Історія доктора Дуліттла, перший том улюбленої серії Г’ю Лофтінга про доктора Дуліттла, розповідає про добросердечного британського лікаря Джона Дуліттла, який має надзвичайний дар: здатність спілкуватися з тваринами.",
+    "Події роману, що розгортаються в Англії на початку XX століття, починаються з життя Дуліттла в тихому містечку Пулдлбі-он-зе-Марш, де його нетрадиційні методи та дедалі більша захопленість тваринним світом викликають цікавість і скепсис серед його колег. Коли він виявляє, що може розуміти та розмовляти з істотами їхньою власною мовою, його затягує в африканську пригоду, де він прагне вилікувати епідемію серед мавп, водночас рятуючись від банкрутства.",
+    "Книга порушує тематичні питання про моральну відповідальність людини перед природним світом, цінність емпатії між видами та виклики подолання культурних і мовних бар’єрів. Її примхливий тон та уява, що лежить в основі сюжету, запрошують читачів поміркувати про можливості спілкування, взаємозв’язок усіх живих істот і перетворювальну силу співчуття.",
+    "Натхнення Лофтінга для цієї серії частково було вкорінене в його дитячій захопленості тваринами та власному досвіді як лікаря, хоча образ доктора Дуліттла також зазнав впливу дедалі більшого наукового інтересу до поведінки та спілкування тварин у той час. Успіх книги призвів до написання низки продовжень, багато з яких були створені в пізніші роки життя Лофтінга, і відтоді її було адаптовано у фільми, театральні вистави та радіодрами, що закріпило її місце в популярній культурі."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "horatio-alger-jr-ragged-dick",
    "version": 1,
