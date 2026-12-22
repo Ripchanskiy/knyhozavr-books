@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T00:47:52+00:00",
+ "generated_at": "2026-12-22T00:48:28+00:00",
  "books": [
+  {
+   "id": "honore-de-balzac-the-lily-of-the-valley-james-wa",
+   "version": 1,
+   "tag": "honore-de-balzac-the-lily-of-the-valley-james-wa-v1",
+   "fingerprint": "6d4a001784f250e8",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/honore-de-balzac-the-lily-of-the-valley-james-wa-v1",
+   "date": "2026-12-22T00:48:28Z",
+   "title": "Конвалія",
+   "author": "Оноре де Бальзак",
+   "original": "Honoré de Balzac. The Lily of the Valley",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/honore-de-balzac/the-lily-of-the-valley/james-waring",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-the-lily-of-the-valley-james-wa-v1/honore-de-balzac-the-lily-of-the-valley-james-wa.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "honore-de-balzac-the-lily-of-the-valley-james-wa.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-the-lily-of-the-valley-james-wa-v1/honore-de-balzac-the-lily-of-the-valley-james-wa.uk.epub",
+     "size": 863798
+    },
+    {
+     "ext": "md",
+     "name": "honore-de-balzac-the-lily-of-the-valley-james-wa.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-the-lily-of-the-valley-james-wa-v1/honore-de-balzac-the-lily-of-the-valley-james-wa.uk.md",
+     "size": 1003045
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Наталі, теперішня кохана Фелікса Ванденесса, хоче дізнатися про його минуле і про те, чому він схильний до похмурих роздумів навіть у найщасливіші часи. «Конвалія» — це його відповідь від першої особи, коротка розповідь про дитинство, за якою йде набагато довша оповідь про його дружбу, і майже одержимість, із заміжньою жінкою.",
+    "Хоча Фелікс народився в заможній родині, його розповідь про шкільні роки — це історія про нехтування, про батьків, які відправляють його в різні школи, і про родичів, які забезпечують йому там лише найнеобхідніше. Під час першого балу в ранній юності він бачить жінку, яка так його засліплює, що він дозволяє собі величезну зухвалість, через що вона обурюється і йде геть. Після кількох днів його пригніченого стану вдома, мати Фелікса вирішує, що йому потрібне свіже повітря, щоб подолати його апатію (причини якої вона не знає), і відправляє його до друзів у село.",
+    "Прибувши, він незабаром виявляє, що його резиденція межує з маєтком його одержимості. Представлений знайомій його матері, він дізнається, що вона одружена мати двох дітей, яку звати мадам де Морсо. Після кількох перших візитів Фелікс налагоджує стосунки з графом де Морсо, а мадам де Морсо каже йому, що вони можуть бути друзями, але тільки друзями. Розчарований, але вирішивши, що щось краще, ніж нічого, Фелікс погоджується і незабаром стає близьким другом родини. Решта його розповіді — це історія цієї дружби та напруги, яку вона на нього чинить."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "honore-de-balzac-the-celibates-clara-bell",
    "version": 1,
