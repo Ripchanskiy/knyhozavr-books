@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T11:02:21+00:00",
+ "generated_at": "2026-12-22T11:03:02+00:00",
  "books": [
+  {
+   "id": "j-j-connington-nordenholts-million",
+   "version": 1,
+   "tag": "j-j-connington-nordenholts-million-v1",
+   "fingerprint": "2abb97940fdfe37b",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/j-j-connington-nordenholts-million-v1",
+   "date": "2026-12-22T11:03:02Z",
+   "title": "Мільйон Норденгольта",
+   "author": "Дж. Дж. Коннінгтон",
+   "original": "J. J. Connington. Nordenholt’s Million",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/j-j-connington/nordenholts-million",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-j-connington-nordenholts-million-v1/j-j-connington-nordenholts-million.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "j-j-connington-nordenholts-million.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-j-connington-nordenholts-million-v1/j-j-connington-nordenholts-million.uk.epub",
+     "size": 713698
+    },
+    {
+     "ext": "md",
+     "name": "j-j-connington-nordenholts-million.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-j-connington-nordenholts-million-v1/j-j-connington-nordenholts-million.uk.md",
+     "size": 909101
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Оскільки з’являється новий штам бактерій, який спричиняє крах світових поставок продовольства, заможний і впливовий Стенлі Норденгольт висуває план, щоб спробувати врятувати невелику, відібрану частину британського населення. Усамітнившись у Шотландії, він очолює групу в перегонах між їхніми вичерпними запасами їжі та їхніми зусиллями, щоб зупинити шкоду, завдану бактеріями, коли зовнішній світ занурюється в хаос і голод. Поєднуючи екологічну катастрофу та наукову фантастику з психологічним і соціологічним дослідженням, «Мільйон Норденгольта» ставить перед читачем запитання: як далеко вони готові зайти — і якою ціною — щоб урятувати людство від цілковитого краху.",
+    "Вперше опублікований у Великій Британії 1923 року, цей роман є першим і найвідомішим твором Дж. Дж. Коннінгтона. Його академічна кар’єра в галузі хімії, фізики та радіоактивності забезпечує міцну основу для захопливої та такої, що змушує задуматися, історії."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "j-j-connington-mystery-at-lynden-sands",
    "version": 1,
