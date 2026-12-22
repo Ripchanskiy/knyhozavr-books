@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T11:07:27+00:00",
+ "generated_at": "2026-12-22T11:07:57+00:00",
  "books": [
+  {
+   "id": "j-m-synge-the-well-of-the-saints",
+   "version": 1,
+   "tag": "j-m-synge-the-well-of-the-saints-v1",
+   "fingerprint": "be7ec0db4a3e9202",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/j-m-synge-the-well-of-the-saints-v1",
+   "date": "2026-12-22T11:07:57Z",
+   "title": "Криниця святих",
+   "author": "Дж. М. Сіндж",
+   "original": "J. M. Synge. The Well of the Saints",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Драма"
+   ],
+   "source": "https://standardebooks.org/ebooks/j-m-synge/the-well-of-the-saints",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-m-synge-the-well-of-the-saints-v1/j-m-synge-the-well-of-the-saints.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "j-m-synge-the-well-of-the-saints.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-m-synge-the-well-of-the-saints-v1/j-m-synge-the-well-of-the-saints.uk.epub",
+     "size": 357779
+    },
+    {
+     "ext": "md",
+     "name": "j-m-synge-the-well-of-the-saints.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-m-synge-the-well-of-the-saints-v1/j-m-synge-the-well-of-the-saints.uk.md",
+     "size": 135666
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Джерело святих починається з прибуття мандрівного святого чоловіка та його банки з водою з віддаленого святого джерела до маленького ірландського села, де він обіцяє повернути зір сліпим жебракам, що живуть на перехресті.",
+    "Сіндж використовує цю просту історію, щоб викрити й висміяти претензії та лицемірство кожного персонажа — як святих, так і простих, і шанованих. Його безжальна й нешаноблива комедія — і особливо його ставлення до святого чоловіка, а отже, і до Католицької церкви — розлютила сучасних критиків. Саме цей сатиричний стиль згодом призвів до заворушень у Дубліні та Нью-Йорку на прем’єрі його наступної п’єси «Святоша із західного світу»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "j-m-synge-the-playboy-of-the-western-world",
    "version": 1,
