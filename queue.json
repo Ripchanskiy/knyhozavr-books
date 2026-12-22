@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "j-s-fletcher-the-middle-temple-murder",
-   "title": "The Middle Temple Murder",
-   "author": "J. S. Fletcher",
-   "percent": 78
-  },
-  {
    "id": "j-s-fletcher-the-talleyrand-maxim",
    "title": "The Talleyrand Maxim",
    "author": "J. S. Fletcher",
-   "percent": 56
+   "percent": 87
   },
   {
    "id": "j-s-fletcher-when-charles-the-first-was-king",
    "title": "When Charles the First Was King",
    "author": "J. S. Fletcher",
-   "percent": 24
+   "percent": 47
   },
   {
    "id": "j-sheridan-le-fanu-short-fiction",
    "title": "Short Fiction",
    "author": "J. Sheridan Le Fanu",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 7
+  },
   {
    "id": "j-sheridan-le-fanu-the-room-in-the-dragon-volant",
    "title": "The Room in the Dragon Volant",
-   "author": "J. Sheridan Le Fanu"
-  },
+   "author": "J. Sheridan Le Fanu",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "j-sheridan-le-fanu-the-wyvern-mystery",
    "title": "The Wyvern Mystery",
@@ -177,8 +172,13 @@
    "id": "jane-austen-emma",
    "title": "Emma",
    "author": "Jane Austen"
+  },
+  {
+   "id": "jane-austen-mansfield-park",
+   "title": "Mansfield Park",
+   "author": "Jane Austen"
   }
  ],
- "waiting": 54,
- "generated_at": "2026-12-22T12:31:16+00:00"
+ "waiting": 53,
+ "generated_at": "2026-12-22T12:57:22+00:00"
 }
