@@ -3,41 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "hugh-walpole-the-secret-city",
-   "title": "The Secret City",
-   "author": "Hugh Walpole",
-   "percent": 96
-  },
-  {
-   "id": "italo-svevo-confessions-of-zeno-beryl-de-zoete",
-   "title": "Confessions of Zeno",
-   "author": "Italo Svevo",
-   "percent": 58
-  },
-  {
    "id": "j-b-priestley-the-good-companions",
    "title": "The Good Companions",
    "author": "J. B. Priestley",
-   "percent": 18
+   "percent": 42
   },
   {
    "id": "j-j-connington-murder-in-the-maze",
    "title": "Murder in the Maze",
    "author": "J. J. Connington",
-   "percent": 9
-  }
- ],
- "next": [
+   "percent": 56
+  },
   {
    "id": "j-j-connington-mystery-at-lynden-sands",
    "title": "Mystery at Lynden Sands",
-   "author": "J. J. Connington"
+   "author": "J. J. Connington",
+   "percent": 43
   },
   {
    "id": "j-j-connington-nordenholts-million",
    "title": "Nordenholt’s Million",
-   "author": "J. J. Connington"
-  },
+   "author": "J. J. Connington",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "j-j-connington-the-case-with-nine-solutions",
    "title": "The Case with Nine Solutions",
@@ -177,8 +167,13 @@
    "id": "jack-london-the-son-of-the-wolf",
    "title": "The Son of the Wolf",
    "author": "Jack London"
+  },
+  {
+   "id": "jack-london-when-god-laughs",
+   "title": "When God Laughs",
+   "author": "Jack London"
   }
  ],
- "waiting": 31,
- "generated_at": "2026-12-22T04:43:13+00:00"
+ "waiting": 29,
+ "generated_at": "2026-12-22T05:43:16+00:00"
 }
