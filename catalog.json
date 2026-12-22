@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T12:31:01+00:00",
+ "generated_at": "2026-12-22T12:57:02+00:00",
  "books": [
+  {
+   "id": "j-s-fletcher-the-middle-temple-murder",
+   "version": 1,
+   "tag": "j-s-fletcher-the-middle-temple-murder-v1",
+   "fingerprint": "74d520ed178c9169",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/j-s-fletcher-the-middle-temple-murder-v1",
+   "date": "2026-12-22T12:57:02Z",
+   "title": "Вбивство в Мідл Темпл",
+   "author": "Дж. С. Флетчер",
+   "original": "J. S. Fletcher. The Middle Temple Murder",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/j-s-fletcher/the-middle-temple-murder",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-s-fletcher-the-middle-temple-murder-v1/j-s-fletcher-the-middle-temple-murder.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "j-s-fletcher-the-middle-temple-murder.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-s-fletcher-the-middle-temple-murder-v1/j-s-fletcher-the-middle-temple-murder.uk.epub",
+     "size": 657196
+    },
+    {
+     "ext": "md",
+     "name": "j-s-fletcher-the-middle-temple-murder.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-s-fletcher-the-middle-temple-murder-v1/j-s-fletcher-the-middle-temple-murder.uk.md",
+     "size": 713051
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Спарґо, репортер-сенсація «Ворчмена», натрапляє на вбитого чоловіка в провулку Мідл Темпл у Лондоні й, спираючись на журналістське чуття, вирішує розслідувати. У міру того, як коло зацікавлених осіб розширюється, починають виникати дивні зв’язки; зв’язки, що ведуть до несподіваної змови двадцятирічної давнини.",
+    "«Вбивство в Мідл Темпл» — один із найпопулярніших творів плодовитого Дж. С. Флетчера. Воно базується на його ранньому оповіданні «Зміст труни» й було опубліковане 1919 року як один із трьох романів, які він написав того року. Президент Вудро Вільсон публічно похвалив цей твір, що допомогло Флетчеру здобути визнання в США та зрештою укласти видавничу угоду."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "j-s-fletcher-the-paradise-mystery",
    "version": 1,
