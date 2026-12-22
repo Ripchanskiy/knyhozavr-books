@@ -5750,6 +5750,42 @@
   "review": true,
   "tag": "j-m-barrie-the-little-white-bird-v1"
  },
+ "j-m-synge-short-plays": {
+  "bytes": 369383,
+  "chapters": 3,
+  "date": "2026-12-22",
+  "fingerprint": "8032316dc5245d6e",
+  "rel": "j-m-synge/short-plays",
+  "review": true,
+  "tag": "j-m-synge-short-plays-v1"
+ },
+ "j-m-synge-the-playboy-of-the-western-world": {
+  "bytes": 493589,
+  "chapters": 5,
+  "date": "2026-12-22",
+  "fingerprint": "7711fc611b3b5362",
+  "rel": "j-m-synge/the-playboy-of-the-western-world",
+  "review": true,
+  "tag": "j-m-synge-the-playboy-of-the-western-world-v1"
+ },
+ "j-m-synge-the-well-of-the-saints": {
+  "bytes": 363484,
+  "chapters": 4,
+  "date": "2026-12-22",
+  "fingerprint": "be7ec0db4a3e9202",
+  "rel": "j-m-synge/the-well-of-the-saints",
+  "review": true,
+  "tag": "j-m-synge-the-well-of-the-saints-v1"
+ },
+ "j-p-jacobsen-niels-lyhne-hanna-astrup-larsen": {
+  "bytes": 1581040,
+  "chapters": 15,
+  "date": "2026-12-22",
+  "fingerprint": "35649f6cfaf0460c",
+  "rel": "j-p-jacobsen/niels-lyhne",
+  "review": true,
+  "tag": "j-p-jacobsen-niels-lyhne-hanna-astrup-larsen-v1"
+ },
  "j-s-fletcher-scarhaven-keep": {
   "bytes": 2277439,
   "chapters": 31,
