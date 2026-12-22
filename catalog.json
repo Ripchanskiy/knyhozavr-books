@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T11:04:22+00:00",
+ "generated_at": "2026-12-22T11:05:01+00:00",
  "books": [
+  {
+   "id": "j-k-huysmans-against-the-grain-groves-michaux",
+   "version": 1,
+   "tag": "j-k-huysmans-against-the-grain-groves-michaux-v1",
+   "fingerprint": "a8b8cbebf9d13679",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/j-k-huysmans-against-the-grain-groves-michaux-v1",
+   "date": "2026-12-22T11:05:01Z",
+   "title": "Навиворіт",
+   "author": "Ж.-К. Гюїсманс",
+   "original": "J.-K. Huysmans. Against the Grain",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Філософія"
+   ],
+   "source": "https://standardebooks.org/ebooks/j-k-huysmans/against-the-grain/groves-michaux",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-k-huysmans-against-the-grain-groves-michaux-v1/j-k-huysmans-against-the-grain-groves-michaux.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "j-k-huysmans-against-the-grain-groves-michaux.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-k-huysmans-against-the-grain-groves-michaux-v1/j-k-huysmans-against-the-grain-groves-michaux.uk.epub",
+     "size": 934776
+    },
+    {
+     "ext": "md",
+     "name": "j-k-huysmans-against-the-grain-groves-michaux.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-k-huysmans-against-the-grain-groves-michaux-v1/j-k-huysmans-against-the-grain-groves-michaux.uk.md",
+     "size": 802832
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Хворий, невротичний і збайдужілий до світу, шляхтич Де Ессент відступає до відокремленого котеджу у французькій провінції. Вирішивши цуратися будь-яких контактів з іншими людьми — вимагаючи, щоб навіть його домашні слуги носили в його присутності маски, що закривають обличчя, — він віддається повному святкуванню найвищого штучного та неприродного задоволення. Віддаючись релігійній і світській літературі, похмурим картинам, приголомшливим парфумам, дорогому алкоголю, гротескним квітам і спогадам про своє розпусне минуле, він відчуває неперевершену насолоду, але його психічний і фізичний стан може не витримати.",
+    "Коли Гюйсманс писав «Навпаки», він зробив це, щоб відійти від творчих обмежень, які, на його думку, накладала на нього натуралістична школа літератури. За його словами, «вона обмежувалася зображенням звичайного існування і намагалася, під приводом правдивості, створити персонажів, які були б якомога ближчими до пересічної людини». Натомість він присвятив увагу натуралізму до деталей лише одній надзвичайній, збоченій особистості — Де Ессенту, цілком очікуючи, що в результаті робота зазнає критики та комерційного провалу.",
+    "Те, що роман стане скандально успішним і визначить декаданс як рух та ідеологію, було поза його очікуваннями. Оскар Вайлд був добре відомим шанувальником цього роману і значною мірою запозичив з нього матеріал для написання «Портрета Доріана Ґрея». Під час свого суду в 1895 році Вайлд фактично підтвердив, що «отруйний французький роман» у його творі стосується «Навпаки».",
+    "Це видання Standard Ebooks базується на першому не скороченому англійському виданні, яке було анонімно перекладене та опубліковане видавництвом Groves & Michaux у 1926 році. Воно повертає уривки, які вважалися надто непристойними в попередніх виданнях, і містить передмову, яку Гюйсманс написав через двадцять років після першої публікації книги."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "j-j-connington-tragedy-at-ravensthorpe",
    "version": 1,
