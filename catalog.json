@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T20:53:35+00:00",
+ "generated_at": "2026-12-22T21:34:07+00:00",
  "books": [
+  {
+   "id": "james-branch-cabell-the-cream-of-the-jest",
+   "version": 1,
+   "tag": "james-branch-cabell-the-cream-of-the-jest-v1",
+   "fingerprint": "24936c061851bfed",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/james-branch-cabell-the-cream-of-the-jest-v1",
+   "date": "2026-12-22T21:34:06Z",
+   "title": "Сметанка жарту",
+   "author": "Джеймс Бренч Кебелл",
+   "original": "James Branch Cabell. The Cream of the Jest",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/james-branch-cabell/the-cream-of-the-jest",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-branch-cabell-the-cream-of-the-jest-v1/james-branch-cabell-the-cream-of-the-jest.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "james-branch-cabell-the-cream-of-the-jest.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-branch-cabell-the-cream-of-the-jest-v1/james-branch-cabell-the-cream-of-the-jest.uk.epub",
+     "size": 950579
+    },
+    {
+     "ext": "md",
+     "name": "james-branch-cabell-the-cream-of-the-jest.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-branch-cabell-the-cream-of-the-jest-v1/james-branch-cabell-the-cream-of-the-jest.uk.md",
+     "size": 460713
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Крем жарту» — пізніший твір із серії Джеймса Бренча Кебелла про дона Мануеля. Уся серія є фентезійною, а цей твір набуває філософського забарвлення: після перших кількох розділів у стилі стандартного високофентезійного чтива, оповідь віддаляється, щоб розкрити точку зору автора оповіді, Фелікса Кеннастона.",
+    "Життя Кеннастона поволі починає розмиватися з його фантастичним світом. Він постійно бачить сни про Етарр, загадкову постать, схожу на Беатріче; але щоразу, коли він намагається до неї доторкнутися, прокидається. Незабаром його занедбана дружина починає перетворюватися на Етарр, а його дедалі філософськіші світи сновидінь стають усе менш відмінними від повсякденного життя.",
+    "Хоча «Крем жарту» є своєрідним завершенням більшої фентезійної серії, сама книга відчувається більше як філософський, аніж фентезійний твір. Подорожі Кеннастона його світами сновидінь досліджують низку глибоких тем: від взаємозв’язку думки та реальності, до сили релігії, до людської природи."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "james-branch-cabell-figures-of-earth",
    "version": 1,
