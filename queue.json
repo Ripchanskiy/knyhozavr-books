@@ -6,25 +6,25 @@
    "id": "j-s-fletcher-the-charing-cross-mystery",
    "title": "The Charing Cross Mystery",
    "author": "J. S. Fletcher",
-   "percent": 84
+   "percent": 85
   },
   {
    "id": "j-s-fletcher-the-middle-of-things",
    "title": "The Middle of Things",
    "author": "J. S. Fletcher",
-   "percent": 55
+   "percent": 56
   },
   {
    "id": "j-s-fletcher-the-middle-temple-murder",
    "title": "The Middle Temple Murder",
    "author": "J. S. Fletcher",
-   "percent": 4
+   "percent": 5
   },
   {
    "id": "j-s-fletcher-the-paradise-mystery",
    "title": "The Paradise Mystery",
    "author": "J. S. Fletcher",
-   "percent": 3
+   "percent": 4
   }
  ],
  "next": [
@@ -155,5 +155,5 @@
   }
  ],
  "waiting": 25,
- "generated_at": "2026-12-22T11:00:15+00:00"
+ "generated_at": "2026-12-22T11:01:20+00:00"
 }
