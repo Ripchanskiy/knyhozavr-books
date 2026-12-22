@@ -6,33 +6,28 @@
    "id": "jack-black-you-cant-win",
    "title": "You Can’t Win",
    "author": "Jack Black",
-   "percent": 38
-  },
-  {
-   "id": "jack-london-the-son-of-the-wolf",
-   "title": "The Son of the Wolf",
-   "author": "Jack London",
-   "percent": 30
+   "percent": 69
   },
   {
    "id": "jack-london-when-god-laughs",
    "title": "When God Laughs",
    "author": "Jack London",
-   "percent": 4
+   "percent": 57
   },
   {
    "id": "jacob-grimm-wilhelm-grimm-household-tales-margar",
    "title": "Household Tales",
    "author": "Jacob Grimm, Wilhelm Grimm",
+   "percent": 14
+  },
+  {
+   "id": "james-branch-cabell-chivalry",
+   "title": "Chivalry",
+   "author": "James Branch Cabell",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "james-branch-cabell-chivalry",
-   "title": "Chivalry",
-   "author": "James Branch Cabell"
-  },
   {
    "id": "james-branch-cabell-domnei",
    "title": "Domnei",
@@ -177,8 +172,13 @@
    "id": "john-buchan-greenmantle",
    "title": "Greenmantle",
    "author": "John Buchan"
+  },
+  {
+   "id": "john-buchan-huntingtower",
+   "title": "Huntingtower",
+   "author": "John Buchan"
   }
  ],
- "waiting": 42,
- "generated_at": "2026-12-22T18:22:00+00:00"
+ "waiting": 41,
+ "generated_at": "2026-12-22T18:53:59+00:00"
 }
