@@ -5867,6 +5867,15 @@
   "review": true,
   "tag": "j-sheridan-le-fanu-the-room-in-the-dragon-volant-v1"
  },
+ "j-sheridan-le-fanu-the-wyvern-mystery": {
+  "bytes": 4289375,
+  "chapters": 65,
+  "date": "2026-12-22",
+  "fingerprint": "2bbb1b5404c894e9",
+  "rel": "j-sheridan-le-fanu/the-wyvern-mystery",
+  "review": true,
+  "tag": "j-sheridan-le-fanu-the-wyvern-mystery-v1"
+ },
  "j-storer-clouston-simon": {
   "bytes": 2511961,
   "chapters": 40,
