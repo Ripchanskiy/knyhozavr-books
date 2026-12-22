@@ -5552,6 +5552,24 @@
   "review": true,
   "tag": "honore-de-balzac-the-jealousies-of-a-country-tow-v1"
  },
+ "honore-de-balzac-the-lily-of-the-valley-james-wa": {
+  "bytes": 1679969,
+  "chapters": 1,
+  "date": "2026-12-22",
+  "fingerprint": "6d4a001784f250e8",
+  "rel": "honore-de-balzac/the-lily-of-the-valley",
+  "review": true,
+  "tag": "honore-de-balzac-the-lily-of-the-valley-james-wa-v1"
+ },
+ "honore-de-balzac-ursule-mirouet-clara-bell": {
+  "bytes": 1465097,
+  "chapters": 3,
+  "date": "2026-12-22",
+  "fingerprint": "9923f9a84add8a44",
+  "rel": "honore-de-balzac/ursule-mirouet",
+  "review": true,
+  "tag": "honore-de-balzac-ursule-mirouet-clara-bell-v1"
+ },
  "joseph-conrad-ford-madox-ford-romance": {
   "bytes": 3677934,
   "chapters": 34,
