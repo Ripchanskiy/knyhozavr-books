@@ -5885,6 +5885,15 @@
   "review": true,
   "tag": "j-storer-clouston-simon-v1"
  },
+ "j-storer-clouston-the-man-from-the-clouds": {
+  "bytes": 2105979,
+  "chapters": 33,
+  "date": "2026-12-22",
+  "fingerprint": "d0608447b549ab7b",
+  "rel": "j-storer-clouston/the-man-from-the-clouds",
+  "review": true,
+  "tag": "j-storer-clouston-the-man-from-the-clouds-v1"
+ },
  "jacob-riis-how-the-other-half-lives": {
   "bytes": 2314294,
   "chapters": 30,
