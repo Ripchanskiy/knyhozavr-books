@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T12:57:02+00:00",
+ "generated_at": "2026-12-22T13:08:40+00:00",
  "books": [
+  {
+   "id": "j-s-fletcher-the-talleyrand-maxim",
+   "version": 1,
+   "tag": "j-s-fletcher-the-talleyrand-maxim-v1",
+   "fingerprint": "62b701e65c646112",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/j-s-fletcher-the-talleyrand-maxim-v1",
+   "date": "2026-12-22T13:08:40Z",
+   "title": "Максима Талейрана",
+   "author": "Дж. С. Флетчер",
+   "original": "J. S. Fletcher. The Talleyrand Maxim",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/j-s-fletcher/the-talleyrand-maxim",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-s-fletcher-the-talleyrand-maxim-v1/j-s-fletcher-the-talleyrand-maxim.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "j-s-fletcher-the-talleyrand-maxim.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-s-fletcher-the-talleyrand-maxim-v1/j-s-fletcher-the-talleyrand-maxim.uk.epub",
+     "size": 594841
+    },
+    {
+     "ext": "md",
+     "name": "j-s-fletcher-the-talleyrand-maxim.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-s-fletcher-the-talleyrand-maxim-v1/j-s-fletcher-the-talleyrand-maxim.uk.md",
+     "size": 706271
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Максима Талейрана» стверджує, що «з часом і терпінням шовковичний листок перетворюється на сатин». Ця приказка стає життєвим дороговказом для амбітного судового писаря Лінфорда Пратта. Настає момент, коли до рук Пратта потрапляє «шовковичний листок» у вигляді заповіту заможного місцевого промислового магната, не виявленого на момент його смерті. Зрозумівши, що володіння ним дає йому важелі впливу на законних спадкоємців — племінника та племінницю померлого та їхню матір, — Пратт береться до роботи, щоб перетворити його на свій «сатин». Хоч яким хитрим він виявляється, його прагнення стикаються з ускладненнями, адже здається, що його володіння заповітом не таке вже й таємне, як він вважав.",
+    "Дж. С. Флетчер найбільше відомий своїми детективними творами, але «Максима Талейрана» — нетипова історія про те, хто це зробив. Винність Пратта ніколи не приховується від читача, так само як і немає традиційного «сищика». Напруга полягає радше в тому, чи вдасться йому провернути задумане, оскільки підозри інших зацікавлених сторін поглиблюються."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "j-s-fletcher-the-middle-temple-murder",
    "version": 1,
