@@ -6,33 +6,28 @@
    "id": "jacob-grimm-wilhelm-grimm-household-tales-margar",
    "title": "Household Tales",
    "author": "Jacob Grimm, Wilhelm Grimm",
-   "percent": 44
-  },
-  {
-   "id": "james-branch-cabell-figures-of-earth",
-   "title": "Figures of Earth",
-   "author": "James Branch Cabell",
-   "percent": 45
+   "percent": 63
   },
   {
    "id": "james-branch-cabell-jurgen",
    "title": "Jurgen",
    "author": "James Branch Cabell",
-   "percent": 13
+   "percent": 57
   },
   {
    "id": "james-branch-cabell-the-cords-of-vanity",
    "title": "The Cords of Vanity",
    "author": "James Branch Cabell",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 53
+  },
   {
    "id": "james-branch-cabell-the-cream-of-the-jest",
    "title": "The Cream of the Jest",
-   "author": "James Branch Cabell"
-  },
+   "author": "James Branch Cabell",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "james-branch-cabell-the-line-of-love",
    "title": "The Line of Love",
@@ -177,8 +172,13 @@
    "id": "john-buchan-the-courts-of-the-morning",
    "title": "The Courts of the Morning",
    "author": "John Buchan"
+  },
+  {
+   "id": "john-buchan-the-powerhouse",
+   "title": "The Powerhouse",
+   "author": "John Buchan"
   }
  ],
- "waiting": 37,
- "generated_at": "2026-12-22T20:04:47+00:00"
+ "waiting": 36,
+ "generated_at": "2026-12-22T20:53:54+00:00"
 }
