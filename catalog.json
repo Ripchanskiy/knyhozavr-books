@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T19:21:11+00:00",
+ "generated_at": "2026-12-22T19:26:51+00:00",
  "books": [
+  {
+   "id": "jack-black-you-cant-win",
+   "version": 1,
+   "tag": "jack-black-you-cant-win-v1",
+   "fingerprint": "c0578122fe61acde",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/jack-black-you-cant-win-v1",
+   "date": "2026-12-22T19:26:51Z",
+   "title": "Не виграти",
+   "author": "Джек Блек",
+   "original": "Jack Black. You Can’t Win",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія",
+    "Мемуари"
+   ],
+   "source": "https://standardebooks.org/ebooks/jack-black/you-cant-win",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jack-black-you-cant-win-v1/jack-black-you-cant-win.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "jack-black-you-cant-win.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jack-black-you-cant-win-v1/jack-black-you-cant-win.uk.epub",
+     "size": 1134763
+    },
+    {
+     "ext": "md",
+     "name": "jack-black-you-cant-win.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jack-black-you-cant-win-v1/jack-black-you-cant-win.uk.md",
+     "size": 1125848
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Почавши в священних стінах чернечої школи ще хлопчиком, Джек Блек розповідає про свій поступовий шлях до життя злочинця та свої пригоди в беззаконному підпіллі як професійний злодій, волоцюга та член сумнозвісного братства «єґґів» — злодіїв-сейфовибухівників на американському та канадському Заході між 1880-ми та 1920-ми роками.",
+    "Після першої появи як популярної серії статей у газеті San Francisco Call, «You Can’t Win» було перевидано як окрему книгу в 1926 році, і вона швидко стала бестселером, що отримав схвальні відгуки критиків і який довелося передрукувати п’ять разів, щоб задовольнити початковий попит. Суворий опис життя «в дорозі» та внутрішній погляд на систему кримінального правосуддя, запропоновані Блеком, допомогли надихнути письменників покоління бітників, таких як Вільям С. Берроуз, і відіграли впливову роль у зусиллях з реформування в’язниць задовго після її публікації."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "jack-london-when-god-laughs",
    "version": 1,
