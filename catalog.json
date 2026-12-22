@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T17:44:48+00:00",
+ "generated_at": "2026-12-22T17:45:54+00:00",
  "books": [
+  {
+   "id": "j-storer-clouston-the-spy-in-black",
+   "version": 1,
+   "tag": "j-storer-clouston-the-spy-in-black-v1",
+   "fingerprint": "96ae1af7e4e89373",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/j-storer-clouston-the-spy-in-black-v1",
+   "date": "2026-12-22T17:45:54Z",
+   "title": "Шпигун у чорному",
+   "author": "Дж. Сторер Клаустон",
+   "original": "J. Storer Clouston. The Spy in Black",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/j-storer-clouston/the-spy-in-black",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-storer-clouston-the-spy-in-black-v1/j-storer-clouston-the-spy-in-black.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "j-storer-clouston-the-spy-in-black.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-storer-clouston-the-spy-in-black-v1/j-storer-clouston-the-spy-in-black.uk.epub",
+     "size": 602710
+    },
+    {
+     "ext": "md",
+     "name": "j-storer-clouston-the-spy-in-black.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-storer-clouston-the-spy-in-black-v1/j-storer-clouston-the-spy-in-black.uk.md",
+     "size": 490349
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Під час Великої війни німецький офіцер підводного човна Конрад фон Бельке має мужність, інтелект і знання англійської, щоб виконувати розвідувальну роботу на півночі Шотландії. Його місія — надавати інформацію про пересування британського флоту на підтримку зухвалої німецької атаки підводних човнів на свого ворога. Проте він діє не сам: його дії на місці координує досвідчений професійний шпигун Адольф Тіль, якому допомагає надзвичайно чарівна й приваблива «сестра».",
+    "Німецька стратегія значною мірою спиралася на підводні човни для атак на торговельне судноплавство, вважаючи, що це швидко й рішуче послабить сили союзників. Публікація роману Клаустона в 1917 році збіглася з політикою Німеччини щодо розширення необмеженої підводної війни.",
+    "Дж. Сторер Клаустон був уродженцем Оркнейських островів, які є справжнім місцем дії цього шпигунського трилера. Хоча він і не такий відомий, як Джон Б’юкен, творчість Клаустона, як і його сучасника-шотландця, вирізняється динамічними пригодами та яскравими місцями. Саме завдяки незмінній привабливості «Шпигуна в чорному» в 1939 році було створено однойменний фільм, який отримав схвальні відгуки критиків."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "j-sheridan-le-fanu-uncle-silas",
    "version": 1,
