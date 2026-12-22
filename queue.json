@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "j-s-fletcher-the-charing-cross-mystery",
-   "title": "The Charing Cross Mystery",
-   "author": "J. S. Fletcher",
-   "percent": 93
-  },
-  {
    "id": "j-s-fletcher-the-middle-of-things",
    "title": "The Middle of Things",
    "author": "J. S. Fletcher",
-   "percent": 64
+   "percent": 71
   },
   {
    "id": "j-s-fletcher-the-middle-temple-murder",
    "title": "The Middle Temple Murder",
    "author": "J. S. Fletcher",
-   "percent": 10
+   "percent": 16
   },
   {
    "id": "j-s-fletcher-the-paradise-mystery",
    "title": "The Paradise Mystery",
    "author": "J. S. Fletcher",
-   "percent": 13
-  }
- ],
- "next": [
+   "percent": 20
+  },
   {
    "id": "jacob-riis-how-the-other-half-lives",
    "title": "How the Other Half Lives",
-   "author": "Jacob Riis"
-  },
+   "author": "Jacob Riis",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "j-s-fletcher-the-talleyrand-maxim",
    "title": "The Talleyrand Maxim",
@@ -179,6 +174,6 @@
    "author": "James Stephens"
   }
  ],
- "waiting": 30,
- "generated_at": "2026-12-22T11:08:56+00:00"
+ "waiting": 29,
+ "generated_at": "2026-12-22T11:16:05+00:00"
 }
