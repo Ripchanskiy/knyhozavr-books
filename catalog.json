@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T10:56:53+00:00",
+ "generated_at": "2026-12-22T10:57:18+00:00",
  "books": [
+  {
+   "id": "hugh-walpole-the-secret-city",
+   "version": 1,
+   "tag": "hugh-walpole-the-secret-city-v1",
+   "fingerprint": "dfa73c74eea54fef",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/hugh-walpole-the-secret-city-v1",
+   "date": "2026-12-22T10:57:17Z",
+   "title": "Таємне місто",
+   "author": "Г’ю Волпол",
+   "original": "Hugh Walpole. The Secret City",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/hugh-walpole/the-secret-city",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/hugh-walpole-the-secret-city-v1/hugh-walpole-the-secret-city.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "hugh-walpole-the-secret-city.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/hugh-walpole-the-secret-city-v1/hugh-walpole-the-secret-city.uk.epub",
+     "size": 872575
+    },
+    {
+     "ext": "md",
+     "name": "hugh-walpole-the-secret-city.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/hugh-walpole-the-secret-city-v1/hugh-walpole-the-secret-city.uk.md",
+     "size": 1177518
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Таємне місто — продовження книги Волпола про російське життя «Темний ліс». Джон Дюрвард, англійський герой з тієї книги і напівавтобіографічний двійник Волпола, відвідує Петроград, коли зустрічає старих друзів з Англії. Через них він знайомиться з Вірою та Ніною, двома молодими й буржуазними сестрами, і з Миколою Марковичем, пригніченим і смішним винахідником. Семенов, похмурий лікар, дядько сестер і персонаж «Темного лісу», повертається як темна, отруйна нитка, що пронизує всю історію.",
+    "Дюрвард розповідає про життя цих буржуазних росіян, які кохають одне одного і водночас не менш завзято сваряться між собою. Але поки вони недбало продовжують своє затишне життя при світлі ламп, навколо них вибухає Російська революція. Петроград швидко змінюється з комфортного, елегантного і злегка таємничого міста на кривавий і холодний шрам на обличчі цивілізації. Коли повітря наповнюється звуками пострілів і запахом диму та кіптяви, Дюрвард і його англійські та російські друзі стають мікрокосмом того хаосу, в який вони потрапили.",
+    "Волпол жив у Росії кілька років під час революції, працюючи журналістом, потім у Російському Червоному Хресті, а згодом як голова британської пропаганди в Петрограді. Його глибоке знання як міста, так і бурхливих перших днів революції надають «Таємному місту» більш ніж переконливого вигляду. Це перша книга, яка здобула престижну премію імені Джеймса Тейта Блека за художню літературу і вважається найделікатнішим і найпроникливішим твором Волпола."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "hugh-walpole-the-dark-forest",
    "version": 1,
