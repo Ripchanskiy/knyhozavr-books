@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T10:58:38+00:00",
+ "generated_at": "2026-12-22T10:59:30+00:00",
  "books": [
+  {
+   "id": "italo-svevo-confessions-of-zeno-beryl-de-zoete",
+   "version": 1,
+   "tag": "italo-svevo-confessions-of-zeno-beryl-de-zoete-v1",
+   "fingerprint": "4a7b3cbd85df8353",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/italo-svevo-confessions-of-zeno-beryl-de-zoete-v1",
+   "date": "2026-12-22T10:59:29Z",
+   "title": "Сповідь Зено",
+   "author": "Італо Свево",
+   "original": "Italo Svevo. Confessions of Zeno",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Філософія"
+   ],
+   "source": "https://standardebooks.org/ebooks/italo-svevo/confessions-of-zeno/beryl-de-zoete",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/italo-svevo-confessions-of-zeno-beryl-de-zoete-v1/italo-svevo-confessions-of-zeno-beryl-de-zoete.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "italo-svevo-confessions-of-zeno-beryl-de-zoete.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/italo-svevo-confessions-of-zeno-beryl-de-zoete-v1/italo-svevo-confessions-of-zeno-beryl-de-zoete.uk.epub",
+     "size": 957866
+    },
+    {
+     "ext": "md",
+     "name": "italo-svevo-confessions-of-zeno-beryl-de-zoete.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/italo-svevo-confessions-of-zeno-beryl-de-zoete-v1/italo-svevo-confessions-of-zeno-beryl-de-zoete.uk.md",
+     "size": 1476311
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Зено Козіні — бізнесмен у Трієсті. Намагаючись кинути курити, він починає лікування в психоаналітика, який просить його написати мемуари, вважаючи, що це приведе до одужання.",
+    "Мемуари Зено не мають лінійної структури, а натомість організовані за темами; незабаром стає очевидним, що він ненадійний оповідач. Він розповідає про цигарки, свої студії, одруження та бізнес. У його спогади вплітаються його думки про суспільство та сучасний світ, особливо про психоаналіз, тоді ще нову галузь науки. Цей персонаж, ймовірно, частково заснований на самому Свево, який також жив у Трієсті та був запеклим курцем.",
+    "«Сповідь Зено» — третій і останній роман Італо Свево. Його попередні романи були проігноровані як критиками, так і публікою, і цей також залишився б маловідомим, якби не друг Свево та його колишній репетитор англійської, Джеймс Джойс. Джойс наполягав на тому, щоб роман переклали французькою; переклад отримав високу оцінку критиків, що призвело до того, що Свево став шанованою частиною модерністського середовища."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "israel-zangwill-the-big-bow-mystery",
    "version": 1,
