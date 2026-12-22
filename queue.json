@@ -6,33 +6,28 @@
    "id": "jacob-grimm-wilhelm-grimm-household-tales-margar",
    "title": "Household Tales",
    "author": "Jacob Grimm, Wilhelm Grimm",
-   "percent": 63
+   "percent": 79
   },
   {
    "id": "james-branch-cabell-jurgen",
    "title": "Jurgen",
    "author": "James Branch Cabell",
-   "percent": 57
+   "percent": 92
   },
   {
    "id": "james-branch-cabell-the-cords-of-vanity",
    "title": "The Cords of Vanity",
    "author": "James Branch Cabell",
-   "percent": 53
+   "percent": 95
   },
-  {
-   "id": "james-branch-cabell-the-cream-of-the-jest",
-   "title": "The Cream of the Jest",
-   "author": "James Branch Cabell",
-   "percent": 2
-  }
- ],
- "next": [
   {
    "id": "james-branch-cabell-the-line-of-love",
    "title": "The Line of Love",
-   "author": "James Branch Cabell"
-  },
+   "author": "James Branch Cabell",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "james-de-mille-a-strange-manuscript-found-in-a-c",
    "title": "A Strange Manuscript Found in a Copper Cylinder",
@@ -177,8 +172,13 @@
    "id": "john-buchan-the-powerhouse",
    "title": "The Powerhouse",
    "author": "John Buchan"
+  },
+  {
+   "id": "john-buchan-the-thirty-nine-steps",
+   "title": "The Thirty-Nine Steps",
+   "author": "John Buchan"
   }
  ],
- "waiting": 36,
- "generated_at": "2026-12-22T20:53:54+00:00"
+ "waiting": 35,
+ "generated_at": "2026-12-22T21:34:21+00:00"
 }
