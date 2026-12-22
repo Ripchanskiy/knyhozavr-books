@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T13:08:40+00:00",
+ "generated_at": "2026-12-22T13:56:04+00:00",
  "books": [
+  {
+   "id": "j-s-fletcher-when-charles-the-first-was-king",
+   "version": 1,
+   "tag": "j-s-fletcher-when-charles-the-first-was-king-v1",
+   "fingerprint": "1c58788a4a1417db",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/j-s-fletcher-when-charles-the-first-was-king-v1",
+   "date": "2026-12-22T13:56:04Z",
+   "title": "Коли Карл Перший був королем",
+   "author": "Дж. С. Флетчер",
+   "original": "J. S. Fletcher. When Charles the First Was King",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Історичний роман",
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/j-s-fletcher/when-charles-the-first-was-king",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-s-fletcher-when-charles-the-first-was-king-v1/j-s-fletcher-when-charles-the-first-was-king.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "j-s-fletcher-when-charles-the-first-was-king.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-s-fletcher-when-charles-the-first-was-king-v1/j-s-fletcher-when-charles-the-first-was-king.uk.epub",
+     "size": 895413
+    },
+    {
+     "ext": "md",
+     "name": "j-s-fletcher-when-charles-the-first-was-king.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-s-fletcher-when-charles-the-first-was-king-v1/j-s-fletcher-when-charles-the-first-was-king.uk.md",
+     "size": 1173286
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Родина Дейлів з Дейлс-Філд обробляє свій маєток у Йоркширі вже багато поколінь. Але конфлікт із місцевим ворогом та спалах Англійської громадянської війни глибоко впливають на Вілла Дейла, молодого фермера-йомена, який зараз є власником маєтку. Його прагнення підтримати роялістську справу неминуче втягує його в конфлікт із багатьма на Півночі. Це також призводить до несподіваних зустрічей, коли парламентарії невблаганно наближаються до страти короля Карла I. У більш особистому плані бурхливі часи руйнують надії Вілла на стабільне життя з коханою жінкою.",
+    "Флетчер написав низку історичних досліджень про Йоркшир — насправді, всі його ранні романи були в цьому жанрі. «Коли Карл Перший був королем» Джонатан Нільд у своєму авторитетному путівнику вікторіанською історичною прозою описує як «чудову йоркширську історію». Він добре витримує порівняння зі своїми більш відомими сучасниками."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "j-s-fletcher-the-talleyrand-maxim",
    "version": 1,
