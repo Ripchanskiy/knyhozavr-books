@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T19:50:01+00:00",
+ "generated_at": "2026-12-22T20:04:34+00:00",
  "books": [
+  {
+   "id": "james-branch-cabell-domnei",
+   "version": 1,
+   "tag": "james-branch-cabell-domnei-v1",
+   "fingerprint": "49d60dad2da04d0c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/james-branch-cabell-domnei-v1",
+   "date": "2026-12-22T20:04:34Z",
+   "title": "Домней",
+   "author": "Джеймс Бренч Кебелл",
+   "original": "James Branch Cabell. Domnei",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі",
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/james-branch-cabell/domnei",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-branch-cabell-domnei-v1/james-branch-cabell-domnei.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "james-branch-cabell-domnei.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-branch-cabell-domnei-v1/james-branch-cabell-domnei.uk.epub",
+     "size": 710565
+    },
+    {
+     "ext": "md",
+     "name": "james-branch-cabell-domnei.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-branch-cabell-domnei-v1/james-branch-cabell-domnei.uk.md",
+     "size": 362270
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Домней» Джеймса Бренча Кебелла — четверта частина його «Біографії життя Мануеля», що розповідає про життя Дома Мануеля та його нащадків у вигаданому французькому графстві Пуатесме.",
+    "Спочатку в 1913 році вона була опублікована під назвою «Душа Мелісенти» за помилковою порадою видавця Кебелла, який припустив, що така назва допоможе продати більше примірників. Але з першого тиражу було продано лише 493 копії. У 1920 році книгу було перевидано під назвою «Домней: Комедія поклоніння жінці», що відповідало первісному задуму автора.",
+    "Повість розповідає про Періона де ла Форе, втікача, ватажка загону найманців, та його нестримну пристрасть до новоспеченої й водночас віддаленої коханої, принцеси Мелісенти, дочки Дома Мануеля. Розповідь заводить нас у різні місця середньовічної Європи, де ми стаємо свідками того, на що здатні чоловіки заради жіночої любові."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "james-branch-cabell-chivalry",
    "version": 1,
