@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "j-s-fletcher-the-middle-of-things",
-   "title": "The Middle of Things",
-   "author": "J. S. Fletcher",
-   "percent": 71
-  },
-  {
    "id": "j-s-fletcher-the-middle-temple-murder",
    "title": "The Middle Temple Murder",
    "author": "J. S. Fletcher",
-   "percent": 16
+   "percent": 40
   },
   {
    "id": "j-s-fletcher-the-paradise-mystery",
    "title": "The Paradise Mystery",
    "author": "J. S. Fletcher",
-   "percent": 20
+   "percent": 51
+  },
+  {
+   "id": "j-s-fletcher-the-talleyrand-maxim",
+   "title": "The Talleyrand Maxim",
+   "author": "J. S. Fletcher",
+   "percent": 1
   },
   {
    "id": "jacob-riis-how-the-other-half-lives",
    "title": "How the Other Half Lives",
    "author": "Jacob Riis",
-   "percent": 2
+   "percent": 56
   }
  ],
  "next": [
-  {
-   "id": "j-s-fletcher-the-talleyrand-maxim",
-   "title": "The Talleyrand Maxim",
-   "author": "J. S. Fletcher"
-  },
   {
    "id": "j-s-fletcher-when-charles-the-first-was-king",
    "title": "When Charles the First Was King",
@@ -172,8 +167,18 @@
    "id": "james-stephens-the-demi-gods",
    "title": "The Demi-Gods",
    "author": "James Stephens"
+  },
+  {
+   "id": "james-weldon-johnson-the-autobiography-of-an-ex",
+   "title": "The Autobiography of an Ex-Colored Man",
+   "author": "James Weldon Johnson"
+  },
+  {
+   "id": "jane-addams-democracy-and-social-ethics",
+   "title": "Democracy and Social Ethics",
+   "author": "Jane Addams"
   }
  ],
- "waiting": 29,
- "generated_at": "2026-12-22T11:16:05+00:00"
+ "waiting": 41,
+ "generated_at": "2026-12-22T11:45:15+00:00"
 }
