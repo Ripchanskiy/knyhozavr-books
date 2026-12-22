@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-21T23:24:46+00:00",
+ "generated_at": "2026-12-22T00:06:47+00:00",
  "books": [
+  {
+   "id": "honore-de-balzac-lost-illusions-ellen-marriage",
+   "version": 1,
+   "tag": "honore-de-balzac-lost-illusions-ellen-marriage-v1",
+   "fingerprint": "5adfa834942c2bb4",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/honore-de-balzac-lost-illusions-ellen-marriage-v1",
+   "date": "2026-12-22T00:06:47Z",
+   "title": "Втрачені ілюзії",
+   "author": "Оноре де Бальзак",
+   "original": "Honoré de Balzac. Lost Illusions",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/honore-de-balzac/lost-illusions/ellen-marriage",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-lost-illusions-ellen-marriage-v1/honore-de-balzac-lost-illusions-ellen-marriage.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "honore-de-balzac-lost-illusions-ellen-marriage.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-lost-illusions-ellen-marriage-v1/honore-de-balzac-lost-illusions-ellen-marriage.uk.epub",
+     "size": 1230490
+    },
+    {
+     "ext": "md",
+     "name": "honore-de-balzac-lost-illusions-ellen-marriage.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-lost-illusions-ellen-marriage-v1/honore-de-balzac-lost-illusions-ellen-marriage.uk.md",
+     "size": 2336601
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Коли Давид Сешар досягає повноліття, його батько хоче продати йому друкарську справу за ціну, що втричі перевищує її вартість; Давид, такий же щедрий, як його батько скупий, погоджується на ціну, бо любить свого батька. Незабаром Давид зустрічає старого шкільного товариша, Люсьєна, та його сестру Єву. Люсьєн надзвичайно вродливий і має амбіції стати поетом. І Давид, і Єва віддаються тому, щоб зробити все можливе, аби допомогти Люсьєнові досягти успіху, і, роблячи це, вони закохуються.",
+    "З безжальним конкурентом у місті, який псує його репутацію та різко зменшує його прибутки, з надмірною орендною платою та виплатою боргу батькові, а також з новою дружиною, Давид бореться, щоб звести кінці з кінцями. Незабаром він покладає надії на винахід нового процесу для створення паперу дешевше. Тим часом Люсьєн заводить роман із жінкою з вищого світу, яка вдвічі старша за нього, і вони вирішують втекти разом до Парижа.",
+    "«Втрачені ілюзії» — саме про це: Давид вірить, що може стати багатим і знаменитим винахідником, Люсьєн — що може стати багатим і знаменитим письменником, а Єва — що може допомогти обом чоловікам у її житті досягти успіху в їхніх мріях. Усім трьом доведеться з’ясувати, що є ілюзією, а що — реальністю, і цей процес буде болісним для кожного з них."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "honore-de-balzac-the-jealousies-of-a-country-tow",
    "version": 1,
