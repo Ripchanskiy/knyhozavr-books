@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T18:53:45+00:00",
+ "generated_at": "2026-12-22T19:21:11+00:00",
  "books": [
+  {
+   "id": "jack-london-when-god-laughs",
+   "version": 1,
+   "tag": "jack-london-when-god-laughs-v1",
+   "fingerprint": "35a921fb217971fe",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/jack-london-when-god-laughs-v1",
+   "date": "2026-12-22T19:21:11Z",
+   "title": "Коли Бог сміється",
+   "author": "Джек Лондон",
+   "original": "Jack London. When God Laughs",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Оповідання"
+   ],
+   "source": "https://standardebooks.org/ebooks/jack-london/when-god-laughs",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jack-london-when-god-laughs-v1/jack-london-when-god-laughs.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "jack-london-when-god-laughs.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jack-london-when-god-laughs-v1/jack-london-when-god-laughs.uk.epub",
+     "size": 565777
+    },
+    {
+     "ext": "md",
+     "name": "jack-london-when-god-laughs.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jack-london-when-god-laughs-v1/jack-london-when-god-laughs.uk.md",
+     "size": 485770
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Видана 1911 року, збірка «Коли Бог сміється, та інші оповідання» є одинадцятою збіркою коротких оповідань Джека Лондона. Книга складається з дванадцяти оповідань, що варіюються від гумористичних до шокуючих. Названа історія торкається тем ідеалізму на тлі людської природи, тоді як інші досліджують такі теми, як боротьба бідних робітників, суспільні норми та очікування, а також колонізація."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "jack-london-the-son-of-the-wolf",
    "version": 1,
