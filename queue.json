@@ -6,33 +6,28 @@
    "id": "j-s-fletcher-the-middle-temple-murder",
    "title": "The Middle Temple Murder",
    "author": "J. S. Fletcher",
-   "percent": 40
+   "percent": 61
   },
   {
    "id": "j-s-fletcher-the-paradise-mystery",
    "title": "The Paradise Mystery",
    "author": "J. S. Fletcher",
-   "percent": 51
+   "percent": 77
   },
   {
    "id": "j-s-fletcher-the-talleyrand-maxim",
    "title": "The Talleyrand Maxim",
    "author": "J. S. Fletcher",
-   "percent": 1
+   "percent": 29
   },
-  {
-   "id": "jacob-riis-how-the-other-half-lives",
-   "title": "How the Other Half Lives",
-   "author": "Jacob Riis",
-   "percent": 56
-  }
- ],
- "next": [
   {
    "id": "j-s-fletcher-when-charles-the-first-was-king",
    "title": "When Charles the First Was King",
-   "author": "J. S. Fletcher"
-  },
+   "author": "J. S. Fletcher",
+   "percent": 4
+  }
+ ],
+ "next": [
   {
    "id": "j-sheridan-le-fanu-short-fiction",
    "title": "Short Fiction",
@@ -177,8 +172,13 @@
    "id": "jane-addams-democracy-and-social-ethics",
    "title": "Democracy and Social Ethics",
    "author": "Jane Addams"
+  },
+  {
+   "id": "jane-addams-twenty-years-at-hull-house",
+   "title": "Twenty Years at Hull House",
+   "author": "Jane Addams"
   }
  ],
- "waiting": 41,
- "generated_at": "2026-12-22T11:45:15+00:00"
+ "waiting": 40,
+ "generated_at": "2026-12-22T12:09:08+00:00"
 }
