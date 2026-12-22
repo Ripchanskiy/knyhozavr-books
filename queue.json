@@ -12,7 +12,7 @@
    "id": "j-s-fletcher-the-middle-of-things",
    "title": "The Middle of Things",
    "author": "J. S. Fletcher",
-   "percent": 63
+   "percent": 64
   },
   {
    "id": "j-s-fletcher-the-middle-temple-murder",
@@ -24,7 +24,7 @@
    "id": "j-s-fletcher-the-paradise-mystery",
    "title": "The Paradise Mystery",
    "author": "J. S. Fletcher",
-   "percent": 11
+   "percent": 12
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 33,
- "generated_at": "2026-12-22T11:07:46+00:00"
+ "generated_at": "2026-12-22T11:08:16+00:00"
 }
