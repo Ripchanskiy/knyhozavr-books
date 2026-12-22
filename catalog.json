@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T11:06:58+00:00",
+ "generated_at": "2026-12-22T11:07:27+00:00",
  "books": [
+  {
+   "id": "j-m-synge-the-playboy-of-the-western-world",
+   "version": 1,
+   "tag": "j-m-synge-the-playboy-of-the-western-world-v1",
+   "fingerprint": "7711fc611b3b5362",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/j-m-synge-the-playboy-of-the-western-world-v1",
+   "date": "2026-12-22T11:07:26Z",
+   "title": "Гульвіса Західного світу",
+   "author": "Дж. М. Сіндж",
+   "original": "J. M. Synge. The Playboy of the Western World",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Драма"
+   ],
+   "source": "https://standardebooks.org/ebooks/j-m-synge/the-playboy-of-the-western-world",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-m-synge-the-playboy-of-the-western-world-v1/j-m-synge-the-playboy-of-the-western-world.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "j-m-synge-the-playboy-of-the-western-world.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-m-synge-the-playboy-of-the-western-world-v1/j-m-synge-the-playboy-of-the-western-world.uk.epub",
+     "size": 644817
+    },
+    {
+     "ext": "md",
+     "name": "j-m-synge-the-playboy-of-the-western-world.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-m-synge-the-playboy-of-the-western-world-v1/j-m-synge-the-playboy-of-the-western-world.uk.md",
+     "size": 188779
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Молодий чоловік, спіткнувшись, заходить до сільського пабу на заході Ірландії, заявляючи, що втікає після того, як убив свого батька. Він одразу стає об’єктом захоплення та поклоніння, навіть любові. Але що станеться, коли мешканці цього маленького села дізнаються, що не все так, як стверджує незнайомець?",
+    "Дж. М. Сіндж уперше представив «Плейбоя із західного світу» в Дублінському театрі «Еббі» 26 січня 1907 року. Вистава одразу ж обурила ірландських націоналістів, нібито ображаючи ірландський народ і мову, а також широку публіку, оскільки була образою морального порядку. Ще до її закінчення її було перервано заворушеннями, які невдовзі поширилися містом. Коли п’єсу поставили в 1911 році в США, її знову зустріли з презирством, а трупу заарештували за аморальну виставу.",
+    "Але, як сам Сіндж намагається пояснити в передмові до своєї п’єси, замість того, щоб нападати на ірландську ґельську, він хотів показати зв’язок між уявою ірландських селян і їхньою мовою, яка є «багатою та живою», і що його використання такої мови відображає реальність у спосіб, якого бракує в іншій сучасній драмі. Пізніше він наполягав, що його сюжет не слід сприймати як соціальний реалізм, але помер у 1909 році, перш ніж п’єса нарешті здобула ширшу популярність у всьому світі. Відтоді значення «Плейбоя із західного світу» було визнано та відзначено як за його характеризацію, так і за багате використання діалекту."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "j-m-synge-short-plays",
    "version": 1,
