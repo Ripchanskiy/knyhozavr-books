@@ -6,25 +6,25 @@
    "id": "j-sheridan-le-fanu-short-fiction",
    "title": "Short Fiction",
    "author": "J. Sheridan Le Fanu",
-   "percent": 66
+   "percent": 84
   },
   {
    "id": "j-sheridan-le-fanu-uncle-silas",
    "title": "Uncle Silas",
    "author": "J. Sheridan Le Fanu",
-   "percent": 64
+   "percent": 91
   },
   {
    "id": "j-storer-clouston-the-man-from-the-clouds",
    "title": "The Man from the Clouds",
    "author": "J. Storer Clouston",
-   "percent": 9
+   "percent": 78
   },
   {
    "id": "j-storer-clouston-the-spy-in-black",
    "title": "The Spy in Black",
    "author": "J. Storer Clouston",
-   "percent": 1
+   "percent": 74
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 48,
- "generated_at": "2026-12-22T16:21:46+00:00"
+ "generated_at": "2026-12-22T17:23:40+00:00"
 }
