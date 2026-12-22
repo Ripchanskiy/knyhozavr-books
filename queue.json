@@ -6,33 +6,28 @@
    "id": "j-sheridan-le-fanu-short-fiction",
    "title": "Short Fiction",
    "author": "J. Sheridan Le Fanu",
-   "percent": 64
-  },
-  {
-   "id": "j-sheridan-le-fanu-the-wyvern-mystery",
-   "title": "The Wyvern Mystery",
-   "author": "J. Sheridan Le Fanu",
-   "percent": 97
+   "percent": 66
   },
   {
    "id": "j-sheridan-le-fanu-uncle-silas",
    "title": "Uncle Silas",
    "author": "J. Sheridan Le Fanu",
-   "percent": 61
+   "percent": 64
   },
   {
    "id": "j-storer-clouston-the-man-from-the-clouds",
    "title": "The Man from the Clouds",
    "author": "J. Storer Clouston",
+   "percent": 9
+  },
+  {
+   "id": "j-storer-clouston-the-spy-in-black",
+   "title": "The Spy in Black",
+   "author": "J. Storer Clouston",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "j-storer-clouston-the-spy-in-black",
-   "title": "The Spy in Black",
-   "author": "J. Storer Clouston"
-  },
   {
    "id": "jack-black-you-cant-win",
    "title": "You Can’t Win",
@@ -177,8 +172,13 @@
    "id": "jane-c-loudon-the-mummy",
    "title": "The Mummy!",
    "author": "Jane C. Loudon"
+  },
+  {
+   "id": "jean-grave-moribund-society-and-anarchy-voltairi",
+   "title": "Moribund Society and Anarchy",
+   "author": "Jean Grave"
   }
  ],
- "waiting": 49,
- "generated_at": "2026-12-22T16:14:16+00:00"
+ "waiting": 48,
+ "generated_at": "2026-12-22T16:21:46+00:00"
 }
