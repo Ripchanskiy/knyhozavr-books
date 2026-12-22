@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T22:58:34+00:00",
+ "generated_at": "2026-12-22T23:02:09+00:00",
  "books": [
+  {
+   "id": "james-stephens-mary-mary",
+   "version": 1,
+   "tag": "james-stephens-mary-mary-v1",
+   "fingerprint": "88ca92b9ee655d17",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/james-stephens-mary-mary-v1",
+   "date": "2026-12-22T23:02:08Z",
+   "title": "Мері, Мері",
+   "author": "Джеймс Стівенс",
+   "original": "James Stephens. Mary, Mary",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/james-stephens/mary-mary",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-stephens-mary-mary-v1/james-stephens-mary-mary.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "james-stephens-mary-mary.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-stephens-mary-mary-v1/james-stephens-mary-mary.uk.epub",
+     "size": 688216
+    },
+    {
+     "ext": "md",
+     "name": "james-stephens-mary-mary.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-stephens-mary-mary-v1/james-stephens-mary-mary.uk.md",
+     "size": 399500
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Шістнадцятирічна Мері Мейкбілів ділить маленьку кімнату з матір’ю, прибиральницею, в нетрях Дубліна початку двадцятого століття. Поки місіс Мейкбілів працює, прибираючи будинки багатіїв, Мері блукає містом і його парками, поглинута мріями. Її зустріч із поліцейським, який, здається, виявляє до неї романтичний інтерес, стає початком історії дорослішання Мері, що поєднує елементи народної або чарівної казки зі складним баченням людської психології та відносин між різними соціальними групами: матерями та доньками, чоловіками та жінками, багатими та бідними, молодими та старими.",
+    "Написана 1910 року і вперше опублікована наступного року як серія в недовговічному ірландському журналі «Irish Review» (періодичному виданні, одним із засновників якого був сам Стівенс), «Мері, Мері» стала його першим опублікованим прозовим твором. За словами критика Огастіна Мартіна, це перший роман, написаний про нетрі Дубліна, злидні та відчай яких Стівенс відчув на собі в юності.",
+    "Мартін у своєму критичному дослідженні творчості Стівенса припускає, що саме цей роман, з-поміж усіх його творів, найчіткіше виражає головну ідею його літературної кар’єри: розрив між суворою реальністю, яку змушені витримувати люди, та прагненнями мрій, здійснення яких ми шукаємо за допомогою уяви."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "james-de-mille-a-strange-manuscript-found-in-a-c",
    "version": 1,
