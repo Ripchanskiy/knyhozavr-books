@@ -5966,6 +5966,15 @@
   "review": true,
   "tag": "jack-london-when-god-laughs-v1"
  },
+ "jacob-grimm-wilhelm-grimm-household-tales-margar": {
+  "bytes": 11068752,
+  "chapters": 202,
+  "date": "2026-12-22",
+  "fingerprint": "9470174a83d4c0e3",
+  "rel": "book/jacob-grimm-wilhelm-grimm-household-tales-margar",
+  "review": true,
+  "tag": "jacob-grimm-wilhelm-grimm-household-tales-margar-v1"
+ },
  "jacob-riis-how-the-other-half-lives": {
   "bytes": 2314294,
   "chapters": 30,
