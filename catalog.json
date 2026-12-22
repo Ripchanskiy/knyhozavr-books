@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T10:55:26+00:00",
+ "generated_at": "2026-12-22T10:55:48+00:00",
  "books": [
+  {
+   "id": "hugh-lofting-the-voyages-of-doctor-dolittle",
+   "version": 1,
+   "tag": "hugh-lofting-the-voyages-of-doctor-dolittle-v1",
+   "fingerprint": "5b8c2ea369865445",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/hugh-lofting-the-voyages-of-doctor-dolittle-v1",
+   "date": "2026-12-22T10:55:48Z",
+   "title": "Мандри доктора Дуліттла",
+   "author": "Г’ю Лофтінг",
+   "original": "Hugh Lofting. The Voyages of Doctor Dolittle",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Фентезі",
+    "Дитяча література",
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/hugh-lofting/the-voyages-of-doctor-dolittle",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/hugh-lofting-the-voyages-of-doctor-dolittle-v1/hugh-lofting-the-voyages-of-doctor-dolittle.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "hugh-lofting-the-voyages-of-doctor-dolittle.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/hugh-lofting-the-voyages-of-doctor-dolittle-v1/hugh-lofting-the-voyages-of-doctor-dolittle.uk.epub",
+     "size": 741831
+    },
+    {
+     "ext": "md",
+     "name": "hugh-lofting-the-voyages-of-doctor-dolittle.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/hugh-lofting-the-voyages-of-doctor-dolittle-v1/hugh-lofting-the-voyages-of-doctor-dolittle.uk.md",
+     "size": 666961
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Після того як маленький Томмі Стаббінс знайшов пораненого білченя, він знайомиться з доктором Дуліттлом. Зачарований здатністю лікаря розмовляти з тваринами та його чудовим будинком, повним істот з усього світу, Томмі переконує доктора взяти його в учні. Разом із папугою Полінезією, собакою Джіпом та африканським принцом на ім’я Бампо вони вирушають на пошуки знаменитого натураліста Лонг Ерроу, сина Голден Ерроу, який зник.",
+    "Це друга книга серії про доктора Дуліттла Г’ю Лофтінга. Вона була відзначена медаллю Ньюбері 1923 року."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "j-s-fletcher-scarhaven-keep",
    "version": 1,
