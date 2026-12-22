@@ -6,33 +6,28 @@
    "id": "j-sheridan-le-fanu-short-fiction",
    "title": "Short Fiction",
    "author": "J. Sheridan Le Fanu",
-   "percent": 59
+   "percent": 64
   },
   {
    "id": "j-sheridan-le-fanu-the-wyvern-mystery",
    "title": "The Wyvern Mystery",
    "author": "J. Sheridan Le Fanu",
-   "percent": 88
+   "percent": 97
   },
   {
    "id": "j-sheridan-le-fanu-uncle-silas",
    "title": "Uncle Silas",
    "author": "J. Sheridan Le Fanu",
-   "percent": 54
+   "percent": 61
   },
-  {
-   "id": "j-storer-clouston-simon",
-   "title": "Simon",
-   "author": "J. Storer Clouston",
-   "percent": 89
-  }
- ],
- "next": [
   {
    "id": "j-storer-clouston-the-man-from-the-clouds",
    "title": "The Man from the Clouds",
-   "author": "J. Storer Clouston"
-  },
+   "author": "J. Storer Clouston",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "j-storer-clouston-the-spy-in-black",
    "title": "The Spy in Black",
@@ -177,8 +172,13 @@
    "id": "jane-austen-sense-and-sensibility",
    "title": "Sense and Sensibility",
    "author": "Jane Austen"
+  },
+  {
+   "id": "jane-c-loudon-the-mummy",
+   "title": "The Mummy!",
+   "author": "Jane C. Loudon"
   }
  ],
- "waiting": 50,
- "generated_at": "2026-12-22T15:58:36+00:00"
+ "waiting": 49,
+ "generated_at": "2026-12-22T16:14:16+00:00"
 }
