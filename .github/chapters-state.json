@@ -5993,6 +5993,15 @@
   "review": true,
   "tag": "james-branch-cabell-domnei-v1"
  },
+ "james-branch-cabell-figures-of-earth": {
+  "bytes": 2588299,
+  "chapters": 41,
+  "date": "2026-12-22",
+  "fingerprint": "ab8ed4cd5752a0f8",
+  "rel": "james-branch-cabell/figures-of-earth",
+  "review": true,
+  "tag": "james-branch-cabell-figures-of-earth-v1"
+ },
  "joseph-conrad-ford-madox-ford-romance": {
   "bytes": 3677934,
   "chapters": 34,
