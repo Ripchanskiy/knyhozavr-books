@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T11:03:02+00:00",
+ "generated_at": "2026-12-22T11:03:47+00:00",
  "books": [
+  {
+   "id": "j-j-connington-the-case-with-nine-solutions",
+   "version": 1,
+   "tag": "j-j-connington-the-case-with-nine-solutions-v1",
+   "fingerprint": "793944c31460a457",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/j-j-connington-the-case-with-nine-solutions-v1",
+   "date": "2026-12-22T11:03:46Z",
+   "title": "Справа з дев’ятьма розв’язками",
+   "author": "Дж. Дж. Коннінгтон",
+   "original": "J. J. Connington. The Case with Nine Solutions",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/j-j-connington/the-case-with-nine-solutions",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-j-connington-the-case-with-nine-solutions-v1/j-j-connington-the-case-with-nine-solutions.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "j-j-connington-the-case-with-nine-solutions.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-j-connington-the-case-with-nine-solutions-v1/j-j-connington-the-case-with-nine-solutions.uk.epub",
+     "size": 890832
+    },
+    {
+     "ext": "md",
+     "name": "j-j-connington-the-case-with-nine-solutions.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-j-connington-the-case-with-nine-solutions-v1/j-j-connington-the-case-with-nine-solutions.uk.md",
+     "size": 720339
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У туманну ніч лікар випадково потрапляє не в той будинок і знаходить чоловіка, який помирає від вогнепального поранення. Він швидко викликає головного констебля сера Клінтона Дріфілда по допомогу, і в ході розслідування виявляються нові вбивства. Таємниця поглиблюється, коли в місцевій газеті з’являються оголошення, зашифровані таємним кодом, свідка шантажують, і від анонімного джерела надходить, можливо, сфабрикований доказ. Потім жінку, яка є ключовою фігурою в цій справі, накачують наркотиками, і троє головних героїв — хіміки. Кількість можливих розв’язок справи незабаром зростає до нескінченності.",
+    "«Справа з дев’ятьма розв’язками» вперше була опублікована у Великій Британії 1928 року. Технічна наука в цій справі, чітко пояснена, базується на досвіді Дж. Дж. Коннінгтона як дослідника-хіміка."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "j-j-connington-nordenholts-million",
    "version": 1,
