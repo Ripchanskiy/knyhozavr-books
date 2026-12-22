@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T01:36:49+00:00",
+ "generated_at": "2026-12-22T01:38:56+00:00",
  "books": [
+  {
+   "id": "honore-de-balzac-shorts-from-scenes-from-private",
+   "version": 1,
+   "tag": "honore-de-balzac-shorts-from-scenes-from-private-v1",
+   "fingerprint": "e40f918d70803795",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/honore-de-balzac-shorts-from-scenes-from-private-v1",
+   "date": "2026-12-22T01:38:56Z",
+   "title": "Новели з «Сцен із приватного життя»",
+   "author": "Оноре де Бальзак",
+   "original": "Honoré de Balzac. Shorts from Scenes from Private Life",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/honore-de-balzac/shorts-from-scenes-from-private-life/various-translators",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-shorts-from-scenes-from-private-v1/honore-de-balzac-shorts-from-scenes-from-private.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "honore-de-balzac-shorts-from-scenes-from-private.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-shorts-from-scenes-from-private-v1/honore-de-balzac-shorts-from-scenes-from-private.uk.epub",
+     "size": 1478728
+    },
+    {
+     "ext": "md",
+     "name": "honore-de-balzac-shorts-from-scenes-from-private.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-shorts-from-scenes-from-private-v1/honore-de-balzac-shorts-from-scenes-from-private.uk.md",
+     "size": 3108208
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Короткі оповідання та новели з розділу «Сцени з приватного життя» «Людської комедії» Бальзака являють собою зріз французької культури першої половини дев’ятнадцятого століття. Тут і інтриги у салонах багатіїв («Домашній мир»), і нерозділене кохання («Уявна коханка»), і роман серед мешканців пансіону («Гаманець»), і навіть корсиканська вендета («Вендета»).",
+    "Кожне з цих оповідань, як і решта історій у збірці, позначене відомим талантом Бальзака до створення повнокровних персонажів, його багатими та детальними описами місць і людей, а особливо тих емоцій, що ними керують. Як один із засновників сучасного роману, він прагнув писати не лише про романтичне та прекрасне, а й про болюче та тривожне; коротше кажучи, він хотів писати про повсякденне французьке життя, яким би воно не було — добрим чи поганим. Багато персонажів, так яскраво описаних тут, знову й знову з’являтимуться в решті «Людської комедії»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "honore-de-balzac-ursule-mirouet-clara-bell",
    "version": 1,
