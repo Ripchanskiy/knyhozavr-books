@@ -5588,6 +5588,42 @@
   "review": true,
   "tag": "hope-mirrlees-lud-in-the-mist-v1"
  },
+ "horatio-alger-jr-ragged-dick": {
+  "bytes": 1769792,
+  "chapters": 28,
+  "date": "2026-12-22",
+  "fingerprint": "04a0c84673584fff",
+  "rel": "horatio-alger-jr/ragged-dick",
+  "review": true,
+  "tag": "horatio-alger-jr-ragged-dick-v1"
+ },
+ "hugh-lofting-the-story-of-doctor-dolittle": {
+  "bytes": 1115419,
+  "chapters": 21,
+  "date": "2026-12-22",
+  "fingerprint": "cf7a12121ecec2c4",
+  "rel": "hugh-lofting/the-story-of-doctor-dolittle",
+  "review": true,
+  "tag": "hugh-lofting-the-story-of-doctor-dolittle-v1"
+ },
+ "hugh-lofting-the-voyages-of-doctor-dolittle": {
+  "bytes": 3233652,
+  "chapters": 61,
+  "date": "2026-12-22",
+  "fingerprint": "5b8c2ea369865445",
+  "rel": "hugh-lofting/the-voyages-of-doctor-dolittle",
+  "review": true,
+  "tag": "hugh-lofting-the-voyages-of-doctor-dolittle-v1"
+ },
+ "j-s-fletcher-scarhaven-keep": {
+  "bytes": 2277439,
+  "chapters": 31,
+  "date": "2026-12-22",
+  "fingerprint": "b3e8714150575e4e",
+  "rel": "j-s-fletcher/scarhaven-keep",
+  "review": true,
+  "tag": "j-s-fletcher-scarhaven-keep-v1"
+ },
  "joseph-conrad-ford-madox-ford-romance": {
   "bytes": 3677934,
   "chapters": 34,
