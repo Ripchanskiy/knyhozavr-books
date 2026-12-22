@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "honore-de-balzac-lost-illusions-ellen-marriage",
-   "title": "Lost Illusions",
-   "author": "Honoré de Balzac",
-   "percent": 81
-  },
-  {
    "id": "honore-de-balzac-shorts-from-scenes-from-private",
    "title": "Shorts from Scenes from Private Life",
    "author": "Honoré de Balzac",
-   "percent": 52
+   "percent": 67
   },
   {
    "id": "honore-de-balzac-the-celibates-clara-bell",
    "title": "The Celibates",
    "author": "Honoré de Balzac",
-   "percent": 52
+   "percent": 76
   },
   {
    "id": "honore-de-balzac-the-lily-of-the-valley-james-wa",
    "title": "The Lily of the Valley",
    "author": "Honoré de Balzac",
+   "percent": 50
+  },
+  {
+   "id": "honore-de-balzac-ursule-mirouet-clara-bell",
+   "title": "Ursule Mirouët",
+   "author": "Honoré de Balzac",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "honore-de-balzac-ursule-mirouet-clara-bell",
-   "title": "Ursule Mirouët",
-   "author": "Honoré de Balzac"
-  },
   {
    "id": "hope-mirrlees-lud-in-the-mist",
    "title": "Lud-in-the-Mist",
@@ -177,8 +172,13 @@
    "id": "j-s-fletcher-the-paradise-mystery",
    "title": "The Paradise Mystery",
    "author": "J. S. Fletcher"
+  },
+  {
+   "id": "j-s-fletcher-the-talleyrand-maxim",
+   "title": "The Talleyrand Maxim",
+   "author": "J. S. Fletcher"
   }
  ],
- "waiting": 44,
- "generated_at": "2026-12-21T23:24:59+00:00"
+ "waiting": 43,
+ "generated_at": "2026-12-22T00:06:59+00:00"
 }
