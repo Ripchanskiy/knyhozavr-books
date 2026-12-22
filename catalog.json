@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T20:04:34+00:00",
+ "generated_at": "2026-12-22T20:53:35+00:00",
  "books": [
+  {
+   "id": "james-branch-cabell-figures-of-earth",
+   "version": 1,
+   "tag": "james-branch-cabell-figures-of-earth-v1",
+   "fingerprint": "ab8ed4cd5752a0f8",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/james-branch-cabell-figures-of-earth-v1",
+   "date": "2026-12-22T20:53:35Z",
+   "title": "Постаті Землі",
+   "author": "Джеймс Бренч Кебелл",
+   "original": "James Branch Cabell. Figures of Earth",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі",
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/james-branch-cabell/figures-of-earth",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-branch-cabell-figures-of-earth-v1/james-branch-cabell-figures-of-earth.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "james-branch-cabell-figures-of-earth.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-branch-cabell-figures-of-earth-v1/james-branch-cabell-figures-of-earth.uk.epub",
+     "size": 756790
+    },
+    {
+     "ext": "md",
+     "name": "james-branch-cabell-figures-of-earth.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-branch-cabell-figures-of-earth-v1/james-branch-cabell-figures-of-earth.uk.md",
+     "size": 702022
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Постаті Землі» — друга частина «Біографії життя Мануеля» Джеймса Бренча Кебела, дія якої відбувається в уявній провінції Пуактесме.",
+    "Молодий Мануель — простий, усім симпатичний свинопас, якого часто бачать, як він безперервно переробляє маленьку фігурку, зліплену з мулу з басейну Гарантон. Одного дня з’являється незнайомець і розповідає Мануелю про пригоду, щоб врятувати дочку графа Арне від чаклуна, який забрав її на сіру гору Врадекс. Мануель погоджується на цю пригоду (і на багато інших, що настануть згодом) — і його життя вже ніколи не буде колишнім.",
+    "Книгу було вперше опубліковано 1921 року і присвячено «шести найхоробрішим захисникам», кожним з яких були реальні особи, що стали на захист Кебела під час судової тяганини через нібито непристойність його попереднього роману «Юрґен»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "james-branch-cabell-domnei",
    "version": 1,
