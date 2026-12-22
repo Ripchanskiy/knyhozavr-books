@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T11:07:57+00:00",
+ "generated_at": "2026-12-22T11:08:38+00:00",
  "books": [
+  {
+   "id": "j-p-jacobsen-niels-lyhne-hanna-astrup-larsen",
+   "version": 1,
+   "tag": "j-p-jacobsen-niels-lyhne-hanna-astrup-larsen-v1",
+   "fingerprint": "35649f6cfaf0460c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/j-p-jacobsen-niels-lyhne-hanna-astrup-larsen-v1",
+   "date": "2026-12-22T11:08:38Z",
+   "title": "Нільс Люне",
+   "author": "Я. П. Якобсен",
+   "original": "J. P. Jacobsen. Niels Lyhne",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/j-p-jacobsen/niels-lyhne/hanna-astrup-larsen",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-p-jacobsen-niels-lyhne-hanna-astrup-larsen-v1/j-p-jacobsen-niels-lyhne-hanna-astrup-larsen.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "j-p-jacobsen-niels-lyhne-hanna-astrup-larsen.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-p-jacobsen-niels-lyhne-hanna-astrup-larsen-v1/j-p-jacobsen-niels-lyhne-hanna-astrup-larsen.uk.epub",
+     "size": 594942
+    },
+    {
+     "ext": "md",
+     "name": "j-p-jacobsen-niels-lyhne-hanna-astrup-larsen.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-p-jacobsen-niels-lyhne-hanna-astrup-larsen-v1/j-p-jacobsen-niels-lyhne-hanna-astrup-larsen.uk.md",
+     "size": 655967
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Нільс Лінне, поет-початківець, розривається між романтизмом і вірою старої традиції та сучасними уявленнями про реалізм і розум. Його стосунки з різними жінками, зокрема з його молодою тіткою Едель, вільною духом Копенгагена, та пані Бойє, пристрасною художницею, лише призводять до подальшого розчарування в його пошуках сенсу в світі, що стрімко змінюється.",
+    "Опублікований у 1880 році, другий роман Якобсена «Нільс Лінне» не був сприйнятий так добре, як його перший, ані критиками, ані публікою. Друге видання побачило світ лише після його смерті в 1885 році."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "j-m-synge-the-well-of-the-saints",
    "version": 1,
