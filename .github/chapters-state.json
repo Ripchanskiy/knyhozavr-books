@@ -5876,6 +5876,15 @@
   "review": true,
   "tag": "j-sheridan-le-fanu-the-wyvern-mystery-v1"
  },
+ "j-sheridan-le-fanu-uncle-silas": {
+  "bytes": 4967734,
+  "chapters": 67,
+  "date": "2026-12-22",
+  "fingerprint": "c6fbf82144c3d85e",
+  "rel": "j-sheridan-le-fanu/uncle-silas",
+  "review": true,
+  "tag": "j-sheridan-le-fanu-uncle-silas-v1"
+ },
  "j-storer-clouston-simon": {
   "bytes": 2511961,
   "chapters": 40,
@@ -5893,6 +5902,15 @@
   "rel": "j-storer-clouston/the-man-from-the-clouds",
   "review": true,
   "tag": "j-storer-clouston-the-man-from-the-clouds-v1"
+ },
+ "j-storer-clouston-the-spy-in-black": {
+  "bytes": 1756904,
+  "chapters": 27,
+  "date": "2026-12-22",
+  "fingerprint": "96ae1af7e4e89373",
+  "rel": "j-storer-clouston/the-spy-in-black",
+  "review": true,
+  "tag": "j-storer-clouston-the-spy-in-black-v1"
  },
  "jacob-riis-how-the-other-half-lives": {
   "bytes": 2314294,
