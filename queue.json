@@ -9,30 +9,25 @@
    "percent": 90
   },
   {
-   "id": "j-sheridan-le-fanu-uncle-silas",
-   "title": "Uncle Silas",
-   "author": "J. Sheridan Le Fanu",
-   "percent": 99
-  },
-  {
    "id": "j-storer-clouston-the-spy-in-black",
    "title": "The Spy in Black",
    "author": "J. Storer Clouston",
-   "percent": 98
+   "percent": 99
   },
   {
    "id": "jack-black-you-cant-win",
    "title": "You Can’t Win",
    "author": "Jack Black",
    "percent": 1
-  }
- ],
- "next": [
+  },
   {
    "id": "jack-london-before-adam",
    "title": "Before Adam",
-   "author": "Jack London"
-  },
+   "author": "Jack London",
+   "percent": 4
+  }
+ ],
+ "next": [
   {
    "id": "jack-london-lost-face",
    "title": "Lost Face",
@@ -177,8 +172,13 @@
    "id": "jean-toomer-cane",
    "title": "Cane",
    "author": "Jean Toomer"
+  },
+  {
+   "id": "jessie-redmon-fauset-plum-bun",
+   "title": "Plum Bun",
+   "author": "Jessie Redmon Fauset"
   }
  ],
- "waiting": 47,
- "generated_at": "2026-12-22T17:44:06+00:00"
+ "waiting": 46,
+ "generated_at": "2026-12-22T17:45:04+00:00"
 }
