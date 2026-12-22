@@ -6,13 +6,13 @@
    "id": "j-s-fletcher-the-charing-cross-mystery",
    "title": "The Charing Cross Mystery",
    "author": "J. S. Fletcher",
-   "percent": 91
+   "percent": 92
   },
   {
    "id": "j-s-fletcher-the-middle-of-things",
    "title": "The Middle of Things",
    "author": "J. S. Fletcher",
-   "percent": 62
+   "percent": 63
   },
   {
    "id": "j-s-fletcher-the-middle-temple-murder",
@@ -152,8 +152,33 @@
    "id": "james-hogg-the-private-memoirs-and-confessions-o",
    "title": "The Private Memoirs and Confessions of a Justified Sinner",
    "author": "James Hogg"
+  },
+  {
+   "id": "james-joyce-a-portrait-of-the-artist-as-a-young",
+   "title": "A Portrait of the Artist as a Young Man",
+   "author": "James Joyce"
+  },
+  {
+   "id": "james-joyce-dubliners",
+   "title": "Dubliners",
+   "author": "James Joyce"
+  },
+  {
+   "id": "james-joyce-exiles",
+   "title": "Exiles",
+   "author": "James Joyce"
+  },
+  {
+   "id": "james-joyce-ulysses",
+   "title": "Ulysses",
+   "author": "James Joyce"
+  },
+  {
+   "id": "james-stephens-irish-fairy-tales",
+   "title": "Irish Fairy Tales",
+   "author": "James Stephens"
   }
  ],
- "waiting": 25,
- "generated_at": "2026-12-22T11:07:13+00:00"
+ "waiting": 33,
+ "generated_at": "2026-12-22T11:07:46+00:00"
 }
