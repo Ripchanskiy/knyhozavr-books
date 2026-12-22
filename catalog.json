@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T00:48:28+00:00",
+ "generated_at": "2026-12-22T01:36:49+00:00",
  "books": [
+  {
+   "id": "honore-de-balzac-ursule-mirouet-clara-bell",
+   "version": 1,
+   "tag": "honore-de-balzac-ursule-mirouet-clara-bell-v1",
+   "fingerprint": "9923f9a84add8a44",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/honore-de-balzac-ursule-mirouet-clara-bell-v1",
+   "date": "2026-12-22T01:36:49Z",
+   "title": "Урсула Міруе",
+   "author": "Оноре де Бальзак",
+   "original": "Honoré de Balzac. Ursule Mirouët",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/honore-de-balzac/ursule-mirouet/clara-bell",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-ursule-mirouet-clara-bell-v1/honore-de-balzac-ursule-mirouet-clara-bell.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "honore-de-balzac-ursule-mirouet-clara-bell.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-ursule-mirouet-clara-bell-v1/honore-de-balzac-ursule-mirouet-clara-bell.uk.epub",
+     "size": 720174
+    },
+    {
+     "ext": "md",
+     "name": "honore-de-balzac-ursule-mirouet-clara-bell.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-ursule-mirouet-clara-bell-v1/honore-de-balzac-ursule-mirouet-clara-bell.uk.md",
+     "size": 815093
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Коли доктор Міноре переїжджає до Немура з маленькою дівчинкою, його родичі та спадкоємці стривожені. Семидесятиоднорічний лікар заможний, і його спадкоємці вже подумки ділили між собою здобич. Вони не хотіли, щоб новий кандидат на прихильність лікаря заважав їхньому спадку.",
+    "Доктор невдовзі знаходить друзів серед місцевого кюре, відставного військового та місцевого мирового судді. Разом чоловіки обожнюють Урсулу, позашлюбну доньку племінника лікаря, і виховують її в нетрадиційному, але люблячому середовищі. Спадкоємці, яким лікар дав зрозуміти, що не має бажання з ними спілкуватися, продовжують обурюватися, хвилюватися та будувати підступи.",
+    "Коли Урсула стає підлітком і починає помічати молодих чоловіків, і одного зокрема, доктор нарешті починає згасати. Він робить розпорядження, щоб забезпечити Урсулу після його смерті, але спадкоємці в стані підвищеної готовності, і починається драма щодо того, чи буде Урсула забезпечена, чи повністю позбавлена спадку."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "honore-de-balzac-the-lily-of-the-valley-james-wa",
    "version": 1,
