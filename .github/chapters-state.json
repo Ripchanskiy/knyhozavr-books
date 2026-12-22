@@ -5615,6 +5615,42 @@
   "review": true,
   "tag": "hugh-lofting-the-voyages-of-doctor-dolittle-v1"
  },
+ "hugh-walpole-the-dark-forest": {
+  "bytes": 1875991,
+  "chapters": 12,
+  "date": "2026-12-22",
+  "fingerprint": "87176453381d39d4",
+  "rel": "hugh-walpole/the-dark-forest",
+  "review": true,
+  "tag": "hugh-walpole-the-dark-forest-v1"
+ },
+ "hugh-walpole-the-secret-city": {
+  "bytes": 3778146,
+  "chapters": 53,
+  "date": "2026-12-22",
+  "fingerprint": "dfa73c74eea54fef",
+  "rel": "hugh-walpole/the-secret-city",
+  "review": true,
+  "tag": "hugh-walpole-the-secret-city-v1"
+ },
+ "isaac-asimov-short-science-fiction": {
+  "bytes": 584092,
+  "chapters": 5,
+  "date": "2026-12-22",
+  "fingerprint": "ad9441e95467a21b",
+  "rel": "isaac-asimov/short-science-fiction",
+  "review": true,
+  "tag": "isaac-asimov-short-science-fiction-v1"
+ },
+ "israel-zangwill-the-big-bow-mystery": {
+  "bytes": 1181375,
+  "chapters": 14,
+  "date": "2026-12-22",
+  "fingerprint": "3ea49dc6ddec9e8f",
+  "rel": "israel-zangwill/the-big-bow-mystery",
+  "review": true,
+  "tag": "israel-zangwill-the-big-bow-mystery-v1"
+ },
  "j-s-fletcher-scarhaven-keep": {
   "bytes": 2277439,
   "chapters": 31,
@@ -5623,6 +5659,15 @@
   "rel": "j-s-fletcher/scarhaven-keep",
   "review": true,
   "tag": "j-s-fletcher-scarhaven-keep-v1"
+ },
+ "j-s-fletcher-the-borough-treasurer": {
+  "bytes": 2297941,
+  "chapters": 31,
+  "date": "2026-12-22",
+  "fingerprint": "657b89fd384651fe",
+  "rel": "j-s-fletcher/the-borough-treasurer",
+  "review": true,
+  "tag": "j-s-fletcher-the-borough-treasurer-v1"
  },
  "joseph-conrad-ford-madox-ford-romance": {
   "bytes": 3677934,
