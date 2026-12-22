@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T18:08:52+00:00",
+ "generated_at": "2026-12-22T18:20:53+00:00",
  "books": [
+  {
+   "id": "jack-london-lost-face",
+   "version": 1,
+   "tag": "jack-london-lost-face-v1",
+   "fingerprint": "da06200b70aebb3c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/jack-london-lost-face-v1",
+   "date": "2026-12-22T18:20:53Z",
+   "title": "Втрачене обличчя",
+   "author": "Джек Лондон",
+   "original": "Jack London. Lost Face",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди"
+   ],
+   "source": "https://standardebooks.org/ebooks/jack-london/lost-face",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jack-london-lost-face-v1/jack-london-lost-face.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "jack-london-lost-face.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jack-london-lost-face-v1/jack-london-lost-face.uk.epub",
+     "size": 466575
+    },
+    {
+     "ext": "md",
+     "name": "jack-london-lost-face.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jack-london-lost-face-v1/jack-london-lost-face.uk.md",
+     "size": 387900
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Перша збірка оповідань Джека Лондона «Загублене обличчя» містить сім історій про золоту лихоманку на Клондайку. В оповіданні «Загублене обличчя» злодій хутра Субієнков стикається з жорстокими тортурами та стратою від племені індіанців, озброєний лише своїм розумом. «Довіра» – це історія про небезпеки річки Юкон. Найвідоміше оповідання Джека Лондона «Щоб розпалити вогонь» розповідає про безіменного чоловіка та його собаку, які намагаються вижити у замерзлій Північній території. В оповіданні «Та пляма» головний герой, Пляма, – дуже незвичайний собака-упряжник на Юконі. «Приплив золота» – це історія кохання на тлі суворих краєвидів Юкону. «Смерть Маркуса О’Браєна» розповідає про справедливого, але суворого суддю Маркуса О’Браєна в поселенні Ред-Кау. «Винахідливість Порпортука» розповідає про Ель-Су та Порпортука, двох індіанців серед білих поселенців."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "jack-london-before-adam",
    "version": 1,
