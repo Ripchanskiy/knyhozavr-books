@@ -5813,6 +5813,15 @@
   "review": true,
   "tag": "j-s-fletcher-the-charing-cross-mystery-v1"
  },
+ "j-s-fletcher-the-middle-of-things": {
+  "bytes": 2209397,
+  "chapters": 29,
+  "date": "2026-12-22",
+  "fingerprint": "165cf44869be6c36",
+  "rel": "j-s-fletcher/the-middle-of-things",
+  "review": true,
+  "tag": "j-s-fletcher-the-middle-of-things-v1"
+ },
  "joseph-conrad-ford-madox-ford-romance": {
   "bytes": 3677934,
   "chapters": 34,
