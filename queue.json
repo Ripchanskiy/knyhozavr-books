@@ -6,33 +6,28 @@
    "id": "james-joyce-exiles",
    "title": "Exiles",
    "author": "James Joyce",
-   "percent": 40
+   "percent": 44
   },
   {
    "id": "james-stephens-irish-fairy-tales",
    "title": "Irish Fairy Tales",
    "author": "James Stephens",
-   "percent": 21
-  },
-  {
-   "id": "james-stephens-mary-mary",
-   "title": "Mary, Mary",
-   "author": "James Stephens",
-   "percent": 85
+   "percent": 24
   },
   {
    "id": "james-stephens-the-crock-of-gold",
    "title": "The Crock of Gold",
    "author": "James Stephens",
+   "percent": 6
+  },
+  {
+   "id": "james-stephens-the-demi-gods",
+   "title": "The Demi-Gods",
+   "author": "James Stephens",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "james-stephens-the-demi-gods",
-   "title": "The Demi-Gods",
-   "author": "James Stephens"
-  },
   {
    "id": "james-weldon-johnson-the-autobiography-of-an-ex",
    "title": "The Autobiography of an Ex-Colored Man",
@@ -174,6 +169,6 @@
    "author": "John Dewey"
   }
  ],
- "waiting": 29,
- "generated_at": "2026-12-22T22:58:47+00:00"
+ "waiting": 28,
+ "generated_at": "2026-12-22T23:02:24+00:00"
 }
