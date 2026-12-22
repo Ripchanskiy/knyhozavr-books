@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T11:08:38+00:00",
+ "generated_at": "2026-12-22T11:15:44+00:00",
  "books": [
+  {
+   "id": "j-s-fletcher-the-charing-cross-mystery",
+   "version": 1,
+   "tag": "j-s-fletcher-the-charing-cross-mystery-v1",
+   "fingerprint": "c2797c3338e3e321",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/j-s-fletcher-the-charing-cross-mystery-v1",
+   "date": "2026-12-22T11:15:44Z",
+   "title": "Таємниця Чарінг-Кросу",
+   "author": "Дж. С. Флетчер",
+   "original": "J. S. Fletcher. The Charing Cross Mystery",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/j-s-fletcher/the-charing-cross-mystery",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-s-fletcher-the-charing-cross-mystery-v1/j-s-fletcher-the-charing-cross-mystery.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "j-s-fletcher-the-charing-cross-mystery.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-s-fletcher-the-charing-cross-mystery-v1/j-s-fletcher-the-charing-cross-mystery.uk.epub",
+     "size": 1024842
+    },
+    {
+     "ext": "md",
+     "name": "j-s-fletcher-the-charing-cross-mystery.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-s-fletcher-the-charing-cross-mystery-v1/j-s-fletcher-the-charing-cross-mystery.uk.md",
+     "size": 729350
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Таємниця Чарінг-Кросу розповідає про молодого адвоката, Гетевіка, який випадково опиняється в одному вагоні з колишнім поліцейським інспектором, котрий раптово помирає в нього на очах. Інший чоловік у вагоні тікає на наступній зупинці й зникає. Гетевік береться самостійно розслідувати те, що виявляється вбивством.",
+    "Дж. С. Флетчер спочатку написав цю історію в 1922 році для щотижневого журналу, який назвав її «Чорні гроші». У 1923 році її було опубліковано в окремому томі під назвою «Таємниця Чарінг-Кросу», і вона одразу ж була перевидана через свою популярність.",
+    "Роман є класичним едвардіанським детективним твором, де сюжет закручується й повертається, коли все більше людей стають учасниками розслідування, як слідчі, так і підозрювані."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "j-p-jacobsen-niels-lyhne-hanna-astrup-larsen",
    "version": 1,
