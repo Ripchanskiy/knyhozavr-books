@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T21:34:07+00:00",
+ "generated_at": "2026-12-22T21:39:22+00:00",
  "books": [
+  {
+   "id": "james-branch-cabell-the-cords-of-vanity",
+   "version": 1,
+   "tag": "james-branch-cabell-the-cords-of-vanity-v1",
+   "fingerprint": "1c3abbf657fab160",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/james-branch-cabell-the-cords-of-vanity-v1",
+   "date": "2026-12-22T21:39:22Z",
+   "title": "Пута Суєти",
+   "author": "Джеймс Бренч Кебелл",
+   "original": "James Branch Cabell. The Cords of Vanity",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/james-branch-cabell/the-cords-of-vanity",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-branch-cabell-the-cords-of-vanity-v1/james-branch-cabell-the-cords-of-vanity.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "james-branch-cabell-the-cords-of-vanity.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-branch-cabell-the-cords-of-vanity-v1/james-branch-cabell-the-cords-of-vanity.uk.epub",
+     "size": 686307
+    },
+    {
+     "ext": "md",
+     "name": "james-branch-cabell-the-cords-of-vanity.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-branch-cabell-the-cords-of-vanity-v1/james-branch-cabell-the-cords-of-vanity.uk.md",
+     "size": 845377
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Корди Марнославства Джеймса Бренча Кабелла — тринадцята частина його «Біографії життя Мануеля».",
+    "Роберт Езеридж Таунсенд — зарозумілий юнак зі знатної заможної родини (він праправнук Юрґена з Пуатесме). Підлітком він закохується у Стеллу, розпочинаючи перший із багатьох любовних романів. Марнославство Таунсенда дозволяє йому проходити через ці любовні зв’язки, нехтуючи жінками, які є об’єктами його «прихильності». З роками він починає дорослішати, але все ще бореться з потребою уникати будь-якої ситуації, яка може завдати йому неприємностей.",
+    "«Корди Марнославства» вперше були опубліковані 1909 року, а переглянуті 1920-го (саме це видання покладено в основу цієї електронної книги) з передмовою автора Вілсона Фолетта. Шість розділів спочатку були опубліковані як оповідання в щомісячному літературному журналі The Smart Set."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "james-branch-cabell-the-cream-of-the-jest",
    "version": 1,
