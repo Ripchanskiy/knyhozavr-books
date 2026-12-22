@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T10:57:18+00:00",
+ "generated_at": "2026-12-22T10:57:50+00:00",
  "books": [
+  {
+   "id": "j-s-fletcher-the-borough-treasurer",
+   "version": 1,
+   "tag": "j-s-fletcher-the-borough-treasurer-v1",
+   "fingerprint": "657b89fd384651fe",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/j-s-fletcher-the-borough-treasurer-v1",
+   "date": "2026-12-22T10:57:50Z",
+   "title": "Скарбник містечка",
+   "author": "Дж. С. Флетчер",
+   "original": "J. S. Fletcher. The Borough Treasurer",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/j-s-fletcher/the-borough-treasurer",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-s-fletcher-the-borough-treasurer-v1/j-s-fletcher-the-borough-treasurer.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "j-s-fletcher-the-borough-treasurer.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-s-fletcher-the-borough-treasurer-v1/j-s-fletcher-the-borough-treasurer.uk.epub",
+     "size": 802107
+    },
+    {
+     "ext": "md",
+     "name": "j-s-fletcher-the-borough-treasurer.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-s-fletcher-the-borough-treasurer-v1/j-s-fletcher-the-borough-treasurer.uk.md",
+     "size": 733945
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Ділові партнери Ентоні Малалью та Мілфорд Котерстоун проживають у йоркширському містечку Гай-Маркет уже тридцять років. Їхня будівельна компанія процвітає, а володіння нерухомістю розширюються. Але їхнє тихе, задоволене існування перевертається з ніг на голову, коли одного з їхніх квартирантів, відставного детектива, знаходять убитим. Спочатку підозра падає на дивного місцевого жителя, але самі Малалью та Котерстоун мають що приховувати, і тріщини в їхніх спокійних фасадах починають виявлятися.",
+    "Ґрунтовні знання та любов Дж. С. Флетчера до Йоркширу пронизують цей захопливий детектив. У міру того, як сюжет густішає, місцевий колорит і добре прописані персонажі посилюють драматизм і затягують читача."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "hugh-walpole-the-secret-city",
    "version": 1,
