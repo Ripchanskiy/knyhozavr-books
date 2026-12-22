@@ -5858,6 +5858,15 @@
   "review": true,
   "tag": "j-s-fletcher-when-charles-the-first-was-king-v1"
  },
+ "j-sheridan-le-fanu-short-fiction": {
+  "bytes": 7118161,
+  "chapters": 40,
+  "date": "2026-12-22",
+  "fingerprint": "43963e522aad7aec",
+  "rel": "j-sheridan-le-fanu/short-fiction",
+  "review": true,
+  "tag": "j-sheridan-le-fanu-short-fiction-v1"
+ },
  "j-sheridan-le-fanu-the-room-in-the-dragon-volant": {
   "bytes": 1649084,
   "chapters": 27,
@@ -5929,6 +5938,15 @@
   "rel": "jack-london/lost-face",
   "review": true,
   "tag": "jack-london-lost-face-v1"
+ },
+ "jack-london-the-son-of-the-wolf": {
+  "bytes": 1064007,
+  "chapters": 9,
+  "date": "2026-12-22",
+  "fingerprint": "d5572859c2f50d9e",
+  "rel": "jack-london/the-son-of-the-wolf",
+  "review": true,
+  "tag": "jack-london-the-son-of-the-wolf-v1"
  },
  "jacob-riis-how-the-other-half-lives": {
   "bytes": 2314294,
