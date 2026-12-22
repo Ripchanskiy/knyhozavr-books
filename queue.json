@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "jacob-grimm-wilhelm-grimm-household-tales-margar",
-   "title": "Household Tales",
-   "author": "Jacob Grimm, Wilhelm Grimm",
-   "percent": 83
-  },
-  {
    "id": "james-branch-cabell-the-line-of-love",
    "title": "The Line of Love",
    "author": "James Branch Cabell",
-   "percent": 15
+   "percent": 81
   },
   {
    "id": "james-de-mille-a-strange-manuscript-found-in-a-c",
    "title": "A Strange Manuscript Found in a Copper Cylinder",
    "author": "James De Mille",
-   "percent": 6
+   "percent": 61
   },
   {
    "id": "james-hogg-the-private-memoirs-and-confessions-o",
    "title": "The Private Memoirs and Confessions of a Justified Sinner",
    "author": "James Hogg",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 88
+  },
   {
    "id": "james-joyce-exiles",
    "title": "Exiles",
-   "author": "James Joyce"
-  },
+   "author": "James Joyce",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "james-stephens-irish-fairy-tales",
    "title": "Irish Fairy Tales",
@@ -177,8 +172,13 @@
    "id": "john-cowper-powys-wolf-solent",
    "title": "Wolf Solent",
    "author": "John Cowper Powys"
+  },
+  {
+   "id": "john-dewey-democracy-and-education",
+   "title": "Democracy and Education",
+   "author": "John Dewey"
   }
  ],
- "waiting": 33,
- "generated_at": "2026-12-22T21:43:46+00:00"
+ "waiting": 32,
+ "generated_at": "2026-12-22T22:27:59+00:00"
 }
