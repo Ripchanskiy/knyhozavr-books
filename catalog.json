@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T12:08:50+00:00",
+ "generated_at": "2026-12-22T12:31:01+00:00",
  "books": [
+  {
+   "id": "j-s-fletcher-the-paradise-mystery",
+   "version": 1,
+   "tag": "j-s-fletcher-the-paradise-mystery-v1",
+   "fingerprint": "62bc82832cbb77b9",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/j-s-fletcher-the-paradise-mystery-v1",
+   "date": "2026-12-22T12:31:01Z",
+   "title": "Таємниця Раю",
+   "author": "Дж. С. Флетчер",
+   "original": "J. S. Fletcher. The Paradise Mystery",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/j-s-fletcher/the-paradise-mystery",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-s-fletcher-the-paradise-mystery-v1/j-s-fletcher-the-paradise-mystery.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "j-s-fletcher-the-paradise-mystery.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-s-fletcher-the-paradise-mystery-v1/j-s-fletcher-the-paradise-mystery.uk.epub",
+     "size": 697376
+    },
+    {
+     "ext": "md",
+     "name": "j-s-fletcher-the-paradise-mystery.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-s-fletcher-the-paradise-mystery-v1/j-s-fletcher-the-paradise-mystery.uk.md",
+     "size": 751231
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Кафедральний собор Врічестера має поруч чудовий і старовинний сад, який місцеві називають «Раєм». Одного ранку чоловік, невідомий у цих краях, падає з дзвіниці собору просто в цей сад. Пембертона Брайса, молодого лікаря, якого щойно звільнили з медичної практики в соборному закритті, викликають на місце події. Побачивши старшого лікаря, який його звільнив, у збудженому стані, він швидко обчислює, як може використати на свою користь факти, які відомі лише йому, — а приз, який він сповнений рішучості здобути, це прекрасна підопічна його колишнього роботодавця.",
+    "Хоча сюжет «Таємниці Раю» може й не відповідати правилам, які згодом Детективний клуб намагався нав’язати детективній прозі Золотої доби, Дж. С. Флетчер все ж створює захопливу таємницю, яка з кожним поворотом подій стає дедалі глибшою."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "jacob-riis-how-the-other-half-lives",
    "version": 1,
