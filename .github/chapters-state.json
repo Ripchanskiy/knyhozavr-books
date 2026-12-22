@@ -5651,6 +5651,33 @@
   "review": true,
   "tag": "israel-zangwill-the-big-bow-mystery-v1"
  },
+ "italo-svevo-confessions-of-zeno-beryl-de-zoete": {
+  "bytes": 2735196,
+  "chapters": 8,
+  "date": "2026-12-22",
+  "fingerprint": "4a7b3cbd85df8353",
+  "rel": "italo-svevo/confessions-of-zeno",
+  "review": true,
+  "tag": "italo-svevo-confessions-of-zeno-beryl-de-zoete-v1"
+ },
+ "ivy-compton-burnett-pastors-and-masters": {
+  "bytes": 731141,
+  "chapters": 7,
+  "date": "2026-12-22",
+  "fingerprint": "f86a6b8d5814430b",
+  "rel": "ivy-compton-burnett/pastors-and-masters",
+  "review": true,
+  "tag": "ivy-compton-burnett-pastors-and-masters-v1"
+ },
+ "j-b-priestley-the-good-companions": {
+  "bytes": 4725740,
+  "chapters": 20,
+  "date": "2026-12-22",
+  "fingerprint": "db4293bb6e64ed4f",
+  "rel": "j-b-priestley/the-good-companions",
+  "review": true,
+  "tag": "j-b-priestley-the-good-companions-v1"
+ },
  "j-s-fletcher-scarhaven-keep": {
   "bytes": 2277439,
   "chapters": 31,
