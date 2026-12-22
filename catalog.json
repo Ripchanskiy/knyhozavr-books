@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T17:45:54+00:00",
+ "generated_at": "2026-12-22T18:08:52+00:00",
  "books": [
+  {
+   "id": "jack-london-before-adam",
+   "version": 1,
+   "tag": "jack-london-before-adam-v1",
+   "fingerprint": "12f18aaf4b3d89a8",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/jack-london-before-adam-v1",
+   "date": "2026-12-22T18:08:52Z",
+   "title": "До Адама",
+   "author": "Джек Лондон",
+   "original": "Jack London. Before Adam",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/jack-london/before-adam",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jack-london-before-adam-v1/jack-london-before-adam.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "jack-london-before-adam.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jack-london-before-adam-v1/jack-london-before-adam.uk.epub",
+     "size": 1132447
+    },
+    {
+     "ext": "md",
+     "name": "jack-london-before-adam.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jack-london-before-adam-v1/jack-london-before-adam.uk.md",
+     "size": 363436
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У «До Адама» неназваний оповідач описує життя одного зі своїх предків, який жив у період переходу від мавпи до людини.",
+    "Написаний і виданий на початку XX століття, роман містить ідеї, поширені для того періоду, як-от науковий расизм і расова пам’ять, а також елементи євгенічної думки. Це робить твір застарілим як з наукової, так і з соціальної точки зору.",
+    "Сьогодні роман затьмарений більш успішними творами Джека Лондона, як-от «Поклик предків» і «Мартін Іден»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "j-storer-clouston-the-spy-in-black",
    "version": 1,
