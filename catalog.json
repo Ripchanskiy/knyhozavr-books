@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T11:44:57+00:00",
+ "generated_at": "2026-12-22T12:08:50+00:00",
  "books": [
+  {
+   "id": "jacob-riis-how-the-other-half-lives",
+   "version": 1,
+   "tag": "jacob-riis-how-the-other-half-lives-v1",
+   "fingerprint": "b1ab498dd09166d8",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/jacob-riis-how-the-other-half-lives-v1",
+   "date": "2026-12-22T12:08:49Z",
+   "title": "Як живе інша половина",
+   "author": "Якоб Рііс",
+   "original": "Jacob Riis. How the Other Half Lives",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/jacob-riis/how-the-other-half-lives",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jacob-riis-how-the-other-half-lives-v1/jacob-riis-how-the-other-half-lives.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "jacob-riis-how-the-other-half-lives.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jacob-riis-how-the-other-half-lives-v1/jacob-riis-how-the-other-half-lives.uk.epub",
+     "size": 24148743
+    },
+    {
+     "ext": "md",
+     "name": "jacob-riis-how-the-other-half-lives.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jacob-riis-how-the-other-half-lives-v1/jacob-riis-how-the-other-half-lives.uk.md",
+     "size": 809038
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Дансько-американський журналіст Якоб Ріс відвідав нетрі Нью-Йорка, щоб висвітлити злидні, в яких жила «інша половина». Він використовував фотографії зі спалахом (тодішню новинку), статистичні таблиці та особисті історії, щоб яскраво зобразити різні райони міста та етнічні групи. Але книга — це не лише фактичний документ, а й моралістична оцінка жадібних домовласників, достатку дешевих пивних і салунів, низьких моральних якостей мешканців і мізерної платні, на яку намагалися вижити бідняки. Він описав деякі вже впроваджені реформи, а також ті, що ще були потрібні.",
+    "«Як живе інша половина» була написана в час, коли багато людей напливало до Нью-Йорка. Вперше вона була опублікована як стаття в журналі Scribner’s Magazine у 1889 році разом з численними ілюстраціями, що базувалися безпосередньо на фотографіях Ріса. Наступного року її було розширено до повноцінної книги, з додаванням більшої кількості ілюстрацій та деяких оригінальних фотографій Ріса. Середній і вищий класи були шоковані тим, що описувала книга, про що вони знали дуже мало. Християнські організації в Нью-Йорку та за його межами відреагували подібно. Книга отримала широке визнання та призвела до впровадження багатьох реформ у наступні роки, спрямованих на покращення умов у нетрях і життя робітничого класу."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "j-s-fletcher-the-middle-of-things",
    "version": 1,
