@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T11:05:01+00:00",
+ "generated_at": "2026-12-22T11:05:43+00:00",
  "books": [
+  {
+   "id": "j-k-huysmans-la-bas-keene-wallace",
+   "version": 1,
+   "tag": "j-k-huysmans-la-bas-keene-wallace-v1",
+   "fingerprint": "58d4544e86afec4e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/j-k-huysmans-la-bas-keene-wallace-v1",
+   "date": "2026-12-22T11:05:43Z",
+   "title": "Там, унизу",
+   "author": "Ж.-К. Гюїсманс",
+   "original": "J.-K. Huysmans. Là-Bas",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/j-k-huysmans/la-bas/keene-wallace",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-k-huysmans-la-bas-keene-wallace-v1/j-k-huysmans-la-bas-keene-wallace.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "j-k-huysmans-la-bas-keene-wallace.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-k-huysmans-la-bas-keene-wallace-v1/j-k-huysmans-la-bas-keene-wallace.uk.epub",
+     "size": 756947
+    },
+    {
+     "ext": "md",
+     "name": "j-k-huysmans-la-bas-keene-wallace.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-k-huysmans-la-bas-keene-wallace-v1/j-k-huysmans-la-bas-keene-wallace.uk.md",
+     "size": 871508
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Паризький автор Дюрталь старанно працює над своєю біографією французького лицаря та сумнозвісного дитячого вбивці Жиля де Ре, але питання про те, як довірена особа Жанни д’Арк стала такою постаттю розпусти, важко розв’язати. Звертаючись до свого друга й довіреної особи Де Ермі, він поступово з’ясовує, що сатанізм часів де Ре не лише досі активний у Парижі 1890-х років, але й що в його соціальному колі є його прихильники.",
+    "Ж.-К. Гюїсманс, який уже здобув славу завдяки успіху «Навпаки», написав «Там, унизу» (також перекладається як «Внизу») в час, коли він боровся зі своїм шляхом назад до католицизму, і персонаж Дюрталя є досить невигадливим автобіографічним портретом. Кожен персонаж представляє алегоричну фракцію в релігійних дебатах того часу, і їхні розмови та взаємодія з Дюрталем допомагають йому знайти власну духовну істину. Описи як сатанинських церемоній, так і сексуального насильства де Ре над дітьми шокували Францію кінця століття; якщо сучасний читач, який полюбляє жахи, звик до першого, то друге зберігає свою нудотну силу.",
+    "Це видання Standard Ebooks містить переклад Кіна Воллеса з оригінального французького тексту Гюїсманса 1924 року, а також відновлену сцену сексуального характеру, яка була вилучена з деяких інших видань."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "j-k-huysmans-against-the-grain-groves-michaux",
    "version": 1,
