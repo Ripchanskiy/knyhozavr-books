@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T11:00:01+00:00",
+ "generated_at": "2026-12-22T11:01:06+00:00",
  "books": [
+  {
+   "id": "j-b-priestley-the-good-companions",
+   "version": 1,
+   "tag": "j-b-priestley-the-good-companions-v1",
+   "fingerprint": "db4293bb6e64ed4f",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/j-b-priestley-the-good-companions-v1",
+   "date": "2026-12-22T11:01:06Z",
+   "title": "Добрі товариші",
+   "author": "Дж. Б. Прістлі",
+   "original": "J. B. Priestley. The Good Companions",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/j-b-priestley/the-good-companions",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-b-priestley-the-good-companions-v1/j-b-priestley-the-good-companions.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "j-b-priestley-the-good-companions.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-b-priestley-the-good-companions-v1/j-b-priestley-the-good-companions.uk.epub",
+     "size": 1122459
+    },
+    {
+     "ext": "md",
+     "name": "j-b-priestley-the-good-companions.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-b-priestley-the-good-companions-v1/j-b-priestley-the-good-companions.uk.md",
+     "size": 2410959
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Джесс Оукройд — робітник середнього віку на фабриці, Елізабет Трант — безцільна дочка померлого полковника, а Ініго Джоліфант — занудьгував шкільний вчитель. Усі троє, незадоволені тим, як склалося їхнє життя, вирушають у подорожі, щоб прояснити думки та спробувати щось нове.",
+    "Після пікарескного початку, в якому кожен із цих трьох персонажів переживає різні пригоди, вони всі випадково зустрічаються з «Дінкі Дус» — «концерт-паті» — різновидом мандрівного музичного водевілю, які відчувають, що їхній виступ потребує змін. Усі вони об’єднуються, щоб створити новий виступ під назвою «Гарні товариші», і вирушають заробляти статки в дорозі в епоху, коли радіо та кіно ставали дедалі помітнішими елементами культурного середовища.",
+    "«Гарні товариші», третій роман Дж. Б. Прістлі, мав величезний успіх, який приніс йому національну славу. Сюжет легкий і повітряний, а персонажі — життєрадісні та чарівні. Прістлі, уродженець Йоркширу, пише діалектом для будь-якого персонажа, який не говорить літературною англійською, надаючи головним героям і людям, яких вони зустрічають, автентичності, коли трупа подорожує англійською провінцією."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "ivy-compton-burnett-pastors-and-masters",
    "version": 1,
