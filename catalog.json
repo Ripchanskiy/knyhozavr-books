@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T19:26:51+00:00",
+ "generated_at": "2026-12-22T19:50:01+00:00",
  "books": [
+  {
+   "id": "james-branch-cabell-chivalry",
+   "version": 1,
+   "tag": "james-branch-cabell-chivalry-v1",
+   "fingerprint": "f8ac9fdfb230435e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/james-branch-cabell-chivalry-v1",
+   "date": "2026-12-22T19:50:00Z",
+   "title": "Лицарство",
+   "author": "Джеймс Бренч Кебелл",
+   "original": "James Branch Cabell. Chivalry",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі",
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/james-branch-cabell/chivalry",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-branch-cabell-chivalry-v1/james-branch-cabell-chivalry.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "james-branch-cabell-chivalry.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-branch-cabell-chivalry-v1/james-branch-cabell-chivalry.uk.epub",
+     "size": 700163
+    },
+    {
+     "ext": "md",
+     "name": "james-branch-cabell-chivalry.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-branch-cabell-chivalry-v1/james-branch-cabell-chivalry.uk.md",
+     "size": 578097
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Лицарство, збірка романтичних оповідей, написаних імовірним середньовічним поетом Ніколасом із Кана, є п’ятим томом «Біографії життя Мануеля» Джеймса Бренча Кебелла. Дія історій відбувається у середньовічній Франції та Англії і пов’язана з історичними королівськими особами. Тема лицарського кохання, де лицар зберігає честь і залишається вірним своїй дамі серця, є спільною ниткою протягом усієї книги. Персонажі беруть на себе роль трубадурів, співаючи про своє кохання та відданість.",
+    "Підзаголовок «Дізен де Рен» відсилає до типу французької поезії XV–XVI століть, що характеризується десятирядковими строфами. Тут він відповідає десяти історіям та їхнім відповідним королевам.",
+    "«Лицарство» було написано 1909 року. Згодом Кебелл розробив ідею об’єднати деякі зі своїх творів у біографічну серію, що простежує життя та спадок вигаданого Дома Мануеля. Він переробив «Лицарство» 1921 року, щоб вписати Мануеля в сюжетну лінію та пов’язати його з іншими своїми творами."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "jack-black-you-cant-win",
    "version": 1,
