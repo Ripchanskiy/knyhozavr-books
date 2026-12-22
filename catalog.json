@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T21:43:29+00:00",
+ "generated_at": "2026-12-22T22:27:44+00:00",
  "books": [
+  {
+   "id": "jacob-grimm-wilhelm-grimm-household-tales-margar",
+   "version": 1,
+   "tag": "jacob-grimm-wilhelm-grimm-household-tales-margar-v1",
+   "fingerprint": "9470174a83d4c0e3",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/jacob-grimm-wilhelm-grimm-household-tales-margar-v1",
+   "date": "2026-12-22T22:27:44Z",
+   "title": "Побутові казки",
+   "author": "Якоб Ґрімм, Вільгельм Ґрімм",
+   "original": "Jacob Grimm, Wilhelm Grimm. Household Tales",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/jacob-grimm_wilhelm-grimm/household-tales/margaret-hunt",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jacob-grimm-wilhelm-grimm-household-tales-margar-v1/jacob-grimm-wilhelm-grimm-household-tales-margar.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "jacob-grimm-wilhelm-grimm-household-tales-margar.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jacob-grimm-wilhelm-grimm-household-tales-margar-v1/jacob-grimm-wilhelm-grimm-household-tales-margar.uk.epub",
+     "size": 1409729
+    },
+    {
+     "ext": "md",
+     "name": "jacob-grimm-wilhelm-grimm-household-tales-margar.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jacob-grimm-wilhelm-grimm-household-tales-margar-v1/jacob-grimm-wilhelm-grimm-household-tales-margar.uk.md",
+     "size": 2367617
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Коли ця збірка германських казок вперше вийшла друком 1812 року під назвою «Дитячі та сімейні казки», вона містила вісімдесят шість історій і зазнала критики, оскільки, попри назву, не була особливо придатна для дітей. Протягом наступних сорока п’яти років історії додавалися, видалялися та змінювалися, аж доки остаточне, сьоме видання не було опубліковане 1857 року, містячи вже двісті десять казок. Сьогодні цю книгу зазвичай називають «Казками братів Ґрімм».",
+    "Ці казки містять добре відомих персонажів, таких як Попелюшка, Білосніжка та Рапунцель, а також багато інших, які не стали такими популярними. З роками ці історії перекладалися, переказувалися та адаптувалися до різних медіа.",
+    "Це збірка англійського перекладу Маргарет Гант 1884 року, який спочатку вийшов друком у двох томах."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "james-branch-cabell-jurgen",
    "version": 1,
