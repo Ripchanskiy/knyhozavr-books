@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T11:01:06+00:00",
+ "generated_at": "2026-12-22T11:01:39+00:00",
  "books": [
+  {
+   "id": "j-j-connington-murder-in-the-maze",
+   "version": 1,
+   "tag": "j-j-connington-murder-in-the-maze-v1",
+   "fingerprint": "805e367bc940ce51",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/j-j-connington-murder-in-the-maze-v1",
+   "date": "2026-12-22T11:01:39Z",
+   "title": "Вбивство в лабіринті",
+   "author": "Дж. Дж. Коннінгтон",
+   "original": "J. J. Connington. Murder in the Maze",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/j-j-connington/murder-in-the-maze",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-j-connington-murder-in-the-maze-v1/j-j-connington-murder-in-the-maze.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "j-j-connington-murder-in-the-maze.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-j-connington-murder-in-the-maze-v1/j-j-connington-murder-in-the-maze.uk.epub",
+     "size": 598830
+    },
+    {
+     "ext": "md",
+     "name": "j-j-connington-murder-in-the-maze.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-j-connington-murder-in-the-maze-v1/j-j-connington-murder-in-the-maze.uk.md",
+     "size": 736322
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Після того як близнюків Невіла та Роджера Шендонів обох знаходять убитими того ж дня в живоплоті на території їхнього заміського маєтку під Лондоном, головний констебль місцевого графства мусить розгадати таємницю їхньої смерті та притягнути винуватця до правосуддя.",
+    "«Убивство в лабіринті» — перший із сімнадцяти детективних романів Дж. Дж. Коннінгтона. Вперше його було опубліковано у Великій Британії 1927 року, і він знайомить читачів із найвідомішим персонажем автора — головним констеблем сером Клінтоном Дріфілдом. Науковий та академічний досвід автора додає історії значної правдоподібності."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "j-b-priestley-the-good-companions",
    "version": 1,
