@@ -9,30 +9,25 @@
    "percent": 90
   },
   {
-   "id": "j-storer-clouston-the-spy-in-black",
-   "title": "The Spy in Black",
-   "author": "J. Storer Clouston",
-   "percent": 99
-  },
-  {
    "id": "jack-black-you-cant-win",
    "title": "You Can’t Win",
    "author": "Jack Black",
-   "percent": 1
+   "percent": 2
   },
   {
    "id": "jack-london-before-adam",
    "title": "Before Adam",
    "author": "Jack London",
-   "percent": 4
-  }
- ],
- "next": [
+   "percent": 8
+  },
   {
    "id": "jack-london-lost-face",
    "title": "Lost Face",
-   "author": "Jack London"
-  },
+   "author": "Jack London",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "jack-london-the-son-of-the-wolf",
    "title": "The Son of the Wolf",
@@ -177,8 +172,13 @@
    "id": "jessie-redmon-fauset-plum-bun",
    "title": "Plum Bun",
    "author": "Jessie Redmon Fauset"
+  },
+  {
+   "id": "jessie-redmon-fauset-there-is-confusion",
+   "title": "There Is Confusion",
+   "author": "Jessie Redmon Fauset"
   }
  ],
- "waiting": 46,
- "generated_at": "2026-12-22T17:45:04+00:00"
+ "waiting": 45,
+ "generated_at": "2026-12-22T17:46:10+00:00"
 }
