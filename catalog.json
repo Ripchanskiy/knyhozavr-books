@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T11:15:44+00:00",
+ "generated_at": "2026-12-22T11:44:57+00:00",
  "books": [
+  {
+   "id": "j-s-fletcher-the-middle-of-things",
+   "version": 1,
+   "tag": "j-s-fletcher-the-middle-of-things-v1",
+   "fingerprint": "165cf44869be6c36",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/j-s-fletcher-the-middle-of-things-v1",
+   "date": "2026-12-22T11:44:57Z",
+   "title": "Середина подій",
+   "author": "Дж. С. Флетчер",
+   "original": "J. S. Fletcher. The Middle of Things",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/j-s-fletcher/the-middle-of-things",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-s-fletcher-the-middle-of-things-v1/j-s-fletcher-the-middle-of-things.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "j-s-fletcher-the-middle-of-things.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-s-fletcher-the-middle-of-things-v1/j-s-fletcher-the-middle-of-things.uk.epub",
+     "size": 677438
+    },
+    {
+     "ext": "md",
+     "name": "j-s-fletcher-the-middle-of-things.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-s-fletcher-the-middle-of-things-v1/j-s-fletcher-the-middle-of-things.uk.md",
+     "size": 723355
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Невдовзі після того, як Річард Вайнер скаржиться своїй тітці, любительці детективних історій, з якою він живе, що така література не може «справді відображати життя», він сам знаходить труп у провулку за своїм будинком. Ним виявляється його сусід, чоловік років шістдесяти, який нещодавно повернувся до Англії з Австралії, щоб наглядати за справами своєї підопічної, обдарованої молодої жінки, яка нещодавно закінчила школу. Поліція, здається, схильна вважати злочин мотивованим пограбуванням, але Вайнер і його тітка, як і адвокати, що вплутуються в цю справу, переконані, що тут є щось більше.",
+    "Здається очевидним, що Дж. С. Флетчер черпав принаймні частину натхнення для цього твору з відомої справи Тічборна, одного з найгучніших судових детективів пізнього дев’ятнадцятого століття в Англії. Вона стосувалася оскарженої особи, доведення якої принесло б величезний спадок і привілейоване становище.",
+    "Флетчер додає власний колорит і будує ще одну захопливу сюжетну лінію, яку вдається розплутати лише за допомогою його безстрашних детективів-аматорів."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "j-s-fletcher-the-charing-cross-mystery",
    "version": 1,
