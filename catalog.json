@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T11:03:47+00:00",
+ "generated_at": "2026-12-22T11:04:22+00:00",
  "books": [
+  {
+   "id": "j-j-connington-tragedy-at-ravensthorpe",
+   "version": 1,
+   "tag": "j-j-connington-tragedy-at-ravensthorpe-v1",
+   "fingerprint": "4fbbf5d85f1df40b",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/j-j-connington-tragedy-at-ravensthorpe-v1",
+   "date": "2026-12-22T11:04:22Z",
+   "title": "Трагедія в Рейвенсторпі",
+   "author": "Дж. Дж. Коннінгтон",
+   "original": "J. J. Connington. Tragedy at Ravensthorpe",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/j-j-connington/tragedy-at-ravensthorpe",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-j-connington-tragedy-at-ravensthorpe-v1/j-j-connington-tragedy-at-ravensthorpe.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "j-j-connington-tragedy-at-ravensthorpe.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-j-connington-tragedy-at-ravensthorpe-v1/j-j-connington-tragedy-at-ravensthorpe.uk.epub",
+     "size": 413199
+    },
+    {
+     "ext": "md",
+     "name": "j-j-connington-tragedy-at-ravensthorpe.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-j-connington-tragedy-at-ravensthorpe-v1/j-j-connington-tragedy-at-ravensthorpe.uk.md",
+     "size": 667426
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Під час маскараду в англійському маєтку, де виставлено цінну колекцію артефактів, лунає постріл, гасне світло і відбувається пограбування. За цим слідує розважальна, хоч і невдала, погоня за злодієм у маскарадних костюмах. Розслідування начальника поліції сера Клінтона Дріфілда виявляє, що пограбування було сплановано як невдалий жарт. З’являються суперечливі докази, незрозумілі мотиви, а потім навіть смерті, які можуть бути, а можуть і не бути пов’язані з крадіжкою.",
+    "Садиба в сільській місцевості є самобутнім і чарівним персонажем, з цікавими особливостями, як-от «будиночки фей», що підтримуються з покоління в покоління завдяки пункту в заповіті, родинному прокляттю, музею для коштовних артефактів, таємним ходам, руїнам і старому каменярському кар’єру."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "j-j-connington-the-case-with-nine-solutions",
    "version": 1,
