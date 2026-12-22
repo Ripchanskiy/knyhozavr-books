@@ -6,25 +6,25 @@
    "id": "j-sheridan-le-fanu-short-fiction",
    "title": "Short Fiction",
    "author": "J. Sheridan Le Fanu",
-   "percent": 25
+   "percent": 42
   },
   {
    "id": "j-sheridan-le-fanu-the-wyvern-mystery",
    "title": "The Wyvern Mystery",
    "author": "J. Sheridan Le Fanu",
-   "percent": 25
+   "percent": 57
   },
   {
    "id": "j-sheridan-le-fanu-uncle-silas",
    "title": "Uncle Silas",
    "author": "J. Sheridan Le Fanu",
-   "percent": 1
+   "percent": 28
   },
   {
    "id": "j-storer-clouston-simon",
    "title": "Simon",
    "author": "J. Storer Clouston",
-   "percent": 0
+   "percent": 45
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 50,
- "generated_at": "2026-12-22T13:56:54+00:00"
+ "generated_at": "2026-12-22T14:58:34+00:00"
 }
