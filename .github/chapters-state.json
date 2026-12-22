@@ -5858,6 +5858,24 @@
   "review": true,
   "tag": "j-s-fletcher-when-charles-the-first-was-king-v1"
  },
+ "j-sheridan-le-fanu-the-room-in-the-dragon-volant": {
+  "bytes": 1649084,
+  "chapters": 27,
+  "date": "2026-12-22",
+  "fingerprint": "04057d0012b59a85",
+  "rel": "j-sheridan-le-fanu/the-room-in-the-dragon-volant",
+  "review": true,
+  "tag": "j-sheridan-le-fanu-the-room-in-the-dragon-volant-v1"
+ },
+ "j-storer-clouston-simon": {
+  "bytes": 2511961,
+  "chapters": 40,
+  "date": "2026-12-22",
+  "fingerprint": "a06ceccde7f26644",
+  "rel": "j-storer-clouston/simon",
+  "review": true,
+  "tag": "j-storer-clouston-simon-v1"
+ },
  "jacob-riis-how-the-other-half-lives": {
   "bytes": 2314294,
   "chapters": 30,
