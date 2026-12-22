@@ -6,33 +6,28 @@
    "id": "j-sheridan-le-fanu-short-fiction",
    "title": "Short Fiction",
    "author": "J. Sheridan Le Fanu",
-   "percent": 84
+   "percent": 90
   },
   {
    "id": "j-sheridan-le-fanu-uncle-silas",
    "title": "Uncle Silas",
    "author": "J. Sheridan Le Fanu",
-   "percent": 91
-  },
-  {
-   "id": "j-storer-clouston-the-man-from-the-clouds",
-   "title": "The Man from the Clouds",
-   "author": "J. Storer Clouston",
-   "percent": 78
+   "percent": 99
   },
   {
    "id": "j-storer-clouston-the-spy-in-black",
    "title": "The Spy in Black",
    "author": "J. Storer Clouston",
-   "percent": 74
-  }
- ],
- "next": [
+   "percent": 98
+  },
   {
    "id": "jack-black-you-cant-win",
    "title": "You Can’t Win",
-   "author": "Jack Black"
-  },
+   "author": "Jack Black",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "jack-london-before-adam",
    "title": "Before Adam",
@@ -177,8 +172,13 @@
    "id": "jean-grave-moribund-society-and-anarchy-voltairi",
    "title": "Moribund Society and Anarchy",
    "author": "Jean Grave"
+  },
+  {
+   "id": "jean-toomer-cane",
+   "title": "Cane",
+   "author": "Jean Toomer"
   }
  ],
- "waiting": 48,
- "generated_at": "2026-12-22T17:23:40+00:00"
+ "waiting": 47,
+ "generated_at": "2026-12-22T17:44:06+00:00"
 }
