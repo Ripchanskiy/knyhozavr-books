@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T18:21:35+00:00",
+ "generated_at": "2026-12-22T18:53:45+00:00",
  "books": [
+  {
+   "id": "jack-london-the-son-of-the-wolf",
+   "version": 1,
+   "tag": "jack-london-the-son-of-the-wolf-v1",
+   "fingerprint": "d5572859c2f50d9e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/jack-london-the-son-of-the-wolf-v1",
+   "date": "2026-12-22T18:53:45Z",
+   "title": "Син Вовка",
+   "author": "Джек Лондон",
+   "original": "Jack London. The Son of the Wolf",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди"
+   ],
+   "source": "https://standardebooks.org/ebooks/jack-london/the-son-of-the-wolf",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jack-london-the-son-of-the-wolf-v1/jack-london-the-son-of-the-wolf.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "jack-london-the-son-of-the-wolf.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jack-london-the-son-of-the-wolf-v1/jack-london-the-son-of-the-wolf.uk.epub",
+     "size": 921858
+    },
+    {
+     "ext": "md",
+     "name": "jack-london-the-son-of-the-wolf.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jack-london-the-son-of-the-wolf-v1/jack-london-the-son-of-the-wolf.uk.md",
+     "size": 461573
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Збірка оповідань, що висвітлюють випробування й негаразди життя на Юконі та Алясці під час золотої лихоманки. Жадібність, рішучість, співчуття, конкуренція та виживання домінують, коли корінні племена змішуються із західними поселенцями. Попри закони, яких дотримується кожна культура, закон дикої природи здолає вас, якщо ви не готові."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "j-sheridan-le-fanu-short-fiction",
    "version": 1,
