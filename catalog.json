@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T13:56:04+00:00",
+ "generated_at": "2026-12-22T13:56:38+00:00",
  "books": [
+  {
+   "id": "j-sheridan-le-fanu-the-room-in-the-dragon-volant",
+   "version": 1,
+   "tag": "j-sheridan-le-fanu-the-room-in-the-dragon-volant-v1",
+   "fingerprint": "04057d0012b59a85",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/j-sheridan-le-fanu-the-room-in-the-dragon-volant-v1",
+   "date": "2026-12-22T13:56:38Z",
+   "title": "Кімната в «Драконі Воланті»",
+   "author": "Дж. Шерідан Ле Фаню",
+   "original": "J. Sheridan Le Fanu. The Room in the Dragon Volant",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/j-sheridan-le-fanu/the-room-in-the-dragon-volant",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-sheridan-le-fanu-the-room-in-the-dragon-volant-v1/j-sheridan-le-fanu-the-room-in-the-dragon-volant.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "j-sheridan-le-fanu-the-room-in-the-dragon-volant.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-sheridan-le-fanu-the-room-in-the-dragon-volant-v1/j-sheridan-le-fanu-the-room-in-the-dragon-volant.uk.epub",
+     "size": 614760
+    },
+    {
+     "ext": "md",
+     "name": "j-sheridan-le-fanu-the-room-in-the-dragon-volant.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-sheridan-le-fanu-the-room-in-the-dragon-volant-v1/j-sheridan-le-fanu-the-room-in-the-dragon-volant.uk.md",
+     "size": 423445
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Уперше опублікована у збірці «У темному склі», ця готична новела містить одні з найатмосферніших текстів Дж. Шерідана Ле Фаню.",
+    "У 1815 році Європа ще оговтується від наполеонівських війн. Молодий заможний англієць вирушає в подорож до Франції та Бельгії, де швидко опиняється в оточенні персонажів, які, можливо, не є тими, за кого себе видають: чарівної молодої графині з жорстоким чоловіком, елегантного джентльмена, втягнутого в делікатні політичні інтриги, жорстокого, потворного старого солдата, спраглого помсти, та ворожки, яка, здається, знає все про його справи.",
+    "Ле Фаню сплітає ці нитки в хитромудро закручений детектив, сповнений зловісної атмосфери, притаманної його відомішим історіям про привидів. У ньому безліч захопливих персонажів та колоритних місць — від сільського трактиру до маскараду у Версальському палаці та таємничого занедбаного готелю «Літаючий дракон»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "j-s-fletcher-when-charles-the-first-was-king",
    "version": 1,
