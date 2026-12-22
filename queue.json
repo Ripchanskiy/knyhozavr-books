@@ -3,46 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "hugh-lofting-the-voyages-of-doctor-dolittle",
-   "title": "The Voyages of Doctor Dolittle",
-   "author": "Hugh Lofting",
-   "percent": 70
-  },
-  {
-   "id": "hugh-walpole-the-dark-forest",
-   "title": "The Dark Forest",
-   "author": "Hugh Walpole",
-   "percent": 33
-  },
-  {
    "id": "hugh-walpole-the-secret-city",
    "title": "The Secret City",
    "author": "Hugh Walpole",
-   "percent": 9
+   "percent": 52
   },
-  {
-   "id": "isaac-asimov-short-science-fiction",
-   "title": "Short Science Fiction",
-   "author": "Isaac Asimov",
-   "percent": 23
-  }
- ],
- "next": [
   {
    "id": "israel-zangwill-the-big-bow-mystery",
    "title": "The Big Bow Mystery",
-   "author": "Israel Zangwill"
+   "author": "Israel Zangwill",
+   "percent": 68
   },
   {
    "id": "italo-svevo-confessions-of-zeno-beryl-de-zoete",
    "title": "Confessions of Zeno",
-   "author": "Italo Svevo"
+   "author": "Italo Svevo",
+   "percent": 15
   },
   {
    "id": "ivy-compton-burnett-pastors-and-masters",
    "title": "Pastors and Masters",
-   "author": "Ivy Compton-Burnett"
-  },
+   "author": "Ivy Compton-Burnett",
+   "percent": 11
+  }
+ ],
+ "next": [
   {
    "id": "j-b-priestley-the-good-companions",
    "title": "The Good Companions",
@@ -177,8 +162,23 @@
    "id": "j-storer-clouston-the-man-from-the-clouds",
    "title": "The Man from the Clouds",
    "author": "J. Storer Clouston"
+  },
+  {
+   "id": "j-storer-clouston-the-spy-in-black",
+   "title": "The Spy in Black",
+   "author": "J. Storer Clouston"
+  },
+  {
+   "id": "jack-black-you-cant-win",
+   "title": "You Can’t Win",
+   "author": "Jack Black"
+  },
+  {
+   "id": "jack-london-before-adam",
+   "title": "Before Adam",
+   "author": "Jack London"
   }
  ],
- "waiting": 36,
- "generated_at": "2026-12-22T02:43:07+00:00"
+ "waiting": 33,
+ "generated_at": "2026-12-22T03:43:10+00:00"
 }
