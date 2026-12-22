@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T10:53:22+00:00",
+ "generated_at": "2026-12-22T10:54:38+00:00",
  "books": [
+  {
+   "id": "horatio-alger-jr-ragged-dick",
+   "version": 1,
+   "tag": "horatio-alger-jr-ragged-dick-v1",
+   "fingerprint": "04a0c84673584fff",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/horatio-alger-jr-ragged-dick-v1",
+   "date": "2026-12-22T10:54:37Z",
+   "title": "Дік з вулиці",
+   "author": "Гораціо Алджер-молодший",
+   "original": "Horatio Alger Jr.. Ragged Dick",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/horatio-alger-jr/ragged-dick",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/horatio-alger-jr-ragged-dick-v1/horatio-alger-jr-ragged-dick.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "horatio-alger-jr-ragged-dick.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/horatio-alger-jr-ragged-dick-v1/horatio-alger-jr-ragged-dick.uk.epub",
+     "size": 578225
+    },
+    {
+     "ext": "md",
+     "name": "horatio-alger-jr-ragged-dick.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/horatio-alger-jr-ragged-dick-v1/horatio-alger-jr-ragged-dick.uk.md",
+     "size": 459244
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Дік Гантер — чоботяр, який працює та живе на вулицях Нью-Йорка в середині XIX століття. Попри те, що доля до нього не прихильна, Дік намагається вирватися зі свого становища та стати порядною людиною. Але це буде нелегко, зважаючи на хуліганів, шахраїв і злодіїв, які вештаються містом. Діку доведеться перехитрити їх завдяки своєму розуму, працьовитості, чесності та трохи удачі.",
+    "«Бідний Дік» — найвідоміший роман Алжера, який задає формулу для численних наступних історій про злидні до багатства, завдяки яким він став знаменитим. Він також знайомить з «героєм Алжера» — архетипом персонажа, який вибирається з бідності завдяки кмітливості та наполегливій праці, і вводить його в американський літературний канон."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "hope-mirrlees-lud-in-the-mist",
    "version": 1,
