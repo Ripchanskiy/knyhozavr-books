@@ -6002,6 +6002,15 @@
   "review": true,
   "tag": "james-branch-cabell-figures-of-earth-v1"
  },
+ "james-branch-cabell-the-cords-of-vanity": {
+  "bytes": 2554026,
+  "chapters": 33,
+  "date": "2026-12-22",
+  "fingerprint": "1c3abbf657fab160",
+  "rel": "james-branch-cabell/the-cords-of-vanity",
+  "review": true,
+  "tag": "james-branch-cabell-the-cords-of-vanity-v1"
+ },
  "james-branch-cabell-the-cream-of-the-jest": {
   "bytes": 2134731,
   "chapters": 40,
