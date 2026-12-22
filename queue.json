@@ -6,33 +6,28 @@
    "id": "j-b-priestley-the-good-companions",
    "title": "The Good Companions",
    "author": "J. B. Priestley",
-   "percent": 42
-  },
-  {
-   "id": "j-j-connington-murder-in-the-maze",
-   "title": "Murder in the Maze",
-   "author": "J. J. Connington",
-   "percent": 56
+   "percent": 66
   },
   {
    "id": "j-j-connington-mystery-at-lynden-sands",
    "title": "Mystery at Lynden Sands",
    "author": "J. J. Connington",
-   "percent": 43
+   "percent": 90
   },
   {
    "id": "j-j-connington-nordenholts-million",
    "title": "Nordenholt’s Million",
    "author": "J. J. Connington",
-   "percent": 3
-  }
- ],
- "next": [
+   "percent": 81
+  },
   {
    "id": "j-j-connington-the-case-with-nine-solutions",
    "title": "The Case with Nine Solutions",
-   "author": "J. J. Connington"
-  },
+   "author": "J. J. Connington",
+   "percent": 4
+  }
+ ],
+ "next": [
   {
    "id": "j-j-connington-tragedy-at-ravensthorpe",
    "title": "Tragedy at Ravensthorpe",
@@ -174,6 +169,6 @@
    "author": "Jack London"
   }
  ],
- "waiting": 29,
- "generated_at": "2026-12-22T05:43:16+00:00"
+ "waiting": 28,
+ "generated_at": "2026-12-22T06:43:19+00:00"
 }
