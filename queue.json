@@ -3,46 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "hope-mirrlees-lud-in-the-mist",
-   "title": "Lud-in-the-Mist",
-   "author": "Hope Mirrlees",
-   "percent": 50
-  },
-  {
-   "id": "horatio-alger-jr-ragged-dick",
-   "title": "Ragged Dick",
-   "author": "Horatio Alger Jr.",
-   "percent": 50
-  },
-  {
-   "id": "hugh-lofting-the-story-of-doctor-dolittle",
-   "title": "The Story of Doctor Dolittle",
-   "author": "Hugh Lofting",
-   "percent": 7
-  },
-  {
    "id": "hugh-lofting-the-voyages-of-doctor-dolittle",
    "title": "The Voyages of Doctor Dolittle",
    "author": "Hugh Lofting",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 70
+  },
   {
    "id": "hugh-walpole-the-dark-forest",
    "title": "The Dark Forest",
-   "author": "Hugh Walpole"
+   "author": "Hugh Walpole",
+   "percent": 33
   },
   {
    "id": "hugh-walpole-the-secret-city",
    "title": "The Secret City",
-   "author": "Hugh Walpole"
+   "author": "Hugh Walpole",
+   "percent": 9
   },
   {
    "id": "isaac-asimov-short-science-fiction",
    "title": "Short Science Fiction",
-   "author": "Isaac Asimov"
-  },
+   "author": "Isaac Asimov",
+   "percent": 23
+  }
+ ],
+ "next": [
   {
    "id": "israel-zangwill-the-big-bow-mystery",
    "title": "The Big Bow Mystery",
@@ -177,8 +162,23 @@
    "id": "j-sheridan-le-fanu-the-wyvern-mystery",
    "title": "The Wyvern Mystery",
    "author": "J. Sheridan Le Fanu"
+  },
+  {
+   "id": "j-sheridan-le-fanu-uncle-silas",
+   "title": "Uncle Silas",
+   "author": "J. Sheridan Le Fanu"
+  },
+  {
+   "id": "j-storer-clouston-simon",
+   "title": "Simon",
+   "author": "J. Storer Clouston"
+  },
+  {
+   "id": "j-storer-clouston-the-man-from-the-clouds",
+   "title": "The Man from the Clouds",
+   "author": "J. Storer Clouston"
   }
  ],
- "waiting": 39,
- "generated_at": "2026-12-22T01:39:11+00:00"
+ "waiting": 36,
+ "generated_at": "2026-12-22T02:43:07+00:00"
 }
