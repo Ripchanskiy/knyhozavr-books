@@ -6002,6 +6002,15 @@
   "review": true,
   "tag": "james-branch-cabell-figures-of-earth-v1"
  },
+ "james-branch-cabell-jurgen": {
+  "bytes": 3261482,
+  "chapters": 51,
+  "date": "2026-12-22",
+  "fingerprint": "8b7c1d806b2100fc",
+  "rel": "james-branch-cabell/jurgen",
+  "review": true,
+  "tag": "james-branch-cabell-jurgen-v1"
+ },
  "james-branch-cabell-the-cords-of-vanity": {
   "bytes": 2554026,
   "chapters": 33,
