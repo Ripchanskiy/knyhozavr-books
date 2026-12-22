@@ -3,41 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "j-sheridan-le-fanu-short-fiction",
-   "title": "Short Fiction",
-   "author": "J. Sheridan Le Fanu",
-   "percent": 97
-  },
-  {
    "id": "jack-black-you-cant-win",
    "title": "You Can’t Win",
    "author": "Jack Black",
-   "percent": 25
-  },
-  {
-   "id": "jack-london-lost-face",
-   "title": "Lost Face",
-   "author": "Jack London",
-   "percent": 66
+   "percent": 37
   },
   {
    "id": "jack-london-the-son-of-the-wolf",
    "title": "The Son of the Wolf",
    "author": "Jack London",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 29
+  },
   {
    "id": "jack-london-when-god-laughs",
    "title": "When God Laughs",
-   "author": "Jack London"
+   "author": "Jack London",
+   "percent": 3
   },
   {
    "id": "jacob-grimm-wilhelm-grimm-household-tales-margar",
    "title": "Household Tales",
-   "author": "Jacob Grimm, Wilhelm Grimm"
-  },
+   "author": "Jacob Grimm, Wilhelm Grimm",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "james-branch-cabell-chivalry",
    "title": "Chivalry",
@@ -177,8 +167,18 @@
    "id": "johann-david-wyss-the-swiss-family-robinson-mary",
    "title": "The Swiss Family Robinson",
    "author": "Johann David Wyss"
+  },
+  {
+   "id": "johanna-spyri-cornelli-elisabeth-p-stork",
+   "title": "Cornelli",
+   "author": "Johanna Spyri"
+  },
+  {
+   "id": "john-buchan-greenmantle",
+   "title": "Greenmantle",
+   "author": "John Buchan"
   }
  ],
- "waiting": 44,
- "generated_at": "2026-12-22T18:09:19+00:00"
+ "waiting": 42,
+ "generated_at": "2026-12-22T18:21:16+00:00"
 }
