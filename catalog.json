@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T16:21:29+00:00",
+ "generated_at": "2026-12-22T17:43:53+00:00",
  "books": [
+  {
+   "id": "j-storer-clouston-the-man-from-the-clouds",
+   "version": 1,
+   "tag": "j-storer-clouston-the-man-from-the-clouds-v1",
+   "fingerprint": "d0608447b549ab7b",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/j-storer-clouston-the-man-from-the-clouds-v1",
+   "date": "2026-12-22T17:43:52Z",
+   "title": "Людина з хмар",
+   "author": "Дж. Сторер Клаустон",
+   "original": "J. Storer Clouston. The Man from the Clouds",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/j-storer-clouston/the-man-from-the-clouds",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-storer-clouston-the-man-from-the-clouds-v1/j-storer-clouston-the-man-from-the-clouds.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "j-storer-clouston-the-man-from-the-clouds.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-storer-clouston-the-man-from-the-clouds-v1/j-storer-clouston-the-man-from-the-clouds.uk.epub",
+     "size": 543375
+    },
+    {
+     "ext": "md",
+     "name": "j-storer-clouston-the-man-from-the-clouds.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-storer-clouston-the-man-from-the-clouds-v1/j-storer-clouston-the-man-from-the-clouds.uk.md",
+     "size": 575650
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Роджер Мертон, молодий лейтенант флоту з резерву, разом з офіцером виконує розвідувальну місію на повітряній кулі, коли їхній аеростат зривається з прив’язі й заносить у туман. Занесених невідомо куди, колега Мертона вистрибує з кулі, а Мертон чекає, поки не переконається, що перебуває над суходолом.",
+    "Коли він нарешті вистрибує з парашутом у безпечне місце, Мертон з’ясовує, що опинився не на території ворога, а на одному з островів Північного моря біля узбережжя Шотландії. Все ще не впевнений, хто там мешкає, він починає підозрювати, що тут може бути якась зрада. Але де німецькі шпигуни могли б переховуватися на такому безлюдному острові?",
+    "«Людина з хмар» — ще один ранній шпигунський трилер, як і більш відомий «Шпигун у чорному» Дж. Сторера Клаустона, обидва опубліковані під час Першої світової війни."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "j-sheridan-le-fanu-the-wyvern-mystery",
    "version": 1,
