@@ -6065,6 +6065,15 @@
   "review": true,
   "tag": "james-hogg-the-private-memoirs-and-confessions-o-v1"
  },
+ "james-joyce-exiles": {
+  "bytes": 554904,
+  "chapters": 3,
+  "date": "2026-12-22",
+  "fingerprint": "36d2428b61c67d88",
+  "rel": "james-joyce/exiles",
+  "review": true,
+  "tag": "james-joyce-exiles-v1"
+ },
  "james-stephens-mary-mary": {
   "bytes": 1718241,
   "chapters": 32,
