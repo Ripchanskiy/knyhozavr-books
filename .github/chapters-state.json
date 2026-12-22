@@ -5714,6 +5714,42 @@
   "review": true,
   "tag": "j-j-connington-the-case-with-nine-solutions-v1"
  },
+ "j-j-connington-tragedy-at-ravensthorpe": {
+  "bytes": 1689467,
+  "chapters": 15,
+  "date": "2026-12-22",
+  "fingerprint": "4fbbf5d85f1df40b",
+  "rel": "j-j-connington/tragedy-at-ravensthorpe",
+  "review": true,
+  "tag": "j-j-connington-tragedy-at-ravensthorpe-v1"
+ },
+ "j-k-huysmans-against-the-grain-groves-michaux": {
+  "bytes": 1959816,
+  "chapters": 19,
+  "date": "2026-12-22",
+  "fingerprint": "a8b8cbebf9d13679",
+  "rel": "j-k-huysmans/against-the-grain",
+  "review": true,
+  "tag": "j-k-huysmans-against-the-grain-groves-michaux-v1"
+ },
+ "j-k-huysmans-la-bas-keene-wallace": {
+  "bytes": 2209225,
+  "chapters": 22,
+  "date": "2026-12-22",
+  "fingerprint": "58d4544e86afec4e",
+  "rel": "j-k-huysmans/la-bas",
+  "review": true,
+  "tag": "j-k-huysmans-la-bas-keene-wallace-v1"
+ },
+ "j-m-barrie-the-little-white-bird": {
+  "bytes": 1905514,
+  "chapters": 26,
+  "date": "2026-12-22",
+  "fingerprint": "fc9a11f0f05b930e",
+  "rel": "j-m-barrie/the-little-white-bird",
+  "review": true,
+  "tag": "j-m-barrie-the-little-white-bird-v1"
+ },
  "j-s-fletcher-scarhaven-keep": {
   "bytes": 2277439,
   "chapters": 31,
