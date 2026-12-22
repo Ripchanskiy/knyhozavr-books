@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T00:06:47+00:00",
+ "generated_at": "2026-12-22T00:47:52+00:00",
  "books": [
+  {
+   "id": "honore-de-balzac-the-celibates-clara-bell",
+   "version": 1,
+   "tag": "honore-de-balzac-the-celibates-clara-bell-v1",
+   "fingerprint": "492a1ddcf833eb88",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/honore-de-balzac-the-celibates-clara-bell-v1",
+   "date": "2026-12-22T00:47:51Z",
+   "title": "Безшлюбні",
+   "author": "Оноре де Бальзак",
+   "original": "Honoré de Balzac. The Celibates",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/honore-de-balzac/the-celibates/clara-bell",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-the-celibates-clara-bell-v1/honore-de-balzac-the-celibates-clara-bell.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "honore-de-balzac-the-celibates-clara-bell.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-the-celibates-clara-bell-v1/honore-de-balzac-the-celibates-clara-bell.uk.epub",
+     "size": 961423
+    },
+    {
+     "ext": "md",
+     "name": "honore-de-balzac-the-celibates-clara-bell.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/honore-de-balzac-the-celibates-clara-bell-v1/honore-de-balzac-the-celibates-clara-bell.uk.md",
+     "size": 1757065
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У «Целібатах» Бальзак об’єднує три не пов’язані між собою історії про холостяків і старих дів.",
+    "У першій, «П’єретта», молоду жінку відправляють жити до тітки та дядька, неодруженої брата й сестри, які вважають її п’явкою, що висмоктує їхні ділові прибутки, і доводять її до межі витривалості.",
+    "У другій, «Вікарій з Тура», суспільно нетямущий священик, який успадкував меблі, книжки та кімнати в пансіоні від колеги-священика, зазнає горя від своєї господині, літньої незаміжньої жінки, яка сприймає соціальну незграбність нового квартиранта за образи та вирішує помститися.",
+    "У третій, «Оселя холостяка», вдова має двох дорослих синів, художника та солдата. Художник бідний, але щиро її любить; солдат зарозумілий, цілком байдужий до неї та має ігроманію, що штовхає його красти в усіх навколо, зокрема й у родини. Проте саме солдат є її улюбленцем, і саме до нього вона звертається, коли дізнається, що її спадок під загрозою від шахрая та його дівчини."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "honore-de-balzac-lost-illusions-ellen-marriage",
    "version": 1,
