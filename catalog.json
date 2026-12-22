@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T11:01:39+00:00",
+ "generated_at": "2026-12-22T11:02:21+00:00",
  "books": [
+  {
+   "id": "j-j-connington-mystery-at-lynden-sands",
+   "version": 1,
+   "tag": "j-j-connington-mystery-at-lynden-sands-v1",
+   "fingerprint": "441ee64f35064338",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/j-j-connington-mystery-at-lynden-sands-v1",
+   "date": "2026-12-22T11:02:21Z",
+   "title": "Таємниця на пляжі Лайнден-Сендс",
+   "author": "Дж. Дж. Коннінгтон",
+   "original": "J. J. Connington. Mystery at Lynden Sands",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/j-j-connington/mystery-at-lynden-sands",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-j-connington-mystery-at-lynden-sands-v1/j-j-connington-mystery-at-lynden-sands.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "j-j-connington-mystery-at-lynden-sands.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-j-connington-mystery-at-lynden-sands-v1/j-j-connington-mystery-at-lynden-sands.uk.epub",
+     "size": 1024046
+    },
+    {
+     "ext": "md",
+     "name": "j-j-connington-mystery-at-lynden-sands.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-j-connington-mystery-at-lynden-sands-v1/j-j-connington-mystery-at-lynden-sands.uk.md",
+     "size": 803212
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Відпустка головного констебля сера Клінтона Дріфілда на узбережжі переривається, коли його просять допомогти в розслідуванні вбивства на сусідньому сільському маєтку. Сер Клінтон, його друг Вендовер і місцева поліція працюють над тим, щоб з’ясувати, хто стоїть за вбивством, і натрапляють на дедалі ширшу мережу зачіпок, персонажів із можливими мотивами, питання, пов’язані з великою спадщиною, що стосується маєтку, та додаткові злочини. Працюючи проти часу та припливів, сер Клінтон і його команда повинні зібрати докупи дедалі складніший пазл із зачіпок, потенційних підозрюваних і злочинів.",
+    "«Таємниця на пісках Лайнден» — третій роман із серії детективних творів Дж. Дж. Коннінгтона, головним героєм яких є сер Клінтон Дріфілд. Вперше він був опублікований у Великій Британії 1928 року."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "j-j-connington-murder-in-the-maze",
    "version": 1,
