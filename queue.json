@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "james-branch-cabell-the-line-of-love",
-   "title": "The Line of Love",
-   "author": "James Branch Cabell",
-   "percent": 92
-  },
-  {
    "id": "james-de-mille-a-strange-manuscript-found-in-a-c",
    "title": "A Strange Manuscript Found in a Copper Cylinder",
    "author": "James De Mille",
-   "percent": 70
+   "percent": 78
   },
   {
    "id": "james-joyce-exiles",
    "title": "Exiles",
    "author": "James Joyce",
-   "percent": 10
+   "percent": 17
   },
   {
    "id": "james-stephens-irish-fairy-tales",
    "title": "Irish Fairy Tales",
    "author": "James Stephens",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 5
+  },
   {
    "id": "james-stephens-mary-mary",
    "title": "Mary, Mary",
-   "author": "James Stephens"
-  },
+   "author": "James Stephens",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "james-stephens-the-crock-of-gold",
    "title": "The Crock of Gold",
@@ -177,8 +172,13 @@
    "id": "john-dewey-human-nature-and-conduct",
    "title": "Human Nature and Conduct",
    "author": "John Dewey"
+  },
+  {
+   "id": "john-dewey-the-public-and-its-problems",
+   "title": "The Public and Its Problems",
+   "author": "John Dewey"
   }
  ],
- "waiting": 31,
- "generated_at": "2026-12-22T22:35:00+00:00"
+ "waiting": 30,
+ "generated_at": "2026-12-22T22:40:36+00:00"
 }
