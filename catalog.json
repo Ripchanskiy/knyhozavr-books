@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T22:27:44+00:00",
+ "generated_at": "2026-12-22T22:34:46+00:00",
  "books": [
+  {
+   "id": "james-hogg-the-private-memoirs-and-confessions-o",
+   "version": 1,
+   "tag": "james-hogg-the-private-memoirs-and-confessions-o-v1",
+   "fingerprint": "94a2e789b9dcb8ef",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/james-hogg-the-private-memoirs-and-confessions-o-v1",
+   "date": "2026-12-22T22:34:46Z",
+   "title": "Приватні спогади та зізнання виправданого грішника",
+   "author": "Джеймс Гоґґ",
+   "original": "James Hogg. The Private Memoirs and Confessions of a Justified Sinner",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/james-hogg/the-private-memoirs-and-confessions-of-a-justified-sinner",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-hogg-the-private-memoirs-and-confessions-o-v1/james-hogg-the-private-memoirs-and-confessions-o.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "james-hogg-the-private-memoirs-and-confessions-o.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-hogg-the-private-memoirs-and-confessions-o-v1/james-hogg-the-private-memoirs-and-confessions-o.uk.epub",
+     "size": 978433
+    },
+    {
+     "ext": "md",
+     "name": "james-hogg-the-private-memoirs-and-confessions-o.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-hogg-the-private-memoirs-and-confessions-o-v1/james-hogg-the-private-memoirs-and-confessions-o.uk.md",
+     "size": 768813
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Грішником» у цьому захопливому та дивному романі є Роберт Врінґем, син шотландського лерда та набагато релігійнішої матері, яка швидко розлучається зі своїм вільнолюбним чоловіком за підтримки впливового пастора. Коли настає час хрещення, Роберт бере прізвище проповідника, а трохи згодом священник вирішує, що Роберт також є одним із обраних Богом. Роберт вірить, що як член обраних він ніколи не буде проклятий, незалежно від того, що він робитиме.",
+    "Одного дня Роберт стає близьким другом із чоловіком, наділеним таємничими силами та дивним ім’ям. Цей Ґіл-Мартін набуває вигляду різних людей, і навіть може дізнаватися їхні «найпотаємніші думки». Він також добре вміє сперечатися про Святе Письмо — і використовувати гордість Роберта та інші його вади. Незабаром вони разом вибудовують плани, щоб перехитрити своїх ворогів, — і ці плани включають убивство.",
+    "«Приватні мемуари та сповідь виправданого грішника» зазнали невдачі, коли їх було вперше анонімно опубліковано в 1824 році, хоча вони випередили свій час у поєднанні детективу, психологічного жаху, неймовірних історій, комедії, метафікції та соціальної критики. Лише у двадцятому столітті роман став більш відомим, здобувши прихильників серед таких письменників, як Андре Жід, Мюріел Спарк, Філіп Пуллман та Ієн Ренкін."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "jacob-grimm-wilhelm-grimm-household-tales-margar",
    "version": 1,
