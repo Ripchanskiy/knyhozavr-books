@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T22:34:46+00:00",
+ "generated_at": "2026-12-22T22:40:19+00:00",
  "books": [
+  {
+   "id": "james-branch-cabell-the-line-of-love",
+   "version": 1,
+   "tag": "james-branch-cabell-the-line-of-love-v1",
+   "fingerprint": "595e5a051f9106d0",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/james-branch-cabell-the-line-of-love-v1",
+   "date": "2026-12-22T22:40:18Z",
+   "title": "Лінія кохання",
+   "author": "Джеймс Бренч Кебелл",
+   "original": "James Branch Cabell. The Line of Love",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі",
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/james-branch-cabell/the-line-of-love",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-branch-cabell-the-line-of-love-v1/james-branch-cabell-the-line-of-love.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "james-branch-cabell-the-line-of-love.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-branch-cabell-the-line-of-love-v1/james-branch-cabell-the-line-of-love.uk.epub",
+     "size": 864718
+    },
+    {
+     "ext": "md",
+     "name": "james-branch-cabell-the-line-of-love.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-branch-cabell-the-line-of-love-v1/james-branch-cabell-the-line-of-love.uk.md",
+     "size": 568944
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Лінія любові», сьома частина «Біографії життя Мануеля» Джеймса Бренча Кебела, — це збірка оповідань, яка сатирично зображує кохання та шлюб, поєднуючи пристрасть Кебела до генеалогічних праць з його фірмовим комедійним хистом. Вперше видана 1905 року, вона була перероблена 1921-го, щоб краще вписатися в серію «Життя Мануеля», і розповідає про любовні пригоди нащадків «надзвичайно кмітливого» Юрґена."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "james-hogg-the-private-memoirs-and-confessions-o",
    "version": 1,
