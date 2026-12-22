@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T10:59:30+00:00",
+ "generated_at": "2026-12-22T11:00:01+00:00",
  "books": [
+  {
+   "id": "ivy-compton-burnett-pastors-and-masters",
+   "version": 1,
+   "tag": "ivy-compton-burnett-pastors-and-masters-v1",
+   "fingerprint": "f86a6b8d5814430b",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ivy-compton-burnett-pastors-and-masters-v1",
+   "date": "2026-12-22T11:00:00Z",
+   "title": "Пастори й учителі",
+   "author": "Айві Комптон-Бернетт",
+   "original": "Ivy Compton-Burnett. Pastors and Masters",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/ivy-compton-burnett/pastors-and-masters",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ivy-compton-burnett-pastors-and-masters-v1/ivy-compton-burnett-pastors-and-masters.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "ivy-compton-burnett-pastors-and-masters.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ivy-compton-burnett-pastors-and-masters-v1/ivy-compton-burnett-pastors-and-masters.uk.epub",
+     "size": 570406
+    },
+    {
+     "ext": "md",
+     "name": "ivy-compton-burnett-pastors-and-masters.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ivy-compton-burnett-pastors-and-masters-v1/ivy-compton-burnett-pastors-and-masters.uk.md",
+     "size": 290599
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Чарльз Меррі — старший вихователь у невеликій приватній школі для хлопчиків. Він приховує свої недоліки, а також недоліки своїх співробітників та учнів, за допомогою хвалькуватості та бравади. Книга досліджує теми автентичності, вірності, кохання, смерті та дружби через щільні уривки, які часто є виключно розмовами з мінімальним супровідним текстом — стиль, що став визначальним для майбутніх творів автора.",
+    "Наповнений інтригуючими персонажами та майстерно побудованими діалогами, «Пастори та вчителі» вийшов друком 1925 року і став першим великим успіхом своєї авторки, Айві Комптон-Бернетт. Книга отримала схвальні відгуки критиків одразу після виходу і була названа New Statesman «ні на що не схожим у світі» та «шедевром»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "italo-svevo-confessions-of-zeno-beryl-de-zoete",
    "version": 1,
