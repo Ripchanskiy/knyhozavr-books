@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "jack-black-you-cant-win",
-   "title": "You Can’t Win",
-   "author": "Jack Black",
-   "percent": 95
-  },
-  {
    "id": "jacob-grimm-wilhelm-grimm-household-tales-margar",
    "title": "Household Tales",
    "author": "Jacob Grimm, Wilhelm Grimm",
-   "percent": 26
+   "percent": 28
   },
   {
    "id": "james-branch-cabell-chivalry",
    "title": "Chivalry",
    "author": "James Branch Cabell",
-   "percent": 50
+   "percent": 60
   },
   {
    "id": "james-branch-cabell-domnei",
    "title": "Domnei",
    "author": "James Branch Cabell",
+   "percent": 14
+  },
+  {
+   "id": "james-branch-cabell-figures-of-earth",
+   "title": "Figures of Earth",
+   "author": "James Branch Cabell",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "james-branch-cabell-figures-of-earth",
-   "title": "Figures of Earth",
-   "author": "James Branch Cabell"
-  },
   {
    "id": "james-branch-cabell-jurgen",
    "title": "Jurgen",
@@ -177,8 +172,13 @@
    "id": "john-buchan-midwinter",
    "title": "Midwinter",
    "author": "John Buchan"
+  },
+  {
+   "id": "john-buchan-mr-standfast",
+   "title": "Mr. Standfast",
+   "author": "John Buchan"
   }
  ],
- "waiting": 40,
- "generated_at": "2026-12-22T19:21:27+00:00"
+ "waiting": 39,
+ "generated_at": "2026-12-22T19:27:10+00:00"
 }
