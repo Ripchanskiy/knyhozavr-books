@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T11:05:43+00:00",
+ "generated_at": "2026-12-22T11:06:23+00:00",
  "books": [
+  {
+   "id": "j-m-barrie-the-little-white-bird",
+   "version": 1,
+   "tag": "j-m-barrie-the-little-white-bird-v1",
+   "fingerprint": "fc9a11f0f05b930e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/j-m-barrie-the-little-white-bird-v1",
+   "date": "2026-12-22T11:06:23Z",
+   "title": "Маленький білий птах",
+   "author": "Дж. М. Баррі",
+   "original": "J. M. Barrie. The Little White Bird",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди"
+   ],
+   "source": "https://standardebooks.org/ebooks/j-m-barrie/the-little-white-bird",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-m-barrie-the-little-white-bird-v1/j-m-barrie-the-little-white-bird.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "j-m-barrie-the-little-white-bird.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-m-barrie-the-little-white-bird-v1/j-m-barrie-the-little-white-bird.uk.epub",
+     "size": 637917
+    },
+    {
+     "ext": "md",
+     "name": "j-m-barrie-the-little-white-bird.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-m-barrie-the-little-white-bird-v1/j-m-barrie-the-little-white-bird.uk.md",
+     "size": 616480
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Маленький білий птах» зазвичай поділяється на три частини: перша розповідає про життя оповідача в Лондоні, починаючи з того, як він познайомився з маленьким хлопчиком на ім’я Девід (який приєднується до нього в його пригодах), і описує інші справи його повсякденного життя.",
+    "Друга частина розповідає історію про те, як Пітер Пен став «між-і-поміж» і про його пригоди в Кенсінгтонських садах, зокрема про його взаємодію з птахами, а також із феями, що ховаються в парку.",
+    "Насамкінець, третя частина книги повертається до Лондона з оповідачем і Девідом. Вони роблять короткі візити до Кенсінгтонських садів і вирушають у нову пригоду до Патагонії.",
+    "«Маленький білий птах» — це перша історія, в якій з’являється знаменитий персонаж Пітер Пен, за два роки до вистави «Пітер Пен, або Хлопчик, який не хотів дорослішати», що зробила цього персонажа знаменитим. Хоча «Маленький білий птах» можна описати як прелюдію до вистави, такі невідповідності, як вік Пітера Пена, роблять ці дві історії несумісними."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "j-k-huysmans-la-bas-keene-wallace",
    "version": 1,
