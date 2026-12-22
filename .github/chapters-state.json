@@ -5948,6 +5948,15 @@
   "review": true,
   "tag": "jack-london-the-son-of-the-wolf-v1"
  },
+ "jack-london-when-god-laughs": {
+  "bytes": 1222002,
+  "chapters": 12,
+  "date": "2026-12-22",
+  "fingerprint": "35a921fb217971fe",
+  "rel": "jack-london/when-god-laughs",
+  "review": true,
+  "tag": "jack-london-when-god-laughs-v1"
+ },
  "jacob-riis-how-the-other-half-lives": {
   "bytes": 2314294,
   "chapters": 30,
