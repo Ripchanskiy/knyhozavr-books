@@ -5912,6 +5912,15 @@
   "review": true,
   "tag": "j-storer-clouston-the-spy-in-black-v1"
  },
+ "jack-london-before-adam": {
+  "bytes": 1190506,
+  "chapters": 18,
+  "date": "2026-12-22",
+  "fingerprint": "12f18aaf4b3d89a8",
+  "rel": "jack-london/before-adam",
+  "review": true,
+  "tag": "jack-london-before-adam-v1"
+ },
  "jacob-riis-how-the-other-half-lives": {
   "bytes": 2314294,
   "chapters": 30,
