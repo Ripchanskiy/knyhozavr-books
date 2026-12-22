@@ -5840,6 +5840,15 @@
   "review": true,
   "tag": "j-s-fletcher-the-paradise-mystery-v1"
  },
+ "j-s-fletcher-the-talleyrand-maxim": {
+  "bytes": 2144057,
+  "chapters": 28,
+  "date": "2026-12-22",
+  "fingerprint": "62b701e65c646112",
+  "rel": "j-s-fletcher/the-talleyrand-maxim",
+  "review": true,
+  "tag": "j-s-fletcher-the-talleyrand-maxim-v1"
+ },
  "jacob-riis-how-the-other-half-lives": {
   "bytes": 2314294,
   "chapters": 30,
