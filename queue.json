@@ -18,13 +18,13 @@
    "id": "j-s-fletcher-the-middle-temple-murder",
    "title": "The Middle Temple Murder",
    "author": "J. S. Fletcher",
-   "percent": 7
+   "percent": 8
   },
   {
    "id": "j-s-fletcher-the-paradise-mystery",
    "title": "The Paradise Mystery",
    "author": "J. S. Fletcher",
-   "percent": 8
+   "percent": 9
   }
  ],
  "next": [
@@ -155,5 +155,5 @@
   }
  ],
  "waiting": 25,
- "generated_at": "2026-12-22T11:04:36+00:00"
+ "generated_at": "2026-12-22T11:05:19+00:00"
 }
