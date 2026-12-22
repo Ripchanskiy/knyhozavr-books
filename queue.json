@@ -6,38 +6,28 @@
    "id": "honore-de-balzac-shorts-from-scenes-from-private",
    "title": "Shorts from Scenes from Private Life",
    "author": "Honoré de Balzac",
-   "percent": 67
-  },
-  {
-   "id": "honore-de-balzac-the-celibates-clara-bell",
-   "title": "The Celibates",
-   "author": "Honoré de Balzac",
-   "percent": 76
-  },
-  {
-   "id": "honore-de-balzac-the-lily-of-the-valley-james-wa",
-   "title": "The Lily of the Valley",
-   "author": "Honoré de Balzac",
-   "percent": 50
+   "percent": 82
   },
   {
    "id": "honore-de-balzac-ursule-mirouet-clara-bell",
    "title": "Ursule Mirouët",
    "author": "Honoré de Balzac",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 46
+  },
   {
    "id": "hope-mirrlees-lud-in-the-mist",
    "title": "Lud-in-the-Mist",
-   "author": "Hope Mirrlees"
+   "author": "Hope Mirrlees",
+   "percent": 1
   },
   {
    "id": "horatio-alger-jr-ragged-dick",
    "title": "Ragged Dick",
-   "author": "Horatio Alger Jr."
-  },
+   "author": "Horatio Alger Jr.",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "hugh-lofting-the-story-of-doctor-dolittle",
    "title": "The Story of Doctor Dolittle",
@@ -177,8 +167,18 @@
    "id": "j-s-fletcher-the-talleyrand-maxim",
    "title": "The Talleyrand Maxim",
    "author": "J. S. Fletcher"
+  },
+  {
+   "id": "j-s-fletcher-when-charles-the-first-was-king",
+   "title": "When Charles the First Was King",
+   "author": "J. S. Fletcher"
+  },
+  {
+   "id": "j-sheridan-le-fanu-short-fiction",
+   "title": "Short Fiction",
+   "author": "J. Sheridan Le Fanu"
   }
  ],
- "waiting": 43,
- "generated_at": "2026-12-22T00:06:59+00:00"
+ "waiting": 41,
+ "generated_at": "2026-12-22T00:48:05+00:00"
 }
