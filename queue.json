@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "j-p-jacobsen-niels-lyhne-hanna-astrup-larsen",
-   "title": "Niels Lyhne",
-   "author": "J. P. Jacobsen",
-   "percent": 58
-  },
-  {
    "id": "j-s-fletcher-scarhaven-keep",
    "title": "Scarhaven Keep",
    "author": "J. S. Fletcher",
-   "percent": 14
+   "percent": 86
   },
   {
    "id": "j-s-fletcher-the-borough-treasurer",
    "title": "The Borough Treasurer",
    "author": "J. S. Fletcher",
-   "percent": 11
+   "percent": 84
   },
   {
    "id": "j-s-fletcher-the-charing-cross-mystery",
    "title": "The Charing Cross Mystery",
    "author": "J. S. Fletcher",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 66
+  },
   {
    "id": "j-s-fletcher-the-middle-of-things",
    "title": "The Middle of Things",
-   "author": "J. S. Fletcher"
-  },
+   "author": "J. S. Fletcher",
+   "percent": 38
+  }
+ ],
+ "next": [
   {
    "id": "j-s-fletcher-the-middle-temple-murder",
    "title": "The Middle Temple Murder",
@@ -114,6 +109,6 @@
    "author": "Jack London"
   }
  ],
- "waiting": 17,
- "generated_at": "2026-12-22T09:43:27+00:00"
+ "waiting": 16,
+ "generated_at": "2026-12-22T10:43:29+00:00"
 }
