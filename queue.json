@@ -6,38 +6,28 @@
    "id": "j-b-priestley-the-good-companions",
    "title": "The Good Companions",
    "author": "J. B. Priestley",
-   "percent": 66
-  },
-  {
-   "id": "j-j-connington-mystery-at-lynden-sands",
-   "title": "Mystery at Lynden Sands",
-   "author": "J. J. Connington",
-   "percent": 90
-  },
-  {
-   "id": "j-j-connington-nordenholts-million",
-   "title": "Nordenholt’s Million",
-   "author": "J. J. Connington",
-   "percent": 81
+   "percent": 91
   },
   {
    "id": "j-j-connington-the-case-with-nine-solutions",
    "title": "The Case with Nine Solutions",
    "author": "J. J. Connington",
-   "percent": 4
-  }
- ],
- "next": [
+   "percent": 53
+  },
   {
    "id": "j-j-connington-tragedy-at-ravensthorpe",
    "title": "Tragedy at Ravensthorpe",
-   "author": "J. J. Connington"
+   "author": "J. J. Connington",
+   "percent": 37
   },
   {
    "id": "j-k-huysmans-against-the-grain-groves-michaux",
    "title": "Against the Grain",
-   "author": "J.-K. Huysmans"
-  },
+   "author": "J.-K. Huysmans",
+   "percent": 81
+  }
+ ],
+ "next": [
   {
    "id": "j-k-huysmans-la-bas-keene-wallace",
    "title": "Là-Bas",
@@ -169,6 +159,6 @@
    "author": "Jack London"
   }
  ],
- "waiting": 28,
- "generated_at": "2026-12-22T06:43:19+00:00"
+ "waiting": 26,
+ "generated_at": "2026-12-22T07:43:22+00:00"
 }
