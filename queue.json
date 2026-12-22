@@ -6,33 +6,28 @@
    "id": "j-s-fletcher-the-middle-temple-murder",
    "title": "The Middle Temple Murder",
    "author": "J. S. Fletcher",
-   "percent": 61
-  },
-  {
-   "id": "j-s-fletcher-the-paradise-mystery",
-   "title": "The Paradise Mystery",
-   "author": "J. S. Fletcher",
-   "percent": 77
+   "percent": 78
   },
   {
    "id": "j-s-fletcher-the-talleyrand-maxim",
    "title": "The Talleyrand Maxim",
    "author": "J. S. Fletcher",
-   "percent": 29
+   "percent": 56
   },
   {
    "id": "j-s-fletcher-when-charles-the-first-was-king",
    "title": "When Charles the First Was King",
    "author": "J. S. Fletcher",
-   "percent": 4
-  }
- ],
- "next": [
+   "percent": 24
+  },
   {
    "id": "j-sheridan-le-fanu-short-fiction",
    "title": "Short Fiction",
-   "author": "J. Sheridan Le Fanu"
-  },
+   "author": "J. Sheridan Le Fanu",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "j-sheridan-le-fanu-the-room-in-the-dragon-volant",
    "title": "The Room in the Dragon Volant",
@@ -177,8 +172,13 @@
    "id": "jane-addams-twenty-years-at-hull-house",
    "title": "Twenty Years at Hull House",
    "author": "Jane Addams"
+  },
+  {
+   "id": "jane-austen-emma",
+   "title": "Emma",
+   "author": "Jane Austen"
   }
  ],
- "waiting": 40,
- "generated_at": "2026-12-22T12:09:08+00:00"
+ "waiting": 54,
+ "generated_at": "2026-12-22T12:31:16+00:00"
 }
