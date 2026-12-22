@@ -3,61 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "j-j-connington-tragedy-at-ravensthorpe",
-   "title": "Tragedy at Ravensthorpe",
-   "author": "J. J. Connington",
-   "percent": 85
-  },
-  {
-   "id": "j-k-huysmans-la-bas-keene-wallace",
-   "title": "Là-Bas",
-   "author": "J.-K. Huysmans",
-   "percent": 51
-  },
-  {
-   "id": "j-m-barrie-the-little-white-bird",
-   "title": "The Little White Bird",
-   "author": "J. M. Barrie",
-   "percent": 58
-  },
-  {
-   "id": "j-m-synge-short-plays",
-   "title": "Short Plays",
-   "author": "J. M. Synge",
-   "percent": 10
-  }
- ],
- "next": [
-  {
-   "id": "j-m-synge-the-playboy-of-the-western-world",
-   "title": "The Playboy of the Western World",
-   "author": "J. M. Synge"
-  },
-  {
-   "id": "j-m-synge-the-well-of-the-saints",
-   "title": "The Well of the Saints",
-   "author": "J. M. Synge"
-  },
-  {
    "id": "j-p-jacobsen-niels-lyhne-hanna-astrup-larsen",
    "title": "Niels Lyhne",
-   "author": "J. P. Jacobsen"
+   "author": "J. P. Jacobsen",
+   "percent": 58
   },
   {
    "id": "j-s-fletcher-scarhaven-keep",
    "title": "Scarhaven Keep",
-   "author": "J. S. Fletcher"
+   "author": "J. S. Fletcher",
+   "percent": 14
   },
   {
    "id": "j-s-fletcher-the-borough-treasurer",
    "title": "The Borough Treasurer",
-   "author": "J. S. Fletcher"
+   "author": "J. S. Fletcher",
+   "percent": 11
   },
   {
    "id": "j-s-fletcher-the-charing-cross-mystery",
    "title": "The Charing Cross Mystery",
-   "author": "J. S. Fletcher"
-  },
+   "author": "J. S. Fletcher",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "j-s-fletcher-the-middle-of-things",
    "title": "The Middle of Things",
@@ -144,6 +114,6 @@
    "author": "Jack London"
   }
  ],
- "waiting": 23,
- "generated_at": "2026-12-22T08:43:24+00:00"
+ "waiting": 17,
+ "generated_at": "2026-12-22T09:43:27+00:00"
 }
