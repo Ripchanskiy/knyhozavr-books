@@ -5678,6 +5678,42 @@
   "review": true,
   "tag": "j-b-priestley-the-good-companions-v1"
  },
+ "j-j-connington-murder-in-the-maze": {
+  "bytes": 1893193,
+  "chapters": 18,
+  "date": "2026-12-22",
+  "fingerprint": "805e367bc940ce51",
+  "rel": "j-j-connington/murder-in-the-maze",
+  "review": true,
+  "tag": "j-j-connington-murder-in-the-maze-v1"
+ },
+ "j-j-connington-mystery-at-lynden-sands": {
+  "bytes": 1972799,
+  "chapters": 17,
+  "date": "2026-12-22",
+  "fingerprint": "441ee64f35064338",
+  "rel": "j-j-connington/mystery-at-lynden-sands",
+  "review": true,
+  "tag": "j-j-connington-mystery-at-lynden-sands-v1"
+ },
+ "j-j-connington-nordenholts-million": {
+  "bytes": 2186741,
+  "chapters": 20,
+  "date": "2026-12-22",
+  "fingerprint": "2abb97940fdfe37b",
+  "rel": "j-j-connington/nordenholts-million",
+  "review": true,
+  "tag": "j-j-connington-nordenholts-million-v1"
+ },
+ "j-j-connington-the-case-with-nine-solutions": {
+  "bytes": 1903945,
+  "chapters": 19,
+  "date": "2026-12-22",
+  "fingerprint": "793944c31460a457",
+  "rel": "j-j-connington/the-case-with-nine-solutions",
+  "review": true,
+  "tag": "j-j-connington-the-case-with-nine-solutions-v1"
+ },
  "j-s-fletcher-scarhaven-keep": {
   "bytes": 2277439,
   "chapters": 31,
