@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "j-s-fletcher-the-talleyrand-maxim",
-   "title": "The Talleyrand Maxim",
-   "author": "J. S. Fletcher",
-   "percent": 87
-  },
-  {
    "id": "j-s-fletcher-when-charles-the-first-was-king",
    "title": "When Charles the First Was King",
    "author": "J. S. Fletcher",
-   "percent": 47
+   "percent": 58
   },
   {
    "id": "j-sheridan-le-fanu-short-fiction",
    "title": "Short Fiction",
    "author": "J. Sheridan Le Fanu",
-   "percent": 7
+   "percent": 11
   },
   {
    "id": "j-sheridan-le-fanu-the-room-in-the-dragon-volant",
    "title": "The Room in the Dragon Volant",
    "author": "J. Sheridan Le Fanu",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 21
+  },
   {
    "id": "j-sheridan-le-fanu-the-wyvern-mystery",
    "title": "The Wyvern Mystery",
-   "author": "J. Sheridan Le Fanu"
-  },
+   "author": "J. Sheridan Le Fanu",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "j-sheridan-le-fanu-uncle-silas",
    "title": "Uncle Silas",
@@ -177,8 +172,13 @@
    "id": "jane-austen-mansfield-park",
    "title": "Mansfield Park",
    "author": "Jane Austen"
+  },
+  {
+   "id": "jane-austen-northanger-abbey",
+   "title": "Northanger Abbey",
+   "author": "Jane Austen"
   }
  ],
- "waiting": 53,
- "generated_at": "2026-12-22T12:57:22+00:00"
+ "waiting": 52,
+ "generated_at": "2026-12-22T13:08:56+00:00"
 }
