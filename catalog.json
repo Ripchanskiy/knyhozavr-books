@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T10:55:10+00:00",
+ "generated_at": "2026-12-22T10:55:26+00:00",
  "books": [
+  {
+   "id": "j-s-fletcher-scarhaven-keep",
+   "version": 1,
+   "tag": "j-s-fletcher-scarhaven-keep-v1",
+   "fingerprint": "b3e8714150575e4e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/j-s-fletcher-scarhaven-keep-v1",
+   "date": "2026-12-22T10:55:11Z",
+   "title": "Скаргавенський замок",
+   "author": "Дж. С. Флетчер",
+   "original": "J. S. Fletcher. Scarhaven Keep",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/j-s-fletcher/scarhaven-keep",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-s-fletcher-scarhaven-keep-v1/j-s-fletcher-scarhaven-keep.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "j-s-fletcher-scarhaven-keep.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-s-fletcher-scarhaven-keep-v1/j-s-fletcher-scarhaven-keep.uk.epub",
+     "size": 673613
+    },
+    {
+     "ext": "md",
+     "name": "j-s-fletcher-scarhaven-keep.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-s-fletcher-scarhaven-keep-v1/j-s-fletcher-scarhaven-keep.uk.md",
+     "size": 723916
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У фортеці Скаргейвен драматург Річард Коплстон втягується в пошуки зниклого актора, що приводять його до містечка Скаргейвен на північному узбережжі Англії. Повільно розкриваючи таємниці мешканців Скаргейвена, він розуміє, що розслідування виходить далеко за межі простої справи про зниклу людину."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "hugh-lofting-the-story-of-doctor-dolittle",
    "version": 1,
