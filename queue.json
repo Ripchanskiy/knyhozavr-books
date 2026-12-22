@@ -6,33 +6,28 @@
    "id": "j-sheridan-le-fanu-short-fiction",
    "title": "Short Fiction",
    "author": "J. Sheridan Le Fanu",
-   "percent": 90
+   "percent": 97
   },
   {
    "id": "jack-black-you-cant-win",
    "title": "You Can’t Win",
    "author": "Jack Black",
-   "percent": 2
-  },
-  {
-   "id": "jack-london-before-adam",
-   "title": "Before Adam",
-   "author": "Jack London",
-   "percent": 8
+   "percent": 25
   },
   {
    "id": "jack-london-lost-face",
    "title": "Lost Face",
    "author": "Jack London",
+   "percent": 66
+  },
+  {
+   "id": "jack-london-the-son-of-the-wolf",
+   "title": "The Son of the Wolf",
+   "author": "Jack London",
    "percent": 2
   }
  ],
  "next": [
-  {
-   "id": "jack-london-the-son-of-the-wolf",
-   "title": "The Son of the Wolf",
-   "author": "Jack London"
-  },
   {
    "id": "jack-london-when-god-laughs",
    "title": "When God Laughs",
@@ -177,8 +172,13 @@
    "id": "jessie-redmon-fauset-there-is-confusion",
    "title": "There Is Confusion",
    "author": "Jessie Redmon Fauset"
+  },
+  {
+   "id": "johann-david-wyss-the-swiss-family-robinson-mary",
+   "title": "The Swiss Family Robinson",
+   "author": "Johann David Wyss"
   }
  ],
- "waiting": 45,
- "generated_at": "2026-12-22T17:46:10+00:00"
+ "waiting": 44,
+ "generated_at": "2026-12-22T18:09:19+00:00"
 }
