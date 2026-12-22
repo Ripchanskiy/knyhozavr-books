@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T10:57:50+00:00",
+ "generated_at": "2026-12-22T10:58:07+00:00",
  "books": [
+  {
+   "id": "isaac-asimov-short-science-fiction",
+   "version": 1,
+   "tag": "isaac-asimov-short-science-fiction-v1",
+   "fingerprint": "ad9441e95467a21b",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/isaac-asimov-short-science-fiction-v1",
+   "date": "2026-12-22T10:57:55Z",
+   "title": "Коротка наукова фантастика",
+   "author": "Айзек Азімов",
+   "original": "Isaac Asimov. Short Science Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика",
+    "Оповідання"
+   ],
+   "source": "https://standardebooks.org/ebooks/isaac-asimov/short-science-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/isaac-asimov-short-science-fiction-v1/isaac-asimov-short-science-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "isaac-asimov-short-science-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/isaac-asimov-short-science-fiction-v1/isaac-asimov-short-science-fiction.uk.epub",
+     "size": 563811
+    },
+    {
+     "ext": "md",
+     "name": "isaac-asimov-short-science-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/isaac-asimov-short-science-fiction-v1/isaac-asimov-short-science-fiction.uk.md",
+     "size": 241636
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Репутація Айзека Азімова випереджає його; його надзвичайно плідне написання науково-фантастичних романів і оповідань між 1940-ми та 1990-ми роками, разом із численними преміями «Г’юго» та «Неб’юла», закріпило за ним репутацію головного науково-фантастичного автора свого часу. Його творчість, принаймні в першій половині кар’єри, була зосереджена на «жорсткій» науковій фантастиці: історіях, які ґрунтувалися на реалістичній науці. Справді, окрім написання художньої літератури, він був професором біохімії та написав велику кількість популярних науково-популярних есе та книг.",
+    "Ця збірка об’єднує кілька науково-фантастичних оповідань Айзека Азімова, які наразі відомі як такі, що перейшли до суспільного надбання США, розташовані в порядку публікації. До неї входить одне оповідання, зосереджене на роботах і позитронному мозку, тема, до якої він ще не раз повертався протягом своєї кар’єри."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "j-s-fletcher-the-borough-treasurer",
    "version": 1,
