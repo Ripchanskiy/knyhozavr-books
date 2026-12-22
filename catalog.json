@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T17:43:53+00:00",
+ "generated_at": "2026-12-22T17:44:48+00:00",
  "books": [
+  {
+   "id": "j-sheridan-le-fanu-uncle-silas",
+   "version": 1,
+   "tag": "j-sheridan-le-fanu-uncle-silas-v1",
+   "fingerprint": "c6fbf82144c3d85e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/j-sheridan-le-fanu-uncle-silas-v1",
+   "date": "2026-12-22T17:44:47Z",
+   "title": "Дядько Сайлас",
+   "author": "Дж. Шерідан Ле Фаню",
+   "original": "J. Sheridan Le Fanu. Uncle Silas",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/j-sheridan-le-fanu/uncle-silas",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-sheridan-le-fanu-uncle-silas-v1/j-sheridan-le-fanu-uncle-silas.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "j-sheridan-le-fanu-uncle-silas.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-sheridan-le-fanu-uncle-silas-v1/j-sheridan-le-fanu-uncle-silas.uk.epub",
+     "size": 889696
+    },
+    {
+     "ext": "md",
+     "name": "j-sheridan-le-fanu-uncle-silas.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-sheridan-le-fanu-uncle-silas-v1/j-sheridan-le-fanu-uncle-silas.uk.md",
+     "size": 1571858
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Дядько Сайлас розказаний від імені Мод Рутін, спадкоємиці, яка живе зі своїм відлюдькуватим батьком, Остіном Рутіном. Вона дізнається про свого дядька, Сайласа Рутіна, та його минулу репутацію, заплямовану азартними іграми й очевидним самогубством чоловіка, якому Сайлас був винен великий борг, що сталося в замкненій кімнаті в маєтку Сайласа.",
+    "Щоб очистити ім’я Рутінів від чуток про минуле Сайласа, Остін призначає Сайласа опікуном Мод у своєму заповіті після смерті. Також у заповіті Остіна зазначено, що Сайлас успадкує статки, залишені Мод, якщо вона помре під його опікою. Мод знайомиться зі своєю кузиною Міллісент і швидко пристосовується до життя під опікою Сайласа, незважаючи на його часто страшну поведінку. Хоча Сайлас проголосив, що він новонавернений християнин, Мод стає дедалі більш підозрілою щодо мотивів свого дядька, оскільки її життя стає дедалі неприємнішим.",
+    "Історія Мод Рутін та її дядька Сайласа еволюціонувала через кілька редакцій, починаючи з оповідання «Епізод із таємної історії ірландської графині» 1839 року, перш ніж остаточно стати тритомним романом, опублікованим 1864 року. Ця електронна книга відтворює переглянуту, двомтомну версію, випущену роком пізніше."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "j-storer-clouston-the-man-from-the-clouds",
    "version": 1,
