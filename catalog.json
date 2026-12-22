@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T18:20:53+00:00",
+ "generated_at": "2026-12-22T18:21:35+00:00",
  "books": [
+  {
+   "id": "j-sheridan-le-fanu-short-fiction",
+   "version": 1,
+   "tag": "j-sheridan-le-fanu-short-fiction-v1",
+   "fingerprint": "43963e522aad7aec",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/j-sheridan-le-fanu-short-fiction-v1",
+   "date": "2026-12-22T18:21:35Z",
+   "title": "Коротка проза",
+   "author": "Дж. Шерідан Ле Фаню",
+   "original": "J. Sheridan Le Fanu. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі",
+    "Жахи",
+    "Оповідання"
+   ],
+   "source": "https://standardebooks.org/ebooks/j-sheridan-le-fanu/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-sheridan-le-fanu-short-fiction-v1/j-sheridan-le-fanu-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "j-sheridan-le-fanu-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-sheridan-le-fanu-short-fiction-v1/j-sheridan-le-fanu-short-fiction.uk.epub",
+     "size": 1424650
+    },
+    {
+     "ext": "md",
+     "name": "j-sheridan-le-fanu-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-sheridan-le-fanu-short-fiction-v1/j-sheridan-le-fanu-short-fiction.uk.md",
+     "size": 3403502
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Ірландського письменника Дж. Шерідана Ле Фаню сьогодні пам’ятають як майстра готичного жаху. До цієї збірки увійшли його класичні, сповнені атмосфери, історії про привидів, як-от «Зелений чай» та «Знайомець» — останню з яких М. Р. Джеймс вважав найкращою з історій про привидів Ле Фаню, а отже, найкращою історією про привидів, коли-небудь написаною.",
+    "Проте Ле Фаню писав не лише в жанрі жахів. Його талант до історичної прози виявляється в «Пригоді Гардреса Фіцджеральда», дія якої відбувається після битви при Бойні, а в «Смертельній нареченій» він демонструє своє володіння вікторіанською сенсаційною прозою. Обидва ці оповідання, а також багато інших у цій збірці, вперше були опубліковані в журналі «Dublin University Magazine», де Ле Фаню був постійним дописувачем, а згодом власником і редактором.",
+    "Також до збірки увійшли дві новаторські історії про вампірів: «Кармілла», яка глибоко вплинула на Брема Стокера під час створення «Дракули», та маловідомий роман «Спалатро» 1843 року."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "jack-london-lost-face",
    "version": 1,
