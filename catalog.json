@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T11:06:23+00:00",
+ "generated_at": "2026-12-22T11:06:58+00:00",
  "books": [
+  {
+   "id": "j-m-synge-short-plays",
+   "version": 1,
+   "tag": "j-m-synge-short-plays-v1",
+   "fingerprint": "8032316dc5245d6e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/j-m-synge-short-plays-v1",
+   "date": "2026-12-22T11:06:58Z",
+   "title": "Короткі п’єси",
+   "author": "Дж. М. Сіндж",
+   "original": "J. M. Synge. Short Plays",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Драма"
+   ],
+   "source": "https://standardebooks.org/ebooks/j-m-synge/short-plays",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-m-synge-short-plays-v1/j-m-synge-short-plays.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "j-m-synge-short-plays.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-m-synge-short-plays-v1/j-m-synge-short-plays.uk.epub",
+     "size": 392448
+    },
+    {
+     "ext": "md",
+     "name": "j-m-synge-short-plays.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/j-m-synge-short-plays-v1/j-m-synge-short-plays.uk.md",
+     "size": 156113
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Дж. М. Сіндж уперше здобув славу драматурга завдяки двом п’єсам, натхненним його перебуванням на Аранських островах, — «У тіні долини» та «Вершники до моря». Перша дія відбувається в графстві Віклоу, де пізно вночі до самотньої хатини приходить волоцюга, а незадоволена жінка будить свого померлого чоловіка. Друга розгортається на Аранських островах, де жінка чекає звісток про сина, який зник у морі.",
+    "До цієї збірки також увійшла «Весілля кочовика», коротка комедія, написана приблизно в той самий час, що й дві інші п’єси, але поставлена значно пізніше, через побоювання, що зображення сільського ірландського священика може обурити побожну публіку Дубліна."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "j-m-barrie-the-little-white-bird",
    "version": 1,
