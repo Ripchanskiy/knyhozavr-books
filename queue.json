@@ -6,33 +6,28 @@
    "id": "jose-rizal-noli-me-tangere-charles-e-derbyshire",
    "title": "Noli Me Tangere",
    "author": "José Rizal",
-   "percent": 80
+   "percent": 82
   },
   {
    "id": "joseph-conrad-an-outcast-of-the-islands",
    "title": "An Outcast of the Islands",
    "author": "Joseph Conrad",
-   "percent": 88
+   "percent": 93
   },
   {
    "id": "joseph-conrad-chance",
    "title": "Chance",
    "author": "Joseph Conrad",
-   "percent": 61
+   "percent": 65
   },
-  {
-   "id": "joseph-conrad-lord-jim",
-   "title": "Lord Jim",
-   "author": "Joseph Conrad",
-   "percent": 94
-  }
- ],
- "next": [
   {
    "id": "joseph-conrad-nostromo",
    "title": "Nostromo",
-   "author": "Joseph Conrad"
-  },
+   "author": "Joseph Conrad",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "joseph-conrad-short-fiction",
    "title": "Short Fiction",
@@ -177,8 +172,13 @@
    "id": "julia-peterkin-scarlet-sister-mary",
    "title": "Scarlet Sister Mary",
    "author": "Julia Peterkin"
+  },
+  {
+   "id": "katharine-a-carl-with-the-empress-dowager-of-chi",
+   "title": "With the Empress Dowager of China",
+   "author": "Katharine A. Carl"
   }
  ],
- "waiting": 43,
- "generated_at": "2026-12-23T19:21:13+00:00"
+ "waiting": 42,
+ "generated_at": "2026-12-23T19:25:33+00:00"
 }
