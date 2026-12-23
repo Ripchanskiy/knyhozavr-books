@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T16:31:12+00:00",
+ "generated_at": "2026-12-23T16:46:40+00:00",
  "books": [
+  {
+   "id": "johnston-mcculley-the-mark-of-zorro",
+   "version": 1,
+   "tag": "johnston-mcculley-the-mark-of-zorro-v1",
+   "fingerprint": "fd7dc888dca0740c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/johnston-mcculley-the-mark-of-zorro-v1",
+   "date": "2026-12-23T16:46:40Z",
+   "title": "Знак Зорро",
+   "author": "Джонстон Маккалі",
+   "original": "Johnston McCulley. The Mark of Zorro",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/johnston-mcculley/the-mark-of-zorro",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/johnston-mcculley-the-mark-of-zorro-v1/johnston-mcculley-the-mark-of-zorro.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "johnston-mcculley-the-mark-of-zorro.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/johnston-mcculley-the-mark-of-zorro-v1/johnston-mcculley-the-mark-of-zorro.uk.epub",
+     "size": 941619
+    },
+    {
+     "ext": "md",
+     "name": "johnston-mcculley-the-mark-of-zorro.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/johnston-mcculley-the-mark-of-zorro-v1/johnston-mcculley-the-mark-of-zorro.uk.md",
+     "size": 639308
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Поки лагідний Дон Дієго Вега шукає собі наречену, закутий у плащ хрестоносець сеньйор Зорро (іспанською — «пан Лис») мчить небезпечним шляхом мексиканської Каліфорнії, озброєний шпагою, батогом і пістолетом, — відновлюючи справедливість, захищаючи слабких і караючи несправедливість.",
+    "Події розгортаються в Рейні де Лос Анхелес, містечку в південній Каліфорнії приблизно 1800 року, коли Каліфорнія ще була частиною Мексики, а Мексикою керувала Іспанія. Лос-Анджелес того часу населяють чотири суспільства, які мусять співіснувати, але це співіснування порушено.",
+    "Найдавніша й найслабша група — «тубільці», які живуть у пуебло. Далі йдуть священники, францисканці, які першими заклали сади й живуть у місіях. Потім — знать, яка живе як дони та доньї у феодальних маєтках, або гасієндах. Насамкінець, землею править найсильніша з цих сил — несправедливий губернатор у Сан-Франциско де Асіс. Він контролює армію, під чиїм правлінням тубільців зневажають, францисканців кривдять, а знать не шанують. Це історія про молодого чоловіка «благородної крові», який вирішує, що мусить відновити рівновагу в цьому прикордонному суспільстві.",
+    "Джонстон Маккалі сорок років писав історії про Зорро. Ця, його перша історія про Зорро, спочатку друкувалася в журналі під назвою «Прокляття Капістрано». Сеньйор Зорро залишив глибокий слід у популярній культурі й відтоді з’являвся у творах багатьох інших авторів та митців, у різних видах мистецтва.",
+    "Одна з причин, чому образ Зорро живе й досі, полягає в тому, що він продовжує традицію зухвалих і героїчних постатей, як літературних, так і історичних, які були до нього. Найвідоміші, мабуть, — це середньовічний Робін Гуд з англійського фольклору, чиї «веселі хлопці» нагадують «месників» Зорро, та Пурпурова Пімпернель з революційної Франції. Менш відома реальна постать — Вільям Лампорт, «ірландський Зорро», чия статуя досі стоїть у Мехіко."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "jonas-lie-short-fiction-various-translators",
    "version": 1,
