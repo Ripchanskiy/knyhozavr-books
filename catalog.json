@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T13:24:32+00:00",
+ "generated_at": "2026-12-23T14:09:38+00:00",
  "books": [
+  {
+   "id": "john-steinbeck-cup-of-gold",
+   "version": 1,
+   "tag": "john-steinbeck-cup-of-gold-v1",
+   "fingerprint": "6b022c574573ff9c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/john-steinbeck-cup-of-gold-v1",
+   "date": "2026-12-23T14:09:37Z",
+   "title": "Кубок золота",
+   "author": "Джон Стейнбек",
+   "original": "John Steinbeck. Cup of Gold",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/john-steinbeck/cup-of-gold",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-steinbeck-cup-of-gold-v1/john-steinbeck-cup-of-gold.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "john-steinbeck-cup-of-gold.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-steinbeck-cup-of-gold-v1/john-steinbeck-cup-of-gold.uk.epub",
+     "size": 851114
+    },
+    {
+     "ext": "md",
+     "name": "john-steinbeck-cup-of-gold.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-steinbeck-cup-of-gold-v1/john-steinbeck-cup-of-gold.uk.md",
+     "size": 649100
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Генрі Морган — юнак, який зростає в маленькому містечку Уельсу. Одного дня моряк повертається, щоб розповісти Генрі історії про Вест-Індію та славу, яка чекає на тих, хто досить відважний, щоб туди вирушити. Генрі, засліплений, швидко знаходить собі місце на кораблі, що прямує до островів, таким чином стаючи на шлях до того, щоб стати жорстоким і грізним піратом капітаном Морганом.",
+    "«Кубок золота», перший роман Стейнбека, — це художня історія про реального сера Генрі Моргана. Раннє життя Моргана здебільшого невідоме, але його пізніше життя добре задокументоване. Стейнбек бере широку художню свободу в усьому житті Моргана, тому роман є історичною фантастикою, яка лише віддалено базується на історичних фактах.",
+    "Портрет Моргана, який малює Стейнбек, — це образ складної, хтивої та здебільшого нещасної людини, зображеної в мальовничих місцях, пронизаних слідами магічного реалізму. Хоча життя Моргана було сповнене крові та насильства, Стейнбек змальовує його як вдумливого та розумного ватажка, трагічний недолік якого полягає в невгамовній жадобі великих звершень у поєднанні з нерозумінням того, що насправді є великими звершеннями.",
+    "Завдяки своїй хитрості він знову й знову досягає дедалі грандіозніших перемог, яких прагне, — але швидко відкриває те, що відкрили багато хто до і після нього: що досягнення не завжди таке задовільне, як прагнення до досягнень."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "john-rhode-the-murders-in-praed-street",
    "version": 1,
