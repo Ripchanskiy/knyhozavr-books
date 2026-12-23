@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T10:49:35+00:00",
+ "generated_at": "2026-12-23T10:52:19+00:00",
  "books": [
+  {
+   "id": "john-meade-falkner-moonfleet",
+   "version": 1,
+   "tag": "john-meade-falkner-moonfleet-v1",
+   "fingerprint": "f850e3491b126482",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/john-meade-falkner-moonfleet-v1",
+   "date": "2026-12-23T10:52:19Z",
+   "title": "Мунфліт",
+   "author": "Джон Мід Фолкнер",
+   "original": "John Meade Falkner. Moonfleet",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди"
+   ],
+   "source": "https://standardebooks.org/ebooks/john-meade-falkner/moonfleet",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-meade-falkner-moonfleet-v1/john-meade-falkner-moonfleet.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "john-meade-falkner-moonfleet.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-meade-falkner-moonfleet-v1/john-meade-falkner-moonfleet.uk.epub",
+     "size": 623995
+    },
+    {
+     "ext": "md",
+     "name": "john-meade-falkner-moonfleet.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-meade-falkner-moonfleet-v1/john-meade-falkner-moonfleet.uk.md",
+     "size": 745758
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Мунфліт — невелике село біля моря на півдні Англії, де, за місцевими переказами, поховано сумнозвісного полковника Джона «Чорна Борода» Моуна в родинному склепі під церквою. Кажуть, він викрав і заховав діамант короля Карла I. Його привид, за повір’ями, блукає ночами в пошуках діаманта, а таємничі вогні на церковному подвір’ї приписують його діяльності.",
+    "Якось уночі село затоплює сильна буря. Під час недільної служби в церкві Джон Тренчард — сирота, який живе зі своєю тіткою, — чує дивні звуки з крипти під ним. Розслідуючи, він незабаром опиняється в сховку контрабандистів, де в труні знаходить медальйон, у якому лежить клаптик паперу з написаними на ньому віршами з Біблії.",
+    "Незабаром Джон опиняється втягнутим у контрабандну операцію, яку спланував Ельзевір Блок, ватажок контрабандистів, і випадково дізнається, що вірші з медальйона Чорної Бороди містять код, який розкриє місцезнаходження знаменитого діаманта.",
+    "«Мунфліт» був надзвичайно популярним у свій час і навіть іноді вивчався в школах. Екранізації, радіо- та театральні адаптації тривають і донині."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "john-maynard-keynes-the-economic-consequences-of",
    "version": 1,
