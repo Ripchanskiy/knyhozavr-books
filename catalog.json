@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T09:28:55+00:00",
+ "generated_at": "2026-12-23T09:57:38+00:00",
  "books": [
+  {
+   "id": "john-gay-the-beggars-opera",
+   "version": 1,
+   "tag": "john-gay-the-beggars-opera-v1",
+   "fingerprint": "ed2b570982fcc5b9",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/john-gay-the-beggars-opera-v1",
+   "date": "2026-12-23T09:57:38Z",
+   "title": "Опера жебрака",
+   "author": "Джон Ґей",
+   "original": "John Gay. The Beggar’s Opera",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [],
+   "source": "https://standardebooks.org/ebooks/john-gay/the-beggars-opera",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-gay-the-beggars-opera-v1/john-gay-the-beggars-opera.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "john-gay-the-beggars-opera.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-gay-the-beggars-opera-v1/john-gay-the-beggars-opera.uk.epub",
+     "size": 2158661
+    },
+    {
+     "ext": "md",
+     "name": "john-gay-the-beggars-opera.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-gay-the-beggars-opera-v1/john-gay-the-beggars-opera.uk.md",
+     "size": 182272
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Рекет Пічема — банда злодіїв, які наживаються на лондонських багатіях, — приносить великі прибутки, але він аж ніяк не розраховував, що його дочка таємно вийде заміж за його найприбутковішого злодія, розбійника капітана Мачете. Найкращим виходом із ситуації здається співпраця з Локітом, корумпованим наглядачем в’язниці Ньюгейт, щоб Мачете повісили за його злочини, — але виявляється, що Полі була не єдиною, з ким Мачете закрутив роман.",
+    "«Оперу жебрака» було написано як сатиру на модні тогочасні італійські опери, що пародіювали ту ж форму, але переносили дію зі сфери вищого класу в щось більш приземлене. Музика також була аранжована з популярних пісень, знайомих публіці. П’єса мала величезний успіх, встановивши тодішній рекорд за тривалістю театральних показів у Лондоні. Сучасний рецензент, згадуючи автора Джона Ґея та режисера Джона Річа, дотепно зауважив, що «вона зробила Річа дуже Ґеєм, і, ймовірно, зробить Ґея дуже багатим». Але не всі критики були такими позитивними, деякі критикували тонко завуальовану сатиру на тодішніх відомих публічних осіб.",
+    "Опера залишалася надзвичайно популярною і після першого показу, хоча продовження «Поллі» було визнано зайвим і заборонено. «Опера жебрака» пережила найбільше відродження у 1920-х роках, надихнувши «Тригрошову оперу» Бертольта Брехта та численні інші світові вистави й адаптації."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "john-dewey-democracy-and-education",
    "version": 1,
