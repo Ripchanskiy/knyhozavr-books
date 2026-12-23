@@ -1,7 +1,54 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T07:03:45+00:00",
+ "generated_at": "2026-12-23T07:37:41+00:00",
  "books": [
+  {
+   "id": "john-buchan-the-thirty-nine-steps",
+   "version": 1,
+   "tag": "john-buchan-the-thirty-nine-steps-v1",
+   "fingerprint": "80d1729b013ab116",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/john-buchan-the-thirty-nine-steps-v1",
+   "date": "2026-12-23T07:37:41Z",
+   "title": "Тридцять дев’ять сходинок",
+   "author": "Джон Б’юкен",
+   "original": "John Buchan. The Thirty-Nine Steps",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/john-buchan/the-thirty-nine-steps",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-buchan-the-thirty-nine-steps-v1/john-buchan-the-thirty-nine-steps.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "john-buchan-the-thirty-nine-steps.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-buchan-the-thirty-nine-steps-v1/john-buchan-the-thirty-nine-steps.uk.epub",
+     "size": 685661
+    },
+    {
+     "ext": "md",
+     "name": "john-buchan-the-thirty-nine-steps.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-buchan-the-thirty-nine-steps-v1/john-buchan-the-thirty-nine-steps.uk.md",
+     "size": 382548
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Опублікований 1915 року, «Тридцять дев’ять сходинок» — це трилер, дія якого розгортається у Великій Британії напередодні Першої світової війни.",
+    "Головний герой роману, Річард Ганней, — шотландець, який емігрував і щойно повернувся до Лондона після багатьох років роботи у видобувній промисловості Південної Африки. Англія видається йому надзвичайно нудною, і він саме розмірковує про повернення до Південної Африки, коли до нього звертається інший мешканець будинку, де він живе.",
+    "Цей чоловік, Скаддер, розповідає Ганнею, що знає про фантастичний план ворогів Англії, спрямований на створення дипломатичного скандалу. Ганней, спочатку скептичний, зрештою визнає, що в цьому щось є, і переховує Скаддера у власній квартирі. Повернувшись до квартири через кілька днів, Ганней жахається, виявивши Скаддера заколотим до смерті. Зрозумівши, що поліція запідозрить його, і що він також може бути в небезпеці від змовників, Ганней тікає з Лондона.",
+    "Далі розгортається захоплива погоня Шотландією, під час якої Ганней не раз опиняється на межі захоплення.",
+    "«Тридцять дев’ять сходинок» одразу здобули популярність, особливо серед солдатів у окопах Першої світової війни. Книга залишається популярною й донині та була покладена в основу кількох фільмів, зокрема стрічки Альфреда Гічкока 1935 року. Її також можна вважати прообразом низки фільмів і телесеріалів подібної тематики, таких як «Утікач».",
+    "Джон Б’юкен продовжив пригоди Річарда Ганнея у серії продовжень. Він також зробив блискучу кар’єру в уряді та дипломатії, зрештою ставши генерал-губернатором Канади."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "john-buchan-the-powerhouse",
    "version": 1,
