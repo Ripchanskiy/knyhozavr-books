@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T20:04:14+00:00",
+ "generated_at": "2026-12-23T21:18:57+00:00",
  "books": [
+  {
+   "id": "joseph-conrad-suspense",
+   "version": 1,
+   "tag": "joseph-conrad-suspense-v1",
+   "fingerprint": "a33a62ce17acacc3",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/joseph-conrad-suspense-v1",
+   "date": "2026-12-23T21:18:57Z",
+   "title": "Напруга",
+   "author": "Джозеф Конрад",
+   "original": "Joseph Conrad. Suspense",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/joseph-conrad/suspense",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-suspense-v1/joseph-conrad-suspense.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "joseph-conrad-suspense.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-suspense-v1/joseph-conrad-suspense.uk.epub",
+     "size": 657843
+    },
+    {
+     "ext": "md",
+     "name": "joseph-conrad-suspense.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-suspense-v1/joseph-conrad-suspense.uk.md",
+     "size": 762537
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Космо Латам — молодий англієць, який подорожує Італією. Рік 1815-й, Наполеон засланий на Ельбу, а Віденський конгрес ще триває. Сподіваючись побачити самого імператора у вигнанні, Космо прибуває до Генуї, де натрапляє і на політичні інтриги, і на молоду жінку — графиню де Монтевессо, яку він знав в Англії як Адель д’Арман, і яка тепер нещаслива у шлюбі.",
+    "«Напруга» — останній, незавершений роман Конрада, опублікований посмертно у 1925 році Річардом Керлом, літературним виконавцем Конрада та його близьким другом. Сюжет частково заснований на мемуарах Адель д’Осмонд, графині де Буаньє, а ідея книги визрівала в голові Конрада багато років; він навіть відвідав Корсику, щоб зібрати матеріал для написання."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "joseph-conrad-chance",
    "version": 1,
