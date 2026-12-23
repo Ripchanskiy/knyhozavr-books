@@ -6389,6 +6389,15 @@
   "review": true,
   "tag": "john-meade-falkner-moonfleet-v1"
  },
+ "john-meade-falkner-the-lost-stradivarius": {
+  "bytes": 1336809,
+  "chapters": 17,
+  "date": "2026-12-23",
+  "fingerprint": "37753b6a0c579b79",
+  "rel": "john-meade-falkner/the-lost-stradivarius",
+  "review": true,
+  "tag": "john-meade-falkner-the-lost-stradivarius-v1"
+ },
  "joseph-conrad-ford-madox-ford-romance": {
   "bytes": 3677934,
   "chapters": 34,
