@@ -6,33 +6,28 @@
    "id": "john-buchan-short-fiction",
    "title": "Short Fiction",
    "author": "John Buchan",
-   "percent": 35
+   "percent": 39
   },
   {
    "id": "john-buchan-the-courts-of-the-morning",
    "title": "The Courts of the Morning",
    "author": "John Buchan",
-   "percent": 32
-  },
-  {
-   "id": "john-buchan-the-powerhouse",
-   "title": "The Powerhouse",
-   "author": "John Buchan",
-   "percent": 84
+   "percent": 36
   },
   {
    "id": "john-buchan-the-thirty-nine-steps",
    "title": "The Thirty-Nine Steps",
    "author": "John Buchan",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 16
+  },
   {
    "id": "john-buchan-the-three-hostages",
    "title": "The Three Hostages",
-   "author": "John Buchan"
-  },
+   "author": "John Buchan",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "john-cowper-powys-wolf-solent",
    "title": "Wolf Solent",
@@ -54,6 +49,6 @@
    "author": "John Dewey"
   }
  ],
- "waiting": 5,
- "generated_at": "2026-12-23T06:58:39+00:00"
+ "waiting": 4,
+ "generated_at": "2026-12-23T07:04:01+00:00"
 }
