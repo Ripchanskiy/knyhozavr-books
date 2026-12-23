@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T15:38:05+00:00",
+ "generated_at": "2026-12-23T15:39:28+00:00",
  "books": [
+  {
+   "id": "john-t-mcintyre-ashton-kirk-investigator",
+   "version": 1,
+   "tag": "john-t-mcintyre-ashton-kirk-investigator-v1",
+   "fingerprint": "c3e09f9ef3903ba5",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/john-t-mcintyre-ashton-kirk-investigator-v1",
+   "date": "2026-12-23T15:39:28Z",
+   "title": "Ештон-Кірк, слідчий",
+   "author": "Джон Т. Макінтайр",
+   "original": "John T. McIntyre. Ashton-Kirk, Investigator",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/john-t-mcintyre/ashton-kirk-investigator",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-t-mcintyre-ashton-kirk-investigator-v1/john-t-mcintyre-ashton-kirk-investigator.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "john-t-mcintyre-ashton-kirk-investigator.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-t-mcintyre-ashton-kirk-investigator-v1/john-t-mcintyre-ashton-kirk-investigator.uk.epub",
+     "size": 712243
+    },
+    {
+     "ext": "md",
+     "name": "john-t-mcintyre-ashton-kirk-investigator.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-t-mcintyre-ashton-kirk-investigator-v1/john-t-mcintyre-ashton-kirk-investigator.uk.md",
+     "size": 651123
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Міс Едіт Вейл, спадкоємиця сталевої імперії, відвідала молодого слідчого Ештона-Кірка. Її наречений потрапив у таємну та надзвичайно напружену ділову історію, яка затьмарює їхні молоді стосунки. За допомогою своїх зв’язків вона з’ясувала, що причиною проблеми є нумізмат на ім’я Г’юм, і Ештон-Кірк погоджується перевірити його. Проте, перш ніж він встигає його відвідати, Г’юма знаходять у його кабінеті з багнетом у грудях. Ештон-Кірк мусить викрити справжнього вбивцю, але з таким широким колом підозрюваних йому доведеться неабияк попрацювати.",
+    "Хоча персонаж Ештона-Кірка з’являвся й у попередніх серіалах, «Ештон-Кірк, слідчий» — це перший роман із серії Джона Т. Макінтайра, присвячений молодому приватному детективу. Йдучи слідами Шерлока Холмса як наукового слідчого-за-винагороду, Ештон-Кірк ретельно розглядає всі можливі події, часто діючи на кілька кроків попереду своїх колег — і читача."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "john-w-campbell-the-black-star-passes",
    "version": 1,
