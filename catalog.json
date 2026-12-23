@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T05:00:55+00:00",
+ "generated_at": "2026-12-23T05:02:59+00:00",
  "books": [
+  {
+   "id": "jessie-redmon-fauset-there-is-confusion",
+   "version": 1,
+   "tag": "jessie-redmon-fauset-there-is-confusion-v1",
+   "fingerprint": "148c28953d764d03",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/jessie-redmon-fauset-there-is-confusion-v1",
+   "date": "2026-12-23T05:02:58Z",
+   "title": "Є сум’яття",
+   "author": "Джессі Редмон Фосет",
+   "original": "Jessie Redmon Fauset. There Is Confusion",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/jessie-redmon-fauset/there-is-confusion",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jessie-redmon-fauset-there-is-confusion-v1/jessie-redmon-fauset-there-is-confusion.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "jessie-redmon-fauset-there-is-confusion.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jessie-redmon-fauset-there-is-confusion-v1/jessie-redmon-fauset-there-is-confusion.uk.epub",
+     "size": 947798
+    },
+    {
+     "ext": "md",
+     "name": "jessie-redmon-fauset-there-is-confusion.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jessie-redmon-fauset-there-is-confusion-v1/jessie-redmon-fauset-there-is-confusion.uk.md",
+     "size": 841544
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Дебютний роман Джессі Редмон Фосет «Є сум’яття» розповідає про ансамбль афроамериканців середнього класу, які дорослішають у Нью-Йорку 1910-х років. У романі досліджуються серії то згасаючих, то відновлюваних романтичних зв’язків між чотирма персонажами: Джоанною Маршалл, амбітною, але пихатою танцівницею; Філіпом Маршаллом, братом Джоанни, який навчається в Гарварді; Меггі Еллерслі, перукаркою, яка прагне піднятися соціальними сходами; і Пітером Баєм, свідомим расової приналежності студентом-медиком. Упродовж роману серія непорозумінь і навмисних образ ставить колишніх друзів і коханців у протистояння одне до одного, а тим часом сили расової упередженості заважають кожному з них досягти повноти своїх професійних амбіцій.",
+    "Книгу вважають канонічним романом епохи Гарлемського ренесансу за її зображення афроамериканського середнього класу, що прагне до соціального піднесення."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "johanna-spyri-cornelli-elisabeth-p-stork",
    "version": 1,
