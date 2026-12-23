@@ -6,33 +6,28 @@
    "id": "john-cowper-powys-wolf-solent",
    "title": "Wolf Solent",
    "author": "John Cowper Powys",
-   "percent": 49
+   "percent": 50
   },
   {
    "id": "john-dos-passos-manhattan-transfer",
    "title": "Manhattan Transfer",
    "author": "John Dos Passos",
-   "percent": 20
-  },
-  {
-   "id": "john-locke-some-thoughts-concerning-education",
-   "title": "Some Thoughts Concerning Education",
-   "author": "John Locke",
-   "percent": 87
+   "percent": 22
   },
   {
    "id": "john-maynard-keynes-the-economic-consequences-of",
    "title": "The Economic Consequences of the Peace",
    "author": "John Maynard Keynes",
+   "percent": 11
+  },
+  {
+   "id": "john-meade-falkner-moonfleet",
+   "title": "Moonfleet",
+   "author": "John Meade Falkner",
    "percent": 2
   }
  ],
  "next": [
-  {
-   "id": "john-meade-falkner-moonfleet",
-   "title": "Moonfleet",
-   "author": "John Meade Falkner"
-  },
   {
    "id": "john-meade-falkner-the-lost-stradivarius",
    "title": "The Lost Stradivarius",
@@ -177,8 +172,13 @@
    "id": "joseph-conrad-the-end-of-the-tether",
    "title": "The End of the Tether",
    "author": "Joseph Conrad"
+  },
+  {
+   "id": "joseph-conrad-the-mirror-of-the-sea",
+   "title": "The Mirror of the Sea",
+   "author": "Joseph Conrad"
   }
  ],
- "waiting": 68,
- "generated_at": "2026-12-23T09:57:59+00:00"
+ "waiting": 67,
+ "generated_at": "2026-12-23T10:03:02+00:00"
 }
