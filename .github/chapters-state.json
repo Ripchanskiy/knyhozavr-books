@@ -6173,6 +6173,15 @@
   "review": true,
   "tag": "jane-austen-persuasion-v1"
  },
+ "jane-austen-sense-and-sensibility": {
+  "bytes": 3588634,
+  "chapters": 50,
+  "date": "2026-12-23",
+  "fingerprint": "f3721a6f05178d51",
+  "rel": "jane-austen/sense-and-sensibility",
+  "review": true,
+  "tag": "jane-austen-sense-and-sensibility-v1"
+ },
  "jean-grave-moribund-society-and-anarchy-voltairi": {
   "bytes": 1932910,
   "chapters": 25,
