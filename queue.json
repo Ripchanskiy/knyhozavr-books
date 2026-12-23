@@ -6,33 +6,28 @@
    "id": "john-dos-passos-manhattan-transfer",
    "title": "Manhattan Transfer",
    "author": "John Dos Passos",
-   "percent": 90
+   "percent": 99
   },
   {
    "id": "john-reed-ten-days-that-shook-the-world",
    "title": "Ten Days That Shook the World",
    "author": "John Reed",
-   "percent": 23
+   "percent": 35
   },
   {
    "id": "john-rhode-the-murders-in-praed-street",
    "title": "The Murders in Praed Street",
    "author": "John Rhode",
-   "percent": 18
+   "percent": 47
   },
-  {
-   "id": "john-ruskin-unto-this-last",
-   "title": "Unto This Last",
-   "author": "John Ruskin",
-   "percent": 7
-  }
- ],
- "next": [
   {
    "id": "john-steinbeck-cup-of-gold",
    "title": "Cup of Gold",
-   "author": "John Steinbeck"
-  },
+   "author": "John Steinbeck",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "john-stuart-mill-the-autobiography-of-john-stuar",
    "title": "The Autobiography of John Stuart Mill",
@@ -177,8 +172,13 @@
    "id": "joseph-conrad-under-western-eyes",
    "title": "Under Western Eyes",
    "author": "Joseph Conrad"
+  },
+  {
+   "id": "joseph-conrad-victory",
+   "title": "Victory",
+   "author": "Joseph Conrad"
   }
  ],
- "waiting": 61,
- "generated_at": "2026-12-23T12:29:17+00:00"
+ "waiting": 60,
+ "generated_at": "2026-12-23T12:48:44+00:00"
 }
