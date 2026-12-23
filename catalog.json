@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T18:19:06+00:00",
+ "generated_at": "2026-12-23T19:25:12+00:00",
  "books": [
+  {
+   "id": "joseph-conrad-lord-jim",
+   "version": 1,
+   "tag": "joseph-conrad-lord-jim-v1",
+   "fingerprint": "3308b48621278020",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/joseph-conrad-lord-jim-v1",
+   "date": "2026-12-23T19:25:12Z",
+   "title": "Лорд Джим",
+   "author": "Джозеф Конрад",
+   "original": "Joseph Conrad. Lord Jim",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/joseph-conrad/lord-jim",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-lord-jim-v1/joseph-conrad-lord-jim.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "joseph-conrad-lord-jim.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-lord-jim-v1/joseph-conrad-lord-jim.uk.epub",
+     "size": 1277690
+    },
+    {
+     "ext": "md",
+     "name": "joseph-conrad-lord-jim.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-lord-jim-v1/joseph-conrad-lord-jim.uk.md",
+     "size": 1226958
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Господаря Джима» вперше було опубліковано як серію в журналі «Blackwood’s Magazine» між жовтнем 1899 та листопадом 1900 року. Перше видання повної книги було опубліковано видавництвом William Blackwood and Sons у 1900 році. Історія починається з того, що молодий британський моряк Джим, один із членів екіпажу пароплава «Патна», покидає судно, коли воно потрапляє в біду. Цензура, що настала внаслідок цього, не дає Джиму знайти стабільну роботу, поки капітан на ім’я Марлоу не пропонує йому шукати майбутнє в Патусані, невеликому селі на віддаленому острові в Південних морях. Там він здатний заслужити повагу острів’ян і отримує прізвисько «Господар Джим».",
+    "Кажуть, що покидання «Патни» її екіпажем було засноване на реальній історії покидання пароплава «Джедда» в 1880 році. «Господар Джим» досліджує питання колоніалізму, мрій про героїзм, провини, невдачі та спокути. Книга примітна своєю незвичайною структурою вкладеної розповіді, в якій капітан Марлоу та низка інших персонажів надають множинні перспективи головного героя. Поступове нарощування їхніх яскраво описаних поглядів дарує погляди на внутрішнє життя Джима, проте зрештою залишає його незбагненним."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "jose-rizal-el-filibusterismo-charles-e-derbyshir",
    "version": 1,
