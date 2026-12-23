@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "john-buchan-greenmantle",
-   "title": "Greenmantle",
-   "author": "John Buchan",
-   "percent": 43
-  },
-  {
    "id": "john-buchan-huntingtower",
    "title": "Huntingtower",
    "author": "John Buchan",
-   "percent": 13
+   "percent": 84
   },
   {
    "id": "john-buchan-midwinter",
    "title": "Midwinter",
    "author": "John Buchan",
-   "percent": 9
+   "percent": 69
   },
   {
    "id": "john-buchan-mr-standfast",
    "title": "Mr. Standfast",
    "author": "John Buchan",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 51
+  },
   {
    "id": "john-buchan-short-fiction",
    "title": "Short Fiction",
-   "author": "John Buchan"
-  },
+   "author": "John Buchan",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "john-buchan-the-courts-of-the-morning",
    "title": "The Courts of the Morning",
@@ -74,6 +69,6 @@
    "author": "John Dewey"
   }
  ],
- "waiting": 9,
- "generated_at": "2026-12-23T05:10:45+00:00"
+ "waiting": 8,
+ "generated_at": "2026-12-23T06:05:00+00:00"
 }
