@@ -6,33 +6,28 @@
    "id": "john-cowper-powys-wolf-solent",
    "title": "Wolf Solent",
    "author": "John Cowper Powys",
-   "percent": 33
+   "percent": 35
   },
   {
    "id": "john-dewey-democracy-and-education",
    "title": "Democracy and Education",
    "author": "John Dewey",
-   "percent": 76
-  },
-  {
-   "id": "john-dewey-human-nature-and-conduct",
-   "title": "Human Nature and Conduct",
-   "author": "John Dewey",
-   "percent": 82
+   "percent": 87
   },
   {
    "id": "john-dos-passos-manhattan-transfer",
    "title": "Manhattan Transfer",
    "author": "John Dos Passos",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 4
+  },
   {
    "id": "john-gay-the-beggars-opera",
    "title": "The Beggar’s Opera",
-   "author": "John Gay"
-  },
+   "author": "John Gay",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "john-locke-some-thoughts-concerning-education",
    "title": "Some Thoughts Concerning Education",
@@ -177,8 +172,13 @@
    "id": "joseph-conrad-short-fiction",
    "title": "Short Fiction",
    "author": "Joseph Conrad"
+  },
+  {
+   "id": "joseph-conrad-suspense",
+   "title": "Suspense",
+   "author": "Joseph Conrad"
   }
  ],
- "waiting": 41,
- "generated_at": "2026-12-23T09:12:50+00:00"
+ "waiting": 40,
+ "generated_at": "2026-12-23T09:20:02+00:00"
 }
