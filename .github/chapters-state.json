@@ -6614,6 +6614,15 @@
   "review": true,
   "tag": "joseph-conrad-ford-madox-ford-the-nature-of-a-cr-v1"
  },
+ "joseph-conrad-lord-jim": {
+  "bytes": 3537188,
+  "chapters": 46,
+  "date": "2026-12-23",
+  "fingerprint": "3308b48621278020",
+  "rel": "joseph-conrad/lord-jim",
+  "review": true,
+  "tag": "joseph-conrad-lord-jim-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
