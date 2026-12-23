@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T10:02:48+00:00",
+ "generated_at": "2026-12-23T10:49:35+00:00",
  "books": [
+  {
+   "id": "john-maynard-keynes-the-economic-consequences-of",
+   "version": 1,
+   "tag": "john-maynard-keynes-the-economic-consequences-of-v1",
+   "fingerprint": "e3a4daf52db24013",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/john-maynard-keynes-the-economic-consequences-of-v1",
+   "date": "2026-12-23T10:49:35Z",
+   "title": "Економічні наслідки миру",
+   "author": "Джон Мейнард Кейнс",
+   "original": "John Maynard Keynes. The Economic Consequences of the Peace",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/john-maynard-keynes/the-economic-consequences-of-the-peace",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-maynard-keynes-the-economic-consequences-of-v1/john-maynard-keynes-the-economic-consequences-of.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "john-maynard-keynes-the-economic-consequences-of.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-maynard-keynes-the-economic-consequences-of-v1/john-maynard-keynes-the-economic-consequences-of.uk.epub",
+     "size": 667390
+    },
+    {
+     "ext": "md",
+     "name": "john-maynard-keynes-the-economic-consequences-of.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-maynard-keynes-the-economic-consequences-of-v1/john-maynard-keynes-the-economic-consequences-of.uk.md",
+     "size": 719886
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Перш ніж стати одним із найславетніших економістів двадцятого століття, Джон Мейнард Кейнс був фінансовим представником британського казначейства на Паризькій мирній конференції 1919 року, де велися переговори щодо Версальського договору, який мав офіційно покласти край Першій світовій війні. Кейнс подав у відставку з казначейства на знак протесту приблизно за місяць до підписання остаточного договору, і «Економічні наслідки миру» описує причини його вчинку.",
+    "Кейнс стверджує, що внутрішньополітичні міркування та жага помсти призвели до покладання нерозумно високого тягаря на переможену Німеччину. Обґрунтовуючи свою думку, він малює непривабливі портрети тодішнього президента Франції Жоржа Клемансо, прем’єр-міністра Великої Британії Девіда Ллойда Джорджа та президента США Вудро Вільсона.",
+    "На думку Кейнса, вплив узгодженого договору на населення вже збіднілого ворога вважався значно менш важливим, ніж суперечки щодо кордонів. Тим часом, надзвичайно висока вартість репарацій, покладених на економічно виснажену Німеччину, ніколи не могла бути виплачена і була переважно актом політичного самовихваляння. Кейнс передбачив широкі страждання в переможених державах, що призведе до повороту до політичного екстремізму. На жаль, подальші події підтвердили його прогнози.",
+    "«Економічні наслідки миру» стали миттєвим бестселером як у США, так і у Великій Британії і ніколи не виходили з друку. Хоча сьогодні деякі економісти стверджують, що Кейнс міг бути надмірно песимістичним щодо здатності Німеччини платити та поблажливості союзників, багато рекомендацій, представлених у книзі, були прийняті як частина плану Маршалла після закінчення Другої світової війни."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "john-locke-some-thoughts-concerning-education",
    "version": 1,
