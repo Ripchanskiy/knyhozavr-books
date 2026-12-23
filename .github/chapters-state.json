@@ -6551,6 +6551,15 @@
   "review": true,
   "tag": "jonathan-dymond-an-inquiry-into-the-accordancy-o-v1"
  },
+ "joseph-conrad-a-personal-record": {
+  "bytes": 1046186,
+  "chapters": 9,
+  "date": "2026-12-23",
+  "fingerprint": "a44cabad73281fde",
+  "rel": "joseph-conrad/a-personal-record",
+  "review": true,
+  "tag": "joseph-conrad-a-personal-record-v1"
+ },
  "joseph-conrad-ford-madox-ford-romance": {
   "bytes": 3677934,
   "chapters": 34,
