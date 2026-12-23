@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T06:58:21+00:00",
+ "generated_at": "2026-12-23T07:03:45+00:00",
  "books": [
+  {
+   "id": "john-buchan-the-powerhouse",
+   "version": 1,
+   "tag": "john-buchan-the-powerhouse-v1",
+   "fingerprint": "98ae76e0c64f5bce",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/john-buchan-the-powerhouse-v1",
+   "date": "2026-12-23T07:03:44Z",
+   "title": "Енергостанція",
+   "author": "Джон Б’юкен",
+   "original": "John Buchan. The Powerhouse",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/john-buchan/the-powerhouse",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-buchan-the-powerhouse-v1/john-buchan-the-powerhouse.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "john-buchan-the-powerhouse.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-buchan-the-powerhouse-v1/john-buchan-the-powerhouse.uk.epub",
+     "size": 679495
+    },
+    {
+     "ext": "md",
+     "name": "john-buchan-the-powerhouse.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-buchan-the-powerhouse-v1/john-buchan-the-powerhouse.uk.md",
+     "size": 315865
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Едвард Лейтен — молодий член парламенту, адвокат і людина, яка робить кар’єру в лондонському суспільстві. Коли один з його старих друзів зникає, Лейтен вирішує розслідувати цю справу. Він з’ясовує, що втечі його друга передувала якась небезпека, і з цього моменту події виходять з-під його контролю. Разом із кількома друзями, чию допомогу він попросив, Лейтен опиняється перед гнівом могутньої та зловісної таємної організації.",
+    "Попри те, що ця історія захоплює читача своїми стрімкими подіями, драматизмом і небезпекою, вона все ж дає змогу поміркувати над політичною природою технократичного суспільства. Один із найвідоміших висловів Джона Б’юкена звучить у діалозі між Лейтеном і лідером «Енергоцентру»: «Ви вважаєте, що між цивілізацією та варварством лежить стіна, міцна, як земля. Я ж вам кажу, що межа — це нитка, аркуш скла»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "john-buchan-mr-standfast",
    "version": 1,
