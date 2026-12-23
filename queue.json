@@ -3,41 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "james-stephens-irish-fairy-tales",
-   "title": "Irish Fairy Tales",
-   "author": "James Stephens",
-   "percent": 84
-  },
-  {
    "id": "james-stephens-the-demi-gods",
    "title": "The Demi-Gods",
    "author": "James Stephens",
-   "percent": 77
-  },
-  {
-   "id": "jane-addams-democracy-and-social-ethics",
-   "title": "Democracy and Social Ethics",
-   "author": "Jane Addams",
-   "percent": 16
+   "percent": 99
   },
   {
    "id": "jane-addams-twenty-years-at-hull-house",
    "title": "Twenty Years at Hull House",
    "author": "Jane Addams",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 39
+  },
   {
    "id": "jane-austen-emma",
    "title": "Emma",
-   "author": "Jane Austen"
+   "author": "Jane Austen",
+   "percent": 1
   },
   {
    "id": "jane-austen-mansfield-park",
    "title": "Mansfield Park",
-   "author": "Jane Austen"
-  },
+   "author": "Jane Austen",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "jane-austen-northanger-abbey",
    "title": "Northanger Abbey",
@@ -154,6 +144,6 @@
    "author": "John Dewey"
   }
  ],
- "waiting": 25,
- "generated_at": "2026-12-23T00:10:01+00:00"
+ "waiting": 23,
+ "generated_at": "2026-12-23T00:29:35+00:00"
 }
