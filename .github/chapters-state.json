@@ -6137,6 +6137,15 @@
   "review": true,
   "tag": "jane-addams-twenty-years-at-hull-house-v1"
  },
+ "jane-austen-emma": {
+  "bytes": 4356135,
+  "chapters": 55,
+  "date": "2026-12-23",
+  "fingerprint": "8688c3aa06e1d668",
+  "rel": "jane-austen/emma",
+  "review": true,
+  "tag": "jane-austen-emma-v1"
+ },
  "jane-austen-mansfield-park": {
   "bytes": 4105298,
   "chapters": 48,
