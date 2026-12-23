@@ -6434,6 +6434,15 @@
   "review": true,
   "tag": "john-muir-my-first-summer-in-the-sierra-v1"
  },
+ "john-rhode-the-murders-in-praed-street": {
+  "bytes": 2041954,
+  "chapters": 23,
+  "date": "2026-12-23",
+  "fingerprint": "e14bf72c7dec15b9",
+  "rel": "john-rhode/the-murders-in-praed-street",
+  "review": true,
+  "tag": "john-rhode-the-murders-in-praed-street-v1"
+ },
  "john-ruskin-unto-this-last": {
   "bytes": 725191,
   "chapters": 6,
@@ -6442,6 +6451,15 @@
   "rel": "john-ruskin/unto-this-last",
   "review": true,
   "tag": "john-ruskin-unto-this-last-v1"
+ },
+ "john-steinbeck-cup-of-gold": {
+  "bytes": 1254699,
+  "chapters": 5,
+  "date": "2026-12-23",
+  "fingerprint": "6b022c574573ff9c",
+  "rel": "john-steinbeck/cup-of-gold",
+  "review": true,
+  "tag": "john-steinbeck-cup-of-gold-v1"
  },
  "john-stuart-mill-the-autobiography-of-john-stuar": {
   "bytes": 1461128,
