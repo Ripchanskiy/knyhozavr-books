@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T19:32:49+00:00",
+ "generated_at": "2026-12-23T20:03:43+00:00",
  "books": [
+  {
+   "id": "jose-rizal-noli-me-tangere-charles-e-derbyshire",
+   "version": 1,
+   "tag": "jose-rizal-noli-me-tangere-charles-e-derbyshire-v1",
+   "fingerprint": "1ec7edd1a7acb790",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/jose-rizal-noli-me-tangere-charles-e-derbyshire-v1",
+   "date": "2026-12-23T20:03:43Z",
+   "title": "Не торкайся мене",
+   "author": "Хосе Рісаль",
+   "original": "José Rizal. Noli Me Tangere",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/jose-rizal/noli-me-tangere/charles-e-derbyshire",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jose-rizal-noli-me-tangere-charles-e-derbyshire-v1/jose-rizal-noli-me-tangere-charles-e-derbyshire.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "jose-rizal-noli-me-tangere-charles-e-derbyshire.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jose-rizal-noli-me-tangere-charles-e-derbyshire-v1/jose-rizal-noli-me-tangere-charles-e-derbyshire.uk.epub",
+     "size": 1130109
+    },
+    {
+     "ext": "md",
+     "name": "jose-rizal-noli-me-tangere-charles-e-derbyshire.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jose-rizal-noli-me-tangere-charles-e-derbyshire-v1/jose-rizal-noli-me-tangere-charles-e-derbyshire.uk.md",
+     "size": 1664807
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Ні доторкайся до мене» відбувається наприкінці іспанської колонізації Філіппін. У ньому йдеться про корупцію, що вкоренилася в церкві та органах влади протягом століть. Назва, що в перекладі з латини означає «не торкайся до мене», є посиланням на уривок з Євангелія від Івана, де воскреслий Ісус каже Марії Магдалині не триматися за нього. Вона також стосується видів ракових виразок, які дуже болючі та подразнюються від дотику, слугуючи метафорою для стану філіппінського суспільства, який побачив Рісаль.",
+    "Крісостомо Ібарра повертається з Європи після років навчання, невдовзі після смерті його батька. Він планує одружитися зі своєю коханою з дитинства, Марією Кларою, та відкрити школу в рідному місті. Крісостомо — наївний ідеаліст, який вірить, що філіппінці можуть покращити своє становище, якщо їм дадуть належну освіту. Але друг попереджає його, що він наживе собі ворогів, беручись за такий проєкт, — і насправді, у нього вже є вороги. Незабаром спливають давні таємниці, і Крісостомо мусить мати справу з невідомими силами, що діють проти нього.",
+    "Разом із продовженням «Ель Філібустерізмо», «Ні доторкайся до мене» опосередковано вплинув на філіппінський революційний дух настільки, що Різаля було вислано, а згодом страчено іспанським урядом. Обидва романи тривалий час були заборонені на Філіппінах, але сьогодні є обов’язковими для вивчення студентами, а Різаль вважається національним героєм."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "joseph-conrad-an-outcast-of-the-islands",
    "version": 1,
