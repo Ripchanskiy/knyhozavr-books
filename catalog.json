@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T22:05:25+00:00",
+ "generated_at": "2026-12-23T22:06:19+00:00",
  "books": [
+  {
+   "id": "joseph-conrad-the-nigger-of-the-narcissus",
+   "version": 1,
+   "tag": "joseph-conrad-the-nigger-of-the-narcissus-v1",
+   "fingerprint": "aac202964d42a468",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/joseph-conrad-the-nigger-of-the-narcissus-v1",
+   "date": "2026-12-23T22:06:19Z",
+   "title": "Негр із «Нарциса»",
+   "author": "Джозеф Конрад",
+   "original": "Joseph Conrad. The Nigger of the Narcissus",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/joseph-conrad/the-nigger-of-the-narcissus",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-the-nigger-of-the-narcissus-v1/joseph-conrad-the-nigger-of-the-narcissus.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "joseph-conrad-the-nigger-of-the-narcissus.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-the-nigger-of-the-narcissus-v1/joseph-conrad-the-nigger-of-the-narcissus.uk.epub",
+     "size": 766966
+    },
+    {
+     "ext": "md",
+     "name": "joseph-conrad-the-nigger-of-the-narcissus.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-the-nigger-of-the-narcissus-v1/joseph-conrad-the-nigger-of-the-narcissus.uk.md",
+     "size": 551969
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Джеймс Вейт — афрокарибський моряк у Бомбеї, який наймається на «Нарцис», торговельне судно, що прямує до Лондона. Його погіршення здоров’я невдовзі стає проблемою для команди, чия увага зосереджена на небезпеках їхньої виснажливої морської подорожі. Камбуз, де розташовані житлові приміщення команди, стає центральним пунктом оповіді.",
+    "Негр із «Нарциса», третій роман Джозефа Конрада, публікувався частинами у 1897 році, а того ж року вийшов окремою книгою. Через контроверсійну назву, він спочатку був виданий у Сполучених Штатах як «Діти моря», а вже у 1914 році — під оригінальною назвою. Його передмова вважається одним із найважливіших публіцистичних творів Конрада, адже в ній він викладає свою філософію письма, цитуючи: «Моє завдання, якого я намагаюся досягти, — силою написаного слова змусити вас почути, змусити вас відчути — це, передусім, змусити вас побачити». Передмову літературознавці використовують як важливий ключ до розуміння художнього бачення Конрада."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "joseph-conrad-the-end-of-the-tether",
    "version": 1,
