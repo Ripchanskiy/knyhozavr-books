@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "johann-david-wyss-the-swiss-family-robinson-mary",
-   "title": "The Swiss Family Robinson",
-   "author": "Johann David Wyss",
-   "percent": 93
-  },
-  {
    "id": "john-buchan-greenmantle",
    "title": "Greenmantle",
    "author": "John Buchan",
-   "percent": 35
+   "percent": 43
   },
   {
    "id": "john-buchan-huntingtower",
    "title": "Huntingtower",
    "author": "John Buchan",
-   "percent": 3
+   "percent": 13
   },
   {
    "id": "john-buchan-midwinter",
    "title": "Midwinter",
    "author": "John Buchan",
+   "percent": 9
+  },
+  {
+   "id": "john-buchan-mr-standfast",
+   "title": "Mr. Standfast",
+   "author": "John Buchan",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "john-buchan-mr-standfast",
-   "title": "Mr. Standfast",
-   "author": "John Buchan"
-  },
   {
    "id": "john-buchan-short-fiction",
    "title": "Short Fiction",
@@ -79,6 +74,6 @@
    "author": "John Dewey"
   }
  ],
- "waiting": 10,
- "generated_at": "2026-12-23T05:03:12+00:00"
+ "waiting": 9,
+ "generated_at": "2026-12-23T05:10:45+00:00"
 }
