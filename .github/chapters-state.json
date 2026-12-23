@@ -6479,6 +6479,15 @@
   "review": true,
   "tag": "john-stuart-mill-the-autobiography-of-john-stuar-v1"
  },
+ "john-t-mcintyre-ashton-kirk-investigator": {
+  "bytes": 2057881,
+  "chapters": 27,
+  "date": "2026-12-23",
+  "fingerprint": "c3e09f9ef3903ba5",
+  "rel": "john-t-mcintyre/ashton-kirk-investigator",
+  "review": true,
+  "tag": "john-t-mcintyre-ashton-kirk-investigator-v1"
+ },
  "john-w-campbell-invaders-from-the-infinite": {
   "bytes": 1989129,
   "chapters": 26,
