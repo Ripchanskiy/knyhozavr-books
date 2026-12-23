@@ -6,33 +6,28 @@
    "id": "jorge-isaacs-maria-rollo-ogden",
    "title": "María",
    "author": "Jorge Isaacs",
-   "percent": 45
+   "percent": 70
   },
   {
    "id": "jose-rizal-el-filibusterismo-charles-e-derbyshir",
    "title": "El Filibusterismo",
    "author": "José Rizal",
-   "percent": 30
+   "percent": 54
   },
   {
    "id": "jose-rizal-noli-me-tangere-charles-e-derbyshire",
    "title": "Noli Me Tangere",
    "author": "José Rizal",
-   "percent": 7
+   "percent": 21
   },
-  {
-   "id": "joseph-conrad-a-personal-record",
-   "title": "A Personal Record",
-   "author": "Joseph Conrad",
-   "percent": 3
-  }
- ],
- "next": [
   {
    "id": "joseph-conrad-almayers-folly",
    "title": "Almayer’s Folly",
-   "author": "Joseph Conrad"
-  },
+   "author": "Joseph Conrad",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "joseph-conrad-an-outcast-of-the-islands",
    "title": "An Outcast of the Islands",
@@ -177,8 +172,13 @@
    "id": "jules-verne-the-special-correspondent-the-boys-o",
    "title": "The Special Correspondent",
    "author": "Jules Verne"
+  },
+  {
+   "id": "jules-verne-the-survivors-of-the-chancellor-elle",
+   "title": "The Survivors of the Chancellor",
+   "author": "Jules Verne"
   }
  ],
- "waiting": 47,
- "generated_at": "2026-12-23T16:46:59+00:00"
+ "waiting": 46,
+ "generated_at": "2026-12-23T17:18:13+00:00"
 }
