@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T02:48:54+00:00",
+ "generated_at": "2026-12-23T03:15:37+00:00",
  "books": [
+  {
+   "id": "jane-austen-sense-and-sensibility",
+   "version": 1,
+   "tag": "jane-austen-sense-and-sensibility-v1",
+   "fingerprint": "f3721a6f05178d51",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/jane-austen-sense-and-sensibility-v1",
+   "date": "2026-12-23T03:15:37Z",
+   "title": "Розум і почуття",
+   "author": "Джейн Остін",
+   "original": "Jane Austen. Sense and Sensibility",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/jane-austen/sense-and-sensibility",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jane-austen-sense-and-sensibility-v1/jane-austen-sense-and-sensibility.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "jane-austen-sense-and-sensibility.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jane-austen-sense-and-sensibility-v1/jane-austen-sense-and-sensibility.uk.epub",
+     "size": 858987
+    },
+    {
+     "ext": "md",
+     "name": "jane-austen-sense-and-sensibility.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jane-austen-sense-and-sensibility-v1/jane-austen-sense-and-sensibility.uk.md",
+     "size": 1137196
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Коли помирає її чоловік і залишає свій маєток синові від першого шлюбу, місіс Дешвуд та її три дочки отримують у своє розпорядження котедж на території маєтку далекого родича. Дві старші дочки закохуються, але з’ясовується, що об’єкти їхніх почуттів мають секрети, які перевертають їхнє життя з ніг на голову. Стриманіша старша дочка та запальна, вогняна середня дочка пройдуть дуже різні шляхи, щоб з’ясувати справжню вартість своїх обранців.",
+    "Опублікований у 1811 році, «Здоровий глузд і чутливість» був переважно написаний п’ятнадцятьма роками раніше, коли Остін була приблизно того ж віку, що й її старша героїня Елінор. Він був виданий анонімно («Від Пані»), можливо, через пристойність, або, можливо, тому, що вона хотіла уникнути будь-якої негативної публічності, якщо книга не буде добре сприйнята. Їй не було про що турбуватися; перший наклад у скромних 750 примірників був розпроданий. Вона використала чітко окреслені характери, гумор і сатиру, щоб намалювати яскраву картину життя в Англії часів Георга III, з усіма її манерами, класовими проблемами та неписаними правилами поведінки. Той факт, що його досі читають понад двісті років потому, є свідченням її геніальності."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "jean-grave-moribund-society-and-anarchy-voltairi",
    "version": 1,
