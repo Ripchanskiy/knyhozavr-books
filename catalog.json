@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T04:31:19+00:00",
+ "generated_at": "2026-12-23T05:00:55+00:00",
  "books": [
+  {
+   "id": "johanna-spyri-cornelli-elisabeth-p-stork",
+   "version": 1,
+   "tag": "johanna-spyri-cornelli-elisabeth-p-stork-v1",
+   "fingerprint": "f0f7fcfdac4b645c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/johanna-spyri-cornelli-elisabeth-p-stork-v1",
+   "date": "2026-12-23T05:00:54Z",
+   "title": "Корнеллі",
+   "author": "Йоганна Шпірі",
+   "original": "Johanna Spyri. Cornelli",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/johanna-spyri/cornelli/elisabeth-p-stork",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/johanna-spyri-cornelli-elisabeth-p-stork-v1/johanna-spyri-cornelli-elisabeth-p-stork.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "johanna-spyri-cornelli-elisabeth-p-stork.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/johanna-spyri-cornelli-elisabeth-p-stork-v1/johanna-spyri-cornelli-elisabeth-p-stork.uk.epub",
+     "size": 667135
+    },
+    {
+     "ext": "md",
+     "name": "johanna-spyri-cornelli-elisabeth-p-stork.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/johanna-spyri-cornelli-elisabeth-p-stork-v1/johanna-spyri-cornelli-elisabeth-p-stork.uk.md",
+     "size": 451425
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Як єдина дитина вдівця та заможного батька, Корнеллі звикла, щоб усе було по-її. Коли влітку справи кличуть її батька геть, він залишає її під опікою своєї кузини та її подруги. Батько Корнеллі припускає, що ці витончені дами прищеплять його непосидючій доньці трохи більш елегантних манер. Але невдовзі все йде шкереберть, оскільки Корнеллі зазнає нестерпної несправедливості під новим режимом. Проте все починає змінюватися, коли до її альпійського містечка приїжджає хлопчик її віку, щоб деякий час відпочити та поправити здоров’я.",
+    "Йоганна Шпірі найбільше відома своїм дитячим класичним твором «Гайді». Але вона написала багато інших творів, переважно для дітей, і переважно на тлі ідилічних швейцарських пейзажів. «Корнеллі» має ці особливості, а також приносить характерну для Шпірі емоційну глибину, коли її юна героїня відкриває, що страждання можуть бути шляхом до глибшої любові та сповнення."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "jane-c-loudon-the-mummy",
    "version": 1,
