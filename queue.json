@@ -6,33 +6,28 @@
    "id": "jose-rizal-el-filibusterismo-charles-e-derbyshir",
    "title": "El Filibusterismo",
    "author": "José Rizal",
-   "percent": 82
+   "percent": 95
   },
   {
    "id": "jose-rizal-noli-me-tangere-charles-e-derbyshire",
    "title": "Noli Me Tangere",
    "author": "José Rizal",
-   "percent": 39
-  },
-  {
-   "id": "joseph-conrad-almayers-folly",
-   "title": "Almayer’s Folly",
-   "author": "Joseph Conrad",
-   "percent": 69
+   "percent": 47
   },
   {
    "id": "joseph-conrad-an-outcast-of-the-islands",
    "title": "An Outcast of the Islands",
    "author": "Joseph Conrad",
+   "percent": 17
+  },
+  {
+   "id": "joseph-conrad-chance",
+   "title": "Chance",
+   "author": "Joseph Conrad",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "joseph-conrad-chance",
-   "title": "Chance",
-   "author": "Joseph Conrad"
-  },
   {
    "id": "joseph-conrad-lord-jim",
    "title": "Lord Jim",
@@ -177,8 +172,13 @@
    "id": "jules-verne-ticket-no-9672-laura-e-kendall",
    "title": "Ticket No. 9672",
    "author": "Jules Verne"
+  },
+  {
+   "id": "jules-verne-topsy-turvy-j-g-ogilvie",
+   "title": "Topsy-Turvy",
+   "author": "Jules Verne"
   }
  ],
- "waiting": 45,
- "generated_at": "2026-12-23T17:55:37+00:00"
+ "waiting": 44,
+ "generated_at": "2026-12-23T18:12:53+00:00"
 }
