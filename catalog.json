@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T00:09:48+00:00",
+ "generated_at": "2026-12-23T00:29:17+00:00",
  "books": [
+  {
+   "id": "jane-addams-democracy-and-social-ethics",
+   "version": 1,
+   "tag": "jane-addams-democracy-and-social-ethics-v1",
+   "fingerprint": "a9c24e40a20b0906",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/jane-addams-democracy-and-social-ethics-v1",
+   "date": "2026-12-23T00:29:16Z",
+   "title": "Демократія та соціальна етика",
+   "author": "Джейн Аддамс",
+   "original": "Jane Addams. Democracy and Social Ethics",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Філософія"
+   ],
+   "source": "https://standardebooks.org/ebooks/jane-addams/democracy-and-social-ethics",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jane-addams-democracy-and-social-ethics-v1/jane-addams-democracy-and-social-ethics.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "jane-addams-democracy-and-social-ethics.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jane-addams-democracy-and-social-ethics-v1/jane-addams-democracy-and-social-ethics.uk.epub",
+     "size": 540129
+    },
+    {
+     "ext": "md",
+     "name": "jane-addams-democracy-and-social-ethics.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jane-addams-democracy-and-social-ethics-v1/jane-addams-democracy-and-social-ethics.uk.md",
+     "size": 474533
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У праці «Демократія та соціальна етика» Джейн Аддамс розглядає стрімкі соціальні та економічні перетворення й необхідність переоцінки традиційних етичних засад. Вона стверджує, що індивідуалістичні уявлення про мораль, хоч і важливі на особистому рівні, виявляються недостатніми для розв’язання складних соціальних проблем, породжених індустріалізацією, урбанізацією та масовою імміграцією. Вона вважає, що ці масштабні зміни зумовлюють появу нових етичних викликів, які вимагають переходу від зосередження на індивідуальній чесноті до ширшого розуміння соціальної відповідальності.",
+    "Аддамс стверджує, що досягнення реального прогресу в таких сферах, як бідність, нерівність і соціальна справедливість, вимагає визнання глибокого впливу соціальних структур та економічних систем на життя окремих людей. Замість того, щоб приписувати труднощі виключно особистим вадам, вона закликає до більш емпатичного підходу, який визнає фактори, що обмежують можливості та підтримують нерівність. Аддамс бачить соціальну етику, засновану на демократичних ідеалах, яка розглядає добробут окремої людини як невіддільний від добробуту суспільства в цілому."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "james-weldon-johnson-the-autobiography-of-an-ex",
    "version": 1,
