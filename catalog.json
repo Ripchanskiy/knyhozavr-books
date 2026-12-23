@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T00:29:17+00:00",
+ "generated_at": "2026-12-23T00:29:36+00:00",
  "books": [
+  {
+   "id": "james-stephens-irish-fairy-tales",
+   "version": 1,
+   "tag": "james-stephens-irish-fairy-tales-v1",
+   "fingerprint": "b80f1c461b0768a3",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/james-stephens-irish-fairy-tales-v1",
+   "date": "2026-12-23T00:29:22Z",
+   "title": "Ірландські народні казки",
+   "author": "Джеймс Стівенс",
+   "original": "James Stephens. Irish Fairy Tales",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/james-stephens/irish-fairy-tales",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-stephens-irish-fairy-tales-v1/james-stephens-irish-fairy-tales.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "james-stephens-irish-fairy-tales.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-stephens-irish-fairy-tales-v1/james-stephens-irish-fairy-tales.uk.epub",
+     "size": 690734
+    },
+    {
+     "ext": "md",
+     "name": "james-stephens-irish-fairy-tales.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-stephens-irish-fairy-tales-v1/james-stephens-irish-fairy-tales.uk.md",
+     "size": 594737
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Ця збірка коротких оповідань, переказаних ірландським автором Джеймсом Стівенсом, зосереджена переважно на пригодах легендарного мисливця-воїна Фінна мак Кумала та його супутників у Фенії. В оповіданнях часто фігурують магічні істоти Ші (феї) та їхні взаємини з мешканцями середньовічної Ірландії."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "jane-addams-democracy-and-social-ethics",
    "version": 1,
