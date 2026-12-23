@@ -6,25 +6,25 @@
    "id": "joseph-conrad-nostromo",
    "title": "Nostromo",
    "author": "Joseph Conrad",
-   "percent": 29
+   "percent": 76
   },
   {
    "id": "joseph-conrad-short-fiction",
    "title": "Short Fiction",
    "author": "Joseph Conrad",
-   "percent": 8
+   "percent": 23
   },
   {
    "id": "joseph-conrad-suspense",
    "title": "Suspense",
    "author": "Joseph Conrad",
-   "percent": 2
+   "percent": 84
   },
   {
    "id": "joseph-conrad-the-arrow-of-gold",
    "title": "The Arrow of Gold",
    "author": "Joseph Conrad",
-   "percent": 1
+   "percent": 68
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 39,
- "generated_at": "2026-12-23T20:04:35+00:00"
+ "generated_at": "2026-12-23T21:06:17+00:00"
 }
