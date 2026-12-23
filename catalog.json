@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T18:12:37+00:00",
+ "generated_at": "2026-12-23T18:19:06+00:00",
  "books": [
+  {
+   "id": "jose-rizal-el-filibusterismo-charles-e-derbyshir",
+   "version": 1,
+   "tag": "jose-rizal-el-filibusterismo-charles-e-derbyshir-v1",
+   "fingerprint": "5027a6eaded66e15",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/jose-rizal-el-filibusterismo-charles-e-derbyshir-v1",
+   "date": "2026-12-23T18:19:06Z",
+   "title": "Філібустерізм",
+   "author": "Хосе Рісаль",
+   "original": "José Rizal. El Filibusterismo",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/jose-rizal/el-filibusterismo/charles-e-derbyshire",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jose-rizal-el-filibusterismo-charles-e-derbyshir-v1/jose-rizal-el-filibusterismo-charles-e-derbyshir.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "jose-rizal-el-filibusterismo-charles-e-derbyshir.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jose-rizal-el-filibusterismo-charles-e-derbyshir-v1/jose-rizal-el-filibusterismo-charles-e-derbyshir.uk.epub",
+     "size": 839537
+    },
+    {
+     "ext": "md",
+     "name": "jose-rizal-el-filibusterismo-charles-e-derbyshir.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jose-rizal-el-filibusterismo-charles-e-derbyshir-v1/jose-rizal-el-filibusterismo-charles-e-derbyshir.uk.md",
+     "size": 1116177
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Ель Філібустерізмо» є продовженням «Не торкайся мене», і дія відбувається через тринадцять років після того, як Крісостомо Ібарра зник, вважаючись мертвим після втечі від Цивільної гвардії. Повернувшись на Філіппіни під виглядом, він втручається в життя тих, кого колись знав. Ібарра працює з правлячим класом, щоб зробити життя корінного населення нестерпним, сподіваючись розчарувати їх настільки, щоб пробудити та змусити повстати проти гнобителів. Це виявляється складним, оскільки навіть найменша розмова про лібералізм чи реформи вважається «філібустерством», а філібустери ризикують ув’язненням, депортацією або ще гіршим.",
+    "Історія стежить за життям кількох персонажів на всіх рівнях суспільства. Деякі з найвразливіших стають жертвами корумпованих чиновників і не можуть дозволити собі судові витрати або знайти покровителя, який би допоміг повернути своє. Студенти чинять опір задушливому шкільному середовищу, яке позбавляє їх будь-якого практичного навчання. Коли їхні плани щодо нової школи зриваються, вони публікують протести, і це призводить до ув’язнення багатьох із них. Тим часом Ібарра сподівається возз’єднатися зі своїм втраченим коханням і розробляє плани для розпалювання повстання проти уряду.",
+    "Цей роман робить похмурий поворот від сповненого надії «Не торкайся мене», де Рісаль висловлював оптимізм, що скромні реформи можуть принести зміни. Тепер персонаж Ібарри, здається, уособлює самого Рісаля, коли той доходить висновку, що справжні зміни настануть лише насильницьким шляхом. Хоча сам Рісаль не очолював жодної революційної діяльності, його твори мали такий ефект, що його було вислано, а зрештою страчено урядом. Багато хто вважає, що його твори, зокрема «Ель Філібустерізмо», опосередковано надихнули Філіппінську революцію."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "joseph-conrad-almayers-folly",
    "version": 1,
