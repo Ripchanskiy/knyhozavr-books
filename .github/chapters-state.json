@@ -6218,6 +6218,15 @@
   "review": true,
   "tag": "jessie-redmon-fauset-plum-bun-v1"
  },
+ "jessie-redmon-fauset-there-is-confusion": {
+  "bytes": 2633794,
+  "chapters": 36,
+  "date": "2026-12-23",
+  "fingerprint": "148c28953d764d03",
+  "rel": "jessie-redmon-fauset/there-is-confusion",
+  "review": true,
+  "tag": "jessie-redmon-fauset-there-is-confusion-v1"
+ },
  "johanna-spyri-cornelli-elisabeth-p-stork": {
   "bytes": 1101862,
   "chapters": 10,
