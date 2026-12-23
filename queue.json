@@ -6,33 +6,28 @@
    "id": "joseph-conrad-short-fiction",
    "title": "Short Fiction",
    "author": "Joseph Conrad",
-   "percent": 59
+   "percent": 60
   },
   {
    "id": "joseph-conrad-the-rescue",
    "title": "The Rescue",
    "author": "Joseph Conrad",
-   "percent": 54
-  },
-  {
-   "id": "joseph-conrad-the-rover",
-   "title": "The Rover",
-   "author": "Joseph Conrad",
-   "percent": 97
+   "percent": 56
   },
   {
    "id": "joseph-conrad-the-secret-agent",
    "title": "The Secret Agent",
    "author": "Joseph Conrad",
-   "percent": 68
-  }
- ],
- "next": [
+   "percent": 71
+  },
   {
    "id": "joseph-conrad-the-shadow-line",
    "title": "The Shadow Line",
-   "author": "Joseph Conrad"
-  },
+   "author": "Joseph Conrad",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "joseph-conrad-under-western-eyes",
    "title": "Under Western Eyes",
@@ -177,8 +172,13 @@
    "id": "l-m-montgomery-anne-of-the-island",
    "title": "Anne of the Island",
    "author": "L. M. Montgomery"
+  },
+  {
+   "id": "l-m-montgomery-emily-of-new-moon",
+   "title": "Emily of New Moon",
+   "author": "L. M. Montgomery"
   }
  ],
- "waiting": 33,
- "generated_at": "2026-12-23T23:21:22+00:00"
+ "waiting": 32,
+ "generated_at": "2026-12-23T23:24:23+00:00"
 }
