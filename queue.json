@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "jane-austen-emma",
-   "title": "Emma",
-   "author": "Jane Austen",
-   "percent": 82
-  },
-  {
    "id": "jane-austen-sense-and-sensibility",
    "title": "Sense and Sensibility",
    "author": "Jane Austen",
-   "percent": 44
+   "percent": 68
   },
   {
    "id": "jane-c-loudon-the-mummy",
    "title": "The Mummy!",
    "author": "Jane C. Loudon",
-   "percent": 12
+   "percent": 28
   },
   {
    "id": "jean-grave-moribund-society-and-anarchy-voltairi",
    "title": "Moribund Society and Anarchy",
    "author": "Jean Grave",
-   "percent": 3
-  }
- ],
- "next": [
+   "percent": 79
+  },
   {
    "id": "jean-toomer-cane",
    "title": "Cane",
-   "author": "Jean Toomer"
-  },
+   "author": "Jean Toomer",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "jessie-redmon-fauset-plum-bun",
    "title": "Plum Bun",
@@ -119,6 +114,6 @@
    "author": "John Dewey"
   }
  ],
- "waiting": 18,
- "generated_at": "2026-12-23T02:17:39+00:00"
+ "waiting": 17,
+ "generated_at": "2026-12-23T02:42:14+00:00"
 }
