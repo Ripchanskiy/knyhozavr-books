@@ -6,33 +6,28 @@
    "id": "john-buchan-short-fiction",
    "title": "Short Fiction",
    "author": "John Buchan",
-   "percent": 60
-  },
-  {
-   "id": "john-buchan-the-courts-of-the-morning",
-   "title": "The Courts of the Morning",
-   "author": "John Buchan",
-   "percent": 63
+   "percent": 90
   },
   {
    "id": "john-buchan-the-three-hostages",
    "title": "The Three Hostages",
    "author": "John Buchan",
-   "percent": 35
+   "percent": 77
   },
   {
    "id": "john-cowper-powys-wolf-solent",
    "title": "Wolf Solent",
    "author": "John Cowper Powys",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 16
+  },
   {
    "id": "john-dewey-democracy-and-education",
    "title": "Democracy and Education",
-   "author": "John Dewey"
-  },
+   "author": "John Dewey",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "john-dewey-human-nature-and-conduct",
    "title": "Human Nature and Conduct",
@@ -42,8 +37,148 @@
    "id": "john-dewey-the-public-and-its-problems",
    "title": "The Public and Its Problems",
    "author": "John Dewey"
+  },
+  {
+   "id": "john-dos-passos-manhattan-transfer",
+   "title": "Manhattan Transfer",
+   "author": "John Dos Passos"
+  },
+  {
+   "id": "john-gay-the-beggars-opera",
+   "title": "The Beggar’s Opera",
+   "author": "John Gay"
+  },
+  {
+   "id": "john-locke-some-thoughts-concerning-education",
+   "title": "Some Thoughts Concerning Education",
+   "author": "John Locke"
+  },
+  {
+   "id": "john-maynard-keynes-the-economic-consequences-of",
+   "title": "The Economic Consequences of the Peace",
+   "author": "John Maynard Keynes"
+  },
+  {
+   "id": "john-meade-falkner-moonfleet",
+   "title": "Moonfleet",
+   "author": "John Meade Falkner"
+  },
+  {
+   "id": "john-meade-falkner-the-lost-stradivarius",
+   "title": "The Lost Stradivarius",
+   "author": "John Meade Falkner"
+  },
+  {
+   "id": "john-meade-falkner-the-nebuly-coat",
+   "title": "The Nebuly Coat",
+   "author": "John Meade Falkner"
+  },
+  {
+   "id": "john-muir-my-first-summer-in-the-sierra",
+   "title": "My First Summer in the Sierra",
+   "author": "John Muir"
+  },
+  {
+   "id": "john-reed-ten-days-that-shook-the-world",
+   "title": "Ten Days That Shook the World",
+   "author": "John Reed"
+  },
+  {
+   "id": "john-rhode-the-murders-in-praed-street",
+   "title": "The Murders in Praed Street",
+   "author": "John Rhode"
+  },
+  {
+   "id": "john-ruskin-unto-this-last",
+   "title": "Unto This Last",
+   "author": "John Ruskin"
+  },
+  {
+   "id": "john-steinbeck-cup-of-gold",
+   "title": "Cup of Gold",
+   "author": "John Steinbeck"
+  },
+  {
+   "id": "john-stuart-mill-the-autobiography-of-john-stuar",
+   "title": "The Autobiography of John Stuart Mill",
+   "author": "John Stuart Mill"
+  },
+  {
+   "id": "john-t-mcintyre-ashton-kirk-investigator",
+   "title": "Ashton-Kirk, Investigator",
+   "author": "John T. McIntyre"
+  },
+  {
+   "id": "john-w-campbell-invaders-from-the-infinite",
+   "title": "Invaders from the Infinite",
+   "author": "John W. Campbell"
+  },
+  {
+   "id": "john-w-campbell-islands-of-space",
+   "title": "Islands of Space",
+   "author": "John W. Campbell"
+  },
+  {
+   "id": "john-w-campbell-the-black-star-passes",
+   "title": "The Black Star Passes",
+   "author": "John W. Campbell"
+  },
+  {
+   "id": "john-william-polidori-the-vampire",
+   "title": "The Vampire",
+   "author": "John William Polidori"
+  },
+  {
+   "id": "johnston-mcculley-the-mark-of-zorro",
+   "title": "The Mark of Zorro",
+   "author": "Johnston McCulley"
+  },
+  {
+   "id": "jonas-lie-short-fiction-various-translators",
+   "title": "Short Fiction",
+   "author": "Jonas Lie"
+  },
+  {
+   "id": "jonathan-dymond-an-inquiry-into-the-accordancy-o",
+   "title": "An Inquiry Into the Accordancy of War with the Principles of Christianity",
+   "author": "Jonathan Dymond"
+  },
+  {
+   "id": "jorge-isaacs-maria-rollo-ogden",
+   "title": "María",
+   "author": "Jorge Isaacs"
+  },
+  {
+   "id": "jose-rizal-el-filibusterismo-charles-e-derbyshir",
+   "title": "El Filibusterismo",
+   "author": "José Rizal"
+  },
+  {
+   "id": "jose-rizal-noli-me-tangere-charles-e-derbyshire",
+   "title": "Noli Me Tangere",
+   "author": "José Rizal"
+  },
+  {
+   "id": "joseph-conrad-a-personal-record",
+   "title": "A Personal Record",
+   "author": "Joseph Conrad"
+  },
+  {
+   "id": "joseph-conrad-almayers-folly",
+   "title": "Almayer’s Folly",
+   "author": "Joseph Conrad"
+  },
+  {
+   "id": "joseph-conrad-an-outcast-of-the-islands",
+   "title": "An Outcast of the Islands",
+   "author": "Joseph Conrad"
+  },
+  {
+   "id": "joseph-conrad-chance",
+   "title": "Chance",
+   "author": "Joseph Conrad"
   }
  ],
- "waiting": 3,
- "generated_at": "2026-12-23T07:38:00+00:00"
+ "waiting": 44,
+ "generated_at": "2026-12-23T08:25:20+00:00"
 }
