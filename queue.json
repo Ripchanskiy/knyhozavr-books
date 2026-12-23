@@ -6,33 +6,28 @@
    "id": "john-cowper-powys-wolf-solent",
    "title": "Wolf Solent",
    "author": "John Cowper Powys",
-   "percent": 89
+   "percent": 97
   },
   {
    "id": "john-dos-passos-manhattan-transfer",
    "title": "Manhattan Transfer",
    "author": "John Dos Passos",
-   "percent": 74
-  },
-  {
-   "id": "john-meade-falkner-the-nebuly-coat",
-   "title": "The Nebuly Coat",
-   "author": "John Meade Falkner",
-   "percent": 74
+   "percent": 85
   },
   {
    "id": "john-reed-ten-days-that-shook-the-world",
    "title": "Ten Days That Shook the World",
    "author": "John Reed",
+   "percent": 16
+  },
+  {
+   "id": "john-rhode-the-murders-in-praed-street",
+   "title": "The Murders in Praed Street",
+   "author": "John Rhode",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "john-rhode-the-murders-in-praed-street",
-   "title": "The Murders in Praed Street",
-   "author": "John Rhode"
-  },
   {
    "id": "john-ruskin-unto-this-last",
    "title": "Unto This Last",
@@ -177,8 +172,13 @@
    "id": "joseph-conrad-the-secret-agent",
    "title": "The Secret Agent",
    "author": "Joseph Conrad"
+  },
+  {
+   "id": "joseph-conrad-the-shadow-line",
+   "title": "The Shadow Line",
+   "author": "Joseph Conrad"
   }
  ],
- "waiting": 63,
- "generated_at": "2026-12-23T11:54:54+00:00"
+ "waiting": 62,
+ "generated_at": "2026-12-23T12:17:54+00:00"
 }
