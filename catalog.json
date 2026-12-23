@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T00:30:16+00:00",
+ "generated_at": "2026-12-23T01:04:33+00:00",
  "books": [
+  {
+   "id": "jane-addams-twenty-years-at-hull-house",
+   "version": 1,
+   "tag": "jane-addams-twenty-years-at-hull-house-v1",
+   "fingerprint": "c02ebc0fbdb31831",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/jane-addams-twenty-years-at-hull-house-v1",
+   "date": "2026-12-23T01:04:32Z",
+   "title": "Двадцять років у «Галл-Гаус»",
+   "author": "Джейн Аддамс",
+   "original": "Jane Addams. Twenty Years at Hull House",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/jane-addams/twenty-years-at-hull-house",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jane-addams-twenty-years-at-hull-house-v1/jane-addams-twenty-years-at-hull-house.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "jane-addams-twenty-years-at-hull-house.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jane-addams-twenty-years-at-hull-house-v1/jane-addams-twenty-years-at-hull-house.uk.epub",
+     "size": 18791710
+    },
+    {
+     "ext": "md",
+     "name": "jane-addams-twenty-years-at-hull-house.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jane-addams-twenty-years-at-hull-house-v1/jane-addams-twenty-years-at-hull-house.uk.md",
+     "size": 1060718
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Джейн Аддамс була відомою громадською активісткою, яка жила в Чикаго на межі XIX і XX століть. Найбільшу славу їй принесло започаткування в Сполучених Штатах руху поселень і заснування Халл-хаус, надзвичайно впливового будинку-поселення в Чикаго.",
+    "Будинки-поселення були засновані на ідеї піднесення бідного робітничого класу шляхом спільного проживання багатих і бідних у безпосередній близькості. Спільно живучи під керівництвом працівників поселення, бідні мали б доступ до спільної освіти, охорони здоров’я, денного догляду за дітьми, їжі та притулку, що дозволило б їм покращити своє становище в суспільстві замість того, щоб бути пригніченими злиднями та жорстокістю робітних домів. Особливо іммігранти могли скористатися соціальною підтримкою поселення, що допомагало їм легше натуралізуватися в новій країні, намагаючись знайти стабільність, працюючи та виховуючи дітей.",
+    "Халл-хаус, названий на честь першого власника будинку, був справою всього життя Аддамс. Він об’єднав міську бідноту — переважно нещодавно прибулих іммігрантів — у величезному комплексі з тринадцяти будівель неподалік центру Чикаго. У цій книзі Аддамс описує будинок, його заснування та діяльність; оскільки управління будинком було такою важливою частиною її життя, вона вважала цю книгу свого роду автобіографією. Халл-хаус залишався відкритим до 2012 року, безперервно діючи понад 120 років.",
+    "За свою роботу в Халл-хаусі та за участь у Русі за мир під час Першої світової війни Аддамс була удостоєна Нобелівської премії миру, ставши першою американською жінкою, яка отримала цю нагороду. На момент її смерті вона була найвідомішою жінкою-діячем у США."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "james-stephens-the-demi-gods",
    "version": 1,
