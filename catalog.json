@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T02:00:27+00:00",
+ "generated_at": "2026-12-23T02:17:24+00:00",
  "books": [
+  {
+   "id": "jane-austen-mansfield-park",
+   "version": 1,
+   "tag": "jane-austen-mansfield-park-v1",
+   "fingerprint": "5d5e7aa9af33a246",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/jane-austen-mansfield-park-v1",
+   "date": "2026-12-23T02:17:23Z",
+   "title": "Менсфілд-парк",
+   "author": "Джейн Остін",
+   "original": "Jane Austen. Mansfield Park",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман",
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/jane-austen/mansfield-park",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jane-austen-mansfield-park-v1/jane-austen-mansfield-park.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "jane-austen-mansfield-park.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jane-austen-mansfield-park-v1/jane-austen-mansfield-park.uk.epub",
+     "size": 799390
+    },
+    {
+     "ext": "md",
+     "name": "jane-austen-mansfield-park.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jane-austen-mansfield-park-v1/jane-austen-mansfield-park.uk.md",
+     "size": 1518530
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У десять років Фанні Прайс, дочка бідної родини з Портсмута, відправляють жити до родини свого багатого дядька, Бертрамів, у заміський маєток Менсфілд-парк. Спочатку Бертрами ставляться до неї жорстоко, і Фанні важко влитися в їхнє коло. Її кузини, Марія та Джулія, модні й поверхові, а старший кузен, Том, п’яниця. Єдиний член родини, до якого вона відчуває прихильність, — молодший Едмунд, який готується до життя в духовному сані.",
+    "Коли її дядько від’їжджає керувати справами в Антигуа, Генрі та Мері Кроуфорд, брат і сестра з цього регіону, також приїжджають жити в Менсфілд-парк. Їхній приїзд започатковує низку романтичних зв’язків, які напружують стосунки в усій родині.",
+    "«Менсфілд-парк» є незвичайним тим, що, попри величезний публічний успіх — перший наклад розійшовся за шість місяців, а другий — за два роки, — він не отримав жодного публічного відгуку аж до 1821 року, через сім років після першої публікації. Сучасні рецензії були загалом позитивними, хвалячи моральність роману. Сучасні відгуки більш неоднозначні, що робить цей твір одним із найбільш контроверсійних у доробку Остін. Сучасні критики називають його то ексцентричним і складним, то глибокодумним і промовистим, і залежно від кута зору можливі будь-які інтерпретації."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "jane-austen-persuasion",
    "version": 1,
