@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T03:15:37+00:00",
+ "generated_at": "2026-12-23T03:34:42+00:00",
  "books": [
+  {
+   "id": "jean-toomer-cane",
+   "version": 1,
+   "tag": "jean-toomer-cane-v1",
+   "fingerprint": "a03552ce749d88fb",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/jean-toomer-cane-v1",
+   "date": "2026-12-23T03:34:42Z",
+   "title": "Цукрова тростина",
+   "author": "Джин Тумер",
+   "original": "Jean Toomer. Cane",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/jean-toomer/cane",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jean-toomer-cane-v1/jean-toomer-cane.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "jean-toomer-cane.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jean-toomer-cane-v1/jean-toomer-cane.uk.epub",
+     "size": 595638
+    },
+    {
+     "ext": "md",
+     "name": "jean-toomer-cane.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jean-toomer-cane-v1/jean-toomer-cane.uk.md",
+     "size": 416254
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Опублікований 1923 року «Кейн» Жана Тумера був широко визнаний одним із перших шедеврів Гарлемського ренесансу, а його автора назвали «яскравою ранковою зорею» цього руху. Сам Тумер, однак, не поспішав приймати виразно расове самовизначення, віддаючи перевагу тому, щоб називати себе просто американським письменником.",
+    "Натхненний частково збіркою оповідань Шервуда Андерсона «Вайнсбург, Огайо», Тумер задумав «Кейн» як мозаїку тісно пов’язаних між собою віньєток, віршів, оповідань, пісень і навіть діалогів, схожих на п’єсу. Поєднуючи модерністську поезію та афроамериканські спірічуелси, Тумер наповнює кожну форму ліричною та часто експериментальною чутливістю.",
+    "Твір має три чітко виражені, але безіменні частини. Перша дія відбувається в сільській Джорджії та зосереджується на житті жінок і чоловіків, які їх прагнуть. Друга частина переносить нас до північних міських анклавів у роки після Великої міграції. Третя й остання частина повертається до сільського Півдня та досліджує взаємодію між афроамериканцями з Півночі та тими, хто живе на Півдні.",
+    "Хоча продажі занепали в останні роки життя Тумера, після його смерті книгу перевидали та заново відкрили для себе нові покоління американських письменників. Еліс Вокер назвала «Кейн» однією з найважливіших книг у власному становленні як письменниці: «Я люблю її пристрасно, не можу уявити свого існування без неї»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "jane-austen-sense-and-sensibility",
    "version": 1,
