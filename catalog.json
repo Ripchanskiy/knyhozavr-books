@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T01:32:44+00:00",
+ "generated_at": "2026-12-23T02:00:27+00:00",
  "books": [
+  {
+   "id": "jane-austen-persuasion",
+   "version": 1,
+   "tag": "jane-austen-persuasion-v1",
+   "fingerprint": "e3d63482c4134812",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/jane-austen-persuasion-v1",
+   "date": "2026-12-23T02:00:26Z",
+   "title": "Переконання",
+   "author": "Джейн Остін",
+   "original": "Jane Austen. Persuasion",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/jane-austen/persuasion",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jane-austen-persuasion-v1/jane-austen-persuasion.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "jane-austen-persuasion.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jane-austen-persuasion-v1/jane-austen-persuasion.uk.epub",
+     "size": 687459
+    },
+    {
+     "ext": "md",
+     "name": "jane-austen-persuasion.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jane-austen-persuasion-v1/jane-austen-persuasion.uk.md",
+     "size": 798570
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Енн Елліот — недооцінена дочка марнославного та легковажного англійського баронета, сера Волтера Елліота. Кілька років тому, за наполяганням сімейного друга, Енн відхилила пропозицію руки та серця від молодого, але бідного морського капітана. Коли вона несподівано зустрічає його знову, її сповнюють жаль.",
+    "«Доводи переконання» було опубліковано в 1817 році, через шість місяців після смерті Джейн Остін, і є останнім романом, який вона повністю завершила. Книгу добре сприйняли після виходу, і за нею було знято кілька телесеріалів та фільмів."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "jane-austen-northanger-abbey",
    "version": 1,
