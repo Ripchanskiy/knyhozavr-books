@@ -6,33 +6,28 @@
    "id": "jose-rizal-noli-me-tangere-charles-e-derbyshire",
    "title": "Noli Me Tangere",
    "author": "José Rizal",
-   "percent": 82
-  },
-  {
-   "id": "joseph-conrad-an-outcast-of-the-islands",
-   "title": "An Outcast of the Islands",
-   "author": "Joseph Conrad",
-   "percent": 93
+   "percent": 85
   },
   {
    "id": "joseph-conrad-chance",
    "title": "Chance",
    "author": "Joseph Conrad",
-   "percent": 65
+   "percent": 72
   },
   {
    "id": "joseph-conrad-nostromo",
    "title": "Nostromo",
    "author": "Joseph Conrad",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 6
+  },
   {
    "id": "joseph-conrad-short-fiction",
    "title": "Short Fiction",
-   "author": "Joseph Conrad"
-  },
+   "author": "Joseph Conrad",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "joseph-conrad-suspense",
    "title": "Suspense",
@@ -177,8 +172,13 @@
    "id": "katharine-a-carl-with-the-empress-dowager-of-chi",
    "title": "With the Empress Dowager of China",
    "author": "Katharine A. Carl"
+  },
+  {
+   "id": "katharine-susannah-prichard-the-black-opal",
+   "title": "The Black Opal",
+   "author": "Katharine Susannah Prichard"
   }
  ],
- "waiting": 42,
- "generated_at": "2026-12-23T19:25:33+00:00"
+ "waiting": 41,
+ "generated_at": "2026-12-23T19:33:05+00:00"
 }
