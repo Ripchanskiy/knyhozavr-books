@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T21:37:33+00:00",
+ "generated_at": "2026-12-23T21:38:12+00:00",
  "books": [
+  {
+   "id": "joseph-conrad-the-arrow-of-gold",
+   "version": 1,
+   "tag": "joseph-conrad-the-arrow-of-gold-v1",
+   "fingerprint": "53c5bb71d8a74ec0",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/joseph-conrad-the-arrow-of-gold-v1",
+   "date": "2026-12-23T21:38:12Z",
+   "title": "Стріла золота",
+   "author": "Джозеф Конрад",
+   "original": "Joseph Conrad. The Arrow of Gold",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди"
+   ],
+   "source": "https://standardebooks.org/ebooks/joseph-conrad/the-arrow-of-gold",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-the-arrow-of-gold-v1/joseph-conrad-the-arrow-of-gold.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "joseph-conrad-the-arrow-of-gold.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-the-arrow-of-gold-v1/joseph-conrad-the-arrow-of-gold.uk.epub",
+     "size": 626014
+    },
+    {
+     "ext": "md",
+     "name": "joseph-conrad-the-arrow-of-gold.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-the-arrow-of-gold-v1/joseph-conrad-the-arrow-of-gold.uk.md",
+     "size": 1006248
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Молодий оповідач «Стріли золота», британський моряк на ім’я пан Жорж, опиняється в Марселі, Франція, у 1870-х роках, у часи Третьої Карлістської війни. Прихильники претендента на престол контрабандою ввозять зброю до Іспанії, і оповідач незабаром вплутується в цю підпільну змову. Його благодійницею є таємнича донья Ріта, і їхні стосунки є центральним пунктом сюжету.",
+    "«Стріла золота» була опублікована як книга у 1919 році та друкувалася частинами з 1918 по 1920 рік. За натхненням Конрад звернувся до власного досвіду, який раніше виклав у «Дзеркалі моря». Один із останніх романів Конрада, цей твір зустрів певну критику порівняно з його ранніми роботами і тепер здебільшого запам’ятався своїми автобіографічними аспектами."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "joseph-conrad-nostromo",
    "version": 1,
