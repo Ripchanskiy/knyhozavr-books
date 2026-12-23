@@ -6,33 +6,28 @@
    "id": "jane-austen-emma",
    "title": "Emma",
    "author": "Jane Austen",
-   "percent": 70
-  },
-  {
-   "id": "jane-austen-mansfield-park",
-   "title": "Mansfield Park",
-   "author": "Jane Austen",
-   "percent": 86
+   "percent": 82
   },
   {
    "id": "jane-austen-sense-and-sensibility",
    "title": "Sense and Sensibility",
    "author": "Jane Austen",
-   "percent": 28
+   "percent": 44
   },
   {
    "id": "jane-c-loudon-the-mummy",
    "title": "The Mummy!",
    "author": "Jane C. Loudon",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 12
+  },
   {
    "id": "jean-grave-moribund-society-and-anarchy-voltairi",
    "title": "Moribund Society and Anarchy",
-   "author": "Jean Grave"
-  },
+   "author": "Jean Grave",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "jean-toomer-cane",
    "title": "Cane",
@@ -124,6 +119,6 @@
    "author": "John Dewey"
   }
  ],
- "waiting": 19,
- "generated_at": "2026-12-23T02:00:38+00:00"
+ "waiting": 18,
+ "generated_at": "2026-12-23T02:17:39+00:00"
 }
