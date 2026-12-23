@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T02:17:24+00:00",
+ "generated_at": "2026-12-23T02:42:02+00:00",
  "books": [
+  {
+   "id": "jane-austen-emma",
+   "version": 1,
+   "tag": "jane-austen-emma-v1",
+   "fingerprint": "8688c3aa06e1d668",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/jane-austen-emma-v1",
+   "date": "2026-12-23T02:42:02Z",
+   "title": "Емма",
+   "author": "Джейн Остін",
+   "original": "Jane Austen. Emma",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман",
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/jane-austen/emma",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jane-austen-emma-v1/jane-austen-emma.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "jane-austen-emma.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jane-austen-emma-v1/jane-austen-emma.uk.epub",
+     "size": 887536
+    },
+    {
+     "ext": "md",
+     "name": "jane-austen-emma.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jane-austen-emma-v1/jane-austen-emma.uk.md",
+     "size": 1522413
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Емма — один із найулюбленіших романів Джейн Остін. Його головна героїня, Емма Вудгаус, прожила розпещене, захищене життя і тому дещо нереалістично дивиться на свої наміри стати свахою для молодої подруги.",
+    "Роман дає легковажний погляд на відмінності жорсткої класової структури Англії в період Регентства та соціальні перешкоди для шлюбу між особами, яких вважали вищого і нижчого рангу.",
+    "«Емма» була опублікована 1815 року, останньою з романів Остін, виданих за її життя. Вона отримала переважно дуже позитивні відгуки та була добре оцінена (хоч і анонімно) сером Вальтером Скоттом. Критика роману, якщо вона й була, зосереджувалася на його нібито відсутності сюжету, хоча його трактування персонажів було визнано й схвалено. Сьогодні його вважають одним із найкращих творів Остін. Роман багато разів адаптували для театру, кіно та телебачення."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "jane-austen-mansfield-park",
    "version": 1,
