@@ -6,33 +6,28 @@
    "id": "joseph-conrad-short-fiction",
    "title": "Short Fiction",
    "author": "Joseph Conrad",
-   "percent": 60
+   "percent": 68
   },
   {
    "id": "joseph-conrad-the-rescue",
    "title": "The Rescue",
    "author": "Joseph Conrad",
-   "percent": 56
-  },
-  {
-   "id": "joseph-conrad-the-secret-agent",
-   "title": "The Secret Agent",
-   "author": "Joseph Conrad",
-   "percent": 71
+   "percent": 75
   },
   {
    "id": "joseph-conrad-the-shadow-line",
    "title": "The Shadow Line",
    "author": "Joseph Conrad",
+   "percent": 57
+  },
+  {
+   "id": "joseph-conrad-under-western-eyes",
+   "title": "Under Western Eyes",
+   "author": "Joseph Conrad",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "joseph-conrad-under-western-eyes",
-   "title": "Under Western Eyes",
-   "author": "Joseph Conrad"
-  },
   {
    "id": "joseph-conrad-victory",
    "title": "Victory",
@@ -177,8 +172,13 @@
    "id": "l-m-montgomery-emily-of-new-moon",
    "title": "Emily of New Moon",
    "author": "L. M. Montgomery"
+  },
+  {
+   "id": "l-m-montgomery-the-blue-castle",
+   "title": "The Blue Castle",
+   "author": "L. M. Montgomery"
   }
  ],
- "waiting": 32,
- "generated_at": "2026-12-23T23:24:23+00:00"
+ "waiting": 31,
+ "generated_at": "2026-12-23T23:51:19+00:00"
 }
