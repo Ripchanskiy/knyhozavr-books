@@ -6,33 +6,28 @@
    "id": "john-buchan-short-fiction",
    "title": "Short Fiction",
    "author": "John Buchan",
-   "percent": 39
+   "percent": 60
   },
   {
    "id": "john-buchan-the-courts-of-the-morning",
    "title": "The Courts of the Morning",
    "author": "John Buchan",
-   "percent": 36
-  },
-  {
-   "id": "john-buchan-the-thirty-nine-steps",
-   "title": "The Thirty-Nine Steps",
-   "author": "John Buchan",
-   "percent": 16
+   "percent": 63
   },
   {
    "id": "john-buchan-the-three-hostages",
    "title": "The Three Hostages",
    "author": "John Buchan",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 35
+  },
   {
    "id": "john-cowper-powys-wolf-solent",
    "title": "Wolf Solent",
-   "author": "John Cowper Powys"
-  },
+   "author": "John Cowper Powys",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "john-dewey-democracy-and-education",
    "title": "Democracy and Education",
@@ -49,6 +44,6 @@
    "author": "John Dewey"
   }
  ],
- "waiting": 4,
- "generated_at": "2026-12-23T07:04:01+00:00"
+ "waiting": 3,
+ "generated_at": "2026-12-23T07:38:00+00:00"
 }
