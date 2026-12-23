@@ -6,33 +6,28 @@
    "id": "john-reed-ten-days-that-shook-the-world",
    "title": "Ten Days That Shook the World",
    "author": "John Reed",
-   "percent": 0
-  },
-  {
-   "id": "john-steinbeck-cup-of-gold",
-   "title": "Cup of Gold",
-   "author": "John Steinbeck",
-   "percent": 65
+   "percent": 90
   },
   {
    "id": "john-t-mcintyre-ashton-kirk-investigator",
    "title": "Ashton-Kirk, Investigator",
    "author": "John T. McIntyre",
-   "percent": 15
+   "percent": 23
   },
   {
    "id": "john-w-campbell-invaders-from-the-infinite",
    "title": "Invaders from the Infinite",
    "author": "John W. Campbell",
-   "percent": 24
-  }
- ],
- "next": [
+   "percent": 67
+  },
   {
    "id": "john-w-campbell-islands-of-space",
    "title": "Islands of Space",
-   "author": "John W. Campbell"
-  },
+   "author": "John W. Campbell",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "john-w-campbell-the-black-star-passes",
    "title": "The Black Star Passes",
@@ -177,8 +172,13 @@
    "id": "joshua-slocum-sailing-alone-around-the-world",
    "title": "Sailing Alone Around the World",
    "author": "Joshua Slocum"
+  },
+  {
+   "id": "josiah-henson-father-hensons-story-of-his-own-li",
+   "title": "Father Henson’s Story of His Own Life",
+   "author": "Josiah Henson"
   }
  ],
- "waiting": 57,
- "generated_at": "2026-12-23T13:41:04+00:00"
+ "waiting": 56,
+ "generated_at": "2026-12-23T14:09:53+00:00"
 }
