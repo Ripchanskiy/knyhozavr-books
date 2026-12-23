@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T15:51:10+00:00",
+ "generated_at": "2026-12-23T16:07:01+00:00",
  "books": [
+  {
+   "id": "jonathan-dymond-an-inquiry-into-the-accordancy-o",
+   "version": 1,
+   "tag": "jonathan-dymond-an-inquiry-into-the-accordancy-o-v1",
+   "fingerprint": "3dc4d186fab1bacc",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/jonathan-dymond-an-inquiry-into-the-accordancy-o-v1",
+   "date": "2026-12-23T16:07:01Z",
+   "title": "Дослідження відповідності війни принципам християнства",
+   "author": "Джонатан Даймонд",
+   "original": "Jonathan Dymond. An Inquiry Into the Accordancy of War with the Principles of Christianity",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Релігія"
+   ],
+   "source": "https://standardebooks.org/ebooks/jonathan-dymond/an-inquiry-into-the-accordancy-of-war-with-the-principles-of-christianity",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jonathan-dymond-an-inquiry-into-the-accordancy-o-v1/jonathan-dymond-an-inquiry-into-the-accordancy-o.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "jonathan-dymond-an-inquiry-into-the-accordancy-o.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jonathan-dymond-an-inquiry-into-the-accordancy-o-v1/jonathan-dymond-an-inquiry-into-the-accordancy-o.uk.epub",
+     "size": 795087
+    },
+    {
+     "ext": "md",
+     "name": "jonathan-dymond-an-inquiry-into-the-accordancy-o.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jonathan-dymond-an-inquiry-into-the-accordancy-o-v1/jonathan-dymond-an-inquiry-into-the-accordancy-o.uk.md",
+     "size": 464048
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У своєму «Дослідженні» Джонатан Даймонд, філософ-квакер початку XIX століття, досліджує віковічне питання про те, чи сумісна війна з вченням християнства. Розглядаючи питання крізь призму як християнської традиції, так і світської філософії, Даймонд стверджує, що війна цілком несумісна з християнством у своїх передумовах, сучасній реальності та наступних наслідках. Значну частину трактату присвячено спростуванню аргументів його опонентів, таких як твердження, що певні уривки з Біблії санкціонують війну або що моральні заповіді християнства можна скасовувати в кожному окремому випадку з утилітарних міркувань «доцільності». «Дослідження» Даймонда пізніше цитував його однодумець-християнський пацифіст Лев Толстой у книзі «Царство Боже всередині вас», ще більше розвиваючи аргумент Даймонда про те, що обов’язок християнина — «м’яко і помірно, але твердо відмовлятися служити» у війську."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "john-w-campbell-islands-of-space",
    "version": 1,
