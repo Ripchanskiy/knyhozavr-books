@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "jane-austen-sense-and-sensibility",
-   "title": "Sense and Sensibility",
-   "author": "Jane Austen",
-   "percent": 75
-  },
-  {
    "id": "jane-c-loudon-the-mummy",
    "title": "The Mummy!",
    "author": "Jane C. Loudon",
-   "percent": 32
+   "percent": 50
   },
   {
    "id": "jean-toomer-cane",
    "title": "Cane",
    "author": "Jean Toomer",
-   "percent": 14
+   "percent": 64
   },
   {
    "id": "jessie-redmon-fauset-plum-bun",
    "title": "Plum Bun",
    "author": "Jessie Redmon Fauset",
+   "percent": 37
+  },
+  {
+   "id": "jessie-redmon-fauset-there-is-confusion",
+   "title": "There Is Confusion",
+   "author": "Jessie Redmon Fauset",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "jessie-redmon-fauset-there-is-confusion",
-   "title": "There Is Confusion",
-   "author": "Jessie Redmon Fauset"
-  },
   {
    "id": "johann-david-wyss-the-swiss-family-robinson-mary",
    "title": "The Swiss Family Robinson",
@@ -109,6 +104,6 @@
    "author": "John Dewey"
   }
  ],
- "waiting": 16,
- "generated_at": "2026-12-23T02:49:10+00:00"
+ "waiting": 15,
+ "generated_at": "2026-12-23T03:15:51+00:00"
 }
