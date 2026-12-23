@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T01:04:33+00:00",
+ "generated_at": "2026-12-23T01:32:44+00:00",
  "books": [
+  {
+   "id": "jane-austen-northanger-abbey",
+   "version": 1,
+   "tag": "jane-austen-northanger-abbey-v1",
+   "fingerprint": "616def8bb3da0ebf",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/jane-austen-northanger-abbey-v1",
+   "date": "2026-12-23T01:32:44Z",
+   "title": "Нортенґерське абатство",
+   "author": "Джейн Остін",
+   "original": "Jane Austen. Northanger Abbey",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Жахи",
+    "Любовний роман",
+    "Сатира"
+   ],
+   "source": "https://standardebooks.org/ebooks/jane-austen/northanger-abbey",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jane-austen-northanger-abbey-v1/jane-austen-northanger-abbey.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "jane-austen-northanger-abbey.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jane-austen-northanger-abbey-v1/jane-austen-northanger-abbey.uk.epub",
+     "size": 887665
+    },
+    {
+     "ext": "md",
+     "name": "jane-austen-northanger-abbey.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jane-austen-northanger-abbey-v1/jane-austen-northanger-abbey.uk.md",
+     "size": 739835
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Абатство Нортенґер – це історія дорослішання сімнадцятирічної Катерини Морланд, яка вперше входить у світське життя. Попри свою наївність, вона швидко здобуває двох потенційних залицяльників. Ми стежимо за Катериною, коли вона намагається розібратися у складнощах кохання, дружби та відповідальності – проблемах, які посилюються тим, що Катерина дивиться на світ крізь призму драматичних готичних романів, які вона так любить читати. Остін майстерно висміює як популярні на той час готичні романи (особливо «Таємниці Удольфо» Енн Редкліф), так і сучасне суспільство та роль жінки в ньому.",
+    "Абатство Нортенґер було завершено 1803 року і стало першим закінченим романом Остін, але опубліковано його було лише посмертно, 1817 року."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "jane-addams-twenty-years-at-hull-house",
    "version": 1,
