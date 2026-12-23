@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T16:46:40+00:00",
+ "generated_at": "2026-12-23T17:17:56+00:00",
  "books": [
+  {
+   "id": "joseph-conrad-a-personal-record",
+   "version": 1,
+   "tag": "joseph-conrad-a-personal-record-v1",
+   "fingerprint": "a44cabad73281fde",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/joseph-conrad-a-personal-record-v1",
+   "date": "2026-12-23T17:17:55Z",
+   "title": "Особисті спогади",
+   "author": "Джозеф Конрад",
+   "original": "Joseph Conrad. A Personal Record",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/joseph-conrad/a-personal-record",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-a-personal-record-v1/joseph-conrad-a-personal-record.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "joseph-conrad-a-personal-record.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-a-personal-record-v1/joseph-conrad-a-personal-record.uk.epub",
+     "size": 556021
+    },
+    {
+     "ext": "md",
+     "name": "joseph-conrad-a-personal-record.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-a-personal-record-v1/joseph-conrad-a-personal-record.uk.md",
+     "size": 462396
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Особистий запис — це другі з двох спогадів Джозефа Конрада. У них він розповідає про низку епізодів зі свого життя, зокрема про перше знайомство з англійською мовою, дитинство в Польщі, досвід моряка в Марселі та Англії, а також роботу над своїм дебютним романом «Шалений Альмаєр».",
+    "Спочатку опублікований частинами в журналі English Review з 1908 по 1909 рік, твір вийшов друком під назвою «Особистий запис» у 1912 році з додаванням «Знайомого передмови». «Заувага автора» була додана в 1919 році. Книга також публікувалася під назвою «Деякі спогади»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "johnston-mcculley-the-mark-of-zorro",
    "version": 1,
