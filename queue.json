@@ -6,33 +6,28 @@
    "id": "john-t-mcintyre-ashton-kirk-investigator",
    "title": "Ashton-Kirk, Investigator",
    "author": "John T. McIntyre",
-   "percent": 54
+   "percent": 99
   },
   {
    "id": "john-w-campbell-islands-of-space",
    "title": "Islands of Space",
    "author": "John W. Campbell",
-   "percent": 26
-  },
-  {
-   "id": "john-w-campbell-the-black-star-passes",
-   "title": "The Black Star Passes",
-   "author": "John W. Campbell",
-   "percent": 20
+   "percent": 86
   },
   {
    "id": "johnston-mcculley-the-mark-of-zorro",
    "title": "The Mark of Zorro",
    "author": "Johnston McCulley",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 44
+  },
   {
    "id": "jonas-lie-short-fiction-various-translators",
    "title": "Short Fiction",
-   "author": "Jonas Lie"
-  },
+   "author": "Jonas Lie",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "jonathan-dymond-an-inquiry-into-the-accordancy-o",
    "title": "An Inquiry Into the Accordancy of War with the Principles of Christianity",
@@ -177,8 +172,13 @@
    "id": "jules-verne-michael-strogoff-w-h-g-kingston",
    "title": "Michael Strogoff",
    "author": "Jules Verne"
+  },
+  {
+   "id": "jules-verne-robur-the-conqueror-sampson-low-mars",
+   "title": "Robur the Conqueror",
+   "author": "Jules Verne"
   }
  ],
- "waiting": 53,
- "generated_at": "2026-12-23T14:46:02+00:00"
+ "waiting": 52,
+ "generated_at": "2026-12-23T15:38:23+00:00"
 }
