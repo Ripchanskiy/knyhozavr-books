@@ -6281,6 +6281,15 @@
   "review": true,
   "tag": "john-buchan-mr-standfast-v1"
  },
+ "john-buchan-the-powerhouse": {
+  "bytes": 883765,
+  "chapters": 11,
+  "date": "2026-12-23",
+  "fingerprint": "98ae76e0c64f5bce",
+  "rel": "john-buchan/the-powerhouse",
+  "review": true,
+  "tag": "john-buchan-the-powerhouse-v1"
+ },
  "joseph-conrad-ford-madox-ford-romance": {
   "bytes": 3677934,
   "chapters": 34,
