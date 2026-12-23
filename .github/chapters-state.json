@@ -6281,6 +6281,15 @@
   "review": true,
   "tag": "john-buchan-mr-standfast-v1"
  },
+ "john-buchan-short-fiction": {
+  "bytes": 4348824,
+  "chapters": 31,
+  "date": "2026-12-23",
+  "fingerprint": "558b78b0fc23d971",
+  "rel": "john-buchan/short-fiction",
+  "review": true,
+  "tag": "john-buchan-short-fiction-v1"
+ },
  "john-buchan-the-courts-of-the-morning": {
   "bytes": 3544278,
   "chapters": 39,
