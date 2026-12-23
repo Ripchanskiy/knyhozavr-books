@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T21:38:12+00:00",
+ "generated_at": "2026-12-23T22:05:25+00:00",
  "books": [
+  {
+   "id": "joseph-conrad-the-end-of-the-tether",
+   "version": 1,
+   "tag": "joseph-conrad-the-end-of-the-tether-v1",
+   "fingerprint": "835d4209c498cebc",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/joseph-conrad-the-end-of-the-tether-v1",
+   "date": "2026-12-23T22:05:25Z",
+   "title": "Кінець мотузки",
+   "author": "Джозеф Конрад",
+   "original": "Joseph Conrad. The End of the Tether",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/joseph-conrad/the-end-of-the-tether",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-the-end-of-the-tether-v1/joseph-conrad-the-end-of-the-tether.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "joseph-conrad-the-end-of-the-tether.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-the-end-of-the-tether-v1/joseph-conrad-the-end-of-the-tether.uk.epub",
+     "size": 520380
+    },
+    {
+     "ext": "md",
+     "name": "joseph-conrad-the-end-of-the-tether.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-the-end-of-the-tether-v1/joseph-conrad-the-end-of-the-tether.uk.md",
+     "size": 500382
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Генрі Воллі — старіючий, але колись знаменитий купецький капітан у Південно-Східній Азії. Він зробив собі ім’я в добу вітрил, коли командував кліперами і навіть здійснив деякі незначні географічні відкриття. Коли банківська криза знищує всі його заощадження, він виходить на пенсію з достатньою сумою, щоб плавати на власному невеликому судні. Проте він змушений продати цей корабель, коли дочка пише йому з проханням про фінансову допомогу. Щоб забезпечити себе та дочку, він наймається капітаном на сумнівний пароплав за трирічним контрактом. Тим часом власник пароплава — патологічний гравець, який шукає способи привласнити майно капітана. Воллі вже наприкінці свого контракту, йому залишилося зробити лише один останній рейс.",
+    "Джозеф Конрад включив «Кінець каната» до збірки «Юність, оповідання та дві інші історії», виданої 1902 року. Хоча «Кінець каната» менш відомий, ніж «Серце пітьми» (яке також входить до цієї збірки, хоча й було вперше опубліковане трьома роками раніше як серіал), він примітний своїми центральними темами грошей, промислового розвитку та виходу на пенсію."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "joseph-conrad-the-arrow-of-gold",
    "version": 1,
