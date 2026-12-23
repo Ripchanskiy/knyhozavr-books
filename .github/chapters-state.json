@@ -6524,6 +6524,15 @@
   "review": true,
   "tag": "john-william-polidori-the-vampire-v1"
  },
+ "johnston-mcculley-the-mark-of-zorro": {
+  "bytes": 2442976,
+  "chapters": 39,
+  "date": "2026-12-23",
+  "fingerprint": "fd7dc888dca0740c",
+  "rel": "johnston-mcculley/the-mark-of-zorro",
+  "review": true,
+  "tag": "johnston-mcculley-the-mark-of-zorro-v1"
+ },
  "jonas-lie-short-fiction-various-translators": {
   "bytes": 1084274,
   "chapters": 14,
