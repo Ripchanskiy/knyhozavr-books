@@ -6569,6 +6569,15 @@
   "review": true,
   "tag": "joseph-conrad-a-personal-record-v1"
  },
+ "joseph-conrad-almayers-folly": {
+  "bytes": 1436896,
+  "chapters": 13,
+  "date": "2026-12-23",
+  "fingerprint": "35645a5e9c1a58fa",
+  "rel": "joseph-conrad/almayers-folly",
+  "review": true,
+  "tag": "joseph-conrad-almayers-folly-v1"
+ },
  "joseph-conrad-ford-madox-ford-romance": {
   "bytes": 3677934,
   "chapters": 34,
