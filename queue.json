@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "jane-addams-twenty-years-at-hull-house",
-   "title": "Twenty Years at Hull House",
-   "author": "Jane Addams",
-   "percent": 41
-  },
-  {
    "id": "jane-austen-emma",
    "title": "Emma",
    "author": "Jane Austen",
-   "percent": 1
+   "percent": 27
   },
   {
    "id": "jane-austen-mansfield-park",
    "title": "Mansfield Park",
    "author": "Jane Austen",
-   "percent": 1
+   "percent": 34
   },
   {
    "id": "jane-austen-northanger-abbey",
    "title": "Northanger Abbey",
    "author": "Jane Austen",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 57
+  },
   {
    "id": "jane-austen-persuasion",
    "title": "Persuasion",
-   "author": "Jane Austen"
-  },
+   "author": "Jane Austen",
+   "percent": 6
+  }
+ ],
+ "next": [
   {
    "id": "jane-austen-sense-and-sensibility",
    "title": "Sense and Sensibility",
@@ -139,6 +134,6 @@
    "author": "John Dewey"
   }
  ],
- "waiting": 22,
- "generated_at": "2026-12-23T00:30:30+00:00"
+ "waiting": 21,
+ "generated_at": "2026-12-23T01:04:47+00:00"
 }
