@@ -3,41 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "joseph-conrad-nostromo",
-   "title": "Nostromo",
-   "author": "Joseph Conrad",
-   "percent": 86
-  },
-  {
    "id": "joseph-conrad-short-fiction",
    "title": "Short Fiction",
    "author": "Joseph Conrad",
-   "percent": 27
-  },
-  {
-   "id": "joseph-conrad-the-arrow-of-gold",
-   "title": "The Arrow of Gold",
-   "author": "Joseph Conrad",
-   "percent": 81
+   "percent": 31
   },
   {
    "id": "joseph-conrad-the-end-of-the-tether",
    "title": "The End of the Tether",
    "author": "Joseph Conrad",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 40
+  },
   {
    "id": "joseph-conrad-the-mirror-of-the-sea",
    "title": "The Mirror of the Sea",
-   "author": "Joseph Conrad"
+   "author": "Joseph Conrad",
+   "percent": 2
   },
   {
    "id": "joseph-conrad-the-nigger-of-the-narcissus",
    "title": "Негр із «Нарциса»",
-   "author": "Joseph Conrad"
-  },
+   "author": "Joseph Conrad",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "joseph-conrad-the-rescue",
    "title": "The Rescue",
@@ -177,8 +167,18 @@
    "id": "l-frank-baum-ozma-of-oz",
    "title": "Ozma of Oz",
    "author": "L. Frank Baum"
+  },
+  {
+   "id": "l-frank-baum-the-marvelous-land-of-oz",
+   "title": "The Marvelous Land of Oz",
+   "author": "L. Frank Baum"
+  },
+  {
+   "id": "l-frank-baum-the-road-to-oz",
+   "title": "The Road to Oz",
+   "author": "L. Frank Baum"
   }
  ],
- "waiting": 38,
- "generated_at": "2026-12-23T21:19:15+00:00"
+ "waiting": 36,
+ "generated_at": "2026-12-23T21:37:50+00:00"
 }
