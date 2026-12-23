@@ -6182,6 +6182,15 @@
   "review": true,
   "tag": "jane-austen-sense-and-sensibility-v1"
  },
+ "jane-c-loudon-the-mummy": {
+  "bytes": 3772471,
+  "chapters": 33,
+  "date": "2026-12-23",
+  "fingerprint": "6a2ae7936edf9a1a",
+  "rel": "jane-c-loudon/the-mummy",
+  "review": true,
+  "tag": "jane-c-loudon-the-mummy-v1"
+ },
  "jean-grave-moribund-society-and-anarchy-voltairi": {
   "bytes": 1932910,
   "chapters": 25,
