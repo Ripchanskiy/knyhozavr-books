@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T08:41:45+00:00",
+ "generated_at": "2026-12-23T08:48:04+00:00",
  "books": [
+  {
+   "id": "john-buchan-the-three-hostages",
+   "version": 1,
+   "tag": "john-buchan-the-three-hostages-v1",
+   "fingerprint": "989a4114da130cf4",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/john-buchan-the-three-hostages-v1",
+   "date": "2026-12-23T08:48:04Z",
+   "title": "Три заручники",
+   "author": "Джон Б’юкен",
+   "original": "John Buchan. The Three Hostages",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/john-buchan/the-three-hostages",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-buchan-the-three-hostages-v1/john-buchan-the-three-hostages.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "john-buchan-the-three-hostages.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-buchan-the-three-hostages-v1/john-buchan-the-three-hostages.uk.epub",
+     "size": 717809
+    },
+    {
+     "ext": "md",
+     "name": "john-buchan-the-three-hostages.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-buchan-the-three-hostages-v1/john-buchan-the-three-hostages.uk.md",
+     "size": 1055258
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Опублікований 1924 року, «Три заручники» — четвертий роман Джона Б’юкена, головним героєм якого є Річард Генней.",
+    "Після завершення Великої війни Генней вийшов у відставку з британської розвідки. Його вмовляють повернутися до служби, щоб допомогти врятувати трьох видатних заручників, яких утримує міжнародна злочинна організація, що прагне контролювати збурені розуми тих, кого зачепила Велика війна. Генней вдає, що піддався гіпнотичному контролю свідомості, і таємно вирушає на віддалену ферму в Норвегії, щоб продовжити пошуки заручників."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "john-buchan-short-fiction",
    "version": 1,
