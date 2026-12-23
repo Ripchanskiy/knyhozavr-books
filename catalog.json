@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T21:18:57+00:00",
+ "generated_at": "2026-12-23T21:37:33+00:00",
  "books": [
+  {
+   "id": "joseph-conrad-nostromo",
+   "version": 1,
+   "tag": "joseph-conrad-nostromo-v1",
+   "fingerprint": "1b51bfff8c149a33",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/joseph-conrad-nostromo-v1",
+   "date": "2026-12-23T21:37:32Z",
+   "title": "Ностромо",
+   "author": "Джозеф Конрад",
+   "original": "Joseph Conrad. Nostromo",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди"
+   ],
+   "source": "https://standardebooks.org/ebooks/joseph-conrad/nostromo",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-nostromo-v1/joseph-conrad-nostromo.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "joseph-conrad-nostromo.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-nostromo-v1/joseph-conrad-nostromo.uk.epub",
+     "size": 1177923
+    },
+    {
+     "ext": "md",
+     "name": "joseph-conrad-nostromo.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-nostromo-v1/joseph-conrad-nostromo.uk.md",
+     "size": 1637622
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Спочатку опублікований як серіал, «Ностромо» розгортається у вигаданій південноамериканській країні, де спалах громадянської війни призводить до заворушень у гірничому містечку Сулако. Джованні Баттіста Фіданца, відомий як Ностромо, отримує завдання вивезти велику кількість срібла, щоб не дати його захопити революціонерам.",
+    "Конрад надихнувся на написання книги, коли прочитав у мемуарах моряка історію про чоловіка, який самотужки викрав човен, завантажений сріблом. Він уперше почув цю ж історію чверть століття тому, коли був молодим моряком.",
+    "«Ностромо» отримав високу оцінку критиків: його часто вважають найкращим романом Конрада, а Френсіс Скотт Фіцджеральд сказав, що він волів би написати «Ностромо», ніж будь-який інший роман."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "joseph-conrad-suspense",
    "version": 1,
