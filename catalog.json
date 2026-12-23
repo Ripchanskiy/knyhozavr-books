@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T09:12:30+00:00",
+ "generated_at": "2026-12-23T09:19:47+00:00",
  "books": [
+  {
+   "id": "john-dewey-human-nature-and-conduct",
+   "version": 1,
+   "tag": "john-dewey-human-nature-and-conduct-v1",
+   "fingerprint": "c837e79a99417c71",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/john-dewey-human-nature-and-conduct-v1",
+   "date": "2026-12-23T09:19:46Z",
+   "title": "Людська природа і поведінка",
+   "author": "Джон Дьюї",
+   "original": "John Dewey. Human Nature and Conduct",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/john-dewey/human-nature-and-conduct",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-dewey-human-nature-and-conduct-v1/john-dewey-human-nature-and-conduct.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "john-dewey-human-nature-and-conduct.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-dewey-human-nature-and-conduct-v1/john-dewey-human-nature-and-conduct.uk.epub",
+     "size": 899295
+    },
+    {
+     "ext": "md",
+     "name": "john-dewey-human-nature-and-conduct.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-dewey-human-nature-and-conduct-v1/john-dewey-human-nature-and-conduct.uk.md",
+     "size": 881840
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Виголошені у вигляді серії лекцій у Стенфордському університеті навесні 1918 року, прагматичні міркування Джона Дьюї представляють теорію моралі, що спирається на спостереження, згідно з яким соціальне середовище відіграє помітну роль у розвитку людської думки та суспільства.",
+    "Дьюї заперечує тоді популярний релігійний погляд, що мораль є внутрішньою якістю, яку можна відокремити від особистої поведінки та її впливу на суспільство. Але, в класичній прагматичній традиції, він також заперечує протилежну крайню точку зору: що лише спостережувані результати є єдиним способом оцінювати людську поведінку, або іншими словами, що «мета виправдовує засоби». Механічне виконання інструкцій для досягнення бажаного результату втрачає щось життєво важливе для людини. Ці крайні погляди можна узгодити з твердженням, що хоча конкретні матеріальні цілі є важливими, відокремлення від наміру є штучним.",
+    "Матеріальне середовище постійно еволюціонує, що призводить до еволюції психологічного середовища та нових бажань. Суспільство створює середовище, а це середовище породжує нові почуття, які ведуть до нових звичаїв і нового суспільства. Таким чином, у дуже реальному сенсі ми всі пов’язані з кожним, не через почуття, а через дії та їхні наслідки — чи то навмисні, чи значно частіше ненавмисні та непомічені. Це спонукає нас брати на себе набагато більшу відповідальність за свої дії, ніж їхні безпосередньо спостережувані наслідки.",
+    "Дьюї стверджує, що розуміння того, як суспільство, звички, імпульси та звичаї співіснують і розвиваються, є викликом для кожного, хто прагне створити справедливіше суспільство. Можливо, існують способи контролювати ці різні чинники для створення такого суспільства, але ці контролі не будуть статичними й повинні оновлюватися на основі спостережень. Повертаючись до своєї праці «Демократія і виховання», він знову наголошує на важливості освіти у формуванні функціонування суспільства."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "john-dewey-the-public-and-its-problems",
    "version": 1,
