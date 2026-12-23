@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T22:06:19+00:00",
+ "generated_at": "2026-12-23T22:18:34+00:00",
  "books": [
+  {
+   "id": "joseph-conrad-the-mirror-of-the-sea",
+   "version": 1,
+   "tag": "joseph-conrad-the-mirror-of-the-sea-v1",
+   "fingerprint": "12cd4883dd45a1fb",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/joseph-conrad-the-mirror-of-the-sea-v1",
+   "date": "2026-12-23T22:18:34Z",
+   "title": "Дзеркало моря",
+   "author": "Джозеф Конрад",
+   "original": "Joseph Conrad. The Mirror of the Sea",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/joseph-conrad/the-mirror-of-the-sea",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-the-mirror-of-the-sea-v1/joseph-conrad-the-mirror-of-the-sea.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "joseph-conrad-the-mirror-of-the-sea.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-the-mirror-of-the-sea-v1/joseph-conrad-the-mirror-of-the-sea.uk.epub",
+     "size": 679094
+    },
+    {
+     "ext": "md",
+     "name": "joseph-conrad-the-mirror-of-the-sea.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-the-mirror-of-the-sea-v1/joseph-conrad-the-mirror-of-the-sea.uk.md",
+     "size": 598870
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Дзеркало моря — перші з двох автобіографічних мемуарів Джозефа Конрада. До своєї письменницької кар’єри Конрад два десятиліття провів у морі, працюючи у французькому та британському торговельному флоті з 1874 до 1894 року. Видана 1906 року, «Дзеркало моря» — це збірка есе про стосунки Конрада з морем, мореплавством і кораблями.",
+    "П’ятнадцять есе книги досліджують широкий спектр морських тем: від погляду моряка на відплиття та прибуття до природи східних і західних вітрів та символізму якоря. Ці тематичні роздуми переплітаються з особистими анекдотами та автобіографічними розділами, в яких Конрад розмірковує про власні морські пригоди."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "joseph-conrad-the-nigger-of-the-narcissus",
    "version": 1,
