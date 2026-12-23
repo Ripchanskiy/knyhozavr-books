@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T12:29:00+00:00",
+ "generated_at": "2026-12-23T12:48:25+00:00",
  "books": [
+  {
+   "id": "john-ruskin-unto-this-last",
+   "version": 1,
+   "tag": "john-ruskin-unto-this-last-v1",
+   "fingerprint": "01470775083b5ce5",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/john-ruskin-unto-this-last-v1",
+   "date": "2026-12-23T12:48:24Z",
+   "title": "До останнього",
+   "author": "Джон Раскін",
+   "original": "John Ruskin. Unto This Last",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/john-ruskin/unto-this-last",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-ruskin-unto-this-last-v1/john-ruskin-unto-this-last.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "john-ruskin-unto-this-last.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-ruskin-unto-this-last-v1/john-ruskin-unto-this-last.uk.epub",
+     "size": 652073
+    },
+    {
+     "ext": "md",
+     "name": "john-ruskin-unto-this-last.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-ruskin-unto-this-last-v1/john-ruskin-unto-this-last.uk.md",
+     "size": 330975
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Есе Джона Раскіна «До цього останнього» швидко зробило його відомим ім’ям у вікторіанській Англії та ознаменувало перехід у його творчості від мистецтвознавства до соціальних питань. Назва походить від притчі Ісуса про робітників у винограднику, де господар погоджується платити всім своїм працівникам однакову суму, незалежно від того, скільки роботи вони насправді виконали. Хоча притча є алегорією про релігійні навернення, Раскін проаналізував її з буквальної, економічної точки зору.",
+    "Раскін різко критикує економічну ортодоксію ХІХ століття, зокрема праці Давида Рікардо та Джона Стюарта Мілля. Він стверджує, що їхній погляд на економіку хибний через неявне припущення, що багатство можна вимірювати лише грошима та матеріальними благами. Будь-яка політика чи система етики, яка приймає це визначення багатства, тому нехтує будь-яким незмірним видом цінності. Прагнення до такого багатства змушує людей приймати (а частіше ігнорувати) людські страждання як необхідну частину економіки.",
+    "«До цього останнього» залишається надзвичайно впливовою та водночас часто критикованою книгою. Вона стала натхненням для багатьох видатних людей, зокрема Махатми Ґанді, який у 1908 році опублікував власний переказ ґуджаратською мовою."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "john-cowper-powys-wolf-solent",
    "version": 1,
