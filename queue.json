@@ -6,33 +6,28 @@
    "id": "john-cowper-powys-wolf-solent",
    "title": "Wolf Solent",
    "author": "John Cowper Powys",
-   "percent": 67
+   "percent": 75
   },
   {
    "id": "john-dos-passos-manhattan-transfer",
    "title": "Manhattan Transfer",
    "author": "John Dos Passos",
-   "percent": 45
-  },
-  {
-   "id": "john-meade-falkner-the-lost-stradivarius",
-   "title": "The Lost Stradivarius",
-   "author": "John Meade Falkner",
-   "percent": 13
+   "percent": 56
   },
   {
    "id": "john-meade-falkner-the-nebuly-coat",
    "title": "The Nebuly Coat",
    "author": "John Meade Falkner",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 28
+  },
   {
    "id": "john-muir-my-first-summer-in-the-sierra",
    "title": "My First Summer in the Sierra",
-   "author": "John Muir"
-  },
+   "author": "John Muir",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "john-reed-ten-days-that-shook-the-world",
    "title": "Ten Days That Shook the World",
@@ -177,8 +172,13 @@
    "id": "joseph-conrad-the-rescue",
    "title": "The Rescue",
    "author": "Joseph Conrad"
+  },
+  {
+   "id": "joseph-conrad-the-rover",
+   "title": "The Rover",
+   "author": "Joseph Conrad"
   }
  ],
- "waiting": 65,
- "generated_at": "2026-12-23T10:52:35+00:00"
+ "waiting": 64,
+ "generated_at": "2026-12-23T11:16:05+00:00"
 }
