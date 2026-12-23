@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "john-buchan-huntingtower",
-   "title": "Huntingtower",
-   "author": "John Buchan",
-   "percent": 84
-  },
-  {
    "id": "john-buchan-midwinter",
    "title": "Midwinter",
    "author": "John Buchan",
-   "percent": 69
+   "percent": 83
   },
   {
    "id": "john-buchan-mr-standfast",
    "title": "Mr. Standfast",
    "author": "John Buchan",
-   "percent": 51
+   "percent": 63
   },
   {
    "id": "john-buchan-short-fiction",
    "title": "Short Fiction",
    "author": "John Buchan",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 8
+  },
   {
    "id": "john-buchan-the-courts-of-the-morning",
    "title": "The Courts of the Morning",
-   "author": "John Buchan"
-  },
+   "author": "John Buchan",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "john-buchan-the-powerhouse",
    "title": "The Powerhouse",
@@ -69,6 +64,6 @@
    "author": "John Dewey"
   }
  ],
- "waiting": 8,
- "generated_at": "2026-12-23T06:05:00+00:00"
+ "waiting": 7,
+ "generated_at": "2026-12-23T06:17:39+00:00"
 }
