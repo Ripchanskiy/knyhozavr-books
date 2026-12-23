@@ -6254,6 +6254,15 @@
   "review": true,
   "tag": "john-buchan-greenmantle-v1"
  },
+ "john-buchan-huntingtower": {
+  "bytes": 1866366,
+  "chapters": 18,
+  "date": "2026-12-23",
+  "fingerprint": "096e6e02f07a0d6e",
+  "rel": "john-buchan/huntingtower",
+  "review": true,
+  "tag": "john-buchan-huntingtower-v1"
+ },
  "joseph-conrad-ford-madox-ford-romance": {
   "bytes": 3677934,
   "chapters": 34,
