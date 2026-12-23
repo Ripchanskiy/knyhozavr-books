@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T14:09:38+00:00",
+ "generated_at": "2026-12-23T14:24:29+00:00",
  "books": [
+  {
+   "id": "john-reed-ten-days-that-shook-the-world",
+   "version": 1,
+   "tag": "john-reed-ten-days-that-shook-the-world-v1",
+   "fingerprint": "fe6566eb92d27c83",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/john-reed-ten-days-that-shook-the-world-v1",
+   "date": "2026-12-23T14:24:28Z",
+   "title": "Десять днів, що сколихнули світ",
+   "author": "Джон Рід",
+   "original": "John Reed. Ten Days That Shook the World",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/john-reed/ten-days-that-shook-the-world",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-reed-ten-days-that-shook-the-world-v1/john-reed-ten-days-that-shook-the-world.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "john-reed-ten-days-that-shook-the-world.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-reed-ten-days-that-shook-the-world-v1/john-reed-ten-days-that-shook-the-world.uk.epub",
+     "size": 7461006
+    },
+    {
+     "ext": "md",
+     "name": "john-reed-ten-days-that-shook-the-world.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-reed-ten-days-that-shook-the-world-v1/john-reed-ten-days-that-shook-the-world.uk.md",
+     "size": 1245855
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У 1917 році Джон Рід, журналіст і соціаліст, став безпосереднім свідком Жовтневої революції 1917 року в Росії, в ході якої більшовики захопили владу та почали формувати Радянський Союз. «Десять днів, що сколихнули світ» — це його розповідь про революцію, що містить описи подій безпосередньо з місця дії до тих доленосних днів.",
+    "Книга отримала неоднозначну реакцію. Деякі рецензенти вважали її потужним описом подій, одним із небагатьох доступних англійською мовою. Інші відзначали упередженість Ріда як відомого соціалістичного письменника. У будь-якому разі, книга мала величезний вплив: у цьому виданні вміщено передмову Леніна, Джона Ріда поховали в Москві на місці, зарезервованому для радянського керівництва, а деякі радянські пари навіть наважувалися називати своїх дітей «Джонрід». У 1999 році Нью-Йоркський університет поставив «Десять днів, що сколихнули світ» на 7-ме місце у своєму списку «100 найкращих творів журналістики»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "john-steinbeck-cup-of-gold",
    "version": 1,
