@@ -12,27 +12,22 @@
    "id": "joseph-conrad-the-mirror-of-the-sea",
    "title": "The Mirror of the Sea",
    "author": "Joseph Conrad",
-   "percent": 68
-  },
-  {
-   "id": "joseph-conrad-the-nigger-of-the-narcissus",
-   "title": "Негр із «Нарциса»",
-   "author": "Joseph Conrad",
-   "percent": 98
+   "percent": 71
   },
   {
    "id": "joseph-conrad-the-rescue",
    "title": "The Rescue",
    "author": "Joseph Conrad",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 1
+  },
   {
    "id": "joseph-conrad-the-rover",
    "title": "The Rover",
-   "author": "Joseph Conrad"
-  },
+   "author": "Joseph Conrad",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "joseph-conrad-the-secret-agent",
    "title": "The Secret Agent",
@@ -177,8 +172,13 @@
    "id": "l-m-montgomery-anne-of-avonlea",
    "title": "Anne of Avonlea",
    "author": "L. M. Montgomery"
+  },
+  {
+   "id": "l-m-montgomery-anne-of-green-gables",
+   "title": "Anne of Green Gables",
+   "author": "L. M. Montgomery"
   }
  ],
- "waiting": 35,
- "generated_at": "2026-12-23T22:05:40+00:00"
+ "waiting": 34,
+ "generated_at": "2026-12-23T22:06:40+00:00"
 }
