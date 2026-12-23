@@ -6074,6 +6074,15 @@
   "review": true,
   "tag": "james-joyce-exiles-v1"
  },
+ "james-stephens-irish-fairy-tales": {
+  "bytes": 1381015,
+  "chapters": 10,
+  "date": "2026-12-23",
+  "fingerprint": "b80f1c461b0768a3",
+  "rel": "james-stephens/irish-fairy-tales",
+  "review": true,
+  "tag": "james-stephens-irish-fairy-tales-v1"
+ },
  "james-stephens-mary-mary": {
   "bytes": 1718241,
   "chapters": 32,
@@ -6092,6 +6101,15 @@
   "review": true,
   "tag": "james-stephens-the-crock-of-gold-v1"
  },
+ "james-stephens-the-demi-gods": {
+  "bytes": 1919358,
+  "chapters": 35,
+  "date": "2026-12-23",
+  "fingerprint": "96d916218cb16872",
+  "rel": "james-stephens/the-demi-gods",
+  "review": true,
+  "tag": "james-stephens-the-demi-gods-v1"
+ },
  "james-weldon-johnson-the-autobiography-of-an-ex": {
   "bytes": 1191851,
   "chapters": 12,
@@ -6109,6 +6127,15 @@
   "rel": "jane-addams/democracy-and-social-ethics",
   "review": true,
   "tag": "jane-addams-democracy-and-social-ethics-v1"
+ },
+ "jane-addams-twenty-years-at-hull-house": {
+  "bytes": 2334451,
+  "chapters": 19,
+  "date": "2026-12-23",
+  "fingerprint": "c02ebc0fbdb31831",
+  "rel": "jane-addams/twenty-years-at-hull-house",
+  "review": true,
+  "tag": "jane-addams-twenty-years-at-hull-house-v1"
  },
  "joseph-conrad-ford-madox-ford-romance": {
   "bytes": 3677934,
