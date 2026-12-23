@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T14:24:29+00:00",
+ "generated_at": "2026-12-23T14:33:16+00:00",
  "books": [
+  {
+   "id": "john-w-campbell-invaders-from-the-infinite",
+   "version": 1,
+   "tag": "john-w-campbell-invaders-from-the-infinite-v1",
+   "fingerprint": "e171d852ffde5513",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/john-w-campbell-invaders-from-the-infinite-v1",
+   "date": "2026-12-23T14:33:16Z",
+   "title": "Загарбники з безмежжя",
+   "author": "Джон В. Кемпбелл",
+   "original": "John W. Campbell. Invaders from the Infinite",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/john-w-campbell/invaders-from-the-infinite",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-w-campbell-invaders-from-the-infinite-v1/john-w-campbell-invaders-from-the-infinite.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "john-w-campbell-invaders-from-the-infinite.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-w-campbell-invaders-from-the-infinite-v1/john-w-campbell-invaders-from-the-infinite.uk.epub",
+     "size": 669703
+    },
+    {
+     "ext": "md",
+     "name": "john-w-campbell-invaders-from-the-infinite.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-w-campbell-invaders-from-the-infinite-v1/john-w-campbell-invaders-from-the-infinite.uk.md",
+     "size": 673169
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У 2129 році собакоподібна інопланетна раса просить учених Аркота, Вейда та Морі допомогти їм захистити свою сонячну систему від ворожих сил. Їхня подорож веде їх до інших сонячних систем по всій галактиці, де вони будують бойові космічні кораблі з чистої матерії, використовуючи лише силу думки.",
+    "«Загарбники з безмежжя» — третя й остання частина трилогії про Аркота, Морі та Вейда. Вперше вона була опублікована у квітні 1932 року в журналі «Amazing Stories»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "john-reed-ten-days-that-shook-the-world",
    "version": 1,
