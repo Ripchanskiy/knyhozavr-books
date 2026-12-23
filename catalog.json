@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T11:54:35+00:00",
+ "generated_at": "2026-12-23T12:17:35+00:00",
  "books": [
+  {
+   "id": "john-meade-falkner-the-nebuly-coat",
+   "version": 1,
+   "tag": "john-meade-falkner-the-nebuly-coat-v1",
+   "fingerprint": "3a6f5ee90d047bf1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/john-meade-falkner-the-nebuly-coat-v1",
+   "date": "2026-12-23T12:17:35Z",
+   "title": "Пальто «Небула»",
+   "author": "Джон Мід Фолкнер",
+   "original": "John Meade Falkner. The Nebuly Coat",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/john-meade-falkner/the-nebuly-coat",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-meade-falkner-the-nebuly-coat-v1/john-meade-falkner-the-nebuly-coat.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "john-meade-falkner-the-nebuly-coat.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-meade-falkner-the-nebuly-coat-v1/john-meade-falkner-the-nebuly-coat.uk.epub",
+     "size": 1273541
+    },
+    {
+     "ext": "md",
+     "name": "john-meade-falkner-the-nebuly-coat.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-meade-falkner-the-nebuly-coat-v1/john-meade-falkner-the-nebuly-coat.uk.md",
+     "size": 1104769
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Вежа Калленського собору, величезної церкви, що сягає дванадцятого століття, слугує орієнтиром на південному узбережжі Англії, хоча містечко Каллен давно вже не є портом. Надмірно велика парафіяльна церква занепала, і її настоятель зумів отримати кошти на початок реставраційних робіт. Молодого архітектора Едварда Вестрея його фірма відряджає для нагляду за роботами.",
+    "Поки Вестрей береться до роботи, він втягується в щільну мережу суспільних справ містечка та зав’язує тісніші стосунки зі своїм сусідом по кімнаті, озлобленим органістом. З’ясовується, що історія церкви тісно пов’язана з місцевою аристократією — лордами Блендамерами, чий герб прикрашає вітражі церкви: «шестисмуговий хвилястий щит, срібний і зелений». Проте останнім часом Блендамери нечасто з’являються в Каллені. Ще дивнішим є переконання покійного брата господині Вестрея — що саме він був законним спадкоємцем титулу.",
+    "«Хвилястий герб» — останній роман, який опублікував Джон Мід Фолкнер. Він має дещо спільне з драматизмом «Мунфліта», але є значно амбітнішим. Зображені місця нагадують Вессекс Томаса Гарді; Гарді та Фолкнер підтримували тривалу дружбу, і дехто відзначає перегук між «Хвилястим гербом» і «Парою блакитних очей» Гарді.",
+    "Фолкнер — терплячий оповідач, який майстерно переплітає історію ремонту Калленського собору — завдання, що виявляється значно складнішим, ніж здається на перший погляд, — з передісторіями головних героїв, які впливають на сучасні обставини. Навіть виникає питання, чи існує взагалі якась таємниця!"
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "john-muir-my-first-summer-in-the-sierra",
    "version": 1,
