@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T07:37:41+00:00",
+ "generated_at": "2026-12-23T08:25:04+00:00",
  "books": [
+  {
+   "id": "john-buchan-the-courts-of-the-morning",
+   "version": 1,
+   "tag": "john-buchan-the-courts-of-the-morning-v1",
+   "fingerprint": "e0047c605bb680dd",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/john-buchan-the-courts-of-the-morning-v1",
+   "date": "2026-12-23T08:25:04Z",
+   "title": "Ранкові Суди",
+   "author": "Джон Б’юкен",
+   "original": "John Buchan. The Courts of the Morning",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/john-buchan/the-courts-of-the-morning",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-buchan-the-courts-of-the-morning-v1/john-buchan-the-courts-of-the-morning.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "john-buchan-the-courts-of-the-morning.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-buchan-the-courts-of-the-morning-v1/john-buchan-the-courts-of-the-morning.uk.epub",
+     "size": 2547633
+    },
+    {
+     "ext": "md",
+     "name": "john-buchan-the-courts-of-the-morning.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-buchan-the-courts-of-the-morning-v1/john-buchan-the-courts-of-the-morning.uk.md",
+     "size": 1338735
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Після того, як до Річарда Ганнея звертаються американські дипломати щодо зникнення заможного промисловця, він, своєю чергою, звертається по допомогу до свого друга Сенді Арбутнота. Та невдовзі зникає й сам Арбутнот.",
+    "Події розгортаються у вигаданій країні Оліфа, розташованій десь на західному узбережжі Південної Америки, де могутній голова гірничої компанії поступово поневолює населення. Здається, лише партизанська війна може врятувати країну від правління безжального тирана.",
+    "Деякі з найвідоміших творів Джона Б’юкена, як-от «Тридцять дев’ять сходинок», — це стрімкі трилери. Але хоча «Суди ранку» містять чимало захопливих моментів, тут також є більш виважені уривки, в яких Б’юкен викладає певну військову філософію та підхід до міжнародних відносин. Описи військових сутичок також багато в чому завдячують його масштабній та ретельно задокументованій багатотомній історії Першої світової війни."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "john-buchan-the-thirty-nine-steps",
    "version": 1,
