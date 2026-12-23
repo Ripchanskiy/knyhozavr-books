@@ -6668,6 +6668,33 @@
   "review": true,
   "tag": "joseph-conrad-suspense-v1"
  },
+ "joseph-conrad-the-arrow-of-gold": {
+  "bytes": 2585616,
+  "chapters": 27,
+  "date": "2026-12-23",
+  "fingerprint": "53c5bb71d8a74ec0",
+  "rel": "joseph-conrad/the-arrow-of-gold",
+  "review": true,
+  "tag": "joseph-conrad-the-arrow-of-gold-v1"
+ },
+ "joseph-conrad-the-end-of-the-tether": {
+  "bytes": 1295019,
+  "chapters": 14,
+  "date": "2026-12-23",
+  "fingerprint": "835d4209c498cebc",
+  "rel": "joseph-conrad/the-end-of-the-tether",
+  "review": true,
+  "tag": "joseph-conrad-the-end-of-the-tether-v1"
+ },
+ "joseph-conrad-the-nigger-of-the-narcissus": {
+  "bytes": 1109541,
+  "chapters": 7,
+  "date": "2026-12-23",
+  "fingerprint": "aac202964d42a468",
+  "rel": "joseph-conrad/the-nigger-of-the-narcissus",
+  "review": true,
+  "tag": "joseph-conrad-the-nigger-of-the-narcissus-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
