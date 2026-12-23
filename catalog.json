@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T05:10:29+00:00",
+ "generated_at": "2026-12-23T06:04:46+00:00",
  "books": [
+  {
+   "id": "john-buchan-greenmantle",
+   "version": 1,
+   "tag": "john-buchan-greenmantle-v1",
+   "fingerprint": "a80578eb9ae43fad",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/john-buchan-greenmantle-v1",
+   "date": "2026-12-23T06:04:45Z",
+   "title": "Зелений плащ",
+   "author": "Джон Б’юкен",
+   "original": "John Buchan. Greenmantle",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/john-buchan/greenmantle",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-buchan-greenmantle-v1/john-buchan-greenmantle.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "john-buchan-greenmantle.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-buchan-greenmantle-v1/john-buchan-greenmantle.uk.epub",
+     "size": 1020604
+    },
+    {
+     "ext": "md",
+     "name": "john-buchan-greenmantle.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-buchan-greenmantle-v1/john-buchan-greenmantle.uk.md",
+     "size": 913699
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Ґрінментел» — другий роман Джона Б’юкена, де фігурує Річард Ганней, шотландський офіцер розвідки британської армії, і, відповідно, є продовженням «Тридцяти дев’яти сходинок».",
+    "У книзі йдеться про окремі подорожі Ганнея та його спільника розтерзаною війною Європою до Константинополя, щоб зірвати повстання, яке загрожує дестабілізувати Близький Схід, Індію та Північну Африку, змінивши хід війни.",
+    "Книга мала успіх, коли вперше вийшла друком, і хоча її ніколи не було екранізовано, режисер Альфред Гічкок, за словами очевидців, віддавав перевагу «Ґрінментелу» перед «Тридцятьма дев’ятьма сходинками» й кілька разів розглядав можливість її екранізації."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "johann-david-wyss-the-swiss-family-robinson-mary",
    "version": 1,
