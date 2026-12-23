@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "john-buchan-mr-standfast",
-   "title": "Mr. Standfast",
-   "author": "John Buchan",
-   "percent": 77
-  },
-  {
    "id": "john-buchan-short-fiction",
    "title": "Short Fiction",
    "author": "John Buchan",
-   "percent": 18
+   "percent": 35
   },
   {
    "id": "john-buchan-the-courts-of-the-morning",
    "title": "The Courts of the Morning",
    "author": "John Buchan",
-   "percent": 13
+   "percent": 32
   },
   {
    "id": "john-buchan-the-powerhouse",
    "title": "The Powerhouse",
    "author": "John Buchan",
+   "percent": 84
+  },
+  {
+   "id": "john-buchan-the-thirty-nine-steps",
+   "title": "The Thirty-Nine Steps",
+   "author": "John Buchan",
    "percent": 2
   }
  ],
  "next": [
-  {
-   "id": "john-buchan-the-thirty-nine-steps",
-   "title": "The Thirty-Nine Steps",
-   "author": "John Buchan"
-  },
   {
    "id": "john-buchan-the-three-hostages",
    "title": "The Three Hostages",
@@ -59,6 +54,6 @@
    "author": "John Dewey"
   }
  ],
- "waiting": 6,
- "generated_at": "2026-12-23T06:33:18+00:00"
+ "waiting": 5,
+ "generated_at": "2026-12-23T06:58:39+00:00"
 }
