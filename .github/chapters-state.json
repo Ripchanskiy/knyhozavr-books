@@ -6488,6 +6488,15 @@
   "review": true,
   "tag": "john-w-campbell-invaders-from-the-infinite-v1"
  },
+ "john-w-campbell-the-black-star-passes": {
+  "bytes": 1985588,
+  "chapters": 22,
+  "date": "2026-12-23",
+  "fingerprint": "b64c298e7c831cb5",
+  "rel": "john-w-campbell/the-black-star-passes",
+  "review": true,
+  "tag": "john-w-campbell-the-black-star-passes-v1"
+ },
  "john-william-polidori-the-vampire": {
   "bytes": 273158,
   "chapters": 3,
