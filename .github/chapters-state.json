@@ -6398,6 +6398,15 @@
   "review": true,
   "tag": "john-meade-falkner-the-lost-stradivarius-v1"
  },
+ "john-meade-falkner-the-nebuly-coat": {
+  "bytes": 2666770,
+  "chapters": 25,
+  "date": "2026-12-23",
+  "fingerprint": "3a6f5ee90d047bf1",
+  "rel": "john-meade-falkner/the-nebuly-coat",
+  "review": true,
+  "tag": "john-meade-falkner-the-nebuly-coat-v1"
+ },
  "john-muir-my-first-summer-in-the-sierra": {
   "bytes": 1306617,
   "chapters": 11,
