@@ -6,33 +6,28 @@
    "id": "john-t-mcintyre-ashton-kirk-investigator",
    "title": "Ashton-Kirk, Investigator",
    "author": "John T. McIntyre",
-   "percent": 43
+   "percent": 54
   },
   {
    "id": "john-w-campbell-islands-of-space",
    "title": "Islands of Space",
    "author": "John W. Campbell",
-   "percent": 12
+   "percent": 26
   },
   {
    "id": "john-w-campbell-the-black-star-passes",
    "title": "The Black Star Passes",
    "author": "John W. Campbell",
-   "percent": 1
+   "percent": 20
   },
   {
-   "id": "john-william-polidori-the-vampire",
-   "title": "The Vampire",
-   "author": "John William Polidori",
+   "id": "johnston-mcculley-the-mark-of-zorro",
+   "title": "The Mark of Zorro",
+   "author": "Johnston McCulley",
    "percent": 0
   }
  ],
  "next": [
-  {
-   "id": "johnston-mcculley-the-mark-of-zorro",
-   "title": "The Mark of Zorro",
-   "author": "Johnston McCulley"
-  },
   {
    "id": "jonas-lie-short-fiction-various-translators",
    "title": "Short Fiction",
@@ -177,8 +172,13 @@
    "id": "jules-verne-facing-the-flag-f-tennyson-neely",
    "title": "Facing the Flag",
    "author": "Jules Verne"
+  },
+  {
+   "id": "jules-verne-michael-strogoff-w-h-g-kingston",
+   "title": "Michael Strogoff",
+   "author": "Jules Verne"
   }
  ],
- "waiting": 54,
- "generated_at": "2026-12-23T14:33:29+00:00"
+ "waiting": 53,
+ "generated_at": "2026-12-23T14:46:02+00:00"
 }
