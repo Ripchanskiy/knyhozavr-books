@@ -6,33 +6,28 @@
    "id": "john-cowper-powys-wolf-solent",
    "title": "Wolf Solent",
    "author": "John Cowper Powys",
-   "percent": 24
+   "percent": 33
   },
   {
    "id": "john-dewey-democracy-and-education",
    "title": "Democracy and Education",
    "author": "John Dewey",
-   "percent": 39
+   "percent": 76
   },
   {
    "id": "john-dewey-human-nature-and-conduct",
    "title": "Human Nature and Conduct",
    "author": "John Dewey",
-   "percent": 19
+   "percent": 82
   },
-  {
-   "id": "john-dewey-the-public-and-its-problems",
-   "title": "The Public and Its Problems",
-   "author": "John Dewey",
-   "percent": 4
-  }
- ],
- "next": [
   {
    "id": "john-dos-passos-manhattan-transfer",
    "title": "Manhattan Transfer",
-   "author": "John Dos Passos"
-  },
+   "author": "John Dos Passos",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "john-gay-the-beggars-opera",
    "title": "The Beggar’s Opera",
@@ -177,8 +172,13 @@
    "id": "joseph-conrad-nostromo",
    "title": "Nostromo",
    "author": "Joseph Conrad"
+  },
+  {
+   "id": "joseph-conrad-short-fiction",
+   "title": "Short Fiction",
+   "author": "Joseph Conrad"
   }
  ],
- "waiting": 42,
- "generated_at": "2026-12-23T08:48:21+00:00"
+ "waiting": 41,
+ "generated_at": "2026-12-23T09:12:50+00:00"
 }
