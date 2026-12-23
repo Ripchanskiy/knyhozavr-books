@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "jessie-redmon-fauset-there-is-confusion",
-   "title": "There Is Confusion",
-   "author": "Jessie Redmon Fauset",
-   "percent": 99
-  },
-  {
    "id": "johann-david-wyss-the-swiss-family-robinson-mary",
    "title": "The Swiss Family Robinson",
    "author": "Johann David Wyss",
-   "percent": 91
+   "percent": 93
   },
   {
    "id": "john-buchan-greenmantle",
    "title": "Greenmantle",
    "author": "John Buchan",
-   "percent": 32
+   "percent": 35
   },
   {
    "id": "john-buchan-huntingtower",
    "title": "Huntingtower",
    "author": "John Buchan",
+   "percent": 3
+  },
+  {
+   "id": "john-buchan-midwinter",
+   "title": "Midwinter",
+   "author": "John Buchan",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "john-buchan-midwinter",
-   "title": "Midwinter",
-   "author": "John Buchan"
-  },
   {
    "id": "john-buchan-mr-standfast",
    "title": "Mr. Standfast",
@@ -84,6 +79,6 @@
    "author": "John Dewey"
   }
  ],
- "waiting": 11,
- "generated_at": "2026-12-23T05:01:08+00:00"
+ "waiting": 10,
+ "generated_at": "2026-12-23T05:03:12+00:00"
 }
