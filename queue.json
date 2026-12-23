@@ -6,33 +6,28 @@
    "id": "johnston-mcculley-the-mark-of-zorro",
    "title": "The Mark of Zorro",
    "author": "Johnston McCulley",
-   "percent": 68
-  },
-  {
-   "id": "jonas-lie-short-fiction-various-translators",
-   "title": "Short Fiction",
-   "author": "Jonas Lie",
-   "percent": 56
+   "percent": 88
   },
   {
    "id": "jorge-isaacs-maria-rollo-ogden",
    "title": "María",
    "author": "Jorge Isaacs",
-   "percent": 13
+   "percent": 32
   },
   {
    "id": "jose-rizal-el-filibusterismo-charles-e-derbyshir",
    "title": "El Filibusterismo",
    "author": "José Rizal",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 19
+  },
   {
    "id": "jose-rizal-noli-me-tangere-charles-e-derbyshire",
    "title": "Noli Me Tangere",
-   "author": "José Rizal"
-  },
+   "author": "José Rizal",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "joseph-conrad-a-personal-record",
    "title": "A Personal Record",
@@ -177,8 +172,13 @@
    "id": "jules-verne-the-fur-country-nancy-bell",
    "title": "The Fur Country",
    "author": "Jules Verne"
+  },
+  {
+   "id": "jules-verne-the-giant-raft-w-j-gordon",
+   "title": "The Giant Raft",
+   "author": "Jules Verne"
   }
  ],
- "waiting": 49,
- "generated_at": "2026-12-23T16:07:20+00:00"
+ "waiting": 48,
+ "generated_at": "2026-12-23T16:31:28+00:00"
 }
