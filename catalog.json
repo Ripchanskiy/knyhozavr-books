@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T05:02:59+00:00",
+ "generated_at": "2026-12-23T05:10:29+00:00",
  "books": [
+  {
+   "id": "johann-david-wyss-the-swiss-family-robinson-mary",
+   "version": 1,
+   "tag": "johann-david-wyss-the-swiss-family-robinson-mary-v1",
+   "fingerprint": "32428cf8df807343",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/johann-david-wyss-the-swiss-family-robinson-mary-v1",
+   "date": "2026-12-23T05:10:29Z",
+   "title": "Швейцарська родина Робінзонів",
+   "author": "Йоганн Давид Вісс",
+   "original": "Johann David Wyss. The Swiss Family Robinson",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/johann-david-wyss/the-swiss-family-robinson/mary-jane-godwin_william-godwin",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/johann-david-wyss-the-swiss-family-robinson-mary-v1/johann-david-wyss-the-swiss-family-robinson-mary.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "johann-david-wyss-the-swiss-family-robinson-mary.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/johann-david-wyss-the-swiss-family-robinson-mary-v1/johann-david-wyss-the-swiss-family-robinson-mary.uk.epub",
+     "size": 1474764
+    },
+    {
+     "ext": "md",
+     "name": "johann-david-wyss-the-swiss-family-robinson-mary.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/johann-david-wyss-the-swiss-family-robinson-mary-v1/johann-david-wyss-the-swiss-family-robinson-mary.uk.md",
+     "size": 1527897
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Швейцарська родина іммігрантів — пастор, його дружина та четверо синів — зазнають кораблетрощі в Ост-Індії дорогою до Австралії та залишаються напризволяще рештою команди. Змушені виживати лише з тих запасів і тварин, які вони встигають врятувати з уламків корабля, вони вчаться використовувати все, що дарує їм провидіння.",
+    "Йоганн Давид Вісс надихався «Робінзоном Крузо», але хотів створити історію, з якої могли б повчитися його власні діти. Таким чином, різноманітні пригоди роману насправді є уроками з найрізноманітніших тем, як-от землеробство, співпраця, тваринництво та ощадливість. Роман став улюбленцем жанру історій про потерпілих корабельну аварію, а Жуль Верн написав його продовження «Затонулі з «Прапора» у 1900 році, і протягом XX століття з’явилися численні теле- та кіноадаптації."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "jessie-redmon-fauset-there-is-confusion",
    "version": 1,
