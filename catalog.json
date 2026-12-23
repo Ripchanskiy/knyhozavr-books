@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-22T23:46:35+00:00",
+ "generated_at": "2026-12-23T00:06:47+00:00",
  "books": [
+  {
+   "id": "james-stephens-the-crock-of-gold",
+   "version": 1,
+   "tag": "james-stephens-the-crock-of-gold-v1",
+   "fingerprint": "56b33928981f918c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/james-stephens-the-crock-of-gold-v1",
+   "date": "2026-12-23T00:06:46Z",
+   "title": "Золотий горщик",
+   "author": "Джеймс Стівенс",
+   "original": "James Stephens. The Crock of Gold",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/james-stephens/the-crock-of-gold",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-stephens-the-crock-of-gold-v1/james-stephens-the-crock-of-gold.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "james-stephens-the-crock-of-gold.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-stephens-the-crock-of-gold-v1/james-stephens-the-crock-of-gold.uk.epub",
+     "size": 535830
+    },
+    {
+     "ext": "md",
+     "name": "james-stephens-the-crock-of-gold.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-stephens-the-crock-of-gold-v1/james-stephens-the-crock-of-gold.uk.md",
+     "size": 501057
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Коли в Ірландії з’являється давній бог Пан, а красуня Кейтлін Ні Мурраха вирішує піти за ним, її батько просить старого філософа повернути її. У своїх пошуках філософ звертається по допомогу до кельтського бога кохання, переживає катарсис і потрапляє до рук поліцейських, на яких настукали лепрекони, що спонукає до другої рятувальної місії — вже заради нього самого.",
+    "Завдяки цій гумористичній суміші філософії та ірландського фольклору Джеймс Стівенс порушує глибокі філософські питання та подає соціальний коментар. Звивистий сюжет роману створює простір для протиставлення чоловіка й жінки, міста й села, чесноти та вади.",
+    "Вперше опублікований у 1912 році, «Золотий горщик» — це книга, яка принесла Джеймсу Стівенсу славу."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "james-joyce-exiles",
    "version": 1,
