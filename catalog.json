@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T16:07:01+00:00",
+ "generated_at": "2026-12-23T16:31:12+00:00",
  "books": [
+  {
+   "id": "jonas-lie-short-fiction-various-translators",
+   "version": 1,
+   "tag": "jonas-lie-short-fiction-various-translators-v1",
+   "fingerprint": "e3dda4d535225aea",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/jonas-lie-short-fiction-various-translators-v1",
+   "date": "2026-12-23T16:31:12Z",
+   "title": "Коротка проза",
+   "author": "Йонас Лі",
+   "original": "Jonas Lie. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/jonas-lie/short-fiction/various-translators",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jonas-lie-short-fiction-various-translators-v1/jonas-lie-short-fiction-various-translators.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "jonas-lie-short-fiction-various-translators.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jonas-lie-short-fiction-various-translators-v1/jonas-lie-short-fiction-various-translators.uk.epub",
+     "size": 472027
+    },
+    {
+     "ext": "md",
+     "name": "jonas-lie-short-fiction-various-translators.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jonas-lie-short-fiction-various-translators-v1/jonas-lie-short-fiction-various-translators.uk.md",
+     "size": 359020
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Юнас Лі був норвезьким письменником, автором як великих, так і малих прозових творів. Його твори часто прагнуть зобразити життя та звичаї норвезького суспільства, як-от економічну важливість рибальства та надприродних істот з місцевого фольклору.",
+    "Його історії розгортаються в норвезькій глибинці, а головними героями є переважно селяни. У цих оповідях присутні як християнство, так і нордичний фольклор, причому духи та магія відіграють значну роль у сюжетах.",
+    "Це видання короткої прози містить усі його оповідання, які відомо, що перекладені англійською мовою, більшість з яких були опубліковані у збірці «Дивні історії з Північних морів» 1893 року."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "jonathan-dymond-an-inquiry-into-the-accordancy-o",
    "version": 1,
