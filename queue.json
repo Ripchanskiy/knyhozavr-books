@@ -6,25 +6,25 @@
    "id": "jose-rizal-noli-me-tangere-charles-e-derbyshire",
    "title": "Noli Me Tangere",
    "author": "José Rizal",
-   "percent": 50
+   "percent": 80
   },
   {
    "id": "joseph-conrad-an-outcast-of-the-islands",
    "title": "An Outcast of the Islands",
    "author": "Joseph Conrad",
-   "percent": 24
+   "percent": 88
   },
   {
    "id": "joseph-conrad-chance",
    "title": "Chance",
    "author": "Joseph Conrad",
-   "percent": 7
+   "percent": 61
   },
   {
    "id": "joseph-conrad-lord-jim",
    "title": "Lord Jim",
    "author": "Joseph Conrad",
-   "percent": 2
+   "percent": 94
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 43,
- "generated_at": "2026-12-23T18:19:24+00:00"
+ "generated_at": "2026-12-23T19:21:13+00:00"
 }
