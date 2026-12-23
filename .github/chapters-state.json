@@ -6137,6 +6137,15 @@
   "review": true,
   "tag": "jane-addams-twenty-years-at-hull-house-v1"
  },
+ "jane-austen-mansfield-park": {
+  "bytes": 4105298,
+  "chapters": 48,
+  "date": "2026-12-23",
+  "fingerprint": "5d5e7aa9af33a246",
+  "rel": "jane-austen/mansfield-park",
+  "review": true,
+  "tag": "jane-austen-mansfield-park-v1"
+ },
  "jane-austen-northanger-abbey": {
   "bytes": 2303462,
   "chapters": 32,
