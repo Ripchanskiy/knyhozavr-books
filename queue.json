@@ -6,33 +6,28 @@
    "id": "jane-austen-emma",
    "title": "Emma",
    "author": "Jane Austen",
-   "percent": 27
+   "percent": 48
   },
   {
    "id": "jane-austen-mansfield-park",
    "title": "Mansfield Park",
    "author": "Jane Austen",
-   "percent": 34
-  },
-  {
-   "id": "jane-austen-northanger-abbey",
-   "title": "Northanger Abbey",
-   "author": "Jane Austen",
-   "percent": 57
+   "percent": 60
   },
   {
    "id": "jane-austen-persuasion",
    "title": "Persuasion",
    "author": "Jane Austen",
-   "percent": 6
-  }
- ],
- "next": [
+   "percent": 54
+  },
   {
    "id": "jane-austen-sense-and-sensibility",
    "title": "Sense and Sensibility",
-   "author": "Jane Austen"
-  },
+   "author": "Jane Austen",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "jane-c-loudon-the-mummy",
    "title": "The Mummy!",
@@ -134,6 +129,6 @@
    "author": "John Dewey"
   }
  ],
- "waiting": 21,
- "generated_at": "2026-12-23T01:04:47+00:00"
+ "waiting": 20,
+ "generated_at": "2026-12-23T01:33:00+00:00"
 }
