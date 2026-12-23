@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T06:04:46+00:00",
+ "generated_at": "2026-12-23T06:17:23+00:00",
  "books": [
+  {
+   "id": "john-buchan-huntingtower",
+   "version": 1,
+   "tag": "john-buchan-huntingtower-v1",
+   "fingerprint": "096e6e02f07a0d6e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/john-buchan-huntingtower-v1",
+   "date": "2026-12-23T06:17:23Z",
+   "title": "Гантінгтавер",
+   "author": "Джон Б’юкен",
+   "original": "John Buchan. Huntingtower",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди"
+   ],
+   "source": "https://standardebooks.org/ebooks/john-buchan/huntingtower",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-buchan-huntingtower-v1/john-buchan-huntingtower.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "john-buchan-huntingtower.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-buchan-huntingtower-v1/john-buchan-huntingtower.uk.epub",
+     "size": 1074193
+    },
+    {
+     "ext": "md",
+     "name": "john-buchan-huntingtower.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-buchan-huntingtower-v1/john-buchan-huntingtower.uk.md",
+     "size": 754430
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Опублікований 1922 року, «Гантінґтавер» — перший роман Джона Б’юкена, у якому фігурує Діксон Макканн.",
+    "Макканн, який нещодавно вийшов на пенсію, вирушає в пішохідну подорож південно-західною Шотландією і дорогою зустрічає поета та колишнього солдата. Вони проводять вечір у невеликому селі, а коли розслідують великий порожній будинок неподалік, чують, як зсередини співає жінка. Супутник Макканна впізнає голос жінки як голос російської принцеси, якою він колись захоплювався на відстані, коли служив у Європі. Зграя вуличних хлопчаків повідомляє парі, що принцеса та її супутник перебувають у полоні, і всі погоджуються об’єднати зусилля та здійснити порятунок.",
+    "За книгою 1928 року було знято німий фільм, а також створено радіоадаптацію."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "john-buchan-greenmantle",
    "version": 1,
