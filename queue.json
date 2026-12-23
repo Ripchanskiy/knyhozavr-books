@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "john-t-mcintyre-ashton-kirk-investigator",
-   "title": "Ashton-Kirk, Investigator",
-   "author": "John T. McIntyre",
-   "percent": 99
-  },
-  {
    "id": "john-w-campbell-islands-of-space",
    "title": "Islands of Space",
    "author": "John W. Campbell",
-   "percent": 86
+   "percent": 87
   },
   {
    "id": "johnston-mcculley-the-mark-of-zorro",
    "title": "The Mark of Zorro",
    "author": "Johnston McCulley",
-   "percent": 44
+   "percent": 45
   },
   {
    "id": "jonas-lie-short-fiction-various-translators",
    "title": "Short Fiction",
    "author": "Jonas Lie",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 4
+  },
   {
    "id": "jonathan-dymond-an-inquiry-into-the-accordancy-o",
    "title": "An Inquiry Into the Accordancy of War with the Principles of Christianity",
-   "author": "Jonathan Dymond"
-  },
+   "author": "Jonathan Dymond",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "jorge-isaacs-maria-rollo-ogden",
    "title": "María",
@@ -177,8 +172,13 @@
    "id": "jules-verne-robur-the-conqueror-sampson-low-mars",
    "title": "Robur the Conqueror",
    "author": "Jules Verne"
+  },
+  {
+   "id": "jules-verne-the-adventures-of-captain-hatteras-j",
+   "title": "The Adventures of Captain Hatteras",
+   "author": "Jules Verne"
   }
  ],
- "waiting": 52,
- "generated_at": "2026-12-23T15:38:23+00:00"
+ "waiting": 51,
+ "generated_at": "2026-12-23T15:39:48+00:00"
 }
