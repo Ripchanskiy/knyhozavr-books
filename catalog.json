@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T11:15:47+00:00",
+ "generated_at": "2026-12-23T11:54:35+00:00",
  "books": [
+  {
+   "id": "john-muir-my-first-summer-in-the-sierra",
+   "version": 1,
+   "tag": "john-muir-my-first-summer-in-the-sierra-v1",
+   "fingerprint": "94fbf181428f4ee1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/john-muir-my-first-summer-in-the-sierra-v1",
+   "date": "2026-12-23T11:54:34Z",
+   "title": "Моє перше літо в Сьєррі",
+   "author": "Джон М’юр",
+   "original": "John Muir. My First Summer in the Sierra",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/john-muir/my-first-summer-in-the-sierra",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-muir-my-first-summer-in-the-sierra-v1/john-muir-my-first-summer-in-the-sierra.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "john-muir-my-first-summer-in-the-sierra.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-muir-my-first-summer-in-the-sierra-v1/john-muir-my-first-summer-in-the-sierra.uk.epub",
+     "size": 6408525
+    },
+    {
+     "ext": "md",
+     "name": "john-muir-my-first-summer-in-the-sierra.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-muir-my-first-summer-in-the-sierra-v1/john-muir-my-first-summer-in-the-sierra.uk.md",
+     "size": 599748
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Влітку 1869 року шотландсько-американський натураліст і письменник Джон М’юр провів місяці з червня по вересень у горах Сьєрра-Невада в Каліфорнії, супроводжуючи групу пастухів, які гнали отару овець на високогірні пасовища. У цей час М’юр не втрачав жодної можливості дослідити долину Йосеміті — ходив у походи, таборував, писав і робив замальовки. Записи з щоденника М’юра, в яких він описував землю, флору та фауну, з якими він стикався, стали основою для книги «Моє перше літо в Сьєррі», вперше опублікованої в 1911 році.",
+    "Записи з щоденника М’юра того літа виявляють його дедалі більший подив і захоплення краєвидами Йосеміті, а також його невпинну цікавість до природного світу. У широкому масштабі він здійснював походи у віддалені райони, іноді на кілька днів поспіль. Він піднявся на пік Катедрал і гору Дана та пройшов через Кривавий каньйон до озера Моно. У більш скромному масштабі М’юр спостерігав за флорою та фауною, що його оточували, з пильною цікавістю натураліста. Він детально описував дерева, кущі, квіти, гірські луки, льодовикові форми та тварин цього району.",
+    "У роки, що настали після публікації «Моє перше літо в Сьєррі», М’юр почав виступати за захист і збереження дикої природи. У 1892 році М’юр став одним із засновників Сьєрра-клубу та першим президентом цієї організації. М’юр також відіграв важливу роль у створенні кількох національних парків, зокрема Йосеміті, Секвоя та Кінгс-Каньйон.",
+    "«Моє перше літо в Сьєррі» залишається одним із найпопулярніших творів Джона М’юра. Натхненні та ліричні описи культової дикої природи, написані в час, коли формувався характер М’юра як натураліста та захисника дикої природи, забезпечили книзі визначне, впливове місце в історії природознавчої літератури та збереження дикої природи."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "john-meade-falkner-the-lost-stradivarius",
    "version": 1,
