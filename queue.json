@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "john-buchan-the-three-hostages",
-   "title": "The Three Hostages",
-   "author": "John Buchan",
-   "percent": 94
-  },
-  {
    "id": "john-cowper-powys-wolf-solent",
    "title": "Wolf Solent",
    "author": "John Cowper Powys",
-   "percent": 22
+   "percent": 24
   },
   {
    "id": "john-dewey-democracy-and-education",
    "title": "Democracy and Education",
    "author": "John Dewey",
-   "percent": 28
+   "percent": 39
   },
   {
    "id": "john-dewey-human-nature-and-conduct",
    "title": "Human Nature and Conduct",
    "author": "John Dewey",
-   "percent": 3
-  }
- ],
- "next": [
+   "percent": 19
+  },
   {
    "id": "john-dewey-the-public-and-its-problems",
    "title": "The Public and Its Problems",
-   "author": "John Dewey"
-  },
+   "author": "John Dewey",
+   "percent": 4
+  }
+ ],
+ "next": [
   {
    "id": "john-dos-passos-manhattan-transfer",
    "title": "Manhattan Transfer",
@@ -177,8 +172,13 @@
    "id": "joseph-conrad-lord-jim",
    "title": "Lord Jim",
    "author": "Joseph Conrad"
+  },
+  {
+   "id": "joseph-conrad-nostromo",
+   "title": "Nostromo",
+   "author": "Joseph Conrad"
   }
  ],
- "waiting": 43,
- "generated_at": "2026-12-23T08:42:01+00:00"
+ "waiting": 42,
+ "generated_at": "2026-12-23T08:48:21+00:00"
 }
