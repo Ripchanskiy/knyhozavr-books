@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T12:48:25+00:00",
+ "generated_at": "2026-12-23T12:51:30+00:00",
  "books": [
+  {
+   "id": "john-dos-passos-manhattan-transfer",
+   "version": 1,
+   "tag": "john-dos-passos-manhattan-transfer-v1",
+   "fingerprint": "6b24a573c4d44e7e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/john-dos-passos-manhattan-transfer-v1",
+   "date": "2026-12-23T12:51:29Z",
+   "title": "Мангеттенський експрес",
+   "author": "Джон Дос Пассос",
+   "original": "John Dos Passos. Manhattan Transfer",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/john-dos-passos/manhattan-transfer",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-dos-passos-manhattan-transfer-v1/john-dos-passos-manhattan-transfer.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "john-dos-passos-manhattan-transfer.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-dos-passos-manhattan-transfer-v1/john-dos-passos-manhattan-transfer.uk.epub",
+     "size": 1334706
+    },
+    {
+     "ext": "md",
+     "name": "john-dos-passos-manhattan-transfer.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-dos-passos-manhattan-transfer-v1/john-dos-passos-manhattan-transfer.uk.md",
+     "size": 1244502
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Дія відбувається наприкінці Золотої доби в Нью-Йорку. Еллен Течер — молода дівчина, яка мріє стати акторкою. Юний Джиммі Герф повертається після років, проведених за кордоном, і відмовляється від бізнес-школи, ставши репортером. Джордж Болдвін — юрист, який виграє гучну справу, але продовжує боротися за розвиток свого бізнесу, зрештою йдучи в політику. Роман переплітає життя цих персонажів протягом усієї розповіді.",
+    "«Мангеттенський трансфер» також має чимало другорядних персонажів, деякі з яких з’являються лише на мить, а інші пов’язані з кількома сюжетними лініями. Вони варіюються від злиденного вуличного жебрака до архітектора-початківця, який женеться за коханням і пригодами у шаленому ритмі Нью-Йорка, часто зустрічаючи розчарування та поразки.",
+    "Потім дія переноситься вперед, через Першу світову війну і в епоху джазу, переходячи від однієї сцени до іншої у фрагментарному стилі. Багато хто порівнював це з фільмом, що складається з безлічі переплутаних частин, який через ці епізоди створює загальне враження про мегаполіс. Сучасники хвалили Джона Дос Пассоса за його здатність передати душу Мангеттена, і «Мангеттенський трансфер» швидко здобув визнання як важливий твір."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "john-ruskin-unto-this-last",
    "version": 1,
