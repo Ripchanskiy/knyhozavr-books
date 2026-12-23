@@ -6497,6 +6497,15 @@
   "review": true,
   "tag": "john-w-campbell-invaders-from-the-infinite-v1"
  },
+ "john-w-campbell-islands-of-space": {
+  "bytes": 1860143,
+  "chapters": 24,
+  "date": "2026-12-23",
+  "fingerprint": "f1d8509cd8c2e6cc",
+  "rel": "john-w-campbell/islands-of-space",
+  "review": true,
+  "tag": "john-w-campbell-islands-of-space-v1"
+ },
  "john-w-campbell-the-black-star-passes": {
   "bytes": 1985588,
   "chapters": 22,
