@@ -6569,6 +6569,15 @@
   "review": true,
   "tag": "jose-rizal-el-filibusterismo-charles-e-derbyshir-v1"
  },
+ "jose-rizal-noli-me-tangere-charles-e-derbyshire": {
+  "bytes": 5164592,
+  "chapters": 68,
+  "date": "2026-12-23",
+  "fingerprint": "1ec7edd1a7acb790",
+  "rel": "jose-rizal/noli-me-tangere",
+  "review": true,
+  "tag": "jose-rizal-noli-me-tangere-charles-e-derbyshire-v1"
+ },
  "joseph-conrad-a-personal-record": {
   "bytes": 1046186,
   "chapters": 9,
