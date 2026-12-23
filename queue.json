@@ -6,33 +6,28 @@
    "id": "joseph-conrad-short-fiction",
    "title": "Short Fiction",
    "author": "Joseph Conrad",
-   "percent": 39
-  },
-  {
-   "id": "joseph-conrad-the-mirror-of-the-sea",
-   "title": "The Mirror of the Sea",
-   "author": "Joseph Conrad",
-   "percent": 71
+   "percent": 42
   },
   {
    "id": "joseph-conrad-the-rescue",
    "title": "The Rescue",
    "author": "Joseph Conrad",
-   "percent": 1
+   "percent": 10
   },
   {
    "id": "joseph-conrad-the-rover",
    "title": "The Rover",
    "author": "Joseph Conrad",
+   "percent": 16
+  },
+  {
+   "id": "joseph-conrad-the-secret-agent",
+   "title": "The Secret Agent",
+   "author": "Joseph Conrad",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "joseph-conrad-the-secret-agent",
-   "title": "The Secret Agent",
-   "author": "Joseph Conrad"
-  },
   {
    "id": "joseph-conrad-the-shadow-line",
    "title": "The Shadow Line",
@@ -177,8 +172,13 @@
    "id": "l-m-montgomery-anne-of-green-gables",
    "title": "Anne of Green Gables",
    "author": "L. M. Montgomery"
+  },
+  {
+   "id": "l-m-montgomery-anne-of-the-island",
+   "title": "Anne of the Island",
+   "author": "L. M. Montgomery"
   }
  ],
- "waiting": 34,
- "generated_at": "2026-12-23T22:06:40+00:00"
+ "waiting": 33,
+ "generated_at": "2026-12-23T22:18:54+00:00"
 }
