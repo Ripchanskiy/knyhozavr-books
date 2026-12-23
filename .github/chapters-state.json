@@ -6551,6 +6551,15 @@
   "review": true,
   "tag": "jonathan-dymond-an-inquiry-into-the-accordancy-o-v1"
  },
+ "jorge-isaacs-maria-rollo-ogden": {
+  "bytes": 3148670,
+  "chapters": 60,
+  "date": "2026-12-23",
+  "fingerprint": "9a79f9c0177e91ab",
+  "rel": "jorge-isaacs/maria",
+  "review": true,
+  "tag": "jorge-isaacs-maria-rollo-ogden-v1"
+ },
  "joseph-conrad-a-personal-record": {
   "bytes": 1046186,
   "chapters": 9,
