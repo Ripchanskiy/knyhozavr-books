@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T12:51:30+00:00",
+ "generated_at": "2026-12-23T13:24:02+00:00",
  "books": [
+  {
+   "id": "john-stuart-mill-the-autobiography-of-john-stuar",
+   "version": 1,
+   "tag": "john-stuart-mill-the-autobiography-of-john-stuar-v1",
+   "fingerprint": "988db32dafcbed3e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/john-stuart-mill-the-autobiography-of-john-stuar-v1",
+   "date": "2026-12-23T13:24:02Z",
+   "title": "Автобіографія Джона Стюарта Мілля",
+   "author": "Джон Стюарт Мілль",
+   "original": "John Stuart Mill. The Autobiography of John Stuart Mill",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/john-stuart-mill/the-autobiography-of-john-stuart-mill",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-stuart-mill-the-autobiography-of-john-stuar-v1/john-stuart-mill-the-autobiography-of-john-stuar.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "john-stuart-mill-the-autobiography-of-john-stuar.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-stuart-mill-the-autobiography-of-john-stuar-v1/john-stuart-mill-the-autobiography-of-john-stuar.uk.epub",
+     "size": 523616
+    },
+    {
+     "ext": "md",
+     "name": "john-stuart-mill-the-autobiography-of-john-stuar.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-stuart-mill-the-autobiography-of-john-stuar-v1/john-stuart-mill-the-autobiography-of-john-stuar.uk.md",
+     "size": 747890
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Джон Стюарт Мілль був одним із найвпливовіших філософів ХІХ століття. Його найвідоміші праці включають «Про свободу» — надзвичайно впливовий трактат, що застосовує утилітарну філософію до систем державного управління, та «Поневолення жінок» — трактат на захист гендерної рівності в епоху, коли це було далеко не нормою.",
+    "Окрім цих монументальних праць, він також створив «Систему логіки» — важливу роботу з філософії науки, «Принципи політичної економії» — один із найвпливовіших підручників з економіки ХІХ століття, і багато інших визначних філософських книг. Коли не писав глибокі трактати, які мали сформувати філософію наступного століття, він охоче публікувався в різних журналах і газетах того часу, став хрещеним батьком Бертрана Рассела — найвидатнішого логіка ХХ століття — і навіть деякий час був членом парламенту, ставши першим депутатом в історії, який закликав надати жінкам право голосу.",
+    "Але, можливо, найцікавішою частиною багатого життя Мілля є його освіта. Його батько, утилітарист-філософ Джеймс Мілль, виховував Джона в особливому режимі, навмисно розробленому, щоб створити генія, з метою зробити Джона прапороносцем утилітаризму в наступному поколінні. Для цього він тримав юного Джона ізольованим від однолітків шкільного віку, щоб вони не змусили його відчути себе занадто розумним, і дав Джону ґрунтовну класичну, моральну та наукову освіту. До трьох років Джон вивчав грецьку, до восьми — латину і керував навчанням своїх молодших братів і сестер; до дванадцяти він вивчав схоластичну логіку і вже прочитав майже всі основні грецькі та латинські класичні твори в оригіналі. Немає сумніву, що унікальний метод освіти Джеймса Мілля створив генія, і юнацькі переживання Джона тут детально описані.",
+    "Ця коротка й лаконічна автобіографія є захопливим поглядом у життя одного з найважливіших мислителів ХІХ століття."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "john-dos-passos-manhattan-transfer",
    "version": 1,
