@@ -6362,6 +6362,15 @@
   "review": true,
   "tag": "john-gay-the-beggars-opera-v1"
  },
+ "john-locke-some-thoughts-concerning-education": {
+  "bytes": 1250845,
+  "chapters": 2,
+  "date": "2026-12-23",
+  "fingerprint": "1ca8247b001c878c",
+  "rel": "john-locke/some-thoughts-concerning-education",
+  "review": true,
+  "tag": "john-locke-some-thoughts-concerning-education-v1"
+ },
  "joseph-conrad-ford-madox-ford-romance": {
   "bytes": 3677934,
   "chapters": 34,
