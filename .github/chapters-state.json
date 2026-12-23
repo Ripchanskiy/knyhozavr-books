@@ -6281,6 +6281,15 @@
   "review": true,
   "tag": "john-buchan-mr-standfast-v1"
  },
+ "john-buchan-the-courts-of-the-morning": {
+  "bytes": 3544278,
+  "chapters": 39,
+  "date": "2026-12-23",
+  "fingerprint": "e0047c605bb680dd",
+  "rel": "john-buchan/the-courts-of-the-morning",
+  "review": true,
+  "tag": "john-buchan-the-courts-of-the-morning-v1"
+ },
  "john-buchan-the-powerhouse": {
   "bytes": 883765,
   "chapters": 11,
