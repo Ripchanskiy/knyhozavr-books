@@ -6,33 +6,28 @@
    "id": "james-stephens-irish-fairy-tales",
    "title": "Irish Fairy Tales",
    "author": "James Stephens",
-   "percent": 81
+   "percent": 84
   },
   {
    "id": "james-stephens-the-demi-gods",
    "title": "The Demi-Gods",
    "author": "James Stephens",
-   "percent": 74
-  },
-  {
-   "id": "james-weldon-johnson-the-autobiography-of-an-ex",
-   "title": "The Autobiography of an Ex-Colored Man",
-   "author": "James Weldon Johnson",
-   "percent": 89
+   "percent": 77
   },
   {
    "id": "jane-addams-democracy-and-social-ethics",
    "title": "Democracy and Social Ethics",
    "author": "Jane Addams",
-   "percent": 3
-  }
- ],
- "next": [
+   "percent": 16
+  },
   {
    "id": "jane-addams-twenty-years-at-hull-house",
    "title": "Twenty Years at Hull House",
-   "author": "Jane Addams"
-  },
+   "author": "Jane Addams",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "jane-austen-emma",
    "title": "Emma",
@@ -159,6 +154,6 @@
    "author": "John Dewey"
   }
  ],
- "waiting": 26,
- "generated_at": "2026-12-23T00:07:02+00:00"
+ "waiting": 25,
+ "generated_at": "2026-12-23T00:10:01+00:00"
 }
