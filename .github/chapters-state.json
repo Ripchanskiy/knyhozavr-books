@@ -6326,6 +6326,15 @@
   "review": true,
   "tag": "john-buchan-the-three-hostages-v1"
  },
+ "john-dewey-the-public-and-its-problems": {
+  "bytes": 1177144,
+  "chapters": 8,
+  "date": "2026-12-23",
+  "fingerprint": "0cba575504229ee0",
+  "rel": "john-dewey/the-public-and-its-problems",
+  "review": true,
+  "tag": "john-dewey-the-public-and-its-problems-v1"
+ },
  "joseph-conrad-ford-madox-ford-romance": {
   "bytes": 3677934,
   "chapters": 34,
