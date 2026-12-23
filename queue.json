@@ -3,41 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "jose-rizal-noli-me-tangere-charles-e-derbyshire",
-   "title": "Noli Me Tangere",
-   "author": "José Rizal",
-   "percent": 85
-  },
-  {
-   "id": "joseph-conrad-chance",
-   "title": "Chance",
-   "author": "Joseph Conrad",
-   "percent": 72
-  },
-  {
    "id": "joseph-conrad-nostromo",
    "title": "Nostromo",
    "author": "Joseph Conrad",
-   "percent": 6
+   "percent": 29
   },
   {
    "id": "joseph-conrad-short-fiction",
    "title": "Short Fiction",
    "author": "Joseph Conrad",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 8
+  },
   {
    "id": "joseph-conrad-suspense",
    "title": "Suspense",
-   "author": "Joseph Conrad"
+   "author": "Joseph Conrad",
+   "percent": 1
   },
   {
    "id": "joseph-conrad-the-arrow-of-gold",
    "title": "The Arrow of Gold",
-   "author": "Joseph Conrad"
-  },
+   "author": "Joseph Conrad",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "joseph-conrad-the-end-of-the-tether",
    "title": "The End of the Tether",
@@ -177,8 +167,18 @@
    "id": "katharine-susannah-prichard-the-black-opal",
    "title": "The Black Opal",
    "author": "Katharine Susannah Prichard"
+  },
+  {
+   "id": "knut-hamsun-growth-of-the-soil-w-w-worster",
+   "title": "Growth of the Soil",
+   "author": "Knut Hamsun"
+  },
+  {
+   "id": "l-frank-baum-dorothy-and-the-wizard-in-oz",
+   "title": "Dorothy and the Wizard in Oz",
+   "author": "L. Frank Baum"
   }
  ],
- "waiting": 41,
- "generated_at": "2026-12-23T19:33:05+00:00"
+ "waiting": 39,
+ "generated_at": "2026-12-23T20:04:03+00:00"
 }
