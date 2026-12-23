@@ -6326,6 +6326,15 @@
   "review": true,
   "tag": "john-buchan-the-three-hostages-v1"
  },
+ "john-cowper-powys-wolf-solent": {
+  "bytes": 5054036,
+  "chapters": 25,
+  "date": "2026-12-23",
+  "fingerprint": "5ae46605e9b343ee",
+  "rel": "john-cowper-powys/wolf-solent",
+  "review": true,
+  "tag": "john-cowper-powys-wolf-solent-v1"
+ },
  "john-dewey-democracy-and-education": {
   "bytes": 3240151,
   "chapters": 28,
