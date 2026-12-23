@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T13:24:02+00:00",
+ "generated_at": "2026-12-23T13:24:32+00:00",
  "books": [
+  {
+   "id": "john-rhode-the-murders-in-praed-street",
+   "version": 1,
+   "tag": "john-rhode-the-murders-in-praed-street-v1",
+   "fingerprint": "e14bf72c7dec15b9",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/john-rhode-the-murders-in-praed-street-v1",
+   "date": "2026-12-23T13:24:31Z",
+   "title": "Вбивства на Прейд-стріт",
+   "author": "Джон Род",
+   "original": "John Rhode. The Murders in Praed Street",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/john-rhode/the-murders-in-praed-street",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-rhode-the-murders-in-praed-street-v1/john-rhode-the-murders-in-praed-street.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "john-rhode-the-murders-in-praed-street.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-rhode-the-murders-in-praed-street-v1/john-rhode-the-murders-in-praed-street.uk.epub",
+     "size": 797403
+    },
+    {
+     "ext": "md",
+     "name": "john-rhode-the-murders-in-praed-street.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-rhode-the-murders-in-praed-street-v1/john-rhode-the-murders-in-praed-street.uk.md",
+     "size": 754113
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У «Вбивствах на Прейд-стріт» фігурує доктор Ланселот Прістлі, ексцентричний науковець і математик. У першій частині роману читачеві представляють околиці Прейд-стріт, її крамарів та їхні родини. Серед цих персонажів перші жертви серії шокуючих убивств, які тероризують Лондон і спантеличують поліцію. У другій частині Скотленд-Ярд звертається по допомогу до доктора Прістлі, який прагне «якоїсь захопливої проблеми, математичної чи людської». Щоб підтвердити свою теорію злочинів, доктор Прістлі інкогніто вирушає на острів Пурбек."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "john-stuart-mill-the-autobiography-of-john-stuar",
    "version": 1,
