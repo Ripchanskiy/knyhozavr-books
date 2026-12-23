@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T09:57:38+00:00",
+ "generated_at": "2026-12-23T10:02:48+00:00",
  "books": [
+  {
+   "id": "john-locke-some-thoughts-concerning-education",
+   "version": 1,
+   "tag": "john-locke-some-thoughts-concerning-education-v1",
+   "fingerprint": "1ca8247b001c878c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/john-locke-some-thoughts-concerning-education-v1",
+   "date": "2026-12-23T10:02:47Z",
+   "title": "Думки щодо виховання",
+   "author": "Джон Лок",
+   "original": "John Locke. Some Thoughts Concerning Education",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [],
+   "source": "https://standardebooks.org/ebooks/john-locke/some-thoughts-concerning-education",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-locke-some-thoughts-concerning-education-v1/john-locke-some-thoughts-concerning-education.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "john-locke-some-thoughts-concerning-education.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-locke-some-thoughts-concerning-education-v1/john-locke-some-thoughts-concerning-education.uk.epub",
+     "size": 729659
+    },
+    {
+     "ext": "md",
+     "name": "john-locke-some-thoughts-concerning-education.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-locke-some-thoughts-concerning-education-v1/john-locke-some-thoughts-concerning-education.uk.md",
+     "size": 746964
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Джон Лок, англійський філософ, якого вважають найвпливовішим мислителем епохи Просвітництва, ніколи не був одружений і не мав дітей. Попри це, в 1684 році його друзі Мері та Едвард Кларк попросили його поради щодо виховання їхнього сина. У відповідь Лок склав серію листів до них, у яких виклав свою філософію освіти.",
+    "У 1693 році, заохочений Кларками та своїм другом Вільямом Моліне, він уклав листи в єдиний трактат. Цей трактат «Деякі думки щодо виховання» став найвпливовішою працею з філософії освіти в Англії протягом понад століття, і настільки вплинув на суспільство в цілому, що деякі критики вважають його таким же важливим, як і його «Дослід про людське розуміння». «Думки» витримали щонайменше п’ятдесят три видання лише у XVIII столітті та надихнули рух за дитячу освіту, який тоді був нечуваним у Європі, що зрештою призвело до популяризації вікторіанських публічних шкіл.",
+    "У «Думках» Лок виступає за практичну освіту дитини, яка полягає в ознайомленні з іноземними мовами, делікатному введенні в такі теми, як читання та математика, через ігрові підходи, фізичній підготовці та вправах, а також риториці, усе це має подаватися компетентним і відданим учителем. Він вважав прищеплення почуття чесноти однією з найважливіших частин повної освіти.",
+    "Освіта мала здійснюватися через м’яке заохочення, зосереджене на природних інтересах дитини, і пом’якшуватися як соромом, так і почуттям благоговіння перед батьками. Він стверджує, що значну частину соціальної освіти дитина отримує в дуже юному віці від своїх однолітків і суспільства навколо них; отже, контроль суспільних впливів навколо дитини має першорядне значення. Усе це різко суперечило тодішній поширеній теорії освіти через зазубрювання, яке підкріплювалося побиттям.",
+    "Вплив «Думки про виховання» триває й донині, де його принципи та методи переймає освіта в стилі Монтессорі, а також навіть телевізійні програми, як-от «Вулиця Сезам»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "john-gay-the-beggars-opera",
    "version": 1,
