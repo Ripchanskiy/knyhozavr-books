@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "john-dos-passos-manhattan-transfer",
-   "title": "Manhattan Transfer",
-   "author": "John Dos Passos",
-   "percent": 99
-  },
-  {
    "id": "john-reed-ten-days-that-shook-the-world",
    "title": "Ten Days That Shook the World",
    "author": "John Reed",
-   "percent": 35
+   "percent": 37
   },
   {
    "id": "john-rhode-the-murders-in-praed-street",
    "title": "The Murders in Praed Street",
    "author": "John Rhode",
-   "percent": 47
+   "percent": 52
   },
   {
    "id": "john-steinbeck-cup-of-gold",
    "title": "Cup of Gold",
    "author": "John Steinbeck",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 4
+  },
   {
    "id": "john-stuart-mill-the-autobiography-of-john-stuar",
    "title": "The Autobiography of John Stuart Mill",
-   "author": "John Stuart Mill"
-  },
+   "author": "John Stuart Mill",
+   "percent": 4
+  }
+ ],
+ "next": [
   {
    "id": "john-t-mcintyre-ashton-kirk-investigator",
    "title": "Ashton-Kirk, Investigator",
@@ -177,8 +172,13 @@
    "id": "joseph-conrad-victory",
    "title": "Victory",
    "author": "Joseph Conrad"
+  },
+  {
+   "id": "joseph-jacobs-indian-fairy-tales",
+   "title": "Indian Fairy Tales",
+   "author": "Joseph Jacobs"
   }
  ],
- "waiting": 60,
- "generated_at": "2026-12-23T12:48:44+00:00"
+ "waiting": 59,
+ "generated_at": "2026-12-23T12:51:43+00:00"
 }
