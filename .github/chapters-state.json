@@ -6425,6 +6425,15 @@
   "review": true,
   "tag": "john-muir-my-first-summer-in-the-sierra-v1"
  },
+ "john-ruskin-unto-this-last": {
+  "bytes": 725191,
+  "chapters": 6,
+  "date": "2026-12-23",
+  "fingerprint": "01470775083b5ce5",
+  "rel": "john-ruskin/unto-this-last",
+  "review": true,
+  "tag": "john-ruskin-unto-this-last-v1"
+ },
  "joseph-conrad-ford-madox-ford-romance": {
   "bytes": 3677934,
   "chapters": 34,
