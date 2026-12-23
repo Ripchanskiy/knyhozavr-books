@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T02:42:02+00:00",
+ "generated_at": "2026-12-23T02:48:54+00:00",
  "books": [
+  {
+   "id": "jean-grave-moribund-society-and-anarchy-voltairi",
+   "version": 1,
+   "tag": "jean-grave-moribund-society-and-anarchy-voltairi-v1",
+   "fingerprint": "eea3af7e1c3dc225",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/jean-grave-moribund-society-and-anarchy-voltairi-v1",
+   "date": "2026-12-23T02:48:54Z",
+   "title": "Занепад суспільства й анархія",
+   "author": "Жан Ґрав",
+   "original": "Jean Grave. Moribund Society and Anarchy",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [],
+   "source": "https://standardebooks.org/ebooks/jean-grave/moribund-society-and-anarchy/voltairine-de-cleyre",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jean-grave-moribund-society-and-anarchy-voltairi-v1/jean-grave-moribund-society-and-anarchy-voltairi.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "jean-grave-moribund-society-and-anarchy-voltairi.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jean-grave-moribund-society-and-anarchy-voltairi-v1/jean-grave-moribund-society-and-anarchy-voltairi.uk.epub",
+     "size": 718942
+    },
+    {
+     "ext": "md",
+     "name": "jean-grave-moribund-society-and-anarchy-voltairi.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jean-grave-moribund-society-and-anarchy-voltairi-v1/jean-grave-moribund-society-and-anarchy-voltairi.uk.md",
+     "size": 663576
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Системна критика буржуазного суспільства «Занепадаюче суспільство й анархія» – це ґрунтовний вступ до анархістської теорії, написаний французьким анархістом Жаном Ґравом. Викладаючи аргументи на користь анархо-комунізму проти авторитарних форм людської організації, Ґрав досліджує основоположні інститути капіталістичного суспільства, такі як власність, сім’я та влада, а потім переходить до критики концепції «країни» та пов’язаних із нею практик мілітаризму, колонізації та расової ієрархії. Книга безкомпромісно виступає за революційну форму анархізму та спростовує аргументи на користь еволюційних і реформістських зусиль, спрямованих на пом’якшення соціальних проблем.",
+    "Книга широко розповсюджувалася на час її першої публікації, що зрештою призвело до ув’язнення Ґрава за «злочинними законами» («lois scélérates»), які обмежували свободу слова у Французькій Третій республіці.",
+    "Це видання «Занепадаючого суспільства й анархії» було перекладене у 1899 році Вольтаріною де Клер, відомою американською анархістською авторкою та теоретиком."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "jane-austen-emma",
    "version": 1,
