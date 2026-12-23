@@ -6,33 +6,28 @@
    "id": "joseph-conrad-nostromo",
    "title": "Nostromo",
    "author": "Joseph Conrad",
-   "percent": 76
+   "percent": 86
   },
   {
    "id": "joseph-conrad-short-fiction",
    "title": "Short Fiction",
    "author": "Joseph Conrad",
-   "percent": 23
-  },
-  {
-   "id": "joseph-conrad-suspense",
-   "title": "Suspense",
-   "author": "Joseph Conrad",
-   "percent": 84
+   "percent": 27
   },
   {
    "id": "joseph-conrad-the-arrow-of-gold",
    "title": "The Arrow of Gold",
    "author": "Joseph Conrad",
-   "percent": 68
-  }
- ],
- "next": [
+   "percent": 81
+  },
   {
    "id": "joseph-conrad-the-end-of-the-tether",
    "title": "The End of the Tether",
-   "author": "Joseph Conrad"
-  },
+   "author": "Joseph Conrad",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "joseph-conrad-the-mirror-of-the-sea",
    "title": "The Mirror of the Sea",
@@ -177,8 +172,13 @@
    "id": "l-frank-baum-dorothy-and-the-wizard-in-oz",
    "title": "Dorothy and the Wizard in Oz",
    "author": "L. Frank Baum"
+  },
+  {
+   "id": "l-frank-baum-ozma-of-oz",
+   "title": "Ozma of Oz",
+   "author": "L. Frank Baum"
   }
  ],
- "waiting": 39,
- "generated_at": "2026-12-23T21:06:17+00:00"
+ "waiting": 38,
+ "generated_at": "2026-12-23T21:19:15+00:00"
 }
