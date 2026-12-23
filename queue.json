@@ -6,38 +6,28 @@
    "id": "john-reed-ten-days-that-shook-the-world",
    "title": "Ten Days That Shook the World",
    "author": "John Reed",
-   "percent": 0
-  },
-  {
-   "id": "john-rhode-the-murders-in-praed-street",
-   "title": "The Murders in Praed Street",
-   "author": "John Rhode",
-   "percent": 83
+   "percent": 59
   },
   {
    "id": "john-steinbeck-cup-of-gold",
    "title": "Cup of Gold",
    "author": "John Steinbeck",
-   "percent": 30
+   "percent": 44
   },
-  {
-   "id": "john-stuart-mill-the-autobiography-of-john-stuar",
-   "title": "The Autobiography of John Stuart Mill",
-   "author": "John Stuart Mill",
-   "percent": 65
-  }
- ],
- "next": [
   {
    "id": "john-t-mcintyre-ashton-kirk-investigator",
    "title": "Ashton-Kirk, Investigator",
-   "author": "John T. McIntyre"
+   "author": "John T. McIntyre",
+   "percent": 1
   },
   {
    "id": "john-w-campbell-invaders-from-the-infinite",
    "title": "Invaders from the Infinite",
-   "author": "John W. Campbell"
-  },
+   "author": "John W. Campbell",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "john-w-campbell-islands-of-space",
    "title": "Islands of Space",
@@ -177,8 +167,18 @@
    "id": "joseph-jacobs-indian-fairy-tales",
    "title": "Indian Fairy Tales",
    "author": "Joseph Jacobs"
+  },
+  {
+   "id": "josephine-tey-the-man-in-the-queue",
+   "title": "The Man in the Queue",
+   "author": "Josephine Tey"
+  },
+  {
+   "id": "joshua-slocum-sailing-alone-around-the-world",
+   "title": "Sailing Alone Around the World",
+   "author": "Joshua Slocum"
   }
  ],
- "waiting": 59,
- "generated_at": "2026-12-23T13:12:49+00:00"
+ "waiting": 57,
+ "generated_at": "2026-12-23T13:24:18+00:00"
 }
