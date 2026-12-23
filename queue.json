@@ -6,33 +6,28 @@
    "id": "joseph-conrad-short-fiction",
    "title": "Short Fiction",
    "author": "Joseph Conrad",
-   "percent": 32
-  },
-  {
-   "id": "joseph-conrad-the-end-of-the-tether",
-   "title": "The End of the Tether",
-   "author": "Joseph Conrad",
-   "percent": 41
+   "percent": 39
   },
   {
    "id": "joseph-conrad-the-mirror-of-the-sea",
    "title": "The Mirror of the Sea",
    "author": "Joseph Conrad",
-   "percent": 4
+   "percent": 68
   },
   {
    "id": "joseph-conrad-the-nigger-of-the-narcissus",
    "title": "Негр із «Нарциса»",
    "author": "Joseph Conrad",
-   "percent": 4
-  }
- ],
- "next": [
+   "percent": 98
+  },
   {
    "id": "joseph-conrad-the-rescue",
    "title": "The Rescue",
-   "author": "Joseph Conrad"
-  },
+   "author": "Joseph Conrad",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "joseph-conrad-the-rover",
    "title": "The Rover",
@@ -177,8 +172,13 @@
    "id": "l-frank-baum-the-road-to-oz",
    "title": "The Road to Oz",
    "author": "L. Frank Baum"
+  },
+  {
+   "id": "l-m-montgomery-anne-of-avonlea",
+   "title": "Anne of Avonlea",
+   "author": "L. M. Montgomery"
   }
  ],
- "waiting": 36,
- "generated_at": "2026-12-23T21:38:30+00:00"
+ "waiting": 35,
+ "generated_at": "2026-12-23T22:05:40+00:00"
 }
