@@ -6362,6 +6362,15 @@
   "review": true,
   "tag": "john-dewey-the-public-and-its-problems-v1"
  },
+ "john-dos-passos-manhattan-transfer": {
+  "bytes": 2765850,
+  "chapters": 18,
+  "date": "2026-12-23",
+  "fingerprint": "6b24a573c4d44e7e",
+  "rel": "john-dos-passos/manhattan-transfer",
+  "review": true,
+  "tag": "john-dos-passos-manhattan-transfer-v1"
+ },
  "john-gay-the-beggars-opera": {
   "bytes": 506487,
   "chapters": 6,
