@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T22:18:34+00:00",
+ "generated_at": "2026-12-23T23:24:05+00:00",
  "books": [
+  {
+   "id": "joseph-conrad-the-rover",
+   "version": 1,
+   "tag": "joseph-conrad-the-rover-v1",
+   "fingerprint": "9df5ee381cd37298",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/joseph-conrad-the-rover-v1",
+   "date": "2026-12-23T23:24:05Z",
+   "title": "Мандрівник",
+   "author": "Джозеф Конрад",
+   "original": "Joseph Conrad. The Rover",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/joseph-conrad/the-rover",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-the-rover-v1/joseph-conrad-the-rover.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "joseph-conrad-the-rover.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-the-rover-v1/joseph-conrad-the-rover.uk.epub",
+     "size": 595539
+    },
+    {
+     "ext": "md",
+     "name": "joseph-conrad-the-rover.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-the-rover-v1/joseph-conrad-the-rover.uk.md",
+     "size": 808935
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Провівши життя, мандруючи далекими морями, Пейроль повертається до рідного міста на французькому узбережжі, щоб вийти на пенсію, маючи невеликий статок, здобутий піратством. Тим часом історичні події Французької революції та війни Франції з Англією змушують Пейроля переглянути своє рішення про відхід на спокій і взятися за патріотичну місію.",
+    "«Мандрівник», виданий 1923 року, — останній роман, який Конрад завершив перед смертю в 1924 році. Книга частково є переказом міфу про Аціса й Галатею та була екранізована 1967 року. Епіграф, узятий із поеми Спенсера «Королева фей», згодом став епітафією Конрада."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "joseph-conrad-the-mirror-of-the-sea",
    "version": 1,
