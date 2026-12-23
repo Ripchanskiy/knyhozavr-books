@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T12:17:35+00:00",
+ "generated_at": "2026-12-23T12:29:00+00:00",
  "books": [
+  {
+   "id": "john-cowper-powys-wolf-solent",
+   "version": 1,
+   "tag": "john-cowper-powys-wolf-solent-v1",
+   "fingerprint": "5ae46605e9b343ee",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/john-cowper-powys-wolf-solent-v1",
+   "date": "2026-12-23T12:29:00Z",
+   "title": "Вовк Солент",
+   "author": "Джон Каупер Павіс",
+   "original": "John Cowper Powys. Wolf Solent",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/john-cowper-powys/wolf-solent",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-cowper-powys-wolf-solent-v1/john-cowper-powys-wolf-solent.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "john-cowper-powys-wolf-solent.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-cowper-powys-wolf-solent-v1/john-cowper-powys-wolf-solent.uk.epub",
+     "size": 1030541
+    },
+    {
+     "ext": "md",
+     "name": "john-cowper-powys-wolf-solent.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-cowper-powys-wolf-solent-v1/john-cowper-powys-wolf-solent.uk.md",
+     "size": 2471015
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Вовк Солент — перший з чотирьох вессекських романів Джона Каупера Повіса, що ґрунтуються на вигаданій південно-західній Англії за зразком Томаса Гарді. Головний герой, переживши нервовий зрив, втрачає роботу та їде до маленького містечка Рамсґард, щоб займатися літературною працею для місцевого сквайра. Там він вступає у стосунки з двома жінками: Ґердою, яка проста й близька до природи, та Крісті, яка складніша й інтелектуальніша.",
+    "Роман дуже самозаглиблений. Ми спостерігаємо за внутрішніми думками Вовка, коли він намагається зрозуміти свою таємну «міфологію» або «життєву ілюзію», що ґрунтується на його уявленні про внутрішню боротьбу добра зі злом. Коли на поверхню спливають різні приховані таємниці, деякі з яких стосуються його власної родини, Вовк намагається розібратися у своїх стосунках і сумнівається у власних пориваннях, відчуваючи, що виживання його «життєвої ілюзії» під загрозою.",
+    "Роман мав дуже схвальні відгуки після публікації та вважається літературним шедевром, незважаючи на його дивну маловідомість. Письменник Саймон Геффер назвав «Вовка Солента» «найкращим романом англійця у XX столітті»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "john-meade-falkner-the-nebuly-coat",
    "version": 1,
