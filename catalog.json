@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T00:06:47+00:00",
+ "generated_at": "2026-12-23T00:09:48+00:00",
  "books": [
+  {
+   "id": "james-weldon-johnson-the-autobiography-of-an-ex",
+   "version": 1,
+   "tag": "james-weldon-johnson-the-autobiography-of-an-ex-v1",
+   "fingerprint": "068563619e09b5f2",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/james-weldon-johnson-the-autobiography-of-an-ex-v1",
+   "date": "2026-12-23T00:09:48Z",
+   "title": "Автобіографія колишнього кольорового",
+   "author": "Джеймс Велдон Джонсон",
+   "original": "James Weldon Johnson. The Autobiography of an Ex-Colored Man",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/james-weldon-johnson/the-autobiography-of-an-ex-colored-man",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-weldon-johnson-the-autobiography-of-an-ex-v1/james-weldon-johnson-the-autobiography-of-an-ex.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "james-weldon-johnson-the-autobiography-of-an-ex.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-weldon-johnson-the-autobiography-of-an-ex-v1/james-weldon-johnson-the-autobiography-of-an-ex.uk.epub",
+     "size": 1167112
+    },
+    {
+     "ext": "md",
+     "name": "james-weldon-johnson-the-autobiography-of-an-ex.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-weldon-johnson-the-autobiography-of-an-ex-v1/james-weldon-johnson-the-autobiography-of-an-ex.uk.md",
+     "size": 487769
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Головний герой цієї вигаданої автобіографії бореться з проблемою раси в Америці з позиції людини, яка дізнається, що її вважають чорношкірою, але водночас може видавати себе за білу, якщо захоче. Його особисті амбіції та расова нерішучість роблять його таким собі американським Гамлетом: згубленим нерішучістю. Чи стане він «гордістю своєї раси», розвиваючи афроамериканську спадщину, яку він любить і цінує, попри вороже ставлення культури, чи відступить у посередність безпечного, білого, середньокласового сімейного життя?",
+    "По дорозі він ділиться своїми проникливими спостереженнями про расові відносини на американській півночі та півдні, про «масонство» підпільної чорноамериканської культури, про богемну джазову субкультуру, що зароджується в Нью-Йорку, а також про традиції афроамериканської релігійної музики та ораторського мистецтва."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "james-stephens-the-crock-of-gold",
    "version": 1,
