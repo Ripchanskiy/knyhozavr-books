@@ -6,33 +6,28 @@
    "id": "john-cowper-powys-wolf-solent",
    "title": "Wolf Solent",
    "author": "John Cowper Powys",
-   "percent": 50
+   "percent": 66
   },
   {
    "id": "john-dos-passos-manhattan-transfer",
    "title": "Manhattan Transfer",
    "author": "John Dos Passos",
-   "percent": 22
-  },
-  {
-   "id": "john-maynard-keynes-the-economic-consequences-of",
-   "title": "The Economic Consequences of the Peace",
-   "author": "John Maynard Keynes",
-   "percent": 11
+   "percent": 44
   },
   {
    "id": "john-meade-falkner-moonfleet",
    "title": "Moonfleet",
    "author": "John Meade Falkner",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 95
+  },
   {
    "id": "john-meade-falkner-the-lost-stradivarius",
    "title": "The Lost Stradivarius",
-   "author": "John Meade Falkner"
-  },
+   "author": "John Meade Falkner",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "john-meade-falkner-the-nebuly-coat",
    "title": "The Nebuly Coat",
@@ -177,8 +172,13 @@
    "id": "joseph-conrad-the-mirror-of-the-sea",
    "title": "The Mirror of the Sea",
    "author": "Joseph Conrad"
+  },
+  {
+   "id": "joseph-conrad-the-nigger-of-the-narcissus",
+   "title": "Негр із «Нарциса»",
+   "author": "Joseph Conrad"
   }
  ],
- "waiting": 67,
- "generated_at": "2026-12-23T10:03:02+00:00"
+ "waiting": 66,
+ "generated_at": "2026-12-23T10:49:51+00:00"
 }
