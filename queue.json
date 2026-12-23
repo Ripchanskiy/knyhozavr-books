@@ -6,33 +6,28 @@
    "id": "john-cowper-powys-wolf-solent",
    "title": "Wolf Solent",
    "author": "John Cowper Powys",
-   "percent": 35
-  },
-  {
-   "id": "john-dewey-democracy-and-education",
-   "title": "Democracy and Education",
-   "author": "John Dewey",
-   "percent": 87
+   "percent": 39
   },
   {
    "id": "john-dos-passos-manhattan-transfer",
    "title": "Manhattan Transfer",
    "author": "John Dos Passos",
-   "percent": 4
+   "percent": 7
   },
   {
    "id": "john-gay-the-beggars-opera",
    "title": "The Beggar’s Opera",
    "author": "John Gay",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 22
+  },
   {
    "id": "john-locke-some-thoughts-concerning-education",
    "title": "Some Thoughts Concerning Education",
-   "author": "John Locke"
-  },
+   "author": "John Locke",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "john-maynard-keynes-the-economic-consequences-of",
    "title": "The Economic Consequences of the Peace",
@@ -177,8 +172,13 @@
    "id": "joseph-conrad-suspense",
    "title": "Suspense",
    "author": "Joseph Conrad"
+  },
+  {
+   "id": "joseph-conrad-the-arrow-of-gold",
+   "title": "The Arrow of Gold",
+   "author": "Joseph Conrad"
   }
  ],
- "waiting": 40,
- "generated_at": "2026-12-23T09:20:02+00:00"
+ "waiting": 56,
+ "generated_at": "2026-12-23T09:29:11+00:00"
 }
