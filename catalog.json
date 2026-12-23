@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T06:33:02+00:00",
+ "generated_at": "2026-12-23T06:58:21+00:00",
  "books": [
+  {
+   "id": "john-buchan-mr-standfast",
+   "version": 1,
+   "tag": "john-buchan-mr-standfast-v1",
+   "fingerprint": "388199e4b87f91c6",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/john-buchan-mr-standfast-v1",
+   "date": "2026-12-23T06:58:21Z",
+   "title": "Містер Незламний",
+   "author": "Джон Б’юкен",
+   "original": "John Buchan. Mr. Standfast",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/john-buchan/mr-standfast",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-buchan-mr-standfast-v1/john-buchan-mr-standfast.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "john-buchan-mr-standfast.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-buchan-mr-standfast-v1/john-buchan-mr-standfast.uk.epub",
+     "size": 763056
+    },
+    {
+     "ext": "md",
+     "name": "john-buchan-mr-standfast.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-buchan-mr-standfast-v1/john-buchan-mr-standfast.uk.md",
+     "size": 1188179
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Опублікований 1919 року, «Містер Стендфаст» — це трилер, дія якого відбувається в другій половині Першої світової війни та є третьою книгою Джона Б’юкена з Річардом Геннеєм у головній ролі.",
+    "Річарда Геннея відкликають із Франції, щоб він узяв участь у секретній місії: пошуку німецького агента. Генней перевдягається пацифістом і подорожує Англією та Шотландією, щоб вистежити шпигуна, який перебуває в центрі мережі німецьких агентів, що зливають інформацію про воєнні плани. Він сподівається проникнути в цю мережу та передати Німеччині дезінформацію. Його шлях пролягає від Глазго до Скай, далі в Швейцарські Альпи, а звідти — на Західний фронт.",
+    "У ході своєї роботи він знову зустрічається з Пітером Пінааром і Джоном Бленкіроном, які також з’являються в «Зеленому плащі», а також із сером Вальтером Буллівантом, його зв’язковим із Міністерства закордонних справ із «Тридцяти дев’яти сходинок».",
+    "Назва роману походить від персонажа «Подорожі пілігрима» Джона Буньяна, на який у книзі є чимало посилань, зокрема й як на шифрувальник, який Генней використовує для розшифрування повідомлень від своїх союзників.",
+    "Книга завершується захопливим описом деяких останніх битв Першої світової війни між Великою Британією та Німеччиною на сході Франції."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "john-buchan-midwinter",
    "version": 1,
