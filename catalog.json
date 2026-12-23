@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T10:52:19+00:00",
+ "generated_at": "2026-12-23T11:15:47+00:00",
  "books": [
+  {
+   "id": "john-meade-falkner-the-lost-stradivarius",
+   "version": 1,
+   "tag": "john-meade-falkner-the-lost-stradivarius-v1",
+   "fingerprint": "37753b6a0c579b79",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/john-meade-falkner-the-lost-stradivarius-v1",
+   "date": "2026-12-23T11:15:46Z",
+   "title": "Загублений Страдіварі",
+   "author": "Джон Мід Фолкнер",
+   "original": "John Meade Falkner. The Lost Stradivarius",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/john-meade-falkner/the-lost-stradivarius",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-meade-falkner-the-lost-stradivarius-v1/john-meade-falkner-the-lost-stradivarius.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "john-meade-falkner-the-lost-stradivarius.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-meade-falkner-the-lost-stradivarius-v1/john-meade-falkner-the-lost-stradivarius.uk.epub",
+     "size": 541315
+    },
+    {
+     "ext": "md",
+     "name": "john-meade-falkner-the-lost-stradivarius.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-meade-falkner-the-lost-stradivarius-v1/john-meade-falkner-the-lost-stradivarius.uk.md",
+     "size": 470232
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Джон Мід Фолкнер опублікував свій перший роман «Загублений Страдіварі» 1896 року. Дія розгортається в аристократичному середовищі, подібному до того, в якому виріс сам Фолкнер, і спочатку сюжет тісно перегукується з його власною історією — про молодого чоловіка, який навчається в Оксфорді, — перш ніж повернути в бік надприродного. Звідти він дедалі глибше занурюється в давнє богохульство та нове божевілля.",
+    "«Загублений Страдіварі» став дебютом помітної постаті в британському літературному середовищі кінця століття, вплинувши на таких митців, як М. Р. Джеймс і Дороті Л. Сейєрс."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "john-meade-falkner-moonfleet",
    "version": 1,
