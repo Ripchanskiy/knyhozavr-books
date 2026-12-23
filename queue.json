@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "jose-rizal-el-filibusterismo-charles-e-derbyshir",
-   "title": "El Filibusterismo",
-   "author": "José Rizal",
-   "percent": 95
-  },
-  {
    "id": "jose-rizal-noli-me-tangere-charles-e-derbyshire",
    "title": "Noli Me Tangere",
    "author": "José Rizal",
-   "percent": 47
+   "percent": 50
   },
   {
    "id": "joseph-conrad-an-outcast-of-the-islands",
    "title": "An Outcast of the Islands",
    "author": "Joseph Conrad",
-   "percent": 17
+   "percent": 24
   },
   {
    "id": "joseph-conrad-chance",
    "title": "Chance",
    "author": "Joseph Conrad",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 7
+  },
   {
    "id": "joseph-conrad-lord-jim",
    "title": "Lord Jim",
-   "author": "Joseph Conrad"
-  },
+   "author": "Joseph Conrad",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "joseph-conrad-nostromo",
    "title": "Nostromo",
@@ -177,8 +172,13 @@
    "id": "jules-verne-topsy-turvy-j-g-ogilvie",
    "title": "Topsy-Turvy",
    "author": "Jules Verne"
+  },
+  {
+   "id": "julia-peterkin-scarlet-sister-mary",
+   "title": "Scarlet Sister Mary",
+   "author": "Julia Peterkin"
   }
  ],
- "waiting": 44,
- "generated_at": "2026-12-23T18:12:53+00:00"
+ "waiting": 43,
+ "generated_at": "2026-12-23T18:19:24+00:00"
 }
