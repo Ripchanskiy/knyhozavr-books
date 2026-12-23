@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T17:55:21+00:00",
+ "generated_at": "2026-12-23T18:12:37+00:00",
  "books": [
+  {
+   "id": "joseph-conrad-almayers-folly",
+   "version": 1,
+   "tag": "joseph-conrad-almayers-folly-v1",
+   "fingerprint": "35645a5e9c1a58fa",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/joseph-conrad-almayers-folly-v1",
+   "date": "2026-12-23T18:12:37Z",
+   "title": "Забаганка Альмаєра",
+   "author": "Джозеф Конрад",
+   "original": "Joseph Conrad. Almayer’s Folly",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/joseph-conrad/almayers-folly",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-almayers-folly-v1/joseph-conrad-almayers-folly.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "joseph-conrad-almayers-folly.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-almayers-folly-v1/joseph-conrad-almayers-folly.uk.epub",
+     "size": 1047028
+    },
+    {
+     "ext": "md",
+     "name": "joseph-conrad-almayers-folly.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-almayers-folly-v1/joseph-conrad-almayers-folly.uk.md",
+     "size": 609666
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Каспар Альмаєр — голландський торговець, чия кар’єра зайшла в глухий кут. Він опиняється в прирічковому селі в джунглях Східного Борнео зі своєю відчуженою малайською дружиною, їхньою вродливою донькою Ніною та розкішним, але недобудованим будинком, який у селі прозвали «Альмаєровою дурістю». Каспар мріє розбагатіти настільки, щоб вирватися з цього глухого села й відвезти Ніну до Європи. Чутки про поклади золота в глибині джунглів переконують його, що він близький до здійснення цієї мрії, і з прибуттям сина раджі, який готовий приєднатися до Каспарової афери швидкого збагачення, сюжет починає розгортатися.",
+    "«Альмаєрова дурість» примітна тим, що є першим романом Джозефа Конрада, опублікованим у 1895 році після шести років нерегулярного писання й лише через рік після завершення його морської кар’єри. Для цієї книги Юзеф Конрад Коженьовський узяв собі псевдонім, під яким згодом став відомий як майстер англійської мови. Книга базується на досвіді Конрада як моряка в британському торговельному флоті та його подорожах до Індонезії. Як головний персонаж книги, так і прирічкове село мають свої реальні прототипи. Хоча критики стверджують, що «Альмаєрова дурість» не така хороша, як більш відомі твори Конрада, книга порушує теми, до яких він часто повертається у своїй письменницькій кар’єрі, зокрема колоніалізм, зіткнення Сходу й Заходу та панівні сили Природи."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "jorge-isaacs-maria-rollo-ogden",
    "version": 1,
