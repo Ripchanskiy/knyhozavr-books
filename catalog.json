@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T23:24:05+00:00",
+ "generated_at": "2026-12-23T23:51:03+00:00",
  "books": [
+  {
+   "id": "joseph-conrad-the-secret-agent",
+   "version": 1,
+   "tag": "joseph-conrad-the-secret-agent-v1",
+   "fingerprint": "18403ef4e0f0e8b1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/joseph-conrad-the-secret-agent-v1",
+   "date": "2026-12-23T23:51:02Z",
+   "title": "Таємний агент",
+   "author": "Джозеф Конрад",
+   "original": "Joseph Conrad. The Secret Agent",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/joseph-conrad/the-secret-agent",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-the-secret-agent-v1/joseph-conrad-the-secret-agent.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "joseph-conrad-the-secret-agent.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-the-secret-agent-v1/joseph-conrad-the-secret-agent.uk.epub",
+     "size": 806139
+    },
+    {
+     "ext": "md",
+     "name": "joseph-conrad-the-secret-agent.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-the-secret-agent-v1/joseph-conrad-the-secret-agent.uk.md",
+     "size": 914742
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Дія відбувається в Лондоні, а час – кінець 1800-х років. Містер Верлок видається непримітним власником крамнички дрібничок, але насправді він – шпигун неназваної країни. Коли його викликають до керівництва і наказують закласти бомбу, щоб посіяти неспокій в англійській політиці та суспільстві, він опиняється в більш ніж незручному становищі.",
+    "Дія роману Конрада розгортається на тлі вибуху в Гринвіцькій обсерваторії, коли анархіст безуспішно спробував підірвати бомбу біля будівлі. Терористична активність зростала, і Конрад використовує страх та невизначеність того часу, щоб дослідити значення обов’язку та зла, а також вплив політики й політичних рухів на терористичне насильство.",
+    "«Таємний агент» вважається одним із найкращих романів Конрада, а сучасні критики хвалять його пророче передбачення політики та суспільства ХХ століття."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "joseph-conrad-the-rover",
    "version": 1,
