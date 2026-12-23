@@ -6326,6 +6326,15 @@
   "review": true,
   "tag": "john-buchan-the-three-hostages-v1"
  },
+ "john-dewey-democracy-and-education": {
+  "bytes": 3240151,
+  "chapters": 28,
+  "date": "2026-12-23",
+  "fingerprint": "c95593bbdc981ef9",
+  "rel": "john-dewey/democracy-and-education",
+  "review": true,
+  "tag": "john-dewey-democracy-and-education-v1"
+ },
  "john-dewey-human-nature-and-conduct": {
   "bytes": 2393915,
   "chapters": 29,

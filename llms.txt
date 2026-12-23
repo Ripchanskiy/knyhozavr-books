@@ -6,7 +6,7 @@
 
 Free Ukrainian translations of public-domain classics: read online by chapter or download EPUB/Markdown.
 
-- Книжок: 715, авторів: 293; оновлено 2026-12-23.
+- Книжок: 716, авторів: 293; оновлено 2026-12-23.
 - Переклад машинний (MamayLM, модель для української від INSAIT). Біля кожної книжки сказано, чи її вже
   повністю вичитали люди; кожна нова версія містить схвалені правки.
 - Оригінали в суспільному надбанні; переклади вільні (CC0), їх можна читати, копіювати й поширювати.
@@ -720,6 +720,7 @@ Free Ukrainian translations of public-domain classics: read online by chapter or
 
 ### [Джон Дьюї](https://knyhozavr.org/john-dewey/)
 
+- [Демократія і виховання](https://knyhozavr.org/john-dewey/democracy-and-education/): оригінал: John Dewey. Democracy and Education; філософія; читати онлайн: 28 розд.; машинний переклад
 - [Людська природа і поведінка](https://knyhozavr.org/john-dewey/human-nature-and-conduct/): оригінал: John Dewey. Human Nature and Conduct; нон-фікшн; читати онлайн: 29 розд.; машинний переклад
 - [Суспільство та його проблеми](https://knyhozavr.org/john-dewey/the-public-and-its-problems/): оригінал: John Dewey. The Public and Its Problems; нон-фікшн; читати онлайн: 8 розд.; машинний переклад
 
