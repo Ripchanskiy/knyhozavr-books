@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T14:45:47+00:00",
+ "generated_at": "2026-12-23T15:38:05+00:00",
  "books": [
+  {
+   "id": "john-w-campbell-the-black-star-passes",
+   "version": 1,
+   "tag": "john-w-campbell-the-black-star-passes-v1",
+   "fingerprint": "b64c298e7c831cb5",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/john-w-campbell-the-black-star-passes-v1",
+   "date": "2026-12-23T15:38:05Z",
+   "title": "Чорна зірка згасає",
+   "author": "Джон В. Кемпбелл",
+   "original": "John W. Campbell. The Black Star Passes",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/john-w-campbell/the-black-star-passes",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-w-campbell-the-black-star-passes-v1/john-w-campbell-the-black-star-passes.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "john-w-campbell-the-black-star-passes.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-w-campbell-the-black-star-passes-v1/john-w-campbell-the-black-star-passes.uk.epub",
+     "size": 605306
+    },
+    {
+     "ext": "md",
+     "name": "john-w-campbell-the-black-star-passes.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-w-campbell-the-black-star-passes-v1/john-w-campbell-the-black-star-passes.uk.md",
+     "size": 763071
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У 2126 році вчені Аркот і Морі женуться за небесним піратом і винаходять технологію для подорожей у космосі. У другій історії герої вирушають на Венеру та встановлюють перший контакт з інопланетною расою. Насамкінець вони повинні захистити сонячну систему від загарбників, чия власна зірка давно згасла.",
+    "Спочатку опубліковані окремо як «Піратство за краще» у червневому номері журналу Amazing Stories за 1930 рік, «Солярит» у листопадовому номері Amazing Stories за 1930 рік та «Чорна зірка проходить» у осінньому номері Amazing Stories Quarterly за 1930 рік, ці три повісті були відредаговані та зібрані в цьому томі у 1953 році.",
+    "Це перша книга з трилогії Джона В. Кемпбелла про Аркота, Морі та Вейда. Найбільш відомий як редактор журналу Astounding Science Fiction and Fact, який відкрив світу Айзека Азімова, Роберта Гайнлайна та багатьох інших видатних авторів наукової фантастики, Кемпбелл також є автором відомої повісті «Хто там?», яка була екранізована Джоном Карпентером у 1982 році під назвою «Щось»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "john-william-polidori-the-vampire",
    "version": 1,
