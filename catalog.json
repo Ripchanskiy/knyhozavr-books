@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T09:19:47+00:00",
+ "generated_at": "2026-12-23T09:28:55+00:00",
  "books": [
+  {
+   "id": "john-dewey-democracy-and-education",
+   "version": 1,
+   "tag": "john-dewey-democracy-and-education-v1",
+   "fingerprint": "c95593bbdc981ef9",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/john-dewey-democracy-and-education-v1",
+   "date": "2026-12-23T09:28:55Z",
+   "title": "Демократія і виховання",
+   "author": "Джон Дьюї",
+   "original": "John Dewey. Democracy and Education",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Філософія"
+   ],
+   "source": "https://standardebooks.org/ebooks/john-dewey/democracy-and-education",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-dewey-democracy-and-education-v1/john-dewey-democracy-and-education.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "john-dewey-democracy-and-education.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-dewey-democracy-and-education-v1/john-dewey-democracy-and-education.uk.epub",
+     "size": 899498
+    },
+    {
+     "ext": "md",
+     "name": "john-dewey-democracy-and-education.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-dewey-democracy-and-education-v1/john-dewey-democracy-and-education.uk.md",
+     "size": 1428932
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Життя — це зростання. Тому освіта є такою ж необхідною для людського життя, як і саме зростання, адже вона сприяє розвитку в особистості здатності до самовдосконалення. Саме цю теорію висловлює Джон Дьюї у цьому критичному огляді філософії освіти. Упродовж усієї праці Дьюї простежує цілі освіти до їхніх філософських та історичних основ і пояснює, як різні цілі можуть призвести до того, що учні здобуватимуть не лише різний рівень знань, а й різні моральні цінності. Цінності, яких навчають учнів, можуть бути виражені явно або приховано, але вони впливають на суспільство. Дьюї стверджує, що певні цінності більше сприяють справді демократичному суспільству, і що хороша система освіти має бути розроблена таким чином, щоб заохочувати саме ці цінності.",
+    "Зокрема, Дьюї критикує школи, які надмірно покладаються на тестування та заучування. Він стверджує, що такий тип освіти є результатом дуалізму, який розглядає практику як протилежну та нижчу за теорію. Освіта, що залежить від суворої дисципліни та конформізму, породжує суспільство, яке є конформістським, з низькою ініціативністю та покірним владі. Краща система дозволила б учням мати певний рівень свободи у визначенні власних відповідних проєктів, які вчителі могли б спрямовувати таким чином, щоб забезпечити засвоєння учнями основних навичок, таких як грамотність, арифметика та природничі науки, через практичне застосування. Така інтерактивна освіта також була б способом для учнів з різного походження взаємодіяти між собою. Це має позитивний ефект руйнування класових бар’єрів і побудови більш емпатичного суспільства.",
+    "Хоча ця праця була написана понад сто років тому, багато тем і проблем, порушених Дьюї, можна знайти в сучасній критиці освітньої системи. Окрім критики надмірної залежності від тестування, Дьюї ставить під сумнів надмірну спеціалізацію, викладання абстракцій замість застосувань, а також брак часу, приділеного розвитку навичок, які можна використовувати поза школою."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "john-dewey-human-nature-and-conduct",
    "version": 1,
