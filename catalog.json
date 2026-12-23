@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T20:03:43+00:00",
+ "generated_at": "2026-12-23T20:04:14+00:00",
  "books": [
+  {
+   "id": "joseph-conrad-chance",
+   "version": 1,
+   "tag": "joseph-conrad-chance-v1",
+   "fingerprint": "a4ecd8c0e37b3a2f",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/joseph-conrad-chance-v1",
+   "date": "2026-12-23T20:04:14Z",
+   "title": "Випадок",
+   "author": "Джозеф Конрад",
+   "original": "Joseph Conrad. Chance",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Любовний роман",
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/joseph-conrad/chance",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-chance-v1/joseph-conrad-chance.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "joseph-conrad-chance.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-chance-v1/joseph-conrad-chance.uk.epub",
+     "size": 803871
+    },
+    {
+     "ext": "md",
+     "name": "joseph-conrad-chance.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-chance-v1/joseph-conrad-chance.uk.md",
+     "size": 1315884
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Флора де Барраль — дочка успішного банкіра. Коли його судять і визнають винним у шахрайстві, її заможне життя перетворюється на жалюгідне. Опинившись на межі самогубства, вона зустрічає старшого морського капітана і виходить за нього заміж як за спосіб втечі. Про її драматичне життя розповідають кілька персонажів, але здебільшого Марлоу, улюблений оповідач Конрада, що часто з’являється в його творах.",
+    "«Шанс», що друкувався частинами у 1912 році та вийшов окремою книгою наступного, — єдиний роман Конрада з головною героїнею-жінкою. Це також був його перший комерційно успішний роман, попри складну наративну структуру."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "jose-rizal-noli-me-tangere-charles-e-derbyshire",
    "version": 1,
