@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "john-cowper-powys-wolf-solent",
-   "title": "Wolf Solent",
-   "author": "John Cowper Powys",
-   "percent": 97
-  },
-  {
    "id": "john-dos-passos-manhattan-transfer",
    "title": "Manhattan Transfer",
    "author": "John Dos Passos",
-   "percent": 85
+   "percent": 90
   },
   {
    "id": "john-reed-ten-days-that-shook-the-world",
    "title": "Ten Days That Shook the World",
    "author": "John Reed",
-   "percent": 16
+   "percent": 23
   },
   {
    "id": "john-rhode-the-murders-in-praed-street",
    "title": "The Murders in Praed Street",
    "author": "John Rhode",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 18
+  },
   {
    "id": "john-ruskin-unto-this-last",
    "title": "Unto This Last",
-   "author": "John Ruskin"
-  },
+   "author": "John Ruskin",
+   "percent": 7
+  }
+ ],
+ "next": [
   {
    "id": "john-steinbeck-cup-of-gold",
    "title": "Cup of Gold",
@@ -177,8 +172,13 @@
    "id": "joseph-conrad-the-shadow-line",
    "title": "The Shadow Line",
    "author": "Joseph Conrad"
+  },
+  {
+   "id": "joseph-conrad-under-western-eyes",
+   "title": "Under Western Eyes",
+   "author": "Joseph Conrad"
   }
  ],
- "waiting": 62,
- "generated_at": "2026-12-23T12:17:54+00:00"
+ "waiting": 61,
+ "generated_at": "2026-12-23T12:29:17+00:00"
 }
