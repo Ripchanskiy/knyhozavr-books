@@ -6434,6 +6434,15 @@
   "review": true,
   "tag": "john-muir-my-first-summer-in-the-sierra-v1"
  },
+ "john-reed-ten-days-that-shook-the-world": {
+  "bytes": 3085472,
+  "chapters": 28,
+  "date": "2026-12-23",
+  "fingerprint": "fe6566eb92d27c83",
+  "rel": "john-reed/ten-days-that-shook-the-world",
+  "review": true,
+  "tag": "john-reed-ten-days-that-shook-the-world-v1"
+ },
  "john-rhode-the-murders-in-praed-street": {
   "bytes": 2041954,
   "chapters": 23,
