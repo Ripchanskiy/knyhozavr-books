@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T00:29:36+00:00",
+ "generated_at": "2026-12-23T00:30:16+00:00",
  "books": [
+  {
+   "id": "james-stephens-the-demi-gods",
+   "version": 1,
+   "tag": "james-stephens-the-demi-gods-v1",
+   "fingerprint": "96d916218cb16872",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/james-stephens-the-demi-gods-v1",
+   "date": "2026-12-23T00:30:15Z",
+   "title": "Напівбоги",
+   "author": "Джеймс Стівенс",
+   "original": "James Stephens. The Demi-Gods",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/james-stephens/the-demi-gods",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-stephens-the-demi-gods-v1/james-stephens-the-demi-gods.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "james-stephens-the-demi-gods.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-stephens-the-demi-gods-v1/james-stephens-the-demi-gods.uk.epub",
+     "size": 966099
+    },
+    {
+     "ext": "md",
+     "name": "james-stephens-the-demi-gods.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/james-stephens-the-demi-gods-v1/james-stephens-the-demi-gods.uk.md",
+     "size": 422519
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Петсі Мак Канн проводить дні, блукаючи сільською Ірландією зі своєю дочкою Мері Мак Канн та їхнім віслюком. Вони розбивають табір на ніч і здивовані появою трьох напівбогів. Напівбоги, незнайомі з людством і потребують настанови, вирішують піти за Мак Каннами. Група починає свою пригоду звивистими ірландськими дорогами, зустрічаючи місцевих жителів — кожного зі своєю історією.",
+    "У «Напівбогах» Джеймс Стівенс запрошує нас у подорож оповідей, переплітаючи потойбічні та буденні історії про кохання, гармонію та матеріалізм. Декілька його оповідань черпають натхнення з ірландського фольклору та міфології.",
+    "Роман було опубліковано 1914 року, після виходу 1912 року найуспішнішої комерційно роботи Стівенса «Золотий горщик»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "james-stephens-irish-fairy-tales",
    "version": 1,
