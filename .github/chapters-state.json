@@ -6704,6 +6704,15 @@
   "review": true,
   "tag": "joseph-conrad-the-nigger-of-the-narcissus-v1"
  },
+ "joseph-conrad-the-rover": {
+  "bytes": 1884483,
+  "chapters": 16,
+  "date": "2026-12-23",
+  "fingerprint": "9df5ee381cd37298",
+  "rel": "joseph-conrad/the-rover",
+  "review": true,
+  "tag": "joseph-conrad-the-rover-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
