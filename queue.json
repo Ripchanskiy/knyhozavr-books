@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "jorge-isaacs-maria-rollo-ogden",
-   "title": "María",
-   "author": "Jorge Isaacs",
-   "percent": 70
-  },
-  {
    "id": "jose-rizal-el-filibusterismo-charles-e-derbyshir",
    "title": "El Filibusterismo",
    "author": "José Rizal",
-   "percent": 54
+   "percent": 82
   },
   {
    "id": "jose-rizal-noli-me-tangere-charles-e-derbyshire",
    "title": "Noli Me Tangere",
    "author": "José Rizal",
-   "percent": 21
+   "percent": 39
   },
   {
    "id": "joseph-conrad-almayers-folly",
    "title": "Almayer’s Folly",
    "author": "Joseph Conrad",
+   "percent": 69
+  },
+  {
+   "id": "joseph-conrad-an-outcast-of-the-islands",
+   "title": "An Outcast of the Islands",
+   "author": "Joseph Conrad",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "joseph-conrad-an-outcast-of-the-islands",
-   "title": "An Outcast of the Islands",
-   "author": "Joseph Conrad"
-  },
   {
    "id": "joseph-conrad-chance",
    "title": "Chance",
@@ -177,8 +172,13 @@
    "id": "jules-verne-the-survivors-of-the-chancellor-elle",
    "title": "The Survivors of the Chancellor",
    "author": "Jules Verne"
+  },
+  {
+   "id": "jules-verne-ticket-no-9672-laura-e-kendall",
+   "title": "Ticket No. 9672",
+   "author": "Jules Verne"
   }
  ],
- "waiting": 46,
- "generated_at": "2026-12-23T17:18:13+00:00"
+ "waiting": 45,
+ "generated_at": "2026-12-23T17:55:37+00:00"
 }
