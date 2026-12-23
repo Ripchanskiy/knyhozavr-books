@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T03:34:42+00:00",
+ "generated_at": "2026-12-23T04:02:32+00:00",
  "books": [
+  {
+   "id": "jessie-redmon-fauset-plum-bun",
+   "version": 1,
+   "tag": "jessie-redmon-fauset-plum-bun-v1",
+   "fingerprint": "3837c76ab0c92b8a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/jessie-redmon-fauset-plum-bun-v1",
+   "date": "2026-12-23T04:02:31Z",
+   "title": "Пумпун",
+   "author": "Джессі Редмон Фосет",
+   "original": "Jessie Redmon Fauset. Plum Bun",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/jessie-redmon-fauset/plum-bun",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jessie-redmon-fauset-plum-bun-v1/jessie-redmon-fauset-plum-bun.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "jessie-redmon-fauset-plum-bun.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jessie-redmon-fauset-plum-bun-v1/jessie-redmon-fauset-plum-bun.uk.epub",
+     "size": 685806
+    },
+    {
+     "ext": "md",
+     "name": "jessie-redmon-fauset-plum-bun.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jessie-redmon-fauset-plum-bun-v1/jessie-redmon-fauset-plum-bun.uk.md",
+     "size": 922089
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Анджела та Вірджинія Мюррей — сестри, виховані в афроамериканській родині у Філадельфії. На відміну від Вірджинії, Анджела успадкувала світлий колір шкіри від своєї матері Метті, що дає їй змогу «видавати себе за білу» в публічних місцях. Незабаром після того, як сестри Мюррей досягають повноліття, помирають їхні батьки, залишивши дітям свій будинок. Сподіваючись просунутися в мистецькій кар’єрі, Анджела вирішує продати свою частку в будинку Вірджинії та переїхати до Нью-Йорка, де вона може видавати себе за білу жінку в повсякденному житті. Змінивши ім’я на «Анжель Морі», Анджела вплутується в низку романів, водночас створюючи розлад із сестрою через свою егоїстичну поведінку.",
+    "«Сливовий пудинг», другий роман Джессі Редмон Фосет, досліджує напругу між расовою ідентичністю та особистими амбіціями, особливо в контексті гендеру та соціального класу. Опублікований за рік до новели Нелли Ларсен «Видаючи себе за іншу», «Сливовий пудинг» став одним із перших літературних творів, що досліджували «видавання себе за іншу» з жіночої перспективи."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "jean-toomer-cane",
    "version": 1,
