@@ -6263,6 +6263,15 @@
   "review": true,
   "tag": "john-buchan-huntingtower-v1"
  },
+ "john-buchan-midwinter": {
+  "bytes": 2148981,
+  "chapters": 22,
+  "date": "2026-12-23",
+  "fingerprint": "70a1b65a0fb2686e",
+  "rel": "john-buchan/midwinter",
+  "review": true,
+  "tag": "john-buchan-midwinter-v1"
+ },
  "joseph-conrad-ford-madox-ford-romance": {
   "bytes": 3677934,
   "chapters": 34,
