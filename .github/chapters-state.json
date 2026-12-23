@@ -6713,6 +6713,15 @@
   "review": true,
   "tag": "joseph-conrad-the-rover-v1"
  },
+ "joseph-conrad-the-secret-agent": {
+  "bytes": 1991413,
+  "chapters": 14,
+  "date": "2026-12-23",
+  "fingerprint": "18403ef4e0f0e8b1",
+  "rel": "joseph-conrad/the-secret-agent",
+  "review": true,
+  "tag": "joseph-conrad-the-secret-agent-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
