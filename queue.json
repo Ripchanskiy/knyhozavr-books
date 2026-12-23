@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "john-reed-ten-days-that-shook-the-world",
-   "title": "Ten Days That Shook the World",
-   "author": "John Reed",
-   "percent": 90
-  },
-  {
    "id": "john-t-mcintyre-ashton-kirk-investigator",
    "title": "Ashton-Kirk, Investigator",
    "author": "John T. McIntyre",
-   "percent": 23
+   "percent": 36
   },
   {
    "id": "john-w-campbell-invaders-from-the-infinite",
    "title": "Invaders from the Infinite",
    "author": "John W. Campbell",
-   "percent": 67
+   "percent": 88
   },
   {
    "id": "john-w-campbell-islands-of-space",
    "title": "Islands of Space",
    "author": "John W. Campbell",
+   "percent": 2
+  },
+  {
+   "id": "john-w-campbell-the-black-star-passes",
+   "title": "The Black Star Passes",
+   "author": "John W. Campbell",
    "percent": 0
   }
  ],
  "next": [
-  {
-   "id": "john-w-campbell-the-black-star-passes",
-   "title": "The Black Star Passes",
-   "author": "John W. Campbell"
-  },
   {
    "id": "john-william-polidori-the-vampire",
    "title": "The Vampire",
@@ -177,8 +172,13 @@
    "id": "josiah-henson-father-hensons-story-of-his-own-li",
    "title": "Father Henson’s Story of His Own Life",
    "author": "Josiah Henson"
+  },
+  {
+   "id": "jules-verne-an-antarctic-mystery-frances-cashel",
+   "title": "An Antarctic Mystery",
+   "author": "Jules Verne"
   }
  ],
- "waiting": 56,
- "generated_at": "2026-12-23T14:09:53+00:00"
+ "waiting": 55,
+ "generated_at": "2026-12-23T14:24:47+00:00"
 }
