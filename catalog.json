@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T19:25:12+00:00",
+ "generated_at": "2026-12-23T19:32:49+00:00",
  "books": [
+  {
+   "id": "joseph-conrad-an-outcast-of-the-islands",
+   "version": 1,
+   "tag": "joseph-conrad-an-outcast-of-the-islands-v1",
+   "fingerprint": "57b894e0eaf0b0f0",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/joseph-conrad-an-outcast-of-the-islands-v1",
+   "date": "2026-12-23T19:32:49Z",
+   "title": "Вигнанець островів",
+   "author": "Джозеф Конрад",
+   "original": "Joseph Conrad. An Outcast of the Islands",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/joseph-conrad/an-outcast-of-the-islands",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-an-outcast-of-the-islands-v1/joseph-conrad-an-outcast-of-the-islands.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "joseph-conrad-an-outcast-of-the-islands.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-an-outcast-of-the-islands-v1/joseph-conrad-an-outcast-of-the-islands.uk.epub",
+     "size": 905669
+    },
+    {
+     "ext": "md",
+     "name": "joseph-conrad-an-outcast-of-the-islands.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-an-outcast-of-the-islands-v1/joseph-conrad-an-outcast-of-the-islands.uk.md",
+     "size": 1015062
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Петер Віллемс — успішний клерк у голландсько-індійській торговельній компанії, поки його не викривають у розтраті. Він звертається до Тома Лінґарда, свого колишнього благодійника, який відправляє його працювати в комерційний форпост у річковому поселенні. Там Віллемс зустрічає молоду та вродливу тубільну дівчину. Захоплений цією зустріччю, він спокушається зрадити свого роботодавця.",
+    "«Вигнанець островів» — другий роман Джозефа Конрада. Він був опублікований у 1896 році, лише через рік після його літературного дебюту «Марнотратство Альмаєра». Дивно, але, попри спільне місце дії та кількох персонажів, це не продовження, а радше події відбуваються приблизно на 15 років раніше. Один із головних другорядних персонажів, Том Лінґард, також з’являється в одному з пізніших романів Конрада «Порятунок». Колективно ці три твори іноді називають «Трилогією Лінґарда»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "joseph-conrad-lord-jim",
    "version": 1,
