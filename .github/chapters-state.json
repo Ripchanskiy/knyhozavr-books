@@ -6326,6 +6326,15 @@
   "review": true,
   "tag": "john-buchan-the-three-hostages-v1"
  },
+ "john-dewey-human-nature-and-conduct": {
+  "bytes": 2393915,
+  "chapters": 29,
+  "date": "2026-12-23",
+  "fingerprint": "c837e79a99417c71",
+  "rel": "john-dewey/human-nature-and-conduct",
+  "review": true,
+  "tag": "john-dewey-human-nature-and-conduct-v1"
+ },
  "john-dewey-the-public-and-its-problems": {
   "bytes": 1177144,
   "chapters": 8,
