@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "johnston-mcculley-the-mark-of-zorro",
-   "title": "The Mark of Zorro",
-   "author": "Johnston McCulley",
-   "percent": 88
-  },
-  {
    "id": "jorge-isaacs-maria-rollo-ogden",
    "title": "María",
    "author": "Jorge Isaacs",
-   "percent": 32
+   "percent": 45
   },
   {
    "id": "jose-rizal-el-filibusterismo-charles-e-derbyshir",
    "title": "El Filibusterismo",
    "author": "José Rizal",
-   "percent": 19
+   "percent": 30
   },
   {
    "id": "jose-rizal-noli-me-tangere-charles-e-derbyshire",
    "title": "Noli Me Tangere",
    "author": "José Rizal",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 7
+  },
   {
    "id": "joseph-conrad-a-personal-record",
    "title": "A Personal Record",
-   "author": "Joseph Conrad"
-  },
+   "author": "Joseph Conrad",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "joseph-conrad-almayers-folly",
    "title": "Almayer’s Folly",
@@ -177,8 +172,13 @@
    "id": "jules-verne-the-giant-raft-w-j-gordon",
    "title": "The Giant Raft",
    "author": "Jules Verne"
+  },
+  {
+   "id": "jules-verne-the-special-correspondent-the-boys-o",
+   "title": "The Special Correspondent",
+   "author": "Jules Verne"
   }
  ],
- "waiting": 48,
- "generated_at": "2026-12-23T16:31:28+00:00"
+ "waiting": 47,
+ "generated_at": "2026-12-23T16:46:59+00:00"
 }
