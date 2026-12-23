@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "jane-c-loudon-the-mummy",
-   "title": "The Mummy!",
-   "author": "Jane C. Loudon",
-   "percent": 81
-  },
-  {
    "id": "jessie-redmon-fauset-there-is-confusion",
    "title": "There Is Confusion",
    "author": "Jessie Redmon Fauset",
-   "percent": 44
+   "percent": 71
   },
   {
    "id": "johann-david-wyss-the-swiss-family-robinson-mary",
    "title": "The Swiss Family Robinson",
    "author": "Johann David Wyss",
-   "percent": 31
+   "percent": 62
   },
   {
    "id": "johanna-spyri-cornelli-elisabeth-p-stork",
    "title": "Cornelli",
    "author": "Johanna Spyri",
+   "percent": 50
+  },
+  {
+   "id": "john-buchan-greenmantle",
+   "title": "Greenmantle",
+   "author": "John Buchan",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "john-buchan-greenmantle",
-   "title": "Greenmantle",
-   "author": "John Buchan"
-  },
   {
    "id": "john-buchan-huntingtower",
    "title": "Huntingtower",
@@ -94,6 +89,6 @@
    "author": "John Dewey"
   }
  ],
- "waiting": 13,
- "generated_at": "2026-12-23T04:02:46+00:00"
+ "waiting": 12,
+ "generated_at": "2026-12-23T04:31:33+00:00"
 }
