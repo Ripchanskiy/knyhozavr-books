@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T17:17:56+00:00",
+ "generated_at": "2026-12-23T17:55:21+00:00",
  "books": [
+  {
+   "id": "jorge-isaacs-maria-rollo-ogden",
+   "version": 1,
+   "tag": "jorge-isaacs-maria-rollo-ogden-v1",
+   "fingerprint": "9a79f9c0177e91ab",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/jorge-isaacs-maria-rollo-ogden-v1",
+   "date": "2026-12-23T17:55:20Z",
+   "title": "Марія",
+   "author": "Хорхе Ісаакс",
+   "original": "Jorge Isaacs. María",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/jorge-isaacs/maria/rollo-ogden",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jorge-isaacs-maria-rollo-ogden-v1/jorge-isaacs-maria-rollo-ogden.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "jorge-isaacs-maria-rollo-ogden.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jorge-isaacs-maria-rollo-ogden-v1/jorge-isaacs-maria-rollo-ogden.uk.epub",
+     "size": 834660
+    },
+    {
+     "ext": "md",
+     "name": "jorge-isaacs-maria-rollo-ogden.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jorge-isaacs-maria-rollo-ogden-v1/jorge-isaacs-maria-rollo-ogden.uk.md",
+     "size": 642533
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Ефраїн — молодий чоловік, який зростає на ідилічній фазенді у департаменті Вальє-дель-Каука в Колумбії. Серед його великої та люблячої родини є Марія, покинута дочка кузини батька Ефраїна, яку виховує його батько. Вони закохуються одне в одного; але Марію переслідує хвороба, успадкована від матері, яка загрожує смертю в молодому віці, і Ефраїна відправляють у далекі краї, щоб завершити освіту. Чи зможуть вони побачити, як розквітне їхнє кохання?",
+    "«Марія», єдиний роман Айзекса, — один із найвідоміших літературних творів Колумбії та один із найважливіших творів латиноамериканської літератури XIX століття. Його вважають взірцем костумбрістського роману, типу роману, що зображує повсякденне життя звичайних людей на тлі романтичних подій."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "joseph-conrad-a-personal-record",
    "version": 1,
