@@ -6,25 +6,25 @@
    "id": "john-reed-ten-days-that-shook-the-world",
    "title": "Ten Days That Shook the World",
    "author": "John Reed",
-   "percent": 59
+   "percent": 0
   },
   {
    "id": "john-steinbeck-cup-of-gold",
    "title": "Cup of Gold",
    "author": "John Steinbeck",
-   "percent": 45
+   "percent": 65
   },
   {
    "id": "john-t-mcintyre-ashton-kirk-investigator",
    "title": "Ashton-Kirk, Investigator",
    "author": "John T. McIntyre",
-   "percent": 1
+   "percent": 15
   },
   {
    "id": "john-w-campbell-invaders-from-the-infinite",
    "title": "Invaders from the Infinite",
    "author": "John W. Campbell",
-   "percent": 1
+   "percent": 24
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 57,
- "generated_at": "2026-12-23T13:24:48+00:00"
+ "generated_at": "2026-12-23T13:41:04+00:00"
 }
