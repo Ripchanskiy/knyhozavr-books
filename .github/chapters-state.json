@@ -6227,6 +6227,15 @@
   "review": true,
   "tag": "jessie-redmon-fauset-there-is-confusion-v1"
  },
+ "johann-david-wyss-the-swiss-family-robinson-mary": {
+  "bytes": 3877069,
+  "chapters": 40,
+  "date": "2026-12-23",
+  "fingerprint": "32428cf8df807343",
+  "rel": "johann-david-wyss/the-swiss-family-robinson",
+  "review": true,
+  "tag": "johann-david-wyss-the-swiss-family-robinson-mary-v1"
+ },
  "johanna-spyri-cornelli-elisabeth-p-stork": {
   "bytes": 1101862,
   "chapters": 10,
