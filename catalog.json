@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T08:25:04+00:00",
+ "generated_at": "2026-12-23T08:41:45+00:00",
  "books": [
+  {
+   "id": "john-buchan-short-fiction",
+   "version": 1,
+   "tag": "john-buchan-short-fiction-v1",
+   "fingerprint": "558b78b0fc23d971",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/john-buchan-short-fiction-v1",
+   "date": "2026-12-23T08:41:45Z",
+   "title": "Коротка проза",
+   "author": "Джон Б’юкен",
+   "original": "John Buchan. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика",
+    "Фентезі",
+    "Оповідання"
+   ],
+   "source": "https://standardebooks.org/ebooks/john-buchan/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-buchan-short-fiction-v1/john-buchan-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "john-buchan-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-buchan-short-fiction-v1/john-buchan-short-fiction.uk.epub",
+     "size": 1100494
+    },
+    {
+     "ext": "md",
+     "name": "john-buchan-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-buchan-short-fiction-v1/john-buchan-short-fiction.uk.md",
+     "size": 2010591
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Хоча, можливо, Джон Б’юкен більше відомий як романіст, він також був плідним автором короткої прози, опублікувавши за життя чимало оповідань і збірок.",
+    "Будучи шотландцем, багато оповідань Б’юкена розгортаються в Шотландії та містять регіональний фольклор і звичаї краю, часто використовуючи шотландську розмовну мову. Він пише в багатьох жанрах, зокрема пригодницькому та історичному, і торкається багатьох тем, як-от духовність і надприродне."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "john-buchan-the-courts-of-the-morning",
    "version": 1,
