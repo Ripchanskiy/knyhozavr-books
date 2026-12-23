@@ -6380,6 +6380,15 @@
   "review": true,
   "tag": "john-maynard-keynes-the-economic-consequences-of-v1"
  },
+ "john-meade-falkner-moonfleet": {
+  "bytes": 1876860,
+  "chapters": 20,
+  "date": "2026-12-23",
+  "fingerprint": "f850e3491b126482",
+  "rel": "john-meade-falkner/moonfleet",
+  "review": true,
+  "tag": "john-meade-falkner-moonfleet-v1"
+ },
  "joseph-conrad-ford-madox-ford-romance": {
   "bytes": 3677934,
   "chapters": 34,
