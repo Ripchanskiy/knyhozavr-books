@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T15:39:28+00:00",
+ "generated_at": "2026-12-23T15:51:10+00:00",
  "books": [
+  {
+   "id": "john-w-campbell-islands-of-space",
+   "version": 1,
+   "tag": "john-w-campbell-islands-of-space-v1",
+   "fingerprint": "f1d8509cd8c2e6cc",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/john-w-campbell-islands-of-space-v1",
+   "date": "2026-12-23T15:51:09Z",
+   "title": "Острови космосу",
+   "author": "Джон В. Кемпбелл",
+   "original": "John W. Campbell. Islands of Space",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/john-w-campbell/islands-of-space",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-w-campbell-islands-of-space-v1/john-w-campbell-islands-of-space.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "john-w-campbell-islands-of-space.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-w-campbell-islands-of-space-v1/john-w-campbell-islands-of-space.uk.epub",
+     "size": 578574
+    },
+    {
+     "ext": "md",
+     "name": "john-w-campbell-islands-of-space.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/john-w-campbell-islands-of-space-v1/john-w-campbell-islands-of-space.uk.md",
+     "size": 626394
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Хоч Джон В. Кемпбелл більше відомий як редактор таких авторів, як Айзек Азімов і Роберт Гайнлайн, він також писав наукову фантастику під власним ім’ям і різними псевдонімами. «Острови космосу» були другим романом у його трилогії про Аркота, Морі та Вейда. Спочатку опублікований у весняному випуску журналу «Amazing Stories Quarterly» 1931 року, згодом він вийшов окремою книгою 1957 року.",
+    "Після подій «Чорна зірка проминає» Аркот, Морі, Вейд і Фуллер шукають нових викликів. Створивши космічний корабель, здатний перевищувати швидкість світла, вони вирушають досліджувати інші галактики."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "john-t-mcintyre-ashton-kirk-investigator",
    "version": 1,
