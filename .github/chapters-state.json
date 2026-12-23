@@ -6686,6 +6686,15 @@
   "review": true,
   "tag": "joseph-conrad-the-end-of-the-tether-v1"
  },
+ "joseph-conrad-the-mirror-of-the-sea": {
+  "bytes": 2666011,
+  "chapters": 50,
+  "date": "2026-12-23",
+  "fingerprint": "12cd4883dd45a1fb",
+  "rel": "joseph-conrad/the-mirror-of-the-sea",
+  "review": true,
+  "tag": "joseph-conrad-the-mirror-of-the-sea-v1"
+ },
  "joseph-conrad-the-nigger-of-the-narcissus": {
   "bytes": 1109541,
   "chapters": 7,
