@@ -6650,6 +6650,15 @@
   "review": true,
   "tag": "joseph-conrad-lord-jim-v1"
  },
+ "joseph-conrad-nostromo": {
+  "bytes": 3714000,
+  "chapters": 30,
+  "date": "2026-12-23",
+  "fingerprint": "1b51bfff8c149a33",
+  "rel": "joseph-conrad/nostromo",
+  "review": true,
+  "tag": "joseph-conrad-nostromo-v1"
+ },
  "joseph-conrad-suspense": {
   "bytes": 1807054,
   "chapters": 16,
