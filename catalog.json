@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T08:41:57+00:00",
+ "generated_at": "2026-12-24T09:33:43+00:00",
  "books": [
+  {
+   "id": "l-frank-baum-dorothy-and-the-wizard-in-oz",
+   "version": 1,
+   "tag": "l-frank-baum-dorothy-and-the-wizard-in-oz-v1",
+   "fingerprint": "27ba2f7dfed14681",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/l-frank-baum-dorothy-and-the-wizard-in-oz-v1",
+   "date": "2026-12-24T09:33:41Z",
+   "title": "Дороті та Чарівник у Країні Оз",
+   "author": "Л. Френк Баум",
+   "original": "L. Frank Baum. Dorothy and the Wizard in Oz",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі",
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/l-frank-baum/dorothy-and-the-wizard-in-oz",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/l-frank-baum-dorothy-and-the-wizard-in-oz-v1/l-frank-baum-dorothy-and-the-wizard-in-oz.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "l-frank-baum-dorothy-and-the-wizard-in-oz.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/l-frank-baum-dorothy-and-the-wizard-in-oz-v1/l-frank-baum-dorothy-and-the-wizard-in-oz.uk.epub",
+     "size": 776610
+    },
+    {
+     "ext": "md",
+     "name": "l-frank-baum-dorothy-and-the-wizard-in-oz.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/l-frank-baum-dorothy-and-the-wizard-in-oz-v1/l-frank-baum-dorothy-and-the-wizard-in-oz.uk.md",
+     "size": 400491
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Дороті Ґейл, у супроводі своєї кішки Еврики, їде відвідати дядька Генрі та інших родичів у Каліфорнії, коли зустрічає свого двоюрідного брата Зеба. По дорозі в кінному екіпажі стається землетрус, утворюючи величезну ущелину, в яку падають Дороті, Зеб, Еврика та кінь-кабріолет на ім’я Джим.",
+    "Під землею вони зустрічають Чарівника, якого востаннє бачили, як він відлітав на повітряній кулі в кінці «Дивовижного чарівника країни Оз». Його та кулю також поглинув землетрус, заманивши його в пастку, як і Дороті з друзями. Дороті, Чарівник та решта їхніх супутників вирушають у небезпечну подорож підземними світами. Вони зустрічають різноманітних дивних істот, як-от расу овочів, що живуть у скляному місті, дерев’яних гаргулій, невидимих ведмедів і молодих дракончиків.",
+    "Після теплого прийому книжок про Оз Л. Френк Баум хотів перейти до написання творів на інші теми, але успіх історій про Оз виявився непереборним. Він почав писати їх більше, і ця книжка вийшла друком лише через рік після попередньої частини серії, «Озма з країни Оз». Його шанувальники хотіли почути «більше про Чарівника», як він каже у вступі, тому він намагався дослухатися до їхнього прохання. Ця книжка, видана 1908 року, була написана приблизно в той час, коли Баум переїхав до Каліфорнії; Великий землетрус у Сан-Франциско, що стався лише два роки тому, ймовірно, вплинув на початок історії."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "julia-peterkin-scarlet-sister-mary",
    "version": 1,
