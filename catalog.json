@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T21:18:59+00:00",
+ "generated_at": "2026-12-24T23:07:08+00:00",
  "books": [
+  {
+   "id": "m-e-braddon-aurora-floyd",
+   "version": 1,
+   "tag": "m-e-braddon-aurora-floyd-v1",
+   "fingerprint": "7c95456924b5487c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/m-e-braddon-aurora-floyd-v1",
+   "date": "2026-12-24T23:07:08Z",
+   "title": "Аврора Флойд",
+   "author": "М. Е. Бреддон",
+   "original": "M. E. Braddon. Aurora Floyd",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/m-e-braddon/aurora-floyd",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/m-e-braddon-aurora-floyd-v1/m-e-braddon-aurora-floyd.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "m-e-braddon-aurora-floyd.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/m-e-braddon-aurora-floyd-v1/m-e-braddon-aurora-floyd.uk.epub",
+     "size": 945058
+    },
+    {
+     "ext": "md",
+     "name": "m-e-braddon-aurora-floyd.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/m-e-braddon-aurora-floyd-v1/m-e-braddon-aurora-floyd.uk.md",
+     "size": 1757398
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Аврора Флойд зосереджується на своїй головній героїні, Аврорі Флойд, доньці заможного банкіра, який у свої пізні сорокові роки скандально одружився з бідною акторкою з північного графства. Його молода дружина померла невдовзі після народження Аврори, і її доньку виховував батько, який оплакував її, і обожнював дитину. Таким чином, Аврора виростає розпещеною і дещо норовливою.",
+    "Після повернення з паризької школи для дівчат стає зрозуміло, що з нею там щось сталося, через що над нею нависла темна хмара, завдаючи її батькові величезного горя. Коли через кілька років вона починає зустрічатися, а потім виходить заміж, таємниці її підліткових років зрештою виходять на світло, що призводить до трагедії.",
+    "Роман було опубліковано 1863 року після того, як він виходив частинами в журналі «Темпл Бар». Це сталося лише через рік після того, як Бреддон вперше здобула широку популярність завдяки своєму бестселеру «Таємниця леді Одлі». «Аврора Флойд» не досягла такого ж рівня популярності, але все ж була добре сприйнята. Майже одразу її було перероблено на театральну виставу, а 1912 року вона стала основою для короткого німого фільму."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "louis-joseph-vance-the-lone-wolf",
    "version": 1,
