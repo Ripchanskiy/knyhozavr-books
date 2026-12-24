@@ -6,33 +6,28 @@
    "id": "jules-verne-an-antarctic-mystery-frances-cashel",
    "title": "An Antarctic Mystery",
    "author": "Jules Verne",
-   "percent": 75
+   "percent": 97
   },
   {
    "id": "jules-verne-michael-strogoff-w-h-g-kingston",
    "title": "Michael Strogoff",
    "author": "Jules Verne",
-   "percent": 46
-  },
-  {
-   "id": "jules-verne-robur-the-conqueror-sampson-low-mars",
-   "title": "Robur the Conqueror",
-   "author": "Jules Verne",
-   "percent": 64
+   "percent": 63
   },
   {
    "id": "jules-verne-the-adventures-of-captain-hatteras-j",
    "title": "The Adventures of Captain Hatteras",
    "author": "Jules Verne",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 13
+  },
   {
    "id": "jules-verne-the-child-of-the-cavern-vincent-park",
    "title": "The Child of the Cavern",
-   "author": "Jules Verne"
-  },
+   "author": "Jules Verne",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "jules-verne-the-fur-country-nancy-bell",
    "title": "The Fur Country",
@@ -134,6 +129,6 @@
    "author": "L. T. Hobhouse"
   }
  ],
- "waiting": 21,
- "generated_at": "2026-12-24T03:46:18+00:00"
+ "waiting": 20,
+ "generated_at": "2026-12-24T04:12:06+00:00"
 }
