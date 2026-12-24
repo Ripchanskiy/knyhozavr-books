@@ -6,33 +6,28 @@
    "id": "jules-verne-the-giant-raft-w-j-gordon",
    "title": "The Giant Raft",
    "author": "Jules Verne",
-   "percent": 84
-  },
-  {
-   "id": "jules-verne-the-survivors-of-the-chancellor-elle",
-   "title": "The Survivors of the Chancellor",
-   "author": "Jules Verne",
-   "percent": 72
+   "percent": 96
   },
   {
    "id": "jules-verne-ticket-no-9672-laura-e-kendall",
    "title": "Ticket No. 9672",
    "author": "Jules Verne",
-   "percent": 4
+   "percent": 20
   },
   {
    "id": "jules-verne-topsy-turvy-j-g-ogilvie",
    "title": "Topsy-Turvy",
    "author": "Jules Verne",
-   "percent": 3
-  }
- ],
- "next": [
+   "percent": 48
+  },
   {
    "id": "julia-peterkin-scarlet-sister-mary",
    "title": "Scarlet Sister Mary",
-   "author": "Julia Peterkin"
-  },
+   "author": "Julia Peterkin",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "katharine-a-carl-with-the-empress-dowager-of-chi",
    "title": "With the Empress Dowager of China",
@@ -177,8 +172,13 @@
    "id": "lord-dunsany-the-gods-of-pegana",
    "title": "The Gods of Pegāna",
    "author": "Lord Dunsany"
+  },
+  {
+   "id": "lord-dunsany-the-king-of-elflands-daughter",
+   "title": "The King of Elfland’s Daughter",
+   "author": "Lord Dunsany"
   }
  ],
- "waiting": 66,
- "generated_at": "2026-12-24T07:07:03+00:00"
+ "waiting": 65,
+ "generated_at": "2026-12-24T07:22:33+00:00"
 }
