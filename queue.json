@@ -3,41 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "louis-bromfield-early-autumn",
-   "title": "Early Autumn",
-   "author": "Louis Bromfield",
-   "percent": 94
-  },
-  {
    "id": "louis-couperus-the-tour-alexander-teixeira-de-ma",
    "title": "The Tour",
    "author": "Louis Couperus",
-   "percent": 90
-  },
-  {
-   "id": "louis-h-sullivan-the-autobiography-of-an-idea",
-   "title": "The Autobiography of an Idea",
-   "author": "Louis H. Sullivan",
-   "percent": 90
+   "percent": 99
   },
   {
    "id": "louis-joseph-vance-the-lone-wolf",
    "title": "The Lone Wolf",
    "author": "Louis Joseph Vance",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 6
+  },
   {
    "id": "louisa-may-alcott-behind-a-mask",
    "title": "Behind a Mask",
-   "author": "Louisa May Alcott"
+   "author": "Louisa May Alcott",
+   "percent": 2
   },
   {
    "id": "ludwig-wittgenstein-tractatus-logico-philosophic",
    "title": "Tractatus Logico-Philosophicus",
-   "author": "Ludwig Wittgenstein"
-  },
+   "author": "Ludwig Wittgenstein",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "luigi-pirandello-six-characters-in-search-of-an",
    "title": "Six Characters in Search of an Author",
@@ -177,8 +167,18 @@
    "id": "maria-edgeworth-castle-rackrent",
    "title": "Castle Rackrent",
    "author": "Maria Edgeworth"
+  },
+  {
+   "id": "marie-belloc-lowndes-the-chink-in-the-armour",
+   "title": "The Chink in the Armour",
+   "author": "Marie Belloc Lowndes"
+  },
+  {
+   "id": "marie-belloc-lowndes-the-lodger",
+   "title": "The Lodger",
+   "author": "Marie Belloc Lowndes"
   }
  ],
- "waiting": 73,
- "generated_at": "2026-12-24T19:13:48+00:00"
+ "waiting": 71,
+ "generated_at": "2026-12-24T19:19:52+00:00"
 }
