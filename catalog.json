@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T12:29:08+00:00",
+ "generated_at": "2026-12-24T12:48:19+00:00",
  "books": [
+  {
+   "id": "l-m-montgomery-the-blue-castle",
+   "version": 1,
+   "tag": "l-m-montgomery-the-blue-castle-v1",
+   "fingerprint": "baa3198d7c2652e5",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/l-m-montgomery-the-blue-castle-v1",
+   "date": "2026-12-24T12:48:18Z",
+   "title": "Блакитний замок",
+   "author": "Л. М. Монтгомері",
+   "original": "L. M. Montgomery. The Blue Castle",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/l-m-montgomery/the-blue-castle",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/l-m-montgomery-the-blue-castle-v1/l-m-montgomery-the-blue-castle.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "l-m-montgomery-the-blue-castle.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/l-m-montgomery-the-blue-castle-v1/l-m-montgomery-the-blue-castle.uk.epub",
+     "size": 839498
+    },
+    {
+     "ext": "md",
+     "name": "l-m-montgomery-the-blue-castle.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/l-m-montgomery-the-blue-castle-v1/l-m-montgomery-the-blue-castle.uk.md",
+     "size": 699300
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Л. М. Монтгомері, мабуть, найбільше відома як авторка творів для юнацтва, особливо її серії «Енн із Зелених Дахів». Але з її романів, призначених для дорослих читачів, найвідомішим є «Блакитний замок».",
+    "У сільському містечку в провінції Онтаріо, де живе Валенсі Стірлінг, вважається, що шлюб — це найважливіше досягнення для молодої жінки. Проте Валенсі, якій вже за двадцять, ніколи не відчувала жодного інтересу з боку залицяльників. До цього додається гнітюче життя вдома з матір’ю, і нещастя Валенсі стає повним. Щоб знайти хоч якесь полегшення, вона будує у своїй уяві фантастичний світ — свій «Блакитний замок», сповнений любові та краси. Проте навіть це не допомагає їй, коли біль у грудях виявляється ознакою смертельної хвороби.",
+    "Це травматичне відкриття у поєднанні з натхненним читанням спонукає Валенсі повернути собі життя — на велике здивування її родичів. Не зважаючи на це, Валенсі знаходить нову цінність і свободу у стосунках, про які вона ніколи раніше не могла й подумати, і які приносять свої несподівані повороти."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "l-m-montgomery-anne-of-green-gables",
    "version": 1,
