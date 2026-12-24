@@ -6,33 +6,28 @@
    "id": "joseph-conrad-victory",
    "title": "Victory",
    "author": "Joseph Conrad",
-   "percent": 90
+   "percent": 97
   },
   {
    "id": "josephine-tey-the-man-in-the-queue",
    "title": "The Man in the Queue",
    "author": "Josephine Tey",
-   "percent": 51
-  },
-  {
-   "id": "joshua-slocum-sailing-alone-around-the-world",
-   "title": "Sailing Alone Around the World",
-   "author": "Joshua Slocum",
-   "percent": 76
+   "percent": 61
   },
   {
    "id": "jules-verne-an-antarctic-mystery-frances-cashel",
    "title": "An Antarctic Mystery",
    "author": "Jules Verne",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 8
+  },
   {
    "id": "jules-verne-facing-the-flag-f-tennyson-neely",
    "title": "Facing the Flag",
-   "author": "Jules Verne"
-  },
+   "author": "Jules Verne",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "jules-verne-michael-strogoff-w-h-g-kingston",
    "title": "Michael Strogoff",
@@ -154,6 +149,6 @@
    "author": "L. T. Hobhouse"
   }
  ],
- "waiting": 25,
- "generated_at": "2026-12-24T02:19:42+00:00"
+ "waiting": 24,
+ "generated_at": "2026-12-24T02:28:51+00:00"
 }
