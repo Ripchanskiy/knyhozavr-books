@@ -6,33 +6,28 @@
    "id": "louis-joseph-vance-the-lone-wolf",
    "title": "The Lone Wolf",
    "author": "Louis Joseph Vance",
-   "percent": 48
-  },
-  {
-   "id": "lysander-spooner-no-treason",
-   "title": "No Treason",
-   "author": "Lysander Spooner",
-   "percent": 78
+   "percent": 51
   },
   {
    "id": "lytton-strachey-eminent-victorians",
    "title": "Eminent Victorians",
    "author": "Lytton Strachey",
-   "percent": 7
+   "percent": 15
   },
   {
    "id": "lytton-strachey-queen-victoria",
    "title": "Queen Victoria",
    "author": "Lytton Strachey",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 8
+  },
   {
    "id": "m-e-braddon-aurora-floyd",
    "title": "Aurora Floyd",
-   "author": "M. E. Braddon"
-  },
+   "author": "M. E. Braddon",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "m-e-braddon-lady-audleys-secret",
    "title": "Lady Audley’s Secret",
@@ -177,8 +172,13 @@
    "id": "mark-rutherford-the-revolution-in-tanners-lane",
    "title": "The Revolution in Tanner’s Lane",
    "author": "Mark Rutherford"
+  },
+  {
+   "id": "mark-twain-personal-recollections-of-joan-of-arc",
+   "title": "Personal Recollections of Joan of Arc",
+   "author": "Mark Twain"
   }
  ],
- "waiting": 67,
- "generated_at": "2026-12-24T20:12:50+00:00"
+ "waiting": 66,
+ "generated_at": "2026-12-24T20:17:34+00:00"
 }
