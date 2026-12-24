@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T13:10:49+00:00",
+ "generated_at": "2026-12-24T13:31:59+00:00",
  "books": [
+  {
+   "id": "langston-hughes-zora-neale-hurston-the-mule-bone",
+   "version": 1,
+   "tag": "langston-hughes-zora-neale-hurston-the-mule-bone-v1",
+   "fingerprint": "1f9d85ed5bde1901",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/langston-hughes-zora-neale-hurston-the-mule-bone-v1",
+   "date": "2026-12-24T13:31:59Z",
+   "title": "Муляча кістка",
+   "author": "Ленґстон Г’юз, Зора Ніл Герстон",
+   "original": "Langston Hughes, Zora Neale Hurston. The Mule-Bone",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Драма"
+   ],
+   "source": "https://standardebooks.org/ebooks/langston-hughes_zora-neale-hurston/the-mule-bone",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/langston-hughes-zora-neale-hurston-the-mule-bone-v1/langston-hughes-zora-neale-hurston-the-mule-bone.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "langston-hughes-zora-neale-hurston-the-mule-bone.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/langston-hughes-zora-neale-hurston-the-mule-bone-v1/langston-hughes-zora-neale-hurston-the-mule-bone.uk.epub",
+     "size": 495363
+    },
+    {
+     "ext": "md",
+     "name": "langston-hughes-zora-neale-hurston-the-mule-bone.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/langston-hughes-zora-neale-hurston-the-mule-bone-v1/langston-hughes-zora-neale-hurston-the-mule-bone.uk.md",
+     "size": 178258
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Єдине співробітництво Ленґстона Г’юза та Зори Ніл Герстон, «Мулиний кістяк» — це комедія на три дії, що зображує романтичне суперництво між двома довічними друзями, Джимом Вестоном і Дейвом Картером, які обидва намагаються завоювати ту саму жінку, Дейзі Тейлор. Дія п’єси відбувається в містечку Ітонвіль, Флорида (рідному місті Зори Ніл Герстон і місці дії її роману «Їхні очі бачили Бога»), і вона з гумором досліджує міжособистісні та релігійні конфлікти в афроамериканській громаді початку XX століття, водночас використовуючи теми з фольклору.",
+    "Співпраця Г’юза та Герстон над «Мулиним кістяком» була непростою, оскільки завершилася суперечкою щодо авторства між ними, і п’єса так і не була належним чином завершена. Г’юз навіть написав на своєму примірнику: «Цю п’єсу так і не поставили, бо автори посварилися». П’єса була поставлена лише в 1991 році, понад шістдесят років після її написання, у театрі Етель Беррімор, де отримала стримані відгуки.",
+    "Це видання Standard Ebooks базується на рукописі, депонованому Зорою Ніл Герстон в Американському бюро авторських прав у 1931 році, єдиній відомій версії «Мулиного кістяка», що перебуває у суспільному надбанні."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "l-m-montgomery-emily-of-new-moon",
    "version": 1,
