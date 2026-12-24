@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T02:19:25+00:00",
+ "generated_at": "2026-12-24T02:28:35+00:00",
  "books": [
+  {
+   "id": "joshua-slocum-sailing-alone-around-the-world",
+   "version": 1,
+   "tag": "joshua-slocum-sailing-alone-around-the-world-v1",
+   "fingerprint": "9ba7e5ed7c405755",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/joshua-slocum-sailing-alone-around-the-world-v1",
+   "date": "2026-12-24T02:28:34Z",
+   "title": "Навколо світу наодинці",
+   "author": "Джошуа Слокам",
+   "original": "Joshua Slocum. Sailing Alone Around the World",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди"
+   ],
+   "source": "https://standardebooks.org/ebooks/joshua-slocum/sailing-alone-around-the-world",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joshua-slocum-sailing-alone-around-the-world-v1/joshua-slocum-sailing-alone-around-the-world.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "joshua-slocum-sailing-alone-around-the-world.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joshua-slocum-sailing-alone-around-the-world-v1/joshua-slocum-sailing-alone-around-the-world.uk.epub",
+     "size": 2753141
+    },
+    {
+     "ext": "md",
+     "name": "joshua-slocum-sailing-alone-around-the-world.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joshua-slocum-sailing-alone-around-the-world-v1/joshua-slocum-sailing-alone-around-the-world.uk.md",
+     "size": 661626
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У 1898 році Джошуа Слокам завершив першу в історії одиночну навколосвітню подорож. Його плавання на тридцятишестифутовій яхті «Спрей» досі вважається одним із найвидатніших морських подвигів усіх часів, а його особистий звіт про подорож є однією з найвідоміших пригодницьких книжок.",
+    "Під час своєї трирічної подорожі довжиною 46 000 миль Слокам стикається з випробуваннями, яких можна було очікувати — шторми, велетенські хвилі, небезпечні мілини, потужні течії та багато іншого. Але йому також доводиться мати справу з усім: від піратів, озброєних луками та стрілами, до кози-самозванки, і до селян, які переконані, що він — Антихрист.",
+    "Проза Слокама чудово поєднує деталі його повсякденного життя в морі з роздумами про красу та небезпеки океану, і все це з ноткою гумору новоанглійця ХІХ століття. Це історія, яка вже понад століття чарує і моряків, і тих, хто ніколи не виходив у море."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "josiah-henson-father-hensons-story-of-his-own-li",
    "version": 1,
