@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "l-m-montgomery-emily-of-new-moon",
-   "title": "Emily of New Moon",
-   "author": "L. M. Montgomery",
-   "percent": 87
-  },
-  {
    "id": "langston-hughes-not-without-laughter",
    "title": "Not Without Laughter",
    "author": "Langston Hughes",
-   "percent": 6
+   "percent": 28
   },
   {
    "id": "langston-hughes-zora-neale-hurston-the-mule-bone",
    "title": "The Mule-Bone",
    "author": "Langston Hughes, Zora Neale Hurston",
-   "percent": 9
+   "percent": 51
   },
   {
    "id": "laurence-sterne-the-life-and-opinions-of-tristra",
    "title": "The Life and Opinions of Tristram Shandy, Gentleman",
    "author": "Laurence Sterne",
+   "percent": 9
+  },
+  {
+   "id": "lew-wallace-ben-hur",
+   "title": "Ben Hur",
+   "author": "Lew Wallace",
    "percent": 0
   }
  ],
  "next": [
-  {
-   "id": "lew-wallace-ben-hur",
-   "title": "Ben Hur",
-   "author": "Lew Wallace"
-  },
   {
    "id": "lewis-carroll-a-tangled-tale",
    "title": "A Tangled Tale",
@@ -177,8 +172,13 @@
    "id": "m-g-lewis-the-monk",
    "title": "The Monk",
    "author": "M. G. Lewis"
+  },
+  {
+   "id": "m-p-shiel-the-purple-cloud",
+   "title": "The Purple Cloud",
+   "author": "M. P. Shiel"
   }
  ],
- "waiting": 61,
- "generated_at": "2026-12-24T12:52:53+00:00"
+ "waiting": 60,
+ "generated_at": "2026-12-24T13:11:09+00:00"
 }
