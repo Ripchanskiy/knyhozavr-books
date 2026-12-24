@@ -6,33 +6,28 @@
    "id": "lloyd-c-douglas-magnificent-obsession",
    "title": "Magnificent Obsession",
    "author": "Lloyd C. Douglas",
-   "percent": 88
-  },
-  {
-   "id": "lord-dunsany-the-charwomans-shadow",
-   "title": "The Charwoman’s Shadow",
-   "author": "Lord Dunsany",
-   "percent": 84
+   "percent": 98
   },
   {
    "id": "louis-bromfield-early-autumn",
    "title": "Early Autumn",
    "author": "Louis Bromfield",
-   "percent": 29
+   "percent": 43
   },
   {
    "id": "louis-couperus-the-tour-alexander-teixeira-de-ma",
    "title": "The Tour",
    "author": "Louis Couperus",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 21
+  },
   {
    "id": "louis-h-sullivan-the-autobiography-of-an-idea",
    "title": "The Autobiography of an Idea",
-   "author": "Louis H. Sullivan"
-  },
+   "author": "Louis H. Sullivan",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "louis-hemon-maria-chapdelaine-w-h-blake",
    "title": "Maria Chapdelaine",
@@ -177,8 +172,13 @@
    "id": "margaret-oliphant-the-rector-and-the-doctors-fam",
    "title": "The Rector and The Doctor’s Family",
    "author": "Margaret Oliphant"
+  },
+  {
+   "id": "margaret-wilson-the-able-mclaughlins",
+   "title": "The Able McLaughlins",
+   "author": "Margaret Wilson"
   }
  ],
- "waiting": 76,
- "generated_at": "2026-12-24T18:16:12+00:00"
+ "waiting": 75,
+ "generated_at": "2026-12-24T18:28:55+00:00"
 }
