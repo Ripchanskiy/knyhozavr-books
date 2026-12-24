@@ -6,33 +6,28 @@
    "id": "jules-verne-ticket-no-9672-laura-e-kendall",
    "title": "Ticket No. 9672",
    "author": "Jules Verne",
-   "percent": 27
-  },
-  {
-   "id": "jules-verne-topsy-turvy-j-g-ogilvie",
-   "title": "Topsy-Turvy",
-   "author": "Jules Verne",
-   "percent": 65
+   "percent": 43
   },
   {
    "id": "julia-peterkin-scarlet-sister-mary",
    "title": "Scarlet Sister Mary",
    "author": "Julia Peterkin",
-   "percent": 8
+   "percent": 23
   },
   {
    "id": "katharine-a-carl-with-the-empress-dowager-of-chi",
    "title": "With the Empress Dowager of China",
    "author": "Katharine A. Carl",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 30
+  },
   {
    "id": "katharine-susannah-prichard-the-black-opal",
    "title": "The Black Opal",
-   "author": "Katharine Susannah Prichard"
-  },
+   "author": "Katharine Susannah Prichard",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "knut-hamsun-growth-of-the-soil-w-w-worster",
    "title": "Growth of the Soil",
@@ -177,8 +172,13 @@
    "id": "louis-bromfield-early-autumn",
    "title": "Early Autumn",
    "author": "Louis Bromfield"
+  },
+  {
+   "id": "louis-couperus-the-tour-alexander-teixeira-de-ma",
+   "title": "The Tour",
+   "author": "Louis Couperus"
   }
  ],
- "waiting": 64,
- "generated_at": "2026-12-24T07:28:17+00:00"
+ "waiting": 63,
+ "generated_at": "2026-12-24T07:40:21+00:00"
 }
