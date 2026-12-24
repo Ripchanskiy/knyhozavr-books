@@ -6,25 +6,25 @@
    "id": "l-m-montgomery-anne-of-green-gables",
    "title": "Anne of Green Gables",
    "author": "L. M. Montgomery",
-   "percent": 38
+   "percent": 98
   },
   {
    "id": "l-m-montgomery-anne-of-the-island",
    "title": "Anne of the Island",
    "author": "L. M. Montgomery",
-   "percent": 35
+   "percent": 99
   },
   {
    "id": "l-m-montgomery-emily-of-new-moon",
    "title": "Emily of New Moon",
    "author": "L. M. Montgomery",
-   "percent": 20
+   "percent": 67
   },
   {
    "id": "l-m-montgomery-the-blue-castle",
    "title": "The Blue Castle",
    "author": "L. M. Montgomery",
-   "percent": 1
+   "percent": 75
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 66,
- "generated_at": "2026-12-24T11:25:05+00:00"
+ "generated_at": "2026-12-24T12:26:42+00:00"
 }
