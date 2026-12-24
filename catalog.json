@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T18:15:55+00:00",
+ "generated_at": "2026-12-24T18:28:37+00:00",
  "books": [
+  {
+   "id": "lord-dunsany-the-charwomans-shadow",
+   "version": 1,
+   "tag": "lord-dunsany-the-charwomans-shadow-v1",
+   "fingerprint": "2371a57c41deb1a5",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/lord-dunsany-the-charwomans-shadow-v1",
+   "date": "2026-12-24T18:28:37Z",
+   "title": "Тінь прибиральниці",
+   "author": "Лорд Дансені",
+   "original": "Lord Dunsany. The Charwoman’s Shadow",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/lord-dunsany/the-charwomans-shadow",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lord-dunsany-the-charwomans-shadow-v1/lord-dunsany-the-charwomans-shadow.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "lord-dunsany-the-charwomans-shadow.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lord-dunsany-the-charwomans-shadow-v1/lord-dunsany-the-charwomans-shadow.uk.epub",
+     "size": 803417
+    },
+    {
+     "ext": "md",
+     "name": "lord-dunsany-the-charwomans-shadow.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lord-dunsany-the-charwomans-shadow-v1/lord-dunsany-the-charwomans-shadow.uk.md",
+     "size": 676463
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Володар Вежі та Скелястого Лісу, Ґонсальво, бажає своїм дітям лише найкращого, але жалюгідний стан його скарбниці означає, що посаг для омріяного весілля його доньки Мірандоли — лише мрія. Проте в нього є план: його батько, який над усе любив полювання на кабанів, отримав обіцянку послуги від чарівника, якому він навчав свого мистецтва. Якщо його син, Рамон Алонзо, зможе знайти його після стількох років, можливо, його можна буде навчити мистецтву алхімії та перетворення неблагородних металів на золото? З цією надією Рамон Алонзо вирушає в ліс на пошуки, щоб опанувати Чорне Мистецтво.",
+    "«Тінь Прибиральниці» була однією з численних ранніх фантастичних історій лорда Дансені, які допомогли започаткувати цей жанр. Вона поєднує історичний романс із магією та магічними істотами в іспанській «золотій добі», декорації, які також використано в ранішому творі «Дон Родріґес: Хроніки Долини Тіней»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "lord-dunsany-the-king-of-elflands-daughter",
    "version": 1,
