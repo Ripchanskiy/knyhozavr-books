@@ -6,33 +6,28 @@
    "id": "louis-bromfield-early-autumn",
    "title": "Early Autumn",
    "author": "Louis Bromfield",
-   "percent": 46
+   "percent": 94
   },
   {
    "id": "louis-couperus-the-tour-alexander-teixeira-de-ma",
    "title": "The Tour",
    "author": "Louis Couperus",
-   "percent": 26
+   "percent": 90
   },
   {
    "id": "louis-h-sullivan-the-autobiography-of-an-idea",
    "title": "The Autobiography of an Idea",
    "author": "Louis H. Sullivan",
-   "percent": 8
+   "percent": 90
   },
-  {
-   "id": "louis-hemon-maria-chapdelaine-w-h-blake",
-   "title": "Maria Chapdelaine",
-   "author": "Louis Hémon",
-   "percent": 2
-  }
- ],
- "next": [
   {
    "id": "louis-joseph-vance-the-lone-wolf",
    "title": "The Lone Wolf",
-   "author": "Louis Joseph Vance"
-  },
+   "author": "Louis Joseph Vance",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "louisa-may-alcott-behind-a-mask",
    "title": "Behind a Mask",
@@ -177,8 +172,13 @@
    "id": "margery-allingham-the-crime-at-black-dudley",
    "title": "The Crime at Black Dudley",
    "author": "Margery Allingham"
+  },
+  {
+   "id": "maria-edgeworth-castle-rackrent",
+   "title": "Castle Rackrent",
+   "author": "Maria Edgeworth"
   }
  ],
- "waiting": 74,
- "generated_at": "2026-12-24T18:32:24+00:00"
+ "waiting": 73,
+ "generated_at": "2026-12-24T19:13:48+00:00"
 }
