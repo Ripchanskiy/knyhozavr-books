@@ -7253,6 +7253,15 @@
   "review": true,
   "tag": "luigi-pirandello-six-characters-in-search-of-an-v1"
  },
+ "lysander-spooner-no-treason": {
+  "bytes": 651687,
+  "chapters": 6,
+  "date": "2026-12-24",
+  "fingerprint": "c9e32495866fa3ba",
+  "rel": "lysander-spooner/no-treason",
+  "review": true,
+  "tag": "lysander-spooner-no-treason-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
