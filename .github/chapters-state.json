@@ -6983,6 +6983,15 @@
   "review": true,
   "tag": "l-frank-baum-the-road-to-oz-v1"
  },
+ "l-m-montgomery-anne-of-avonlea": {
+  "bytes": 2439832,
+  "chapters": 30,
+  "date": "2026-12-24",
+  "fingerprint": "6bbf64ffc40526e0",
+  "rel": "l-m-montgomery/anne-of-avonlea",
+  "review": true,
+  "tag": "l-m-montgomery-anne-of-avonlea-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
