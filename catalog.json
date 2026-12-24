@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T16:25:45+00:00",
+ "generated_at": "2026-12-24T16:31:49+00:00",
  "books": [
+  {
+   "id": "liam-oflaherty-the-informer",
+   "version": 1,
+   "tag": "liam-oflaherty-the-informer-v1",
+   "fingerprint": "a2c5e348008ef51a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/liam-oflaherty-the-informer-v1",
+   "date": "2026-12-24T16:31:49Z",
+   "title": "Донощик",
+   "author": "Ліам О'Флагерті",
+   "original": "Liam O’Flaherty. The Informer",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/liam-oflaherty/the-informer",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/liam-oflaherty-the-informer-v1/liam-oflaherty-the-informer.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "liam-oflaherty-the-informer.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/liam-oflaherty-the-informer-v1/liam-oflaherty-the-informer.uk.epub",
+     "size": 488139
+    },
+    {
+     "ext": "md",
+     "name": "liam-oflaherty-the-informer.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/liam-oflaherty-the-informer-v1/liam-oflaherty-the-informer.uk.md",
+     "size": 667109
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У Дубліні 1920-х років щойно завершилася Ірландська громадянська війна. Ґайпо Нолан, сильний, грубий і не дуже кмітливий колишній поліцейський, та його друг дитинства Френкі МакФіліп — обидва члени революційної організації, аж поки Ґайпо не зраджує Френкі, донісши на нього поліції за винагороду. Френкі одразу гине в перестрілці, а Ґайпо невдовзі стає об’єктом розслідування та полювання, оскільки революційна організація мобілізує своїх солдатів і робітничий клас, щоб викрити зрадника та покарати його.",
+    "О’Флагерті був марксистом і членом як Індустріальних робітників світу, так і Комуністичної партії США, і відображенням цього походження є основа роману на боротьбі робітничого класу та революційній політиці. Він також багатий на релігійну символіку, де Ґайпо зображений як Юда революції.",
+    "«Інформатор» мав критичний і комерційний успіх, започаткувавши літературну кар’єру О’Флагерті. Згодом за ним було знято однойменний фільм 1935 року, який отримав чотири премії «Оскар»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "linda-brent-incidents-in-the-life-of-a-slave-gir",
    "version": 1,
