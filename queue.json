@@ -6,7 +6,7 @@
    "id": "jules-verne-the-adventures-of-captain-hatteras-j",
    "title": "The Adventures of Captain Hatteras",
    "author": "Jules Verne",
-   "percent": 41
+   "percent": 42
   },
   {
    "id": "jules-verne-the-fur-country-nancy-bell",
@@ -115,5 +115,5 @@
   }
  ],
  "waiting": 17,
- "generated_at": "2026-12-24T05:09:44+00:00"
+ "generated_at": "2026-12-24T05:10:04+00:00"
 }
