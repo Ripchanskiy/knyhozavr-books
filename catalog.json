@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T12:48:19+00:00",
+ "generated_at": "2026-12-24T12:49:26+00:00",
  "books": [
+  {
+   "id": "l-t-hobhouse-liberalism",
+   "version": 1,
+   "tag": "l-t-hobhouse-liberalism-v1",
+   "fingerprint": "8f33a735ef923f60",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/l-t-hobhouse-liberalism-v1",
+   "date": "2026-12-24T12:49:25Z",
+   "title": "Лібералізм",
+   "author": "Л. Т. Гобгауз",
+   "original": "L. T. Hobhouse. Liberalism",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/l-t-hobhouse/liberalism",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/l-t-hobhouse-liberalism-v1/l-t-hobhouse-liberalism.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "l-t-hobhouse-liberalism.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/l-t-hobhouse-liberalism-v1/l-t-hobhouse-liberalism.uk.epub",
+     "size": 632996
+    },
+    {
+     "ext": "md",
+     "name": "l-t-hobhouse-liberalism.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/l-t-hobhouse-liberalism-v1/l-t-hobhouse-liberalism.uk.md",
+     "size": 492332
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У праці «Лібералізм» Л. Т. Гобгауз роз’яснює філософію того, що він називає «ліберальним соціалізмом». Лібералізм, як визначає його Гобгауз, — це свобода від примусу. І що дуже важливо, це означає свободу не лише від державного примусу, а й від усіх форм примусу, включно з економічним. Важливо, щоб кожен був вільним розвивати й плекати власну індивідуальність у суспільстві, але уряд несе кінцеву відповідальність за те, щоб свобода однієї людини не використовувалася для обмеження свободи іншої.",
+    "Соціалістичний аспект цієї філософії полягає у вірі в те, що люди не є суто егоїстичними і здатні добровільно проявляти стриманість, коли це потрібно, щоб сприяти процвітанню суспільства. Розглядаючи це крізь таку призму, свобода та рівність не є конкурентами, а навпаки, йдуть пліч-о-пліч. У ліберально-соціалістичному суспільстві «будь-яке спільне життя, засноване на уникненних стражданнях навіть одного з його учасників, є життям не гармонії, а розбрату».",
+    "Простежуючи історію ідеї лібералізму, від доліберальних суспільств, до філософій, сформованих у Французькій та Американській революціях, до концепції соціалізму, викладеної Джоном Стюартом Міллем, Гобгауз захищає прогрес лібералізму, водночас запитуючи, яким має бути майбутнє лібералізму."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "l-m-montgomery-the-blue-castle",
    "version": 1,
