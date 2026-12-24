@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "jules-verne-the-adventures-of-captain-hatteras-j",
-   "title": "The Adventures of Captain Hatteras",
-   "author": "Jules Verne",
-   "percent": 97
-  },
-  {
    "id": "jules-verne-the-giant-raft-w-j-gordon",
    "title": "The Giant Raft",
    "author": "Jules Verne",
-   "percent": 79
+   "percent": 84
   },
   {
    "id": "jules-verne-the-survivors-of-the-chancellor-elle",
    "title": "The Survivors of the Chancellor",
    "author": "Jules Verne",
-   "percent": 59
+   "percent": 72
   },
   {
    "id": "jules-verne-ticket-no-9672-laura-e-kendall",
    "title": "Ticket No. 9672",
    "author": "Jules Verne",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 4
+  },
   {
    "id": "jules-verne-topsy-turvy-j-g-ogilvie",
    "title": "Topsy-Turvy",
-   "author": "Jules Verne"
-  },
+   "author": "Jules Verne",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "julia-peterkin-scarlet-sister-mary",
    "title": "Scarlet Sister Mary",
@@ -102,8 +97,88 @@
    "id": "l-t-hobhouse-liberalism",
    "title": "Liberalism",
    "author": "L. T. Hobhouse"
+  },
+  {
+   "id": "lady-gregory-w-b-yeats-the-unicorn-from-the-star",
+   "title": "The Unicorn from the Stars",
+   "author": "Lady Gregory, W. B. Yeats"
+  },
+  {
+   "id": "langston-hughes-not-without-laughter",
+   "title": "Not Without Laughter",
+   "author": "Langston Hughes"
+  },
+  {
+   "id": "langston-hughes-zora-neale-hurston-the-mule-bone",
+   "title": "The Mule-Bone",
+   "author": "Langston Hughes, Zora Neale Hurston"
+  },
+  {
+   "id": "laurence-sterne-the-life-and-opinions-of-tristra",
+   "title": "The Life and Opinions of Tristram Shandy, Gentleman",
+   "author": "Laurence Sterne"
+  },
+  {
+   "id": "lew-wallace-ben-hur",
+   "title": "Ben Hur",
+   "author": "Lew Wallace"
+  },
+  {
+   "id": "lewis-carroll-a-tangled-tale",
+   "title": "A Tangled Tale",
+   "author": "Lewis Carroll"
+  },
+  {
+   "id": "lewis-carroll-sylvie-and-bruno",
+   "title": "Sylvie and Bruno",
+   "author": "Lewis Carroll"
+  },
+  {
+   "id": "lewis-mumford-sticks-and-stones",
+   "title": "Sticks and Stones",
+   "author": "Lewis Mumford"
+  },
+  {
+   "id": "lewis-mumford-the-story-of-utopias",
+   "title": "The Story of Utopias",
+   "author": "Lewis Mumford"
+  },
+  {
+   "id": "liam-oflaherty-the-informer",
+   "title": "The Informer",
+   "author": "Liam O’Flaherty"
+  },
+  {
+   "id": "linda-brent-incidents-in-the-life-of-a-slave-gir",
+   "title": "Incidents in the Life of a Slave Girl",
+   "author": "Linda Brent"
+  },
+  {
+   "id": "lloyd-c-douglas-magnificent-obsession",
+   "title": "Magnificent Obsession",
+   "author": "Lloyd C. Douglas"
+  },
+  {
+   "id": "lord-dunsany-fifty-one-tales",
+   "title": "Fifty-One Tales",
+   "author": "Lord Dunsany"
+  },
+  {
+   "id": "lord-dunsany-the-book-of-wonder-sidney-h-sime",
+   "title": "The Book of Wonder",
+   "author": "Lord Dunsany"
+  },
+  {
+   "id": "lord-dunsany-the-charwomans-shadow",
+   "title": "The Charwoman’s Shadow",
+   "author": "Lord Dunsany"
+  },
+  {
+   "id": "lord-dunsany-the-gods-of-pegana",
+   "title": "The Gods of Pegāna",
+   "author": "Lord Dunsany"
   }
  ],
- "waiting": 15,
- "generated_at": "2026-12-24T07:00:00+00:00"
+ "waiting": 66,
+ "generated_at": "2026-12-24T07:07:03+00:00"
 }
