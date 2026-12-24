@@ -6,33 +6,28 @@
    "id": "joseph-conrad-short-fiction",
    "title": "Short Fiction",
    "author": "Joseph Conrad",
-   "percent": 68
+   "percent": 73
   },
   {
    "id": "joseph-conrad-the-rescue",
    "title": "The Rescue",
    "author": "Joseph Conrad",
-   "percent": 75
-  },
-  {
-   "id": "joseph-conrad-the-shadow-line",
-   "title": "The Shadow Line",
-   "author": "Joseph Conrad",
-   "percent": 57
+   "percent": 90
   },
   {
    "id": "joseph-conrad-under-western-eyes",
    "title": "Under Western Eyes",
    "author": "Joseph Conrad",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 17
+  },
   {
    "id": "joseph-conrad-victory",
    "title": "Victory",
-   "author": "Joseph Conrad"
-  },
+   "author": "Joseph Conrad",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "joseph-jacobs-indian-fairy-tales",
    "title": "Indian Fairy Tales",
@@ -177,8 +172,13 @@
    "id": "l-m-montgomery-the-blue-castle",
    "title": "The Blue Castle",
    "author": "L. M. Montgomery"
+  },
+  {
+   "id": "l-t-hobhouse-liberalism",
+   "title": "Liberalism",
+   "author": "L. T. Hobhouse"
   }
  ],
- "waiting": 31,
- "generated_at": "2026-12-23T23:51:19+00:00"
+ "waiting": 30,
+ "generated_at": "2026-12-24T00:12:46+00:00"
 }
