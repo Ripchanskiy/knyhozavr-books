@@ -6,33 +6,28 @@
    "id": "jules-verne-the-adventures-of-captain-hatteras-j",
    "title": "The Adventures of Captain Hatteras",
    "author": "Jules Verne",
-   "percent": 82
+   "percent": 97
   },
   {
    "id": "jules-verne-the-giant-raft-w-j-gordon",
    "title": "The Giant Raft",
    "author": "Jules Verne",
-   "percent": 57
-  },
-  {
-   "id": "jules-verne-the-special-correspondent-the-boys-o",
-   "title": "The Special Correspondent",
-   "author": "Jules Verne",
-   "percent": 73
+   "percent": 79
   },
   {
    "id": "jules-verne-the-survivors-of-the-chancellor-elle",
    "title": "The Survivors of the Chancellor",
    "author": "Jules Verne",
+   "percent": 59
+  },
+  {
+   "id": "jules-verne-ticket-no-9672-laura-e-kendall",
+   "title": "Ticket No. 9672",
+   "author": "Jules Verne",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "jules-verne-ticket-no-9672-laura-e-kendall",
-   "title": "Ticket No. 9672",
-   "author": "Jules Verne"
-  },
   {
    "id": "jules-verne-topsy-turvy-j-g-ogilvie",
    "title": "Topsy-Turvy",
@@ -109,6 +104,6 @@
    "author": "L. T. Hobhouse"
   }
  ],
- "waiting": 16,
- "generated_at": "2026-12-24T06:29:48+00:00"
+ "waiting": 15,
+ "generated_at": "2026-12-24T07:00:00+00:00"
 }
