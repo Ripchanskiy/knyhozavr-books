@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T23:07:08+00:00",
+ "generated_at": "2026-12-24T23:45:21+00:00",
  "books": [
+  {
+   "id": "m-e-braddon-the-trail-of-the-serpent",
+   "version": 1,
+   "tag": "m-e-braddon-the-trail-of-the-serpent-v1",
+   "fingerprint": "bd5cbd568099f02a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/m-e-braddon-the-trail-of-the-serpent-v1",
+   "date": "2026-12-24T23:45:21Z",
+   "title": "Слід змія",
+   "author": "М. Е. Бреддон",
+   "original": "M. E. Braddon. The Trail of the Serpent",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/m-e-braddon/the-trail-of-the-serpent",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/m-e-braddon-the-trail-of-the-serpent-v1/m-e-braddon-the-trail-of-the-serpent.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "m-e-braddon-the-trail-of-the-serpent.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/m-e-braddon-the-trail-of-the-serpent-v1/m-e-braddon-the-trail-of-the-serpent.uk.epub",
+     "size": 951295
+    },
+    {
+     "ext": "md",
+     "name": "m-e-braddon-the-trail-of-the-serpent.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/m-e-braddon-the-trail-of-the-serpent-v1/m-e-braddon-the-trail-of-the-serpent.uk.md",
+     "size": 1377629
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У холодну й буремну ніч у Слоппертоні-на-Слизькому Річард Марвуд повертається після таємничої та тривалої відсутності. Поки його багатий дядько допомагає йому почати нове життя, його повернення швидко руйнується після того, як його нібито підставляють у вбивстві. Тим часом Джебез Норт — блудний син Слоппертона-на-Слизькому — замишляє нажитися будь-якими способами.",
+    "«Слідами змія» — перша книга М. Е. Бреддон. Хоча спочатку вона мала слабкі продажі під своєю початковою назвою «Тричі мертвий», її пізніше переробили та перевидали під нинішньою назвою, що принесло їй значно ширше визнання, і тепер її вважають одним із перших британських детективних романів."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "m-e-braddon-aurora-floyd",
    "version": 1,
