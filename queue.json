@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "julia-peterkin-scarlet-sister-mary",
-   "title": "Scarlet Sister Mary",
-   "author": "Julia Peterkin",
-   "percent": 77
-  },
-  {
    "id": "katharine-susannah-prichard-the-black-opal",
    "title": "The Black Opal",
    "author": "Katharine Susannah Prichard",
-   "percent": 36
+   "percent": 51
   },
   {
    "id": "knut-hamsun-growth-of-the-soil-w-w-worster",
    "title": "Growth of the Soil",
    "author": "Knut Hamsun",
-   "percent": 8
+   "percent": 19
   },
   {
    "id": "l-frank-baum-dorothy-and-the-wizard-in-oz",
    "title": "Dorothy and the Wizard in Oz",
    "author": "L. Frank Baum",
+   "percent": 28
+  },
+  {
+   "id": "l-frank-baum-ozma-of-oz",
+   "title": "Ozma of Oz",
+   "author": "L. Frank Baum",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "l-frank-baum-ozma-of-oz",
-   "title": "Ozma of Oz",
-   "author": "L. Frank Baum"
-  },
   {
    "id": "l-frank-baum-the-marvelous-land-of-oz",
    "title": "The Marvelous Land of Oz",
@@ -177,8 +172,13 @@
    "id": "louis-hemon-maria-chapdelaine-w-h-blake",
    "title": "Maria Chapdelaine",
    "author": "Louis Hémon"
+  },
+  {
+   "id": "louis-joseph-vance-the-lone-wolf",
+   "title": "The Lone Wolf",
+   "author": "Louis Joseph Vance"
   }
  ],
- "waiting": 61,
- "generated_at": "2026-12-24T08:23:41+00:00"
+ "waiting": 60,
+ "generated_at": "2026-12-24T08:42:16+00:00"
 }
