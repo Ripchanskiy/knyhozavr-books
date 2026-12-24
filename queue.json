@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "katharine-susannah-prichard-the-black-opal",
-   "title": "The Black Opal",
-   "author": "Katharine Susannah Prichard",
-   "percent": 95
-  },
-  {
    "id": "knut-hamsun-growth-of-the-soil-w-w-worster",
    "title": "Growth of the Soil",
    "author": "Knut Hamsun",
-   "percent": 49
+   "percent": 53
   },
   {
    "id": "l-frank-baum-ozma-of-oz",
    "title": "Ozma of Oz",
    "author": "L. Frank Baum",
-   "percent": 78
+   "percent": 88
   },
   {
    "id": "l-frank-baum-the-marvelous-land-of-oz",
    "title": "The Marvelous Land of Oz",
    "author": "L. Frank Baum",
+   "percent": 10
+  },
+  {
+   "id": "l-frank-baum-the-road-to-oz",
+   "title": "The Road to Oz",
+   "author": "L. Frank Baum",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "l-frank-baum-the-road-to-oz",
-   "title": "The Road to Oz",
-   "author": "L. Frank Baum"
-  },
   {
    "id": "l-m-montgomery-anne-of-avonlea",
    "title": "Anne of Avonlea",
@@ -177,8 +172,13 @@
    "id": "louisa-may-alcott-behind-a-mask",
    "title": "Behind a Mask",
    "author": "Louisa May Alcott"
+  },
+  {
+   "id": "ludwig-wittgenstein-tractatus-logico-philosophic",
+   "title": "Tractatus Logico-Philosophicus",
+   "author": "Ludwig Wittgenstein"
   }
  ],
- "waiting": 59,
- "generated_at": "2026-12-24T09:34:02+00:00"
+ "waiting": 58,
+ "generated_at": "2026-12-24T09:40:56+00:00"
 }
