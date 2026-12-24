@@ -6,7 +6,7 @@
 
 Free Ukrainian translations of public-domain classics: read online by chapter or download EPUB/Markdown.
 
-- Книжок: 780, авторів: 323; оновлено 2026-12-24.
+- Книжок: 781, авторів: 323; оновлено 2026-12-24.
 - Переклад машинний (MamayLM, модель для української від INSAIT). Біля кожної книжки сказано, чи її вже
   повністю вичитали люди; кожна нова версія містить схвалені правки.
 - Оригінали в суспільному надбанні; переклади вільні (CC0), їх можна читати, копіювати й поширювати.
@@ -1454,6 +1454,7 @@ Free Ukrainian translations of public-domain classics: read online by chapter or
 
 ### [Л. Френк Баум](https://knyhozavr.org/l-frank-baum/)
 
+- [Дорога в Оз](https://knyhozavr.org/l-frank-baum/the-road-to-oz/): оригінал: L. Frank Baum. The Road to Oz; пригоди, фентезі, дитяча література, подорожі; читати онлайн: 25 розд.; машинний переклад
 - [Дороті та Чарівник у Країні Оз](https://knyhozavr.org/l-frank-baum/dorothy-and-the-wizard-in-oz/): оригінал: L. Frank Baum. Dorothy and the Wizard in Oz; фентезі, дитяча література; читати онлайн: 21 розд.; машинний переклад
 - [Озма з Країни Оз](https://knyhozavr.org/l-frank-baum/ozma-of-oz/): оригінал: L. Frank Baum. Ozma of Oz; пригоди, фентезі, дитяча література, подорожі; читати онлайн: 22 розд.; машинний переклад
 

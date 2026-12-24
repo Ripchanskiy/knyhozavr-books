@@ -6956,6 +6956,15 @@
   "review": true,
   "tag": "l-frank-baum-ozma-of-oz-v1"
  },
+ "l-frank-baum-the-road-to-oz": {
+  "bytes": 1513376,
+  "chapters": 25,
+  "date": "2026-12-24",
+  "fingerprint": "ed42c34c581afb38",
+  "rel": "l-frank-baum/the-road-to-oz",
+  "review": true,
+  "tag": "l-frank-baum-the-road-to-oz-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
