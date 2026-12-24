@@ -6,33 +6,28 @@
    "id": "katharine-susannah-prichard-the-black-opal",
    "title": "The Black Opal",
    "author": "Katharine Susannah Prichard",
-   "percent": 51
+   "percent": 95
   },
   {
    "id": "knut-hamsun-growth-of-the-soil-w-w-worster",
    "title": "Growth of the Soil",
    "author": "Knut Hamsun",
-   "percent": 19
-  },
-  {
-   "id": "l-frank-baum-dorothy-and-the-wizard-in-oz",
-   "title": "Dorothy and the Wizard in Oz",
-   "author": "L. Frank Baum",
-   "percent": 28
+   "percent": 49
   },
   {
    "id": "l-frank-baum-ozma-of-oz",
    "title": "Ozma of Oz",
    "author": "L. Frank Baum",
+   "percent": 78
+  },
+  {
+   "id": "l-frank-baum-the-marvelous-land-of-oz",
+   "title": "The Marvelous Land of Oz",
+   "author": "L. Frank Baum",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "l-frank-baum-the-marvelous-land-of-oz",
-   "title": "The Marvelous Land of Oz",
-   "author": "L. Frank Baum"
-  },
   {
    "id": "l-frank-baum-the-road-to-oz",
    "title": "The Road to Oz",
@@ -177,8 +172,13 @@
    "id": "louis-joseph-vance-the-lone-wolf",
    "title": "The Lone Wolf",
    "author": "Louis Joseph Vance"
+  },
+  {
+   "id": "louisa-may-alcott-behind-a-mask",
+   "title": "Behind a Mask",
+   "author": "Louisa May Alcott"
   }
  ],
- "waiting": 60,
- "generated_at": "2026-12-24T08:42:16+00:00"
+ "waiting": 59,
+ "generated_at": "2026-12-24T09:34:02+00:00"
 }
