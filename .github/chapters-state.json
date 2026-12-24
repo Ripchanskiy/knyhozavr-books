@@ -6830,6 +6830,15 @@
   "review": true,
   "tag": "jules-verne-robur-the-conqueror-sampson-low-mars-v1"
  },
+ "jules-verne-the-child-of-the-cavern-vincent-park": {
+  "bytes": 1355235,
+  "chapters": 19,
+  "date": "2026-12-24",
+  "fingerprint": "604f91c3a7955e2b",
+  "rel": "jules-verne/the-child-of-the-cavern",
+  "review": true,
+  "tag": "jules-verne-the-child-of-the-cavern-vincent-park-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
