@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T04:11:45+00:00",
+ "generated_at": "2026-12-24T04:15:35+00:00",
  "books": [
+  {
+   "id": "jules-verne-an-antarctic-mystery-frances-cashel",
+   "version": 1,
+   "tag": "jules-verne-an-antarctic-mystery-frances-cashel-v1",
+   "fingerprint": "1917dd6c524f7ef8",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/jules-verne-an-antarctic-mystery-frances-cashel-v1",
+   "date": "2026-12-24T04:15:35Z",
+   "title": "Антарктична таємниця",
+   "author": "Жуль Верн",
+   "original": "Jules Verne. An Antarctic Mystery",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/jules-verne/an-antarctic-mystery/frances-cashel-hoey",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-an-antarctic-mystery-frances-cashel-v1/jules-verne-an-antarctic-mystery-frances-cashel.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "jules-verne-an-antarctic-mystery-frances-cashel.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-an-antarctic-mystery-frances-cashel-v1/jules-verne-an-antarctic-mystery-frances-cashel.uk.epub",
+     "size": 811672
+    },
+    {
+     "ext": "md",
+     "name": "jules-verne-an-antarctic-mystery-frances-cashel.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-an-antarctic-mystery-frances-cashel-v1/jules-verne-an-antarctic-mystery-frances-cashel.uk.md",
+     "size": 735920
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Антарктична таємниця» розповідає про містера Жерлінга, заможного американського натураліста, чиї дослідження привели його до віддалених островів Кергелен, розташованих у південній частині Індійського океану. Свою пригоду Жерлінг починає на «Галбрейні» після того, як його неохоче прийняв на борт капітан Лен Ґай, який вірить у правдивість подій, описаних у «Розповіді Артура Ґордона Піма». У тому романі Піму вдається переконати брата Лена Ґая, Вільяма Ґая, очолити експедицію в Антарктиду. Але експедиція закінчується невдачею, коли Вільям Ґай, його команда та його корабель «Джейн» зникають за таємничих обставин. Капітан Лен Ґай переконує Жерлінга допомогти в пошуках брата, і вони вирушають на південь до Антарктиди в пошуках тих, хто вижив після попередньої подорожі.",
+    "Попри те, що твір Жуля Верна було опубліковано понад п’ятдесят років після «Піма», події в романі відбуваються лише через рік після зникнення «Джейн»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "jules-verne-robur-the-conqueror-sampson-low-mars",
    "version": 1,
