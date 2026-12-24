@@ -7046,6 +7046,15 @@
   "review": true,
   "tag": "lady-gregory-w-b-yeats-the-unicorn-from-the-star-v1"
  },
+ "langston-hughes-zora-neale-hurston-the-mule-bone": {
+  "bytes": 441456,
+  "chapters": 4,
+  "date": "2026-12-24",
+  "fingerprint": "1f9d85ed5bde1901",
+  "rel": "book/langston-hughes-zora-neale-hurston-the-mule-bone",
+  "review": true,
+  "tag": "langston-hughes-zora-neale-hurston-the-mule-bone-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
