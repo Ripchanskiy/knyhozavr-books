@@ -1,7 +1,54 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T09:40:40+00:00",
+ "generated_at": "2026-12-24T09:49:02+00:00",
  "books": [
+  {
+   "id": "l-frank-baum-ozma-of-oz",
+   "version": 1,
+   "tag": "l-frank-baum-ozma-of-oz-v1",
+   "fingerprint": "6bedcd210f1fb48d",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/l-frank-baum-ozma-of-oz-v1",
+   "date": "2026-12-24T09:49:02Z",
+   "title": "Озма з Країни Оз",
+   "author": "Л. Френк Баум",
+   "original": "L. Frank Baum. Ozma of Oz",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Фентезі",
+    "Дитяча література",
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/l-frank-baum/ozma-of-oz",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/l-frank-baum-ozma-of-oz-v1/l-frank-baum-ozma-of-oz.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "l-frank-baum-ozma-of-oz.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/l-frank-baum-ozma-of-oz-v1/l-frank-baum-ozma-of-oz.uk.epub",
+     "size": 579609
+    },
+    {
+     "ext": "md",
+     "name": "l-frank-baum-ozma-of-oz.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/l-frank-baum-ozma-of-oz-v1/l-frank-baum-ozma-of-oz.uk.md",
+     "size": 370746
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Через три роки після публікації «Дивовижної країни Оз» і заохочений листами від юних шанувальників, Л. Френк Баум знову повернувся до написання про землі, сповнені магії та дива.",
+    "Дорогою до Австралії на канікули до дядька Генрі, Дороті Гейл під час шторму випадає за борт. Викинута на берег у курячому хліві, Дороті та її нова подруга, курка, яку вона назвала Білліна, вирушають досліджувати нову землю. Зустрівши старих друзів і знайшовши нових, Дороті приєднується до принцеси Озми з Країни Оз у місії відновити королівську родину Ева на їхньому законному місці на троні.",
+    "Це перша книга, в якій стає зрозуміло, що Баум мав намір зробити «Оз» серією, і, як і її попередники, «Озма з Країни Оз» була адаптована для театру та кіно."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "katharine-susannah-prichard-the-black-opal",
    "version": 1,
