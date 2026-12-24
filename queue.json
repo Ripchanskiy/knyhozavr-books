@@ -6,33 +6,28 @@
    "id": "knut-hamsun-growth-of-the-soil-w-w-worster",
    "title": "Growth of the Soil",
    "author": "Knut Hamsun",
-   "percent": 53
-  },
-  {
-   "id": "l-frank-baum-ozma-of-oz",
-   "title": "Ozma of Oz",
-   "author": "L. Frank Baum",
-   "percent": 88
+   "percent": 58
   },
   {
    "id": "l-frank-baum-the-marvelous-land-of-oz",
    "title": "The Marvelous Land of Oz",
    "author": "L. Frank Baum",
-   "percent": 10
+   "percent": 21
   },
   {
    "id": "l-frank-baum-the-road-to-oz",
    "title": "The Road to Oz",
    "author": "L. Frank Baum",
+   "percent": 14
+  },
+  {
+   "id": "l-m-montgomery-anne-of-avonlea",
+   "title": "Anne of Avonlea",
+   "author": "L. M. Montgomery",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "l-m-montgomery-anne-of-avonlea",
-   "title": "Anne of Avonlea",
-   "author": "L. M. Montgomery"
-  },
   {
    "id": "l-m-montgomery-anne-of-green-gables",
    "title": "Anne of Green Gables",
@@ -177,8 +172,13 @@
    "id": "ludwig-wittgenstein-tractatus-logico-philosophic",
    "title": "Tractatus Logico-Philosophicus",
    "author": "Ludwig Wittgenstein"
+  },
+  {
+   "id": "luigi-pirandello-six-characters-in-search-of-an",
+   "title": "Six Characters in Search of an Author",
+   "author": "Luigi Pirandello"
   }
  ],
- "waiting": 58,
- "generated_at": "2026-12-24T09:40:56+00:00"
+ "waiting": 57,
+ "generated_at": "2026-12-24T09:49:22+00:00"
 }
