@@ -7019,6 +7019,15 @@
   "review": true,
   "tag": "l-m-montgomery-the-blue-castle-v1"
  },
+ "l-t-hobhouse-liberalism": {
+  "bytes": 1114131,
+  "chapters": 10,
+  "date": "2026-12-24",
+  "fingerprint": "8f33a735ef923f60",
+  "rel": "l-t-hobhouse/liberalism",
+  "review": true,
+  "tag": "l-t-hobhouse-liberalism-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
