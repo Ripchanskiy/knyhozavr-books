@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T14:34:06+00:00",
+ "generated_at": "2026-12-24T15:16:40+00:00",
  "books": [
+  {
+   "id": "lewis-mumford-the-story-of-utopias",
+   "version": 1,
+   "tag": "lewis-mumford-the-story-of-utopias-v1",
+   "fingerprint": "6dd87707c3df4ec1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/lewis-mumford-the-story-of-utopias-v1",
+   "date": "2026-12-24T15:16:40Z",
+   "title": "Історія утопій",
+   "author": "Льюїс Мамфорд",
+   "original": "Lewis Mumford. The Story of Utopias",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/lewis-mumford/the-story-of-utopias",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lewis-mumford-the-story-of-utopias-v1/lewis-mumford-the-story-of-utopias.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "lewis-mumford-the-story-of-utopias.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lewis-mumford-the-story-of-utopias-v1/lewis-mumford-the-story-of-utopias.uk.epub",
+     "size": 691807
+    },
+    {
+     "ext": "md",
+     "name": "lewis-mumford-the-story-of-utopias.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lewis-mumford-the-story-of-utopias-v1/lewis-mumford-the-story-of-utopias.uk.md",
+     "size": 769712
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Концепція ідеального суспільства давно існує в літературі. У «Розповіді про утопії» Льюїс Мамфорд пояснює, як уявні утопії можна використовувати або як втечу від повсякденного життя, або як початок дієвого шляху до кращого суспільства. Він починає з простеження історичної еволюції концепції утопії, від «Держави» Платона та «Утопії» Томаса Мора, до утопій дев’ятнадцятого та початку двадцятого століття Вільяма Морріса та Герберта Веллса. По дорозі Мамфорд обговорює, як на ці ідеальні суспільства вплинули не зовсім досконалі суспільства, в яких жили автори, а також який вплив вони мали на суспільну думку та настрої.",
+    "Мамфорд обговорює, як суспільство його часу, особливо споживацький рай заміських маєтків та їхні протилежності, індустріальні Кокетауни, стало можливим завдяки певній світоглядній позиції, яка надає пріоритет споживачам над виробниками. Цей світогляд стверджує, що утопії можна досягти виключно завдяки технічним, трудозберігаючим удосконаленням. Навіть революційні контррухи прийняли цю передумову, з наслідком, що порятунок полягає в кращому розподілі матеріальних благ. Більше того, Мамфорд стверджує, що наука стала інструментом масового виробництва, а мистецтво — інструментом вираження особистих почуттів без відношення до суспільства в цілому. Він робить висновок, що для створення справді кращого суспільства необхідно вміти мріяти та винаходити більш привабливу версію утопії, яка зможе узгодити як матеріальні, так і духовні потреби людей."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "lewis-mumford-sticks-and-stones",
    "version": 1,
