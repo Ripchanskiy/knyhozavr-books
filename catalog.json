@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T12:28:22+00:00",
+ "generated_at": "2026-12-24T12:29:08+00:00",
  "books": [
+  {
+   "id": "l-m-montgomery-anne-of-green-gables",
+   "version": 1,
+   "tag": "l-m-montgomery-anne-of-green-gables-v1",
+   "fingerprint": "ace7120ed93c66f4",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/l-m-montgomery-anne-of-green-gables-v1",
+   "date": "2026-12-24T12:29:08Z",
+   "title": "Енн із Зелених Дахів",
+   "author": "Л. М. Монтгомері",
+   "original": "L. M. Montgomery. Anne of Green Gables",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Мемуари"
+   ],
+   "source": "https://standardebooks.org/ebooks/l-m-montgomery/anne-of-green-gables",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/l-m-montgomery-anne-of-green-gables-v1/l-m-montgomery-anne-of-green-gables.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "l-m-montgomery-anne-of-green-gables.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/l-m-montgomery-anne-of-green-gables-v1/l-m-montgomery-anne-of-green-gables.uk.epub",
+     "size": 1151575
+    },
+    {
+     "ext": "md",
+     "name": "l-m-montgomery-anne-of-green-gables.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/l-m-montgomery-anne-of-green-gables-v1/l-m-montgomery-anne-of-green-gables.uk.md",
+     "size": 968466
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Енн із Зелених Дахів» започаткувала кар’єру канадської письменниці Люсі Мод Монтгомері. Коли Метью Катберт замовляє сироту-хлопчика, щоб той допомагав на його фермі, він здивований, зустрівши натомість чарівно-фантазійну Енн Ширлі. З цього починається одна з найулюбленіших історій дорослішання, яка відкриває світові пасторальну красу острова Принца Едварда."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "l-m-montgomery-anne-of-the-island",
    "version": 1,
