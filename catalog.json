@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T02:28:35+00:00",
+ "generated_at": "2026-12-24T02:34:16+00:00",
  "books": [
+  {
+   "id": "joseph-conrad-victory",
+   "version": 1,
+   "tag": "joseph-conrad-victory-v1",
+   "fingerprint": "12c146bc88a6e5f7",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/joseph-conrad-victory-v1",
+   "date": "2026-12-24T02:34:15Z",
+   "title": "Перемога",
+   "author": "Джозеф Конрад",
+   "original": "Joseph Conrad. Victory",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/joseph-conrad/victory",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-victory-v1/joseph-conrad-victory.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "joseph-conrad-victory.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-victory-v1/joseph-conrad-victory.uk.epub",
+     "size": 767305
+    },
+    {
+     "ext": "md",
+     "name": "joseph-conrad-victory.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-victory-v1/joseph-conrad-victory.uk.md",
+     "size": 1120742
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Перемога Джозефа Конрада розповідає історію Акселя Гейста, відлюдькуватого шведа, який живе самотнім життям на острові Самбуран у Південно-Східній Азії. Під час перебування в готелі на сусідньому острові Ява Гейст зустрічає Лену, молоду музикантку, яка подорожує з оркестром. Ставши свідком поганого поводження з Леною з боку диригента оркестру та його дружини, а також сексуальних погроз власника готелю Шомберга, Гейст вирішує допомогти Лені втекти з оркестру та привозить її на свій острів, де вони закохуються. Але Шомберг, сповнений ревнощів і люті, мститься, посилаючи на острів трьох бандитів, обіцяючи їм статки, які нібито заховав там Гейст.",
+    "Вперше опублікована 1915 року, «Перемога» має чотиричастинну структуру, що перемикається між різними наративними перспективами, аби розповісти історії Гейста, Шомберга та Лени."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "joshua-slocum-sailing-alone-around-the-world",
    "version": 1,
