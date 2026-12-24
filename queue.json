@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "knut-hamsun-growth-of-the-soil-w-w-worster",
-   "title": "Growth of the Soil",
-   "author": "Knut Hamsun",
-   "percent": 95
-  },
-  {
    "id": "l-m-montgomery-anne-of-avonlea",
    "title": "Anne of Avonlea",
    "author": "L. M. Montgomery",
-   "percent": 65
+   "percent": 75
   },
   {
    "id": "l-m-montgomery-anne-of-green-gables",
    "title": "Anne of Green Gables",
    "author": "L. M. Montgomery",
-   "percent": 4
+   "percent": 13
   },
   {
    "id": "l-m-montgomery-anne-of-the-island",
    "title": "Anne of the Island",
    "author": "L. M. Montgomery",
+   "percent": 11
+  },
+  {
+   "id": "l-m-montgomery-emily-of-new-moon",
+   "title": "Emily of New Moon",
+   "author": "L. M. Montgomery",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "l-m-montgomery-emily-of-new-moon",
-   "title": "Emily of New Moon",
-   "author": "L. M. Montgomery"
-  },
   {
    "id": "l-m-montgomery-the-blue-castle",
    "title": "The Blue Castle",
@@ -177,8 +172,13 @@
    "id": "lytton-strachey-eminent-victorians",
    "title": "Eminent Victorians",
    "author": "Lytton Strachey"
+  },
+  {
+   "id": "lytton-strachey-queen-victoria",
+   "title": "Queen Victoria",
+   "author": "Lytton Strachey"
   }
  ],
- "waiting": 68,
- "generated_at": "2026-12-24T10:50:25+00:00"
+ "waiting": 67,
+ "generated_at": "2026-12-24T11:00:24+00:00"
 }
