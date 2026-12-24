@@ -6776,6 +6776,15 @@
   "review": true,
   "tag": "joseph-jacobs-indian-fairy-tales-v1"
  },
+ "josephine-tey-the-man-in-the-queue": {
+  "bytes": 1891009,
+  "chapters": 18,
+  "date": "2026-12-24",
+  "fingerprint": "e8f23a80ca44a61a",
+  "rel": "josephine-tey/the-man-in-the-queue",
+  "review": true,
+  "tag": "josephine-tey-the-man-in-the-queue-v1"
+ },
  "joshua-slocum-sailing-alone-around-the-world": {
   "bytes": 1878032,
   "chapters": 24,
