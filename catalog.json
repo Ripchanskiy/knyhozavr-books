@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T21:03:58+00:00",
+ "generated_at": "2026-12-24T21:12:18+00:00",
  "books": [
+  {
+   "id": "lytton-strachey-queen-victoria",
+   "version": 1,
+   "tag": "lytton-strachey-queen-victoria-v1",
+   "fingerprint": "6cd0b3d021c4d964",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/lytton-strachey-queen-victoria-v1",
+   "date": "2026-12-24T21:12:17Z",
+   "title": "Королева Вікторія",
+   "author": "Літтон Стречі",
+   "original": "Lytton Strachey. Queen Victoria",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/lytton-strachey/queen-victoria",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lytton-strachey-queen-victoria-v1/lytton-strachey-queen-victoria.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "lytton-strachey-queen-victoria.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lytton-strachey-queen-victoria-v1/lytton-strachey-queen-victoria.uk.epub",
+     "size": 764454
+    },
+    {
+     "ext": "md",
+     "name": "lytton-strachey-queen-victoria.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lytton-strachey-queen-victoria-v1/lytton-strachey-queen-victoria.uk.md",
+     "size": 942549
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Публікація «Видатних вікторіанців» Літтона Стречі у 1918 році мала величезний успіх. У ній Стречі поглянув на чотирьох культових постатей Вікторіанської доби та зруйнував агіографічні ілюзії, що їх оточували. Здається цілком доречним, що у 1921 році він продовжив цю тему, написавши не менш безпристрасну, але справедливу біографію особи, яка стояла на вершині тієї епохи, самої королеви Вікторії.",
+    "Ґрунтовно дослідивши тему, з посиланнями, задокументованими у сотнях приміток, Стречі розглядає життя молодої жінки, яка, коли народилася, зовсім не була певна, що стане британською монархинею. Він також приділяє чимало уваги її чоловікові, принцу Альберту, який, за словами Стречі, розвивається від легковажного юнака до справді видатної та ефективної постаті в британському суспільстві, хоча й продовжує загалом сприйматися як чужинець.",
+    "Сатиричний та дотепний стиль Стречі робить цю розповідь про королеву Вікторію та принца Альберта захопливим і дуже пізнавальним читанням."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "lytton-strachey-eminent-victorians",
    "version": 1,
