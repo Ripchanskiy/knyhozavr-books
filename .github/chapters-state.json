@@ -7190,6 +7190,24 @@
   "review": true,
   "tag": "lord-dunsany-the-king-of-elflands-daughter-v1"
  },
+ "louis-bromfield-early-autumn": {
+  "bytes": 1878079,
+  "chapters": 10,
+  "date": "2026-12-24",
+  "fingerprint": "f1fb431296ae95ee",
+  "rel": "louis-bromfield/early-autumn",
+  "review": true,
+  "tag": "louis-bromfield-early-autumn-v1"
+ },
+ "louis-couperus-the-tour-alexander-teixeira-de-ma": {
+  "bytes": 1855927,
+  "chapters": 31,
+  "date": "2026-12-24",
+  "fingerprint": "76ef3b6ffe2958f5",
+  "rel": "louis-couperus/the-tour",
+  "review": true,
+  "tag": "louis-couperus-the-tour-alexander-teixeira-de-ma-v1"
+ },
  "louis-h-sullivan-the-autobiography-of-an-idea": {
   "bytes": 1976988,
   "chapters": 15,
