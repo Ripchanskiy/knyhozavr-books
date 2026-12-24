@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T01:58:57+00:00",
+ "generated_at": "2026-12-24T02:19:25+00:00",
  "books": [
+  {
+   "id": "josiah-henson-father-hensons-story-of-his-own-li",
+   "version": 1,
+   "tag": "josiah-henson-father-hensons-story-of-his-own-li-v1",
+   "fingerprint": "87c9e905e6e3b42a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/josiah-henson-father-hensons-story-of-his-own-li-v1",
+   "date": "2026-12-24T02:19:24Z",
+   "title": "Історія життя отця Генсона",
+   "author": "Джозайя Генсон",
+   "original": "Josiah Henson. Father Henson’s Story of His Own Life",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/josiah-henson/father-hensons-story-of-his-own-life",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/josiah-henson-father-hensons-story-of-his-own-li-v1/josiah-henson-father-hensons-story-of-his-own-li.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "josiah-henson-father-hensons-story-of-his-own-li.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/josiah-henson-father-hensons-story-of-his-own-li-v1/josiah-henson-father-hensons-story-of-his-own-li.uk.epub",
+     "size": 660002
+    },
+    {
+     "ext": "md",
+     "name": "josiah-henson-father-hensons-story-of-his-own-li.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/josiah-henson-father-hensons-story-of-his-own-li-v1/josiah-henson-father-hensons-story-of-his-own-li.uk.md",
+     "size": 357217
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Народившись у рабстві в Меріленді 1789 року, Джозайя Генсон був розлучений зі своєю родиною та зазнав жорстокого поводження, перш ніж у 1830 році втекти до Канади з дружиною та дітьми. Його неймовірна історія виживання, віри та остаточної свободи стала одним із найвпливовіших оповідань про рабство ХІХ століття.",
+    "Оповідь Генсона — це розповідь з перших вуст про жахи рабства, зокрема про жорстоке покарання його батька, болісний продаж інших поневолених людей та його власну боротьбу між відданістю господарю й прагненням до свободи. Здобувши свободу, Генсон став методистським проповідником і лідером громади в Канаді, допомагаючи іншим втікачам-рабам будувати нове життя та здійснюючи небезпечні місії на Південь, щоб проводити інших до свободи підземною залізницею.",
+    "Опублікована 1858 року з передмовою Гаррієт Бічер-Стоу, ця автобіографія, як вважають, надихнула її на написання роману «Хатина дядька Тома». Історія Генсона є потужним свідченням людської стійкості та прагнення до гідності перед обличчям гноблення."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "joseph-conrad-under-western-eyes",
    "version": 1,
