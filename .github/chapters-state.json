@@ -7073,6 +7073,15 @@
   "review": true,
   "tag": "laurence-sterne-the-life-and-opinions-of-tristra-v1"
  },
+ "lew-wallace-ben-hur": {
+  "bytes": 5948671,
+  "chapters": 82,
+  "date": "2026-12-24",
+  "fingerprint": "38a32eaf6d5886f1",
+  "rel": "lew-wallace/ben-hur",
+  "review": true,
+  "tag": "lew-wallace-ben-hur-v1"
+ },
  "lewis-carroll-a-tangled-tale": {
   "bytes": 858732,
   "chapters": 12,
@@ -7144,6 +7153,15 @@
   "rel": "lord-dunsany/the-book-of-wonder",
   "review": true,
   "tag": "lord-dunsany-the-book-of-wonder-sidney-h-sime-v1"
+ },
+ "lord-dunsany-the-gods-of-pegana": {
+  "bytes": 1328899,
+  "chapters": 32,
+  "date": "2026-12-24",
+  "fingerprint": "f5555eab9ad8b637",
+  "rel": "lord-dunsany/the-gods-of-pegana",
+  "review": true,
+  "tag": "lord-dunsany-the-gods-of-pegana-v1"
  },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
