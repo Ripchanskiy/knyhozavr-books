@@ -6812,6 +6812,15 @@
   "review": true,
   "tag": "jules-verne-facing-the-flag-f-tennyson-neely-v1"
  },
+ "jules-verne-robur-the-conqueror-sampson-low-mars": {
+  "bytes": 1651762,
+  "chapters": 23,
+  "date": "2026-12-24",
+  "fingerprint": "d8b21c141da894a2",
+  "rel": "jules-verne/robur-the-conqueror",
+  "review": true,
+  "tag": "jules-verne-robur-the-conqueror-sampson-low-mars-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
