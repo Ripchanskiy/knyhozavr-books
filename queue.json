@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "jules-verne-an-antarctic-mystery-frances-cashel",
-   "title": "An Antarctic Mystery",
-   "author": "Jules Verne",
-   "percent": 97
-  },
-  {
    "id": "jules-verne-michael-strogoff-w-h-g-kingston",
    "title": "Michael Strogoff",
    "author": "Jules Verne",
-   "percent": 63
+   "percent": 66
   },
   {
    "id": "jules-verne-the-adventures-of-captain-hatteras-j",
    "title": "The Adventures of Captain Hatteras",
    "author": "Jules Verne",
-   "percent": 13
+   "percent": 15
   },
   {
    "id": "jules-verne-the-child-of-the-cavern-vincent-park",
    "title": "The Child of the Cavern",
    "author": "Jules Verne",
+   "percent": 8
+  },
+  {
+   "id": "jules-verne-the-fur-country-nancy-bell",
+   "title": "The Fur Country",
+   "author": "Jules Verne",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "jules-verne-the-fur-country-nancy-bell",
-   "title": "The Fur Country",
-   "author": "Jules Verne"
-  },
   {
    "id": "jules-verne-the-giant-raft-w-j-gordon",
    "title": "The Giant Raft",
@@ -129,6 +124,6 @@
    "author": "L. T. Hobhouse"
   }
  ],
- "waiting": 20,
- "generated_at": "2026-12-24T04:12:06+00:00"
+ "waiting": 19,
+ "generated_at": "2026-12-24T04:15:53+00:00"
 }
