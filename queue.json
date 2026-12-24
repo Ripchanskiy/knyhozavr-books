@@ -6,33 +6,28 @@
    "id": "l-m-montgomery-emily-of-new-moon",
    "title": "Emily of New Moon",
    "author": "L. M. Montgomery",
-   "percent": 84
-  },
-  {
-   "id": "lady-gregory-w-b-yeats-the-unicorn-from-the-star",
-   "title": "The Unicorn from the Stars",
-   "author": "Lady Gregory, W. B. Yeats",
-   "percent": 89
+   "percent": 87
   },
   {
    "id": "langston-hughes-not-without-laughter",
    "title": "Not Without Laughter",
    "author": "Langston Hughes",
-   "percent": 2
+   "percent": 6
   },
   {
    "id": "langston-hughes-zora-neale-hurston-the-mule-bone",
    "title": "The Mule-Bone",
    "author": "Langston Hughes, Zora Neale Hurston",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 9
+  },
   {
    "id": "laurence-sterne-the-life-and-opinions-of-tristra",
    "title": "The Life and Opinions of Tristram Shandy, Gentleman",
-   "author": "Laurence Sterne"
-  },
+   "author": "Laurence Sterne",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "lew-wallace-ben-hur",
    "title": "Ben Hur",
@@ -177,8 +172,13 @@
    "id": "m-e-braddon-the-venetians",
    "title": "The Venetians",
    "author": "M. E. Braddon"
+  },
+  {
+   "id": "m-g-lewis-the-monk",
+   "title": "The Monk",
+   "author": "M. G. Lewis"
   }
  ],
- "waiting": 62,
- "generated_at": "2026-12-24T12:49:43+00:00"
+ "waiting": 61,
+ "generated_at": "2026-12-24T12:52:53+00:00"
 }
