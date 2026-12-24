@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "joseph-conrad-victory",
-   "title": "Victory",
-   "author": "Joseph Conrad",
-   "percent": 97
-  },
-  {
    "id": "josephine-tey-the-man-in-the-queue",
    "title": "The Man in the Queue",
    "author": "Josephine Tey",
-   "percent": 61
+   "percent": 68
   },
   {
    "id": "jules-verne-an-antarctic-mystery-frances-cashel",
    "title": "An Antarctic Mystery",
    "author": "Jules Verne",
-   "percent": 8
+   "percent": 13
   },
   {
    "id": "jules-verne-facing-the-flag-f-tennyson-neely",
    "title": "Facing the Flag",
    "author": "Jules Verne",
+   "percent": 9
+  },
+  {
+   "id": "jules-verne-michael-strogoff-w-h-g-kingston",
+   "title": "Michael Strogoff",
+   "author": "Jules Verne",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "jules-verne-michael-strogoff-w-h-g-kingston",
-   "title": "Michael Strogoff",
-   "author": "Jules Verne"
-  },
   {
    "id": "jules-verne-robur-the-conqueror-sampson-low-mars",
    "title": "Robur the Conqueror",
@@ -149,6 +144,6 @@
    "author": "L. T. Hobhouse"
   }
  ],
- "waiting": 24,
- "generated_at": "2026-12-24T02:28:51+00:00"
+ "waiting": 23,
+ "generated_at": "2026-12-24T02:34:37+00:00"
 }
