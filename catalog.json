@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T06:29:31+00:00",
+ "generated_at": "2026-12-24T06:59:41+00:00",
  "books": [
+  {
+   "id": "jules-verne-the-special-correspondent-the-boys-o",
+   "version": 1,
+   "tag": "jules-verne-the-special-correspondent-the-boys-o-v1",
+   "fingerprint": "3f03ab76665bf127",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/jules-verne-the-special-correspondent-the-boys-o-v1",
+   "date": "2026-12-24T06:59:40Z",
+   "title": "Спеціальний кореспондент",
+   "author": "Жуль Верн",
+   "original": "Jules Verne. The Special Correspondent",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/jules-verne/the-special-correspondent/the-boys-own-paper",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-the-special-correspondent-the-boys-o-v1/jules-verne-the-special-correspondent-the-boys-o.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "jules-verne-the-special-correspondent-the-boys-o.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-the-special-correspondent-the-boys-o-v1/jules-verne-the-special-correspondent-the-boys-o.uk.epub",
+     "size": 710378
+    },
+    {
+     "ext": "md",
+     "name": "jules-verne-the-special-correspondent-the-boys-o.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-the-special-correspondent-the-boys-o-v1/jules-verne-the-special-correspondent-the-boys-o.uk.md",
+     "size": 674268
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Події роману «Спеціальний кореспондент» розгортаються на початку 1890-х років. У центрі оповіді — Клодій Бомбарнак, спеціальний кореспондент паризької газети «ХХ століття», якого відряджають у подорож новопрокладеною Великою Трансазійською залізницею, що тягнеться від Узун-Ади (на східному узбережжі Каспійського моря) до Пекіна (Китаю). За тринадцять днів своєї мандрівки він зустрічає найрізноманітніших персонажів, зокрема нетерплячого американського бізнесмена, відсторонену англійську леді, російського майора, французького актора та акторку, молодого китайського аристократа в супроводі ексцентричного лікаря, а також німецького барона, який намагається об’їхати земну кулю за тридцять дев’ять днів — можливо, це відсилання до роману Верна «Навколо світу за вісімдесят днів», опублікованого двадцять років тому. Під час знайомства Бомбарнак присвоює кожному з них номер у своєму записнику та намагається дізнатися їх ближче, подорожуючи разом.",
+    "Як відданий спеціальний кореспондент, Бомбарнак найбільше боїться, що його майже двотижнева подорож мине без жодних цікавих подій, якими можна було б заповнити його колонки. Але його побоювання виявляються марними, і він стає свідком стількох же — а можливо, й навіть більших — небезпек і пригод, на скільки сподівався. Між цими епізодами ми також отримуємо цікавий погляд на Центральну Азію на зламі двадцятого століття, яка перебуває під впливом розширення політичної сфери Росії та Китаю, а також сил модернізації — Бомбарнак сумує, побачивши електричні вуличні ліхтарі в стародавніх містах, і жахається, коли в Самарканді його обганяють двоє місцевих жителів на велосипедах.",
+    "Роман «Спеціальний кореспондент» вперше був опублікований у Франції 1892 року під назвою «Клодій Бомбарнак». Написаний на пізньому етапі творчості Верна, він демонструє його знання мов, людей і звичаїв, а також його дотепне почуття гумору. Цей англійський переклад, який вперше з’явився в журналі The Boy’s Own Paper у жовтні 1893 року, звучить дивовижно свіжо та сучасно і запрошує читача в захопливу подорож разом із невгамовним кореспондентом Верна."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "jules-verne-the-fur-country-nancy-bell",
    "version": 1,
