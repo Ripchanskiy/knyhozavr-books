@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T00:12:27+00:00",
+ "generated_at": "2026-12-24T00:27:46+00:00",
  "books": [
+  {
+   "id": "joseph-conrad-the-rescue",
+   "version": 1,
+   "tag": "joseph-conrad-the-rescue-v1",
+   "fingerprint": "9ad3ff61556ae3bd",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/joseph-conrad-the-rescue-v1",
+   "date": "2026-12-24T00:27:46Z",
+   "title": "Порятунок",
+   "author": "Джозеф Конрад",
+   "original": "Joseph Conrad. The Rescue",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/joseph-conrad/the-rescue",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-the-rescue-v1/joseph-conrad-the-rescue.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "joseph-conrad-the-rescue.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-the-rescue-v1/joseph-conrad-the-rescue.uk.epub",
+     "size": 684243
+    },
+    {
+     "ext": "md",
+     "name": "joseph-conrad-the-rescue.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-the-rescue-v1/joseph-conrad-the-rescue.uk.md",
+     "size": 1274222
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Том Лінгард, капітан судна «Блискавка», повертається до Малайського архіпелагу, щоб виконати свою обіцянку вигнаному малайському принцу та принцесі допомогти їм повернути контроль над своїм королівством. Плани Лінгарда порушуються, коли його корабель натрапляє на невеликий човен, який опинився на тому ж острові, де Лінгард мав зустрітися з принцом.",
+    "Прибувши, Лінгард зустрічає пасажирів човна: містера Треверса, успішного бізнесмена і власника човна, його дружину Едіт та містера д’Алькасера, їхнього іспанського знайомого. Лінгард стикається з опором містера Треверса, який відмовляється від його допомоги; але перш ніж Лінгард може піти, з’являються принц і принцеса та руйнують його плани. Цьому ще більше заважає те, що Лінгард закохався в Едіт Треверс, і раптова поява місцевого племені, яке прагне привласнити ресурси човна.",
+    "У передмові Конрад пояснює, що робота над «Рятувальником» тривала понад двадцять років: хоча він знав напрямок історії, він не був переконаний, що зможе її чітко викласти, тому вона відкладалася на довгі роки, поки він працював над своїми численними іншими романами."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "joseph-conrad-the-shadow-line",
    "version": 1,
