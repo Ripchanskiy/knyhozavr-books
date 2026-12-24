@@ -7154,6 +7154,15 @@
   "review": true,
   "tag": "lord-dunsany-the-book-of-wonder-sidney-h-sime-v1"
  },
+ "lord-dunsany-the-charwomans-shadow": {
+  "bytes": 2156587,
+  "chapters": 30,
+  "date": "2026-12-24",
+  "fingerprint": "2371a57c41deb1a5",
+  "rel": "lord-dunsany/the-charwomans-shadow",
+  "review": true,
+  "tag": "lord-dunsany-the-charwomans-shadow-v1"
+ },
  "lord-dunsany-the-gods-of-pegana": {
   "bytes": 1328899,
   "chapters": 32,
