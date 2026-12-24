@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T10:47:20+00:00",
+ "generated_at": "2026-12-24T10:50:05+00:00",
  "books": [
+  {
+   "id": "l-frank-baum-the-marvelous-land-of-oz",
+   "version": 1,
+   "tag": "l-frank-baum-the-marvelous-land-of-oz-v1",
+   "fingerprint": "fb09c5efe33f5847",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/l-frank-baum-the-marvelous-land-of-oz-v1",
+   "date": "2026-12-24T10:50:05Z",
+   "title": "Дивовижна країна Оз",
+   "author": "Л. Френк Баум",
+   "original": "L. Frank Baum. The Marvelous Land of Oz",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Фентезі",
+    "Дитяча література",
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/l-frank-baum/the-marvelous-land-of-oz",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/l-frank-baum-the-marvelous-land-of-oz-v1/l-frank-baum-the-marvelous-land-of-oz.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "l-frank-baum-the-marvelous-land-of-oz.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/l-frank-baum-the-marvelous-land-of-oz-v1/l-frank-baum-the-marvelous-land-of-oz.uk.epub",
+     "size": 541636
+    },
+    {
+     "ext": "md",
+     "name": "l-frank-baum-the-marvelous-land-of-oz.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/l-frank-baum-the-marvelous-land-of-oz-v1/l-frank-baum-the-marvelous-land-of-oz.uk.md",
+     "size": 404779
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Через чотири роки після написання свого надзвичайно популярного «Дивовижного чарівника країни Оз» Л. Френк Баум повернувся до Країни Оз у цій другій книзі з чотирнадцяти, які він написав про чарівну країну. Як і її попередниця, «Чарівна країна Оз» протягом багатьох років тішила дітей і була адаптована для театральних вистав, фільмів та коміксів.",
+    "Хлопчик на ім’я Тіп живе в країні Ґілікін в Оз зі старою відьмою на ім’я Момбі. Коли Момбі погрожує перетворити Тіпа на статую, він тікає зі своїм другом Джеком — дерев’яним чоловіком з гарбузом замість голови, якого оживили за допомогою магії. Тоді він вирушає до Смарагдового міста, де починає захопливу пригоду, зустрічаючи нових дивакуватих персонажів і старих знайомих з першої книги."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "l-frank-baum-the-road-to-oz",
    "version": 1,
