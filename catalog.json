@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T15:16:40+00:00",
+ "generated_at": "2026-12-24T15:36:25+00:00",
  "books": [
+  {
+   "id": "laurence-sterne-the-life-and-opinions-of-tristra",
+   "version": 1,
+   "tag": "laurence-sterne-the-life-and-opinions-of-tristra-v1",
+   "fingerprint": "d993a0ea3d278354",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/laurence-sterne-the-life-and-opinions-of-tristra-v1",
+   "date": "2026-12-24T15:36:25Z",
+   "title": "Життя і думки джентльмена Трістрама Шенді",
+   "author": "Лоренс Стерн",
+   "original": "Laurence Sterne. The Life and Opinions of Tristram Shandy, Gentleman",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/laurence-sterne/the-life-and-opinions-of-tristram-shandy-gentleman",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/laurence-sterne-the-life-and-opinions-of-tristra-v1/laurence-sterne-the-life-and-opinions-of-tristra.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "laurence-sterne-the-life-and-opinions-of-tristra.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/laurence-sterne-the-life-and-opinions-of-tristra-v1/laurence-sterne-the-life-and-opinions-of-tristra.uk.epub",
+     "size": 1987967
+    },
+    {
+     "ext": "md",
+     "name": "laurence-sterne-the-life-and-opinions-of-tristra.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/laurence-sterne-the-life-and-opinions-of-tristra-v1/laurence-sterne-the-life-and-opinions-of-tristra.uk.md",
+     "size": 1830574
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Життя та думки Трістрама Шенді, джентльмена, вигадана автобіографія однойменного оповідача, містить — можливо, на диво — небагато ні про його життя, ні про його думки, але те, що в ній є, — це звивиста подорож крізь пригоди його близької родини та їхніх знайомих. Книга відома тим, що в ній більше пояснювальних відступів і кролячих нір, якими веде нас оповідач, ніж власне подій, які він мав намір описати, але роблячи це, він малює яскравий портрет персонажів та їхніх особистих історій.",
+    "Виданий двома томами протягом восьми років, «Трістрам Шенді» мав миттєвий комерційний успіх, хоча й не без деякої плутанини серед критиків. Дослідження Стерном форми, яке розширювало тогочасні межі того, що могло називатися романом, мало величезний вплив, здобувши прихильників таких різних, як Маркс, Шопенгауер, Джойс, Вулф і Рушді. Книгу було перекладено багатьма іншими мовами та адаптовано для сцени, радіо й кіно."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "lewis-mumford-the-story-of-utopias",
    "version": 1,
