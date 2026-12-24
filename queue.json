@@ -6,33 +6,28 @@
    "id": "lloyd-c-douglas-magnificent-obsession",
    "title": "Magnificent Obsession",
    "author": "Lloyd C. Douglas",
-   "percent": 49
+   "percent": 68
   },
   {
    "id": "lord-dunsany-the-charwomans-shadow",
    "title": "The Charwoman’s Shadow",
    "author": "Lord Dunsany",
-   "percent": 16
-  },
-  {
-   "id": "lord-dunsany-the-gods-of-pegana",
-   "title": "The Gods of Pegāna",
-   "author": "Lord Dunsany",
-   "percent": 8
+   "percent": 49
   },
   {
    "id": "lord-dunsany-the-king-of-elflands-daughter",
    "title": "The King of Elfland’s Daughter",
    "author": "Lord Dunsany",
-   "percent": 3
-  }
- ],
- "next": [
+   "percent": 52
+  },
   {
    "id": "louis-bromfield-early-autumn",
    "title": "Early Autumn",
-   "author": "Louis Bromfield"
-  },
+   "author": "Louis Bromfield",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "louis-couperus-the-tour-alexander-teixeira-de-ma",
    "title": "The Tour",
@@ -177,8 +172,13 @@
    "id": "margaret-oliphant-the-ladies-lindores",
    "title": "The Ladies Lindores",
    "author": "Margaret Oliphant"
+  },
+  {
+   "id": "margaret-oliphant-the-perpetual-curate",
+   "title": "The Perpetual Curate",
+   "author": "Margaret Oliphant"
   }
  ],
- "waiting": 78,
- "generated_at": "2026-12-24T17:26:50+00:00"
+ "waiting": 77,
+ "generated_at": "2026-12-24T17:50:52+00:00"
 }
