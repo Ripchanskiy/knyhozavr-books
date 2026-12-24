@@ -6956,6 +6956,15 @@
   "review": true,
   "tag": "l-frank-baum-ozma-of-oz-v1"
  },
+ "l-frank-baum-the-marvelous-land-of-oz": {
+  "bytes": 1558550,
+  "chapters": 25,
+  "date": "2026-12-24",
+  "fingerprint": "fb09c5efe33f5847",
+  "rel": "l-frank-baum/the-marvelous-land-of-oz",
+  "review": true,
+  "tag": "l-frank-baum-the-marvelous-land-of-oz-v1"
+ },
  "l-frank-baum-the-road-to-oz": {
   "bytes": 1513376,
   "chapters": 25,
