@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T16:59:30+00:00",
+ "generated_at": "2026-12-24T17:16:52+00:00",
  "books": [
+  {
+   "id": "lord-dunsany-the-book-of-wonder-sidney-h-sime",
+   "version": 1,
+   "tag": "lord-dunsany-the-book-of-wonder-sidney-h-sime-v1",
+   "fingerprint": "d5cab4a428dd552a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/lord-dunsany-the-book-of-wonder-sidney-h-sime-v1",
+   "date": "2026-12-24T17:16:51Z",
+   "title": "Книга Див",
+   "author": "Лорд Дансені",
+   "original": "Lord Dunsany. The Book of Wonder",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/lord-dunsany/the-book-of-wonder/sidney-h-sime",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lord-dunsany-the-book-of-wonder-sidney-h-sime-v1/lord-dunsany-the-book-of-wonder-sidney-h-sime.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "lord-dunsany-the-book-of-wonder-sidney-h-sime.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lord-dunsany-the-book-of-wonder-sidney-h-sime-v1/lord-dunsany-the-book-of-wonder-sidney-h-sime.uk.epub",
+     "size": 7396902
+    },
+    {
+     "ext": "md",
+     "name": "lord-dunsany-the-book-of-wonder-sidney-h-sime.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lord-dunsany-the-book-of-wonder-sidney-h-sime-v1/lord-dunsany-the-book-of-wonder-sidney-h-sime.uk.md",
+     "size": 219302
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Книга Див» — одна з численних збірок фантастичних оповідань лорда Дансені. Хоча багато його збірок були ілюстровані, ця особлива відрізняється — ілюстрації були завершені першими. Дансені потім використав ілюстрації як натхнення для історій навколо них.",
+    "Ця збірка містить чотирнадцять коротких оповідань, усі вони примхливі, сповнені уяви та глибоко дивні. Дансені пише історії, які не завжди мають щасливий кінець, і ці не є винятком — хоча вони написані майже в стилі казки чи алегорії, кожна з них має меланхолійний, мстивий або навіть божевільний відтінок."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "lord-dunsany-fifty-one-tales",
    "version": 1,
