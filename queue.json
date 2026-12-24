@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "jules-verne-the-giant-raft-w-j-gordon",
-   "title": "The Giant Raft",
-   "author": "Jules Verne",
-   "percent": 96
-  },
-  {
    "id": "jules-verne-ticket-no-9672-laura-e-kendall",
    "title": "Ticket No. 9672",
    "author": "Jules Verne",
-   "percent": 20
+   "percent": 27
   },
   {
    "id": "jules-verne-topsy-turvy-j-g-ogilvie",
    "title": "Topsy-Turvy",
    "author": "Jules Verne",
-   "percent": 48
+   "percent": 65
   },
   {
    "id": "julia-peterkin-scarlet-sister-mary",
    "title": "Scarlet Sister Mary",
    "author": "Julia Peterkin",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 8
+  },
   {
    "id": "katharine-a-carl-with-the-empress-dowager-of-chi",
    "title": "With the Empress Dowager of China",
-   "author": "Katharine A. Carl"
-  },
+   "author": "Katharine A. Carl",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "katharine-susannah-prichard-the-black-opal",
    "title": "The Black Opal",
@@ -177,8 +172,13 @@
    "id": "lord-dunsany-the-king-of-elflands-daughter",
    "title": "The King of Elfland’s Daughter",
    "author": "Lord Dunsany"
+  },
+  {
+   "id": "louis-bromfield-early-autumn",
+   "title": "Early Autumn",
+   "author": "Louis Bromfield"
   }
  ],
- "waiting": 65,
- "generated_at": "2026-12-24T07:22:33+00:00"
+ "waiting": 64,
+ "generated_at": "2026-12-24T07:28:17+00:00"
 }
