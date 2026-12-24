@@ -6,33 +6,28 @@
    "id": "lew-wallace-ben-hur",
    "title": "Ben Hur",
    "author": "Lew Wallace",
-   "percent": 77
+   "percent": 79
   },
   {
    "id": "lewis-carroll-sylvie-and-bruno",
    "title": "Sylvie and Bruno",
    "author": "Lewis Carroll",
-   "percent": 70
-  },
-  {
-   "id": "liam-oflaherty-the-informer",
-   "title": "The Informer",
-   "author": "Liam O’Flaherty",
-   "percent": 93
+   "percent": 73
   },
   {
    "id": "lloyd-c-douglas-magnificent-obsession",
    "title": "Magnificent Obsession",
    "author": "Lloyd C. Douglas",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 6
+  },
   {
    "id": "lord-dunsany-fifty-one-tales",
    "title": "Fifty-One Tales",
-   "author": "Lord Dunsany"
-  },
+   "author": "Lord Dunsany",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "lord-dunsany-the-book-of-wonder-sidney-h-sime",
    "title": "The Book of Wonder",
@@ -177,8 +172,13 @@
    "id": "margaret-oliphant-a-country-gentleman-and-his-fa",
    "title": "A Country Gentleman and His Family",
    "author": "Margaret Oliphant"
+  },
+  {
+   "id": "margaret-oliphant-hester",
+   "title": "Hester",
+   "author": "Margaret Oliphant"
   }
  ],
- "waiting": 83,
- "generated_at": "2026-12-24T16:26:03+00:00"
+ "waiting": 82,
+ "generated_at": "2026-12-24T16:32:07+00:00"
 }
