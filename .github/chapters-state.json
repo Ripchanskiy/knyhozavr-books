@@ -7163,6 +7163,15 @@
   "review": true,
   "tag": "lord-dunsany-the-gods-of-pegana-v1"
  },
+ "lord-dunsany-the-king-of-elflands-daughter": {
+  "bytes": 2256044,
+  "chapters": 35,
+  "date": "2026-12-24",
+  "fingerprint": "ac0a2d075c49f015",
+  "rel": "lord-dunsany/the-king-of-elflands-daughter",
+  "review": true,
+  "tag": "lord-dunsany-the-king-of-elflands-daughter-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
