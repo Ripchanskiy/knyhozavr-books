@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T05:09:21+00:00",
+ "generated_at": "2026-12-24T05:09:46+00:00",
  "books": [
+  {
+   "id": "jules-verne-michael-strogoff-w-h-g-kingston",
+   "version": 1,
+   "tag": "jules-verne-michael-strogoff-w-h-g-kingston-v1",
+   "fingerprint": "e4cb7a0bb909e87a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/jules-verne-michael-strogoff-w-h-g-kingston-v1",
+   "date": "2026-12-24T05:09:38Z",
+   "title": "Михайло Строгов",
+   "author": "Жуль Верн",
+   "original": "Jules Verne. Michael Strogoff",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/jules-verne/michael-strogoff/w-h-g-kingston",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-michael-strogoff-w-h-g-kingston-v1/jules-verne-michael-strogoff-w-h-g-kingston.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "jules-verne-michael-strogoff-w-h-g-kingston.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-michael-strogoff-w-h-g-kingston-v1/jules-verne-michael-strogoff-w-h-g-kingston.uk.epub",
+     "size": 949680
+    },
+    {
+     "ext": "md",
+     "name": "jules-verne-michael-strogoff-w-h-g-kingston.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-michael-strogoff-w-h-g-kingston-v1/jules-verne-michael-strogoff-w-h-g-kingston.uk.md",
+     "size": 942757
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Жуль Верн, мабуть, найбільше відомий своїми науково-фантастичними історіями, а «Михайло Строгов» ламає цей стереотип. Це правдива розповідь про подорож головного героя Сибіром, щоб доставити важливе послання братові російського царя.",
+    "Як і в інших творах Верна, Строгов зустрічає на своєму шляху чимало колоритних персонажів, і разом вони створюють яскраве зображення суворого життя в Російсько-Сибірському краї, а також стійкого духу його мешканців. Сучасники відзначали увагу до деталей і точність як фізичних, так і географічних описів Сибіру, хоча також кажуть, що Верн дозволив собі деяку художню вольність у відтворенні деяких історичних подій.",
+    "Сучасні критики погодилися, що «Михайло Строгов» — захоплива розповідь про силу людей, патріотизм і відданість однієї людини іншій. Сучасні критики вважають його одним із найкращих романів Верна.",
+    "Хоча В. Г. К. Кінгстон був названий перекладачем, коли це видання було опубліковане, насправді переклад виконала дружина Кінгстона, Агнес Кінлох Кінгстон. Цей факт було згадано в її публічному некролозі, але його було забуто, аж поки його не відновили сучасні дослідження."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "jules-verne-the-child-of-the-cavern-vincent-park",
    "version": 1,
