@@ -6992,6 +6992,15 @@
   "review": true,
   "tag": "l-m-montgomery-anne-of-avonlea-v1"
  },
+ "l-m-montgomery-anne-of-green-gables": {
+  "bytes": 2923979,
+  "chapters": 38,
+  "date": "2026-12-24",
+  "fingerprint": "ace7120ed93c66f4",
+  "rel": "l-m-montgomery/anne-of-green-gables",
+  "review": true,
+  "tag": "l-m-montgomery-anne-of-green-gables-v1"
+ },
  "l-m-montgomery-anne-of-the-island": {
   "bytes": 2667989,
   "chapters": 41,
@@ -7000,6 +7009,15 @@
   "rel": "l-m-montgomery/anne-of-the-island",
   "review": true,
   "tag": "l-m-montgomery-anne-of-the-island-v1"
+ },
+ "l-m-montgomery-the-blue-castle": {
+  "bytes": 2683882,
+  "chapters": 45,
+  "date": "2026-12-24",
+  "fingerprint": "baa3198d7c2652e5",
+  "rel": "l-m-montgomery/the-blue-castle",
+  "review": true,
+  "tag": "l-m-montgomery-the-blue-castle-v1"
  },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
