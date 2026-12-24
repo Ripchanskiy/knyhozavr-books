@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T18:28:37+00:00",
+ "generated_at": "2026-12-24T18:32:01+00:00",
  "books": [
+  {
+   "id": "lloyd-c-douglas-magnificent-obsession",
+   "version": 1,
+   "tag": "lloyd-c-douglas-magnificent-obsession-v1",
+   "fingerprint": "5761da54a3dee522",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/lloyd-c-douglas-magnificent-obsession-v1",
+   "date": "2026-12-24T18:32:01Z",
+   "title": "Чудова одержимість",
+   "author": "Ллойд С. Дуглас",
+   "original": "Lloyd C. Douglas. Magnificent Obsession",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/lloyd-c-douglas/magnificent-obsession",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lloyd-c-douglas-magnificent-obsession-v1/lloyd-c-douglas-magnificent-obsession.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "lloyd-c-douglas-magnificent-obsession.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lloyd-c-douglas-magnificent-obsession-v1/lloyd-c-douglas-magnificent-obsession.uk.epub",
+     "size": 912279
+    },
+    {
+     "ext": "md",
+     "name": "lloyd-c-douglas-magnificent-obsession.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lloyd-c-douglas-magnificent-obsession-v1/lloyd-c-douglas-magnificent-obsession.uk.md",
+     "size": 875100
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Роберт «Боббі» Меррік, єдиний син заможних батьків з Мічигану, не очікує і не прагне нічого від життя, окрім «байдикування». Але коли він опосередковано спричиняє смерть шанованого детройтського нейрохірурга, Боббі вирішує кардинально змінити свій спосіб життя, щоб спокутувати свою провину в трагедії. У процесі цього він знаходить таємний щоденник покійного хірурга, який розкриває духовну одержимість, що ще більше змінить життя Боббі.",
+    "Лютеранський пастор Ллойд К. Дуглас почав працювати над «Чудовою одержимістю», своїм першим романом, у п’ятдесят років. Спочатку його рекламували як релігійну літературу, але він зазнав комерційного провалу, аж поки через вісімнадцять місяців його не почали просувати як любовний роман. У наступні роки Дуглас отримав безліч листів від читачів щодо духовних ідей роману; це спонукало його написати приквел під назвою «Таємний щоденник доктора Гадсона», який повністю представляє вигаданий щоденник, представлений у цьому романі.",
+    "«Чудова одержимість» поєднує стандартні штампи любовного роману з незвичайним переосмисленням послання християнських євангелій. У передмові до «Таємного щоденника доктора Гадсона» Дуглас писав, що його головна тема «походить з невеликої жменьки віршів, що знаходяться посередині Нагірної проповіді» в Євангелії від Матвія. У ній досліджується можливість егоїстичного альтруїзму та сумісність релігійного запалу з науковим світоглядом. Хоча роман ніколи не був у пошані в критиків, популярність, якої він колись досяг, свідчить про незмінну привабливість ідеї про приховану формулу успіху в житті."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "lord-dunsany-the-charwomans-shadow",
    "version": 1,
