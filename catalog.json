@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T17:16:52+00:00",
+ "generated_at": "2026-12-24T17:25:30+00:00",
  "books": [
+  {
+   "id": "lewis-carroll-sylvie-and-bruno",
+   "version": 1,
+   "tag": "lewis-carroll-sylvie-and-bruno-v1",
+   "fingerprint": "06adac978a52057a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/lewis-carroll-sylvie-and-bruno-v1",
+   "date": "2026-12-24T17:25:30Z",
+   "title": "Сільвія і Бруно",
+   "author": "Льюїс Керрол",
+   "original": "Lewis Carroll. Sylvie and Bruno",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/lewis-carroll/sylvie-and-bruno",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lewis-carroll-sylvie-and-bruno-v1/lewis-carroll-sylvie-and-bruno.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "lewis-carroll-sylvie-and-bruno.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lewis-carroll-sylvie-and-bruno-v1/lewis-carroll-sylvie-and-bruno.uk.epub",
+     "size": 1004396
+    },
+    {
+     "ext": "md",
+     "name": "lewis-carroll-sylvie-and-bruno.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lewis-carroll-sylvie-and-bruno-v1/lewis-carroll-sylvie-and-bruno.uk.md",
+     "size": 1291647
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У «Сильвії та Бруно» однойменні персонажі слугують зв’язком між двома місцями дії роману: Країною За, вигаданою землею, де їхній батько є Опікуном, і реальним світом, вікторіанською Англією. Після того, як їхнього батька зраджує їхній дядько, родина покидає свій дім і подорожує різними місцями, щоб зустріти цікавих і незвичайних персонажів.",
+    "Частина історії, що відбувається в Англії, є соціальним коментарем, у якому персонажі обговорюють філософію, релігію, мораль та економіку. Частина, що відбувається в Країні За, є казкою, подібною до набагато популярніших творів Керролла «Алісині пригоди в Дивокраї» та «Аліса в Задзеркаллі».",
+    "Роман є поєднанням двох раніше опублікованих оповідань, а також ідей, які Керролл збирав протягом багатьох років. Таке походження призводить до досить розкиданого сюжету, і книга не була добре сприйнята сучасними критиками та читачами."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "lord-dunsany-the-book-of-wonder-sidney-h-sime",
    "version": 1,
