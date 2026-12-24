@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "louis-couperus-the-tour-alexander-teixeira-de-ma",
-   "title": "The Tour",
-   "author": "Louis Couperus",
-   "percent": 99
-  },
-  {
    "id": "louis-joseph-vance-the-lone-wolf",
    "title": "The Lone Wolf",
    "author": "Louis Joseph Vance",
-   "percent": 6
+   "percent": 7
   },
   {
    "id": "louisa-may-alcott-behind-a-mask",
    "title": "Behind a Mask",
    "author": "Louisa May Alcott",
-   "percent": 3
+   "percent": 5
   },
   {
    "id": "ludwig-wittgenstein-tractatus-logico-philosophic",
    "title": "Tractatus Logico-Philosophicus",
    "author": "Ludwig Wittgenstein",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 3
+  },
   {
    "id": "luigi-pirandello-six-characters-in-search-of-an",
    "title": "Six Characters in Search of an Author",
-   "author": "Luigi Pirandello"
-  },
+   "author": "Luigi Pirandello",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "lysander-spooner-no-treason",
    "title": "No Treason",
@@ -177,8 +172,13 @@
    "id": "marie-belloc-lowndes-the-lodger",
    "title": "The Lodger",
    "author": "Marie Belloc Lowndes"
+  },
+  {
+   "id": "marie-belloc-lowndes-the-story-of-ivy",
+   "title": "The Story of Ivy",
+   "author": "Marie Belloc Lowndes"
   }
  ],
- "waiting": 71,
- "generated_at": "2026-12-24T19:20:20+00:00"
+ "waiting": 70,
+ "generated_at": "2026-12-24T19:21:16+00:00"
 }
