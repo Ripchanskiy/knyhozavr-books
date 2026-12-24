@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T14:13:15+00:00",
+ "generated_at": "2026-12-24T14:34:06+00:00",
  "books": [
+  {
+   "id": "lewis-mumford-sticks-and-stones",
+   "version": 1,
+   "tag": "lewis-mumford-sticks-and-stones-v1",
+   "fingerprint": "aa01b909153041cb",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/lewis-mumford-sticks-and-stones-v1",
+   "date": "2026-12-24T14:34:05Z",
+   "title": "Стіни та каміння",
+   "author": "Льюїс Мамфорд",
+   "original": "Lewis Mumford. Sticks and Stones",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/lewis-mumford/sticks-and-stones",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lewis-mumford-sticks-and-stones-v1/lewis-mumford-sticks-and-stones.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "lewis-mumford-sticks-and-stones.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lewis-mumford-sticks-and-stones-v1/lewis-mumford-sticks-and-stones.uk.epub",
+     "size": 465949
+    },
+    {
+     "ext": "md",
+     "name": "lewis-mumford-sticks-and-stones.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lewis-mumford-sticks-and-stones-v1/lewis-mumford-sticks-and-stones.uk.md",
+     "size": 430840
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У своїй книжці «Палиці та каміння» історик Льюїс Мамфорд обговорює, як американське суспільство розвивалося разом зі своєю архітектурою. Починаючи з перших поселень у Новій Англії й до початку двадцятого століття, Мамфорд простежує розвиток американського життя через його будівлі та міста, що постійно змінюються. Від простоти ранніх сіл, до класичного палладіанського стилю плантацій півдня перед Громадянською війною, до імперських будівель Вашингтона, й до одноманітності механічної епохи, Мамфорд стверджує, що кожен стиль архітектури спрямовує розвиток суспільства та його економіки в певному напрямку.",
+    "Зокрема, архітектура суспільства втілює певні цінності та заохочує певні види стосунків між людьми. Мамфорд стверджує, що масово вироблена, механічна архітектура призвела до дедалі більш одноманітного міського суспільства, яке втратило зв’язок із природою та схильне мінімізувати справжній людський контакт. Найбільш помітним наслідком цього є розростання передмість і спосіб життя маятникової міграції, які ставали дедалі більшими та поширенішими на початку двадцятого століття. Мамфорд завершує, закликаючи до необхідності нової, людиноцентричної архітектурної структури, включно з міським дизайном, яка могла б сприяти кращому, здоровішому суспільству."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "lewis-carroll-a-tangled-tale",
    "version": 1,
