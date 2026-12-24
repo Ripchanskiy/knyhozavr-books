@@ -6866,6 +6866,15 @@
   "review": true,
   "tag": "jules-verne-the-fur-country-nancy-bell-v1"
  },
+ "jules-verne-the-giant-raft-w-j-gordon": {
+  "bytes": 2881773,
+  "chapters": 40,
+  "date": "2026-12-24",
+  "fingerprint": "3ab9528d661af6bd",
+  "rel": "jules-verne/the-giant-raft",
+  "review": true,
+  "tag": "jules-verne-the-giant-raft-w-j-gordon-v1"
+ },
  "jules-verne-the-special-correspondent-the-boys-o": {
   "bytes": 2085894,
   "chapters": 27,
