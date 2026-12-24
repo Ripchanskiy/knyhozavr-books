@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T19:13:25+00:00",
+ "generated_at": "2026-12-24T19:19:23+00:00",
  "books": [
+  {
+   "id": "louis-h-sullivan-the-autobiography-of-an-idea",
+   "version": 1,
+   "tag": "louis-h-sullivan-the-autobiography-of-an-idea-v1",
+   "fingerprint": "618b0070b6eee63c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/louis-h-sullivan-the-autobiography-of-an-idea-v1",
+   "date": "2026-12-24T19:19:22Z",
+   "title": "Автобіографія ідеї",
+   "author": "Луїс Г. Салліван",
+   "original": "Louis H. Sullivan. The Autobiography of an Idea",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/louis-h-sullivan/the-autobiography-of-an-idea",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/louis-h-sullivan-the-autobiography-of-an-idea-v1/louis-h-sullivan-the-autobiography-of-an-idea.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "louis-h-sullivan-the-autobiography-of-an-idea.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/louis-h-sullivan-the-autobiography-of-an-idea-v1/louis-h-sullivan-the-autobiography-of-an-idea.uk.epub",
+     "size": 548767
+    },
+    {
+     "ext": "md",
+     "name": "louis-h-sullivan-the-autobiography-of-an-idea.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/louis-h-sullivan-the-autobiography-of-an-idea-v1/louis-h-sullivan-the-autobiography-of-an-idea.uk.md",
+     "size": 915191
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Луїс Салліван був одним із найважливіших архітекторів, які працювали на зламі 20-го століття. Його найвідоміші роботи були створені в Чикаго у складі фірми Адлер і Салліван, але він також проєктував будівлі, що мали гарну репутацію, в таких містах, як Філадельфія, Сент-Луїс і Баффало. Його називали і «батьком хмарочоса», і «батьком модернізму», а також вважають автором знаменитого вислову «форма визначається функцією».",
+    "Працюючи в киплячому котлі прогресу, яким було Чикаго після пожежі, Салліван застосував свій знаменитий вислів — «ідею» своєї автобіографії, — створюючи форми та граматику для нових видів висотних будівель, які стали можливими завдяки нововинайденій техніці сталевого каркасного будівництва. Але всупереч враженню спартанського мінімалізму, яке рух «Баугауз» середини століття привніс у вислів «форма визначається функцією», будівлі Саллівана часто були багато прикрашені органічними орнаментами в стилях боз-ар і модерн, що прикрашали їхні вишукано оформлені фасади.",
+    "Ця книга, його автобіографія, була замовлена журналом Американського інституту архітекторів. Салліван прийняв замовлення частково через фінансові труднощі, з якими зіткнувся в пізнішому житті; вона вперше була опублікована частинами, а потім як книга, у 1922 році. Салліван помер лише через два роки.",
+    "Розповідь ведеться від третьої особи, і в її перших трьох чвертях йдеться про юність Саллівана, його освіту та ранні роки учнівства в настільки елегантному прозовому стилі, що важко повірити, ніби Салліван був архітектором, а не письменником за фахом. Нічого про його особисте життя в дорослому віці не згадується, і, що дивно, майже не приділяється уваги жодній із конкретних будівель, які він спроєктував. Після того як він коротко описує початок свого легендарного партнерства з Данкмаром Адлером, він завершує книгу скороченим описом планування знаменитої Всесвітньої колумбійської виставки 1893 року в Чикаго — під час якої за кілька років було зведено кампус площею майже 700 акрів монументальних білих будівель у стилі боз-ар, завдяки чому Чикаго отримало прізвисько «Біле місто», — перш ніж перейти до філософського дослідження своєї теорії «форма визначається функцією»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "louis-hemon-maria-chapdelaine-w-h-blake",
    "version": 1,
