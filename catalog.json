@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T10:50:05+00:00",
+ "generated_at": "2026-12-24T10:59:55+00:00",
  "books": [
+  {
+   "id": "knut-hamsun-growth-of-the-soil-w-w-worster",
+   "version": 1,
+   "tag": "knut-hamsun-growth-of-the-soil-w-w-worster-v1",
+   "fingerprint": "f254d12032235014",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/knut-hamsun-growth-of-the-soil-w-w-worster-v1",
+   "date": "2026-12-24T10:59:55Z",
+   "title": "Земля і люди",
+   "author": "Кнут Гамсун",
+   "original": "Knut Hamsun. Growth of the Soil",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/knut-hamsun/growth-of-the-soil/w-w-worster",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/knut-hamsun-growth-of-the-soil-w-w-worster-v1/knut-hamsun-growth-of-the-soil-w-w-worster.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "knut-hamsun-growth-of-the-soil-w-w-worster.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/knut-hamsun-growth-of-the-soil-w-w-worster-v1/knut-hamsun-growth-of-the-soil-w-w-worster.uk.epub",
+     "size": 1072106
+    },
+    {
+     "ext": "md",
+     "name": "knut-hamsun-growth-of-the-soil-w-w-worster.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/knut-hamsun-growth-of-the-soil-w-w-worster-v1/knut-hamsun-growth-of-the-soil-w-w-worster.uk.md",
+     "size": 1222507
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Земля» була опублікована 1917 року й одразу здобула загальне визнання. Цей твір середнього та пізнього періоду творчості Гамсуна відзначався тоді революційним використанням літературних прийомів, як-от потік свідомості, та безпосереднім зображенням пасторального життя. Зосередженість на повсякденному житті звичайних людей спонукала науковців класифікувати його як роман норвезького нового реалізму.",
+    "Ісак, чоловік настільки сильний і простий, що нагадує первісного, фундаментального «простолюдина», знаходить порожню ділянку землі на межі століть у Норвегії та будує собі невеликий дім. Незабаром він приваблює дружину, Інґер, яку через заячу губу цуралися в місті, але яка, попри це, є працьовитою та сумлінною жінкою. Разом ці двоє земних створінь будують ферму та сім’ю, і спостерігають, як суспільство та цивілізація ростуть і розвиваються навколо них.",
+    "Праця Ісака й Інґер іноді змушує їх стикатися з навколишньою модерністю, що зароджується, але дивним чином роман не побудований на традиційному конфліктному сюжеті. Натомість, сталий плин життя на фермі, з його злетами й падіннями, випробуваннями та радощами, стає головним рушієм роману, а люди та їхній розвиток — його основними героями. Хоча скромні, прості герої час від часу вступають у конфлікт із величними силами цивілізації, найчастіше ці сили зображені як позитивні та симбіотичні супутники аграрного способу життя.",
+    "Гамсун отримав Нобелівську премію з літератури 1920 року за «Землю», один із рідкісних випадків, коли Нобелівський комітет присуджував премію за конкретний роман, а не за творчий доробок загалом. З того часу роман став вважатися класикою модерністської та норвезької літератури."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "l-frank-baum-the-marvelous-land-of-oz",
    "version": 1,
