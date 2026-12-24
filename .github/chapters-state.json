@@ -7271,6 +7271,15 @@
   "review": true,
   "tag": "lytton-strachey-eminent-victorians-v1"
  },
+ "lytton-strachey-queen-victoria": {
+  "bytes": 1903591,
+  "chapters": 11,
+  "date": "2026-12-24",
+  "fingerprint": "6cd0b3d021c4d964",
+  "rel": "lytton-strachey/queen-victoria",
+  "review": true,
+  "tag": "lytton-strachey-queen-victoria-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
