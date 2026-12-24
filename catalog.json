@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T21:12:18+00:00",
+ "generated_at": "2026-12-24T21:18:59+00:00",
  "books": [
+  {
+   "id": "louis-joseph-vance-the-lone-wolf",
+   "version": 1,
+   "tag": "louis-joseph-vance-the-lone-wolf-v1",
+   "fingerprint": "2507ab604e3aabc5",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/louis-joseph-vance-the-lone-wolf-v1",
+   "date": "2026-12-24T21:18:58Z",
+   "title": "Самотній вовк",
+   "author": "Луї Джозеф Венс",
+   "original": "Louis Joseph Vance. The Lone Wolf",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/louis-joseph-vance/the-lone-wolf",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/louis-joseph-vance-the-lone-wolf-v1/louis-joseph-vance-the-lone-wolf.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "louis-joseph-vance-the-lone-wolf.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/louis-joseph-vance-the-lone-wolf-v1/louis-joseph-vance-the-lone-wolf.uk.epub",
+     "size": 607809
+    },
+    {
+     "ext": "md",
+     "name": "louis-joseph-vance-the-lone-wolf.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/louis-joseph-vance-the-lone-wolf-v1/louis-joseph-vance-the-lone-wolf.uk.md",
+     "size": 767976
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У дощову зимову ніч у Парижі хлопчика залишають у ресторані «Труайон». Навіть не маючи імені, він починає нове життя під суворим наглядом власників ресторану, а згодом, завдяки одному з відвідувачів, потрапляє у злочинний світ. Через роки хлопчик, тепер відомий як Майкл Ланьяр, Самотній Вовк, стає досвідченим злодієм коштовностей, який знається на математиці, механіці та світському житті. Він змушений тікати і повертається до Парижа, де має обрати між самотнім життям злочинця та можливістю нового кохання.",
+    "«Самотній Вовк» — це перший із багатьох романів і фільмів, головним героєм яких є Майкл Ланьяр, злодій коштовностей."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "lytton-strachey-queen-victoria",
    "version": 1,
