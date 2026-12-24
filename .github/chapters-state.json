@@ -7073,6 +7073,15 @@
   "review": true,
   "tag": "lewis-carroll-a-tangled-tale-v1"
  },
+ "lewis-mumford-sticks-and-stones": {
+  "bytes": 1060580,
+  "chapters": 11,
+  "date": "2026-12-24",
+  "fingerprint": "aa01b909153041cb",
+  "rel": "lewis-mumford/sticks-and-stones",
+  "review": true,
+  "tag": "lewis-mumford-sticks-and-stones-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
