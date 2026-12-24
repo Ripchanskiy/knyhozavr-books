@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T20:09:35+00:00",
+ "generated_at": "2026-12-24T20:12:33+00:00",
  "books": [
+  {
+   "id": "ludwig-wittgenstein-tractatus-logico-philosophic",
+   "version": 1,
+   "tag": "ludwig-wittgenstein-tractatus-logico-philosophic-v1",
+   "fingerprint": "a3f38562779d46f1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ludwig-wittgenstein-tractatus-logico-philosophic-v1",
+   "date": "2026-12-24T20:12:33Z",
+   "title": "Логіко-філософський трактат",
+   "author": "Людвіг Вітгенштайн",
+   "original": "Ludwig Wittgenstein. Tractatus Logico-Philosophicus",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Філософія"
+   ],
+   "source": "https://standardebooks.org/ebooks/ludwig-wittgenstein/tractatus-logico-philosophicus/c-k-ogden",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ludwig-wittgenstein-tractatus-logico-philosophic-v1/ludwig-wittgenstein-tractatus-logico-philosophic.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "ludwig-wittgenstein-tractatus-logico-philosophic.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ludwig-wittgenstein-tractatus-logico-philosophic-v1/ludwig-wittgenstein-tractatus-logico-philosophic.uk.epub",
+     "size": 744119
+    },
+    {
+     "ext": "md",
+     "name": "ludwig-wittgenstein-tractatus-logico-philosophic.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ludwig-wittgenstein-tractatus-logico-philosophic-v1/ludwig-wittgenstein-tractatus-logico-philosophic.uk.md",
+     "size": 266950
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Людвіга Вітґенштайна багато хто вважає одним із найважливіших філософів XX століття. Він народився у Відні в неймовірно багатій родині, але відмовився від спадку і провів життя, чергуючи академічну діяльність із різними іншими ролями, зокрема, служив офіцером під час Першої світової війни та санітаром у лікарні під час Другої світової. Перебуваючи в академічних колах, Вітґенштайн навчався у Бертрана Рассела, а сам викладав у Кембриджі.",
+    "Він почав закладати основи «Логіко-філософського трактату», перебуваючи в окопах, і опублікував його після закінчення війни. Відтоді його стали вважати одним із найважливіших творів філософії XX століття. Після публікації Вітґенштайн дійшов висновку, що вона розв’язала всі філософські проблеми, тому за життя більше ніколи не публікував жодної книги.",
+    "Сама книга поділена на серію коротких, самоочевидних тверджень, за якими йдуть підтвердження, що роз’яснюють їхнє головне твердження, під-підтвердження тощо. Ці твердження досліджують природу філософії, наше розуміння світу навколо нас і те, як мова вписується в усе це. Ці погляди згодом стали відомі як «логічний атомізм».",
+    "Цей переклад, хоч і приписується К. К. Оґдену, насправді здебільшого є роботою Ф. П. Ремзі, одного зі студентів Оґдена. Ремзі завершив переклад, коли йому було лише 19 років. Переклад був особисто переглянутий і схвалений самим Вітґенштайном, який, хоч і був австрійцем, значну частину свого життя провів в Англії.",
+    "Значна частина змісту «Логіко-філософського трактату» є складною та важкою для розкриття. Її досі інтерпретують і досліджують."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "louisa-may-alcott-behind-a-mask",
    "version": 1,
