@@ -6,33 +6,28 @@
    "id": "lew-wallace-ben-hur",
    "title": "Ben Hur",
    "author": "Lew Wallace",
-   "percent": 90
+   "percent": 97
   },
   {
    "id": "lewis-carroll-sylvie-and-bruno",
    "title": "Sylvie and Bruno",
    "author": "Lewis Carroll",
-   "percent": 87
+   "percent": 96
   },
   {
    "id": "lloyd-c-douglas-magnificent-obsession",
    "title": "Magnificent Obsession",
    "author": "Lloyd C. Douglas",
-   "percent": 27
+   "percent": 41
   },
-  {
-   "id": "lord-dunsany-the-book-of-wonder-sidney-h-sime",
-   "title": "The Book of Wonder",
-   "author": "Lord Dunsany",
-   "percent": 5
-  }
- ],
- "next": [
   {
    "id": "lord-dunsany-the-charwomans-shadow",
    "title": "The Charwoman’s Shadow",
-   "author": "Lord Dunsany"
-  },
+   "author": "Lord Dunsany",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "lord-dunsany-the-gods-of-pegana",
    "title": "The Gods of Pegāna",
@@ -177,8 +172,13 @@
    "id": "margaret-oliphant-miss-marjoribanks",
    "title": "Miss Marjoribanks",
    "author": "Margaret Oliphant"
+  },
+  {
+   "id": "margaret-oliphant-phoebe-junior",
+   "title": "Phoebe, Junior",
+   "author": "Margaret Oliphant"
   }
  ],
- "waiting": 81,
- "generated_at": "2026-12-24T16:59:50+00:00"
+ "waiting": 80,
+ "generated_at": "2026-12-24T17:17:11+00:00"
 }
