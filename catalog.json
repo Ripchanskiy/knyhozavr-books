@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T03:01:37+00:00",
+ "generated_at": "2026-12-24T03:45:58+00:00",
  "books": [
+  {
+   "id": "jules-verne-facing-the-flag-f-tennyson-neely",
+   "version": 1,
+   "tag": "jules-verne-facing-the-flag-f-tennyson-neely-v1",
+   "fingerprint": "28bd1561a96faee7",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/jules-verne-facing-the-flag-f-tennyson-neely-v1",
+   "date": "2026-12-24T03:45:58Z",
+   "title": "Перед прапором",
+   "author": "Жуль Верн",
+   "original": "Jules Verne. Facing the Flag",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/jules-verne/facing-the-flag/f-tennyson-neely",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-facing-the-flag-f-tennyson-neely-v1/jules-verne-facing-the-flag-f-tennyson-neely.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "jules-verne-facing-the-flag-f-tennyson-neely.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-facing-the-flag-f-tennyson-neely-v1/jules-verne-facing-the-flag-f-tennyson-neely.uk.epub",
+     "size": 596570
+    },
+    {
+     "ext": "md",
+     "name": "jules-verne-facing-the-flag-f-tennyson-neely.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-facing-the-flag-f-tennyson-neely-v1/jules-verne-facing-the-flag-f-tennyson-neely.uk.md",
+     "size": 525349
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "В іншому науковому творі з його серії «Надзвичайні подорожі» Верн відправляє нас у подорож разом із Симоном Гартом, інженером, який видає себе за медичного доглядача вченого Томаса Роша. Винахід Рошем зброї, здатної завоювати світ, звів його з розуму. Поки параноїдальний лікар відпочиває в санаторії, жорстокий пірат Кер Карраже викрадає і Роша, і Гарта. Карраже забирає їх до таємного сховку в кратері згаслого вулкана на Бермудських островах, але Гарт вигадує геніальний план втечі."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "josephine-tey-the-man-in-the-queue",
    "version": 1,
