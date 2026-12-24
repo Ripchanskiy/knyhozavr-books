@@ -6,33 +6,28 @@
    "id": "laurence-sterne-the-life-and-opinions-of-tristra",
    "title": "The Life and Opinions of Tristram Shandy, Gentleman",
    "author": "Laurence Sterne",
-   "percent": 60
+   "percent": 88
   },
   {
    "id": "lew-wallace-ben-hur",
    "title": "Ben Hur",
    "author": "Lew Wallace",
-   "percent": 32
+   "percent": 49
   },
   {
    "id": "lewis-carroll-sylvie-and-bruno",
    "title": "Sylvie and Bruno",
    "author": "Lewis Carroll",
-   "percent": 13
+   "percent": 35
   },
   {
-   "id": "lewis-mumford-the-story-of-utopias",
-   "title": "The Story of Utopias",
-   "author": "Lewis Mumford",
+   "id": "liam-oflaherty-the-informer",
+   "title": "The Informer",
+   "author": "Liam O’Flaherty",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "liam-oflaherty-the-informer",
-   "title": "The Informer",
-   "author": "Liam O’Flaherty"
-  },
   {
    "id": "linda-brent-incidents-in-the-life-of-a-slave-gir",
    "title": "Incidents in the Life of a Slave Girl",
@@ -177,8 +172,13 @@
    "id": "manly-wade-wellman-short-fiction",
    "title": "Short Fiction",
    "author": "Manly Wade Wellman"
+  },
+  {
+   "id": "margaret-ayer-barnes-years-of-grace",
+   "title": "Years of Grace",
+   "author": "Margaret Ayer Barnes"
   }
  ],
- "waiting": 70,
- "generated_at": "2026-12-24T14:34:22+00:00"
+ "waiting": 85,
+ "generated_at": "2026-12-24T15:17:00+00:00"
 }
