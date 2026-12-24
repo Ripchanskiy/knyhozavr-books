@@ -7127,6 +7127,15 @@
   "review": true,
   "tag": "lord-dunsany-fifty-one-tales-v1"
  },
+ "lord-dunsany-the-book-of-wonder-sidney-h-sime": {
+  "bytes": 857257,
+  "chapters": 15,
+  "date": "2026-12-24",
+  "fingerprint": "d5cab4a428dd552a",
+  "rel": "lord-dunsany/the-book-of-wonder",
+  "review": true,
+  "tag": "lord-dunsany-the-book-of-wonder-sidney-h-sime-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
