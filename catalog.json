@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-23T23:51:03+00:00",
+ "generated_at": "2026-12-24T00:12:27+00:00",
  "books": [
+  {
+   "id": "joseph-conrad-the-shadow-line",
+   "version": 1,
+   "tag": "joseph-conrad-the-shadow-line-v1",
+   "fingerprint": "4f6b4bace01e38d2",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/joseph-conrad-the-shadow-line-v1",
+   "date": "2026-12-24T00:12:27Z",
+   "title": "Межа тіней",
+   "author": "Джозеф Конрад",
+   "original": "Joseph Conrad. The Shadow Line",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди"
+   ],
+   "source": "https://standardebooks.org/ebooks/joseph-conrad/the-shadow-line",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-the-shadow-line-v1/joseph-conrad-the-shadow-line.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "joseph-conrad-the-shadow-line.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-the-shadow-line-v1/joseph-conrad-the-shadow-line.uk.epub",
+     "size": 448738
+    },
+    {
+     "ext": "md",
+     "name": "joseph-conrad-the-shadow-line.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-the-shadow-line-v1/joseph-conrad-the-shadow-line.uk.md",
+     "size": 389590
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Неназваний оповідач, молодий моряк, є першим помічником капітана на кораблі в Південно-Східній Азії. Попри задоволення своєю посадою, він вирішує, за примхою, завершити кар’єру й повернутися до Європи. Чекаючи на проїзд у порту Сінгапуру, йому пропонують його перше командування: капітанство корабля, що лишився без командира в сусідньому порту. Його завдання — повернути корабель до Сінгапуру — справа, яка має стати обрядом посвяти.",
+    "Джозеф Конрад написав цей роман у 1915 році, спочатку під назвою «Перше командування»; він почав його публікувати частинами з вересня 1916 року, а у 1917-му видав окремою книгою. Сюжет базується на власному досвіді автора й торкається тем зрілості, мудрості та досвіду. Це один із найвідоміших романів Конрада, який двічі екранізували."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "joseph-conrad-the-secret-agent",
    "version": 1,
