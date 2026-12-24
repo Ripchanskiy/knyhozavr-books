@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T05:09:46+00:00",
+ "generated_at": "2026-12-24T06:29:31+00:00",
  "books": [
+  {
+   "id": "jules-verne-the-fur-country-nancy-bell",
+   "version": 1,
+   "tag": "jules-verne-the-fur-country-nancy-bell-v1",
+   "fingerprint": "ebe8be413bc63087",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/jules-verne-the-fur-country-nancy-bell-v1",
+   "date": "2026-12-24T06:29:31Z",
+   "title": "Країна хутра",
+   "author": "Жуль Верн",
+   "original": "Jules Verne. The Fur Country",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/jules-verne/the-fur-country/nancy-bell",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-the-fur-country-nancy-bell-v1/jules-verne-the-fur-country-nancy-bell.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "jules-verne-the-fur-country-nancy-bell.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-the-fur-country-nancy-bell-v1/jules-verne-the-fur-country-nancy-bell.uk.epub",
+     "size": 852624
+    },
+    {
+     "ext": "md",
+     "name": "jules-verne-the-fur-country-nancy-bell.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-the-fur-country-nancy-bell-v1/jules-verne-the-fur-country-nancy-bell.uk.md",
+     "size": 1178292
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Лейтенант Гобсон — офіцер, найнятий Компанією Гудзонової затоки, якому доручено місію вирушити в Арктичне коло та збудувати там форпост для збору цінних хутр.",
+    "Після тривалої подорожі лейтенант і його загін оселяються на невеликому півострові та зводять скромний форт. Хоча спочатку все йшло добре, колонія незабаром опиняється в серйозній небезпеці, коли землетрус відрізає їхнє поселення від материка.",
+    "Написана в період, коли хутряна торгівля була важливим економічним підприємством, а північні регіони Америки ще залишалися недослідженими, «Країна хутра» розповідає про спроби колоніальних поселенців захопити та підкорити «дикі» території. Як і багато інших творів Верна, цей роман поєднує вигадану розповідь із реальним науковим підґрунтям."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "jules-verne-michael-strogoff-w-h-g-kingston",
    "version": 1,
