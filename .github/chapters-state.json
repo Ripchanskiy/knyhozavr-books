@@ -7064,6 +7064,15 @@
   "review": true,
   "tag": "langston-hughes-zora-neale-hurston-the-mule-bone-v1"
  },
+ "lewis-carroll-a-tangled-tale": {
+  "bytes": 858732,
+  "chapters": 12,
+  "date": "2026-12-24",
+  "fingerprint": "d75fdbd7cf1f31e2",
+  "rel": "lewis-carroll/a-tangled-tale",
+  "review": true,
+  "tag": "lewis-carroll-a-tangled-tale-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
