@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T19:19:23+00:00",
+ "generated_at": "2026-12-24T19:19:54+00:00",
  "books": [
+  {
+   "id": "louis-bromfield-early-autumn",
+   "version": 1,
+   "tag": "louis-bromfield-early-autumn-v1",
+   "fingerprint": "f1fb431296ae95ee",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/louis-bromfield-early-autumn-v1",
+   "date": "2026-12-24T19:19:53Z",
+   "title": "Рання осінь",
+   "author": "Луїс Бромфілд",
+   "original": "Louis Bromfield. Early Autumn",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Драма"
+   ],
+   "source": "https://standardebooks.org/ebooks/louis-bromfield/early-autumn",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/louis-bromfield-early-autumn-v1/louis-bromfield-early-autumn.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "louis-bromfield-early-autumn.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/louis-bromfield-early-autumn-v1/louis-bromfield-early-autumn.uk.epub",
+     "size": 704580
+    },
+    {
+     "ext": "md",
+     "name": "louis-bromfield-early-autumn.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/louis-bromfield-early-autumn-v1/louis-bromfield-early-autumn.uk.md",
+     "size": 924310
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Пентленди — дуже консервативна, старовинна родина з великими статками, що мешкає в невеликому містечку поблизу Бостона, і яка виводить свій родовід від колоністів Массачусетської затоки. Восени невідомого року 1920-х їхній світ вторгаються кілька «чужинців», зокрема Сібіл, онука патріарха, яка повернулася з паризької освіти, Сабіна, племінниця-відступниця, що повернулася після двадцяти років відсутності, разом зі своєю дочкою Терезою, та О’Гар, ірландський католицький політик, який суперечить глибоко вкоріненому протестантському минулому громади.",
+    "У міру розвитку роману Олівії, матері Сібіл, стає дедалі очевиднішим, що у світі Пентлендів не все гаразд; під зовнішнім спокоєм вирують секрети, які приховувалися роками. Також стає зрозуміло, що зі змінами, які відбуваються у великому світі й у їхньому світі зокрема, майбутнє родини Пентлендів може опинитися під загрозою.",
+    "Перш ніж Луї Бромфілд став відомим агрономом, він був автором кількох успішних романів. Це сімейне дослідження, яке, як кажуть, базується на пуританському вихованні його дружини, принесло йому Пулітцерівську премію."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "louis-h-sullivan-the-autobiography-of-an-idea",
    "version": 1,
