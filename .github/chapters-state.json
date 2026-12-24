@@ -6758,6 +6758,15 @@
   "review": true,
   "tag": "joseph-conrad-under-western-eyes-v1"
  },
+ "joseph-conrad-victory": {
+  "bytes": 3279660,
+  "chapters": 41,
+  "date": "2026-12-24",
+  "fingerprint": "12c146bc88a6e5f7",
+  "rel": "joseph-conrad/victory",
+  "review": true,
+  "tag": "joseph-conrad-victory-v1"
+ },
  "joseph-jacobs-indian-fairy-tales": {
   "bytes": 2173182,
   "chapters": 32,
