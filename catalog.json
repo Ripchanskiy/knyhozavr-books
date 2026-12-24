@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T08:11:16+00:00",
+ "generated_at": "2026-12-24T08:23:17+00:00",
  "books": [
+  {
+   "id": "jules-verne-ticket-no-9672-laura-e-kendall",
+   "version": 1,
+   "tag": "jules-verne-ticket-no-9672-laura-e-kendall-v1",
+   "fingerprint": "9034aefc7743cad7",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/jules-verne-ticket-no-9672-laura-e-kendall-v1",
+   "date": "2026-12-24T08:23:17Z",
+   "title": "Квиток № 9672",
+   "author": "Жуль Верн",
+   "original": "Jules Verne. Ticket No. 9672",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди"
+   ],
+   "source": "https://standardebooks.org/ebooks/jules-verne/ticket-no-9672/laura-e-kendall",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-ticket-no-9672-laura-e-kendall-v1/jules-verne-ticket-no-9672-laura-e-kendall.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "jules-verne-ticket-no-9672-laura-e-kendall.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-ticket-no-9672-laura-e-kendall-v1/jules-verne-ticket-no-9672-laura-e-kendall.uk.epub",
+     "size": 564725
+    },
+    {
+     "ext": "md",
+     "name": "jules-verne-ticket-no-9672-laura-e-kendall.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-ticket-no-9672-laura-e-kendall-v1/jules-verne-ticket-no-9672-laura-e-kendall.uk.md",
+     "size": 463002
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Гільда, дочка шинкарки з норвезької глибинки, заручена з Оле, рибалкою. Коли Оле не повертається, Гільда боїться, що він загинув, аж поки не отримує від нього звістку, написану на звороті лотерейного білета. Газети розносять цю історію, розпалюючи ажіотаж і здогади напередодні розіграшу лотереї.",
+    "Роман, частково заснований на подорожі Верна Скандинавією 1861 року, належить до збірки «Надзвичайні подорожі», що містить деякі з його найвідоміших творів, як-от «Двадцять тисяч льє під водою» та «Навколо світу за вісімдесят днів». «Лотерейний білет» спочатку друкувався частинами в журналі «Magasin d’Éducation et de Récréation», а відразу після цього вийшов окремим виданням у видавництві «Hetzel»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "katharine-a-carl-with-the-empress-dowager-of-chi",
    "version": 1,
