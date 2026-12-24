@@ -6839,6 +6839,15 @@
   "review": true,
   "tag": "jules-verne-robur-the-conqueror-sampson-low-mars-v1"
  },
+ "jules-verne-the-adventures-of-captain-hatteras-j": {
+  "bytes": 4182648,
+  "chapters": 59,
+  "date": "2026-12-24",
+  "fingerprint": "cf56ec36de134bd1",
+  "rel": "jules-verne/the-adventures-of-captain-hatteras",
+  "review": true,
+  "tag": "jules-verne-the-adventures-of-captain-hatteras-j-v1"
+ },
  "jules-verne-the-child-of-the-cavern-vincent-park": {
   "bytes": 1355235,
   "chapters": 19,
