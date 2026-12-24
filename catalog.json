@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T02:34:16+00:00",
+ "generated_at": "2026-12-24T03:01:37+00:00",
  "books": [
+  {
+   "id": "josephine-tey-the-man-in-the-queue",
+   "version": 1,
+   "tag": "josephine-tey-the-man-in-the-queue-v1",
+   "fingerprint": "e8f23a80ca44a61a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/josephine-tey-the-man-in-the-queue-v1",
+   "date": "2026-12-24T03:01:36Z",
+   "title": "Чоловік у черзі",
+   "author": "Джозефін Тей",
+   "original": "Josephine Tey. The Man in the Queue",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/josephine-tey/the-man-in-the-queue",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/josephine-tey-the-man-in-the-queue-v1/josephine-tey-the-man-in-the-queue.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "josephine-tey-the-man-in-the-queue.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/josephine-tey-the-man-in-the-queue-v1/josephine-tey-the-man-in-the-queue.uk.epub",
+     "size": 745571
+    },
+    {
+     "ext": "md",
+     "name": "josephine-tey-the-man-in-the-queue.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/josephine-tey-the-man-in-the-queue-v1/josephine-tey-the-man-in-the-queue.uk.md",
+     "size": 766818
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Стоячи в черзі на виставу в театрі, молодий чоловік падає, і швидко стає зрозуміло, що його вдарили ножем у спину. Інспектор Алан Ґрант зі Скотланд-Ярду невдовзі береться за справу, хоча вона видається йому дуже дивною, не в останню чергу тому, що особа жертви сама по собі є загадкою.",
+    "«Чоловік у черзі», виданий 1929 року, став першим у серії успішних детективних романів, написаних шотландською авторкою Елізабет Макінтош під псевдонімом Жозефіна Тей, хоча спочатку він був опублікований під псевдонімом «Ґордон Девіот»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "joseph-conrad-victory",
    "version": 1,
