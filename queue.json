@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "laurence-sterne-the-life-and-opinions-of-tristra",
-   "title": "The Life and Opinions of Tristram Shandy, Gentleman",
-   "author": "Laurence Sterne",
-   "percent": 88
-  },
-  {
    "id": "lew-wallace-ben-hur",
    "title": "Ben Hur",
    "author": "Lew Wallace",
-   "percent": 49
+   "percent": 57
   },
   {
    "id": "lewis-carroll-sylvie-and-bruno",
    "title": "Sylvie and Bruno",
    "author": "Lewis Carroll",
-   "percent": 35
+   "percent": 45
   },
   {
    "id": "liam-oflaherty-the-informer",
    "title": "The Informer",
    "author": "Liam O’Flaherty",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 27
+  },
   {
    "id": "linda-brent-incidents-in-the-life-of-a-slave-gir",
    "title": "Incidents in the Life of a Slave Girl",
-   "author": "Linda Brent"
-  },
+   "author": "Linda Brent",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "lloyd-c-douglas-magnificent-obsession",
    "title": "Magnificent Obsession",
@@ -177,8 +172,13 @@
    "id": "margaret-ayer-barnes-years-of-grace",
    "title": "Years of Grace",
    "author": "Margaret Ayer Barnes"
+  },
+  {
+   "id": "margaret-cavendish-the-blazing-world",
+   "title": "The Blazing World",
+   "author": "Margaret Cavendish"
   }
  ],
- "waiting": 85,
- "generated_at": "2026-12-24T15:17:00+00:00"
+ "waiting": 84,
+ "generated_at": "2026-12-24T15:36:44+00:00"
 }
