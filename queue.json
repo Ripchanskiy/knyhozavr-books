@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "l-m-montgomery-anne-of-avonlea",
-   "title": "Anne of Avonlea",
-   "author": "L. M. Montgomery",
-   "percent": 75
-  },
-  {
    "id": "l-m-montgomery-anne-of-green-gables",
    "title": "Anne of Green Gables",
    "author": "L. M. Montgomery",
-   "percent": 13
+   "percent": 38
   },
   {
    "id": "l-m-montgomery-anne-of-the-island",
    "title": "Anne of the Island",
    "author": "L. M. Montgomery",
-   "percent": 11
+   "percent": 35
   },
   {
    "id": "l-m-montgomery-emily-of-new-moon",
    "title": "Emily of New Moon",
    "author": "L. M. Montgomery",
+   "percent": 20
+  },
+  {
+   "id": "l-m-montgomery-the-blue-castle",
+   "title": "The Blue Castle",
+   "author": "L. M. Montgomery",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "l-m-montgomery-the-blue-castle",
-   "title": "The Blue Castle",
-   "author": "L. M. Montgomery"
-  },
   {
    "id": "l-t-hobhouse-liberalism",
    "title": "Liberalism",
@@ -177,8 +172,13 @@
    "id": "lytton-strachey-queen-victoria",
    "title": "Queen Victoria",
    "author": "Lytton Strachey"
+  },
+  {
+   "id": "m-e-braddon-aurora-floyd",
+   "title": "Aurora Floyd",
+   "author": "M. E. Braddon"
   }
  ],
- "waiting": 67,
- "generated_at": "2026-12-24T11:00:24+00:00"
+ "waiting": 66,
+ "generated_at": "2026-12-24T11:25:05+00:00"
 }
