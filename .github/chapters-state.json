@@ -7010,6 +7010,15 @@
   "review": true,
   "tag": "l-m-montgomery-anne-of-the-island-v1"
  },
+ "l-m-montgomery-emily-of-new-moon": {
+  "bytes": 2897071,
+  "chapters": 31,
+  "date": "2026-12-24",
+  "fingerprint": "83065114d823a8f9",
+  "rel": "l-m-montgomery/emily-of-new-moon",
+  "review": true,
+  "tag": "l-m-montgomery-emily-of-new-moon-v1"
+ },
  "l-m-montgomery-the-blue-castle": {
   "bytes": 2683882,
   "chapters": 45,
