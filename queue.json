@@ -6,33 +6,28 @@
    "id": "joseph-conrad-short-fiction",
    "title": "Short Fiction",
    "author": "Joseph Conrad",
-   "percent": 73
-  },
-  {
-   "id": "joseph-conrad-the-rescue",
-   "title": "The Rescue",
-   "author": "Joseph Conrad",
-   "percent": 90
+   "percent": 78
   },
   {
    "id": "joseph-conrad-under-western-eyes",
    "title": "Under Western Eyes",
    "author": "Joseph Conrad",
-   "percent": 17
+   "percent": 29
   },
   {
    "id": "joseph-conrad-victory",
    "title": "Victory",
    "author": "Joseph Conrad",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 11
+  },
   {
    "id": "joseph-jacobs-indian-fairy-tales",
    "title": "Indian Fairy Tales",
-   "author": "Joseph Jacobs"
-  },
+   "author": "Joseph Jacobs",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "josephine-tey-the-man-in-the-queue",
    "title": "The Man in the Queue",
@@ -179,6 +174,6 @@
    "author": "L. T. Hobhouse"
   }
  ],
- "waiting": 30,
- "generated_at": "2026-12-24T00:12:46+00:00"
+ "waiting": 29,
+ "generated_at": "2026-12-24T00:28:11+00:00"
 }
