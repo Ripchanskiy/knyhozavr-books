@@ -9,30 +9,25 @@
    "percent": 84
   },
   {
-   "id": "l-t-hobhouse-liberalism",
-   "title": "Liberalism",
-   "author": "L. T. Hobhouse",
-   "percent": 98
-  },
-  {
    "id": "lady-gregory-w-b-yeats-the-unicorn-from-the-star",
    "title": "The Unicorn from the Stars",
    "author": "Lady Gregory, W. B. Yeats",
-   "percent": 85
+   "percent": 89
   },
   {
    "id": "langston-hughes-not-without-laughter",
    "title": "Not Without Laughter",
    "author": "Langston Hughes",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 2
+  },
   {
    "id": "langston-hughes-zora-neale-hurston-the-mule-bone",
    "title": "The Mule-Bone",
-   "author": "Langston Hughes, Zora Neale Hurston"
-  },
+   "author": "Langston Hughes, Zora Neale Hurston",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "laurence-sterne-the-life-and-opinions-of-tristra",
    "title": "The Life and Opinions of Tristram Shandy, Gentleman",
@@ -177,8 +172,13 @@
    "id": "m-e-braddon-the-trail-of-the-serpent",
    "title": "The Trail of the Serpent",
    "author": "M. E. Braddon"
+  },
+  {
+   "id": "m-e-braddon-the-venetians",
+   "title": "The Venetians",
+   "author": "M. E. Braddon"
   }
  ],
- "waiting": 63,
- "generated_at": "2026-12-24T12:48:40+00:00"
+ "waiting": 62,
+ "generated_at": "2026-12-24T12:49:43+00:00"
 }
