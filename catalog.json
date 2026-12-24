@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T08:23:17+00:00",
+ "generated_at": "2026-12-24T08:41:57+00:00",
  "books": [
+  {
+   "id": "julia-peterkin-scarlet-sister-mary",
+   "version": 1,
+   "tag": "julia-peterkin-scarlet-sister-mary-v1",
+   "fingerprint": "c08e911d9fc22a2d",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/julia-peterkin-scarlet-sister-mary-v1",
+   "date": "2026-12-24T08:41:56Z",
+   "title": "Червона сестра Мері",
+   "author": "Джулія Пітеркін",
+   "original": "Julia Peterkin. Scarlet Sister Mary",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/julia-peterkin/scarlet-sister-mary",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/julia-peterkin-scarlet-sister-mary-v1/julia-peterkin-scarlet-sister-mary.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "julia-peterkin-scarlet-sister-mary.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/julia-peterkin-scarlet-sister-mary-v1/julia-peterkin-scarlet-sister-mary.uk.epub",
+     "size": 680812
+    },
+    {
+     "ext": "md",
+     "name": "julia-peterkin-scarlet-sister-mary.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/julia-peterkin-scarlet-sister-mary-v1/julia-peterkin-scarlet-sister-mary.uk.md",
+     "size": 675134
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Дія роману «Багряна сестра Мері» розгортається на плантації Блю-Брук у південних штатах після Громадянської війни. У центрі оповіді — Мері, п’ятнадцятирічна сирота з тісно згуртованої гульської громади. Готуючись вийти заміж за харизматичного, але непевного Джулая, Мері опиняється перед вибором між традицією та власними бажаннями. Любов, громада й забобони переплітаються, коли Мері усвідомлює, хто і що насправді для неї важливе.",
+    "Роман «Багряна сестра Мері», написаний у розквіт Гарлемського ренесансу, примітний тим, що зображує життя афроамериканців, особливо гульського народу, і особливо тим, що його написала біла авторка, що було дуже незвично для тієї епохи. У 1929 році він приніс Джулії Пітеркін Пулітцерівську премію за художню літературу.",
+    "Пулітцерівська премія не обійшлася без суперечок. Голова журі публічно висловлювався про іншого кандидата, «Жертву і переможця» Джона Ратбоуна Олівера, як про свого фаворита на премію, що було опубліковано у «Publishers’ Weekly» як оголошення про переможця. Невдовзі «The New York Times» надрукувала статтю голови Консультативної ради, яка спростовувала інформацію «Publishers’ Weekly». Зрештою, Консультативна рада обрала «Багряну сестру Мері» переможцем, а голова журі подав у відставку. Попри це, роман залишається важливою частиною розмови початку XX століття про расу та південну літературу."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "jules-verne-ticket-no-9672-laura-e-kendall",
    "version": 1,
