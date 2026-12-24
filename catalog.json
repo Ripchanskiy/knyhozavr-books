@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T04:15:35+00:00",
+ "generated_at": "2026-12-24T05:09:21+00:00",
  "books": [
+  {
+   "id": "jules-verne-the-child-of-the-cavern-vincent-park",
+   "version": 1,
+   "tag": "jules-verne-the-child-of-the-cavern-vincent-park-v1",
+   "fingerprint": "604f91c3a7955e2b",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/jules-verne-the-child-of-the-cavern-vincent-park-v1",
+   "date": "2026-12-24T05:09:21Z",
+   "title": "Дитина з печери",
+   "author": "Жуль Верн",
+   "original": "Jules Verne. The Child of the Cavern",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/jules-verne/the-child-of-the-cavern/vincent-parke-and-company",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-the-child-of-the-cavern-vincent-park-v1/jules-verne-the-child-of-the-cavern-vincent-park.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "jules-verne-the-child-of-the-cavern-vincent-park.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-the-child-of-the-cavern-vincent-park-v1/jules-verne-the-child-of-the-cavern-vincent-park.uk.epub",
+     "size": 785564
+    },
+    {
+     "ext": "md",
+     "name": "jules-verne-the-child-of-the-cavern-vincent-park.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-the-child-of-the-cavern-vincent-park-v1/jules-verne-the-child-of-the-cavern-vincent-park.uk.md",
+     "size": 418395
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Дитя печери» розповідає про інженера Джеймса Старра, який отримує листа від старого друга та колеги Саймона Форда з проханням знову відвідати виснажену вугільну шахту в Шотландії, якою він колись керував. Прибувши, Старр виявляє, що вся родина Фордів живе в шахті, а Форд пояснює, що було знайдено нову вугільну жилу. Однак невдовзі після повернення Старра починають відбуватися дивні події, які здаються надприродними. Після приголомшливого відкриття персонажі продовжують розслідувати ці явища протягом кількох років."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "jules-verne-an-antarctic-mystery-frances-cashel",
    "version": 1,
