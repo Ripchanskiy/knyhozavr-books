@@ -6,33 +6,28 @@
    "id": "laurence-sterne-the-life-and-opinions-of-tristra",
    "title": "The Life and Opinions of Tristram Shandy, Gentleman",
    "author": "Laurence Sterne",
-   "percent": 47
+   "percent": 60
   },
   {
    "id": "lew-wallace-ben-hur",
    "title": "Ben Hur",
    "author": "Lew Wallace",
-   "percent": 24
+   "percent": 32
   },
   {
    "id": "lewis-carroll-sylvie-and-bruno",
    "title": "Sylvie and Bruno",
    "author": "Lewis Carroll",
-   "percent": 2
+   "percent": 13
   },
-  {
-   "id": "lewis-mumford-sticks-and-stones",
-   "title": "Sticks and Stones",
-   "author": "Lewis Mumford",
-   "percent": 3
-  }
- ],
- "next": [
   {
    "id": "lewis-mumford-the-story-of-utopias",
    "title": "The Story of Utopias",
-   "author": "Lewis Mumford"
-  },
+   "author": "Lewis Mumford",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "liam-oflaherty-the-informer",
    "title": "The Informer",
@@ -177,8 +172,13 @@
    "id": "mahatma-gandhi-the-story-of-my-experiments-with",
    "title": "The Story of My Experiments with Truth",
    "author": "Mahatma Gandhi"
+  },
+  {
+   "id": "manly-wade-wellman-short-fiction",
+   "title": "Short Fiction",
+   "author": "Manly Wade Wellman"
   }
  ],
- "waiting": 71,
- "generated_at": "2026-12-24T14:13:32+00:00"
+ "waiting": 70,
+ "generated_at": "2026-12-24T14:34:22+00:00"
 }
