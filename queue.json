@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "louis-joseph-vance-the-lone-wolf",
-   "title": "The Lone Wolf",
-   "author": "Louis Joseph Vance",
-   "percent": 95
-  },
-  {
    "id": "m-e-braddon-aurora-floyd",
    "title": "Aurora Floyd",
    "author": "M. E. Braddon",
-   "percent": 32
+   "percent": 36
   },
   {
    "id": "m-e-braddon-lady-audleys-secret",
    "title": "Lady Audley’s Secret",
    "author": "M. E. Braddon",
-   "percent": 5
+   "percent": 9
   },
   {
    "id": "m-e-braddon-the-cloven-foot",
    "title": "The Cloven Foot",
    "author": "M. E. Braddon",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 4
+  },
   {
    "id": "m-e-braddon-the-trail-of-the-serpent",
    "title": "The Trail of the Serpent",
-   "author": "M. E. Braddon"
-  },
+   "author": "M. E. Braddon",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "m-e-braddon-the-venetians",
    "title": "The Venetians",
@@ -177,8 +172,13 @@
    "id": "mark-twain-roughing-it",
    "title": "Roughing It",
    "author": "Mark Twain"
+  },
+  {
+   "id": "mark-twain-the-autobiography-of-mark-twain",
+   "title": "The Autobiography of Mark Twain",
+   "author": "Mark Twain"
   }
  ],
- "waiting": 64,
- "generated_at": "2026-12-24T21:12:34+00:00"
+ "waiting": 63,
+ "generated_at": "2026-12-24T21:19:19+00:00"
 }
