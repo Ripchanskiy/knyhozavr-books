@@ -6,25 +6,25 @@
    "id": "lloyd-c-douglas-magnificent-obsession",
    "title": "Magnificent Obsession",
    "author": "Lloyd C. Douglas",
-   "percent": 48
+   "percent": 49
   },
   {
    "id": "lord-dunsany-the-charwomans-shadow",
    "title": "The Charwoman’s Shadow",
    "author": "Lord Dunsany",
-   "percent": 15
+   "percent": 16
   },
   {
    "id": "lord-dunsany-the-gods-of-pegana",
    "title": "The Gods of Pegāna",
    "author": "Lord Dunsany",
-   "percent": 5
+   "percent": 8
   },
   {
    "id": "lord-dunsany-the-king-of-elflands-daughter",
    "title": "The King of Elfland’s Daughter",
    "author": "Lord Dunsany",
-   "percent": 1
+   "percent": 3
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 78,
- "generated_at": "2026-12-24T17:25:56+00:00"
+ "generated_at": "2026-12-24T17:26:50+00:00"
 }
