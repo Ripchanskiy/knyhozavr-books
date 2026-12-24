@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T20:12:33+00:00",
+ "generated_at": "2026-12-24T20:17:18+00:00",
  "books": [
+  {
+   "id": "lysander-spooner-no-treason",
+   "version": 1,
+   "tag": "lysander-spooner-no-treason-v1",
+   "fingerprint": "c9e32495866fa3ba",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/lysander-spooner-no-treason-v1",
+   "date": "2026-12-24T20:17:17Z",
+   "title": "Жодної зради",
+   "author": "Лізандер Спунер",
+   "original": "Lysander Spooner. No Treason",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [],
+   "source": "https://standardebooks.org/ebooks/lysander-spooner/no-treason",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lysander-spooner-no-treason-v1/lysander-spooner-no-treason.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "lysander-spooner-no-treason.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lysander-spooner-no-treason-v1/lysander-spooner-no-treason.uk.epub",
+     "size": 539747
+    },
+    {
+     "ext": "md",
+     "name": "lysander-spooner-no-treason.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lysander-spooner-no-treason-v1/lysander-spooner-no-treason.uk.md",
+     "size": 284849
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Лайсандер Спунер був невдалим адвокатом і політичним філософом, який присвятив свою кар’єру критиці різних систем, що склалися в суспільстві навколо нього, зокрема вимог до освіти, поштової служби, рабства та капіталізму. Найбільшу славу він здобув як аболіціоніст після публікації «Неконституційність рабства» — книги, що вплинула на Фредеріка Дугласа. Розвиваючи цю думку, у 1867 році він опублікував «Немає зради» — серію з трьох есе, в яких стверджував, що звинувачення у зраді, висунуті проти солдатів Півдня під час Громадянської війни, є безпідставними, оскільки сама Конституція є нелегітимною.",
+    "Спочатку Спунер планував написати серію з шести есе, але опублікував лише першу, другу та шосту частини. Попри їхню фрагментарність, вони стали впливовими в зароджуваному анархістському русі.",
+    "Чи мали погляди Спунера значний вплив на загальноприйняте мислення, залишається відкритим питанням. Можливо, показово, що сам Спунер зареєстрував авторське право на ці есе — право, яке прописане в тій самій Конституції США, яку він вважає «непридатною для існування»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "ludwig-wittgenstein-tractatus-logico-philosophic",
    "version": 1,
