@@ -6,33 +6,28 @@
    "id": "louis-joseph-vance-the-lone-wolf",
    "title": "The Lone Wolf",
    "author": "Louis Joseph Vance",
-   "percent": 45
-  },
-  {
-   "id": "ludwig-wittgenstein-tractatus-logico-philosophic",
-   "title": "Tractatus Logico-Philosophicus",
-   "author": "Ludwig Wittgenstein",
-   "percent": 96
+   "percent": 48
   },
   {
    "id": "lysander-spooner-no-treason",
    "title": "No Treason",
    "author": "Lysander Spooner",
-   "percent": 62
+   "percent": 78
   },
   {
    "id": "lytton-strachey-eminent-victorians",
    "title": "Eminent Victorians",
    "author": "Lytton Strachey",
+   "percent": 7
+  },
+  {
+   "id": "lytton-strachey-queen-victoria",
+   "title": "Queen Victoria",
+   "author": "Lytton Strachey",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "lytton-strachey-queen-victoria",
-   "title": "Queen Victoria",
-   "author": "Lytton Strachey"
-  },
   {
    "id": "m-e-braddon-aurora-floyd",
    "title": "Aurora Floyd",
@@ -177,8 +172,13 @@
    "id": "mark-rutherford-the-autobiography-of-mark-ruther",
    "title": "The Autobiography of Mark Rutherford",
    "author": "Mark Rutherford"
+  },
+  {
+   "id": "mark-rutherford-the-revolution-in-tanners-lane",
+   "title": "The Revolution in Tanner’s Lane",
+   "author": "Mark Rutherford"
   }
  ],
- "waiting": 68,
- "generated_at": "2026-12-24T20:09:55+00:00"
+ "waiting": 67,
+ "generated_at": "2026-12-24T20:12:50+00:00"
 }
