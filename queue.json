@@ -6,33 +6,28 @@
    "id": "jules-verne-an-antarctic-mystery-frances-cashel",
    "title": "An Antarctic Mystery",
    "author": "Jules Verne",
-   "percent": 37
-  },
-  {
-   "id": "jules-verne-facing-the-flag-f-tennyson-neely",
-   "title": "Facing the Flag",
-   "author": "Jules Verne",
-   "percent": 44
+   "percent": 75
   },
   {
    "id": "jules-verne-michael-strogoff-w-h-g-kingston",
    "title": "Michael Strogoff",
    "author": "Jules Verne",
-   "percent": 18
+   "percent": 46
   },
   {
    "id": "jules-verne-robur-the-conqueror-sampson-low-mars",
    "title": "Robur the Conqueror",
    "author": "Jules Verne",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 64
+  },
   {
    "id": "jules-verne-the-adventures-of-captain-hatteras-j",
    "title": "The Adventures of Captain Hatteras",
-   "author": "Jules Verne"
-  },
+   "author": "Jules Verne",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "jules-verne-the-child-of-the-cavern-vincent-park",
    "title": "The Child of the Cavern",
@@ -139,6 +134,6 @@
    "author": "L. T. Hobhouse"
   }
  ],
- "waiting": 22,
- "generated_at": "2026-12-24T03:01:56+00:00"
+ "waiting": 21,
+ "generated_at": "2026-12-24T03:46:18+00:00"
 }
