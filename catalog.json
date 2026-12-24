@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T13:31:59+00:00",
+ "generated_at": "2026-12-24T14:08:51+00:00",
  "books": [
+  {
+   "id": "langston-hughes-not-without-laughter",
+   "version": 1,
+   "tag": "langston-hughes-not-without-laughter-v1",
+   "fingerprint": "9595598e18fb4169",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/langston-hughes-not-without-laughter-v1",
+   "date": "2026-12-24T14:08:51Z",
+   "title": "Не без сміху",
+   "author": "Ленґстон Г’юз",
+   "original": "Langston Hughes. Not Without Laughter",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/langston-hughes/not-without-laughter",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/langston-hughes-not-without-laughter-v1/langston-hughes-not-without-laughter.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "langston-hughes-not-without-laughter.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/langston-hughes-not-without-laughter-v1/langston-hughes-not-without-laughter.uk.epub",
+     "size": 529908
+    },
+    {
+     "ext": "md",
+     "name": "langston-hughes-not-without-laughter.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/langston-hughes-not-without-laughter-v1/langston-hughes-not-without-laughter.uk.md",
+     "size": 737703
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Перший прозовий роман Ленґстона Г’юза «Не без сміху» — це роман про дорослішання, який зображує підліткові роки Сенді, афроамериканського хлопчика, що зростає в маленькому містечку в Канзасі.",
+    "Роман має структуру серії нарисів, що зображують взаємодію Сенді з його родиною та навколишнім суспільством, зокрема досвід расової дискримінації. У ньому досліджується, як соціальні структури раси, класу та релігії формують життя афроамериканських родин. Г’юз прагнув зобразити «типову негритянську родину на Середньому Заході», спираючись на власний досвід дорослішання в Канзасі поруч із родинами, подібними до родини Сенді."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "langston-hughes-zora-neale-hurston-the-mule-bone",
    "version": 1,
