@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T19:19:54+00:00",
+ "generated_at": "2026-12-24T19:20:52+00:00",
  "books": [
+  {
+   "id": "louis-couperus-the-tour-alexander-teixeira-de-ma",
+   "version": 1,
+   "tag": "louis-couperus-the-tour-alexander-teixeira-de-ma-v1",
+   "fingerprint": "76ef3b6ffe2958f5",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/louis-couperus-the-tour-alexander-teixeira-de-ma-v1",
+   "date": "2026-12-24T19:20:52Z",
+   "title": "Подорож",
+   "author": "Луї Куперус",
+   "original": "Louis Couperus. The Tour",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/louis-couperus/the-tour/alexander-teixeira-de-mattos",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/louis-couperus-the-tour-alexander-teixeira-de-ma-v1/louis-couperus-the-tour-alexander-teixeira-de-ma.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "louis-couperus-the-tour-alexander-teixeira-de-ma.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/louis-couperus-the-tour-alexander-teixeira-de-ma-v1/louis-couperus-the-tour-alexander-teixeira-de-ma.uk.epub",
+     "size": 699220
+    },
+    {
+     "ext": "md",
+     "name": "louis-couperus-the-tour-alexander-teixeira-de-ma.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/louis-couperus-the-tour-alexander-teixeira-de-ma-v1/louis-couperus-the-tour-alexander-teixeira-de-ma.uk.md",
+     "size": 479193
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У стародавньому Єгипті надзвичайно багатий римлянин Публій Сабін Луцій вирушає в подорож Нілом, від Олександрії до Мемфіса, повз Сфінкса і піраміди Ґізи, і зрештою за пороги до Ефіопії. Його численна свита складається, серед інших, з дядька Катулла, який живе за рахунок племінника; його раба і вчителя Фрасилла; молодої африканської рабині Тарри; і грецької рабині Кори. Кора таємно закохана в Луція, але він не відповідає їй взаємністю. Групу веде Єгиптом провідники Ґізла і Калеб, які ніколи не втрачають можливості обдерти своїх іноземних гостей.",
+    "Причина подорожі Луція — його спроба впоратися з втратою коханої, грецької рабині Ілії. Ілія раптово зникла, і Луцій підозрює, що її викрали пірати. Насправді вона втекла з матросом, якого кохала, хоча ніхто не наважується сказати Луцію правду. Через розмови з оракулами, єгипетськими жерцями, містиками та відлюдниками він намагається з’ясувати, що сталося з Ілією.",
+    "Містичні та надприродні елементи в оповіді підкреслюють, як навіть у ту епоху, в якій розгортаються події роману, Єгипет вже був стародавньою цивілізацією в занепаді. Куперус базує свої пишні описи розбещеного Єгипту на працях класичного історика Страбона. Хоча він завжди мріяв відвідати Єгипет, він так ніколи цього й не зробив. «Подорож» органічно вписується в його інші історичні романи, в яких він досліджує стародавні цивілізації та теми долі й занепаду.",
+    "«Подорож» вперше була опублікована як серіал у журналі «Великі Нідерланди», а вже потім, у 1911 році, вийшла окремою книгою."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "louis-bromfield-early-autumn",
    "version": 1,
