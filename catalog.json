@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T16:31:49+00:00",
+ "generated_at": "2026-12-24T16:59:30+00:00",
  "books": [
+  {
+   "id": "lord-dunsany-fifty-one-tales",
+   "version": 1,
+   "tag": "lord-dunsany-fifty-one-tales-v1",
+   "fingerprint": "c7ced6660520bf3d",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/lord-dunsany-fifty-one-tales-v1",
+   "date": "2026-12-24T16:59:29Z",
+   "title": "П’ятдесят одна оповідка",
+   "author": "Лорд Дансені",
+   "original": "Lord Dunsany. Fifty-One Tales",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/lord-dunsany/fifty-one-tales",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lord-dunsany-fifty-one-tales-v1/lord-dunsany-fifty-one-tales.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "lord-dunsany-fifty-one-tales.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lord-dunsany-fifty-one-tales-v1/lord-dunsany-fifty-one-tales.uk.epub",
+     "size": 429482
+    },
+    {
+     "ext": "md",
+     "name": "lord-dunsany-fifty-one-tales.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lord-dunsany-fifty-one-tales-v1/lord-dunsany-fifty-one-tales.uk.md",
+     "size": 156514
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Лорд Дансені здобув літературну славу завдяки своїм неземним оповіданням. Ця книжка містить п’ятдесят одне з них, без якоїсь очевидної теми, за винятком того, що вони надзвичайно короткі — іноді завдовжки лише кілька абзаців. Оповідання варіюються від моральних притч до сновидних замальовок і похмурих пророцтв, викладених зловісним голосом. Часом крізь них пробігає нитка похмурого гумору, як і в багатьох інших творах Дансені.",
+    "«П’ятдесят одне оповідання» було видано одночасно в Англії та Америці, причому кожне видання містило оповідання, якого не було в іншому. Це видання Standard Ebooks базується на порядку американського видання, а також включає оповідання, яке було опубліковане лише в англійському виданні, доводячи загальну кількість оповідань у цьому виданні до п’ятдесяти двох."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "liam-oflaherty-the-informer",
    "version": 1,
