@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T17:50:30+00:00",
+ "generated_at": "2026-12-24T18:15:55+00:00",
  "books": [
+  {
+   "id": "lord-dunsany-the-king-of-elflands-daughter",
+   "version": 1,
+   "tag": "lord-dunsany-the-king-of-elflands-daughter-v1",
+   "fingerprint": "ac0a2d075c49f015",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/lord-dunsany-the-king-of-elflands-daughter-v1",
+   "date": "2026-12-24T18:15:55Z",
+   "title": "Дочка короля ельфів",
+   "author": "Лорд Дансені",
+   "original": "Lord Dunsany. The King of Elfland’s Daughter",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/lord-dunsany/the-king-of-elflands-daughter",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lord-dunsany-the-king-of-elflands-daughter-v1/lord-dunsany-the-king-of-elflands-daughter.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "lord-dunsany-the-king-of-elflands-daughter.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lord-dunsany-the-king-of-elflands-daughter-v1/lord-dunsany-the-king-of-elflands-daughter.uk.epub",
+     "size": 795506
+    },
+    {
+     "ext": "md",
+     "name": "lord-dunsany-the-king-of-elflands-daughter.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lord-dunsany-the-king-of-elflands-daughter-v1/lord-dunsany-the-king-of-elflands-daughter.uk.md",
+     "size": 645281
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Люди з невідомого села Ерл вимагають, щоб ними правив чарівний володар, тому їхній правитель відправляє свого сина Алверіка до Ельфленду, щоб одружитися з ельфійською принцесою Ліразель. Він приводить її до Ерлу, і в подружжя народжується син, але Ліразель має труднощі з інтеграцією в людське суспільство. Коли її батько затіває змову, щоб забрати її, а Ельфленд зникає, Алверік починає божевільну подорож, щоб знайти, куди подівся Ельфленд.",
+    "«Донька короля Ельфленду» написана в псевдоархаїчному прозовому стилі, яким знаний Дансені. Деякі сучасники вважали, що цей стиль не підходить для роману, але ірландський письменник Джордж Рассел назвав цю книгу «найчистішою красою, яку коли-небудь написав лорд Дансені». Книга торкається низки тем, зокрема туги за втраченими фантастичними речами, сприйняття часу, здорового глузду та божевілля, страху перед невідомим і обережності щодо своїх бажань. Великі уривки також присвячені полюванню; в оригінальному виданні навіть була ілюстрація полювання на єдинорога навпроти титульної сторінки. Ніл Ґейман написав передмову до видання 1999 року, а Крістофер Лі був запрошеним вокалістом на прогресив-рок альбомі 1977 року, заснованому на цій книзі."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "lord-dunsany-the-gods-of-pegana",
    "version": 1,
