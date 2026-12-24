@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T06:59:41+00:00",
+ "generated_at": "2026-12-24T07:06:45+00:00",
  "books": [
+  {
+   "id": "jules-verne-the-adventures-of-captain-hatteras-j",
+   "version": 1,
+   "tag": "jules-verne-the-adventures-of-captain-hatteras-j-v1",
+   "fingerprint": "cf56ec36de134bd1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/jules-verne-the-adventures-of-captain-hatteras-j-v1",
+   "date": "2026-12-24T07:06:45Z",
+   "title": "Пригоди капітана Гатерраса",
+   "author": "Жуль Верн",
+   "original": "Jules Verne. The Adventures of Captain Hatteras",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди"
+   ],
+   "source": "https://standardebooks.org/ebooks/jules-verne/the-adventures-of-captain-hatteras/james-r-osgood-and-company",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-the-adventures-of-captain-hatteras-j-v1/jules-verne-the-adventures-of-captain-hatteras-j.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "jules-verne-the-adventures-of-captain-hatteras-j.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-the-adventures-of-captain-hatteras-j-v1/jules-verne-the-adventures-of-captain-hatteras-j.uk.epub",
+     "size": 917346
+    },
+    {
+     "ext": "md",
+     "name": "jules-verne-the-adventures-of-captain-hatteras-j.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-the-adventures-of-captain-hatteras-j-v1/jules-verne-the-adventures-of-captain-hatteras-j.uk.md",
+     "size": 1238993
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Лист від морського капітана, підписаний лише загадковими ініціалами, наказує досвідченому моряку збудувати та спорядити корабель і зібрати команду для небезпечної подорожі. Плавання починається у північному напрямку, і, наскільки комусь відомо, на борту немає капітана. Через деякий час у морі капітан нарешті з’являється та оголошує свою особу, а також свій план дістатися Північного полюса. Команда стикається з небезпеками та труднощами, пробиваючись крізь крижані моря, поки капітан одержимо жене їх на пошуки проходу все далі на північ. У своєму звичному стилі Верн включає в історію безліч історичних фактів і наукових пояснень.",
+    "«Пригоди капітана Гатерраса» вперше були опубліковані 1864 року під назвою «Подорожі та пригоди капітана Гатерраса». На той час полярні регіони були недостатньо досліджені. Верн припускав, що до Північного полюса можна дістатися морем, і з огляду на те, що події розгортаються у 1861 році, знадобиться ще майже п’ятдесят років, перш ніж дослідник досягне полюса."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "jules-verne-the-special-correspondent-the-boys-o",
    "version": 1,
