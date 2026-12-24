@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "josephine-tey-the-man-in-the-queue",
-   "title": "The Man in the Queue",
-   "author": "Josephine Tey",
-   "percent": 68
-  },
-  {
    "id": "jules-verne-an-antarctic-mystery-frances-cashel",
    "title": "An Antarctic Mystery",
    "author": "Jules Verne",
-   "percent": 13
+   "percent": 37
   },
   {
    "id": "jules-verne-facing-the-flag-f-tennyson-neely",
    "title": "Facing the Flag",
    "author": "Jules Verne",
-   "percent": 9
+   "percent": 44
   },
   {
    "id": "jules-verne-michael-strogoff-w-h-g-kingston",
    "title": "Michael Strogoff",
    "author": "Jules Verne",
+   "percent": 18
+  },
+  {
+   "id": "jules-verne-robur-the-conqueror-sampson-low-mars",
+   "title": "Robur the Conqueror",
+   "author": "Jules Verne",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "jules-verne-robur-the-conqueror-sampson-low-mars",
-   "title": "Robur the Conqueror",
-   "author": "Jules Verne"
-  },
   {
    "id": "jules-verne-the-adventures-of-captain-hatteras-j",
    "title": "The Adventures of Captain Hatteras",
@@ -144,6 +139,6 @@
    "author": "L. T. Hobhouse"
   }
  ],
- "waiting": 23,
- "generated_at": "2026-12-24T02:34:37+00:00"
+ "waiting": 22,
+ "generated_at": "2026-12-24T03:01:56+00:00"
 }
