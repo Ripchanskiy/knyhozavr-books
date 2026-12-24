@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T09:33:43+00:00",
+ "generated_at": "2026-12-24T09:40:40+00:00",
  "books": [
+  {
+   "id": "katharine-susannah-prichard-the-black-opal",
+   "version": 1,
+   "tag": "katharine-susannah-prichard-the-black-opal-v1",
+   "fingerprint": "93ae1d401ae8048a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/katharine-susannah-prichard-the-black-opal-v1",
+   "date": "2026-12-24T09:40:39Z",
+   "title": "Чорний опал",
+   "author": "Катарін Сюзанна Прічард",
+   "original": "Katharine Susannah Prichard. The Black Opal",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/katharine-susannah-prichard/the-black-opal",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/katharine-susannah-prichard-the-black-opal-v1/katharine-susannah-prichard-the-black-opal.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "katharine-susannah-prichard-the-black-opal.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/katharine-susannah-prichard-the-black-opal-v1/katharine-susannah-prichard-the-black-opal.uk.epub",
+     "size": 833009
+    },
+    {
+     "ext": "md",
+     "name": "katharine-susannah-prichard-the-black-opal.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/katharine-susannah-prichard-the-black-opal-v1/katharine-susannah-prichard-the-black-opal.uk.md",
+     "size": 957421
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Кетрін Сюзанна Прічард народилася 1883 року в родині австралійців, які на той час жили на Фіджі, але виросла вона в Тасманії, певний час мешкала в Мельбурні та Лондоні, перш ніж остаточно оселитися в Західній Австралії. Вона була однією зі співзасновниць Комуністичної партії Австралії в 1921 році, і її статус комуністки та письменниці призвів до того, що австралійська поліція та інші державні органи часто здійснювали за нею нагляд і переслідування.",
+    "Вона написала «Чорний опал» у 1921 році, і роман зосереджується на дуже тісному товаристві шахтарів, які живуть і працюють на хребті «Зірка, що впала», вигаданому місці, розташованому в Новому Південному Уельсі, Австралія. Життя шахтарів важке, адже їхні статки зростають і падають залежно від кількості та якості чорного опалу, який їм вдається знайти. Чорний опал — це гарний мінерал з вогняними відблисками кольору, що дуже цінується для ювелірних виробів. Пошук продуктивних жил такого опалу — це справа як важкої праці, так і удачі.",
+    "Роман є добре прописаним дослідженням стосунків людей, які живуть на хребті, і двох головних героїв зображено чітко: Майкл Брейді, літній чоловік, якого інші шахтарі дуже поважають за його знання та етичний підхід, і Софі Руміноф, прекрасна дівчина-підліток, улюблениця табору, яка раптово тікає до Америки після розчарування в коханні.",
+    "Попри труднощі, з якими стикаються окремі шахтарі, на хребті панує дух спільноти та згода щодо основних цінностей і принципів поведінки. Але ця спільнота спільних зусиль зрештою опиняється під загрозою через вплив сторонніх, зокрема американця, який хоче скупити окремі шахти, експлуатувати їх у рамках компанії та просто платити шахтарям зарплату. Цей конфлікт між капіталізмом і чесною ручною працею стає однією з найважливіших тем твору."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "l-frank-baum-dorothy-and-the-wizard-in-oz",
    "version": 1,
