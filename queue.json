@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "m-e-braddon-aurora-floyd",
-   "title": "Aurora Floyd",
-   "author": "M. E. Braddon",
-   "percent": 73
-  },
-  {
    "id": "m-e-braddon-lady-audleys-secret",
    "title": "Lady Audley’s Secret",
    "author": "M. E. Braddon",
-   "percent": 44
+   "percent": 70
   },
   {
    "id": "m-e-braddon-the-cloven-foot",
    "title": "The Cloven Foot",
    "author": "M. E. Braddon",
-   "percent": 36
+   "percent": 60
   },
   {
    "id": "m-e-braddon-the-trail-of-the-serpent",
    "title": "The Trail of the Serpent",
    "author": "M. E. Braddon",
-   "percent": 44
-  }
- ],
- "next": [
+   "percent": 75
+  },
   {
    "id": "m-e-braddon-the-venetians",
    "title": "The Venetians",
-   "author": "M. E. Braddon"
-  },
+   "author": "M. E. Braddon",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "m-g-lewis-the-monk",
    "title": "The Monk",
@@ -177,8 +172,13 @@
    "id": "mark-twain-the-autobiography-of-mark-twain",
    "title": "The Autobiography of Mark Twain",
    "author": "Mark Twain"
+  },
+  {
+   "id": "mark-twain-the-innocents-abroad",
+   "title": "The Innocents Abroad",
+   "author": "Mark Twain"
   }
  ],
- "waiting": 63,
- "generated_at": "2026-12-24T22:21:55+00:00"
+ "waiting": 62,
+ "generated_at": "2026-12-24T23:07:26+00:00"
 }
