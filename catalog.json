@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T17:26:28+00:00",
+ "generated_at": "2026-12-24T17:50:30+00:00",
  "books": [
+  {
+   "id": "lord-dunsany-the-gods-of-pegana",
+   "version": 1,
+   "tag": "lord-dunsany-the-gods-of-pegana-v1",
+   "fingerprint": "f5555eab9ad8b637",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/lord-dunsany-the-gods-of-pegana-v1",
+   "date": "2026-12-24T17:50:30Z",
+   "title": "Боги Пеґани",
+   "author": "Лорд Дансені",
+   "original": "Lord Dunsany. The Gods of Pegāna",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/lord-dunsany/the-gods-of-pegana",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lord-dunsany-the-gods-of-pegana-v1/lord-dunsany-the-gods-of-pegana.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "lord-dunsany-the-gods-of-pegana.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lord-dunsany-the-gods-of-pegana-v1/lord-dunsany-the-gods-of-pegana.uk.epub",
+     "size": 781182
+    },
+    {
+     "ext": "md",
+     "name": "lord-dunsany-the-gods-of-pegana.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lord-dunsany-the-gods-of-pegana-v1/lord-dunsany-the-gods-of-pegana.uk.md",
+     "size": 139564
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Боги Пеґани, перша опублікована книга лорда Дансені, є дивовижним і чудернацьким творінням. У ній він створює пантеон богів, які правлять над однойменним світом. Проза чергується між біблійною, піднесеною та дитячою, а боги дратують своїх людських підданих своїми однобічними й часто зовсім незбагненними діями. Коли вони не зайняті тим, щоби бути таємничими, вони зайняті тим, щоби мститися одне одному.",
+    "Можливо, ці короткі історії були написані, щоб передати уроки про життя, смерть і природу віри, хоча ритмічна простота прози та дивний і часто дріб’язковий характер богів залишають це на розсуд читача. Незалежно від цього, «Боги Пеґани» — це захопливе й впливове читання."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "lew-wallace-ben-hur",
    "version": 1,
