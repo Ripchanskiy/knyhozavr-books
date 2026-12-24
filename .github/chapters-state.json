@@ -7082,6 +7082,15 @@
   "review": true,
   "tag": "lewis-carroll-a-tangled-tale-v1"
  },
+ "lewis-carroll-sylvie-and-bruno": {
+  "bytes": 4032183,
+  "chapters": 53,
+  "date": "2026-12-24",
+  "fingerprint": "06adac978a52057a",
+  "rel": "lewis-carroll/sylvie-and-bruno",
+  "review": true,
+  "tag": "lewis-carroll-sylvie-and-bruno-v1"
+ },
  "lewis-mumford-sticks-and-stones": {
   "bytes": 1060580,
   "chapters": 11,
