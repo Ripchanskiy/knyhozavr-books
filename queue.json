@@ -6,33 +6,28 @@
    "id": "louis-joseph-vance-the-lone-wolf",
    "title": "The Lone Wolf",
    "author": "Louis Joseph Vance",
-   "percent": 7
+   "percent": 37
   },
   {
    "id": "louisa-may-alcott-behind-a-mask",
    "title": "Behind a Mask",
    "author": "Louisa May Alcott",
-   "percent": 5
+   "percent": 81
   },
   {
    "id": "ludwig-wittgenstein-tractatus-logico-philosophic",
    "title": "Tractatus Logico-Philosophicus",
    "author": "Ludwig Wittgenstein",
-   "percent": 3
+   "percent": 75
   },
-  {
-   "id": "luigi-pirandello-six-characters-in-search-of-an",
-   "title": "Six Characters in Search of an Author",
-   "author": "Luigi Pirandello",
-   "percent": 2
-  }
- ],
- "next": [
   {
    "id": "lysander-spooner-no-treason",
    "title": "No Treason",
-   "author": "Lysander Spooner"
-  },
+   "author": "Lysander Spooner",
+   "percent": 4
+  }
+ ],
+ "next": [
   {
    "id": "lytton-strachey-eminent-victorians",
    "title": "Eminent Victorians",
@@ -177,8 +172,13 @@
    "id": "marie-belloc-lowndes-the-story-of-ivy",
    "title": "The Story of Ivy",
    "author": "Marie Belloc Lowndes"
+  },
+  {
+   "id": "mark-rutherford-mark-rutherfords-deliverance",
+   "title": "Mark Rutherford’s Deliverance",
+   "author": "Mark Rutherford"
   }
  ],
- "waiting": 70,
- "generated_at": "2026-12-24T19:21:16+00:00"
+ "waiting": 69,
+ "generated_at": "2026-12-24T19:59:33+00:00"
 }
