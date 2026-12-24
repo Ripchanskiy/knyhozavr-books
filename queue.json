@@ -3,41 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "l-m-montgomery-anne-of-green-gables",
-   "title": "Anne of Green Gables",
-   "author": "L. M. Montgomery",
-   "percent": 98
-  },
-  {
-   "id": "l-m-montgomery-anne-of-the-island",
-   "title": "Anne of the Island",
-   "author": "L. M. Montgomery",
-   "percent": 99
-  },
-  {
    "id": "l-m-montgomery-emily-of-new-moon",
    "title": "Emily of New Moon",
    "author": "L. M. Montgomery",
-   "percent": 67
+   "percent": 68
   },
   {
    "id": "l-m-montgomery-the-blue-castle",
    "title": "The Blue Castle",
    "author": "L. M. Montgomery",
-   "percent": 75
-  }
- ],
- "next": [
+   "percent": 77
+  },
   {
    "id": "l-t-hobhouse-liberalism",
    "title": "Liberalism",
-   "author": "L. T. Hobhouse"
+   "author": "L. T. Hobhouse",
+   "percent": 4
   },
   {
    "id": "lady-gregory-w-b-yeats-the-unicorn-from-the-star",
    "title": "The Unicorn from the Stars",
-   "author": "Lady Gregory, W. B. Yeats"
-  },
+   "author": "Lady Gregory, W. B. Yeats",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "langston-hughes-not-without-laughter",
    "title": "Not Without Laughter",
@@ -177,8 +167,18 @@
    "id": "m-e-braddon-aurora-floyd",
    "title": "Aurora Floyd",
    "author": "M. E. Braddon"
+  },
+  {
+   "id": "m-e-braddon-lady-audleys-secret",
+   "title": "Lady Audley’s Secret",
+   "author": "M. E. Braddon"
+  },
+  {
+   "id": "m-e-braddon-the-cloven-foot",
+   "title": "The Cloven Foot",
+   "author": "M. E. Braddon"
   }
  ],
- "waiting": 66,
- "generated_at": "2026-12-24T12:26:42+00:00"
+ "waiting": 64,
+ "generated_at": "2026-12-24T12:28:43+00:00"
 }
