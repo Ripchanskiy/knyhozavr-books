@@ -7262,6 +7262,15 @@
   "review": true,
   "tag": "lysander-spooner-no-treason-v1"
  },
+ "lytton-strachey-eminent-victorians": {
+  "bytes": 2286278,
+  "chapters": 21,
+  "date": "2026-12-24",
+  "fingerprint": "bda0930fe47c8157",
+  "rel": "lytton-strachey/eminent-victorians",
+  "review": true,
+  "tag": "lytton-strachey-eminent-victorians-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
