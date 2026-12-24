@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T07:28:00+00:00",
+ "generated_at": "2026-12-24T07:40:06+00:00",
  "books": [
+  {
+   "id": "jules-verne-topsy-turvy-j-g-ogilvie",
+   "version": 1,
+   "tag": "jules-verne-topsy-turvy-j-g-ogilvie-v1",
+   "fingerprint": "7ae1d8a890be0cb0",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/jules-verne-topsy-turvy-j-g-ogilvie-v1",
+   "date": "2026-12-24T07:40:05Z",
+   "title": "Шкереберть",
+   "author": "Жуль Верн",
+   "original": "Jules Verne. Topsy-Turvy",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/jules-verne/topsy-turvy/j-g-ogilvie",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-topsy-turvy-j-g-ogilvie-v1/jules-verne-topsy-turvy-j-g-ogilvie.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "jules-verne-topsy-turvy-j-g-ogilvie.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-topsy-turvy-j-g-ogilvie-v1/jules-verne-topsy-turvy-j-g-ogilvie.uk.epub",
+     "size": 627586
+    },
+    {
+     "ext": "md",
+     "name": "jules-verne-topsy-turvy-j-g-ogilvie.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-topsy-turvy-j-g-ogilvie-v1/jules-verne-topsy-turvy-j-g-ogilvie.uk.md",
+     "size": 406235
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Через два десятиліття після «З Землі на Місяць» і «Навколо Місяця» Жуля Верна Балтиморський гарматний клуб знову береться до справи, націлившись на багаті вугільні поклади Північного полюса. Доступ до цього району полегшився б за більш помірного клімату, який, на думку команди, можна досягти, трохи змінивши вісь обертання Землі. Ця зміна клімату вплинула б на кожен регіон земної кулі в різній мірі, викликаючи тривогу та опозицію в усьому світі.",
+    "«Санс Десу Десу», номер 34 у збірці «Надзвичайні подорожі», вийшов французькою мовою 1889 року, а наступного року був опублікований англійською видавництвом J. G. Ogilvie під назвою «Шкереберть»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "jules-verne-the-giant-raft-w-j-gordon",
    "version": 1,
