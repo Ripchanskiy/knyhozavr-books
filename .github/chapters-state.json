@@ -6992,6 +6992,15 @@
   "review": true,
   "tag": "l-m-montgomery-anne-of-avonlea-v1"
  },
+ "l-m-montgomery-anne-of-the-island": {
+  "bytes": 2667989,
+  "chapters": 41,
+  "date": "2026-12-24",
+  "fingerprint": "71705e71b726bbed",
+  "rel": "l-m-montgomery/anne-of-the-island",
+  "review": true,
+  "tag": "l-m-montgomery-anne-of-the-island-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
