@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "joseph-conrad-under-western-eyes",
-   "title": "Under Western Eyes",
-   "author": "Joseph Conrad",
-   "percent": 95
-  },
-  {
    "id": "joseph-conrad-victory",
    "title": "Victory",
    "author": "Joseph Conrad",
-   "percent": 70
+   "percent": 75
   },
   {
    "id": "josephine-tey-the-man-in-the-queue",
    "title": "The Man in the Queue",
    "author": "Josephine Tey",
-   "percent": 20
+   "percent": 27
   },
   {
    "id": "joshua-slocum-sailing-alone-around-the-world",
    "title": "Sailing Alone Around the World",
    "author": "Joshua Slocum",
-   "percent": 4
-  }
- ],
- "next": [
+   "percent": 22
+  },
   {
    "id": "josiah-henson-father-hensons-story-of-his-own-li",
    "title": "Father Henson’s Story of His Own Life",
-   "author": "Josiah Henson"
-  },
+   "author": "Josiah Henson",
+   "percent": 5
+  }
+ ],
+ "next": [
   {
    "id": "jules-verne-an-antarctic-mystery-frances-cashel",
    "title": "An Antarctic Mystery",
@@ -164,6 +159,6 @@
    "author": "L. T. Hobhouse"
   }
  ],
- "waiting": 27,
- "generated_at": "2026-12-24T01:52:13+00:00"
+ "waiting": 26,
+ "generated_at": "2026-12-24T01:59:15+00:00"
 }
