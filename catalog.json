@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T15:36:25+00:00",
+ "generated_at": "2026-12-24T16:25:45+00:00",
  "books": [
+  {
+   "id": "linda-brent-incidents-in-the-life-of-a-slave-gir",
+   "version": 1,
+   "tag": "linda-brent-incidents-in-the-life-of-a-slave-gir-v1",
+   "fingerprint": "b6cdaf6a9318c5ed",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/linda-brent-incidents-in-the-life-of-a-slave-gir-v1",
+   "date": "2026-12-24T16:25:44Z",
+   "title": "Події з життя рабині",
+   "author": "Лінда Брент",
+   "original": "Linda Brent. Incidents in the Life of a Slave Girl",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/linda-brent/incidents-in-the-life-of-a-slave-girl",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/linda-brent-incidents-in-the-life-of-a-slave-gir-v1/linda-brent-incidents-in-the-life-of-a-slave-gir.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "linda-brent-incidents-in-the-life-of-a-slave-gir.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/linda-brent-incidents-in-the-life-of-a-slave-gir-v1/linda-brent-incidents-in-the-life-of-a-slave-gir.uk.epub",
+     "size": 1143669
+    },
+    {
+     "ext": "md",
+     "name": "linda-brent-incidents-in-the-life-of-a-slave-gir.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/linda-brent-incidents-in-the-life-of-a-slave-gir-v1/linda-brent-incidents-in-the-life-of-a-slave-gir.uk.md",
+     "size": 771745
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Гаррієт Джейкобс народилася рабинею в Північній Кароліні, але, за її словами, не усвідомлювала цього, поки не помер її батько, коли їй було шість років. Ще через шість років, коли померла її пані, її заповів онуці пані, таким чином вона опинилася в домі розпусного сина пані. Через кілька років вона втекла, але змушена була переховуватися протягом семи років у тісному горищі, де не могла ні стояти, ні сидіти. Зрештою вона змогла дістатися на північ, де возз’єдналася зі своїми дітьми. Через багато років, ледь уникнувши кілька разів захоплення через Закон про втікачів-рабів, її роботодавець викупив її свободу.",
+    "Джейкобс, пишучи під ім’ям Лінда Брент, розповідає захопливу історію свого життя на Півдні як рабині. Вона безжально описує «добрих» господарів і господинь, які, проте, брешуть, крадуть і постійно порушують обіцянки, дані своїм рабам, і поганих господарів, які б’ють і вбивають своїх рабів без жодної причини. Навіть на Півночі, після втечі, вона розчарована, виявивши упередження та принизливе ставлення до чорношкірих. Після того, як її переконали записати свою історію, знадобилися роки, щоб знайти видавця, який би її надрукував. Вона стала доступною для широкої публіки лише за кілька місяців до пострілів у форті Самтер, які розпочали Громадянську війну."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "laurence-sterne-the-life-and-opinions-of-tristra",
    "version": 1,
