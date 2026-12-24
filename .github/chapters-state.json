@@ -6740,6 +6740,15 @@
   "review": true,
   "tag": "joseph-conrad-the-shadow-line-v1"
  },
+ "joseph-jacobs-indian-fairy-tales": {
+  "bytes": 2173182,
+  "chapters": 32,
+  "date": "2026-12-24",
+  "fingerprint": "72e5d8895afb1d55",
+  "rel": "joseph-jacobs/indian-fairy-tales",
+  "review": true,
+  "tag": "joseph-jacobs-indian-fairy-tales-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
