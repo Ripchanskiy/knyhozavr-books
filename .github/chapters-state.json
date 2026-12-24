@@ -6857,6 +6857,15 @@
   "review": true,
   "tag": "jules-verne-the-fur-country-nancy-bell-v1"
  },
+ "jules-verne-the-special-correspondent-the-boys-o": {
+  "bytes": 2085894,
+  "chapters": 27,
+  "date": "2026-12-24",
+  "fingerprint": "3f03ab76665bf127",
+  "rel": "jules-verne/the-special-correspondent",
+  "review": true,
+  "tag": "jules-verne-the-special-correspondent-the-boys-o-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
