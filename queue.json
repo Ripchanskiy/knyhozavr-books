@@ -6,33 +6,28 @@
    "id": "joseph-conrad-short-fiction",
    "title": "Short Fiction",
    "author": "Joseph Conrad",
-   "percent": 95
+   "percent": 96
   },
   {
    "id": "joseph-conrad-under-western-eyes",
    "title": "Under Western Eyes",
    "author": "Joseph Conrad",
-   "percent": 79
+   "percent": 82
   },
   {
    "id": "joseph-conrad-victory",
    "title": "Victory",
    "author": "Joseph Conrad",
-   "percent": 56
+   "percent": 59
   },
-  {
-   "id": "joseph-jacobs-indian-fairy-tales",
-   "title": "Indian Fairy Tales",
-   "author": "Joseph Jacobs",
-   "percent": 95
-  }
- ],
- "next": [
   {
    "id": "josephine-tey-the-man-in-the-queue",
    "title": "The Man in the Queue",
-   "author": "Josephine Tey"
-  },
+   "author": "Josephine Tey",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "joshua-slocum-sailing-alone-around-the-world",
    "title": "Sailing Alone Around the World",
@@ -174,6 +169,6 @@
    "author": "L. T. Hobhouse"
   }
  ],
- "waiting": 29,
- "generated_at": "2026-12-24T01:31:26+00:00"
+ "waiting": 28,
+ "generated_at": "2026-12-24T01:35:58+00:00"
 }
