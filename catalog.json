@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T14:08:51+00:00",
+ "generated_at": "2026-12-24T14:13:15+00:00",
  "books": [
+  {
+   "id": "lewis-carroll-a-tangled-tale",
+   "version": 1,
+   "tag": "lewis-carroll-a-tangled-tale-v1",
+   "fingerprint": "d75fdbd7cf1f31e2",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/lewis-carroll-a-tangled-tale-v1",
+   "date": "2026-12-24T14:13:15Z",
+   "title": "Заплутана історія",
+   "author": "Льюїс Керрол",
+   "original": "Lewis Carroll. A Tangled Tale",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/lewis-carroll/a-tangled-tale",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lewis-carroll-a-tangled-tale-v1/lewis-carroll-a-tangled-tale.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "lewis-carroll-a-tangled-tale.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lewis-carroll-a-tangled-tale-v1/lewis-carroll-a-tangled-tale.uk.epub",
+     "size": 912509
+    },
+    {
+     "ext": "md",
+     "name": "lewis-carroll-a-tangled-tale.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lewis-carroll-a-tangled-tale-v1/lewis-carroll-a-tangled-tale.uk.md",
+     "size": 275745
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Наприкінці XIX століття Льюїс Керрол, більш відомий сьогодні як автор «Алісиних пригод у Дивокраї», був також визнаним математиком, який опублікував багато книг і статей з алгебри та логіки. Його математичний інтерес поширювався і на складання головоломок для широкого загалу. Зібрані тут історії охоплюють різноманітні теми, зокрема каталогізацію картин, кількість разів, коли потяги обганятимуть один одного на круговій колії, найефективніший спосіб здавати в оренду окремі кімнати в квадратному будинку, і багато іншого. Спочатку вони були опубліковані в журналі «The Monthly Packet», а потім зібрані разом із деякими додатковими коментарями в книгу, вперше видану 1885 року. До збірки разом з історіями додано повний додаток з відповідями Керрола, а також його часто їдкі коментарі щодо відповідей, які він отримав на той час."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "langston-hughes-not-without-laughter",
    "version": 1,
