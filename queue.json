@@ -3,41 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "lew-wallace-ben-hur",
-   "title": "Ben Hur",
-   "author": "Lew Wallace",
-   "percent": 97
-  },
-  {
-   "id": "lewis-carroll-sylvie-and-bruno",
-   "title": "Sylvie and Bruno",
-   "author": "Lewis Carroll",
-   "percent": 96
-  },
-  {
    "id": "lloyd-c-douglas-magnificent-obsession",
    "title": "Magnificent Obsession",
    "author": "Lloyd C. Douglas",
-   "percent": 41
+   "percent": 48
   },
   {
    "id": "lord-dunsany-the-charwomans-shadow",
    "title": "The Charwoman’s Shadow",
    "author": "Lord Dunsany",
-   "percent": 3
-  }
- ],
- "next": [
+   "percent": 15
+  },
   {
    "id": "lord-dunsany-the-gods-of-pegana",
    "title": "The Gods of Pegāna",
-   "author": "Lord Dunsany"
+   "author": "Lord Dunsany",
+   "percent": 5
   },
   {
    "id": "lord-dunsany-the-king-of-elflands-daughter",
    "title": "The King of Elfland’s Daughter",
-   "author": "Lord Dunsany"
-  },
+   "author": "Lord Dunsany",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "louis-bromfield-early-autumn",
    "title": "Early Autumn",
@@ -177,8 +167,18 @@
    "id": "margaret-oliphant-phoebe-junior",
    "title": "Phoebe, Junior",
    "author": "Margaret Oliphant"
+  },
+  {
+   "id": "margaret-oliphant-salem-chapel",
+   "title": "Salem Chapel",
+   "author": "Margaret Oliphant"
+  },
+  {
+   "id": "margaret-oliphant-the-ladies-lindores",
+   "title": "The Ladies Lindores",
+   "author": "Margaret Oliphant"
   }
  ],
- "waiting": 80,
- "generated_at": "2026-12-24T17:17:11+00:00"
+ "waiting": 78,
+ "generated_at": "2026-12-24T17:25:56+00:00"
 }
