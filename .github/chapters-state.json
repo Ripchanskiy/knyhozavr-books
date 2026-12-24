@@ -6929,6 +6929,15 @@
   "review": true,
   "tag": "katharine-a-carl-with-the-empress-dowager-of-chi-v1"
  },
+ "l-frank-baum-dorothy-and-the-wizard-in-oz": {
+  "bytes": 1411302,
+  "chapters": 21,
+  "date": "2026-12-24",
+  "fingerprint": "27ba2f7dfed14681",
+  "rel": "l-frank-baum/dorothy-and-the-wizard-in-oz",
+  "review": true,
+  "tag": "l-frank-baum-dorothy-and-the-wizard-in-oz-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
