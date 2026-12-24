@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "langston-hughes-not-without-laughter",
-   "title": "Not Without Laughter",
-   "author": "Langston Hughes",
-   "percent": 55
-  },
-  {
    "id": "laurence-sterne-the-life-and-opinions-of-tristra",
    "title": "The Life and Opinions of Tristram Shandy, Gentleman",
    "author": "Laurence Sterne",
-   "percent": 22
+   "percent": 44
   },
   {
    "id": "lew-wallace-ben-hur",
    "title": "Ben Hur",
    "author": "Lew Wallace",
-   "percent": 8
+   "percent": 23
   },
   {
    "id": "lewis-carroll-a-tangled-tale",
    "title": "A Tangled Tale",
    "author": "Lewis Carroll",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 88
+  },
   {
    "id": "lewis-carroll-sylvie-and-bruno",
    "title": "Sylvie and Bruno",
-   "author": "Lewis Carroll"
-  },
+   "author": "Lewis Carroll",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "lewis-mumford-sticks-and-stones",
    "title": "Sticks and Stones",
@@ -177,8 +172,13 @@
    "id": "m-r-james-short-fiction",
    "title": "Short Fiction",
    "author": "M. R. James"
+  },
+  {
+   "id": "mack-reynolds-short-fiction",
+   "title": "Short Fiction",
+   "author": "Mack Reynolds"
   }
  ],
- "waiting": 59,
- "generated_at": "2026-12-24T13:32:20+00:00"
+ "waiting": 72,
+ "generated_at": "2026-12-24T14:09:12+00:00"
 }
