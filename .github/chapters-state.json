@@ -7064,6 +7064,15 @@
   "review": true,
   "tag": "langston-hughes-zora-neale-hurston-the-mule-bone-v1"
  },
+ "laurence-sterne-the-life-and-opinions-of-tristra": {
+  "bytes": 13684359,
+  "chapters": 304,
+  "date": "2026-12-24",
+  "fingerprint": "d993a0ea3d278354",
+  "rel": "laurence-sterne/the-life-and-opinions-of-tristram-shandy-gentleman",
+  "review": true,
+  "tag": "laurence-sterne-the-life-and-opinions-of-tristra-v1"
+ },
  "lewis-carroll-a-tangled-tale": {
   "bytes": 858732,
   "chapters": 12,
