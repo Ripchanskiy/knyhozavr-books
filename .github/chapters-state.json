@@ -7298,6 +7298,15 @@
   "review": true,
   "tag": "m-e-braddon-aurora-floyd-v1"
  },
+ "m-e-braddon-the-trail-of-the-serpent": {
+  "bytes": 3964606,
+  "chapters": 48,
+  "date": "2026-12-24",
+  "fingerprint": "bd5cbd568099f02a",
+  "rel": "m-e-braddon/the-trail-of-the-serpent",
+  "review": true,
+  "tag": "m-e-braddon-the-trail-of-the-serpent-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
