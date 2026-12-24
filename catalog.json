@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T20:17:18+00:00",
+ "generated_at": "2026-12-24T21:03:58+00:00",
  "books": [
+  {
+   "id": "lytton-strachey-eminent-victorians",
+   "version": 1,
+   "tag": "lytton-strachey-eminent-victorians-v1",
+   "fingerprint": "bda0930fe47c8157",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/lytton-strachey-eminent-victorians-v1",
+   "date": "2026-12-24T21:03:58Z",
+   "title": "Видатні вікторіанці",
+   "author": "Літтон Стречі",
+   "original": "Lytton Strachey. Eminent Victorians",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/lytton-strachey/eminent-victorians",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lytton-strachey-eminent-victorians-v1/lytton-strachey-eminent-victorians.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "lytton-strachey-eminent-victorians.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lytton-strachey-eminent-victorians-v1/lytton-strachey-eminent-victorians.uk.epub",
+     "size": 857672
+    },
+    {
+     "ext": "md",
+     "name": "lytton-strachey-eminent-victorians.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lytton-strachey-eminent-victorians-v1/lytton-strachey-eminent-victorians.uk.md",
+     "size": 966668
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Видатні вікторіанці складаються з чотирьох коротких біографій Лінтона Стречі про вікторіанців, які були відомими у свій час: кардинала Меннінга, впливового клірика; Флоренс Найтінгейл, засновниці сучасної медсестринської справи; Томаса Арнольда, творця сучасної англійської публічної школи; та генерала Ґордона, популярного офіцера британської армії.",
+    "За часів Стречі ці люди вважалися героями та взірцями вікторіанської моралі й етики. Але замість довгих, захоплених біографій Стречі обирає короткі, дотепні та їдкі, що висміюють їхніх героїв. Усі вони зображені з їхніми людськими вадами та моральними суперечностями на повний зріст, що неявно руйнує лицемірні образи цих колишніх героїв (можливо, за винятком Найтінгейл, яку, хоч і зобразили часто холодною та безжально наполегливою наглядачкою, все ж її репутація не постраждала, а навпаки, зміцнилася).",
+    "Біографії цікаві не лише своїм дотепністю, гумором і легкістю читання, але й тим, що вони відкривають вікна до проблем епохи. Біографія Меннінга відбувається на тлі періоду потрясінь в англійській католицькій церкві, коли в картину входять такі поняття, як Папська непомильність; біографія Найтінгейл проливає світло на жахливі умови війни; біографія Арнольда є призмою для розвитку формальної освіти та шкіл; а біографія Ґордона розкриває Англію як імперію, що нестійко балансує, чия здатність впливати та контролювати далекі землі не така певна, як їй здається.",
+    "На написання «Видатних вікторіанців» пішло шість років, і після публікації книжка отримала захоплені відгуки. Вона зробила Стречі знаменитим і закріпила його ім’я в списку найкращих біографів світової літератури."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "lysander-spooner-no-treason",
    "version": 1,
