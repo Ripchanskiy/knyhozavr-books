@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T07:22:14+00:00",
+ "generated_at": "2026-12-24T07:28:00+00:00",
  "books": [
+  {
+   "id": "jules-verne-the-giant-raft-w-j-gordon",
+   "version": 1,
+   "tag": "jules-verne-the-giant-raft-w-j-gordon-v1",
+   "fingerprint": "3ab9528d661af6bd",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/jules-verne-the-giant-raft-w-j-gordon-v1",
+   "date": "2026-12-24T07:28:00Z",
+   "title": "Гігантський пліт",
+   "author": "Жуль Верн",
+   "original": "Jules Verne. The Giant Raft",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/jules-verne/the-giant-raft/w-j-gordon",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-the-giant-raft-w-j-gordon-v1/jules-verne-the-giant-raft-w-j-gordon.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "jules-verne-the-giant-raft-w-j-gordon.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-the-giant-raft-w-j-gordon-v1/jules-verne-the-giant-raft-w-j-gordon.uk.epub",
+     "size": 731768
+    },
+    {
+     "ext": "md",
+     "name": "jules-verne-the-giant-raft-w-j-gordon.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-the-giant-raft-w-j-gordon-v1/jules-verne-the-giant-raft-w-j-gordon.uk.md",
+     "size": 872782
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Колишній работорговець на ім’я Торрес натрапляє на таємничу зашифровану записку й замислює розгадати її зміст. Тим часом Жуан Ґаррал, який володіє фермою в Перу неподалік витоків Амазонки та є бразильським вигнанцем, погоджується на прохання доньки одружитися з її коханим у гирлі Амазонки. Вони вирішують спуститися річкою разом з усією родиною та слугами на величезному плоту, переживаючи безліч пригод на своєму шляху.",
+    "«Величезний пліт» — двадцять перший том серії «Надзвичайні подорожі», що поєднує захопливі пригоди, гумор і заплутану таємницю з майже енциклопедичним описом флори та фауни величного річкового басейну середини ХІХ століття."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "jules-verne-the-survivors-of-the-chancellor-elle",
    "version": 1,
