@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T19:20:52+00:00",
+ "generated_at": "2026-12-24T19:59:15+00:00",
  "books": [
+  {
+   "id": "luigi-pirandello-six-characters-in-search-of-an",
+   "version": 1,
+   "tag": "luigi-pirandello-six-characters-in-search-of-an-v1",
+   "fingerprint": "dbf994721a399a88",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/luigi-pirandello-six-characters-in-search-of-an-v1",
+   "date": "2026-12-24T19:59:14Z",
+   "title": "Шість персонажів у пошуках автора",
+   "author": "Луїджі Піранделло",
+   "original": "Luigi Pirandello. Six Characters in Search of an Author",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Драма"
+   ],
+   "source": "https://standardebooks.org/ebooks/luigi-pirandello/six-characters-in-search-of-an-author/edward-storer",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/luigi-pirandello-six-characters-in-search-of-an-v1/luigi-pirandello-six-characters-in-search-of-an.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "luigi-pirandello-six-characters-in-search-of-an.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/luigi-pirandello-six-characters-in-search-of-an-v1/luigi-pirandello-six-characters-in-search-of-an.uk.epub",
+     "size": 1152481
+    },
+    {
+     "ext": "md",
+     "name": "luigi-pirandello-six-characters-in-search-of-an.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/luigi-pirandello-six-characters-in-search-of-an-v1/luigi-pirandello-six-characters-in-search-of-an.uk.md",
+     "size": 186477
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Шість персонажів у пошуках автора (Sei personaggi in cerca d’autore) — італійська триактна п’єса Луїджі Піранделло, написана 1921 року, яку вважають одним із перших прикладів театру абсурду. Це п’єса в п’єсі, що порушує питання сприйняття реальності та ілюзії, а також грається з ідеями ідентичності та відносних істин.",
+    "Сюжет розповідає про театральну трупу, яка зібралася на репетицію іншої п’єси Піранделло, коли їх переривають шестеро «персонажів», що прийшли в пошуках свого автора. Вони одразу ж вступають у конфлікт із директором, який спочатку вважає їх божевільними. Але в міру розвитку п’єси директор поступово змінює своє сприйняття дійсності, оскільки персонажі стають реальнішими за акторів.",
+    "«Шість персонажів у пошуках автора» відкрилися в Римі в театрі «Валле ді Рома» й викликали величезний і гучний розкол серед глядачів, змусивши Піранделло втекти через бічний вихід. Але через рік п’єсу представили в Мілані з великим успіхом, а потім у 1922 році вона переїхала на Бродвей, де йшла 136 вистав."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "louis-couperus-the-tour-alexander-teixeira-de-ma",
    "version": 1,
