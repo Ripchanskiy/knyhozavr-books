@@ -6767,6 +6767,15 @@
   "review": true,
   "tag": "joseph-jacobs-indian-fairy-tales-v1"
  },
+ "josiah-henson-father-hensons-story-of-his-own-li": {
+  "bytes": 1437160,
+  "chapters": 25,
+  "date": "2026-12-24",
+  "fingerprint": "87c9e905e6e3b42a",
+  "rel": "josiah-henson/father-hensons-story-of-his-own-life",
+  "review": true,
+  "tag": "josiah-henson-father-hensons-story-of-his-own-li-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
