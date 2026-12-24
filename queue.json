@@ -6,33 +6,28 @@
    "id": "jules-verne-the-adventures-of-captain-hatteras-j",
    "title": "The Adventures of Captain Hatteras",
    "author": "Jules Verne",
-   "percent": 72
-  },
-  {
-   "id": "jules-verne-the-fur-country-nancy-bell",
-   "title": "The Fur Country",
-   "author": "Jules Verne",
-   "percent": 87
+   "percent": 82
   },
   {
    "id": "jules-verne-the-giant-raft-w-j-gordon",
    "title": "The Giant Raft",
    "author": "Jules Verne",
-   "percent": 44
+   "percent": 57
   },
   {
    "id": "jules-verne-the-special-correspondent-the-boys-o",
    "title": "The Special Correspondent",
    "author": "Jules Verne",
-   "percent": 56
-  }
- ],
- "next": [
+   "percent": 73
+  },
   {
    "id": "jules-verne-the-survivors-of-the-chancellor-elle",
    "title": "The Survivors of the Chancellor",
-   "author": "Jules Verne"
-  },
+   "author": "Jules Verne",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "jules-verne-ticket-no-9672-laura-e-kendall",
    "title": "Ticket No. 9672",
@@ -114,6 +109,6 @@
    "author": "L. T. Hobhouse"
   }
  ],
- "waiting": 17,
- "generated_at": "2026-12-24T06:11:34+00:00"
+ "waiting": 16,
+ "generated_at": "2026-12-24T06:29:48+00:00"
 }
