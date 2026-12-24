@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T07:06:45+00:00",
+ "generated_at": "2026-12-24T07:22:14+00:00",
  "books": [
+  {
+   "id": "jules-verne-the-survivors-of-the-chancellor-elle",
+   "version": 1,
+   "tag": "jules-verne-the-survivors-of-the-chancellor-elle-v1",
+   "fingerprint": "c9567761d992328f",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/jules-verne-the-survivors-of-the-chancellor-elle-v1",
+   "date": "2026-12-24T07:22:14Z",
+   "title": "Уцілілі «Канцлера»",
+   "author": "Жуль Верн",
+   "original": "Jules Verne. The Survivors of the Chancellor",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди"
+   ],
+   "source": "https://standardebooks.org/ebooks/jules-verne/the-survivors-of-the-chancellor/ellen-e-frewer",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-the-survivors-of-the-chancellor-elle-v1/jules-verne-the-survivors-of-the-chancellor-elle.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "jules-verne-the-survivors-of-the-chancellor-elle.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-the-survivors-of-the-chancellor-elle-v1/jules-verne-the-survivors-of-the-chancellor-elle.uk.epub",
+     "size": 822596
+    },
+    {
+     "ext": "md",
+     "name": "jules-verne-the-survivors-of-the-chancellor-elle.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-the-survivors-of-the-chancellor-elle-v1/jules-verne-the-survivors-of-the-chancellor-elle.uk.md",
+     "size": 482625
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Прагнучи романтичнішої подорожі через Атлантику, англієць Дж. Р. Казаллон вирішує відмовитися від пароплава і натомість вирушає на «Канцлері», великому трищогловому вітрильному судні. Далі розгортається класична морська пригода, розказана у формі серії щоденникових записів і сповнена трагедії, страждань і навіть жаху. Попри похмурий зміст, Жуль Верн все ж знаходить місце для докладних описів геології, біології та метеорології."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "jules-verne-the-adventures-of-captain-hatteras-j",
    "version": 1,
