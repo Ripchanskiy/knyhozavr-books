@@ -6722,6 +6722,15 @@
   "review": true,
   "tag": "joseph-conrad-the-secret-agent-v1"
  },
+ "joseph-conrad-the-shadow-line": {
+  "bytes": 880607,
+  "chapters": 7,
+  "date": "2026-12-24",
+  "fingerprint": "4f6b4bace01e38d2",
+  "rel": "joseph-conrad/the-shadow-line",
+  "review": true,
+  "tag": "joseph-conrad-the-shadow-line-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
