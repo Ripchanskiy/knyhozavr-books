@@ -6704,6 +6704,15 @@
   "review": true,
   "tag": "joseph-conrad-the-nigger-of-the-narcissus-v1"
  },
+ "joseph-conrad-the-rescue": {
+  "bytes": 3587143,
+  "chapters": 43,
+  "date": "2026-12-24",
+  "fingerprint": "9ad3ff61556ae3bd",
+  "rel": "joseph-conrad/the-rescue",
+  "review": true,
+  "tag": "joseph-conrad-the-rescue-v1"
+ },
  "joseph-conrad-the-rover": {
   "bytes": 1884483,
   "chapters": 16,
