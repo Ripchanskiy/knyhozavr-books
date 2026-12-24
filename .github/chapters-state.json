@@ -7100,6 +7100,15 @@
   "review": true,
   "tag": "lewis-mumford-the-story-of-utopias-v1"
  },
+ "liam-oflaherty-the-informer": {
+  "bytes": 1729129,
+  "chapters": 18,
+  "date": "2026-12-24",
+  "fingerprint": "a2c5e348008ef51a",
+  "rel": "liam-oflaherty/the-informer",
+  "review": true,
+  "tag": "liam-oflaherty-the-informer-v1"
+ },
  "linda-brent-incidents-in-the-life-of-a-slave-gir": {
   "bytes": 2802051,
   "chapters": 45,
