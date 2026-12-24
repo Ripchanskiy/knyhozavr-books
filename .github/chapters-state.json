@@ -7235,6 +7235,15 @@
   "review": true,
   "tag": "louisa-may-alcott-behind-a-mask-v1"
  },
+ "ludwig-wittgenstein-tractatus-logico-philosophic": {
+  "bytes": 560564,
+  "chapters": 3,
+  "date": "2026-12-24",
+  "fingerprint": "a3f38562779d46f1",
+  "rel": "ludwig-wittgenstein/tractatus-logico-philosophicus",
+  "review": true,
+  "tag": "ludwig-wittgenstein-tractatus-logico-philosophic-v1"
+ },
  "luigi-pirandello-six-characters-in-search-of-an": {
   "bytes": 421587,
   "chapters": 3,
