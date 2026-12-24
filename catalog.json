@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T07:40:06+00:00",
+ "generated_at": "2026-12-24T08:11:16+00:00",
  "books": [
+  {
+   "id": "katharine-a-carl-with-the-empress-dowager-of-chi",
+   "version": 1,
+   "tag": "katharine-a-carl-with-the-empress-dowager-of-chi-v1",
+   "fingerprint": "1cfe1800ecd2c5fb",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/katharine-a-carl-with-the-empress-dowager-of-chi-v1",
+   "date": "2026-12-24T08:11:15Z",
+   "title": "З імператрицею-вдовою Китаю",
+   "author": "Катаріна А. Карл",
+   "original": "Katharine A. Carl. With the Empress Dowager of China",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/katharine-a-carl/with-the-empress-dowager-of-china",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/katharine-a-carl-with-the-empress-dowager-of-chi-v1/katharine-a-carl-with-the-empress-dowager-of-chi.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "katharine-a-carl-with-the-empress-dowager-of-chi.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/katharine-a-carl-with-the-empress-dowager-of-chi-v1/katharine-a-carl-with-the-empress-dowager-of-chi.uk.epub",
+     "size": 3878222
+    },
+    {
+     "ext": "md",
+     "name": "katharine-a-carl-with-the-empress-dowager-of-chi.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/katharine-a-carl-with-the-empress-dowager-of-chi-v1/katharine-a-carl-with-the-empress-dowager-of-chi.uk.md",
+     "size": 818847
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "1903 року американська художниця Катерина А. Карл отримала запрошення від Сари Пайк Конґер, дружини американського посла в Китаї, бути представленою при китайському імператорському дворі, щоб намалювати портрет Ці Сі, імператриці-вдови, для виставки на Всесвітній виставці в Сент-Луїсі. Після першої сесії начерків імператриця-вдова запросила Карл залишитися з нею при імператорському дворі, спочатку на кілька днів, а потім на триваліший термін у кілька місяців. Таким чином, Карл стала першою людиною, яка намалювала портрет Ці Сі в західному стилі, і однією з небагатьох іноземок, які жили при китайському імператорському дворі в останнє десятиліття династії Цін. «З імператрицею-вдовою Китаю» описує подорожі Карл та її взаємодію з двором, зокрема її спогади про реакцію імператриці-вдови на кризи, як-от російсько-японська війна."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "jules-verne-topsy-turvy-j-g-ogilvie",
    "version": 1,
