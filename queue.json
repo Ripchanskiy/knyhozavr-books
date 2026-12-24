@@ -6,33 +6,28 @@
    "id": "lew-wallace-ben-hur",
    "title": "Ben Hur",
    "author": "Lew Wallace",
-   "percent": 57
+   "percent": 77
   },
   {
    "id": "lewis-carroll-sylvie-and-bruno",
    "title": "Sylvie and Bruno",
    "author": "Lewis Carroll",
-   "percent": 45
+   "percent": 70
   },
   {
    "id": "liam-oflaherty-the-informer",
    "title": "The Informer",
    "author": "Liam O’Flaherty",
-   "percent": 27
+   "percent": 93
   },
-  {
-   "id": "linda-brent-incidents-in-the-life-of-a-slave-gir",
-   "title": "Incidents in the Life of a Slave Girl",
-   "author": "Linda Brent",
-   "percent": 3
-  }
- ],
- "next": [
   {
    "id": "lloyd-c-douglas-magnificent-obsession",
    "title": "Magnificent Obsession",
-   "author": "Lloyd C. Douglas"
-  },
+   "author": "Lloyd C. Douglas",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "lord-dunsany-fifty-one-tales",
    "title": "Fifty-One Tales",
@@ -177,8 +172,13 @@
    "id": "margaret-cavendish-the-blazing-world",
    "title": "The Blazing World",
    "author": "Margaret Cavendish"
+  },
+  {
+   "id": "margaret-oliphant-a-country-gentleman-and-his-fa",
+   "title": "A Country Gentleman and His Family",
+   "author": "Margaret Oliphant"
   }
  ],
- "waiting": 84,
- "generated_at": "2026-12-24T15:36:44+00:00"
+ "waiting": 83,
+ "generated_at": "2026-12-24T16:26:03+00:00"
 }
