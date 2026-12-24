@@ -6,33 +6,28 @@
    "id": "knut-hamsun-growth-of-the-soil-w-w-worster",
    "title": "Growth of the Soil",
    "author": "Knut Hamsun",
-   "percent": 93
-  },
-  {
-   "id": "l-frank-baum-the-marvelous-land-of-oz",
-   "title": "The Marvelous Land of Oz",
-   "author": "L. Frank Baum",
-   "percent": 97
+   "percent": 95
   },
   {
    "id": "l-m-montgomery-anne-of-avonlea",
    "title": "Anne of Avonlea",
    "author": "L. M. Montgomery",
-   "percent": 62
+   "percent": 65
   },
   {
    "id": "l-m-montgomery-anne-of-green-gables",
    "title": "Anne of Green Gables",
    "author": "L. M. Montgomery",
+   "percent": 4
+  },
+  {
+   "id": "l-m-montgomery-anne-of-the-island",
+   "title": "Anne of the Island",
+   "author": "L. M. Montgomery",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "l-m-montgomery-anne-of-the-island",
-   "title": "Anne of the Island",
-   "author": "L. M. Montgomery"
-  },
   {
    "id": "l-m-montgomery-emily-of-new-moon",
    "title": "Emily of New Moon",
@@ -177,8 +172,13 @@
    "id": "lysander-spooner-no-treason",
    "title": "No Treason",
    "author": "Lysander Spooner"
+  },
+  {
+   "id": "lytton-strachey-eminent-victorians",
+   "title": "Eminent Victorians",
+   "author": "Lytton Strachey"
   }
  ],
- "waiting": 69,
- "generated_at": "2026-12-24T10:47:44+00:00"
+ "waiting": 68,
+ "generated_at": "2026-12-24T10:50:25+00:00"
 }
