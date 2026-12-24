@@ -6,33 +6,28 @@
    "id": "langston-hughes-not-without-laughter",
    "title": "Not Without Laughter",
    "author": "Langston Hughes",
-   "percent": 28
-  },
-  {
-   "id": "langston-hughes-zora-neale-hurston-the-mule-bone",
-   "title": "The Mule-Bone",
-   "author": "Langston Hughes, Zora Neale Hurston",
-   "percent": 51
+   "percent": 55
   },
   {
    "id": "laurence-sterne-the-life-and-opinions-of-tristra",
    "title": "The Life and Opinions of Tristram Shandy, Gentleman",
    "author": "Laurence Sterne",
-   "percent": 9
+   "percent": 22
   },
   {
    "id": "lew-wallace-ben-hur",
    "title": "Ben Hur",
    "author": "Lew Wallace",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 8
+  },
   {
    "id": "lewis-carroll-a-tangled-tale",
    "title": "A Tangled Tale",
-   "author": "Lewis Carroll"
-  },
+   "author": "Lewis Carroll",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "lewis-carroll-sylvie-and-bruno",
    "title": "Sylvie and Bruno",
@@ -177,8 +172,13 @@
    "id": "m-p-shiel-the-purple-cloud",
    "title": "The Purple Cloud",
    "author": "M. P. Shiel"
+  },
+  {
+   "id": "m-r-james-short-fiction",
+   "title": "Short Fiction",
+   "author": "M. R. James"
   }
  ],
- "waiting": 60,
- "generated_at": "2026-12-24T13:11:09+00:00"
+ "waiting": 59,
+ "generated_at": "2026-12-24T13:32:20+00:00"
 }
