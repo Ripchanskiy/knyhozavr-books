@@ -6,33 +6,28 @@
    "id": "louis-joseph-vance-the-lone-wolf",
    "title": "The Lone Wolf",
    "author": "Louis Joseph Vance",
-   "percent": 51
-  },
-  {
-   "id": "lytton-strachey-eminent-victorians",
-   "title": "Eminent Victorians",
-   "author": "Lytton Strachey",
-   "percent": 15
+   "percent": 89
   },
   {
    "id": "lytton-strachey-queen-victoria",
    "title": "Queen Victoria",
    "author": "Lytton Strachey",
-   "percent": 8
+   "percent": 85
   },
   {
    "id": "m-e-braddon-aurora-floyd",
    "title": "Aurora Floyd",
    "author": "M. E. Braddon",
+   "percent": 27
+  },
+  {
+   "id": "m-e-braddon-lady-audleys-secret",
+   "title": "Lady Audley’s Secret",
+   "author": "M. E. Braddon",
    "percent": 0
   }
  ],
  "next": [
-  {
-   "id": "m-e-braddon-lady-audleys-secret",
-   "title": "Lady Audley’s Secret",
-   "author": "M. E. Braddon"
-  },
   {
    "id": "m-e-braddon-the-cloven-foot",
    "title": "The Cloven Foot",
@@ -177,8 +172,13 @@
    "id": "mark-twain-personal-recollections-of-joan-of-arc",
    "title": "Personal Recollections of Joan of Arc",
    "author": "Mark Twain"
+  },
+  {
+   "id": "mark-twain-puddnhead-wilson",
+   "title": "Pudd’nhead Wilson",
+   "author": "Mark Twain"
   }
  ],
- "waiting": 66,
- "generated_at": "2026-12-24T20:17:34+00:00"
+ "waiting": 65,
+ "generated_at": "2026-12-24T21:04:17+00:00"
 }
