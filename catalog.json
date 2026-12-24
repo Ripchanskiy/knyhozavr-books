@@ -1,7 +1,48 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T12:49:26+00:00",
+ "generated_at": "2026-12-24T12:52:30+00:00",
  "books": [
+  {
+   "id": "lady-gregory-w-b-yeats-the-unicorn-from-the-star",
+   "version": 1,
+   "tag": "lady-gregory-w-b-yeats-the-unicorn-from-the-star-v1",
+   "fingerprint": "5ee9ead11298e92e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/lady-gregory-w-b-yeats-the-unicorn-from-the-star-v1",
+   "date": "2026-12-24T12:52:30Z",
+   "title": "Єдиноріг із зірок",
+   "author": "Леді Ґреґорі, В. Б. Єйтс",
+   "original": "Lady Gregory, W. B. Yeats. The Unicorn from the Stars",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [],
+   "source": "https://standardebooks.org/ebooks/lady-gregory_w-b-yeats/the-unicorn-from-the-stars",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lady-gregory-w-b-yeats-the-unicorn-from-the-star-v1/lady-gregory-w-b-yeats-the-unicorn-from-the-star.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "lady-gregory-w-b-yeats-the-unicorn-from-the-star.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lady-gregory-w-b-yeats-the-unicorn-from-the-star-v1/lady-gregory-w-b-yeats-the-unicorn-from-the-star.uk.epub",
+     "size": 525612
+    },
+    {
+     "ext": "md",
+     "name": "lady-gregory-w-b-yeats-the-unicorn-from-the-star.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lady-gregory-w-b-yeats-the-unicorn-from-the-star-v1/lady-gregory-w-b-yeats-the-unicorn-from-the-star.uk.md",
+     "size": 133272
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У майстерні каретника в сільській Ірландії юнак прокидається від трансу. Його дядько сподівається, що він завершить позолочену карету, яку будував для англійської влади в Дублінському замку, але його видіння ведуть його та нових послідовників, яких він знаходить, іншим шляхом.",
+    "Більшість п’єс Єйтса були написані у співавторстві з його подругою та покровителькою Ізабеллою Августою. Досі точаться суперечки щодо того, скільки саме п’єс, приписуваних Єйтсу, насправді написала Ґреґорі. Єйтс назвав збірку, до якої входить «Єдиноріг із зірок», «П’єси прозою та віршами, написані для ірландського театру і здебільшого за допомогою друга». У передмові він відзначає допомогу Ґреґорі майже в усіх своїх п’єсах і описує «Єдинорога із зірок» як «за винятком фабули та головного персонажа … цілком її роботу». Проте, хоча він визнає, що лише кілька його п’єс є «цілком моїми», лише «Єдиноріг із зірок», їхня остання спільна робота, була коли-небудь опублікована із зазначенням Ґреґорі як співавторки."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "l-t-hobhouse-liberalism",
    "version": 1,
