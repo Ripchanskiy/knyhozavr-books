@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T17:25:30+00:00",
+ "generated_at": "2026-12-24T17:26:28+00:00",
  "books": [
+  {
+   "id": "lew-wallace-ben-hur",
+   "version": 1,
+   "tag": "lew-wallace-ben-hur-v1",
+   "fingerprint": "38a32eaf6d5886f1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/lew-wallace-ben-hur-v1",
+   "date": "2026-12-24T17:26:28Z",
+   "title": "Бен-Гур",
+   "author": "Лью Воллес",
+   "original": "Lew Wallace. Ben Hur",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Історичний роман",
+    "Релігія"
+   ],
+   "source": "https://standardebooks.org/ebooks/lew-wallace/ben-hur",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lew-wallace-ben-hur-v1/lew-wallace-ben-hur.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "lew-wallace-ben-hur.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lew-wallace-ben-hur-v1/lew-wallace-ben-hur.uk.epub",
+     "size": 1115236
+    },
+    {
+     "ext": "md",
+     "name": "lew-wallace-ben-hur.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/lew-wallace-ben-hur-v1/lew-wallace-ben-hur.uk.md",
+     "size": 1879085
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Юда та Массала — близькі друзі, які ростуть разом, хоча один є юдеєм, а інший — римлянином. Але коли після п’яти років у Римі Массала повертається, трапляється нещасний випадок, і Массала зраджує свого друга дитинства та його родину. Матір і сестру Юди забирають до в’язниці, а його відправляють на галерний корабель. Через роки Юда рятує капітана корабля, який тонув після битви між суднами, і трибун всиновлює його на знак вдячності. Юда присвячує себе вивченню всього, що може, про те, як бути воїном, сподіваючись очолити повстання проти Риму. Він вважає, що знайшов ідеального лідера в молодому назореї, але розчаровується через його удавану відсутність амбіцій.",
+    "До написання «Бена-Гура» Лью Воллес був найбільш відомий як генерал-майор у Громадянській війні в Америці. Після війни розмова з атеїстом змусила Воллеса замислитися над тим, як мало він знає про власну релігію. Він розпочав багаторічні дослідження, щоб мати змогу з точністю писати про Ізраїль першого століття. Хоча Юда Бен-Гур є головним героєм роману, підзаголовок книги — «Повість про Христа» — розкриває справжній фокус Воллеса. Спочатку продажі були мізерними, але невдовзі роман став бестселером і згодом — найбільш продаваним романом дев’ятнадцятого століття. Він ніколи не виходив з друку, і на сьогодні надихнув дві п’єси, телесеріал та п’ять фільмів — один з яких, епічна стрічка Metro-Goldwyn-Mayer 1959 року, вважається одним з найкращих фільмів, що будь-коли були створені."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "lewis-carroll-sylvie-and-bruno",
    "version": 1,
