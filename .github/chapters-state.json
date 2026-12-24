@@ -6947,6 +6947,15 @@
   "review": true,
   "tag": "l-frank-baum-dorothy-and-the-wizard-in-oz-v1"
  },
+ "l-frank-baum-ozma-of-oz": {
+  "bytes": 1384276,
+  "chapters": 22,
+  "date": "2026-12-24",
+  "fingerprint": "6bedcd210f1fb48d",
+  "rel": "l-frank-baum/ozma-of-oz",
+  "review": true,
+  "tag": "l-frank-baum-ozma-of-oz-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
