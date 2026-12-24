@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T19:59:15+00:00",
+ "generated_at": "2026-12-24T20:09:35+00:00",
  "books": [
+  {
+   "id": "louisa-may-alcott-behind-a-mask",
+   "version": 1,
+   "tag": "louisa-may-alcott-behind-a-mask-v1",
+   "fingerprint": "ed5f19482fe681d5",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/louisa-may-alcott-behind-a-mask-v1",
+   "date": "2026-12-24T20:09:35Z",
+   "title": "За маскою",
+   "author": "Луїза Мей Олкотт",
+   "original": "Louisa May Alcott. Behind a Mask",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/louisa-may-alcott/behind-a-mask",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/louisa-may-alcott-behind-a-mask-v1/louisa-may-alcott-behind-a-mask.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "louisa-may-alcott-behind-a-mask.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/louisa-may-alcott-behind-a-mask-v1/louisa-may-alcott-behind-a-mask.uk.epub",
+     "size": 557937
+    },
+    {
+     "ext": "md",
+     "name": "louisa-may-alcott-behind-a-mask.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/louisa-may-alcott-behind-a-mask-v1/louisa-may-alcott-behind-a-mask.uk.md",
+     "size": 404077
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "За маскою — короткий роман, опублікований Луїзою Мей Олкотт під псевдонімом А. М. Барнард у 1866 році. Він був майже забутий до 1975 року, коли його перевидала Мадлен Б. Стерн, завдяки чому він став важливою частиною критичного вивчення творчості Олкотт.",
+    "Жан Мюр — гувернантка, нещодавно найнята родиною Ковентрі для навчання їхньої маленької доньки Белли. Мюр чарівна й уважна, але не все так, як здається — незабаром з’ясовується, що вона насправді старша акторка, яка діє з більш підступними намірами.",
+    "Повість розповідає про те, як Жан будує плани, щоб завоювати прихильність чоловіків із родини Ковентрі. Її критично аналізують як коментар до жіночої самостійності, класової боротьби, а також акторської майстерності й театру — усіх тем, що були контроверсійними в вікторіанській Англії. Сучасні критики часто розглядають цей роман із феміністичної точки зору, адже Мюр — сильна, хоч і оманлива постать, яка вміло тримає родину Ковентрі у своїх руках."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "luigi-pirandello-six-characters-in-search-of-an",
    "version": 1,
