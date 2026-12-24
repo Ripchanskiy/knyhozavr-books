@@ -6,33 +6,28 @@
    "id": "louis-joseph-vance-the-lone-wolf",
    "title": "The Lone Wolf",
    "author": "Louis Joseph Vance",
-   "percent": 37
-  },
-  {
-   "id": "louisa-may-alcott-behind-a-mask",
-   "title": "Behind a Mask",
-   "author": "Louisa May Alcott",
-   "percent": 81
+   "percent": 45
   },
   {
    "id": "ludwig-wittgenstein-tractatus-logico-philosophic",
    "title": "Tractatus Logico-Philosophicus",
    "author": "Ludwig Wittgenstein",
-   "percent": 75
+   "percent": 96
   },
   {
    "id": "lysander-spooner-no-treason",
    "title": "No Treason",
    "author": "Lysander Spooner",
-   "percent": 4
-  }
- ],
- "next": [
+   "percent": 62
+  },
   {
    "id": "lytton-strachey-eminent-victorians",
    "title": "Eminent Victorians",
-   "author": "Lytton Strachey"
-  },
+   "author": "Lytton Strachey",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "lytton-strachey-queen-victoria",
    "title": "Queen Victoria",
@@ -177,8 +172,13 @@
    "id": "mark-rutherford-mark-rutherfords-deliverance",
    "title": "Mark Rutherford’s Deliverance",
    "author": "Mark Rutherford"
+  },
+  {
+   "id": "mark-rutherford-the-autobiography-of-mark-ruther",
+   "title": "The Autobiography of Mark Rutherford",
+   "author": "Mark Rutherford"
   }
  ],
- "waiting": 69,
- "generated_at": "2026-12-24T19:59:33+00:00"
+ "waiting": 68,
+ "generated_at": "2026-12-24T20:09:55+00:00"
 }
