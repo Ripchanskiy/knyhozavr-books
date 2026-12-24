@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T12:52:30+00:00",
+ "generated_at": "2026-12-24T13:10:49+00:00",
  "books": [
+  {
+   "id": "l-m-montgomery-emily-of-new-moon",
+   "version": 1,
+   "tag": "l-m-montgomery-emily-of-new-moon-v1",
+   "fingerprint": "83065114d823a8f9",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/l-m-montgomery-emily-of-new-moon-v1",
+   "date": "2026-12-24T13:10:49Z",
+   "title": "Емілі з Нового Місяця",
+   "author": "Л. М. Монтгомері",
+   "original": "L. M. Montgomery. Emily of New Moon",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/l-m-montgomery/emily-of-new-moon",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/l-m-montgomery-emily-of-new-moon-v1/l-m-montgomery-emily-of-new-moon.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "l-m-montgomery-emily-of-new-moon.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/l-m-montgomery-emily-of-new-moon-v1/l-m-montgomery-emily-of-new-moon.uk.epub",
+     "size": 1165908
+    },
+    {
+     "ext": "md",
+     "name": "l-m-montgomery-emily-of-new-moon.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/l-m-montgomery-emily-of-new-moon-v1/l-m-montgomery-emily-of-new-moon.uk.md",
+     "size": 1102434
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Емілі з Нового Місяця, як і Анна із Зелених Дахів, розповідає про життя сироти, Емілі Берд Старр, яку виховували родичі після смерті батька. Емілі, з її яскравою уявою, живе на фермі на острові Принца Едварда, що зветься Новий Місяць. Там вона знайомиться з дітьми Ільзою, Тедді та Перрі, кожен з яких має особливі таланти. Емілі стикається з труднощами у стосунках із сім’єю, друзями та навчанням, зокрема з несхваленням її писань тіткою Елізабет і впертою несправедливістю вчительки. І водночас вона вчиться, що означає дорослішати, зберігаючи при цьому почуття уяви, творчості та захоплення світом."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "lady-gregory-w-b-yeats-the-unicorn-from-the-star",
    "version": 1,
