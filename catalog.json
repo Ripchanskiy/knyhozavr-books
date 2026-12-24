@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T00:27:46+00:00",
+ "generated_at": "2026-12-24T01:35:31+00:00",
  "books": [
+  {
+   "id": "joseph-jacobs-indian-fairy-tales",
+   "version": 1,
+   "tag": "joseph-jacobs-indian-fairy-tales-v1",
+   "fingerprint": "72e5d8895afb1d55",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/joseph-jacobs-indian-fairy-tales-v1",
+   "date": "2026-12-24T01:35:31Z",
+   "title": "Індійські народні казки",
+   "author": "Джозеф Джейкобс",
+   "original": "Joseph Jacobs. Indian Fairy Tales",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/joseph-jacobs/indian-fairy-tales",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-jacobs-indian-fairy-tales-v1/joseph-jacobs-indian-fairy-tales.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "joseph-jacobs-indian-fairy-tales.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-jacobs-indian-fairy-tales-v1/joseph-jacobs-indian-fairy-tales.uk.epub",
+     "size": 752441
+    },
+    {
+     "ext": "md",
+     "name": "joseph-jacobs-indian-fairy-tales.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-jacobs-indian-fairy-tales-v1/joseph-jacobs-indian-fairy-tales.uk.md",
+     "size": 642321
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Хоча багато читачів можуть асоціювати термін «казки» з німецькою або кельтською традицією народних казок — як-от у збірках братів Ґрімм, — такі країни, як Індія, мають власну багату історію казок. Багато з цих казок, просякнутих місцевим колоритом, мають дивовижну структурну та тематичну схожість із тими, до яких звикли західні читачі: моральні алегорії, тварини, що розмовляють, азартні випадки тощо. Джозеф Джейкобс ретельно відібрав 29 казок із Джатак, Байок Бідпая, Казок про Сонце, Балучістанських народних казок, Народних казок Кашміру та інших санскритських джерел. Ці історії — гумористична та винахідлива демонстрація багатих казкових традицій Індії.",
+    "Джозеф Джейкобс був австралійським фольклористом, який присвятив більшу частину своєї кар’єри збиранню казок з усього світу. Його збірки англійських казок увічнили такі історії, як «Джек і бобове стебло», «Золотоволоска і три ведмеді», «Троє поросят», «Джек-переможець велетнів» та «Історія Хлопчика-Мізинчика»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "joseph-conrad-the-rescue",
    "version": 1,
