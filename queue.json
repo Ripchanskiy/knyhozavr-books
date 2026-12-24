@@ -6,25 +6,25 @@
    "id": "joseph-conrad-short-fiction",
    "title": "Short Fiction",
    "author": "Joseph Conrad",
-   "percent": 78
+   "percent": 95
   },
   {
    "id": "joseph-conrad-under-western-eyes",
    "title": "Under Western Eyes",
    "author": "Joseph Conrad",
-   "percent": 29
+   "percent": 79
   },
   {
    "id": "joseph-conrad-victory",
    "title": "Victory",
    "author": "Joseph Conrad",
-   "percent": 11
+   "percent": 56
   },
   {
    "id": "joseph-jacobs-indian-fairy-tales",
    "title": "Indian Fairy Tales",
    "author": "Joseph Jacobs",
-   "percent": 1
+   "percent": 95
   }
  ],
  "next": [
@@ -175,5 +175,5 @@
   }
  ],
  "waiting": 29,
- "generated_at": "2026-12-24T00:28:11+00:00"
+ "generated_at": "2026-12-24T01:31:26+00:00"
 }
