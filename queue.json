@@ -6,25 +6,25 @@
    "id": "m-e-braddon-aurora-floyd",
    "title": "Aurora Floyd",
    "author": "M. E. Braddon",
-   "percent": 36
+   "percent": 73
   },
   {
    "id": "m-e-braddon-lady-audleys-secret",
    "title": "Lady Audley’s Secret",
    "author": "M. E. Braddon",
-   "percent": 9
+   "percent": 44
   },
   {
    "id": "m-e-braddon-the-cloven-foot",
    "title": "The Cloven Foot",
    "author": "M. E. Braddon",
-   "percent": 4
+   "percent": 36
   },
   {
    "id": "m-e-braddon-the-trail-of-the-serpent",
    "title": "The Trail of the Serpent",
    "author": "M. E. Braddon",
-   "percent": 1
+   "percent": 44
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 63,
- "generated_at": "2026-12-24T21:19:19+00:00"
+ "generated_at": "2026-12-24T22:21:55+00:00"
 }
