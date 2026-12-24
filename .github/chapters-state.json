@@ -6659,6 +6659,15 @@
   "review": true,
   "tag": "joseph-conrad-nostromo-v1"
  },
+ "joseph-conrad-short-fiction": {
+  "bytes": 8128743,
+  "chapters": 29,
+  "date": "2026-12-24",
+  "fingerprint": "075c2b61bf88c4e0",
+  "rel": "joseph-conrad/short-fiction",
+  "review": true,
+  "tag": "joseph-conrad-short-fiction-v1"
+ },
  "joseph-conrad-suspense": {
   "bytes": 1807054,
   "chapters": 16,
