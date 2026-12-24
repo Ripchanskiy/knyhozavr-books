@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T01:35:31+00:00",
+ "generated_at": "2026-12-24T01:51:55+00:00",
  "books": [
+  {
+   "id": "joseph-conrad-short-fiction",
+   "version": 1,
+   "tag": "joseph-conrad-short-fiction-v1",
+   "fingerprint": "075c2b61bf88c4e0",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/joseph-conrad-short-fiction-v1",
+   "date": "2026-12-24T01:51:55Z",
+   "title": "Коротка проза",
+   "author": "Джозеф Конрад",
+   "original": "Joseph Conrad. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Оповідання"
+   ],
+   "source": "https://standardebooks.org/ebooks/joseph-conrad/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-short-fiction-v1/joseph-conrad-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "joseph-conrad-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-short-fiction-v1/joseph-conrad-short-fiction.uk.epub",
+     "size": 1801381
+    },
+    {
+     "ext": "md",
+     "name": "joseph-conrad-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/joseph-conrad-short-fiction-v1/joseph-conrad-short-fiction.uk.md",
+     "size": 4301996
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Джозеф Конрад, польський письменник, який публікувався виключно англійською, відомий не менше своїми оповіданнями, ніж романами. Майже всі його історії спочатку друкувалися частинами в періодичних виданнях, таких як «The Pall Mall Magazine», «Harper’s Magazine» і «Blackwood’s Magazine». Згодом вони були перевидані в семи збірках: «Tales of Unrest», «Youth: A Narrative and Two Other Stories», «Typhoon and Other Stories», «A Set of Six», «’Twixt Land and Sea», «Within the Tides» і «Tales of Hearsay». Багато його оповідань присвячені морю та екзотичним місцям (Малайський архіпелаг, Центральна Африка, Південна Америка), тоді як інші відображають його ширші інтереси, наприклад, його захоплення наполеонівською епохою.",
+    "Найвідоміша новела Конрада, що міститься в цій збірці, «Серце темряви», спочатку була опублікована частинами як трисерійна історія. Це коротка, але тематично складна новела, яка досліджує колоніалізм, людяність і те, що становить дике суспільство. Дія відбувається в Конго в Центральній Африці, і розповідь ведеться у формі спогадів Чарльза Марлоу, капітана пароплава, що перевозить слонову кістку. Пошуки Марлоу загадкового й могутнього «агента першого класу» Курца перетворюються на тонкий і сильний коментар щодо жахів колоніалізму, який дехто вважає найаналізованішим твором у вищій освіті.",
+    "Інші помітні твори включають «Аванпост прогресу», попередника «Серця темряви», «Юність», засновану на власному морському досвіді Конрада, «Тайфун», в якому впертий капітан кидає виклик силам природи, «Дуель», пізніше екранізовану Рідлі Скоттом як «Дуелянти», та «Таємний співучасник», в якому капітан переховує втікача. Ця збірка містить усі оповідання та новели з семи збірок малої прози Конрада, а також «Сестри», незавершене оповідання, опубліковане посмертно. Вони розташовані в порядку першої публікації, що в більшості випадків означає їхню публікацію в журналах частинами."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "joseph-jacobs-indian-fairy-tales",
    "version": 1,
