@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T03:45:58+00:00",
+ "generated_at": "2026-12-24T04:11:45+00:00",
  "books": [
+  {
+   "id": "jules-verne-robur-the-conqueror-sampson-low-mars",
+   "version": 1,
+   "tag": "jules-verne-robur-the-conqueror-sampson-low-mars-v1",
+   "fingerprint": "d8b21c141da894a2",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/jules-verne-robur-the-conqueror-sampson-low-mars-v1",
+   "date": "2026-12-24T04:11:44Z",
+   "title": "Робур-Завойовник",
+   "author": "Жуль Верн",
+   "original": "Jules Verne. Robur the Conqueror",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/jules-verne/robur-the-conqueror/sampson-low-marston-searle-rivington",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-robur-the-conqueror-sampson-low-mars-v1/jules-verne-robur-the-conqueror-sampson-low-mars.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "jules-verne-robur-the-conqueror-sampson-low-mars.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-robur-the-conqueror-sampson-low-mars-v1/jules-verne-robur-the-conqueror-sampson-low-mars.uk.epub",
+     "size": 557300
+    },
+    {
+     "ext": "md",
+     "name": "jules-verne-robur-the-conqueror-sampson-low-mars.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/jules-verne-robur-the-conqueror-sampson-low-mars-v1/jules-verne-robur-the-conqueror-sampson-low-mars.uk.md",
+     "size": 511097
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Завойовник Робур, також виданий під назвою «Кліпер хмар», починається у Філадельфії на засіданні Велдонського інституту, клубу любителів аеронавтики. Незнайомець на ім’я Робур просить виступити перед членами, а потім заявляє, що майбутнє належить машинам, важчим за повітря. Він висміює гігантський аеростат клубу «Вперед і вгору» та ображає його членів, доки засідання не перетворюється на хаос. Тієї ж ночі він викрадає дядька Прудена, президента клубу, Філа Еванса, його секретаря, та Фріколліна, слугу Прудена. Він бере їх у полон на борт «Альбатроса», літаючої машини, яку він сконструював, і обвозить їх навколо світу, щоб довести свою правоту. Після втечі полонених дія знову переноситься до Філадельфії на перший запуск «Вперед і вгору», де в небі з’являється «Альбатрос», щоб кинути йому виклик.",
+    "Вперше виданий 1886 року під назвою «Робур-Завойовник», цей твір є тридцятим у серії «Надзвичайні подорожі» Жуля Верна. Його продовження, «Володар світу», вийшло друком 1904 року."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "jules-verne-facing-the-flag-f-tennyson-neely",
    "version": 1,
