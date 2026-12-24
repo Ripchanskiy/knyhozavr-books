@@ -6875,6 +6875,15 @@
   "review": true,
   "tag": "jules-verne-the-special-correspondent-the-boys-o-v1"
  },
+ "jules-verne-the-survivors-of-the-chancellor-elle": {
+  "bytes": 2765295,
+  "chapters": 57,
+  "date": "2026-12-24",
+  "fingerprint": "c9567761d992328f",
+  "rel": "jules-verne/the-survivors-of-the-chancellor",
+  "review": true,
+  "tag": "jules-verne-the-survivors-of-the-chancellor-elle-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
