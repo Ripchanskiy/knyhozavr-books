@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T10:59:55+00:00",
+ "generated_at": "2026-12-24T11:24:43+00:00",
  "books": [
+  {
+   "id": "l-m-montgomery-anne-of-avonlea",
+   "version": 1,
+   "tag": "l-m-montgomery-anne-of-avonlea-v1",
+   "fingerprint": "6bbf64ffc40526e0",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/l-m-montgomery-anne-of-avonlea-v1",
+   "date": "2026-12-24T11:24:43Z",
+   "title": "Енн із Ейвонлі",
+   "author": "Л. М. Монтгомері",
+   "original": "L. M. Montgomery. Anne of Avonlea",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/l-m-montgomery/anne-of-avonlea",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/l-m-montgomery-anne-of-avonlea-v1/l-m-montgomery-anne-of-avonlea.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "l-m-montgomery-anne-of-avonlea.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/l-m-montgomery-anne-of-avonlea-v1/l-m-montgomery-anne-of-avonlea.uk.epub",
+     "size": 833005
+    },
+    {
+     "ext": "md",
+     "name": "l-m-montgomery-anne-of-avonlea.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/l-m-montgomery-anne-of-avonlea-v1/l-m-montgomery-anne-of-avonlea.uk.md",
+     "size": 846318
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Енн Ширлі, якій тепер шістнадцять, переходить від дитинства до дорослого життя. Розпочавши викладати в школі Ейвонлі, вона сповнена рішучості ставитися до дітей так, як хотіла б, щоб ставилися до неї, і має чимало теорій щодо того, як цього досягти. Вона також вступає у дорослий світ Ейвонлі в притаманній Енн манері, працюючи над тим, щоб прикрасити навколишній ландшафт, і допомагаючи створити Товариство покращення села Ейвонлі. До старих друзів долучаються нові, зокрема гостра на язик сусідка з грубим папугою та молода душею стара діва, яка виявляється справжньою спорідненою душею.",
+    "«Енн з Ейвонлі», вперше опублікована 1909 року, є продовженням «Енн із Зелених Дахів» і розповідає про наступні два роки життя Енн Ширлі. Хоча ця книга отримала менше схвалення критиків, ніж її попередниця, вона користується незмінною популярністю та була адаптована для телебачення, кіно й театру."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "knut-hamsun-growth-of-the-soil-w-w-worster",
    "version": 1,
