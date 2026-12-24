@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T18:32:01+00:00",
+ "generated_at": "2026-12-24T19:13:25+00:00",
  "books": [
+  {
+   "id": "louis-hemon-maria-chapdelaine-w-h-blake",
+   "version": 1,
+   "tag": "louis-hemon-maria-chapdelaine-w-h-blake-v1",
+   "fingerprint": "d69b868f3a0fb17d",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/louis-hemon-maria-chapdelaine-w-h-blake-v1",
+   "date": "2026-12-24T19:13:24Z",
+   "title": "Марія Шапельден",
+   "author": "Луї Емон",
+   "original": "Louis Hémon. Maria Chapdelaine",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/louis-hemon/maria-chapdelaine/w-h-blake",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/louis-hemon-maria-chapdelaine-w-h-blake-v1/louis-hemon-maria-chapdelaine-w-h-blake.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "louis-hemon-maria-chapdelaine-w-h-blake.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/louis-hemon-maria-chapdelaine-w-h-blake-v1/louis-hemon-maria-chapdelaine-w-h-blake.uk.epub",
+     "size": 921712
+    },
+    {
+     "ext": "md",
+     "name": "louis-hemon-maria-chapdelaine-w-h-blake.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/louis-hemon-maria-chapdelaine-w-h-blake-v1/louis-hemon-maria-chapdelaine-w-h-blake.uk.md",
+     "size": 428082
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Щоб вижити, обробляючи суворі землі канадської глушини, потрібен загартований народ, і Марія Шапельден мусить обрати: або залишитися квебекською в цій невблаганній землі, яка розбила їй серце, або ж шукати м’якшого міського життя в чужій Новій Англії.",
+    "Французький письменник Луї Емон написав «Марію Шапельден» протягом двох років, які він прожив у Квебеку, і вона заснована на його досвіді роботи на фермі в регіоні озера Сен-Жан, де й розгортаються події роману. Це був його єдиний твір, опублікований за його життя, оскільки він загинув у трагічній залізничній катастрофі, так і не дізнавшись про його успіх.",
+    "Роман описують як шедевр, що став першим кроком Канади у світову літературу, а Квебеку — знайомством із рештою франкомовного світу. Цей незмінний твір ліг в основу чотирьох фільмів, а також був адаптований у п’єси, ілюстрований роман, радіопостановку, телесеріал та оперу."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "lloyd-c-douglas-magnificent-obsession",
    "version": 1,
