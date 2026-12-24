@@ -6,33 +6,28 @@
    "id": "m-e-braddon-lady-audleys-secret",
    "title": "Lady Audley’s Secret",
    "author": "M. E. Braddon",
-   "percent": 70
+   "percent": 92
   },
   {
    "id": "m-e-braddon-the-cloven-foot",
    "title": "The Cloven Foot",
    "author": "M. E. Braddon",
-   "percent": 60
-  },
-  {
-   "id": "m-e-braddon-the-trail-of-the-serpent",
-   "title": "The Trail of the Serpent",
-   "author": "M. E. Braddon",
-   "percent": 75
+   "percent": 79
   },
   {
    "id": "m-e-braddon-the-venetians",
    "title": "The Venetians",
    "author": "M. E. Braddon",
+   "percent": 23
+  },
+  {
+   "id": "m-g-lewis-the-monk",
+   "title": "The Monk",
+   "author": "M. G. Lewis",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "m-g-lewis-the-monk",
-   "title": "The Monk",
-   "author": "M. G. Lewis"
-  },
   {
    "id": "m-p-shiel-the-purple-cloud",
    "title": "The Purple Cloud",
@@ -177,8 +172,13 @@
    "id": "mark-twain-the-innocents-abroad",
    "title": "The Innocents Abroad",
    "author": "Mark Twain"
+  },
+  {
+   "id": "marmaduke-pickthall-said-the-fisherman",
+   "title": "Saïd the Fisherman",
+   "author": "Marmaduke Pickthall"
   }
  ],
- "waiting": 62,
- "generated_at": "2026-12-24T23:07:26+00:00"
+ "waiting": 61,
+ "generated_at": "2026-12-24T23:45:40+00:00"
 }
