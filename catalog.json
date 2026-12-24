@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T11:24:43+00:00",
+ "generated_at": "2026-12-24T12:28:22+00:00",
  "books": [
+  {
+   "id": "l-m-montgomery-anne-of-the-island",
+   "version": 1,
+   "tag": "l-m-montgomery-anne-of-the-island-v1",
+   "fingerprint": "71705e71b726bbed",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/l-m-montgomery-anne-of-the-island-v1",
+   "date": "2026-12-24T12:28:22Z",
+   "title": "Енн із Острова",
+   "author": "Л. М. Монтгомері",
+   "original": "L. M. Montgomery. Anne of the Island",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/l-m-montgomery/anne-of-the-island",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/l-m-montgomery-anne-of-the-island-v1/l-m-montgomery-anne-of-the-island.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "l-m-montgomery-anne-of-the-island.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/l-m-montgomery-anne-of-the-island-v1/l-m-montgomery-anne-of-the-island.uk.epub",
+     "size": 972933
+    },
+    {
+     "ext": "md",
+     "name": "l-m-montgomery-anne-of-the-island.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/l-m-montgomery-anne-of-the-island-v1/l-m-montgomery-anne-of-the-island.uk.md",
+     "size": 756031
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Енн Ширлі покидає дім, щоб навчатися в коледжі Редмонд і здобути ступінь. Разом із нею їдуть деякі її однокласники, зокрема її колишній ворог, а тепер друг Гілберт Блайт, тоді як інші друзі дитинства залишаються в Ейвонлі, щоб працювати, одружуватися та створювати сім’ї. Вона також залишає своїх друзів і родину, але підтримуватиме з ними зв’язок через листи та відвідини дому під час зимових канікул і літніх відпусток. Історія розповідає про пригоди Енн та її друзів під час навчання в коледжі, зосереджуючись на жіночих стосунках і емоційному зростанні персонажів.",
+    "«Енн із Острова Принца Едварда» є хронологічно третьою книгою серії «Енн із Зелених Дахів», але четвертою, що була опублікована. Вона написана у фірмовому стилі Люсі Мод Монтгомері, який поєднує гумор, літературні алюзії, влучні спостереження людської природи та чарівні описи навколишнього світу."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "l-m-montgomery-anne-of-avonlea",
    "version": 1,
