@@ -7082,6 +7082,15 @@
   "review": true,
   "tag": "lewis-mumford-sticks-and-stones-v1"
  },
+ "lewis-mumford-the-story-of-utopias": {
+  "bytes": 1792519,
+  "chapters": 16,
+  "date": "2026-12-24",
+  "fingerprint": "6dd87707c3df4ec1",
+  "rel": "lewis-mumford/the-story-of-utopias",
+  "review": true,
+  "tag": "lewis-mumford-the-story-of-utopias-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
