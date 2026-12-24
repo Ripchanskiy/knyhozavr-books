@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T09:49:02+00:00",
+ "generated_at": "2026-12-24T10:47:20+00:00",
  "books": [
+  {
+   "id": "l-frank-baum-the-road-to-oz",
+   "version": 1,
+   "tag": "l-frank-baum-the-road-to-oz-v1",
+   "fingerprint": "ed42c34c581afb38",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/l-frank-baum-the-road-to-oz-v1",
+   "date": "2026-12-24T10:47:19Z",
+   "title": "Дорога в Оз",
+   "author": "Л. Френк Баум",
+   "original": "L. Frank Baum. The Road to Oz",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Фентезі",
+    "Дитяча література",
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/l-frank-baum/the-road-to-oz",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/l-frank-baum-the-road-to-oz-v1/l-frank-baum-the-road-to-oz.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "l-frank-baum-the-road-to-oz.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/l-frank-baum-the-road-to-oz-v1/l-frank-baum-the-road-to-oz.uk.epub",
+     "size": 1221084
+    },
+    {
+     "ext": "md",
+     "name": "l-frank-baum-the-road-to-oz.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/l-frank-baum-the-road-to-oz-v1/l-frank-baum-the-road-to-oz.uk.md",
+     "size": 389785
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Дорога до Оза розповідає історію Дороті Ґейл, яка супроводжує патлатого мандрівника, що з’явився біля її ферми. Незабаром вони опиняються перенесеними до фантастичної країни. Зрозумівши це, Дороті та Патлатий Чоловік вирушають дорогою з припущенням, що вона приведе їх до Оза, відкривши Дороті шлях додому.",
+    "Опублікована 1909 року історія є поверненням до Оза на прохання читачів Баума і містить гостьові появи персонажів з його інших фантастичних книжок. Розповідь подано в стилі, більше схожому на дорожній нарис, порівняно з його іншими книгами про Оз."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "l-frank-baum-ozma-of-oz",
    "version": 1,
