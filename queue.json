@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "margery-allingham-the-crime-at-black-dudley",
-   "title": "The Crime at Black Dudley",
-   "author": "Margery Allingham",
-   "percent": 98
-  },
-  {
    "id": "marie-belloc-lowndes-the-chink-in-the-armour",
    "title": "The Chink in the Armour",
    "author": "Marie Belloc Lowndes",
-   "percent": 49
+   "percent": 51
   },
   {
    "id": "marie-belloc-lowndes-the-lodger",
    "title": "The Lodger",
    "author": "Marie Belloc Lowndes",
-   "percent": 57
+   "percent": 59
   },
   {
    "id": "marie-belloc-lowndes-the-story-of-ivy",
    "title": "The Story of Ivy",
    "author": "Marie Belloc Lowndes",
-   "percent": 46
-  }
- ],
- "next": [
+   "percent": 48
+  },
   {
    "id": "mark-rutherford-mark-rutherfords-deliverance",
    "title": "Mark Rutherford’s Deliverance",
-   "author": "Mark Rutherford"
-  },
+   "author": "Mark Rutherford",
+   "percent": 6
+  }
+ ],
+ "next": [
   {
    "id": "mark-rutherford-the-autobiography-of-mark-ruther",
    "title": "The Autobiography of Mark Rutherford",
@@ -177,8 +172,13 @@
    "id": "maurice-leblanc-arsene-lupin-versus-herlock-shol",
    "title": "Arsène Lupin Versus Herlock Sholmes",
    "author": "Maurice Leblanc"
+  },
+  {
+   "id": "maurice-leblanc-memoirs-of-arsene-lupin-alexande",
+   "title": "Memoirs of Arsène Lupin",
+   "author": "Maurice Leblanc"
   }
  ],
- "waiting": 56,
- "generated_at": "2026-12-25T11:52:18+00:00"
+ "waiting": 55,
+ "generated_at": "2026-12-25T11:55:15+00:00"
 }
