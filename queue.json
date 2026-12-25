@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "marmaduke-pickthall-veiled-women",
-   "title": "Veiled Women",
-   "author": "Marmaduke Pickthall",
-   "percent": 90
-  },
-  {
    "id": "martin-andersen-nexo-pelle-the-conqueror-jessie",
    "title": "Pelle the Conqueror",
    "author": "Martin Andersen Nexø",
-   "percent": 7
+   "percent": 9
   },
   {
    "id": "mary-augusta-ward-lady-roses-daughter",
    "title": "Lady Rose’s Daughter",
    "author": "Mary Augusta Ward",
-   "percent": 12
+   "percent": 17
   },
   {
    "id": "mary-austin-the-land-of-little-rain",
    "title": "The Land of Little Rain",
    "author": "Mary Austin",
-   "percent": 5
-  }
- ],
- "next": [
+   "percent": 49
+  },
   {
    "id": "mary-butts-armed-with-madness",
    "title": "Armed with Madness",
-   "author": "Mary Butts"
-  },
+   "author": "Mary Butts",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "mary-de-morgan-on-a-pincushion",
    "title": "On a Pincushion",
@@ -177,8 +172,13 @@
    "id": "max-weber-the-protestant-ethic-and-the-spirit-of",
    "title": "The Protestant Ethic and the Spirit of Capitalism",
    "author": "Max Weber"
+  },
+  {
+   "id": "may-sinclair-mary-olivier-a-life",
+   "title": "Mary Olivier: A Life",
+   "author": "May Sinclair"
   }
  ],
- "waiting": 43,
- "generated_at": "2026-12-25T16:26:52+00:00"
+ "waiting": 42,
+ "generated_at": "2026-12-25T16:34:59+00:00"
 }
