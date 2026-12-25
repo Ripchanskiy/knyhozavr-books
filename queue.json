@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "m-e-braddon-the-venetians",
-   "title": "The Venetians",
-   "author": "M. E. Braddon",
-   "percent": 85
-  },
-  {
    "id": "m-r-james-short-fiction",
    "title": "Short Fiction",
    "author": "M. R. James",
-   "percent": 60
+   "percent": 82
   },
   {
    "id": "mack-reynolds-short-fiction",
    "title": "Short Fiction",
    "author": "Mack Reynolds",
-   "percent": 3
+   "percent": 9
   },
   {
    "id": "mahatma-gandhi-the-story-of-my-experiments-with",
    "title": "The Story of My Experiments with Truth",
    "author": "Mahatma Gandhi",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 20
+  },
   {
    "id": "manly-wade-wellman-short-fiction",
    "title": "Short Fiction",
-   "author": "Manly Wade Wellman"
-  },
+   "author": "Manly Wade Wellman",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "margaret-ayer-barnes-years-of-grace",
    "title": "Years of Grace",
@@ -177,8 +172,13 @@
    "id": "mary-austin-the-land-of-little-rain",
    "title": "The Land of Little Rain",
    "author": "Mary Austin"
+  },
+  {
+   "id": "mary-butts-armed-with-madness",
+   "title": "Armed with Madness",
+   "author": "Mary Butts"
   }
  ],
- "waiting": 57,
- "generated_at": "2026-12-25T01:32:38+00:00"
+ "waiting": 56,
+ "generated_at": "2026-12-25T01:59:14+00:00"
 }
