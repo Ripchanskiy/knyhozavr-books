@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T18:12:12+00:00",
+ "generated_at": "2026-12-25T18:19:55+00:00",
  "books": [
+  {
+   "id": "mary-de-morgan-the-windfairies",
+   "version": 1,
+   "tag": "mary-de-morgan-the-windfairies-v1",
+   "fingerprint": "ebd60392e3e3506d",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/mary-de-morgan-the-windfairies-v1",
+   "date": "2026-12-25T18:19:55Z",
+   "title": "Вітрофеї",
+   "author": "Мері де Морган",
+   "original": "Mary De Morgan. The Windfairies",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі",
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/mary-de-morgan/the-windfairies",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-de-morgan-the-windfairies-v1/mary-de-morgan-the-windfairies.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "mary-de-morgan-the-windfairies.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-de-morgan-the-windfairies-v1/mary-de-morgan-the-windfairies.uk.epub",
+     "size": 554213
+    },
+    {
+     "ext": "md",
+     "name": "mary-de-morgan-the-windfairies.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-de-morgan-the-windfairies-v1/mary-de-morgan-the-windfairies.uk.md",
+     "size": 398260
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Вітряні феї» – третя й остання збірка казок Мері де Морган. Як і попередні, вона черпає натхнення з інших історій у жанрі казки. Серед казок у цій збірці – «Марнославна Кеста», історія про гординю та жадібність, «Історія про кота», яка розповідає про те, як скнара вчиться піклуватися про інших людей, і однойменні «Вітряні феї», казка в більш традиційному стилі, що розповідає про фей та молоду жінку. Розумні тварини, надприродні істоти та моральні уроки в тій чи іншій мірі присутні в усіх історіях."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "mary-de-morgan-the-necklace-of-princess-fiorimon",
    "version": 1,
