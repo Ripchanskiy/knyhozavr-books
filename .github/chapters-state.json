@@ -7361,6 +7361,15 @@
   "review": true,
   "tag": "m-r-james-short-fiction-v1"
  },
+ "mahatma-gandhi-the-story-of-my-experiments-with": {
+  "bytes": 8681173,
+  "chapters": 171,
+  "date": "2026-12-25",
+  "fingerprint": "e5508f98558e2c39",
+  "rel": "mahatma-gandhi/the-story-of-my-experiments-with-truth",
+  "review": true,
+  "tag": "mahatma-gandhi-the-story-of-my-experiments-with-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
