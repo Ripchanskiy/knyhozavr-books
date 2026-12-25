@@ -6,33 +6,28 @@
    "id": "margaret-oliphant-the-ladies-lindores",
    "title": "The Ladies Lindores",
    "author": "Margaret Oliphant",
-   "percent": 89
-  },
-  {
-   "id": "margaret-wilson-the-able-mclaughlins",
-   "title": "The Able McLaughlins",
-   "author": "Margaret Wilson",
-   "percent": 79
+   "percent": 99
   },
   {
    "id": "margery-allingham-the-crime-at-black-dudley",
    "title": "The Crime at Black Dudley",
    "author": "Margery Allingham",
-   "percent": 31
+   "percent": 43
   },
   {
    "id": "maria-edgeworth-castle-rackrent",
    "title": "Castle Rackrent",
    "author": "Maria Edgeworth",
-   "percent": 8
-  }
- ],
- "next": [
+   "percent": 79
+  },
   {
    "id": "marie-belloc-lowndes-the-chink-in-the-armour",
    "title": "The Chink in the Armour",
-   "author": "Marie Belloc Lowndes"
-  },
+   "author": "Marie Belloc Lowndes",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "marie-belloc-lowndes-the-lodger",
    "title": "The Lodger",
@@ -177,8 +172,13 @@
    "id": "matthew-arnold-culture-and-anarchy",
    "title": "Culture and Anarchy",
    "author": "Matthew Arnold"
+  },
+  {
+   "id": "matthew-henson-a-negro-explorer-at-the-north-pol",
+   "title": "A Negro Explorer at the North Pole",
+   "author": "Matthew Henson"
   }
  ],
- "waiting": 59,
- "generated_at": "2026-12-25T10:35:33+00:00"
+ "waiting": 58,
+ "generated_at": "2026-12-25T10:48:46+00:00"
 }
