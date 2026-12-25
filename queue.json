@@ -9,30 +9,25 @@
    "percent": 96
   },
   {
-   "id": "mary-wollstonecraft-letters-written-during-a-sho",
-   "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
-   "author": "Mary Wollstonecraft",
-   "percent": 99
-  },
-  {
    "id": "matthew-henson-a-negro-explorer-at-the-north-pol",
    "title": "A Negro Explorer at the North Pole",
    "author": "Matthew Henson",
-   "percent": 14
+   "percent": 16
   },
   {
    "id": "maurice-leblanc-813-alexander-teixeira-de-mattos",
    "title": "813",
    "author": "Maurice Leblanc",
+   "percent": 1
+  },
+  {
+   "id": "maurice-leblanc-arsene-lupin-versus-herlock-shol",
+   "title": "Arsène Lupin Versus Herlock Sholmes",
+   "author": "Maurice Leblanc",
    "percent": 0
   }
  ],
  "next": [
-  {
-   "id": "maurice-leblanc-arsene-lupin-versus-herlock-shol",
-   "title": "Arsène Lupin Versus Herlock Sholmes",
-   "author": "Maurice Leblanc"
-  },
   {
    "id": "maurice-leblanc-memoirs-of-arsene-lupin-alexande",
    "title": "Memoirs of Arsène Lupin",
@@ -164,6 +159,6 @@
    "author": "Nella Larsen"
   }
  ],
- "waiting": 27,
- "generated_at": "2026-12-25T22:12:55+00:00"
+ "waiting": 26,
+ "generated_at": "2026-12-25T22:13:49+00:00"
 }
