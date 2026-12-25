@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T11:54:53+00:00",
+ "generated_at": "2026-12-25T12:16:33+00:00",
  "books": [
+  {
+   "id": "mark-rutherford-mark-rutherfords-deliverance",
+   "version": 1,
+   "tag": "mark-rutherford-mark-rutherfords-deliverance-v1",
+   "fingerprint": "fb119d161095b594",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/mark-rutherford-mark-rutherfords-deliverance-v1",
+   "date": "2026-12-25T12:16:32Z",
+   "title": "Звільнення Марка Ратерфорда",
+   "author": "Марк Ратерфорд",
+   "original": "Mark Rutherford. Mark Rutherford’s Deliverance",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Релігія"
+   ],
+   "source": "https://standardebooks.org/ebooks/mark-rutherford/mark-rutherfords-deliverance",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mark-rutherford-mark-rutherfords-deliverance-v1/mark-rutherford-mark-rutherfords-deliverance.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "mark-rutherford-mark-rutherfords-deliverance.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mark-rutherford-mark-rutherfords-deliverance-v1/mark-rutherford-mark-rutherfords-deliverance.uk.epub",
+     "size": 635579
+    },
+    {
+     "ext": "md",
+     "name": "mark-rutherford-mark-rutherfords-deliverance.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mark-rutherford-mark-rutherfords-deliverance-v1/mark-rutherford-mark-rutherfords-deliverance.uk.md",
+     "size": 466930
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Автобіографія Марка Ратерфорда завершується сумною нотою смерті двох його близьких друзів, а також його облаштуванням на життя журналіста в Лондоні, після того як він покинув попереднє покликання дисидентського служителя. Його (вигаданий) редактор, Рубен Шепкотт, зумів розшукати продовження — згадане як втрачене в кінці Автобіографії, — і цей рукопис тепер представлено як «визволення» Марка Ратерфорда, хоча від чого саме і до чого — залишається нез’ясованим.",
+    "Ратерфорд облаштувався в похмурому лондонському житті, яке розряджається лише в неділю зустрічами з другом, що прагне покращити долю знедолених робітників, чиє жалюгідне становище так глибоко вражає Ратерфорда. У міру того як ці зусилля розгортаються, деякі нитки з його минулого життя знову виринають у його сьогоденні та підхоплюються, відшліфовуючи його своєрідний набір зобов’язань. Незважаючи на сповідальний характер оповіді, те, що саме складає ці переконання, залишається невловимим, за винятком чіткого моменту, що примирення для Ратерфорда має стосунок до відновлення задоволення в розбитому світі.",
+    "Як і в Автобіографії, зберігається неспокійне поєднання факту та вигадки. У своїй книзі «Деякі пізньовікторіанські погляди» літературний критик Девід Дейчес написав розгорнуте есе про творчість Ратерфорда (підписану псевдонімом Вільям Гейл Вайт). Дейчес вважав «Визволення» та його попередника «найкращим і найчутливішим описом вікторіанської кризи віри та її вирішення». Більше того, він дійшов висновку, що в цих творах «Вільям Гейл Вайт винайшов новий вид роману, тобто вид притчі, яка є набагато багатшою та складнішою, ніж притча, що є автобіографією, але водночас виходить за її межі, … що є «романом ідей», залишаючись водночас тихо чесною оповіддю, глибоко людяною за своїм значенням і справді зворушливою як людський документ».",
+    "Це видання «Визволення» Марка Ратерфорда завершується двома есе, доданими Шапкоттом з-поміж паперів Ратерфорда, які іноді опускалися в перевиданнях. Обидва додатки поглиблюють розуміння читачем переконань Ратерфорда."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "margery-allingham-the-crime-at-black-dudley",
    "version": 1,
