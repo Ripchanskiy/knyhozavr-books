@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T02:20:29+00:00",
+ "generated_at": "2026-12-25T03:44:15+00:00",
  "books": [
+  {
+   "id": "mahatma-gandhi-the-story-of-my-experiments-with",
+   "version": 1,
+   "tag": "mahatma-gandhi-the-story-of-my-experiments-with-v1",
+   "fingerprint": "e5508f98558e2c39",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/mahatma-gandhi-the-story-of-my-experiments-with-v1",
+   "date": "2026-12-25T03:44:14Z",
+   "title": "Історія моїх експериментів з правдою",
+   "author": "Махатма Ґанді",
+   "original": "Mahatma Gandhi. The Story of My Experiments with Truth",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/mahatma-gandhi/the-story-of-my-experiments-with-truth/mahadev-desai",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mahatma-gandhi-the-story-of-my-experiments-with-v1/mahatma-gandhi-the-story-of-my-experiments-with.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "mahatma-gandhi-the-story-of-my-experiments-with.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mahatma-gandhi-the-story-of-my-experiments-with-v1/mahatma-gandhi-the-story-of-my-experiments-with.uk.epub",
+     "size": 1073965
+    },
+    {
+     "ext": "md",
+     "name": "mahatma-gandhi-the-story-of-my-experiments-with.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mahatma-gandhi-the-story-of-my-experiments-with-v1/mahatma-gandhi-the-story-of-my-experiments-with.uk.md",
+     "size": 1649518
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У книзі «Історія моїх експериментів з правдою» Ґанді розповідає історію свого життя через низку особистих роздумів, які сам Ґанді називає своїми «експериментами з правдою». Автобіографія дає змогу поглянути на його моральний і духовний розвиток від народження в Гуджараті 1869 року до зародження практики «сатьяграхи» (ненасильницького опору) в Індії на початку 1900-х. У ній досліджуються основоположні періоди його життя, як-от дитинство в Гуджараті, влаштований шлюб у юному віці, навчання в Англії та початкові етапи його професійного й політичного життя в Південній Африці.",
+    "У час, коли більшість видатних літературних творів в Індії писали англійською, Ґанді обрав для своєї автобіографії гуджараті — свою рідну мову. І, як зазначено в його вступі, сам акт написання автобіографії вважався нетрадиційним в Індії того часу.",
+    "«Історія моїх експериментів з правдою» спочатку друкувалася частинами з 1925 по 1929 рік і була видана у двох томах у 1927 та 1929 роках. У цьому виданні Standard Ebooks представлено переглянуте видання 1940 року."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "m-r-james-short-fiction",
    "version": 1,
