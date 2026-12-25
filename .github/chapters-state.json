@@ -7298,6 +7298,15 @@
   "review": true,
   "tag": "m-e-braddon-aurora-floyd-v1"
  },
+ "m-e-braddon-lady-audleys-secret": {
+  "bytes": 3793177,
+  "chapters": 41,
+  "date": "2026-12-25",
+  "fingerprint": "d8079e7d417f136b",
+  "rel": "m-e-braddon/lady-audleys-secret",
+  "review": true,
+  "tag": "m-e-braddon-lady-audleys-secret-v1"
+ },
  "m-e-braddon-the-trail-of-the-serpent": {
   "bytes": 3964606,
   "chapters": 48,
