@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T09:23:06+00:00",
+ "generated_at": "2026-12-25T09:46:35+00:00",
  "books": [
+  {
+   "id": "margaret-oliphant-salem-chapel",
+   "version": 1,
+   "tag": "margaret-oliphant-salem-chapel-v1",
+   "fingerprint": "a30e25e5eddb14fa",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/margaret-oliphant-salem-chapel-v1",
+   "date": "2026-12-25T09:46:35Z",
+   "title": "Салем Чепел",
+   "author": "Маргарет Оліфант",
+   "original": "Margaret Oliphant. Salem Chapel",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Релігія"
+   ],
+   "source": "https://standardebooks.org/ebooks/margaret-oliphant/salem-chapel",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/margaret-oliphant-salem-chapel-v1/margaret-oliphant-salem-chapel.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "margaret-oliphant-salem-chapel.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/margaret-oliphant-salem-chapel-v1/margaret-oliphant-salem-chapel.uk.epub",
+     "size": 964378
+    },
+    {
+     "ext": "md",
+     "name": "margaret-oliphant-salem-chapel.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/margaret-oliphant-salem-chapel-v1/margaret-oliphant-salem-chapel.uk.md",
+     "size": 1585557
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Сонне містечко Карлінгфорд налічує дві англіканські церкви та один дисидентський каплицю. Вони збирають свої громади з дуже різних верств суспільства, навіть у такому маленькому містечку, як їхнє. Артура Вінсента щойно призначено пастором до його першого приходу, каплиці Салем. Він молодий чоловік здібний, але водночас гордий і честолюбний. З плином його служіння він відчуває як відразу до грубих і замкнутих у собі парафіян, так і потяг до більш освічених членів міського суспільства.",
+    "Соціальні зв’язки Вінсента ускладнюють його служіння в передбачуваний спосіб. Проте неможливо було передбачити кризи, в які потрапляє його велика родина, коли їхні життя переплітаються з життями незнайомців.",
+    "Ця друга хроніка Карлінгфорда занурює читачів у світ суспільства, який рідко трапляється у вікторіанській літературі: життя крамарів, дисидентська думка та культура, особлива побожність і «чайні зібрання» каплиці, — все це знаходить найближчі паралелі в пізнішій творчості Марка Ратерфорда. Хоча каплиця Салем ще не є художньою вершиною серії, все ж, як висловився один критик, з нею «місіс Оліфант дала найпевнішу ознаку генія»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "mack-reynolds-short-fiction",
    "version": 1,
