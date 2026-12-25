@@ -6,33 +6,28 @@
    "id": "martin-andersen-nexo-pelle-the-conqueror-jessie",
    "title": "Pelle the Conqueror",
    "author": "Martin Andersen Nexø",
-   "percent": 63
-  },
-  {
-   "id": "mary-roberts-rinehart-the-circular-staircase",
-   "title": "The Circular Staircase",
-   "author": "Mary Roberts Rinehart",
-   "percent": 59
+   "percent": 73
   },
   {
    "id": "mary-roberts-rinehart-the-man-in-lower-ten",
    "title": "The Man in Lower Ten",
    "author": "Mary Roberts Rinehart",
-   "percent": 47
+   "percent": 88
   },
   {
    "id": "mary-shelley-short-fiction",
    "title": "Short Fiction",
    "author": "Mary Shelley",
+   "percent": 38
+  },
+  {
+   "id": "mary-shelley-the-last-man",
+   "title": "The Last Man",
+   "author": "Mary Shelley",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "mary-shelley-the-last-man",
-   "title": "The Last Man",
-   "author": "Mary Shelley"
-  },
   {
    "id": "mary-wollstonecraft-a-vindication-of-the-rights",
    "title": "A Vindication of the Rights of Woman",
@@ -177,8 +172,13 @@
    "id": "nathaniel-hawthorne-the-house-of-the-seven-gable",
    "title": "The House of the Seven Gables",
    "author": "Nathaniel Hawthorne"
+  },
+  {
+   "id": "natsume-soseki-kusamakura-takahashi-kazutomo",
+   "title": "Kusamakura",
+   "author": "Natsume Sōseki"
   }
  ],
- "waiting": 33,
- "generated_at": "2026-12-25T20:04:00+00:00"
+ "waiting": 32,
+ "generated_at": "2026-12-25T20:41:27+00:00"
 }
