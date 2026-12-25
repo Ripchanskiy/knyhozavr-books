@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "marmaduke-pickthall-said-the-fisherman",
-   "title": "Saïd the Fisherman",
-   "author": "Marmaduke Pickthall",
-   "percent": 75
-  },
-  {
    "id": "marmaduke-pickthall-veiled-women",
    "title": "Veiled Women",
    "author": "Marmaduke Pickthall",
-   "percent": 58
+   "percent": 90
   },
   {
    "id": "martin-andersen-nexo-pelle-the-conqueror-jessie",
    "title": "Pelle the Conqueror",
    "author": "Martin Andersen Nexø",
-   "percent": 1
+   "percent": 7
   },
   {
    "id": "mary-augusta-ward-lady-roses-daughter",
    "title": "Lady Rose’s Daughter",
    "author": "Mary Augusta Ward",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 12
+  },
   {
    "id": "mary-austin-the-land-of-little-rain",
    "title": "The Land of Little Rain",
-   "author": "Mary Austin"
-  },
+   "author": "Mary Austin",
+   "percent": 5
+  }
+ ],
+ "next": [
   {
    "id": "mary-butts-armed-with-madness",
    "title": "Armed with Madness",
@@ -177,8 +172,13 @@
    "id": "max-beerbohm-zuleika-dobson",
    "title": "Zuleika Dobson",
    "author": "Max Beerbohm"
+  },
+  {
+   "id": "max-weber-the-protestant-ethic-and-the-spirit-of",
+   "title": "The Protestant Ethic and the Spirit of Capitalism",
+   "author": "Max Weber"
   }
  ],
- "waiting": 44,
- "generated_at": "2026-12-25T16:04:11+00:00"
+ "waiting": 43,
+ "generated_at": "2026-12-25T16:26:52+00:00"
 }
