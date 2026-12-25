@@ -7487,6 +7487,24 @@
   "review": true,
   "tag": "margaret-wilson-the-able-mclaughlins-v1"
  },
+ "margery-allingham-the-crime-at-black-dudley": {
+  "bytes": 2138608,
+  "chapters": 29,
+  "date": "2026-12-25",
+  "fingerprint": "7709d1b03d5ef1e0",
+  "rel": "margery-allingham/the-crime-at-black-dudley",
+  "review": true,
+  "tag": "margery-allingham-the-crime-at-black-dudley-v1"
+ },
+ "maria-edgeworth-castle-rackrent": {
+  "bytes": 661749,
+  "chapters": 4,
+  "date": "2026-12-25",
+  "fingerprint": "cacefb1b61b0d30c",
+  "rel": "maria-edgeworth/castle-rackrent",
+  "review": true,
+  "tag": "maria-edgeworth-castle-rackrent-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
