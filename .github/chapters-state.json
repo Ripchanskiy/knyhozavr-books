@@ -7703,6 +7703,15 @@
   "review": true,
   "tag": "mary-roberts-rinehart-the-circular-staircase-v1"
  },
+ "mary-roberts-rinehart-the-man-in-lower-ten": {
+  "bytes": 2118269,
+  "chapters": 31,
+  "date": "2026-12-25",
+  "fingerprint": "495d758a6a7f349d",
+  "rel": "mary-roberts-rinehart/the-man-in-lower-ten",
+  "review": true,
+  "tag": "mary-roberts-rinehart-the-man-in-lower-ten-v1"
+ },
  "mary-seacole-wonderful-adventures-of-mrs-seacole": {
   "bytes": 1654425,
   "chapters": 21,
