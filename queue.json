@@ -6,33 +6,28 @@
    "id": "mack-reynolds-short-fiction",
    "title": "Short Fiction",
    "author": "Mack Reynolds",
-   "percent": 88
-  },
-  {
-   "id": "margaret-oliphant-hester",
-   "title": "Hester",
-   "author": "Margaret Oliphant",
-   "percent": 93
+   "percent": 90
   },
   {
    "id": "margaret-oliphant-phoebe-junior",
    "title": "Phoebe, Junior",
    "author": "Margaret Oliphant",
-   "percent": 70
+   "percent": 80
   },
   {
    "id": "margaret-oliphant-salem-chapel",
    "title": "Salem Chapel",
    "author": "Margaret Oliphant",
+   "percent": 15
+  },
+  {
+   "id": "margaret-oliphant-the-ladies-lindores",
+   "title": "The Ladies Lindores",
+   "author": "Margaret Oliphant",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "margaret-oliphant-the-ladies-lindores",
-   "title": "The Ladies Lindores",
-   "author": "Margaret Oliphant"
-  },
   {
    "id": "margaret-oliphant-the-perpetual-curate",
    "title": "The Perpetual Curate",
@@ -177,8 +172,13 @@
    "id": "mary-roberts-rinehart-the-man-in-lower-ten",
    "title": "The Man in Lower Ten",
    "author": "Mary Roberts Rinehart"
+  },
+  {
+   "id": "mary-seacole-wonderful-adventures-of-mrs-seacole",
+   "title": "Wonderful Adventures of Mrs. Seacole in Many Lands",
+   "author": "Mary Seacole"
   }
  ],
- "waiting": 49,
- "generated_at": "2026-12-25T08:22:23+00:00"
+ "waiting": 48,
+ "generated_at": "2026-12-25T08:33:22+00:00"
 }
