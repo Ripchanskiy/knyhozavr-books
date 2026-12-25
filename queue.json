@@ -6,25 +6,25 @@
    "id": "mack-reynolds-short-fiction",
    "title": "Short Fiction",
    "author": "Mack Reynolds",
-   "percent": 34
+   "percent": 47
   },
   {
    "id": "manly-wade-wellman-short-fiction",
    "title": "Short Fiction",
    "author": "Manly Wade Wellman",
-   "percent": 41
+   "percent": 61
   },
   {
    "id": "margaret-ayer-barnes-years-of-grace",
    "title": "Years of Grace",
    "author": "Margaret Ayer Barnes",
-   "percent": 39
+   "percent": 62
   },
   {
    "id": "margaret-oliphant-a-country-gentleman-and-his-fa",
    "title": "A Country Gentleman and His Family",
    "author": "Margaret Oliphant",
-   "percent": 1
+   "percent": 51
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 53,
- "generated_at": "2026-12-25T04:01:10+00:00"
+ "generated_at": "2026-12-25T05:02:07+00:00"
 }
