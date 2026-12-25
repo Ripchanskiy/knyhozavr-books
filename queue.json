@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "mack-reynolds-short-fiction",
-   "title": "Short Fiction",
-   "author": "Mack Reynolds",
-   "percent": 95
-  },
-  {
    "id": "margaret-oliphant-salem-chapel",
    "title": "Salem Chapel",
    "author": "Margaret Oliphant",
-   "percent": 45
+   "percent": 75
   },
   {
    "id": "margaret-oliphant-the-ladies-lindores",
    "title": "The Ladies Lindores",
    "author": "Margaret Oliphant",
-   "percent": 18
+   "percent": 37
   },
   {
    "id": "margaret-oliphant-the-perpetual-curate",
    "title": "The Perpetual Curate",
    "author": "Margaret Oliphant",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 27
+  },
   {
    "id": "margaret-oliphant-the-rector-and-the-doctors-fam",
    "title": "The Rector and The Doctor’s Family",
-   "author": "Margaret Oliphant"
-  },
+   "author": "Margaret Oliphant",
+   "percent": 4
+  }
+ ],
+ "next": [
   {
    "id": "margaret-wilson-the-able-mclaughlins",
    "title": "The Able McLaughlins",
@@ -177,8 +172,13 @@
    "id": "mary-shelley-short-fiction",
    "title": "Short Fiction",
    "author": "Mary Shelley"
+  },
+  {
+   "id": "mary-shelley-the-last-man",
+   "title": "The Last Man",
+   "author": "Mary Shelley"
   }
  ],
- "waiting": 63,
- "generated_at": "2026-12-25T08:57:44+00:00"
+ "waiting": 62,
+ "generated_at": "2026-12-25T09:23:24+00:00"
 }
