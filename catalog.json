@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T22:12:34+00:00",
+ "generated_at": "2026-12-25T22:13:32+00:00",
  "books": [
+  {
+   "id": "mary-wollstonecraft-letters-written-during-a-sho",
+   "version": 1,
+   "tag": "mary-wollstonecraft-letters-written-during-a-sho-v1",
+   "fingerprint": "4c4365730b592860",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/mary-wollstonecraft-letters-written-during-a-sho-v1",
+   "date": "2026-12-25T22:13:32Z",
+   "title": "Листи, написані під час короткого перебування у Швеції, Норвегії та Данії",
+   "author": "Мері Волстонкрафт",
+   "original": "Mary Wollstonecraft. Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/mary-wollstonecraft/letters-written-during-a-short-residence-in-sweden-norway-and-denmark",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-wollstonecraft-letters-written-during-a-sho-v1/mary-wollstonecraft-letters-written-during-a-sho.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "mary-wollstonecraft-letters-written-during-a-sho.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-wollstonecraft-letters-written-during-a-sho-v1/mary-wollstonecraft-letters-written-during-a-sho.uk.epub",
+     "size": 699030
+    },
+    {
+     "ext": "md",
+     "name": "mary-wollstonecraft-letters-written-during-a-sho.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-wollstonecraft-letters-written-during-a-sho-v1/mary-wollstonecraft-letters-written-during-a-sho.uk.md",
+     "size": 497774
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У червні 1795 року Мері Волстонкрафт вирушила в тримісячну подорож Швецією, Норвегією та Данією, виконуючи нерозголошені доручення на прохання свого коханого Ґілберта Імлея. Під час цієї подорожі вона написала йому двадцять п’ять листів, які наступного року, за наполяганням її видавця, були зібрані в цей том. Як дорожній нарис, листи, звісно, містять описи природної краси відвіданих нею місць і звичаїв та інтересів людей, яких вона зустріла; але більш очевидним є те, що Мері дедалі більше усвідомлює: ця подорож, яку вона здійснила заради Імлея, зрештою не зцілить їхні стосунки.",
+    "«Листи, написані під час короткого перебування у Швеції, Норвегії та Данії» були останнім твором Мері Волстонкрафт, опублікованим за її життя; вона померла через два роки, незабаром після народження другої дитини, Мері Шеллі. У ньому продовжуються теми її попередніх праць: віра в здатність розуму підносити людей, несправедливість суспільного гноблення жінок та ідея, що дедалі більше поширюється, про те, що комерціалізм скоріше розбещує, ніж просвічує людство."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "matthew-arnold-culture-and-anarchy",
    "version": 1,
