@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T19:20:51+00:00",
+ "generated_at": "2026-12-25T19:29:44+00:00",
  "books": [
+  {
+   "id": "mary-p-hamlin-george-arliss-hamilton",
+   "version": 1,
+   "tag": "mary-p-hamlin-george-arliss-hamilton-v1",
+   "fingerprint": "40069083dc704e5b",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/mary-p-hamlin-george-arliss-hamilton-v1",
+   "date": "2026-12-25T19:29:44Z",
+   "title": "Гамільтон",
+   "author": "Мері П. Гемлін, Джордж Арлісс",
+   "original": "Mary P. Hamlin, George Arliss. Hamilton",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Драма"
+   ],
+   "source": "https://standardebooks.org/ebooks/mary-p-hamlin_george-arliss/hamilton",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-p-hamlin-george-arliss-hamilton-v1/mary-p-hamlin-george-arliss-hamilton.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "mary-p-hamlin-george-arliss-hamilton.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-p-hamlin-george-arliss-hamilton-v1/mary-p-hamlin-george-arliss-hamilton.uk.epub",
+     "size": 828527
+    },
+    {
+     "ext": "md",
+     "name": "mary-p-hamlin-george-arliss-hamilton.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-p-hamlin-george-arliss-hamilton-v1/mary-p-hamlin-george-arliss-hamilton.uk.md",
+     "size": 283847
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Засновник держави Олександр Гамільтон вступає в позашлюбний зв’язок із місіс Рейнольдс, можливо, за змовою його політичних ворогів, а потім стає жертвою шантажу її чоловіка. Коли його виплати чоловікові місіс Рейнольдс стають відомими, Гамільтона звинувачують у зловживанні службовим становищем. Чи пожертвує Гамільтон особистою честю та майбутніми амбіціями, щоб зберегти цілісність посади? П’єса заснована на історичних фактах, але стискає часові рамки, передаючи суть щирості, відданості, честі та мужності Гамільтона."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "mary-parker-follett-the-new-state",
    "version": 1,
