@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T15:23:25+00:00",
+ "generated_at": "2026-12-25T16:00:08+00:00",
  "books": [
+  {
+   "id": "mark-twain-the-autobiography-of-mark-twain",
+   "version": 1,
+   "tag": "mark-twain-the-autobiography-of-mark-twain-v1",
+   "fingerprint": "a2d39c3addff5379",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/mark-twain-the-autobiography-of-mark-twain-v1",
+   "date": "2026-12-25T16:00:08Z",
+   "title": "Автобіографія Марка Твена",
+   "author": "Марк Твен",
+   "original": "Mark Twain. The Autobiography of Mark Twain",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор",
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/mark-twain/the-autobiography-of-mark-twain",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mark-twain-the-autobiography-of-mark-twain-v1/mark-twain-the-autobiography-of-mark-twain.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "mark-twain-the-autobiography-of-mark-twain.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mark-twain-the-autobiography-of-mark-twain-v1/mark-twain-the-autobiography-of-mark-twain.uk.epub",
+     "size": 1046581
+    },
+    {
+     "ext": "md",
+     "name": "mark-twain-the-autobiography-of-mark-twain.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mark-twain-the-autobiography-of-mark-twain-v1/mark-twain-the-autobiography-of-mark-twain.uk.md",
+     "size": 1841455
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Автобіографія Марка Твена – це збірка спогадів і роздумів. Твен почав їх диктувати 1870 року, а 1906-го опублікував «Уривки з моєї автобіографії» у двадцяти п’яти випусках у журналі North American Review. Він продовжував писати історії для своєї автобіографії, більшість з яких не були опубліковані за його життя через брак доступу до його паперів або їхній приватний характер. Після смерті Твена численні редактори намагалися організувати цю збірку опублікованих і неопублікованих автобіографічних творів, видавши різні, відмінні одне від одного, видання. Найновіша спроба належить Проєкту Марка Твена в Каліфорнійському університеті в Берклі, який видав тритомне видання; але, завдяки тому, що багато хто вважає юридичною хитрістю, Каліфорнійський університет у Берклі заявив про авторське право на це видання до 2047 року – через 137 років після смерті Твена.",
+    "Це видання Standard Ebooks базується на збірці видавництва Harper and Brothers 1924 року, укладеній Альбертом Біґелоу Пейном."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "mark-twain-personal-recollections-of-joan-of-arc",
    "version": 1,
