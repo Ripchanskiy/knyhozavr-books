@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "mark-rutherford-the-revolution-in-tanners-lane",
-   "title": "The Revolution in Tanner’s Lane",
-   "author": "Mark Rutherford",
-   "percent": 36
-  },
-  {
    "id": "mark-twain-personal-recollections-of-joan-of-arc",
    "title": "Personal Recollections of Joan of Arc",
    "author": "Mark Twain",
-   "percent": 15
+   "percent": 43
   },
   {
    "id": "mark-twain-puddnhead-wilson",
    "title": "Pudd’nhead Wilson",
    "author": "Mark Twain",
-   "percent": 8
+   "percent": 88
   },
   {
    "id": "mark-twain-roughing-it",
    "title": "Roughing It",
    "author": "Mark Twain",
+   "percent": 40
+  },
+  {
+   "id": "mark-twain-the-autobiography-of-mark-twain",
+   "title": "The Autobiography of Mark Twain",
+   "author": "Mark Twain",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "mark-twain-the-autobiography-of-mark-twain",
-   "title": "The Autobiography of Mark Twain",
-   "author": "Mark Twain"
-  },
   {
    "id": "mark-twain-the-innocents-abroad",
    "title": "The Innocents Abroad",
@@ -177,8 +172,13 @@
    "id": "maurice-leblanc-the-golden-triangle-alexander-te",
    "title": "The Golden Triangle",
    "author": "Maurice Leblanc"
+  },
+  {
+   "id": "maurice-leblanc-the-hollow-needle-alexander-teix",
+   "title": "The Hollow Needle",
+   "author": "Maurice Leblanc"
   }
  ],
- "waiting": 50,
- "generated_at": "2026-12-25T13:04:45+00:00"
+ "waiting": 49,
+ "generated_at": "2026-12-25T13:50:16+00:00"
 }
