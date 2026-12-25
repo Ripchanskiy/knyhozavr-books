@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T09:59:34+00:00",
+ "generated_at": "2026-12-25T10:35:14+00:00",
  "books": [
+  {
+   "id": "margaret-oliphant-the-perpetual-curate",
+   "version": 1,
+   "tag": "margaret-oliphant-the-perpetual-curate-v1",
+   "fingerprint": "c33645ae1ef2105a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/margaret-oliphant-the-perpetual-curate-v1",
+   "date": "2026-12-25T10:35:14Z",
+   "title": "Вічний пастор",
+   "author": "Маргарет Оліфант",
+   "original": "Margaret Oliphant. The Perpetual Curate",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/margaret-oliphant/the-perpetual-curate",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/margaret-oliphant-the-perpetual-curate-v1/margaret-oliphant-the-perpetual-curate.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "margaret-oliphant-the-perpetual-curate.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/margaret-oliphant-the-perpetual-curate-v1/margaret-oliphant-the-perpetual-curate.uk.epub",
+     "size": 1287223
+    },
+    {
+     "ext": "md",
+     "name": "margaret-oliphant-the-perpetual-curate.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/margaret-oliphant-the-perpetual-curate-v1/margaret-oliphant-the-perpetual-curate.uk.md",
+     "size": 1824700
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Френк Вентворт — вічний вікарій; дочки родини Вудгаузів — його особливі друзі, а церковний причетник містер Елсворті тримає місцеву крамницю. І, як виявляється, кожна родина має свого «скелета в шафі». Читачі «Хронік Карлінгфорда» знайомі з містером Вентвортом: він — один із перших персонажів, представлених у серії, і постійно присутній як видатний член суспільства цього маленького містечка.",
+    "Проте в Карлінгфорді з’явився новий ректор, і ця обставина приносить першу хмару на інакше безхмарне небо життєвої позиції містера Вентворта. Звісно, «вічний вікарій» — англіканський священник, який служить у церкві без відповідної парафії, — не займає високого становища. Але його місія серед робітничої бідноти поблизу його церкви приносить йому задоволення, сповнення та більш інтимні стосунки з молодшою міс Вудгауз, яка долучається до цієї роботи. Всьому цьому загрожує новий ректор, який наполягає на тому, що в його парафії має здійснюватися лише місія, санкціонована ним.",
+    "Проте це лише початок проблем вічного вікарія. Ті «скелети» в трьох родинах виявляються дуже навіть живими, і втягують Френка в справи, які не лише порушують його робоче життя, а й загрожують покласти йому край.",
+    "Вкотре Марґарет Оліфант застосовує свої особливі вміння до зображення деяких жіночих персонажів роману. Старша міс Вудгауз, кожна з тіток Френка та особливо місіс Морґан, новоспечена й середнього віку дружина нового ректора, змальовані майстерно. Оліфант також вплітає деякі важливі риси вікторіанського церковного життя, від низькоцерковного англіканського євангелізму до високоцерковного англо-католицизму, до спокуси навернення до самого Риму, — і все це без тієї міри упередження та карикатурності, яка іноді зустрічається навіть у творах Ентоні Троллопа, чия творчість може бути порівняна з творчістю Оліфант.",
+    "Висока драма цього ретельно продуманого роману свідчить про прихильність Оліфант до свого творіння, Френка Вентворта: «Я маю намір приділити йому найпильнішу увагу», — писала вона своєму видавцеві. Як наслідок, «Вічний вікарій» залишається одним із найпопулярніших творів Оліфант."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "margaret-oliphant-the-rector-and-the-doctors-fam",
    "version": 1,
