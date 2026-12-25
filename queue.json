@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "mark-twain-personal-recollections-of-joan-of-arc",
-   "title": "Personal Recollections of Joan of Arc",
-   "author": "Mark Twain",
-   "percent": 85
-  },
-  {
    "id": "mark-twain-the-autobiography-of-mark-twain",
    "title": "The Autobiography of Mark Twain",
    "author": "Mark Twain",
-   "percent": 52
+   "percent": 72
   },
   {
    "id": "mark-twain-the-innocents-abroad",
    "title": "The Innocents Abroad",
    "author": "Mark Twain",
-   "percent": 49
+   "percent": 69
   },
   {
    "id": "marmaduke-pickthall-said-the-fisherman",
    "title": "Saïd the Fisherman",
    "author": "Marmaduke Pickthall",
+   "percent": 30
+  },
+  {
+   "id": "marmaduke-pickthall-veiled-women",
+   "title": "Veiled Women",
+   "author": "Marmaduke Pickthall",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "marmaduke-pickthall-veiled-women",
-   "title": "Veiled Women",
-   "author": "Marmaduke Pickthall"
-  },
   {
    "id": "martin-andersen-nexo-pelle-the-conqueror-jessie",
    "title": "Pelle the Conqueror",
@@ -177,8 +172,13 @@
    "id": "maurice-leblanc-the-secret-tomb-alexander-teixei",
    "title": "The Secret Tomb",
    "author": "Maurice Leblanc"
+  },
+  {
+   "id": "maurice-leblanc-the-teeth-of-the-tiger-alexander",
+   "title": "The Teeth of the Tiger",
+   "author": "Maurice Leblanc"
   }
  ],
- "waiting": 47,
- "generated_at": "2026-12-25T14:58:07+00:00"
+ "waiting": 46,
+ "generated_at": "2026-12-25T15:23:48+00:00"
 }
