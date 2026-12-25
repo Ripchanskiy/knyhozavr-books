@@ -6,38 +6,28 @@
    "id": "marie-belloc-lowndes-the-chink-in-the-armour",
    "title": "The Chink in the Armour",
    "author": "Marie Belloc Lowndes",
-   "percent": 67
-  },
-  {
-   "id": "marie-belloc-lowndes-the-lodger",
-   "title": "The Lodger",
-   "author": "Marie Belloc Lowndes",
-   "percent": 79
+   "percent": 85
   },
   {
    "id": "marie-belloc-lowndes-the-story-of-ivy",
    "title": "The Story of Ivy",
    "author": "Marie Belloc Lowndes",
-   "percent": 64
+   "percent": 82
   },
-  {
-   "id": "mark-rutherford-the-autobiography-of-mark-ruther",
-   "title": "The Autobiography of Mark Rutherford",
-   "author": "Mark Rutherford",
-   "percent": 4
-  }
- ],
- "next": [
   {
    "id": "mark-rutherford-the-revolution-in-tanners-lane",
    "title": "The Revolution in Tanner’s Lane",
-   "author": "Mark Rutherford"
+   "author": "Mark Rutherford",
+   "percent": 1
   },
   {
    "id": "mark-twain-personal-recollections-of-joan-of-arc",
    "title": "Personal Recollections of Joan of Arc",
-   "author": "Mark Twain"
-  },
+   "author": "Mark Twain",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "mark-twain-puddnhead-wilson",
    "title": "Pudd’nhead Wilson",
@@ -177,8 +167,18 @@
    "id": "maurice-leblanc-the-confessions-of-arsene-lupin",
    "title": "The Confessions of Arsène Lupin",
    "author": "Maurice Leblanc"
+  },
+  {
+   "id": "maurice-leblanc-the-crystal-stopper-alexander-te",
+   "title": "The Crystal Stopper",
+   "author": "Maurice Leblanc"
+  },
+  {
+   "id": "maurice-leblanc-the-eight-strokes-of-the-clock-a",
+   "title": "The Eight Strokes of the Clock",
+   "author": "Maurice Leblanc"
   }
  ],
- "waiting": 54,
- "generated_at": "2026-12-25T12:16:57+00:00"
+ "waiting": 52,
+ "generated_at": "2026-12-25T12:40:37+00:00"
 }
