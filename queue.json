@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "m-e-braddon-the-cloven-foot",
-   "title": "The Cloven Foot",
-   "author": "M. E. Braddon",
-   "percent": 87
-  },
-  {
    "id": "m-e-braddon-the-venetians",
    "title": "The Venetians",
    "author": "M. E. Braddon",
-   "percent": 32
+   "percent": 47
   },
   {
    "id": "m-g-lewis-the-monk",
    "title": "The Monk",
    "author": "M. G. Lewis",
-   "percent": 16
+   "percent": 41
   },
   {
    "id": "m-p-shiel-the-purple-cloud",
    "title": "The Purple Cloud",
    "author": "M. P. Shiel",
+   "percent": 37
+  },
+  {
+   "id": "m-r-james-short-fiction",
+   "title": "Short Fiction",
+   "author": "M. R. James",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "m-r-james-short-fiction",
-   "title": "Short Fiction",
-   "author": "M. R. James"
-  },
   {
    "id": "mack-reynolds-short-fiction",
    "title": "Short Fiction",
@@ -177,8 +172,13 @@
    "id": "marmaduke-pickthall-veiled-women",
    "title": "Veiled Women",
    "author": "Marmaduke Pickthall"
+  },
+  {
+   "id": "martin-andersen-nexo-pelle-the-conqueror-jessie",
+   "title": "Pelle the Conqueror",
+   "author": "Martin Andersen Nexø"
   }
  ],
- "waiting": 60,
- "generated_at": "2026-12-25T00:01:04+00:00"
+ "waiting": 59,
+ "generated_at": "2026-12-25T00:26:39+00:00"
 }
