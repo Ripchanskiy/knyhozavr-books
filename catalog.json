@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T22:13:32+00:00",
+ "generated_at": "2026-12-25T22:29:05+00:00",
  "books": [
+  {
+   "id": "martin-andersen-nexo-pelle-the-conqueror-jessie",
+   "version": 1,
+   "tag": "martin-andersen-nexo-pelle-the-conqueror-jessie-v1",
+   "fingerprint": "6668d8820d1d559c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/martin-andersen-nexo-pelle-the-conqueror-jessie-v1",
+   "date": "2026-12-25T22:29:05Z",
+   "title": "Пелле-Завойовник",
+   "author": "Мартін Андерсен Нексе",
+   "original": "Martin Andersen Nexø. Pelle the Conqueror",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/martin-andersen-nexo/pelle-the-conqueror/jessie-muir_bernard-miall",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/martin-andersen-nexo-pelle-the-conqueror-jessie-v1/martin-andersen-nexo-pelle-the-conqueror-jessie.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "martin-andersen-nexo-pelle-the-conqueror-jessie.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/martin-andersen-nexo-pelle-the-conqueror-jessie-v1/martin-andersen-nexo-pelle-the-conqueror-jessie.uk.epub",
+     "size": 1833724
+    },
+    {
+     "ext": "md",
+     "name": "martin-andersen-nexo-pelle-the-conqueror-jessie.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/martin-andersen-nexo-pelle-the-conqueror-jessie-v1/martin-andersen-nexo-pelle-the-conqueror-jessie.uk.md",
+     "size": 3786658
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Пелле ще зовсім малий, коли його батько вирішує переїхати з ним зі Швеції на данський острів Борнгольм у пошуках багатства. Звісно, того багатства не існує, і вони потрапляють у життя сільських робітників. Зростаючи серед інших знедолених і бідних мешканців острова, Пелле переймає їхні турботи, і він стає частиною більшої боротьби за їхню гідність.",
+    "«Пелле-Завойовник» порівнюють з «Знедоленими» Віктора Гюго за тематикою та розмахом. Нексе долучився до соціал-демократичного руху в Данії, що розквіт після початку XIX століття, і цей твір тісно пов’язаний з його журналістськими спостереженнями за боротьбою народу. Він був опублікований у чотирьох книгах між 1906 і 1910 роками та мав величезний успіх; особливо перша книга досі широко читається в данських школах, а в 1987 році за її мотивами було знято відзначений нагородами фільм з Максом фон Сюдовим у ролі батька Лассе.",
+    "У цьому виданні Standard Ebooks першу та четверту книги переклав Джессі Мюр, а другу та третю — Бернард Міалл."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "mary-wollstonecraft-letters-written-during-a-sho",
    "version": 1,
