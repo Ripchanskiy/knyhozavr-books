@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T19:29:44+00:00",
+ "generated_at": "2026-12-25T20:03:39+00:00",
  "books": [
+  {
+   "id": "mary-seacole-wonderful-adventures-of-mrs-seacole",
+   "version": 1,
+   "tag": "mary-seacole-wonderful-adventures-of-mrs-seacole-v1",
+   "fingerprint": "483500cb4e6fa02f",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/mary-seacole-wonderful-adventures-of-mrs-seacole-v1",
+   "date": "2026-12-25T20:03:39Z",
+   "title": "Дивовижні пригоди місіс Сікол у багатьох країнах",
+   "author": "Мері Сікол",
+   "original": "Mary Seacole. Wonderful Adventures of Mrs. Seacole in Many Lands",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив",
+    "Біографія",
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/mary-seacole/wonderful-adventures-of-mrs-seacole-in-many-lands",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-seacole-wonderful-adventures-of-mrs-seacole-v1/mary-seacole-wonderful-adventures-of-mrs-seacole.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "mary-seacole-wonderful-adventures-of-mrs-seacole.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-seacole-wonderful-adventures-of-mrs-seacole-v1/mary-seacole-wonderful-adventures-of-mrs-seacole.uk.epub",
+     "size": 871809
+    },
+    {
+     "ext": "md",
+     "name": "mary-seacole-wonderful-adventures-of-mrs-seacole.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-seacole-wonderful-adventures-of-mrs-seacole-v1/mary-seacole-wonderful-adventures-of-mrs-seacole.uk.md",
+     "size": 578360
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Мері Сікол набула навичок «лікарки», знахарки, яка практикувала народну медицину, ще в юності. Ця жвава книга — її розповідь про життя та подорожі. Попри захопливу історію, вона довгий час залишалася в забутті — можливо, ще один вікторіанський дорожній нарис. Дехто вважає, що досягнення Сікол у медицині частково затьмарені її більш відомою сучасницею Флоренс Найтінгейл, вікторіанською медсестрою, яка прославилася як піонерка сучасної медсестринської справи, і з якою Сікол зустрічається в кількох епізодах своєї книги.",
+    "Після смерті чоловіка Сікол застосувала свої вміння в цей більш підприємницький період свого життя в Панамі та її околицях. Ніби її пригоди там були недостатньо бурхливими, вона відчула потяг долучитися до воєнних дій у Криму. Її досвід спроби вступити на службу як медсестра дає певне уявлення про расизм, який діяв у процесі відбору. Не зважаючи на це, вона сама дісталася Криму, де її винахідливість, медичні знання та проста людяність стали в пригоді. Її чіткий опис пережитого було записано її писарем, відомим лише як «В. Дж. С.», особу якого так і не було встановлено.",
+    "В останні роки вдячність за Сікол та її досягнення зросла. У 2003 році вона очолила опитування, щоб визначити та вшанувати «100 великих чорношкірих британців», а також з’явилася в його перевиданні 2020 року (без ранжування). Історик Том Голланд згадує Сікол, коли виступає за збереження матеріальних архівів «звичайних людей». Хоча деякі суперечки досі тліють — переважно у зв’язку з прихильниками Флоренс Найтінгейл — її місце в суспільній уяві забезпечене."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "mary-p-hamlin-george-arliss-hamilton",
    "version": 1,
