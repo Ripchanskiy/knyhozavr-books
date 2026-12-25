@@ -6,25 +6,25 @@
    "id": "mack-reynolds-short-fiction",
    "title": "Short Fiction",
    "author": "Mack Reynolds",
-   "percent": 13
+   "percent": 26
   },
   {
    "id": "mahatma-gandhi-the-story-of-my-experiments-with",
    "title": "The Story of My Experiments with Truth",
    "author": "Mahatma Gandhi",
-   "percent": 36
+   "percent": 84
   },
   {
    "id": "manly-wade-wellman-short-fiction",
    "title": "Short Fiction",
    "author": "Manly Wade Wellman",
-   "percent": 7
+   "percent": 28
   },
   {
    "id": "margaret-ayer-barnes-years-of-grace",
    "title": "Years of Grace",
    "author": "Margaret Ayer Barnes",
-   "percent": 0
+   "percent": 24
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 55,
- "generated_at": "2026-12-25T02:20:49+00:00"
+ "generated_at": "2026-12-25T03:22:03+00:00"
 }
