@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-24T23:45:21+00:00",
+ "generated_at": "2026-12-25T00:00:44+00:00",
  "books": [
+  {
+   "id": "m-e-braddon-lady-audleys-secret",
+   "version": 1,
+   "tag": "m-e-braddon-lady-audleys-secret-v1",
+   "fingerprint": "d8079e7d417f136b",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/m-e-braddon-lady-audleys-secret-v1",
+   "date": "2026-12-25T00:00:44Z",
+   "title": "Таємниця леді Одлі",
+   "author": "М. Е. Бреддон",
+   "original": "M. E. Braddon. Lady Audley’s Secret",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/m-e-braddon/lady-audleys-secret",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/m-e-braddon-lady-audleys-secret-v1/m-e-braddon-lady-audleys-secret.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "m-e-braddon-lady-audleys-secret.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/m-e-braddon-lady-audleys-secret-v1/m-e-braddon-lady-audleys-secret.uk.epub",
+     "size": 968515
+    },
+    {
+     "ext": "md",
+     "name": "m-e-braddon-lady-audleys-secret.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/m-e-braddon-lady-audleys-secret-v1/m-e-braddon-lady-audleys-secret.uk.md",
+     "size": 1410883
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Таємниця леді Одлі» була найуспішнішим із довгої серії романів, написаних Мері Елізабет Бреддон у жанрі, який тоді називали «сенсаційним», через винахідливі та дещо скандальні сюжети таких творів.",
+    "Опублікований у 1862 році, «Таємниця леді Одлі» одразу став популярним і, як кажуть, приніс автору статки. Він ніколи не виходив з друку і став основою для багатьох п’єс та фільмів.",
+    "Роман починається з повернення з австралійських золотих копалень колишнього драгуна Джорджа Телбойса. Три роки тому, в злиднях, він покинув свою молоду дружину та їхню дитину, щоб шукати щастя. Він повертається до Англії, розбагатівши, знайшовши величезну золоту самородку. Він звертається по допомогу до свого друга Роберта Одлі, доволі ледачого молодого баристера, щоб той розшукав його дружину. Проте на превеликий жаль і невимовний біль Джорджа, він бачить у газеті повідомлення про смерть своєї дружини лише за кілька днів до свого повернення.",
+    "Через рік, коли Роберт відвідує своїх родичів і побачивши вродливу нову дружину свого дядька, Джордж зникає. Роберт дедалі більше переконується, що з його другом сталося насильство і він мертвий, і починає розслідування. Те, що він з’ясовує, сповнює його відчаєм."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "m-e-braddon-the-trail-of-the-serpent",
    "version": 1,
