@@ -6,7 +6,7 @@
 
 Free Ukrainian translations of public-domain classics: read online by chapter or download EPUB/Markdown.
 
-- Книжок: 869, авторів: 372; оновлено 2026-12-25.
+- Книжок: 871, авторів: 373; оновлено 2026-12-25.
 - Переклад машинний (MamayLM, модель для української від INSAIT). Біля кожної книжки сказано, чи її вже
   повністю вичитали люди; кожна нова версія містить схвалені правки.
 - Оригінали в суспільному надбанні; переклади вільні (CC0), їх можна читати, копіювати й поширювати.
@@ -1628,6 +1628,10 @@ Free Ukrainian translations of public-domain classics: read online by chapter or
 - [Завуальовані жінки](https://knyhozavr.org/marmaduke-pickthall/veiled-women/): оригінал: Marmaduke Pickthall. Veiled Women; художня проза; читати онлайн: 40 розд.; машинний переклад
 - [Саїд-рибалка](https://knyhozavr.org/marmaduke-pickthall/said-the-fisherman/): оригінал: Marmaduke Pickthall. Saïd the Fisherman; художня проза; читати онлайн: 48 розд.; машинний переклад
 
+### [Мартін Андерсен Нексе](https://knyhozavr.org/martin-andersen-nexo/)
+
+- [Пелле-Завойовник](https://knyhozavr.org/martin-andersen-nexo/pelle-the-conqueror/): оригінал: Martin Andersen Nexø. Pelle the Conqueror; художня проза; читати онлайн: 111 розд.; машинний переклад
+
 ### [Марі Беллок Лаундес](https://knyhozavr.org/marie-belloc-lowndes/)
 
 - [Мешканець](https://knyhozavr.org/marie-belloc-lowndes/the-lodger/): оригінал: Marie Belloc Lowndes. The Lodger; детектив; читати онлайн: 27 розд.; машинний переклад
@@ -1652,6 +1656,7 @@ Free Ukrainian translations of public-domain classics: read online by chapter or
 
 ### [Мері Волстонкрафт](https://knyhozavr.org/mary-wollstonecraft/)
 
+- [Листи, написані під час короткого перебування у Швеції, Норвегії та Данії](https://knyhozavr.org/mary-wollstonecraft/letters-written-during-a-short-residence-in-sweden-norway-and-denmark/): оригінал: Mary Wollstonecraft. Letters Written During a Short Residence in Sweden, Norway, and Denmark; подорожі; читати онлайн: 27 розд.; машинний переклад
 - [На захист прав жінки](https://knyhozavr.org/mary-wollstonecraft/a-vindication-of-the-rights-of-woman/): оригінал: Mary Wollstonecraft. A Vindication of the Rights of Woman; нон-фікшн; читати онлайн: 16 розд.; машинний переклад
 
 ### [Мері де Морган](https://knyhozavr.org/mary-de-morgan/)

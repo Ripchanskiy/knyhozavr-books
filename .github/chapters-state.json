@@ -7622,6 +7622,15 @@
   "review": true,
   "tag": "marmaduke-pickthall-veiled-women-v1"
  },
+ "martin-andersen-nexo-pelle-the-conqueror-jessie": {
+  "bytes": 10262687,
+  "chapters": 111,
+  "date": "2026-12-25",
+  "fingerprint": "6668d8820d1d559c",
+  "rel": "martin-andersen-nexo/pelle-the-conqueror",
+  "review": true,
+  "tag": "martin-andersen-nexo-pelle-the-conqueror-jessie-v1"
+ },
  "mary-augusta-ward-lady-roses-daughter": {
   "bytes": 2973231,
   "chapters": 24,
@@ -7747,6 +7756,15 @@
   "rel": "mary-wollstonecraft/a-vindication-of-the-rights-of-woman",
   "review": true,
   "tag": "mary-wollstonecraft-a-vindication-of-the-rights-v1"
+ },
+ "mary-wollstonecraft-letters-written-during-a-sho": {
+  "bytes": 1766249,
+  "chapters": 27,
+  "date": "2026-12-25",
+  "fingerprint": "4c4365730b592860",
+  "rel": "mary-wollstonecraft/letters-written-during-a-short-residence-in-sweden-norway-and-denmark",
+  "review": true,
+  "tag": "mary-wollstonecraft-letters-written-during-a-sho-v1"
  },
  "matthew-arnold-culture-and-anarchy": {
   "bytes": 1368286,
