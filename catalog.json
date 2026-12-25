@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T17:44:48+00:00",
+ "generated_at": "2026-12-25T18:12:12+00:00",
  "books": [
+  {
+   "id": "mary-de-morgan-the-necklace-of-princess-fiorimon",
+   "version": 1,
+   "tag": "mary-de-morgan-the-necklace-of-princess-fiorimon-v1",
+   "fingerprint": "4df661e24c6f9f29",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/mary-de-morgan-the-necklace-of-princess-fiorimon-v1",
+   "date": "2026-12-25T18:12:12Z",
+   "title": "Намисто принцеси Фіоримонди",
+   "author": "Мері де Морган",
+   "original": "Mary De Morgan. The Necklace of Princess Fiorimonde",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі",
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/mary-de-morgan/the-necklace-of-princess-fiorimonde",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-de-morgan-the-necklace-of-princess-fiorimon-v1/mary-de-morgan-the-necklace-of-princess-fiorimon.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "mary-de-morgan-the-necklace-of-princess-fiorimon.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-de-morgan-the-necklace-of-princess-fiorimon-v1/mary-de-morgan-the-necklace-of-princess-fiorimon.uk.epub",
+     "size": 574795
+    },
+    {
+     "ext": "md",
+     "name": "mary-de-morgan-the-necklace-of-princess-fiorimon.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-de-morgan-the-necklace-of-princess-fiorimon-v1/mary-de-morgan-the-necklace-of-princess-fiorimon.uk.md",
+     "size": 312659
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Намисто принцеси Фіоримонди» — друга збірка казок Мері де Морган. Як і її «На подушечці для голок», історії в цій збірці черпають натхнення з казок як фольклорних, так і літературних, наприклад, з казок Ганса Крістіана Андерсена. Казки торкаються різноманітних тем, зокрема жадібності в «Хлібі невдоволення» та любові й вірності в «Мандрах Аразмона»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "mary-butts-armed-with-madness",
    "version": 1,
