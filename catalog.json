@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T10:35:14+00:00",
+ "generated_at": "2026-12-25T10:48:27+00:00",
  "books": [
+  {
+   "id": "margaret-wilson-the-able-mclaughlins",
+   "version": 1,
+   "tag": "margaret-wilson-the-able-mclaughlins-v1",
+   "fingerprint": "e1f0be49e3dc3af9",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/margaret-wilson-the-able-mclaughlins-v1",
+   "date": "2026-12-25T10:48:27Z",
+   "title": "Спроможні Маклафліни",
+   "author": "Маргарет Вілсон",
+   "original": "Margaret Wilson. The Able McLaughlins",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/margaret-wilson/the-able-mclaughlins",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/margaret-wilson-the-able-mclaughlins-v1/margaret-wilson-the-able-mclaughlins.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "margaret-wilson-the-able-mclaughlins.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/margaret-wilson-the-able-mclaughlins-v1/margaret-wilson-the-able-mclaughlins.uk.epub",
+     "size": 743234
+    },
+    {
+     "ext": "md",
+     "name": "margaret-wilson-the-able-mclaughlins.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/margaret-wilson-the-able-mclaughlins-v1/margaret-wilson-the-able-mclaughlins.uk.md",
+     "size": 614642
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Маклофліни – відомі члени поселення шотландських іммігрантів, які переселилися на ще дикі прерії Айови. З початком розповіді їхній старший син, Вулі, повертається до родинної ферми після служби в армії Союзу під час Громадянської війни. Але багато що змінилося за час його відсутності: дівчина, яка колись відповідала йому взаємністю, Крісті, тепер здається холодною, наляканою і травмованою, і не дивиться йому в очі. Вулі намагається з’ясувати, що з нею сталося за час його відсутності, і що він може зробити, щоб виправити ситуацію, не наражаючи Крісті на втрату її становища в їхній тісно згуртованій і дуже релігійній пресвітеріанській громаді.",
+    "Маргарет Вілсон виросла на фермі в маленькому містечку Трейер, і її розуміння землі та її народу пронизує цей, її перший роман. «Здатні Маклофліни» здобули премію Harper Novel Prize після публікації, а потім і Пулітцерівську премію в 1924 році."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "margaret-oliphant-the-perpetual-curate",
    "version": 1,
