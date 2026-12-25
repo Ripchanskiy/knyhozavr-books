@@ -6,33 +6,28 @@
    "id": "mack-reynolds-short-fiction",
    "title": "Short Fiction",
    "author": "Mack Reynolds",
-   "percent": 31
+   "percent": 34
   },
   {
    "id": "manly-wade-wellman-short-fiction",
    "title": "Short Fiction",
    "author": "Manly Wade Wellman",
-   "percent": 35
+   "percent": 41
   },
   {
    "id": "margaret-ayer-barnes-years-of-grace",
    "title": "Years of Grace",
    "author": "Margaret Ayer Barnes",
-   "percent": 32
+   "percent": 39
   },
-  {
-   "id": "margaret-cavendish-the-blazing-world",
-   "title": "The Blazing World",
-   "author": "Margaret Cavendish",
-   "percent": 9
-  }
- ],
- "next": [
   {
    "id": "margaret-oliphant-a-country-gentleman-and-his-fa",
    "title": "A Country Gentleman and His Family",
-   "author": "Margaret Oliphant"
-  },
+   "author": "Margaret Oliphant",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "margaret-oliphant-hester",
    "title": "Hester",
@@ -177,8 +172,13 @@
    "id": "mary-de-morgan-the-necklace-of-princess-fiorimon",
    "title": "The Necklace of Princess Fiorimonde",
    "author": "Mary De Morgan"
+  },
+  {
+   "id": "mary-de-morgan-the-windfairies",
+   "title": "The Windfairies",
+   "author": "Mary De Morgan"
   }
  ],
- "waiting": 54,
- "generated_at": "2026-12-25T03:44:41+00:00"
+ "waiting": 53,
+ "generated_at": "2026-12-25T04:01:10+00:00"
 }
