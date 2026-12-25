@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "mark-twain-the-innocents-abroad",
-   "title": "The Innocents Abroad",
-   "author": "Mark Twain",
-   "percent": 98
-  },
-  {
    "id": "marmaduke-pickthall-said-the-fisherman",
    "title": "Saïd the Fisherman",
    "author": "Marmaduke Pickthall",
-   "percent": 71
+   "percent": 75
   },
   {
    "id": "marmaduke-pickthall-veiled-women",
    "title": "Veiled Women",
    "author": "Marmaduke Pickthall",
-   "percent": 53
+   "percent": 58
   },
   {
    "id": "martin-andersen-nexo-pelle-the-conqueror-jessie",
    "title": "Pelle the Conqueror",
    "author": "Martin Andersen Nexø",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 1
+  },
   {
    "id": "mary-augusta-ward-lady-roses-daughter",
    "title": "Lady Rose’s Daughter",
-   "author": "Mary Augusta Ward"
-  },
+   "author": "Mary Augusta Ward",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "mary-austin-the-land-of-little-rain",
    "title": "The Land of Little Rain",
@@ -177,8 +172,13 @@
    "id": "max-beerbohm-the-works-of-max-beerbohm",
    "title": "The Works of Max Beerbohm",
    "author": "Max Beerbohm"
+  },
+  {
+   "id": "max-beerbohm-zuleika-dobson",
+   "title": "Zuleika Dobson",
+   "author": "Max Beerbohm"
   }
  ],
- "waiting": 45,
- "generated_at": "2026-12-25T16:00:31+00:00"
+ "waiting": 44,
+ "generated_at": "2026-12-25T16:04:11+00:00"
 }
