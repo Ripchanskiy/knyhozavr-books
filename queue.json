@@ -6,33 +6,28 @@
    "id": "martin-andersen-nexo-pelle-the-conqueror-jessie",
    "title": "Pelle the Conqueror",
    "author": "Martin Andersen Nexø",
-   "percent": 73
-  },
-  {
-   "id": "mary-roberts-rinehart-the-man-in-lower-ten",
-   "title": "The Man in Lower Ten",
-   "author": "Mary Roberts Rinehart",
-   "percent": 88
+   "percent": 76
   },
   {
    "id": "mary-shelley-short-fiction",
    "title": "Short Fiction",
    "author": "Mary Shelley",
-   "percent": 38
+   "percent": 49
   },
   {
    "id": "mary-shelley-the-last-man",
    "title": "The Last Man",
    "author": "Mary Shelley",
+   "percent": 14
+  },
+  {
+   "id": "mary-wollstonecraft-a-vindication-of-the-rights",
+   "title": "A Vindication of the Rights of Woman",
+   "author": "Mary Wollstonecraft",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "mary-wollstonecraft-a-vindication-of-the-rights",
-   "title": "A Vindication of the Rights of Woman",
-   "author": "Mary Wollstonecraft"
-  },
   {
    "id": "mary-wollstonecraft-letters-written-during-a-sho",
    "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
@@ -177,8 +172,13 @@
    "id": "natsume-soseki-kusamakura-takahashi-kazutomo",
    "title": "Kusamakura",
    "author": "Natsume Sōseki"
+  },
+  {
+   "id": "nella-larsen-quicksand",
+   "title": "Quicksand",
+   "author": "Nella Larsen"
   }
  ],
- "waiting": 32,
- "generated_at": "2026-12-25T20:41:27+00:00"
+ "waiting": 31,
+ "generated_at": "2026-12-25T20:52:58+00:00"
 }
