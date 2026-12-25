@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "marie-belloc-lowndes-the-story-of-ivy",
-   "title": "The Story of Ivy",
-   "author": "Marie Belloc Lowndes",
-   "percent": 98
-  },
-  {
    "id": "mark-rutherford-the-revolution-in-tanners-lane",
    "title": "The Revolution in Tanner’s Lane",
    "author": "Mark Rutherford",
-   "percent": 31
+   "percent": 36
   },
   {
    "id": "mark-twain-personal-recollections-of-joan-of-arc",
    "title": "Personal Recollections of Joan of Arc",
    "author": "Mark Twain",
-   "percent": 13
+   "percent": 15
   },
   {
    "id": "mark-twain-puddnhead-wilson",
    "title": "Pudd’nhead Wilson",
    "author": "Mark Twain",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 8
+  },
   {
    "id": "mark-twain-roughing-it",
    "title": "Roughing It",
-   "author": "Mark Twain"
-  },
+   "author": "Mark Twain",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "mark-twain-the-autobiography-of-mark-twain",
    "title": "The Autobiography of Mark Twain",
@@ -177,8 +172,13 @@
    "id": "maurice-leblanc-the-extraordinary-adventures-of",
    "title": "The Extraordinary Adventures of Arsène Lupin, Gentleman-Burglar",
    "author": "Maurice Leblanc"
+  },
+  {
+   "id": "maurice-leblanc-the-golden-triangle-alexander-te",
+   "title": "The Golden Triangle",
+   "author": "Maurice Leblanc"
   }
  ],
- "waiting": 51,
- "generated_at": "2026-12-25T13:01:06+00:00"
+ "waiting": 50,
+ "generated_at": "2026-12-25T13:04:45+00:00"
 }
