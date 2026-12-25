@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T20:03:39+00:00",
+ "generated_at": "2026-12-25T20:41:07+00:00",
  "books": [
+  {
+   "id": "mary-roberts-rinehart-the-circular-staircase",
+   "version": 1,
+   "tag": "mary-roberts-rinehart-the-circular-staircase-v1",
+   "fingerprint": "67bdd0964f5299d7",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/mary-roberts-rinehart-the-circular-staircase-v1",
+   "date": "2026-12-25T20:41:07Z",
+   "title": "Кручені сходи",
+   "author": "Мері Робертс Райнгарт",
+   "original": "Mary Roberts Rinehart. The Circular Staircase",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/mary-roberts-rinehart/the-circular-staircase",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-roberts-rinehart-the-circular-staircase-v1/mary-roberts-rinehart-the-circular-staircase.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "mary-roberts-rinehart-the-circular-staircase.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-roberts-rinehart-the-circular-staircase-v1/mary-roberts-rinehart-the-circular-staircase.uk.epub",
+     "size": 858710
+    },
+    {
+     "ext": "md",
+     "name": "mary-roberts-rinehart-the-circular-staircase.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-roberts-rinehart-the-circular-staircase-v1/mary-roberts-rinehart-the-circular-staircase.uk.md",
+     "size": 665499
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Заможна самотня жінка Рейчел Іннес та її племінниця й племінник, Гертруда й Галсі, орендують на літо заміський будинок під назвою «Саннісайд». Після приїзду дворецький розповідає їм, що вірить у те, що в будинку є привид. У першу ніч Рейчел прокидається від дивних звуків. Наступної ночі її будить постріл револьвера, і вона виявляє мертве тіло біля підніжжя кручених сходів будинку. Розслідування вбивства виявляє, що будинок та його власники, родина Армстронгів, приховують чимало таємниць.",
+    "«Кручені сходи» були опубліковані 1908 року і вважаються піонером «школи “Якби я тільки знав”» у детективній літературі, форми передвістя, що натякає на майбутню катастрофу через жаль оповідача про свої дії. У 1915 році роман було екранізовано як німий фільм, а найвідомішою стала бродвейська п’єса «Кажан» 1920 року."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "mary-seacole-wonderful-adventures-of-mrs-seacole",
    "version": 1,
