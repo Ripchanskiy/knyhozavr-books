@@ -7676,6 +7676,15 @@
   "review": true,
   "tag": "mary-de-morgan-the-windfairies-v1"
  },
+ "mary-parker-follett-the-new-state": {
+  "bytes": 3088563,
+  "chapters": 38,
+  "date": "2026-12-25",
+  "fingerprint": "b60f74185a2afe47",
+  "rel": "mary-parker-follett/the-new-state",
+  "review": true,
+  "tag": "mary-parker-follett-the-new-state-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
