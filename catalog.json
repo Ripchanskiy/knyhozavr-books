@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T17:35:09+00:00",
+ "generated_at": "2026-12-25T17:44:48+00:00",
  "books": [
+  {
+   "id": "mary-butts-armed-with-madness",
+   "version": 1,
+   "tag": "mary-butts-armed-with-madness-v1",
+   "fingerprint": "39860ab8ff949852",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/mary-butts-armed-with-madness-v1",
+   "date": "2026-12-25T17:44:48Z",
+   "title": "Озброєні безумством",
+   "author": "Мері Баттс",
+   "original": "Mary Butts. Armed with Madness",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/mary-butts/armed-with-madness",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-butts-armed-with-madness-v1/mary-butts-armed-with-madness.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "mary-butts-armed-with-madness.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-butts-armed-with-madness-v1/mary-butts-armed-with-madness.uk.epub",
+     "size": 509057
+    },
+    {
+     "ext": "md",
+     "name": "mary-butts-armed-with-madness.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-butts-armed-with-madness-v1/mary-butts-armed-with-madness.uk.md",
+     "size": 480352
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "П’ятеро друзів відпочивають у віддаленому котеджі в сільській місцевості Корнуолу, до них приєднується американець. Допомагаючи чистити місцеву криницю, шестеро знаходять там стародавній кубок. Здається, цей кубок має довгу й таємничу історію — чи не є він легендарним Святим Граалем? Розслідування походження кубка невдовзі розпалює тліючу напругу між групою неспокійних «друзів», адже їхні характери, бажання, страхи та сподівання починають стикатися.",
+    "У цьому надзвичайно модерністському романі Мері Баттс адаптує міф про Грааль до Англії початку XX століття, присмачуючи його відтінками грецької міфології, психоаналізу та притчі. Проза, перенасичена алюзіями, є абстрактною, калейдоскопічною та сновидною, запрошуючи до порівнянь із творчістю Вірджинії Вулф. Двох головних персонажів, вольову Сциллу та її брата Фелікса, вважають прототипами самої Баттс та її брата, які, як і ці двоє вигаданих богемців, були нащадками колись заможного аристократичного роду, що занепав.",
+    "«Озброєні безумством» високо оцінили сучасники, роман вийшов у виданні з ілюстраціями Жана Кокто та отримав схвальні відгуки за новаторський прозовий стиль від таких авторитетів, як Форд Медокс Форд та Езра Паунд. Попри це, він поринув у невідомість і досі часто не перевидається."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "mary-de-morgan-on-a-pincushion",
    "version": 1,
