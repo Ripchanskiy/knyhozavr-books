@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T21:42:10+00:00",
+ "generated_at": "2026-12-25T21:45:18+00:00",
  "books": [
+  {
+   "id": "mary-shelley-short-fiction",
+   "version": 1,
+   "tag": "mary-shelley-short-fiction-v1",
+   "fingerprint": "4a91f64089400ce9",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/mary-shelley-short-fiction-v1",
+   "date": "2026-12-25T21:45:18Z",
+   "title": "Коротка проза",
+   "author": "Мері Шеллі",
+   "original": "Mary Shelley. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Оповідання"
+   ],
+   "source": "https://standardebooks.org/ebooks/mary-shelley/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-shelley-short-fiction-v1/mary-shelley-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "mary-shelley-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-shelley-short-fiction-v1/mary-shelley-short-fiction.uk.epub",
+     "size": 800930
+    },
+    {
+     "ext": "md",
+     "name": "mary-shelley-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-shelley-short-fiction-v1/mary-shelley-short-fiction.uk.md",
+     "size": 1702282
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Мері Шеллі найбільш відома своїм романом «Франкенштейн», але вона також написала кілька інших творів художньої та науково-популярної літератури. Це видання містить більшість оповідань Мері Шеллі, опублікованих переважно в періодичних виданнях та альманахах.",
+    "Оповідання в цій збірці торкаються тем кохання, сім’ї та скорботи. Сучасна репутація Шеллі здебільшого базується на «Франкенштейні», але більшість цих історій зовсім не пов’язані з надприродним, натомість зосереджуючись на більш людських прагненнях і стражданнях, спричинених коханням і бажанням.",
+    "До цього видання включено «Матильду», ймовірно автобіографічну повість, написану Шеллі після смерті двох її дітей і визнану надто контроверсійною для публікації за її життя."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "mary-wollstonecraft-a-vindication-of-the-rights",
    "version": 1,
