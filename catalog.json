@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T09:46:35+00:00",
+ "generated_at": "2026-12-25T09:59:34+00:00",
  "books": [
+  {
+   "id": "margaret-oliphant-the-rector-and-the-doctors-fam",
+   "version": 1,
+   "tag": "margaret-oliphant-the-rector-and-the-doctors-fam-v1",
+   "fingerprint": "d57e342bf69bdca7",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/margaret-oliphant-the-rector-and-the-doctors-fam-v1",
+   "date": "2026-12-25T09:59:33Z",
+   "title": "Ректор і родина лікаря",
+   "author": "Маргарет Оліфант",
+   "original": "Margaret Oliphant. The Rector and The Doctor’s Family",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/margaret-oliphant/the-rector-and-the-doctors-family",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/margaret-oliphant-the-rector-and-the-doctors-fam-v1/margaret-oliphant-the-rector-and-the-doctors-fam.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "margaret-oliphant-the-rector-and-the-doctors-fam.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/margaret-oliphant-the-rector-and-the-doctors-fam-v1/margaret-oliphant-the-rector-and-the-doctors-fam.uk.epub",
+     "size": 742707
+    },
+    {
+     "ext": "md",
+     "name": "margaret-oliphant-the-rector-and-the-doctors-fam.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/margaret-oliphant-the-rector-and-the-doctors-fam-v1/margaret-oliphant-the-rector-and-the-doctors-fam.uk.md",
+     "size": 645053
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Коли історії, що згодом склали «Хроніки Карлінгфорда», вперше з’явилися анонімно, ходили чутки, що їх написала Джордж Еліот. Зв’язок був цілком природним. Лише кілька років тому в журналі «Блеквуд» були опубліковані «Сцени з життя духовенства» Еліот. Історії про Карлінгфорд також спочатку друкувалися в «Блеквуді», і вони багато в чому були пов’язані з церковними справами в містечку. Еліот не була в захваті від цього приписування, хоча її власна творчість і творчість Маргарет Оліфант продовжували мати цікаві перетини.",
+    "Дві новели, об’єднані в цій електронній книзі (як і в їхньому підписаному виданні 1863 року), знайомлять читачів із сонним містечком Карлінгфорд з його складним і багатошаровим суспільним життям. «Ректор» розповідає історію оксфордського вченого, що прийняв духовний сан і розпочав парафіяльне служіння лише в середньому віці. Вимоги цієї ролі виявляють його особисті недоліки та спонукають його спробувати змиритися з ними.",
+    "Центральним персонажем «Родини лікаря» є доктор Райдер, молодий і нічим не примітний лікар. Його розпусний старший брат Фред уже одного разу зруйнував його кар’єру, що тільки-но почалася, і приїзд Фреда до Карлінгфорда з Австралії загрожує зробити це знову — тим паче, коли до міста прибуває і його родина, досі невідома доктору Райдеру. Особливо Фредова тендітна, але водночас дієва невістка, справжня «маленька самодержиця», привертає увагу доктора Райдера в несподіваний спосіб.",
+    "Надії та конфлікти цих звичайних людей дають деталі для портретів, які Оліфант малює на полотні життя Карлінгфорда. Деяке натхнення для цих хронік вона запозичила з «Барсетширських романів» Ентоні Троллопа, які на той час уже стали великими успіхами. Хоча борг очевидний, бачення Оліфант — як соціальне, так і художнє — значно відрізняється від троллопівського. Оліфант не лише звертає увагу на аспекти суспільства, які мало цікавили Троллопа, але й пише з жіночою проникливістю та талантом, що випливає з її досвіду компетентної керівниці власної проблемної родини."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "margaret-oliphant-salem-chapel",
    "version": 1,
