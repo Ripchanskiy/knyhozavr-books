@@ -7676,6 +7676,15 @@
   "review": true,
   "tag": "mary-de-morgan-the-windfairies-v1"
  },
+ "mary-p-hamlin-george-arliss-hamilton": {
+  "bytes": 699115,
+  "chapters": 6,
+  "date": "2026-12-25",
+  "fingerprint": "40069083dc704e5b",
+  "rel": "book/mary-p-hamlin-george-arliss-hamilton",
+  "review": true,
+  "tag": "mary-p-hamlin-george-arliss-hamilton-v1"
+ },
  "mary-parker-follett-the-new-state": {
   "bytes": 3088563,
   "chapters": 38,
