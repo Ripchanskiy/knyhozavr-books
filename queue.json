@@ -6,33 +6,28 @@
    "id": "mack-reynolds-short-fiction",
    "title": "Short Fiction",
    "author": "Mack Reynolds",
-   "percent": 47
+   "percent": 59
   },
   {
    "id": "manly-wade-wellman-short-fiction",
    "title": "Short Fiction",
    "author": "Manly Wade Wellman",
-   "percent": 61
+   "percent": 80
   },
   {
    "id": "margaret-ayer-barnes-years-of-grace",
    "title": "Years of Grace",
    "author": "Margaret Ayer Barnes",
-   "percent": 62
+   "percent": 85
   },
-  {
-   "id": "margaret-oliphant-a-country-gentleman-and-his-fa",
-   "title": "A Country Gentleman and His Family",
-   "author": "Margaret Oliphant",
-   "percent": 51
-  }
- ],
- "next": [
   {
    "id": "margaret-oliphant-hester",
    "title": "Hester",
-   "author": "Margaret Oliphant"
-  },
+   "author": "Margaret Oliphant",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "margaret-oliphant-miss-marjoribanks",
    "title": "Miss Marjoribanks",
@@ -177,8 +172,13 @@
    "id": "mary-de-morgan-the-windfairies",
    "title": "The Windfairies",
    "author": "Mary De Morgan"
+  },
+  {
+   "id": "mary-p-hamlin-george-arliss-hamilton",
+   "title": "Hamilton",
+   "author": "Mary P. Hamlin, George Arliss"
   }
  ],
- "waiting": 53,
- "generated_at": "2026-12-25T05:02:07+00:00"
+ "waiting": 52,
+ "generated_at": "2026-12-25T06:02:06+00:00"
 }
