@@ -7658,6 +7658,15 @@
   "review": true,
   "tag": "mary-de-morgan-the-necklace-of-princess-fiorimon-v1"
  },
+ "mary-de-morgan-the-windfairies": {
+  "bytes": 954735,
+  "chapters": 9,
+  "date": "2026-12-25",
+  "fingerprint": "ebd60392e3e3506d",
+  "rel": "mary-de-morgan/the-windfairies",
+  "review": true,
+  "tag": "mary-de-morgan-the-windfairies-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
