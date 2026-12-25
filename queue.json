@@ -6,33 +6,28 @@
    "id": "margaret-oliphant-the-ladies-lindores",
    "title": "The Ladies Lindores",
    "author": "Margaret Oliphant",
-   "percent": 63
-  },
-  {
-   "id": "margaret-oliphant-the-perpetual-curate",
-   "title": "The Perpetual Curate",
-   "author": "Margaret Oliphant",
-   "percent": 64
+   "percent": 89
   },
   {
    "id": "margaret-wilson-the-able-mclaughlins",
    "title": "The Able McLaughlins",
    "author": "Margaret Wilson",
-   "percent": 22
+   "percent": 79
   },
   {
    "id": "margery-allingham-the-crime-at-black-dudley",
    "title": "The Crime at Black Dudley",
    "author": "Margery Allingham",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 31
+  },
   {
    "id": "maria-edgeworth-castle-rackrent",
    "title": "Castle Rackrent",
-   "author": "Maria Edgeworth"
-  },
+   "author": "Maria Edgeworth",
+   "percent": 8
+  }
+ ],
+ "next": [
   {
    "id": "marie-belloc-lowndes-the-chink-in-the-armour",
    "title": "The Chink in the Armour",
@@ -177,8 +172,13 @@
    "id": "mary-wollstonecraft-letters-written-during-a-sho",
    "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
    "author": "Mary Wollstonecraft"
+  },
+  {
+   "id": "matthew-arnold-culture-and-anarchy",
+   "title": "Culture and Anarchy",
+   "author": "Matthew Arnold"
   }
  ],
- "waiting": 60,
- "generated_at": "2026-12-25T09:59:54+00:00"
+ "waiting": 59,
+ "generated_at": "2026-12-25T10:35:33+00:00"
 }
