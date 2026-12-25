@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T13:00:40+00:00",
+ "generated_at": "2026-12-25T13:04:28+00:00",
  "books": [
+  {
+   "id": "marie-belloc-lowndes-the-story-of-ivy",
+   "version": 1,
+   "tag": "marie-belloc-lowndes-the-story-of-ivy-v1",
+   "fingerprint": "c0df33e5c64deda9",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/marie-belloc-lowndes-the-story-of-ivy-v1",
+   "date": "2026-12-25T13:04:28Z",
+   "title": "Історія Айві",
+   "author": "Марі Беллок Лаундес",
+   "original": "Marie Belloc Lowndes. The Story of Ivy",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/marie-belloc-lowndes/the-story-of-ivy",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/marie-belloc-lowndes-the-story-of-ivy-v1/marie-belloc-lowndes-the-story-of-ivy.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "marie-belloc-lowndes-the-story-of-ivy.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/marie-belloc-lowndes-the-story-of-ivy-v1/marie-belloc-lowndes-the-story-of-ivy.uk.epub",
+     "size": 693342
+    },
+    {
+     "ext": "md",
+     "name": "marie-belloc-lowndes-the-story-of-ivy.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/marie-belloc-lowndes-the-story-of-ivy-v1/marie-belloc-lowndes-the-story-of-ivy.uk.md",
+     "size": 816382
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Опублікована у Великій Британії 1927 року, «Історія Айві» — це мелодраматичний детектив про вбивство, у центрі якого — молода жінка Айві Лекстон, що потрапила у вир модного лондонського життя шалених двадцятих. Розтринькавши статки покійного чоловіка лише за кілька років, Айві випадково знайомиться з мільйонером, якого, здається, їй вдається зачарувати, — принаймні спочатку, доки він не відхиляє її подальші залицяння. Тим часом Айві мусить виплутатися зі стосунків зі своїм відданим коханцем, бідним, але вродливим лікарем.",
+    "За оцінкою журналу «Спектейтор», «Історія Айві» — одна з найкращих історій Марі Белок Ловндс. 1947 року за нею було знято фільм «Айві» з Джоан Фонтейн у головній ролі. Ловндс описує значні зміни в культурі Великої Британії після Першої світової війни, а також сенсаційність історії про вбивство."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "marie-belloc-lowndes-the-chink-in-the-armour",
    "version": 1,
