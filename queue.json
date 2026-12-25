@@ -6,33 +6,28 @@
    "id": "mack-reynolds-short-fiction",
    "title": "Short Fiction",
    "author": "Mack Reynolds",
-   "percent": 59
+   "percent": 67
   },
   {
    "id": "manly-wade-wellman-short-fiction",
    "title": "Short Fiction",
    "author": "Manly Wade Wellman",
-   "percent": 80
-  },
-  {
-   "id": "margaret-ayer-barnes-years-of-grace",
-   "title": "Years of Grace",
-   "author": "Margaret Ayer Barnes",
-   "percent": 85
+   "percent": 93
   },
   {
    "id": "margaret-oliphant-hester",
    "title": "Hester",
    "author": "Margaret Oliphant",
+   "percent": 26
+  },
+  {
+   "id": "margaret-oliphant-miss-marjoribanks",
+   "title": "Miss Marjoribanks",
+   "author": "Margaret Oliphant",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "margaret-oliphant-miss-marjoribanks",
-   "title": "Miss Marjoribanks",
-   "author": "Margaret Oliphant"
-  },
   {
    "id": "margaret-oliphant-phoebe-junior",
    "title": "Phoebe, Junior",
@@ -177,8 +172,13 @@
    "id": "mary-p-hamlin-george-arliss-hamilton",
    "title": "Hamilton",
    "author": "Mary P. Hamlin, George Arliss"
+  },
+  {
+   "id": "mary-parker-follett-the-new-state",
+   "title": "The New State",
+   "author": "Mary Parker Follett"
   }
  ],
- "waiting": 52,
- "generated_at": "2026-12-25T06:02:06+00:00"
+ "waiting": 51,
+ "generated_at": "2026-12-25T06:41:08+00:00"
 }
