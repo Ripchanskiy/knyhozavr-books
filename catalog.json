@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T16:26:34+00:00",
+ "generated_at": "2026-12-25T16:34:31+00:00",
  "books": [
+  {
+   "id": "marmaduke-pickthall-veiled-women",
+   "version": 1,
+   "tag": "marmaduke-pickthall-veiled-women-v1",
+   "fingerprint": "a1e38688b5fd2356",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/marmaduke-pickthall-veiled-women-v1",
+   "date": "2026-12-25T16:34:31Z",
+   "title": "Завуальовані жінки",
+   "author": "Мармадьюк Пікталь",
+   "original": "Marmaduke Pickthall. Veiled Women",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/marmaduke-pickthall/veiled-women",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/marmaduke-pickthall-veiled-women-v1/marmaduke-pickthall-veiled-women.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "marmaduke-pickthall-veiled-women.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/marmaduke-pickthall-veiled-women-v1/marmaduke-pickthall-veiled-women.uk.epub",
+     "size": 1000651
+    },
+    {
+     "ext": "md",
+     "name": "marmaduke-pickthall-veiled-women.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/marmaduke-pickthall-veiled-women-v1/marmaduke-pickthall-veiled-women.uk.md",
+     "size": 701146
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Мері Сміт — англійська гувернантка, найнята високопоставленим османським адміністратором в Єгипті. Відчуваючи, що до неї ставляться несправедливо й нею нехтують у її рідному християнському середовищі, вона вирішує прийняти іслам і вийти заміж за сина свого роботодавця, ставши частиною сімейного гарему.",
+    "Життя жінок у гаремі становить центральну тему книги. Мусульманські жінки показані не лише як покірні своїм чоловікам, а як особистості з власними думками та бажаннями, на противагу іншим тогочасним поширеним зображенням."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "marmaduke-pickthall-said-the-fisherman",
    "version": 1,
