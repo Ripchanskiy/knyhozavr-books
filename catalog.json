@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T00:00:44+00:00",
+ "generated_at": "2026-12-25T00:26:18+00:00",
  "books": [
+  {
+   "id": "m-e-braddon-the-cloven-foot",
+   "version": 1,
+   "tag": "m-e-braddon-the-cloven-foot-v1",
+   "fingerprint": "a923d6d7e76964ad",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/m-e-braddon-the-cloven-foot-v1",
+   "date": "2026-12-25T00:26:18Z",
+   "title": "Розколене копито",
+   "author": "М. Е. Бреддон",
+   "original": "M. E. Braddon. The Cloven Foot",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/m-e-braddon/the-cloven-foot",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/m-e-braddon-the-cloven-foot-v1/m-e-braddon-the-cloven-foot.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "m-e-braddon-the-cloven-foot.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/m-e-braddon-the-cloven-foot-v1/m-e-braddon-the-cloven-foot.uk.epub",
+     "size": 1064778
+    },
+    {
+     "ext": "md",
+     "name": "m-e-braddon-the-cloven-foot.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/m-e-braddon-the-cloven-foot-v1/m-e-braddon-the-cloven-foot.uk.md",
+     "size": 1528906
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Розщеплене копито розповідає про долю Джона Тревертона, який переживає найгірший період у своєму житті. Він розтринькав невеликий спадок і змушений був продати свій чин лейтенанта в кавалерійському полку. Хоча він трохи заробляє, малюючи комічні замальовки, почувається відчайдушно й нещасно, коли несподівано отримує телеграму, яка викликає його до смертного ложа багатого дядька Джаспера. Вмираючий чоловік повідомляє йому, що заповість йому свій маєток за однієї умови — якщо він одружиться з прийомною дочкою Джаспера Лаурою протягом дванадцяти місяців. Але події з минулого Тревертона загрожують цьому дарунку, і незабаром ускладнення множаться.",
+    "Роман був загалом добре сприйнятий, зокрема за вміле оперування складним сюжетом. У «Розщепленому копиті», як і в багатьох її творах, помітно фігурують сенсаційні елементи, такі як вбивство, помилкова ідентичність і двоєженство; але важливою новою темою є шахрайство — тема, яку визначено як частину дедалі більшої тенденції в сенсаційній літературі тієї епохи до зображення злочинів, скоєних «білими комірцями».",
+    "«Розщеплене копито» спочатку публікувалося частинами в газеті Newcastle Weekly Chronicle у 1878 році. Згодом роман вийшов у трьох томах у 1879 році. У 1890 році за мотивами твору було поставлено п’єсу, яка радикально спрощувала сюжет."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "m-e-braddon-lady-audleys-secret",
    "version": 1,
