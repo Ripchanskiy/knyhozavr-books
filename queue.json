@@ -6,33 +6,28 @@
    "id": "martin-andersen-nexo-pelle-the-conqueror-jessie",
    "title": "Pelle the Conqueror",
    "author": "Martin Andersen Nexø",
-   "percent": 27
+   "percent": 34
   },
   {
    "id": "mary-augusta-ward-lady-roses-daughter",
    "title": "Lady Rose’s Daughter",
    "author": "Mary Augusta Ward",
-   "percent": 54
-  },
-  {
-   "id": "mary-de-morgan-the-necklace-of-princess-fiorimon",
-   "title": "The Necklace of Princess Fiorimonde",
-   "author": "Mary De Morgan",
-   "percent": 28
+   "percent": 68
   },
   {
    "id": "mary-de-morgan-the-windfairies",
    "title": "The Windfairies",
    "author": "Mary De Morgan",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 80
+  },
   {
    "id": "mary-p-hamlin-george-arliss-hamilton",
    "title": "Hamilton",
-   "author": "Mary P. Hamlin, George Arliss"
-  },
+   "author": "Mary P. Hamlin, George Arliss",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "mary-parker-follett-the-new-state",
    "title": "The New State",
@@ -177,8 +172,13 @@
    "id": "mignon-g-eberhart-the-patient-in-room-18",
    "title": "The Patient in Room 18",
    "author": "Mignon G. Eberhart"
+  },
+  {
+   "id": "miles-franklin-my-brilliant-career",
+   "title": "My Brilliant Career",
+   "author": "Miles Franklin"
   }
  ],
- "waiting": 39,
- "generated_at": "2026-12-25T17:45:07+00:00"
+ "waiting": 38,
+ "generated_at": "2026-12-25T18:12:32+00:00"
 }
