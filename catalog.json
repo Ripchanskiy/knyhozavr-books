@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T14:57:44+00:00",
+ "generated_at": "2026-12-25T15:23:25+00:00",
  "books": [
+  {
+   "id": "mark-twain-personal-recollections-of-joan-of-arc",
+   "version": 1,
+   "tag": "mark-twain-personal-recollections-of-joan-of-arc-v1",
+   "fingerprint": "6ae44e5d77f8a0d0",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/mark-twain-personal-recollections-of-joan-of-arc-v1",
+   "date": "2026-12-25T15:23:25Z",
+   "title": "Особисті спогади про Жанну д'Арк",
+   "author": "Марк Твен",
+   "original": "Mark Twain. Personal Recollections of Joan of Arc",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Релігія"
+   ],
+   "source": "https://standardebooks.org/ebooks/mark-twain/personal-recollections-of-joan-of-arc",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mark-twain-personal-recollections-of-joan-of-arc-v1/mark-twain-personal-recollections-of-joan-of-arc.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "mark-twain-personal-recollections-of-joan-of-arc.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mark-twain-personal-recollections-of-joan-of-arc-v1/mark-twain-personal-recollections-of-joan-of-arc.uk.epub",
+     "size": 1036160
+    },
+    {
+     "ext": "md",
+     "name": "mark-twain-personal-recollections-of-joan-of-arc.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mark-twain-personal-recollections-of-joan-of-arc-v1/mark-twain-personal-recollections-of-joan-of-arc.uk.md",
+     "size": 1390710
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Основні факти про Жанну д’Арк добре відомі. Молода дівчина-підліток чує голоси, які сповіщають їй, що вона визволить Францію від англійського гноблення під час Столітньої війни. Вона доносить своє послання до дофіна, який після певних умовлянь ставить її на чолі свого війська. Це військо негайно знімає облогу Орлеана, вибиває англійців з долини Луари, завдає їм ще однієї значної поразки під Пате, і марширує аж до Реймса, де дофін коронується як король Карл VII. Після невдалого і нетривалого перемир’я Жанну захоплюють бургундці — французька знать, яка приєдналася до англійців, — і судять за єресь, а потім спалюють на вогнищі.",
+    "Твен уперше зацікавився Жанною ще підлітком. Коли він нарешті вирішив написати про неї книгу, він досліджував цю тему дванадцять років і ще два роки витратив на її написання. За його словами, це був «найкращий з усіх моїх творів», і він став його останнім завершеним романом. Хоча це художній твір, дослідження Твена було витрачено недаремно: відомі факти з життя Жанни, а особливо судового процесу, дуже точно відтворені. Щоб розповісти історію Жанни, Твен вигадав мемуариста Луї де Конта, вигадану версію її реального пажа Луї де Конта. Твен змушує вигаданого де Конта зростати разом із Жанною, і тому він може розповісти її історію від раннього дитинства і до суду та страти. Результатом є історія однієї з найвеличніших жінок в історії, розказана одним із найвидатніших оповідачів в історії."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "mark-twain-roughing-it",
    "version": 1,
