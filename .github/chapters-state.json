@@ -7631,6 +7631,15 @@
   "review": true,
   "tag": "mary-austin-the-land-of-little-rain-v1"
  },
+ "mary-de-morgan-on-a-pincushion": {
+  "bytes": 940318,
+  "chapters": 8,
+  "date": "2026-12-25",
+  "fingerprint": "5599b45431c7c431",
+  "rel": "mary-de-morgan/on-a-pincushion",
+  "review": true,
+  "tag": "mary-de-morgan-on-a-pincushion-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
