@@ -7721,6 +7721,15 @@
   "review": true,
   "tag": "mary-seacole-wonderful-adventures-of-mrs-seacole-v1"
  },
+ "mary-wollstonecraft-a-vindication-of-the-rights": {
+  "bytes": 1935357,
+  "chapters": 16,
+  "date": "2026-12-25",
+  "fingerprint": "b9cbf24bdc149871",
+  "rel": "mary-wollstonecraft/a-vindication-of-the-rights-of-woman",
+  "review": true,
+  "tag": "mary-wollstonecraft-a-vindication-of-the-rights-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
