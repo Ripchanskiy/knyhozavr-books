@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T16:44:18+00:00",
+ "generated_at": "2026-12-25T17:35:09+00:00",
  "books": [
+  {
+   "id": "mary-de-morgan-on-a-pincushion",
+   "version": 1,
+   "tag": "mary-de-morgan-on-a-pincushion-v1",
+   "fingerprint": "5599b45431c7c431",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/mary-de-morgan-on-a-pincushion-v1",
+   "date": "2026-12-25T17:35:08Z",
+   "title": "На подушечці для голок",
+   "author": "Мері де Морган",
+   "original": "Mary De Morgan. On a Pincushion",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/mary-de-morgan/on-a-pincushion",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-de-morgan-on-a-pincushion-v1/mary-de-morgan-on-a-pincushion.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "mary-de-morgan-on-a-pincushion.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-de-morgan-on-a-pincushion-v1/mary-de-morgan-on-a-pincushion.uk.epub",
+     "size": 532933
+    },
+    {
+     "ext": "md",
+     "name": "mary-de-morgan-on-a-pincushion.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-de-morgan-on-a-pincushion-v1/mary-de-morgan-on-a-pincushion.uk.md",
+     "size": 402020
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У цій збірці Мері де Морган представляє сім історій, адаптованих зі старішої традиції казок, що містять як надприродні елементи, так і повчальний матеріал. Історії в цій збірці різноманітні за сюжетом і змістом: від питання марнославства в «Історії марнославної Ламорни» до критики індустріалізації в «Зіґфріда та Ганди».",
+    "Спочатку названа «На подушечці для голок та інші казки», це перша збірка літературних казок де Морган."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "mary-austin-the-land-of-little-rain",
    "version": 1,
