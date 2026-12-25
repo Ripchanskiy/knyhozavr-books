@@ -7406,6 +7406,15 @@
   "review": true,
   "tag": "margaret-oliphant-a-country-gentleman-and-his-fa-v1"
  },
+ "margaret-oliphant-hester": {
+  "bytes": 4629172,
+  "chapters": 46,
+  "date": "2026-12-25",
+  "fingerprint": "4f7c947cd0fd5c8f",
+  "rel": "margaret-oliphant/hester",
+  "review": true,
+  "tag": "margaret-oliphant-hester-v1"
+ },
  "margaret-oliphant-miss-marjoribanks": {
   "bytes": 4919145,
   "chapters": 53,
