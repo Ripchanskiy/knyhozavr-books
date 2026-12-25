@@ -6,33 +6,28 @@
    "id": "martin-andersen-nexo-pelle-the-conqueror-jessie",
    "title": "Pelle the Conqueror",
    "author": "Martin Andersen Nexø",
-   "percent": 76
+   "percent": 88
   },
   {
    "id": "mary-shelley-short-fiction",
    "title": "Short Fiction",
    "author": "Mary Shelley",
-   "percent": 49
+   "percent": 97
   },
   {
    "id": "mary-shelley-the-last-man",
    "title": "The Last Man",
    "author": "Mary Shelley",
-   "percent": 14
+   "percent": 71
   },
-  {
-   "id": "mary-wollstonecraft-a-vindication-of-the-rights",
-   "title": "A Vindication of the Rights of Woman",
-   "author": "Mary Wollstonecraft",
-   "percent": 1
-  }
- ],
- "next": [
   {
    "id": "mary-wollstonecraft-letters-written-during-a-sho",
    "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
-   "author": "Mary Wollstonecraft"
-  },
+   "author": "Mary Wollstonecraft",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "matthew-arnold-culture-and-anarchy",
    "title": "Culture and Anarchy",
@@ -177,8 +172,13 @@
    "id": "nella-larsen-quicksand",
    "title": "Quicksand",
    "author": "Nella Larsen"
+  },
+  {
+   "id": "nella-larsen-short-fiction",
+   "title": "Short Fiction",
+   "author": "Nella Larsen"
   }
  ],
- "waiting": 31,
- "generated_at": "2026-12-25T20:52:58+00:00"
+ "waiting": 30,
+ "generated_at": "2026-12-25T21:42:33+00:00"
 }
