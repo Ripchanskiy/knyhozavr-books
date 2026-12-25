@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T00:26:18+00:00",
+ "generated_at": "2026-12-25T01:16:44+00:00",
  "books": [
+  {
+   "id": "m-p-shiel-the-purple-cloud",
+   "version": 1,
+   "tag": "m-p-shiel-the-purple-cloud-v1",
+   "fingerprint": "54025804cf9712d7",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/m-p-shiel-the-purple-cloud-v1",
+   "date": "2026-12-25T01:16:44Z",
+   "title": "Фіолетова хмара",
+   "author": "М. П. Шайль",
+   "original": "M. P. Shiel. The Purple Cloud",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/m-p-shiel/the-purple-cloud",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/m-p-shiel-the-purple-cloud-v1/m-p-shiel-the-purple-cloud.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "m-p-shiel-the-purple-cloud.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/m-p-shiel-the-purple-cloud-v1/m-p-shiel-the-purple-cloud.uk.epub",
+     "size": 1053172
+    },
+    {
+     "ext": "md",
+     "name": "m-p-shiel-the-purple-cloud.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/m-p-shiel-the-purple-cloud-v1/m-p-shiel-the-purple-cloud.uk.md",
+     "size": 980455
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Адам Джефсон, оповідач роману «Пурпурова хмара», вступає до складу полярної експедиції після підозрілої смерті іншого члена команди. Джефсон і решта екіпажу «Бореала» сподіваються здобути багатомільйонний приз за першу експедицію, що досягне Північного полюса. Під час довгої подорожі Джефсон натрапляє на зловісну пурпурову хмару, яка перетворює його арктичну пригоду. Повернувшись, він бореться за виживання, особливо психологічно, у світі, що змінився до невпізнання.",
+    "Це електронне видання засноване на романі 1901 року, який є розширеною версією серіалізації 1901 року і віддається перевага науковцями над пізнішим виданням 1929 року, що містило зміни в мові. Це найвідоміший твір Шіла і один з перших прикладів апокаліптичного науково-фантастичного роману про «останню людину»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "m-e-braddon-the-cloven-foot",
    "version": 1,
