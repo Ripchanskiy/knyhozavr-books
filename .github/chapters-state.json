@@ -7442,6 +7442,15 @@
   "review": true,
   "tag": "margaret-oliphant-phoebe-junior-v1"
  },
+ "margaret-oliphant-salem-chapel": {
+  "bytes": 4017996,
+  "chapters": 43,
+  "date": "2026-12-25",
+  "fingerprint": "a30e25e5eddb14fa",
+  "rel": "margaret-oliphant/salem-chapel",
+  "review": true,
+  "tag": "margaret-oliphant-salem-chapel-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
