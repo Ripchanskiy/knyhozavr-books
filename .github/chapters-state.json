@@ -7694,6 +7694,15 @@
   "review": true,
   "tag": "mary-parker-follett-the-new-state-v1"
  },
+ "mary-roberts-rinehart-the-circular-staircase": {
+  "bytes": 2288336,
+  "chapters": 34,
+  "date": "2026-12-25",
+  "fingerprint": "67bdd0964f5299d7",
+  "rel": "mary-roberts-rinehart/the-circular-staircase",
+  "review": true,
+  "tag": "mary-roberts-rinehart-the-circular-staircase-v1"
+ },
  "mary-seacole-wonderful-adventures-of-mrs-seacole": {
   "bytes": 1654425,
   "chapters": 21,
