@@ -7559,6 +7559,15 @@
   "review": true,
   "tag": "mark-rutherford-the-revolution-in-tanners-lane-v1"
  },
+ "mark-twain-personal-recollections-of-joan-of-arc": {
+  "bytes": 5095975,
+  "chapters": 79,
+  "date": "2026-12-25",
+  "fingerprint": "6ae44e5d77f8a0d0",
+  "rel": "mark-twain/personal-recollections-of-joan-of-arc",
+  "review": true,
+  "tag": "mark-twain-personal-recollections-of-joan-of-arc-v1"
+ },
  "mark-twain-puddnhead-wilson": {
   "bytes": 1604031,
   "chapters": 23,
