@@ -7424,6 +7424,15 @@
   "review": true,
   "tag": "margaret-oliphant-miss-marjoribanks-v1"
  },
+ "margaret-oliphant-phoebe-junior": {
+  "bytes": 3939660,
+  "chapters": 45,
+  "date": "2026-12-25",
+  "fingerprint": "59014e768a6d76bd",
+  "rel": "margaret-oliphant/phoebe-junior",
+  "review": true,
+  "tag": "margaret-oliphant-phoebe-junior-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
