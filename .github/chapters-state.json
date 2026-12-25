@@ -7550,6 +7550,15 @@
   "review": true,
   "tag": "mark-rutherford-the-autobiography-of-mark-ruther-v1"
  },
+ "mark-rutherford-the-revolution-in-tanners-lane": {
+  "bytes": 2286375,
+  "chapters": 29,
+  "date": "2026-12-25",
+  "fingerprint": "74bc70156155cba2",
+  "rel": "mark-rutherford/the-revolution-in-tanners-lane",
+  "review": true,
+  "tag": "mark-rutherford-the-revolution-in-tanners-lane-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
