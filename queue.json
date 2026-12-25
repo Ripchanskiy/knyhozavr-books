@@ -6,33 +6,28 @@
    "id": "martin-andersen-nexo-pelle-the-conqueror-jessie",
    "title": "Pelle the Conqueror",
    "author": "Martin Andersen Nexø",
-   "percent": 9
+   "percent": 12
   },
   {
    "id": "mary-augusta-ward-lady-roses-daughter",
    "title": "Lady Rose’s Daughter",
    "author": "Mary Augusta Ward",
-   "percent": 17
-  },
-  {
-   "id": "mary-austin-the-land-of-little-rain",
-   "title": "The Land of Little Rain",
-   "author": "Mary Austin",
-   "percent": 49
+   "percent": 22
   },
   {
    "id": "mary-butts-armed-with-madness",
    "title": "Armed with Madness",
    "author": "Mary Butts",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 15
+  },
   {
    "id": "mary-de-morgan-on-a-pincushion",
    "title": "On a Pincushion",
-   "author": "Mary De Morgan"
-  },
+   "author": "Mary De Morgan",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "mary-de-morgan-the-necklace-of-princess-fiorimon",
    "title": "The Necklace of Princess Fiorimonde",
@@ -177,8 +172,13 @@
    "id": "may-sinclair-mary-olivier-a-life",
    "title": "Mary Olivier: A Life",
    "author": "May Sinclair"
+  },
+  {
+   "id": "metta-victor-the-dead-letter",
+   "title": "The Dead Letter",
+   "author": "Metta Victor"
   }
  ],
- "waiting": 42,
- "generated_at": "2026-12-25T16:34:59+00:00"
+ "waiting": 41,
+ "generated_at": "2026-12-25T16:44:44+00:00"
 }
