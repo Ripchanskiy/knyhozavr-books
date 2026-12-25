@@ -7325,6 +7325,15 @@
   "review": true,
   "tag": "m-e-braddon-the-trail-of-the-serpent-v1"
  },
+ "m-g-lewis-the-monk": {
+  "bytes": 2656201,
+  "chapters": 14,
+  "date": "2026-12-25",
+  "fingerprint": "233ee7bff1865baa",
+  "rel": "m-g-lewis/the-monk",
+  "review": true,
+  "tag": "m-g-lewis-the-monk-v1"
+ },
  "m-p-shiel-the-purple-cloud": {
   "bytes": 1657848,
   "chapters": 2,
