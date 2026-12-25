@@ -6,33 +6,28 @@
    "id": "marie-belloc-lowndes-the-chink-in-the-armour",
    "title": "The Chink in the Armour",
    "author": "Marie Belloc Lowndes",
-   "percent": 51
+   "percent": 67
   },
   {
    "id": "marie-belloc-lowndes-the-lodger",
    "title": "The Lodger",
    "author": "Marie Belloc Lowndes",
-   "percent": 59
+   "percent": 79
   },
   {
    "id": "marie-belloc-lowndes-the-story-of-ivy",
    "title": "The Story of Ivy",
    "author": "Marie Belloc Lowndes",
-   "percent": 48
+   "percent": 64
   },
-  {
-   "id": "mark-rutherford-mark-rutherfords-deliverance",
-   "title": "Mark Rutherford’s Deliverance",
-   "author": "Mark Rutherford",
-   "percent": 6
-  }
- ],
- "next": [
   {
    "id": "mark-rutherford-the-autobiography-of-mark-ruther",
    "title": "The Autobiography of Mark Rutherford",
-   "author": "Mark Rutherford"
-  },
+   "author": "Mark Rutherford",
+   "percent": 4
+  }
+ ],
+ "next": [
   {
    "id": "mark-rutherford-the-revolution-in-tanners-lane",
    "title": "The Revolution in Tanner’s Lane",
@@ -177,8 +172,13 @@
    "id": "maurice-leblanc-memoirs-of-arsene-lupin-alexande",
    "title": "Memoirs of Arsène Lupin",
    "author": "Maurice Leblanc"
+  },
+  {
+   "id": "maurice-leblanc-the-confessions-of-arsene-lupin",
+   "title": "The Confessions of Arsène Lupin",
+   "author": "Maurice Leblanc"
   }
  ],
- "waiting": 55,
- "generated_at": "2026-12-25T11:55:15+00:00"
+ "waiting": 54,
+ "generated_at": "2026-12-25T12:16:57+00:00"
 }
