@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T13:04:28+00:00",
+ "generated_at": "2026-12-25T13:49:56+00:00",
  "books": [
+  {
+   "id": "mark-rutherford-the-revolution-in-tanners-lane",
+   "version": 1,
+   "tag": "mark-rutherford-the-revolution-in-tanners-lane-v1",
+   "fingerprint": "74bc70156155cba2",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/mark-rutherford-the-revolution-in-tanners-lane-v1",
+   "date": "2026-12-25T13:49:55Z",
+   "title": "Революція на Таннер-Лейн",
+   "author": "Марк Ратерфорд",
+   "original": "Mark Rutherford. The Revolution in Tanner’s Lane",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Релігія"
+   ],
+   "source": "https://standardebooks.org/ebooks/mark-rutherford/the-revolution-in-tanners-lane",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mark-rutherford-the-revolution-in-tanners-lane-v1/mark-rutherford-the-revolution-in-tanners-lane.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "mark-rutherford-the-revolution-in-tanners-lane.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mark-rutherford-the-revolution-in-tanners-lane-v1/mark-rutherford-the-revolution-in-tanners-lane.uk.epub",
+     "size": 941969
+    },
+    {
+     "ext": "md",
+     "name": "mark-rutherford-the-revolution-in-tanners-lane.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mark-rutherford-the-revolution-in-tanners-lane-v1/mark-rutherford-the-revolution-in-tanners-lane.uk.md",
+     "size": 778866
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Рік 1814-й, і щойно одружений Захарія Коулман не знаходить собі місця. Як палкий дисидент, напруга в його глибоко вкорінених релігійних переконаннях виходить назовні. Як переконаний республіканець, його політичні зобов’язання втягують його в конфлікти. І хоча він прагне кохати свою молоду дружину, він починає боятися, що не зможе. Згодом Захарія бере участь у марші бланкетерів, що вирушив з Манчестера до Лондона 1817 року, але який швидко закінчився катастрофою. Сам Захарія тікає, і його життя назавжди змінюється.",
+    "Коли ця історія добігає кінця, оповідь переноситься на двадцять років уперед, до наступного покоління, і до сонної місцини Кауфолд, де знову віють вітри політичних і релігійних змін. Захарія, який тепер мешкає в Лондоні, має друзів у селі. Їхня історія починає перегукуватися з історією самого Захарії, хоч і в іншому масштабі, з іншими обрисами та наслідками.",
+    "«Революція на Таннерс-Лейн» — третій роман Марка Ратерфорда, псевдоніма Вільяма Гейла Вайта. Його письменницька кар’єра розвинулася досить пізно в житті: він опублікував свій перший роман у п’ятдесят років, працюючи парламентським репортером. Він видавав свої романи в такій таємниці, що навіть його родина не знала про них, — що й було його наміром, оскільки романи мали глибоко автобіографічний характер, і він не хотів пов’язувати свою художню творчість із сім’єю."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "marie-belloc-lowndes-the-story-of-ivy",
    "version": 1,
