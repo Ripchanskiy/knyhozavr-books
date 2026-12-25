@@ -7325,6 +7325,15 @@
   "review": true,
   "tag": "m-e-braddon-the-trail-of-the-serpent-v1"
  },
+ "m-p-shiel-the-purple-cloud": {
+  "bytes": 1657848,
+  "chapters": 2,
+  "date": "2026-12-25",
+  "fingerprint": "54025804cf9712d7",
+  "rel": "m-p-shiel/the-purple-cloud",
+  "review": true,
+  "tag": "m-p-shiel-the-purple-cloud-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
