@@ -7721,6 +7721,15 @@
   "review": true,
   "tag": "mary-seacole-wonderful-adventures-of-mrs-seacole-v1"
  },
+ "mary-shelley-short-fiction": {
+  "bytes": 3429533,
+  "chapters": 20,
+  "date": "2026-12-25",
+  "fingerprint": "4a91f64089400ce9",
+  "rel": "mary-shelley/short-fiction",
+  "review": true,
+  "tag": "mary-shelley-short-fiction-v1"
+ },
  "mary-wollstonecraft-a-vindication-of-the-rights": {
   "bytes": 1935357,
   "chapters": 16,
