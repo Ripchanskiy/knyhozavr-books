@@ -6,33 +6,28 @@
    "id": "mack-reynolds-short-fiction",
    "title": "Short Fiction",
    "author": "Mack Reynolds",
-   "percent": 90
-  },
-  {
-   "id": "margaret-oliphant-phoebe-junior",
-   "title": "Phoebe, Junior",
-   "author": "Margaret Oliphant",
-   "percent": 80
+   "percent": 95
   },
   {
    "id": "margaret-oliphant-salem-chapel",
    "title": "Salem Chapel",
    "author": "Margaret Oliphant",
-   "percent": 15
+   "percent": 45
   },
   {
    "id": "margaret-oliphant-the-ladies-lindores",
    "title": "The Ladies Lindores",
    "author": "Margaret Oliphant",
+   "percent": 18
+  },
+  {
+   "id": "margaret-oliphant-the-perpetual-curate",
+   "title": "The Perpetual Curate",
+   "author": "Margaret Oliphant",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "margaret-oliphant-the-perpetual-curate",
-   "title": "The Perpetual Curate",
-   "author": "Margaret Oliphant"
-  },
   {
    "id": "margaret-oliphant-the-rector-and-the-doctors-fam",
    "title": "The Rector and The Doctor’s Family",
@@ -177,8 +172,13 @@
    "id": "mary-seacole-wonderful-adventures-of-mrs-seacole",
    "title": "Wonderful Adventures of Mrs. Seacole in Many Lands",
    "author": "Mary Seacole"
+  },
+  {
+   "id": "mary-shelley-short-fiction",
+   "title": "Short Fiction",
+   "author": "Mary Shelley"
   }
  ],
- "waiting": 48,
- "generated_at": "2026-12-25T08:33:22+00:00"
+ "waiting": 63,
+ "generated_at": "2026-12-25T08:57:44+00:00"
 }
