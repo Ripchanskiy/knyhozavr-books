@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T22:08:29+00:00",
+ "generated_at": "2026-12-25T22:12:34+00:00",
  "books": [
+  {
+   "id": "matthew-arnold-culture-and-anarchy",
+   "version": 1,
+   "tag": "matthew-arnold-culture-and-anarchy-v1",
+   "fingerprint": "d603c29a970c539f",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/matthew-arnold-culture-and-anarchy-v1",
+   "date": "2026-12-25T22:12:32Z",
+   "title": "Культура й анархія",
+   "author": "Метью Арнольд",
+   "original": "Matthew Arnold. Culture and Anarchy",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/matthew-arnold/culture-and-anarchy",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/matthew-arnold-culture-and-anarchy-v1/matthew-arnold-culture-and-anarchy.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "matthew-arnold-culture-and-anarchy.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/matthew-arnold-culture-and-anarchy-v1/matthew-arnold-culture-and-anarchy.uk.epub",
+     "size": 644544
+    },
+    {
+     "ext": "md",
+     "name": "matthew-arnold-culture-and-anarchy.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/matthew-arnold-culture-and-anarchy-v1/matthew-arnold-culture-and-anarchy.uk.md",
+     "size": 649082
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У праці «Культура й анархія» Метью Арнольд окреслює, на його думку, основні вади різних класів британського суспільства: аристократи надто відірвані від основного суспільства; середній клас має енергію, але потребує витонченості; а робітничий клас не знає, чого хоче. Арнольд непокоїться, що демократична свобода перетвориться на анархію, і стверджує, що культуру — «найкраще з того, що було подумано й сказано» — необхідно розвивати в кожній людині, щоб досягти досконалості. Вирощування культури в такий спосіб забезпечить згуртованість, необхідну для збереження суспільства.",
+    "Арнольд вбачає колективну ідентичність народу в Державі, проте, як британський ліберал, здається, розуміє недовіру своїх співвітчизників до централізованої влади. Він залишає кожній людині право зазирнути в себе, бути добре поінформованою, розвивати ті речі, які принесуть «солодкість і світло», — його терміни для позначення краси та інтелекту. Він бачить кожен клас, зосереджений на певних «усталених уявленнях». Але замість того, щоб шукати «конкуруючий фетиш», який би замінив будь-яке хибне уявлення, суспільство має «спрямувати вільний і свіжий потік думок на все питання, що розглядається». Ці праці з’явилися в час великих політичних, соціальних, наукових і релігійних змін і мали на меті надати суспільству план, як пройти через усе це.",
+    "«Культура й анархія» вперше була опублікована як серія есе в журналі Cornhill Magazine, а потім зібрана в книгу 1869 року. Ця електронна книга базується на виданні 1925 року, яке по суті є третім виданням 1882 року."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "mary-shelley-the-last-man",
    "version": 1,
