@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T06:40:51+00:00",
+ "generated_at": "2026-12-25T07:03:04+00:00",
  "books": [
+  {
+   "id": "manly-wade-wellman-short-fiction",
+   "version": 1,
+   "tag": "manly-wade-wellman-short-fiction-v1",
+   "fingerprint": "2c4c56c6936776ab",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/manly-wade-wellman-short-fiction-v1",
+   "date": "2026-12-25T07:03:04Z",
+   "title": "Коротка проза",
+   "author": "Менлі Вейд Веллмен",
+   "original": "Manly Wade Wellman. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Наукова фантастика",
+    "Фентезі",
+    "Жахи"
+   ],
+   "source": "https://standardebooks.org/ebooks/manly-wade-wellman/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/manly-wade-wellman-short-fiction-v1/manly-wade-wellman-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "manly-wade-wellman-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/manly-wade-wellman-short-fiction-v1/manly-wade-wellman-short-fiction.uk.epub",
+     "size": 1348228
+    },
+    {
+     "ext": "md",
+     "name": "manly-wade-wellman-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/manly-wade-wellman-short-fiction-v1/manly-wade-wellman-short-fiction.uk.md",
+     "size": 2009709
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Менлі Вейд Веллмен був американським письменником, який писав у жанрах фентезі, жахів і наукової фантастики, багато публікуючись у популярних журналах свого часу. Він став відомим завдяки своїй «окультній детективній» прозі, в якій фігурували такі постійні персонажі, як суддя Персьювант і Джон Танстоун, а також історіями про Джона Баладника, дія яких відбувається в Аппалачах і базується на місцевому фольклорі.",
+    "Ця збірка здебільшого складається з оповідань, написаних для журналів «Weird Tales», «Comet» і «Planet Stories» у період між 1932 і 1958 роками, і охоплює роботи Веллмена в жанрах жахів і наукової фантастики. У ній ми знаходимо історії, в яких патруль часів Громадянської війни натрапляє на сільський сімейний культ; перші дослідники Венери виявляють, що нащадки людей живуть там уже століттями; дивний, харизматичний чоловік знаходить рукопис давно втраченої п’єси Байрона; а лос-анджелеський черевномовець відмовляється від свого партнера, лише щоб з’ясувати, що це рішення призводить до непередбачених наслідків."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "margaret-ayer-barnes-years-of-grace",
    "version": 1,
