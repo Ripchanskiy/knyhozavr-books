@@ -6,25 +6,25 @@
    "id": "margery-allingham-the-crime-at-black-dudley",
    "title": "The Crime at Black Dudley",
    "author": "Margery Allingham",
-   "percent": 46
+   "percent": 98
   },
   {
    "id": "marie-belloc-lowndes-the-chink-in-the-armour",
    "title": "The Chink in the Armour",
    "author": "Marie Belloc Lowndes",
-   "percent": 3
+   "percent": 49
   },
   {
    "id": "marie-belloc-lowndes-the-lodger",
    "title": "The Lodger",
    "author": "Marie Belloc Lowndes",
-   "percent": 2
+   "percent": 57
   },
   {
    "id": "marie-belloc-lowndes-the-story-of-ivy",
    "title": "The Story of Ivy",
    "author": "Marie Belloc Lowndes",
-   "percent": 0
+   "percent": 46
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 56,
- "generated_at": "2026-12-25T10:52:14+00:00"
+ "generated_at": "2026-12-25T11:52:18+00:00"
 }
