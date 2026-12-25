@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T01:58:48+00:00",
+ "generated_at": "2026-12-25T02:20:29+00:00",
  "books": [
+  {
+   "id": "m-r-james-short-fiction",
+   "version": 1,
+   "tag": "m-r-james-short-fiction-v1",
+   "fingerprint": "7977f8efbebd8a1c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/m-r-james-short-fiction-v1",
+   "date": "2026-12-25T02:20:29Z",
+   "title": "Коротка проза",
+   "author": "М. Р. Джеймс",
+   "original": "M. R. James. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Жахи",
+    "Оповідання"
+   ],
+   "source": "https://standardebooks.org/ebooks/m-r-james/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/m-r-james-short-fiction-v1/m-r-james-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "m-r-james-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/m-r-james-short-fiction-v1/m-r-james-short-fiction.uk.epub",
+     "size": 849980
+    },
+    {
+     "ext": "md",
+     "name": "m-r-james-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/m-r-james-short-fiction-v1/m-r-james-short-fiction.uk.md",
+     "size": 1440054
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Монтегю Роудс Джеймс був шанованим знавцем середньовічних рукописів та ранньої біблійної історії, але сьогодні його найбільше пам’ятають як автора оповідань про привидів. Його творчість високо цінували пізніші письменники жахів, від Говарда Лавкрафта до Стівена Кінга.",
+    "Типове оповідання Джеймса про привидів розповідає про вченого або джентльмена в європейському селі, який через власну цікавість, жадібність або просту невдачу переживає жахливу надприродну зустріч. Наприклад, в оповіданні «Ой, свисни, і я прийду до тебе, мій хлопчику» професор опиняється переслідуваним таємничою постаттю після того, як свиснув у свисток, знайдений у руїнах тамплієрської церкви, а в «Графі Магнусі» зацікавленість письменника таємничою і жорстокою постаттю призводить до жахливих наслідків. В інших оповіданнях вчений виступає антагоністом, як у «Втрачених серцях» та «Киданні рун», де вивчення надприродних ритуалів переходить у практику. Жах в оповіданнях Джеймса криється в їхній атмосфері та настрої, і вони досягають балансу в своїх надприродних елементах, не будучи ні надмірно описовими, ні надмірно розпливчастими.",
+    "До цієї збірки увійшли всі оповідання з його збірок «Примарні історії антиквара», «Ще примарних історій», «Тонкий привид та інші» та «Застереження цікавим та інші примарні історії»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "m-e-braddon-the-venetians",
    "version": 1,
