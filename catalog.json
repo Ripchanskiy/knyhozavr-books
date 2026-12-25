@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T12:40:14+00:00",
+ "generated_at": "2026-12-25T12:40:47+00:00",
  "books": [
+  {
+   "id": "mark-rutherford-the-autobiography-of-mark-ruther",
+   "version": 1,
+   "tag": "mark-rutherford-the-autobiography-of-mark-ruther-v1",
+   "fingerprint": "9e4ca497d4afa0fc",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/mark-rutherford-the-autobiography-of-mark-ruther-v1",
+   "date": "2026-12-25T12:40:47Z",
+   "title": "Автобіографія Марка Ратерфорда",
+   "author": "Марк Ратерфорд",
+   "original": "Mark Rutherford. The Autobiography of Mark Rutherford",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Релігія"
+   ],
+   "source": "https://standardebooks.org/ebooks/mark-rutherford/the-autobiography-of-mark-rutherford",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mark-rutherford-the-autobiography-of-mark-ruther-v1/mark-rutherford-the-autobiography-of-mark-ruther.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "mark-rutherford-the-autobiography-of-mark-ruther.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mark-rutherford-the-autobiography-of-mark-ruther-v1/mark-rutherford-the-autobiography-of-mark-ruther.uk.epub",
+     "size": 645757
+    },
+    {
+     "ext": "md",
+     "name": "mark-rutherford-the-autobiography-of-mark-ruther.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mark-rutherford-the-autobiography-of-mark-ruther-v1/mark-rutherford-the-autobiography-of-mark-ruther.uk.md",
+     "size": 404106
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Народившись у побожній нонконформістській родині в Мідлендсі, Марк Ратерфорд майже за звичкою готується до служіння в дисидентській церкві. Хоча зовні він не особливо побожний юнак, усе ж у його душі є глибина, яка спонукає його шукати сенс у своїх переконаннях. Коли він влаштовується на своє перше пасторське місце, Ратерфорд розуміє, що суті його віри замало, щоб підтримувати його публічне служіння. Досягнувши цієї кризи віри, він також доходить до критичної точки у стосунках з іншими людьми.",
+    "«Автобіографія» — перший роман Марка Ратерфорда, псевдоніма Вільяма Гейла Вайта. Окрім псевдоніма, «редактор» роману, Рубен Шапкотт, який нібито написав передмову та заключні абзаци, — витвір уяви Вайта. Навіть після того, як справжню особу автора роману було викрито, читачі продовжували розмірковувати, якими були стосунки між автором і персонажем, оскільки межу між ними важко розгледіти. Наскільки цей твір «автобіографії» є насправді художньою вигадкою, залишається відкритим питанням.",
+    "До 1908 року «Автобіографія» вже вважалася провідним прикладом того, що один есеїст назвав «автобіографікцією», або поєднанням автобіографії та художньої літератури, — влучна категорія для цієї історії, в якій так багато реального життя Вайта. Що ж до спадщини роману, то сучасник Вайта, Вільям Дін Говеллс, був глибоко вражений ним, хоча й спантеличений. «Ми ледь знаємо… чи називати [його] художнім твором», — писав він у журналі Harper’s Magazine, у той час, коли справжня особа автора ще не була відома. Відчуття Говеллса, що «читачі, які вміють думати й відчувати», будуть «глибоко зворушені» ним, залишається правдивим і понад століття потому."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "marie-belloc-lowndes-the-lodger",
    "version": 1,
