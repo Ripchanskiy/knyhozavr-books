@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T08:57:26+00:00",
+ "generated_at": "2026-12-25T09:23:06+00:00",
  "books": [
+  {
+   "id": "mack-reynolds-short-fiction",
+   "version": 1,
+   "tag": "mack-reynolds-short-fiction-v1",
+   "fingerprint": "c8c6f855c0e6e0fe",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/mack-reynolds-short-fiction-v1",
+   "date": "2026-12-25T09:23:06Z",
+   "title": "Коротка проза",
+   "author": "Мак Рейнольдс",
+   "original": "Mack Reynolds. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика",
+    "Оповідання",
+    "Дитяча література",
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/mack-reynolds/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mack-reynolds-short-fiction-v1/mack-reynolds-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "mack-reynolds-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mack-reynolds-short-fiction-v1/mack-reynolds-short-fiction.uk.epub",
+     "size": 1461103
+    },
+    {
+     "ext": "md",
+     "name": "mack-reynolds-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mack-reynolds-short-fiction-v1/mack-reynolds-short-fiction.uk.md",
+     "size": 2988082
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Даллас Маккорд «Мак» Рейнольдс був американським письменником-фантастом, автором майже двохсот оповідань і новел, постійним дописувачем усіх основних журналів наукової фантастики та фентезі, який видав десятки науково-фантастичних романів. Він розпочав свою письменницьку кар’єру наприкінці 1940-х років. Його творчість зосереджувалася на дослідженні та оскарженні як соціально-економічних тем того часу, так і наслідків холодної війни, що вирувала протягом усієї його кар’єри. Як вдумливий автор спекулятивної фантастики, багато передбачень Мака Рейнольдса збулися, зокрема економіка кредитних карток, дистанційна війна та всесвітня комп’ютерна мережа. Його роздуми про наслідки як радянської, так і західної політичної та економічної систем досі надзвичайно актуальні.",
+    "Ця збірка містить оповідання, які були опубліковані в журналах «Analog», «Astounding Science Fiction», «Amazing Stories» та інших. Розташовані в порядку дати першої публікації, вони варіюються від шпигунських пригод до найвищого вираження корпоративної війни та від дуже короткого оповідання обсягом 1000 слів до повноцінних новел."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "margaret-oliphant-phoebe-junior",
    "version": 1,
