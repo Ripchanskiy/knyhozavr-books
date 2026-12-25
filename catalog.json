@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T20:41:07+00:00",
+ "generated_at": "2026-12-25T20:52:43+00:00",
  "books": [
+  {
+   "id": "mary-roberts-rinehart-the-man-in-lower-ten",
+   "version": 1,
+   "tag": "mary-roberts-rinehart-the-man-in-lower-ten-v1",
+   "fingerprint": "495d758a6a7f349d",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/mary-roberts-rinehart-the-man-in-lower-ten-v1",
+   "date": "2026-12-25T20:52:43Z",
+   "title": "Людина з нижньої десятки",
+   "author": "Мері Робертс Райнгарт",
+   "original": "Mary Roberts Rinehart. The Man in Lower Ten",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив",
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/mary-roberts-rinehart/the-man-in-lower-ten",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-roberts-rinehart-the-man-in-lower-ten-v1/mary-roberts-rinehart-the-man-in-lower-ten.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "mary-roberts-rinehart-the-man-in-lower-ten.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-roberts-rinehart-the-man-in-lower-ten-v1/mary-roberts-rinehart-the-man-in-lower-ten.uk.epub",
+     "size": 1082950
+    },
+    {
+     "ext": "md",
+     "name": "mary-roberts-rinehart-the-man-in-lower-ten.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-roberts-rinehart-the-man-in-lower-ten-v1/mary-roberts-rinehart-the-man-in-lower-ten.uk.md",
+     "size": 620595
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Лоуренс Блейклі приїхав до Піттсбурга, щоб отримати свідчення багатого промисловця Джона Ґілмора, головного свідка обвинувачення у справі про підробку, тим часом як його юридичний партнер Річі Макнайт відвідує свою наречену в її будинку в Річмонді. Те, що мало бути стандартною юридичною процедурою, щоб допомогти забезпечити обвинувальний вирок на їхню користь, натомість стає початком великого нещастя для Блейклі.",
+    "Після того, як його змусили спати на порожній койці, виявивши п’яного на тій, за яку він заплатив, Блейклі прокидається і розуміє, що всі його речі зникли. Пошуки викрадених доказів ще більше ускладнюються, коли знаходять бездиханне тіло, а Блейклі, у чиєму володінні загадковим чином опиняється знаряддя вбивства, стає головним підозрюваним.",
+    "Блейклі доводиться з’ясувати, як заплутана мережа підказок, що оточує вбивство, прекрасна, але загадкова жінка зі знайомим обличчям і, здавалося б, не пов’язана з цим юридична справа, пов’язані з його скрутним становищем.",
+    "Опублікований у 1909 році, «Людина в нижній десятій» був одним із перших американських детективних романів і миттєвим бестселером, що сприяло утвердженню пасажирських потягів як придатного місця дії для детективних історій."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "mary-roberts-rinehart-the-circular-staircase",
    "version": 1,
