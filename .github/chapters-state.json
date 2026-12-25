@@ -7694,6 +7694,15 @@
   "review": true,
   "tag": "mary-parker-follett-the-new-state-v1"
  },
+ "mary-seacole-wonderful-adventures-of-mrs-seacole": {
+  "bytes": 1654425,
+  "chapters": 21,
+  "date": "2026-12-25",
+  "fingerprint": "483500cb4e6fa02f",
+  "rel": "mary-seacole/wonderful-adventures-of-mrs-seacole-in-many-lands",
+  "review": true,
+  "tag": "mary-seacole-wonderful-adventures-of-mrs-seacole-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
