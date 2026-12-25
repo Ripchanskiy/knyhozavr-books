@@ -7748,6 +7748,15 @@
   "review": true,
   "tag": "mary-wollstonecraft-a-vindication-of-the-rights-v1"
  },
+ "matthew-arnold-culture-and-anarchy": {
+  "bytes": 1368286,
+  "chapters": 10,
+  "date": "2026-12-25",
+  "fingerprint": "d603c29a970c539f",
+  "rel": "matthew-arnold/culture-and-anarchy",
+  "review": true,
+  "tag": "matthew-arnold-culture-and-anarchy-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
