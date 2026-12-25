@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T12:40:47+00:00",
+ "generated_at": "2026-12-25T13:00:40+00:00",
  "books": [
+  {
+   "id": "marie-belloc-lowndes-the-chink-in-the-armour",
+   "version": 1,
+   "tag": "marie-belloc-lowndes-the-chink-in-the-armour-v1",
+   "fingerprint": "1b4650e768e0505f",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/marie-belloc-lowndes-the-chink-in-the-armour-v1",
+   "date": "2026-12-25T13:00:40Z",
+   "title": "Щілина в обладунках",
+   "author": "Марі Беллок Лаундес",
+   "original": "Marie Belloc Lowndes. The Chink in the Armour",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/marie-belloc-lowndes/the-chink-in-the-armour",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/marie-belloc-lowndes-the-chink-in-the-armour-v1/marie-belloc-lowndes-the-chink-in-the-armour.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "marie-belloc-lowndes-the-chink-in-the-armour.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/marie-belloc-lowndes-the-chink-in-the-armour-v1/marie-belloc-lowndes-the-chink-in-the-armour.uk.epub",
+     "size": 819851
+    },
+    {
+     "ext": "md",
+     "name": "marie-belloc-lowndes-the-chink-in-the-armour.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/marie-belloc-lowndes-the-chink-in-the-armour-v1/marie-belloc-lowndes-the-chink-in-the-armour.uk.md",
+     "size": 831335
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Сільвія Бейлі, вродлива молода вдова, та її подруга Анна відвідують у Парижі ворожку й отримують зловісні попередження: Анні пророкують неймовірну смугу удачі в азартних іграх, але невдовзі й смерть, а Сільвії — зустріч із великим коханням, але й те, що її задушить її ж улюблений перловий ланцюжок, надзвичайно цінна річ, яку вона придбала всупереч порадам свого адвоката, витративши значну частину спадку, залишеного покійним чоловіком. Ворожка благає їх не покидати Париж найближчим часом, і, тим паче, не разом, але, проігнорувавши пораду, вони вирушають до мальовничого містечка Лаквіль. Там вони починають грати в баккара та знайомляться з місцевими мешканцями, аж поки таємниче зникнення не викликає тривожних запитань.",
+    "Цей моторошний детектив — перший із романів Марі Беллок Лаундес, який було екранізовано, і він демонструє її розуміння внутрішнього світу жінок, психології гравця та тривожного досвіду мовчазного переслідування."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "mark-rutherford-the-autobiography-of-mark-ruther",
    "version": 1,
