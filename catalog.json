@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T10:51:57+00:00",
+ "generated_at": "2026-12-25T11:54:53+00:00",
  "books": [
+  {
+   "id": "margery-allingham-the-crime-at-black-dudley",
+   "version": 1,
+   "tag": "margery-allingham-the-crime-at-black-dudley-v1",
+   "fingerprint": "7709d1b03d5ef1e0",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/margery-allingham-the-crime-at-black-dudley-v1",
+   "date": "2026-12-25T11:54:52Z",
+   "title": "Злочин у Блек-Дудлі",
+   "author": "Марджері Аллінгем",
+   "original": "Margery Allingham. The Crime at Black Dudley",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/margery-allingham/the-crime-at-black-dudley",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/margery-allingham-the-crime-at-black-dudley-v1/margery-allingham-the-crime-at-black-dudley.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "margery-allingham-the-crime-at-black-dudley.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/margery-allingham-the-crime-at-black-dudley-v1/margery-allingham-the-crime-at-black-dudley.uk.epub",
+     "size": 869691
+    },
+    {
+     "ext": "md",
+     "name": "margery-allingham-the-crime-at-black-dudley.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/margery-allingham-the-crime-at-black-dudley-v1/margery-allingham-the-crime-at-black-dudley.uk.md",
+     "size": 661901
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Джорджа Аббершо запрошено на вечірку до похмурого старого англійського маєтку друга, разом із кількома знайомими, кількома незнайомими та однією людиною, до якої він відчуває симпатію. Підозріла смерть змушує Джорджа визначити, кому можна довіряти, а кому ні, зокрема й окулярику на ім’я Альберт Кемпіон, який, здається, з’явився на вечірці непроханим. Коли ситуація різко погіршується, Джордж і решта гостей змушені об’єднатися, щоб спробувати виплутатися з дедалі небезпечнішої ситуації.",
+    "Хоча тут Альберт Кемпіон лише другорядний персонаж, він стане головним героєм ще шістнадцяти романів і понад двадцяти оповідань, що сприятиме визнанню Марджері Аллінґем однією з чотирьох «королев кримінального жанру», поряд з Агатою Крісті, Дороті Сейерс і Найо Марш."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "maria-edgeworth-castle-rackrent",
    "version": 1,
