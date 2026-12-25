@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T03:44:15+00:00",
+ "generated_at": "2026-12-25T04:00:49+00:00",
  "books": [
+  {
+   "id": "margaret-cavendish-the-blazing-world",
+   "version": 1,
+   "tag": "margaret-cavendish-the-blazing-world-v1",
+   "fingerprint": "6b05b9e9bebf13fa",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/margaret-cavendish-the-blazing-world-v1",
+   "date": "2026-12-25T04:00:49Z",
+   "title": "Палаючий світ",
+   "author": "Маргарет Кавендіш",
+   "original": "Margaret Cavendish. The Blazing World",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/margaret-cavendish/the-blazing-world",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/margaret-cavendish-the-blazing-world-v1/margaret-cavendish-the-blazing-world.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "margaret-cavendish-the-blazing-world.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/margaret-cavendish-the-blazing-world-v1/margaret-cavendish-the-blazing-world.uk.epub",
+     "size": 568458
+    },
+    {
+     "ext": "md",
+     "name": "margaret-cavendish-the-blazing-world.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/margaret-cavendish-the-blazing-world-v1/margaret-cavendish-the-blazing-world.uk.md",
+     "size": 397810
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Молоду леді викрадає море і переносить у новий світ, де палаючі зорі роблять ніч такою ж ясною, як день. Вона виходить заміж за імператора цього світу, стаючи імператрицею, і, консультуючись з багатьма істотами та безтілесними духами, розмірковує про сучасні наукові та філософські теми.",
+    "У творі висловлюється думка, що суспільство з єдиною мовою та релігією може бути впорядкованим під правлінням доброзичливого монарха. Маргарет Кавендіш, герцогиня Ньюкаслська, бере участь у цій історії, надаючи поради та показуючи імператриці свій власний світ.",
+    "«Палаючий світ» було написано 1666 року, через кілька років після реставрації британської монархії. Завдяки фантастичному антуражу, ця книга вважається одним із перших провісників жанру наукової фантастики."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "mahatma-gandhi-the-story-of-my-experiments-with",
    "version": 1,
