@@ -7325,6 +7325,15 @@
   "review": true,
   "tag": "m-e-braddon-the-trail-of-the-serpent-v1"
  },
+ "m-e-braddon-the-venetians": {
+  "bytes": 3749057,
+  "chapters": 33,
+  "date": "2026-12-25",
+  "fingerprint": "4f6de4a68ccb988c",
+  "rel": "m-e-braddon/the-venetians",
+  "review": true,
+  "tag": "m-e-braddon-the-venetians-v1"
+ },
  "m-g-lewis-the-monk": {
   "bytes": 2656201,
   "chapters": 14,
