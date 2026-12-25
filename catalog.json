@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T06:01:48+00:00",
+ "generated_at": "2026-12-25T06:40:51+00:00",
  "books": [
+  {
+   "id": "margaret-ayer-barnes-years-of-grace",
+   "version": 1,
+   "tag": "margaret-ayer-barnes-years-of-grace-v1",
+   "fingerprint": "9271b860fd3c010b",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/margaret-ayer-barnes-years-of-grace-v1",
+   "date": "2026-12-25T06:40:51Z",
+   "title": "Роки благодаті",
+   "author": "Маргарет Ейєр Барнс",
+   "original": "Margaret Ayer Barnes. Years of Grace",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/margaret-ayer-barnes/years-of-grace",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/margaret-ayer-barnes-years-of-grace-v1/margaret-ayer-barnes-years-of-grace.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "margaret-ayer-barnes-years-of-grace.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/margaret-ayer-barnes-years-of-grace-v1/margaret-ayer-barnes-years-of-grace.uk.epub",
+     "size": 1239825
+    },
+    {
+     "ext": "md",
+     "name": "margaret-ayer-barnes-years-of-grace.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/margaret-ayer-barnes-years-of-grace-v1/margaret-ayer-barnes-years-of-grace.uk.md",
+     "size": 1697225
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Молода Джейн Ворд — юна дочка родини вищого середнього класу, яка живе в Чикаго наприкінці XIX століття. Вона насолоджується комфортним вікторіанським вихованням, цілком просякнутим мораллю та цінностями тієї епохи.",
+    "«Роки благодаті» розповідають про те, як Джейн дорослішає, закохується, навчається в університеті, а згодом влаштовується й заводить власну родину. У глибині душі Джейн — цілком поміркована, консервативна домосідка: не така амбітна й схильна до ризику, як її подруги, а скоріше віддає перевагу дотриманню традиційних сімейних цінностей, у яких її виховали. Хоча вона інколи тужить за космополітичним, романтичним життям, яке могло б у неї бути, вона знаходить задоволення у своїй родині та радості, яку вона приносить.",
+    "З плином років Джейн намагається змиритися з тим, як поводиться наступне покоління. Перша світова війна приносить трагедію, а настання епохи джазу змінює спосіб життя й кохання молодих людей так, що Джейн просто не може цього зрозуміти. У такий спосіб вона стає символом минулого способу життя. Джейн, і, отже, її предки, що сягають багатьох поколінь, йшли на компроміси в житті, але навчилися задовольнятися тим, чого досягли; але чи справді егоїстичний, розкішний стиль життя наступного покоління веде до щастя?"
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "margaret-oliphant-a-country-gentleman-and-his-fa",
    "version": 1,
