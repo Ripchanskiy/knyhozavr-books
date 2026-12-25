@@ -7613,6 +7613,15 @@
   "review": true,
   "tag": "marmaduke-pickthall-said-the-fisherman-v1"
  },
+ "marmaduke-pickthall-veiled-women": {
+  "bytes": 2514100,
+  "chapters": 40,
+  "date": "2026-12-25",
+  "fingerprint": "a1e38688b5fd2356",
+  "rel": "marmaduke-pickthall/veiled-women",
+  "review": true,
+  "tag": "marmaduke-pickthall-veiled-women-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
