@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "martin-andersen-nexo-pelle-the-conqueror-jessie",
-   "title": "Pelle the Conqueror",
-   "author": "Martin Andersen Nexø",
-   "percent": 96
-  },
-  {
    "id": "matthew-henson-a-negro-explorer-at-the-north-pol",
    "title": "A Negro Explorer at the North Pole",
    "author": "Matthew Henson",
-   "percent": 16
+   "percent": 57
   },
   {
    "id": "maurice-leblanc-813-alexander-teixeira-de-mattos",
    "title": "813",
    "author": "Maurice Leblanc",
-   "percent": 1
+   "percent": 7
   },
   {
    "id": "maurice-leblanc-arsene-lupin-versus-herlock-shol",
    "title": "Arsène Lupin Versus Herlock Sholmes",
    "author": "Maurice Leblanc",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 12
+  },
   {
    "id": "maurice-leblanc-memoirs-of-arsene-lupin-alexande",
    "title": "Memoirs of Arsène Lupin",
-   "author": "Maurice Leblanc"
-  },
+   "author": "Maurice Leblanc",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "maurice-leblanc-the-confessions-of-arsene-lupin",
    "title": "The Confessions of Arsène Lupin",
@@ -159,6 +154,6 @@
    "author": "Nella Larsen"
   }
  ],
- "waiting": 26,
- "generated_at": "2026-12-25T22:13:49+00:00"
+ "waiting": 25,
+ "generated_at": "2026-12-25T22:29:26+00:00"
 }
