@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T13:57:38+00:00",
+ "generated_at": "2026-12-25T14:57:44+00:00",
  "books": [
+  {
+   "id": "mark-twain-roughing-it",
+   "version": 1,
+   "tag": "mark-twain-roughing-it-v1",
+   "fingerprint": "928c9448891de697",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/mark-twain-roughing-it-v1",
+   "date": "2026-12-25T14:57:43Z",
+   "title": "Життя на Дикому Заході",
+   "author": "Марк Твен",
+   "original": "Mark Twain. Roughing It",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/mark-twain/roughing-it",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mark-twain-roughing-it-v1/mark-twain-roughing-it.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "mark-twain-roughing-it.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mark-twain-roughing-it-v1/mark-twain-roughing-it.uk.epub",
+     "size": 1023638
+    },
+    {
+     "ext": "md",
+     "name": "mark-twain-roughing-it.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mark-twain-roughing-it-v1/mark-twain-roughing-it.uk.md",
+     "size": 1571982
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Коли Оріона Клеменса призначають секретарем Невадської території, його брат Самуель Клеменс, більш відомий під псевдонімом Марк Твен, приєднується до нього в подорожі на Захід. Разом із їхнім надзвичайно важливим шестифунтовим «Нескороченим словником» вони вирушають до Невади в шестикінній поштовій кареті й, звісно, потрапляють у всілякі халепи.",
+    "У «Житті на Дикому Заході» Твен поєднує чудові описи ідилічного ландшафту Заходу зі своїм тепер уже фірмовим почуттям гумору. Він бере участь у лихоманці видобутку срібла та золота, починає кар’єру письменника, працюючи в різних газетах і журналах, відвідує мормонів у Солт-Лейк-Сіті й навіть дістається Гаваїв, які тоді ще називали Сандвічевими островами.",
+    "«Життя на Дикому Заході» було написано як приквел до його ранішого дорожнього нарису «Простаки за кордоном»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "mark-twain-puddnhead-wilson",
    "version": 1,
