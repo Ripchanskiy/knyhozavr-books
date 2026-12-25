@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "margaret-oliphant-salem-chapel",
-   "title": "Salem Chapel",
-   "author": "Margaret Oliphant",
-   "percent": 75
-  },
-  {
    "id": "margaret-oliphant-the-ladies-lindores",
    "title": "The Ladies Lindores",
    "author": "Margaret Oliphant",
-   "percent": 37
+   "percent": 54
   },
   {
    "id": "margaret-oliphant-the-perpetual-curate",
    "title": "The Perpetual Curate",
    "author": "Margaret Oliphant",
-   "percent": 27
+   "percent": 51
   },
   {
    "id": "margaret-oliphant-the-rector-and-the-doctors-fam",
    "title": "The Rector and The Doctor’s Family",
    "author": "Margaret Oliphant",
-   "percent": 4
-  }
- ],
- "next": [
+   "percent": 68
+  },
   {
    "id": "margaret-wilson-the-able-mclaughlins",
    "title": "The Able McLaughlins",
-   "author": "Margaret Wilson"
-  },
+   "author": "Margaret Wilson",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "margery-allingham-the-crime-at-black-dudley",
    "title": "The Crime at Black Dudley",
@@ -177,8 +172,13 @@
    "id": "mary-shelley-the-last-man",
    "title": "The Last Man",
    "author": "Mary Shelley"
+  },
+  {
+   "id": "mary-wollstonecraft-a-vindication-of-the-rights",
+   "title": "A Vindication of the Rights of Woman",
+   "author": "Mary Wollstonecraft"
   }
  ],
- "waiting": 62,
- "generated_at": "2026-12-25T09:23:24+00:00"
+ "waiting": 61,
+ "generated_at": "2026-12-25T09:46:56+00:00"
 }
