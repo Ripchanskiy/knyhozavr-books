@@ -7352,6 +7352,15 @@
   "review": true,
   "tag": "m-p-shiel-the-purple-cloud-v1"
  },
+ "m-r-james-short-fiction": {
+  "bytes": 3306757,
+  "chapters": 27,
+  "date": "2026-12-25",
+  "fingerprint": "7977f8efbebd8a1c",
+  "rel": "m-r-james/short-fiction",
+  "review": true,
+  "tag": "m-r-james-short-fiction-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
