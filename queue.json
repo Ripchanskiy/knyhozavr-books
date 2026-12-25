@@ -6,33 +6,28 @@
    "id": "martin-andersen-nexo-pelle-the-conqueror-jessie",
    "title": "Pelle the Conqueror",
    "author": "Martin Andersen Nexø",
-   "percent": 12
+   "percent": 25
   },
   {
    "id": "mary-augusta-ward-lady-roses-daughter",
    "title": "Lady Rose’s Daughter",
    "author": "Mary Augusta Ward",
-   "percent": 22
+   "percent": 49
   },
   {
    "id": "mary-butts-armed-with-madness",
    "title": "Armed with Madness",
    "author": "Mary Butts",
-   "percent": 15
+   "percent": 87
   },
   {
-   "id": "mary-de-morgan-on-a-pincushion",
-   "title": "On a Pincushion",
+   "id": "mary-de-morgan-the-necklace-of-princess-fiorimon",
+   "title": "The Necklace of Princess Fiorimonde",
    "author": "Mary De Morgan",
    "percent": 2
   }
  ],
  "next": [
-  {
-   "id": "mary-de-morgan-the-necklace-of-princess-fiorimon",
-   "title": "The Necklace of Princess Fiorimonde",
-   "author": "Mary De Morgan"
-  },
   {
    "id": "mary-de-morgan-the-windfairies",
    "title": "The Windfairies",
@@ -177,8 +172,13 @@
    "id": "metta-victor-the-dead-letter",
    "title": "The Dead Letter",
    "author": "Metta Victor"
+  },
+  {
+   "id": "michael-arlen-the-green-hat",
+   "title": "The Green Hat",
+   "author": "Michael Arlen"
   }
  ],
- "waiting": 41,
- "generated_at": "2026-12-25T16:44:44+00:00"
+ "waiting": 40,
+ "generated_at": "2026-12-25T17:35:30+00:00"
 }
