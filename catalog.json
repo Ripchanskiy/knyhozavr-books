@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T04:00:49+00:00",
+ "generated_at": "2026-12-25T06:01:48+00:00",
  "books": [
+  {
+   "id": "margaret-oliphant-a-country-gentleman-and-his-fa",
+   "version": 1,
+   "tag": "margaret-oliphant-a-country-gentleman-and-his-fa-v1",
+   "fingerprint": "dd0eeb26005e29ab",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/margaret-oliphant-a-country-gentleman-and-his-fa-v1",
+   "date": "2026-12-25T06:01:47Z",
+   "title": "Джентльмен із провінції та його родина",
+   "author": "Маргарет Оліфант",
+   "original": "Margaret Oliphant. A Country Gentleman and His Family",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/margaret-oliphant/a-country-gentleman-and-his-family",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/margaret-oliphant-a-country-gentleman-and-his-fa-v1/margaret-oliphant-a-country-gentleman-and-his-fa.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "margaret-oliphant-a-country-gentleman-and-his-fa.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/margaret-oliphant-a-country-gentleman-and-his-fa-v1/margaret-oliphant-a-country-gentleman-and-his-fa.uk.epub",
+     "size": 1006970
+    },
+    {
+     "ext": "md",
+     "name": "margaret-oliphant-a-country-gentleman-and-his-fa.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/margaret-oliphant-a-country-gentleman-and-his-fa-v1/margaret-oliphant-a-country-gentleman-and-his-fa.uk.md",
+     "size": 1528251
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Коли Тео Воррендер вступає до Оксфорда, від нього чекають великих успіхів, але його перспективи тьмяніють, бо він зухвало вважає, що його власні, оригінальні вибори для читання кращі за настанови викладача. Утім, його навчання обривається, коли його викликають додому на останні хвилини життя старого батька. Горе зустрічається з трагедією, коли молодого лорда Маркланда вбивають після відвідин похорону, залишивши по собі вродливу молоду вдову та їхнього кмітливого сина, Джефа.",
+    "Ці інгредієнти запускають у дію дивовижний роман, який, здається, не має центрального сюжету. Історія Тео — це просто відправна точка для дослідження характеру та вибору тих, хто входить до його родини та соціального кола в цей момент змін. Мати Тео, тепер жінка середнього віку, вдова, страждала від нудьги спокійного існування свого старого чоловіка, тоді як його старші сестри вже досягли віку, коли від них очікують одруження та управління власними господарствами.",
+    "У творчості Маргарет Оліфант є багатство побутової мудрості та досвіду, яке виходить за межі того, що притаманне її більш відомим сучасникам. Змарновані дарування власних синів, які розбили її надії, сприяють її гострому, безжальному опису розвитку Тео, а її багаторічний досвід вдівства додає глибини зображенню середнього віку місіс Воррендер і дилемам, з якими стикається юна леді Маркланд. Незвично, але хлопчик Джеф відіграє важливу роль в історії: його дивацтва, надії та надприродна мудрість роблять його переконливим образом дитини, чий світ трансформується поза її контролем і розумінням.",
+    "У «Джентльмені з провінції та його родині» уява та бачення Оліфант вражаюче розширюють її власний досвід у її наративному мистецтві. Вона навіть має пророчий аспект, враховуючи дофрейдистські психологічні ситуації, які вона зображує (разом із тим, що сьогодні назвали б нарцисизмом і газлайтингом), і моральні виклики, з якими стикаються її персонажі."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "margaret-cavendish-the-blazing-world",
    "version": 1,
