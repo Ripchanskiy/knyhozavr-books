@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T18:19:55+00:00",
+ "generated_at": "2026-12-25T19:12:13+00:00",
  "books": [
+  {
+   "id": "mary-augusta-ward-lady-roses-daughter",
+   "version": 1,
+   "tag": "mary-augusta-ward-lady-roses-daughter-v1",
+   "fingerprint": "caa0d0785f440f1d",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/mary-augusta-ward-lady-roses-daughter-v1",
+   "date": "2026-12-25T19:12:13Z",
+   "title": "Дочка леді Роуз",
+   "author": "Мері Оґюста Ворд",
+   "original": "Mary Augusta Ward. Lady Rose’s Daughter",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/mary-augusta-ward/lady-roses-daughter",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-augusta-ward-lady-roses-daughter-v1/mary-augusta-ward-lady-roses-daughter.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "mary-augusta-ward-lady-roses-daughter.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-augusta-ward-lady-roses-daughter-v1/mary-augusta-ward-lady-roses-daughter.uk.epub",
+     "size": 797839
+    },
+    {
+     "ext": "md",
+     "name": "mary-augusta-ward-lady-roses-daughter.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-augusta-ward-lady-roses-daughter-v1/mary-augusta-ward-lady-roses-daughter.uk.md",
+     "size": 1265739
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Мадемуазель Жулі Ле Бретон — складна, розумна, амбітна жінка, яка таємно плете інтриги, щоб просунути кар’єру чоловіка, якого кохає, — але який заручений з її кузиною. Вона бунтує проти підлеглого становища, яке змушена займати в суспільстві, і приховує своє незаконнонародження, замовчуючи про своїх вигнанців-батьків.",
+    "Вона знову й знову відхиляє пропозиції стійкого інтелектуала, який бореться проти своєї аристократичної спадщини, хоча такий шлюб відновив би її законне місце в суспільстві. Чи зможе пристрасна, імпульсивна вдача Жулі вгамуватися, коли розгортаються бурхливі події?",
+    "Спочатку публікувалася частинами в журналі Harper’s Magazine, «Донька леді Роуз» стала найпродаванішим романом 1903 року."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "mary-de-morgan-the-windfairies",
    "version": 1,
