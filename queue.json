@@ -6,33 +6,28 @@
    "id": "martin-andersen-nexo-pelle-the-conqueror-jessie",
    "title": "Pelle the Conqueror",
    "author": "Martin Andersen Nexø",
-   "percent": 54
+   "percent": 63
   },
   {
    "id": "mary-roberts-rinehart-the-circular-staircase",
    "title": "The Circular Staircase",
    "author": "Mary Roberts Rinehart",
-   "percent": 21
+   "percent": 59
   },
   {
    "id": "mary-roberts-rinehart-the-man-in-lower-ten",
    "title": "The Man in Lower Ten",
    "author": "Mary Roberts Rinehart",
-   "percent": 11
+   "percent": 47
   },
-  {
-   "id": "mary-seacole-wonderful-adventures-of-mrs-seacole",
-   "title": "Wonderful Adventures of Mrs. Seacole in Many Lands",
-   "author": "Mary Seacole",
-   "percent": 2
-  }
- ],
- "next": [
   {
    "id": "mary-shelley-short-fiction",
    "title": "Short Fiction",
-   "author": "Mary Shelley"
-  },
+   "author": "Mary Shelley",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "mary-shelley-the-last-man",
    "title": "The Last Man",
@@ -177,8 +172,13 @@
    "id": "nathaniel-hawthorne-the-blithedale-romance",
    "title": "The Blithedale Romance",
    "author": "Nathaniel Hawthorne"
+  },
+  {
+   "id": "nathaniel-hawthorne-the-house-of-the-seven-gable",
+   "title": "The House of the Seven Gables",
+   "author": "Nathaniel Hawthorne"
   }
  ],
- "waiting": 34,
- "generated_at": "2026-12-25T19:30:04+00:00"
+ "waiting": 33,
+ "generated_at": "2026-12-25T20:04:00+00:00"
 }
