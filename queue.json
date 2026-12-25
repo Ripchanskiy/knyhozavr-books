@@ -6,33 +6,28 @@
    "id": "martin-andersen-nexo-pelle-the-conqueror-jessie",
    "title": "Pelle the Conqueror",
    "author": "Martin Andersen Nexø",
-   "percent": 34
+   "percent": 36
   },
   {
    "id": "mary-augusta-ward-lady-roses-daughter",
    "title": "Lady Rose’s Daughter",
    "author": "Mary Augusta Ward",
-   "percent": 68
-  },
-  {
-   "id": "mary-de-morgan-the-windfairies",
-   "title": "The Windfairies",
-   "author": "Mary De Morgan",
-   "percent": 80
+   "percent": 73
   },
   {
    "id": "mary-p-hamlin-george-arliss-hamilton",
    "title": "Hamilton",
    "author": "Mary P. Hamlin, George Arliss",
+   "percent": 11
+  },
+  {
+   "id": "mary-parker-follett-the-new-state",
+   "title": "The New State",
+   "author": "Mary Parker Follett",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "mary-parker-follett-the-new-state",
-   "title": "The New State",
-   "author": "Mary Parker Follett"
-  },
   {
    "id": "mary-roberts-rinehart-the-circular-staircase",
    "title": "The Circular Staircase",
@@ -177,8 +172,13 @@
    "id": "miles-franklin-my-brilliant-career",
    "title": "My Brilliant Career",
    "author": "Miles Franklin"
+  },
+  {
+   "id": "mor-jokai-midst-the-wild-carpathians-robert-nisb",
+   "title": "’Midst the Wild Carpathians",
+   "author": "Mór Jókai"
   }
  ],
- "waiting": 38,
- "generated_at": "2026-12-25T18:12:32+00:00"
+ "waiting": 37,
+ "generated_at": "2026-12-25T18:20:15+00:00"
 }
