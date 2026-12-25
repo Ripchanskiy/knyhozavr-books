@@ -7604,6 +7604,15 @@
   "review": true,
   "tag": "mark-twain-the-innocents-abroad-v1"
  },
+ "marmaduke-pickthall-said-the-fisherman": {
+  "bytes": 3348225,
+  "chapters": 48,
+  "date": "2026-12-25",
+  "fingerprint": "9875f057aa398e65",
+  "rel": "marmaduke-pickthall/said-the-fisherman",
+  "review": true,
+  "tag": "marmaduke-pickthall-said-the-fisherman-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
