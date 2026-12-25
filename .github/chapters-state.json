@@ -7568,6 +7568,15 @@
   "review": true,
   "tag": "mark-twain-puddnhead-wilson-v1"
  },
+ "mark-twain-roughing-it": {
+  "bytes": 5421115,
+  "chapters": 84,
+  "date": "2026-12-25",
+  "fingerprint": "928c9448891de697",
+  "rel": "mark-twain/roughing-it",
+  "review": true,
+  "tag": "mark-twain-roughing-it-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
