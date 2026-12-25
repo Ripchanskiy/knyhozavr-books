@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T16:00:08+00:00",
+ "generated_at": "2026-12-25T16:03:52+00:00",
  "books": [
+  {
+   "id": "mark-twain-the-innocents-abroad",
+   "version": 1,
+   "tag": "mark-twain-the-innocents-abroad-v1",
+   "fingerprint": "389421bca4975099",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/mark-twain-the-innocents-abroad-v1",
+   "date": "2026-12-25T16:03:52Z",
+   "title": "Невинні за кордоном",
+   "author": "Марк Твен",
+   "original": "Mark Twain. The Innocents Abroad",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/mark-twain/the-innocents-abroad",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mark-twain-the-innocents-abroad-v1/mark-twain-the-innocents-abroad.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "mark-twain-the-innocents-abroad.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mark-twain-the-innocents-abroad-v1/mark-twain-the-innocents-abroad.uk.epub",
+     "size": 1417753
+    },
+    {
+     "ext": "md",
+     "name": "mark-twain-the-innocents-abroad.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mark-twain-the-innocents-abroad-v1/mark-twain-the-innocents-abroad.uk.md",
+     "size": 1860042
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Закордонні простодушні», видані 1869 року, описують подорож Твена Європою, Північною Африкою та Святою Землею у складі групи американських туристів на пароплаві «Квакер Сіті». Твен використовує свій фірмовий дотеп і гумор, щоб описати враження групи, коли вони досліджують відомі пам’ятки, поєднуючи описи стародавніх руїн і священних місць з безцеремонними коментарями щодо очікувань і реальності цих шанованих місць. Він розмірковує про різні культурні зіткнення, з якими стикається, а також висміює дивну, а іноді й абсурдну, поведінку своїх попутників.",
+    "Оповідь Твена передає дух багатьох американців його часу, порівнюючи його ще молоду націю зі Старим Світом (причому Твен жартома порівнює кожну водойму, яку він бачить, з озером Тахо). Попри те, що твір є продуктом 1860-х років, він досі відчувається свіжим і яскравим, і багато анекдотів Твена можуть здатися надто знайомими сучасним мандрівникам — від розчаровуючих готелів, до несумлінних гідів, до труднощів спілкування за кордоном (включно з невдалими спробами говорити французькою в Парижі). «Закордонні простодушні» передають стиль, дух і гумор, якими славиться Твен, водночас пропонуючи розважальну, бурхливу розповідь про незабутню велику подорож."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "mark-twain-the-autobiography-of-mark-twain",
    "version": 1,
