@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T01:32:17+00:00",
+ "generated_at": "2026-12-25T01:58:48+00:00",
  "books": [
+  {
+   "id": "m-e-braddon-the-venetians",
+   "version": 1,
+   "tag": "m-e-braddon-the-venetians-v1",
+   "fingerprint": "4f6de4a68ccb988c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/m-e-braddon-the-venetians-v1",
+   "date": "2026-12-25T01:58:48Z",
+   "title": "Венеційці",
+   "author": "М. Е. Бреддон",
+   "original": "M. E. Braddon. The Venetians",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/m-e-braddon/the-venetians",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/m-e-braddon-the-venetians-v1/m-e-braddon-the-venetians.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "m-e-braddon-the-venetians.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/m-e-braddon-the-venetians-v1/m-e-braddon-the-venetians.uk.epub",
+     "size": 1020416
+    },
+    {
+     "ext": "md",
+     "name": "m-e-braddon-the-venetians.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/m-e-braddon-the-venetians-v1/m-e-braddon-the-venetians.uk.md",
+     "size": 1583015
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Насолоджуючись карнавалом у Венеції, джентльмен на ім’я Вансітарт зустрічає прекрасну жінку з робітничого класу. Вони насолоджуються невимушеною трапезою в кафе, коли її ревнивий коханець несподівано нападає, і Вансітарт смертельно ранить його. Вансітарт тікає, бере собі вигадане ім’я та вирішує зберігати інцидент у таємниці до кінця свого життя. Ця травматична подія штовхає Вансітарта на шлях спокути, сповнений таємниць, ревнощів, помсти та кохання.",
+    "«Венеційці» — один із пізніших вікторіанських сенсаційних романів М. Е. Бреддон, жанру, що поєднує романтику та реалізм і є попередником сучасної масової літератури XIX століття. Роман оспівує красу Венеції та її яскраву мистецьку культуру, містить чудові сучасні описи Венеції, Лондона та численних мальовничих місць Англії та Європи."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "m-g-lewis-the-monk",
    "version": 1,
