@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T13:49:56+00:00",
+ "generated_at": "2026-12-25T13:57:38+00:00",
  "books": [
+  {
+   "id": "mark-twain-puddnhead-wilson",
+   "version": 1,
+   "tag": "mark-twain-puddnhead-wilson-v1",
+   "fingerprint": "849e5fff9ff951d7",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/mark-twain-puddnhead-wilson-v1",
+   "date": "2026-12-25T13:57:38Z",
+   "title": "Пудинґгед Вілсон",
+   "author": "Марк Твен",
+   "original": "Mark Twain. Pudd’nhead Wilson",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/mark-twain/puddnhead-wilson",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mark-twain-puddnhead-wilson-v1/mark-twain-puddnhead-wilson.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "mark-twain-puddnhead-wilson.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mark-twain-puddnhead-wilson-v1/mark-twain-puddnhead-wilson.uk.epub",
+     "size": 542252
+    },
+    {
+     "ext": "md",
+     "name": "mark-twain-puddnhead-wilson.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mark-twain-puddnhead-wilson-v1/mark-twain-puddnhead-wilson.uk.md",
+     "size": 491129
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Пуденгед Вілсон» — це роман, що змушує до роздумів, дія якого відбувається у вигаданому містечку Довсонс-Лендінг, штат Міссурі. Історія обертається навколо дивакуватого персонажа Девіда Вілсона, відомого як «Пуденгед» Вілсон, химерного й ексцентричного молодого адвоката з незвичайним хобі — колекціонуванням відбитків пальців. Експериментуючи з цією новою криміналістичною наукою, Вілсон вплутується в життя двох немовлят, Тома Дрісколла, сина заможної місцевої родини, і Чемберса, дитини-раба. Через помилку, що сталася в дитинстві, життя двох хлопчиків різко змінюється: Том зростає як спадкоємець статків, а Чемберс живе життям раба.",
+    "Роман переплітає складну розповідь, що поєднує життя двох переплутаних немовлят, мешканців Довсонс-Лендінга та загадкового Вілсона. Гострий розум і сатиричний хист Твена ілюструють соціальний коментар історії щодо раси та дослідження наслідків переплутування. Персонажі стикаються з моральними дилемами, і в міру розгортання історії наслідки їхніх дій сягають кульмінації в драматичному й трагічному фіналі.",
+    "«Пуденгед Вілсон» є роздумами, що спонукають до роздумів, про суспільні норми та вплив ідентичності на людський досвід. Він вперше публікувався частинами в журналі «The Century Magazine» у 1893–1894 роках, а потім вийшов окремою книгою у видавництві Charles L. Webster & Co. у 1894 році."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "mark-rutherford-the-revolution-in-tanners-lane",
    "version": 1,
