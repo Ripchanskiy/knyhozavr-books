@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T21:45:18+00:00",
+ "generated_at": "2026-12-25T22:08:29+00:00",
  "books": [
+  {
+   "id": "mary-shelley-the-last-man",
+   "version": 1,
+   "tag": "mary-shelley-the-last-man-v1",
+   "fingerprint": "759857454d6a7a5d",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/mary-shelley-the-last-man-v1",
+   "date": "2026-12-25T22:08:28Z",
+   "title": "Останній чоловік",
+   "author": "Мері Шеллі",
+   "original": "Mary Shelley. The Last Man",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/mary-shelley/the-last-man",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-shelley-the-last-man-v1/mary-shelley-the-last-man.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "mary-shelley-the-last-man.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-shelley-the-last-man-v1/mary-shelley-the-last-man.uk.epub",
+     "size": 1321852
+    },
+    {
+     "ext": "md",
+     "name": "mary-shelley-the-last-man.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-shelley-the-last-man-v1/mary-shelley-the-last-man.uk.md",
+     "size": 1723047
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Останній чоловік розповідає про останні дні людства у ХХІ столітті, яке повільно винищує глобальна пандемія. Радикальні зміни та події в Європі — король зрікається престолу, перетворюючи Англію на Республіку; спалахує війна між Грецією та Туреччиною — послаблюють суспільну тканину, дозволяючи невідомій і смертельній хворобі швидко поширитися світом. Політичні лідери розгублені; духовні особи не дають жодної розради; наука не дає відповідей. Раніше видатні особи кидають свій народ у час потреби через боягузтво, тоді як інші гідно підіймаються до нагоди. Проте, все це не має жодного значення, коли людство доходить до свого кінця.",
+    "Мері Шеллі написала цю книгу в найтемніший період свого життя. Протягом років вона втратила чоловіка, Персі Біші Шеллі; близького друга, лорда Байрона; і своїх дітей. Написання роману стало інструментом для опрацювання власної безнадії та ізоляції — різні персонажі є відбитками її померлих близьких.",
+    "Сучасні критики не були прихильними до «Останнього чоловіка». Тоді як «Франкенштейн» отримав визнання за зображення наукової зухвалості, безсилля людства та подальшого вимирання були визнані образливими. Книга згасла в майже цілковитій невідомості й лише вижила до свого повторного відкриття в 1960-х роках. Після двох світових воєн, кількох епідемій і загрози ядерного знищення, кінець людства міг здаватися вже не таким абсурдним."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "mary-shelley-short-fiction",
    "version": 1,
