@@ -7649,6 +7649,15 @@
   "review": true,
   "tag": "mary-de-morgan-on-a-pincushion-v1"
  },
+ "mary-de-morgan-the-necklace-of-princess-fiorimon": {
+  "bytes": 755360,
+  "chapters": 7,
+  "date": "2026-12-25",
+  "fingerprint": "4df661e24c6f9f29",
+  "rel": "mary-de-morgan/the-necklace-of-princess-fiorimonde",
+  "review": true,
+  "tag": "mary-de-morgan-the-necklace-of-princess-fiorimon-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
