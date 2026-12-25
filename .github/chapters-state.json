@@ -7451,6 +7451,15 @@
   "review": true,
   "tag": "margaret-oliphant-salem-chapel-v1"
  },
+ "margaret-oliphant-the-perpetual-curate": {
+  "bytes": 4598647,
+  "chapters": 48,
+  "date": "2026-12-25",
+  "fingerprint": "c33645ae1ef2105a",
+  "rel": "margaret-oliphant/the-perpetual-curate",
+  "review": true,
+  "tag": "margaret-oliphant-the-perpetual-curate-v1"
+ },
  "margaret-oliphant-the-rector-and-the-doctors-fam": {
   "bytes": 1791546,
   "chapters": 22,
