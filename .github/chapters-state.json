@@ -7361,6 +7361,15 @@
   "review": true,
   "tag": "m-r-james-short-fiction-v1"
  },
+ "mack-reynolds-short-fiction": {
+  "bytes": 6227433,
+  "chapters": 32,
+  "date": "2026-12-25",
+  "fingerprint": "c8c6f855c0e6e0fe",
+  "rel": "mack-reynolds/short-fiction",
+  "review": true,
+  "tag": "mack-reynolds-short-fiction-v1"
+ },
  "mahatma-gandhi-the-story-of-my-experiments-with": {
   "bytes": 8681173,
   "chapters": 171,
