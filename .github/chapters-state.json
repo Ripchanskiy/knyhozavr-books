@@ -7307,6 +7307,15 @@
   "review": true,
   "tag": "m-e-braddon-lady-audleys-secret-v1"
  },
+ "m-e-braddon-the-cloven-foot": {
+  "bytes": 4148027,
+  "chapters": 46,
+  "date": "2026-12-25",
+  "fingerprint": "a923d6d7e76964ad",
+  "rel": "m-e-braddon/the-cloven-foot",
+  "review": true,
+  "tag": "m-e-braddon-the-cloven-foot-v1"
+ },
  "m-e-braddon-the-trail-of-the-serpent": {
   "bytes": 3964606,
   "chapters": 48,
