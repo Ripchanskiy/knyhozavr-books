@@ -6,33 +6,28 @@
    "id": "mack-reynolds-short-fiction",
    "title": "Short Fiction",
    "author": "Mack Reynolds",
-   "percent": 26
-  },
-  {
-   "id": "mahatma-gandhi-the-story-of-my-experiments-with",
-   "title": "The Story of My Experiments with Truth",
-   "author": "Mahatma Gandhi",
-   "percent": 84
+   "percent": 31
   },
   {
    "id": "manly-wade-wellman-short-fiction",
    "title": "Short Fiction",
    "author": "Manly Wade Wellman",
-   "percent": 28
+   "percent": 35
   },
   {
    "id": "margaret-ayer-barnes-years-of-grace",
    "title": "Years of Grace",
    "author": "Margaret Ayer Barnes",
-   "percent": 24
-  }
- ],
- "next": [
+   "percent": 32
+  },
   {
    "id": "margaret-cavendish-the-blazing-world",
    "title": "The Blazing World",
-   "author": "Margaret Cavendish"
-  },
+   "author": "Margaret Cavendish",
+   "percent": 9
+  }
+ ],
+ "next": [
   {
    "id": "margaret-oliphant-a-country-gentleman-and-his-fa",
    "title": "A Country Gentleman and His Family",
@@ -177,8 +172,13 @@
    "id": "mary-de-morgan-on-a-pincushion",
    "title": "On a Pincushion",
    "author": "Mary De Morgan"
+  },
+  {
+   "id": "mary-de-morgan-the-necklace-of-princess-fiorimon",
+   "title": "The Necklace of Princess Fiorimonde",
+   "author": "Mary De Morgan"
   }
  ],
- "waiting": 55,
- "generated_at": "2026-12-25T03:22:03+00:00"
+ "waiting": 54,
+ "generated_at": "2026-12-25T03:44:41+00:00"
 }
