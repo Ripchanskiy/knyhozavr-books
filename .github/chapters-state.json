@@ -7586,6 +7586,15 @@
   "review": true,
   "tag": "mark-twain-roughing-it-v1"
  },
+ "mark-twain-the-autobiography-of-mark-twain": {
+  "bytes": 3627492,
+  "chapters": 18,
+  "date": "2026-12-25",
+  "fingerprint": "a2d39c3addff5379",
+  "rel": "mark-twain/the-autobiography-of-mark-twain",
+  "review": true,
+  "tag": "mark-twain-the-autobiography-of-mark-twain-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
