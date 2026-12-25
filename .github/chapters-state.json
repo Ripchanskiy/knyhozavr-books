@@ -7730,6 +7730,15 @@
   "review": true,
   "tag": "mary-shelley-short-fiction-v1"
  },
+ "mary-shelley-the-last-man": {
+  "bytes": 3856322,
+  "chapters": 32,
+  "date": "2026-12-25",
+  "fingerprint": "759857454d6a7a5d",
+  "rel": "mary-shelley/the-last-man",
+  "review": true,
+  "tag": "mary-shelley-the-last-man-v1"
+ },
  "mary-wollstonecraft-a-vindication-of-the-rights": {
   "bytes": 1935357,
   "chapters": 16,
