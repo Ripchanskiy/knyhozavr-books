@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "matthew-henson-a-negro-explorer-at-the-north-pol",
-   "title": "A Negro Explorer at the North Pole",
-   "author": "Matthew Henson",
-   "percent": 57
-  },
-  {
    "id": "maurice-leblanc-813-alexander-teixeira-de-mattos",
    "title": "813",
    "author": "Maurice Leblanc",
-   "percent": 7
+   "percent": 12
   },
   {
    "id": "maurice-leblanc-arsene-lupin-versus-herlock-shol",
    "title": "Arsène Lupin Versus Herlock Sholmes",
    "author": "Maurice Leblanc",
-   "percent": 12
+   "percent": 23
   },
   {
    "id": "maurice-leblanc-memoirs-of-arsene-lupin-alexande",
    "title": "Memoirs of Arsène Lupin",
    "author": "Maurice Leblanc",
+   "percent": 13
+  },
+  {
+   "id": "maurice-leblanc-the-confessions-of-arsene-lupin",
+   "title": "The Confessions of Arsène Lupin",
+   "author": "Maurice Leblanc",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "maurice-leblanc-the-confessions-of-arsene-lupin",
-   "title": "The Confessions of Arsène Lupin",
-   "author": "Maurice Leblanc"
-  },
   {
    "id": "maurice-leblanc-the-crystal-stopper-alexander-te",
    "title": "The Crystal Stopper",
@@ -154,6 +149,6 @@
    "author": "Nella Larsen"
   }
  ],
- "waiting": 25,
- "generated_at": "2026-12-25T22:29:26+00:00"
+ "waiting": 24,
+ "generated_at": "2026-12-25T22:44:11+00:00"
 }
