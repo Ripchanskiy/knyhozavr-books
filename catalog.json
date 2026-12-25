@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T19:12:13+00:00",
+ "generated_at": "2026-12-25T19:20:51+00:00",
  "books": [
+  {
+   "id": "mary-parker-follett-the-new-state",
+   "version": 1,
+   "tag": "mary-parker-follett-the-new-state-v1",
+   "fingerprint": "b60f74185a2afe47",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/mary-parker-follett-the-new-state-v1",
+   "date": "2026-12-25T19:20:51Z",
+   "title": "Нова держава",
+   "author": "Мері Паркер Фоллетт",
+   "original": "Mary Parker Follett. The New State",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/mary-parker-follett/the-new-state",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-parker-follett-the-new-state-v1/mary-parker-follett-the-new-state.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "mary-parker-follett-the-new-state.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-parker-follett-the-new-state-v1/mary-parker-follett-the-new-state.uk.epub",
+     "size": 1005078
+    },
+    {
+     "ext": "md",
+     "name": "mary-parker-follett-the-new-state.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-parker-follett-the-new-state-v1/mary-parker-follett-the-new-state.uk.md",
+     "size": 1112246
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У праці «Нова держава» консультантка з питань управління та соціальна теоретикиня Мері Паркер Фоллет досліджує проблему демократії в плюралістичному суспільстві. Фоллет стверджує, що представницька демократія не дала громадянам можливості виразити свою унікальну творчість. Це пов’язано з тим, що суспільне життя дедалі більше атомізується і стає непридатним для справжньої суспільної співпраці заради спільних цілей. Коротше кажучи, потрібна нова форма суспільної організації.",
+    "Фоллет спирається на свій досвід організації груп, щоб розробити нову демократичну систему, яка б використовувала природне прагнення людей належати до груп. Сусідські, соціальні та професійні групи дають змогу окремим особам навчитися співпрацювати, а також ставити й досягати цілей, які інакше неможливо було б виконати. Хоча люди відрізняються багатьма важливими рисами, ця різноманітність може бути джерелом сили в групах, де заохочується плюралізм, а не одноманітність. Такі інклюзивні групи можуть надати структуру новій формі управління: творчій, турботливій і справді вільній.",
+    "Фоллет передбачає, що з невеликих груп розквітне дедалі ширше коло більших і більших груп, охоплюючи місцеві, державні, національні та навіть міжнародні спільноти. Хоча її план, безумовно, амбітний, він ретельно продуманий і переконливо аргументований як з емпіричної, так і з філософської точки зору.",
+    "Вперше опублікована 1919 року, наприкінці Першої світової війни, соціальні теорії Фоллет сьогодні викликали поновлений інтерес, особливо серед прихильників більш партисипативної форми демократії."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "mary-augusta-ward-lady-roses-daughter",
    "version": 1,
