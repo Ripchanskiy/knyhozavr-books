@@ -6,33 +6,28 @@
    "id": "martin-andersen-nexo-pelle-the-conqueror-jessie",
    "title": "Pelle the Conqueror",
    "author": "Martin Andersen Nexø",
-   "percent": 36
-  },
-  {
-   "id": "mary-augusta-ward-lady-roses-daughter",
-   "title": "Lady Rose’s Daughter",
-   "author": "Mary Augusta Ward",
-   "percent": 73
+   "percent": 50
   },
   {
    "id": "mary-p-hamlin-george-arliss-hamilton",
    "title": "Hamilton",
    "author": "Mary P. Hamlin, George Arliss",
-   "percent": 11
+   "percent": 78
   },
   {
    "id": "mary-parker-follett-the-new-state",
    "title": "The New State",
    "author": "Mary Parker Follett",
+   "percent": 86
+  },
+  {
+   "id": "mary-roberts-rinehart-the-circular-staircase",
+   "title": "The Circular Staircase",
+   "author": "Mary Roberts Rinehart",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "mary-roberts-rinehart-the-circular-staircase",
-   "title": "The Circular Staircase",
-   "author": "Mary Roberts Rinehart"
-  },
   {
    "id": "mary-roberts-rinehart-the-man-in-lower-ten",
    "title": "The Man in Lower Ten",
@@ -177,8 +172,13 @@
    "id": "mor-jokai-midst-the-wild-carpathians-robert-nisb",
    "title": "’Midst the Wild Carpathians",
    "author": "Mór Jókai"
+  },
+  {
+   "id": "mor-jokai-the-slaves-of-the-padishah-robert-nisb",
+   "title": "The Slaves of the Padishah",
+   "author": "Mór Jókai"
   }
  ],
- "waiting": 37,
- "generated_at": "2026-12-25T18:20:15+00:00"
+ "waiting": 36,
+ "generated_at": "2026-12-25T19:12:36+00:00"
 }
