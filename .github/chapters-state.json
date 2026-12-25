@@ -7505,6 +7505,15 @@
   "review": true,
   "tag": "maria-edgeworth-castle-rackrent-v1"
  },
+ "marie-belloc-lowndes-the-lodger": {
+  "bytes": 2185017,
+  "chapters": 27,
+  "date": "2026-12-25",
+  "fingerprint": "640a3db73b0425cb",
+  "rel": "marie-belloc-lowndes/the-lodger",
+  "review": true,
+  "tag": "marie-belloc-lowndes-the-lodger-v1"
+ },
  "mark-rutherford-mark-rutherfords-deliverance": {
   "bytes": 1154665,
   "chapters": 12,
