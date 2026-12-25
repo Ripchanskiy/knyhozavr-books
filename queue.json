@@ -6,33 +6,28 @@
    "id": "margaret-oliphant-the-ladies-lindores",
    "title": "The Ladies Lindores",
    "author": "Margaret Oliphant",
-   "percent": 54
+   "percent": 63
   },
   {
    "id": "margaret-oliphant-the-perpetual-curate",
    "title": "The Perpetual Curate",
    "author": "Margaret Oliphant",
-   "percent": 51
-  },
-  {
-   "id": "margaret-oliphant-the-rector-and-the-doctors-fam",
-   "title": "The Rector and The Doctor’s Family",
-   "author": "Margaret Oliphant",
-   "percent": 68
+   "percent": 64
   },
   {
    "id": "margaret-wilson-the-able-mclaughlins",
    "title": "The Able McLaughlins",
    "author": "Margaret Wilson",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 22
+  },
   {
    "id": "margery-allingham-the-crime-at-black-dudley",
    "title": "The Crime at Black Dudley",
-   "author": "Margery Allingham"
-  },
+   "author": "Margery Allingham",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "maria-edgeworth-castle-rackrent",
    "title": "Castle Rackrent",
@@ -177,8 +172,13 @@
    "id": "mary-wollstonecraft-a-vindication-of-the-rights",
    "title": "A Vindication of the Rights of Woman",
    "author": "Mary Wollstonecraft"
+  },
+  {
+   "id": "mary-wollstonecraft-letters-written-during-a-sho",
+   "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
+   "author": "Mary Wollstonecraft"
   }
  ],
- "waiting": 61,
- "generated_at": "2026-12-25T09:46:56+00:00"
+ "waiting": 60,
+ "generated_at": "2026-12-25T09:59:54+00:00"
 }
