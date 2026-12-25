@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T10:48:27+00:00",
+ "generated_at": "2026-12-25T10:50:53+00:00",
  "books": [
+  {
+   "id": "margaret-oliphant-the-ladies-lindores",
+   "version": 1,
+   "tag": "margaret-oliphant-the-ladies-lindores-v1",
+   "fingerprint": "4574cc994e8855ab",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/margaret-oliphant-the-ladies-lindores-v1",
+   "date": "2026-12-25T10:50:53Z",
+   "title": "Леді Ліндори",
+   "author": "Маргарет Оліфант",
+   "original": "Margaret Oliphant. The Ladies Lindores",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/margaret-oliphant/the-ladies-lindores",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/margaret-oliphant-the-ladies-lindores-v1/margaret-oliphant-the-ladies-lindores.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "margaret-oliphant-the-ladies-lindores.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/margaret-oliphant-the-ladies-lindores-v1/margaret-oliphant-the-ladies-lindores.uk.epub",
+     "size": 958068
+    },
+    {
+     "ext": "md",
+     "name": "margaret-oliphant-the-ladies-lindores.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/margaret-oliphant-the-ladies-lindores-v1/margaret-oliphant-the-ladies-lindores.uk.md",
+     "size": 2044985
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Роберт Ліндорс несподівано успадковує родинний титул, коли старші сини від численних шлюбів його батька помирають один за одним, зробивши його графом. До того він вів скромне життя, дешево живучи з родиною — дружиною-простолюдинкою, сином і двома доньками — на континенті. Зі здобуттям шляхетства вони повертаються до свого шотландського маєтку, щоб насолодитися новим статусом; але несподіване підвищення не йде на користь новому графу Ліндорсу, виявляючи глибоко амбітну натуру, яка була прихована його відносним зубожінням. Він силоміць одружує свою старшу доньку, прагнучи союзу з грубим, але неймовірно багатим місцевим магнатом, і намагається примусити до того ж і свою молодшу доньку.",
+    "Так життя Ліндорсів переплітається не лише з життям їхнього багатого сусіда, а й із життям Джона Ерскіна з Далрузіана, нещодавно прибулого місцевого сквайра, з яким вони познайомилися під час свого перебування на континенті. Ерскін, хоч і народився та виріс у Шотландії, більшу частину життя провів в Англії внаслідок повторного одруження його вдовиної матері. Відповідно, він теж намацує дорогу в цій місцевості, як і його давні друзі (так він про них думає) Ліндорси.",
+    "«Леді Ліндорс» з’явилася в те, що навіть для надзвичайно плідної Марґарет Оліфант було часом надзвичайної продуктивності. Проте деякі сучасні рецензенти тепло її зустріли: «одна з найкращих, що були написані за багато років», — із захопленням писала рецензія в Peterson’s Magazine. Особливо хвалили оліфантівське відтворення шотландської мови та звичаїв, а також похмуре зображення невдалого шлюбу.",
+    "Хоча, як і більшість творів Оліфант, цей роман поринув у відносну невідомість, її найновіша біографиня та редакторка, Елізабет Джей, зараховує його до найкращих її романів."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "margaret-wilson-the-able-mclaughlins",
    "version": 1,
