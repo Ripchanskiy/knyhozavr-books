@@ -7595,6 +7595,15 @@
   "review": true,
   "tag": "mark-twain-the-autobiography-of-mark-twain-v1"
  },
+ "mark-twain-the-innocents-abroad": {
+  "bytes": 5215401,
+  "chapters": 64,
+  "date": "2026-12-25",
+  "fingerprint": "389421bca4975099",
+  "rel": "mark-twain/the-innocents-abroad",
+  "review": true,
+  "tag": "mark-twain-the-innocents-abroad-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
