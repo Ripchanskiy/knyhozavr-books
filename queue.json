@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "m-r-james-short-fiction",
-   "title": "Short Fiction",
-   "author": "M. R. James",
-   "percent": 82
-  },
-  {
    "id": "mack-reynolds-short-fiction",
    "title": "Short Fiction",
    "author": "Mack Reynolds",
-   "percent": 9
+   "percent": 13
   },
   {
    "id": "mahatma-gandhi-the-story-of-my-experiments-with",
    "title": "The Story of My Experiments with Truth",
    "author": "Mahatma Gandhi",
-   "percent": 20
+   "percent": 36
   },
   {
    "id": "manly-wade-wellman-short-fiction",
    "title": "Short Fiction",
    "author": "Manly Wade Wellman",
+   "percent": 7
+  },
+  {
+   "id": "margaret-ayer-barnes-years-of-grace",
+   "title": "Years of Grace",
+   "author": "Margaret Ayer Barnes",
    "percent": 0
   }
  ],
  "next": [
-  {
-   "id": "margaret-ayer-barnes-years-of-grace",
-   "title": "Years of Grace",
-   "author": "Margaret Ayer Barnes"
-  },
   {
    "id": "margaret-cavendish-the-blazing-world",
    "title": "The Blazing World",
@@ -177,8 +172,13 @@
    "id": "mary-butts-armed-with-madness",
    "title": "Armed with Madness",
    "author": "Mary Butts"
+  },
+  {
+   "id": "mary-de-morgan-on-a-pincushion",
+   "title": "On a Pincushion",
+   "author": "Mary De Morgan"
   }
  ],
- "waiting": 56,
- "generated_at": "2026-12-25T01:59:14+00:00"
+ "waiting": 55,
+ "generated_at": "2026-12-25T02:20:49+00:00"
 }
