@@ -6,33 +6,28 @@
    "id": "martin-andersen-nexo-pelle-the-conqueror-jessie",
    "title": "Pelle the Conqueror",
    "author": "Martin Andersen Nexø",
-   "percent": 88
-  },
-  {
-   "id": "mary-shelley-short-fiction",
-   "title": "Short Fiction",
-   "author": "Mary Shelley",
-   "percent": 97
+   "percent": 89
   },
   {
    "id": "mary-shelley-the-last-man",
    "title": "The Last Man",
    "author": "Mary Shelley",
-   "percent": 71
+   "percent": 74
   },
   {
    "id": "mary-wollstonecraft-letters-written-during-a-sho",
    "title": "Letters Written During a Short Residence in Sweden, Norway, and Denmark",
    "author": "Mary Wollstonecraft",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 12
+  },
   {
    "id": "matthew-arnold-culture-and-anarchy",
    "title": "Culture and Anarchy",
-   "author": "Matthew Arnold"
-  },
+   "author": "Matthew Arnold",
+   "percent": 4
+  }
+ ],
+ "next": [
   {
    "id": "matthew-henson-a-negro-explorer-at-the-north-pol",
    "title": "A Negro Explorer at the North Pole",
@@ -179,6 +174,6 @@
    "author": "Nella Larsen"
   }
  ],
- "waiting": 30,
- "generated_at": "2026-12-25T21:42:33+00:00"
+ "waiting": 29,
+ "generated_at": "2026-12-25T21:45:43+00:00"
 }
