@@ -6,33 +6,28 @@
    "id": "martin-andersen-nexo-pelle-the-conqueror-jessie",
    "title": "Pelle the Conqueror",
    "author": "Martin Andersen Nexø",
-   "percent": 50
+   "percent": 52
   },
   {
    "id": "mary-p-hamlin-george-arliss-hamilton",
    "title": "Hamilton",
    "author": "Mary P. Hamlin, George Arliss",
-   "percent": 78
-  },
-  {
-   "id": "mary-parker-follett-the-new-state",
-   "title": "The New State",
-   "author": "Mary Parker Follett",
-   "percent": 86
+   "percent": 89
   },
   {
    "id": "mary-roberts-rinehart-the-circular-staircase",
    "title": "The Circular Staircase",
    "author": "Mary Roberts Rinehart",
+   "percent": 11
+  },
+  {
+   "id": "mary-roberts-rinehart-the-man-in-lower-ten",
+   "title": "The Man in Lower Ten",
+   "author": "Mary Roberts Rinehart",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "mary-roberts-rinehart-the-man-in-lower-ten",
-   "title": "The Man in Lower Ten",
-   "author": "Mary Roberts Rinehart"
-  },
   {
    "id": "mary-seacole-wonderful-adventures-of-mrs-seacole",
    "title": "Wonderful Adventures of Mrs. Seacole in Many Lands",
@@ -177,8 +172,13 @@
    "id": "mor-jokai-the-slaves-of-the-padishah-robert-nisb",
    "title": "The Slaves of the Padishah",
    "author": "Mór Jókai"
+  },
+  {
+   "id": "mourning-dove-cogewea-the-half-blood",
+   "title": "Cogewea, the Half-Blood",
+   "author": "Mourning Dove"
   }
  ],
- "waiting": 36,
- "generated_at": "2026-12-25T19:12:36+00:00"
+ "waiting": 35,
+ "generated_at": "2026-12-25T19:21:13+00:00"
 }
