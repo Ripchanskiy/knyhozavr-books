@@ -6,33 +6,28 @@
    "id": "martin-andersen-nexo-pelle-the-conqueror-jessie",
    "title": "Pelle the Conqueror",
    "author": "Martin Andersen Nexø",
-   "percent": 52
-  },
-  {
-   "id": "mary-p-hamlin-george-arliss-hamilton",
-   "title": "Hamilton",
-   "author": "Mary P. Hamlin, George Arliss",
-   "percent": 89
+   "percent": 54
   },
   {
    "id": "mary-roberts-rinehart-the-circular-staircase",
    "title": "The Circular Staircase",
    "author": "Mary Roberts Rinehart",
-   "percent": 11
+   "percent": 21
   },
   {
    "id": "mary-roberts-rinehart-the-man-in-lower-ten",
    "title": "The Man in Lower Ten",
    "author": "Mary Roberts Rinehart",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 11
+  },
   {
    "id": "mary-seacole-wonderful-adventures-of-mrs-seacole",
    "title": "Wonderful Adventures of Mrs. Seacole in Many Lands",
-   "author": "Mary Seacole"
-  },
+   "author": "Mary Seacole",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "mary-shelley-short-fiction",
    "title": "Short Fiction",
@@ -177,8 +172,13 @@
    "id": "mourning-dove-cogewea-the-half-blood",
    "title": "Cogewea, the Half-Blood",
    "author": "Mourning Dove"
+  },
+  {
+   "id": "nathaniel-hawthorne-the-blithedale-romance",
+   "title": "The Blithedale Romance",
+   "author": "Nathaniel Hawthorne"
   }
  ],
- "waiting": 35,
- "generated_at": "2026-12-25T19:21:13+00:00"
+ "waiting": 34,
+ "generated_at": "2026-12-25T19:30:04+00:00"
 }
