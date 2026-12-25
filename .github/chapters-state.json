@@ -7523,6 +7523,15 @@
   "review": true,
   "tag": "marie-belloc-lowndes-the-lodger-v1"
  },
+ "marie-belloc-lowndes-the-story-of-ivy": {
+  "bytes": 2212997,
+  "chapters": 24,
+  "date": "2026-12-25",
+  "fingerprint": "c0df33e5c64deda9",
+  "rel": "marie-belloc-lowndes/the-story-of-ivy",
+  "review": true,
+  "tag": "marie-belloc-lowndes-the-story-of-ivy-v1"
+ },
  "mark-rutherford-mark-rutherfords-deliverance": {
   "bytes": 1154665,
   "chapters": 12,
