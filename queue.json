@@ -6,33 +6,28 @@
    "id": "mack-reynolds-short-fiction",
    "title": "Short Fiction",
    "author": "Mack Reynolds",
-   "percent": 67
-  },
-  {
-   "id": "manly-wade-wellman-short-fiction",
-   "title": "Short Fiction",
-   "author": "Manly Wade Wellman",
-   "percent": 93
+   "percent": 72
   },
   {
    "id": "margaret-oliphant-hester",
    "title": "Hester",
    "author": "Margaret Oliphant",
-   "percent": 26
+   "percent": 41
   },
   {
    "id": "margaret-oliphant-miss-marjoribanks",
    "title": "Miss Marjoribanks",
    "author": "Margaret Oliphant",
+   "percent": 23
+  },
+  {
+   "id": "margaret-oliphant-phoebe-junior",
+   "title": "Phoebe, Junior",
+   "author": "Margaret Oliphant",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "margaret-oliphant-phoebe-junior",
-   "title": "Phoebe, Junior",
-   "author": "Margaret Oliphant"
-  },
   {
    "id": "margaret-oliphant-salem-chapel",
    "title": "Salem Chapel",
@@ -177,8 +172,13 @@
    "id": "mary-parker-follett-the-new-state",
    "title": "The New State",
    "author": "Mary Parker Follett"
+  },
+  {
+   "id": "mary-roberts-rinehart-the-circular-staircase",
+   "title": "The Circular Staircase",
+   "author": "Mary Roberts Rinehart"
   }
  ],
- "waiting": 51,
- "generated_at": "2026-12-25T06:41:08+00:00"
+ "waiting": 50,
+ "generated_at": "2026-12-25T07:03:33+00:00"
 }
