@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T20:52:43+00:00",
+ "generated_at": "2026-12-25T21:42:10+00:00",
  "books": [
+  {
+   "id": "mary-wollstonecraft-a-vindication-of-the-rights",
+   "version": 1,
+   "tag": "mary-wollstonecraft-a-vindication-of-the-rights-v1",
+   "fingerprint": "b9cbf24bdc149871",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/mary-wollstonecraft-a-vindication-of-the-rights-v1",
+   "date": "2026-12-25T21:42:10Z",
+   "title": "На захист прав жінки",
+   "author": "Мері Волстонкрафт",
+   "original": "Mary Wollstonecraft. A Vindication of the Rights of Woman",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/mary-wollstonecraft/a-vindication-of-the-rights-of-woman",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-wollstonecraft-a-vindication-of-the-rights-v1/mary-wollstonecraft-a-vindication-of-the-rights.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "mary-wollstonecraft-a-vindication-of-the-rights.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-wollstonecraft-a-vindication-of-the-rights-v1/mary-wollstonecraft-a-vindication-of-the-rights.uk.epub",
+     "size": 656242
+    },
+    {
+     "ext": "md",
+     "name": "mary-wollstonecraft-a-vindication-of-the-rights.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-wollstonecraft-a-vindication-of-the-rights-v1/mary-wollstonecraft-a-vindication-of-the-rights.uk.md",
+     "size": 864231
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Написана в розпал Французької революції та британської полеміки навколо неї, «На захист прав жінки» Мері Волстонкрафт була відповіддю на доповідь Шарля Моріса де Талейрана-Перігора, якому вона й присвятила свій твір. Талейран доповідав Національним зборам Франції з питань народної освіти, зазначивши, що жінкам потрібна лише така освіта, яка б відповідала їхньому призначенню в «батьківському домі».",
+    "Волстонкрафт заперечила цю рекомендацію і в цій книзі виступає за рівне ставлення до жінок у суспільстві, водночас підкреслюючи відмінності між статями. Її аргументація охоплює багато тем, зосереджуючись на необхідності освіти жінок нарівні з чоловіками. Вона виступає проти того, щоб будь-яка стать сприймала жінок як просту прикрасу, і відстоює суттєвий внесок, який освічені жінки могли б зробити в суспільство.",
+    "Хоча спочатку есе Волстонкрафт було добре сприйняте, його репутація постраждала після того, як її чоловік, Вільям Ґодвін, опублікував її біографію після її смерті. Його розповіді про її особисте життя суперечили тогочасній ортодоксії та наклали тінь на її творчість майже на століття. Тим не менш, її праця вважається впливовою на рух за виборче право жінок у США, що розпочався в середині XIX століття, і як попередницею сучасної феміністичної філософії."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "mary-roberts-rinehart-the-man-in-lower-ten",
    "version": 1,
