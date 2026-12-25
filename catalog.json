@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T16:34:31+00:00",
+ "generated_at": "2026-12-25T16:44:18+00:00",
  "books": [
+  {
+   "id": "mary-austin-the-land-of-little-rain",
+   "version": 1,
+   "tag": "mary-austin-the-land-of-little-rain-v1",
+   "fingerprint": "93f1f67356a10eb9",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/mary-austin-the-land-of-little-rain-v1",
+   "date": "2026-12-25T16:44:18Z",
+   "title": "Країна малої дощової води",
+   "author": "Мері Остін",
+   "original": "Mary Austin. The Land of Little Rain",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/mary-austin/the-land-of-little-rain",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-austin-the-land-of-little-rain-v1/mary-austin-the-land-of-little-rain.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "mary-austin-the-land-of-little-rain.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-austin-the-land-of-little-rain-v1/mary-austin-the-land-of-little-rain.uk.epub",
+     "size": 601284
+    },
+    {
+     "ext": "md",
+     "name": "mary-austin-the-land-of-little-rain.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mary-austin-the-land-of-little-rain-v1/mary-austin-the-land-of-little-rain.uk.md",
+     "size": 352135
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Країна малого дощу» — це збірка есе, нещільно пов’язаних між собою, що описують землю та мешканців американського Південного Заходу. Окремі твори поєднані водними шляхами, які з’єднують регіони, що в них змальовані. Оповідання та есе зосереджуються на темах, які протиставляють верховенство природи впливу людини в природних просторах. Багато історій розповідають про тварин у їхньому повсякденному житті, ріст рослин, пори року та різних людських мешканців регіону. Автор створює ліричний погляд на пустелю та низини біля підніжжя гір, зосереджуючись на житті тварин і рослин. Люди зазвичай розглядаються як непрохані гості в інакше незайманій і функціональній системі.",
+    "Мері Остін уперше опублікувала «Країну малого дощу» 1903 року. Твір висвітлював життя пустелі в час, коли в популярній уяві пустеля поставала порожньою та безжиттєвою. На час написання точилися жваві дискусії між тими, хто хотів олюднювати природу та подавати ідеалістичний погляд з перспективи тварин, зневажливо званих «фальсифікаторами природи», і тими, хто прагнув надати чітке й точне бачення природного світу. «Країна малого дощу» обирає творчий підхід, але опирається спокусі наділяти флору та фауну регіону людськими рисами, натомість вірно представляє їх у їхньому середовищі такими, якими їх спостерігала авторка."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "marmaduke-pickthall-veiled-women",
    "version": 1,
