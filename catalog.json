@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T07:03:04+00:00",
+ "generated_at": "2026-12-25T08:22:01+00:00",
  "books": [
+  {
+   "id": "margaret-oliphant-miss-marjoribanks",
+   "version": 1,
+   "tag": "margaret-oliphant-miss-marjoribanks-v1",
+   "fingerprint": "00400e60122fe1b1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/margaret-oliphant-miss-marjoribanks-v1",
+   "date": "2026-12-25T08:22:01Z",
+   "title": "Міс Марджорібенкс",
+   "author": "Маргарет Оліфант",
+   "original": "Margaret Oliphant. Miss Marjoribanks",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/margaret-oliphant/miss-marjoribanks",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/margaret-oliphant-miss-marjoribanks-v1/margaret-oliphant-miss-marjoribanks.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "margaret-oliphant-miss-marjoribanks.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/margaret-oliphant-miss-marjoribanks-v1/margaret-oliphant-miss-marjoribanks.uk.epub",
+     "size": 1230641
+    },
+    {
+     "ext": "md",
+     "name": "margaret-oliphant-miss-marjoribanks.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/margaret-oliphant-miss-marjoribanks-v1/margaret-oliphant-miss-marjoribanks.uk.md",
+     "size": 1911159
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Коли помирає дружина доктора Марджорібенкса, його дочка-підліток робить своєю метою в житті «бути втіхою для дорогого тата». Принаймні, думає Люсілла, десять років такої відданості мали б вистачити, до часу, коли вона, можливо, почне «втрачати запал». Але під цим великим наміром ховається ще більш амбітний план: здійснити революцію в занепалому та обмеженому суспільному житті Карлінгфорда. Вона надзвичайно добре обдарована для такого прагнення, маючи гострий розум і, загалом, чималі пропорції.",
+    "У міру того, як розгортаються плани Люсілли, її четверги стають великим успіхом і притягують у її коло персонажів, чиї життя тепер тісно переплітаються з її власним. Звісно, виникають усілякі ускладнення, що призводять до кризи, яка випробовує таланти та геній Люсілли до краю.",
+    "Роман поділяється на дві чіткі частини, адже після того, як перший етап кар’єри Люсілли досягає розв’язки, Оліфант перескакує на десять років, до того самого моменту, коли Люсілла боялася, що почне «втрачати запал». Події в ці більш зрілі роки життя міс Марджорібенкс відбуваються приблизно в той самий час, що й у «Салем Чепел», більш ранньому творі з «Хронік Карлінгфорда».",
+    "Сучасне визнання роману зросло з виходом передмови К. Д. Лівіс до перевидання 1969 року, в якій вона припустила, що Оліфант є «відсутньою ланкою» між Джейн Остін і Джордж Еліот. У Люсіллі є щось, що нагадує читачеві Емму, і що вплинуло на характер Доротеї, яка з’явилася через кілька років після міс Марджорібенкс у класичному романі Еліот «Міддлмарч».",
+    "Зі своїми влучними спостереженнями, повноцінними персонажами та гострим, але сухим гумором, «Міс Марджорібенкс» залишається дещо недооціненим шедевром дев’ятнадцятого століття. Проте, як пише Р. К. Террі у своїй книзі «Вікторіанська популярна художня література», це «найбільш витончений і чарівний роман серії, і твір, який може витримати порівняння з найкращими сучасними романами такого ж типу»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "manly-wade-wellman-short-fiction",
    "version": 1,
