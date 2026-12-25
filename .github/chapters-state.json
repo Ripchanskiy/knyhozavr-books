@@ -7505,6 +7505,15 @@
   "review": true,
   "tag": "maria-edgeworth-castle-rackrent-v1"
  },
+ "marie-belloc-lowndes-the-chink-in-the-armour": {
+  "bytes": 2281783,
+  "chapters": 25,
+  "date": "2026-12-25",
+  "fingerprint": "1b4650e768e0505f",
+  "rel": "marie-belloc-lowndes/the-chink-in-the-armour",
+  "review": true,
+  "tag": "marie-belloc-lowndes-the-chink-in-the-armour-v1"
+ },
  "marie-belloc-lowndes-the-lodger": {
   "bytes": 2185017,
   "chapters": 27,
@@ -7522,6 +7531,15 @@
   "rel": "mark-rutherford/mark-rutherfords-deliverance",
   "review": true,
   "tag": "mark-rutherford-mark-rutherfords-deliverance-v1"
+ },
+ "mark-rutherford-the-autobiography-of-mark-ruther": {
+  "bytes": 995329,
+  "chapters": 10,
+  "date": "2026-12-25",
+  "fingerprint": "9e4ca497d4afa0fc",
+  "rel": "mark-rutherford/the-autobiography-of-mark-rutherford",
+  "review": true,
+  "tag": "mark-rutherford-the-autobiography-of-mark-ruther-v1"
  },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
