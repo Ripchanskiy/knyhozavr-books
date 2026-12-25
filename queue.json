@@ -6,33 +6,28 @@
    "id": "m-e-braddon-the-venetians",
    "title": "The Venetians",
    "author": "M. E. Braddon",
-   "percent": 76
-  },
-  {
-   "id": "m-g-lewis-the-monk",
-   "title": "The Monk",
-   "author": "M. G. Lewis",
-   "percent": 87
+   "percent": 85
   },
   {
    "id": "m-r-james-short-fiction",
    "title": "Short Fiction",
    "author": "M. R. James",
-   "percent": 46
+   "percent": 60
   },
   {
    "id": "mack-reynolds-short-fiction",
    "title": "Short Fiction",
    "author": "Mack Reynolds",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 3
+  },
   {
    "id": "mahatma-gandhi-the-story-of-my-experiments-with",
    "title": "The Story of My Experiments with Truth",
-   "author": "Mahatma Gandhi"
-  },
+   "author": "Mahatma Gandhi",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "manly-wade-wellman-short-fiction",
    "title": "Short Fiction",
@@ -177,8 +172,13 @@
    "id": "mary-augusta-ward-lady-roses-daughter",
    "title": "Lady Rose’s Daughter",
    "author": "Mary Augusta Ward"
+  },
+  {
+   "id": "mary-austin-the-land-of-little-rain",
+   "title": "The Land of Little Rain",
+   "author": "Mary Austin"
   }
  ],
- "waiting": 58,
- "generated_at": "2026-12-25T01:17:08+00:00"
+ "waiting": 57,
+ "generated_at": "2026-12-25T01:32:38+00:00"
 }
