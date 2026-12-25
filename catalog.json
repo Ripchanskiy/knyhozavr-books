@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T12:16:33+00:00",
+ "generated_at": "2026-12-25T12:40:14+00:00",
  "books": [
+  {
+   "id": "marie-belloc-lowndes-the-lodger",
+   "version": 1,
+   "tag": "marie-belloc-lowndes-the-lodger-v1",
+   "fingerprint": "640a3db73b0425cb",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/marie-belloc-lowndes-the-lodger-v1",
+   "date": "2026-12-25T12:40:14Z",
+   "title": "Мешканець",
+   "author": "Марі Беллок Лаундес",
+   "original": "Marie Belloc Lowndes. The Lodger",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/marie-belloc-lowndes/the-lodger",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/marie-belloc-lowndes-the-lodger-v1/marie-belloc-lowndes-the-lodger.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "marie-belloc-lowndes-the-lodger.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/marie-belloc-lowndes-the-lodger-v1/marie-belloc-lowndes-the-lodger.uk.epub",
+     "size": 627870
+    },
+    {
+     "ext": "md",
+     "name": "marie-belloc-lowndes-the-lodger.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/marie-belloc-lowndes-the-lodger-v1/marie-belloc-lowndes-the-lodger.uk.md",
+     "size": 745827
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Квартирант» — перший відомий роман, написаний за мотивами історії про Джека-Різника. У ньому йдеться про життя містера та місіс Бантінг, покоївки й дворецького. У їхній квартирі поселяється ексцентричний квартирант, містер Слют, саме тоді, коли Лондоном прокочується хвиля жахливих убивств. Бантінги захоплюються газетними сенсаціями, а також деталізованими розповідями свого молодого друга, детектива з Скотланд-Ярду.",
+    "Спочатку Ловндес написала «Квартиранта» як оповідання, опубліковане в журналі «Макклюрс», а згодом видала роман у «Дейлі телеграф» у вигляді серіалу. Він мав великий успіх, і за кілька десятиліть було продано понад мільйон примірників. Письменники, як-от Ернест Гемінґвей і Ґертруда Стайн, високо оцінили його, а один сучасний рецензент назвав його «найкращим романом про вбивство, написаним будь-яким живим автором». Згодом його було адаптовано для інших медіа, зокрема як один із перших фільмів Альфреда Гічкока. Сьогодні цей роман досі вважається найкращою художньою адаптацією легенди про Джека-Різника."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "mark-rutherford-mark-rutherfords-deliverance",
    "version": 1,
