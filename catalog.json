@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T10:50:53+00:00",
+ "generated_at": "2026-12-25T10:51:57+00:00",
  "books": [
+  {
+   "id": "maria-edgeworth-castle-rackrent",
+   "version": 1,
+   "tag": "maria-edgeworth-castle-rackrent-v1",
+   "fingerprint": "cacefb1b61b0d30c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/maria-edgeworth-castle-rackrent-v1",
+   "date": "2026-12-25T10:51:57Z",
+   "title": "Замок Ракрент",
+   "author": "Марія Еджворт",
+   "original": "Maria Edgeworth. Castle Rackrent",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/maria-edgeworth/castle-rackrent",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maria-edgeworth-castle-rackrent-v1/maria-edgeworth-castle-rackrent.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "maria-edgeworth-castle-rackrent.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maria-edgeworth-castle-rackrent-v1/maria-edgeworth-castle-rackrent.uk.epub",
+     "size": 635678
+    },
+    {
+     "ext": "md",
+     "name": "maria-edgeworth-castle-rackrent.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maria-edgeworth-castle-rackrent-v1/maria-edgeworth-castle-rackrent.uk.md",
+     "size": 334465
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У XVIII столітті в Ірландії привілейований клас англо-ірландських землевласників, відомий як «Протестантська Асенданція», жив у великих маєтках, а переважно католицькі ірландці були їхніми орендарями та слугами.",
+    "Марія Еджворт належала до цієї англо-ірландської аристократії. Її найвідоміший роман «Замок Рекрент» висміює провали та дурощі її англо-ірландських однолітків, їхнє недбале господарювання та зловживання ірландськими орендарями.",
+    "Оповідачем «Замку Рекрент» є Теді Квірк, чия родина служила в маєтку Рекрент протягом багатьох поколінь. Теді розповідає життєві історії чотирьох послідовних лордів замку Рекрент і про те, як їхній індивідуальний характер і особистість впливають на життя та сім’ї, які від них залежать.",
+    "«Замок Рекрент» був одним із перших історичних романів, написаних англійською мовою, і Вальтер Скотт пізніше назвав його джерелом натхнення для своїх шотландських історичних романів.",
+    "Еджворт додала два набори пояснювальних приміток про аспекти ірландського життя та культури для своїх англійських читачів: виноски в основному тексті та «глосарій», доданий у другому виданні. У цьому виданні Standard Ebooks їх об’єднано в один набір приміток наприкінці книги."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "margaret-oliphant-the-ladies-lindores",
    "version": 1,
