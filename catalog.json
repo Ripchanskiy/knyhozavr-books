@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T22:29:05+00:00",
+ "generated_at": "2026-12-25T22:43:52+00:00",
  "books": [
+  {
+   "id": "matthew-henson-a-negro-explorer-at-the-north-pol",
+   "version": 1,
+   "tag": "matthew-henson-a-negro-explorer-at-the-north-pol-v1",
+   "fingerprint": "5b13f55cfbbb3a20",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/matthew-henson-a-negro-explorer-at-the-north-pol-v1",
+   "date": "2026-12-25T22:43:52Z",
+   "title": "Негр на Північному полюсі",
+   "author": "Метью Генсон",
+   "original": "Matthew Henson. A Negro Explorer at the North Pole",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/matthew-henson/a-negro-explorer-at-the-north-pole",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/matthew-henson-a-negro-explorer-at-the-north-pol-v1/matthew-henson-a-negro-explorer-at-the-north-pol.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "matthew-henson-a-negro-explorer-at-the-north-pol.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/matthew-henson-a-negro-explorer-at-the-north-pol-v1/matthew-henson-a-negro-explorer-at-the-north-pol.uk.epub",
+     "size": 4341210
+    },
+    {
+     "ext": "md",
+     "name": "matthew-henson-a-negro-explorer-at-the-north-pol.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/matthew-henson-a-negro-explorer-at-the-north-pol-v1/matthew-henson-a-negro-explorer-at-the-north-pol.uk.md",
+     "size": 366309
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Коли команда Роберта Пірі першою досягла Північного полюса, на фото був лише один білий чоловік. Його супроводжували четверо ескімосів і Метью Генсон, темношкірий чоловік, який був з Пірі в усіх його експедиціях протягом останніх двадцяти років. Генсон розповідає історію тієї останньої експедиції з відвертістю та теплотою, не перебільшуючи й не применшуючи умов, які довелося витримати команді, зокрема подорожуючи пішки та на санях за температури 50 і більше градусів нижче нуля. Розповідь Генсона — це свідчення стійкості перед виснажливими умовами."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "martin-andersen-nexo-pelle-the-conqueror-jessie",
    "version": 1,
