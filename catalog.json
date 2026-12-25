@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T16:03:52+00:00",
+ "generated_at": "2026-12-25T16:26:34+00:00",
  "books": [
+  {
+   "id": "marmaduke-pickthall-said-the-fisherman",
+   "version": 1,
+   "tag": "marmaduke-pickthall-said-the-fisherman-v1",
+   "fingerprint": "9875f057aa398e65",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/marmaduke-pickthall-said-the-fisherman-v1",
+   "date": "2026-12-25T16:26:34Z",
+   "title": "Саїд-рибалка",
+   "author": "Мармадьюк Пікталь",
+   "original": "Marmaduke Pickthall. Saïd the Fisherman",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/marmaduke-pickthall/said-the-fisherman",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/marmaduke-pickthall-said-the-fisherman-v1/marmaduke-pickthall-said-the-fisherman.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "marmaduke-pickthall-said-the-fisherman.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/marmaduke-pickthall-said-the-fisherman-v1/marmaduke-pickthall-said-the-fisherman.uk.epub",
+     "size": 872920
+    },
+    {
+     "ext": "md",
+     "name": "marmaduke-pickthall-said-the-fisherman.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/marmaduke-pickthall-said-the-fisherman-v1/marmaduke-pickthall-said-the-fisherman.uk.md",
+     "size": 1036602
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Саїд — рибалка, який старанно заощадив невеликий статок, щоб купити кав’ярню. Він уявляє це початком свого соціального злету, аж поки його заощадження таємниче не зникають. Переконаний, що це справа рук джина, він збирає речі та вирушає з дружиною в пошуках нового старту деінде.",
+    "У дорозі Саїд легко просувається вперед завдяки хитрості та крадіжкам, проте його щастя так само легко змінюється на гірше через випадковість або обман інших.",
+    "Після злетів і падінь у своїх статках Саїд нарешті стає купцем, але чи не спричинить його невгамовна жадібність його падіння?"
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "mark-twain-the-innocents-abroad",
    "version": 1,
