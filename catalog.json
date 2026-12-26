@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T11:01:25+00:00",
+ "generated_at": "2026-12-26T11:18:53+00:00",
  "books": [
+  {
+   "id": "mourning-dove-cogewea-the-half-blood",
+   "version": 1,
+   "tag": "mourning-dove-cogewea-the-half-blood-v1",
+   "fingerprint": "37c5045e0c400c5c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/mourning-dove-cogewea-the-half-blood-v1",
+   "date": "2026-12-26T11:18:53Z",
+   "title": "Коґева, напівкровка",
+   "author": "Скорботний горличок",
+   "original": "Mourning Dove. Cogewea, the Half-Blood",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/mourning-dove/cogewea-the-half-blood",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mourning-dove-cogewea-the-half-blood-v1/mourning-dove-cogewea-the-half-blood.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "mourning-dove-cogewea-the-half-blood.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mourning-dove-cogewea-the-half-blood-v1/mourning-dove-cogewea-the-half-blood.uk.epub",
+     "size": 815842
+    },
+    {
+     "ext": "md",
+     "name": "mourning-dove-cogewea-the-half-blood.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mourning-dove-cogewea-the-half-blood-v1/mourning-dove-cogewea-the-half-blood.uk.md",
+     "size": 933079
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Коґева, пустотлива молода ранчерка, живе зі старшою сестрою та її чоловіком на їхньому ранчо «Підкова», розташованому в індіанській резервації Флетгед. Членка племені оканоґан, Коґева все ж зазнає стигматизації як «метис» — зневажливий термін, що історично застосовувався до людей змішаного індіанського та європейського походження. Драма приходить на ранчо «Підкова» з появою Альфреда Денсмора, бізнесмена, який вирушив зі східних штатів у пошуках пригод і грошей. Після того, як він зламав руку, впавши з напівдикого мустанга, Денсмор починає відчувати романтичний інтерес до Коґеви, що викликає суперництво з Джимом, другом Коґеви, який є керівником ранчо та таким самим метисом. Коґеві доводиться долати переплетені виклики вибору нареченого та осмислення своєї етнічної ідентичності, за допомогою порад у формі історій, розказаних її бабусею, Стемтеемä.",
+    "«Коґева» була одним із перших романів, коли-небудь опублікованих жінкою-корінною американкою. Він став результатом співпраці між Морнінґ Дов і її редактором, Лукуллом Вірджилом Маквортером, євроамериканським антропологом і прихильником корінних американських культур. Критики сперечаються щодо ступеня впливу Маквортера на кінцевий продукт, але листування самої Морнінґ Дов із Маквортером свідчить про те, що він значно переробив її чернетку та вніс у роман власний голос. «Коґева» й досі вивчається як ранній приклад літератури корінних американців."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "mor-jokai-midst-the-wild-carpathians-robert-nisb",
    "version": 1,
