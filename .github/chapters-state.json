@@ -8063,6 +8063,15 @@
   "review": true,
   "tag": "noel-coward-hay-fever-v1"
  },
+ "noel-coward-the-vortex": {
+  "bytes": 440769,
+  "chapters": 3,
+  "date": "2026-12-26",
+  "fingerprint": "7f7f12605adce4cd",
+  "rel": "noel-coward/the-vortex",
+  "review": true,
+  "tag": "noel-coward-the-vortex-v1"
+ },
  "noel-loomis-short-science-fiction": {
   "bytes": 1076973,
   "chapters": 9,
