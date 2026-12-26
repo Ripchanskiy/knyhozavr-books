@@ -8180,6 +8180,15 @@
   "review": true,
   "tag": "oscar-wilde-an-ideal-husband-v1"
  },
+ "oscar-wilde-lady-windermeres-fan": {
+  "bytes": 474582,
+  "chapters": 4,
+  "date": "2026-12-26",
+  "fingerprint": "6750883ac1e390b5",
+  "rel": "oscar-wilde/lady-windermeres-fan",
+  "review": true,
+  "tag": "oscar-wilde-lady-windermeres-fan-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
