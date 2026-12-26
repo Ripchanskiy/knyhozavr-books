@@ -7892,6 +7892,15 @@
   "review": true,
   "tag": "max-beerbohm-the-works-of-max-beerbohm-v1"
  },
+ "max-weber-the-protestant-ethic-and-the-spirit-of": {
+  "bytes": 1951762,
+  "chapters": 9,
+  "date": "2026-12-26",
+  "fingerprint": "04ccfadc8efc8ca8",
+  "rel": "max-weber/the-protestant-ethic-and-the-spirit-of-capitalism",
+  "review": true,
+  "tag": "max-weber-the-protestant-ethic-and-the-spirit-of-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
