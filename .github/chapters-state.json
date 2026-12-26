@@ -8117,6 +8117,15 @@
   "review": true,
   "tag": "okakura-kakuzo-the-book-of-tea-v1"
  },
+ "olaudah-equiano-the-interesting-narrative-of-the": {
+  "bytes": 1725011,
+  "chapters": 15,
+  "date": "2026-12-26",
+  "fingerprint": "6747bec63f88c35a",
+  "rel": "olaudah-equiano/the-interesting-narrative-of-the-life-of-olaudah-equiano",
+  "review": true,
+  "tag": "olaudah-equiano-the-interesting-narrative-of-the-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
