@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "niccolo-machiavelli-discourses-on-livy-ninian-hi",
-   "title": "Discourses on Livy",
-   "author": "Niccolò Machiavelli",
-   "percent": 64
-  },
-  {
    "id": "noel-coward-hay-fever",
    "title": "Hay Fever",
    "author": "Noël Coward",
-   "percent": 37
+   "percent": 63
   },
   {
    "id": "noel-coward-the-vortex",
    "title": "The Vortex",
    "author": "Noël Coward",
-   "percent": 6
+   "percent": 31
   },
   {
    "id": "noel-loomis-short-science-fiction",
    "title": "Short Science Fiction",
    "author": "Noel Loomis",
+   "percent": 36
+  },
+  {
+   "id": "norbert-jacques-dr-mabuse-the-gambler-lilian-a-c",
+   "title": "Dr. Mabuse, the Gambler",
+   "author": "Norbert Jacques",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "norbert-jacques-dr-mabuse-the-gambler-lilian-a-c",
-   "title": "Dr. Mabuse, the Gambler",
-   "author": "Norbert Jacques"
-  },
   {
    "id": "norman-angell-the-great-illusion",
    "title": "The Great Illusion",
@@ -177,8 +172,13 @@
    "id": "p-g-wodehouse-psmith-journalist",
    "title": "Psmith, Journalist",
    "author": "P. G. Wodehouse"
+  },
+  {
+   "id": "p-g-wodehouse-right-ho-jeeves",
+   "title": "Right Ho, Jeeves",
+   "author": "P. G. Wodehouse"
   }
  ],
- "waiting": 144,
- "generated_at": "2026-12-26T12:42:00+00:00"
+ "waiting": 143,
+ "generated_at": "2026-12-26T13:05:05+00:00"
 }
