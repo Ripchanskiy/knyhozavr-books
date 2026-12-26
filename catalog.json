@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T05:09:00+00:00",
+ "generated_at": "2026-12-26T05:16:29+00:00",
  "books": [
+  {
+   "id": "maurice-leblanc-the-secret-tomb-alexander-teixei",
+   "version": 1,
+   "tag": "maurice-leblanc-the-secret-tomb-alexander-teixei-v1",
+   "fingerprint": "8d2fbef057300745",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/maurice-leblanc-the-secret-tomb-alexander-teixei-v1",
+   "date": "2026-12-26T05:16:29Z",
+   "title": "Таємна гробниця",
+   "author": "Моріс Леблан",
+   "original": "Maurice Leblanc. The Secret Tomb",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/maurice-leblanc/the-secret-tomb/alexander-teixeira-de-mattos",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-the-secret-tomb-alexander-teixei-v1/maurice-leblanc-the-secret-tomb-alexander-teixei.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "maurice-leblanc-the-secret-tomb-alexander-teixei.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-the-secret-tomb-alexander-teixei-v1/maurice-leblanc-the-secret-tomb-alexander-teixei.uk.epub",
+     "size": 853585
+    },
+    {
+     "ext": "md",
+     "name": "maurice-leblanc-the-secret-tomb-alexander-teixei.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-the-secret-tomb-alexander-teixei-v1/maurice-leblanc-the-secret-tomb-alexander-teixei.uk.md",
+     "size": 662153
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Коли дора, канатоходка й хіромантка, прибуває до Шато де Роборе з цирком, вона вже помічає дивні розкопки на території. Доля відкриває їй родинний зв’язок і втягує її та її строкату команду дітей-сиріт війни у пошуки давно втраченого родинного скарбу, але її новий заклятий ворог завжди поруч.",
+    "Моріс Леблан, найвідоміший своїми історіями про Арсена Люпена, тут перемикається на нову героїню, але шанувальники його інших творів знайдуть її дивно знайомою. Справді, таємниця, представлена тут, пізніше згадується в «Графині Каліостро» як загадка, яку Люпен не мав часу розгадати. Цю книгу спочатку публікували в Le Journal з січня по березень 1923 року, а у формі роману її видали як французькою, так і в цьому англійському перекладі пізніше того ж року. Згодом її також екранізували як французький телефільм у 1983 році."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "maurice-leblanc-the-golden-triangle-alexander-te",
    "version": 1,
