@@ -7811,6 +7811,15 @@
   "review": true,
   "tag": "maurice-leblanc-the-confessions-of-arsene-lupin-v1"
  },
+ "maurice-leblanc-the-eight-strokes-of-the-clock-a": {
+  "bytes": 1342293,
+  "chapters": 9,
+  "date": "2026-12-26",
+  "fingerprint": "295d6be92a1c4f52",
+  "rel": "maurice-leblanc/the-eight-strokes-of-the-clock",
+  "review": true,
+  "tag": "maurice-leblanc-the-eight-strokes-of-the-clock-a-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
