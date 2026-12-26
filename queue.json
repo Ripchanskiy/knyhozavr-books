@@ -6,33 +6,28 @@
    "id": "o-henry-short-fiction",
    "title": "Short Fiction",
    "author": "O. Henry",
-   "percent": 9
+   "percent": 10
   },
   {
    "id": "olaf-stapledon-last-and-first-men",
    "title": "Last and First Men",
    "author": "Olaf Stapledon",
-   "percent": 66
-  },
-  {
-   "id": "olaudah-equiano-the-interesting-narrative-of-the",
-   "title": "The Interesting Narrative of the Life of Olaudah Equiano",
-   "author": "Olaudah Equiano",
-   "percent": 86
+   "percent": 74
   },
   {
    "id": "oliver-goldsmith-she-stoops-to-conquer",
    "title": "She Stoops to Conquer",
    "author": "Oliver Goldsmith",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 11
+  },
   {
    "id": "oliver-goldsmith-the-vicar-of-wakefield",
    "title": "The Vicar of Wakefield",
-   "author": "Oliver Goldsmith"
-  },
+   "author": "Oliver Goldsmith",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "oliver-la-farge-laughing-boy",
    "title": "Laughing Boy",
@@ -177,8 +172,13 @@
    "id": "p-g-wodehouse-the-head-of-kays",
    "title": "The Head of Kay’s",
    "author": "P. G. Wodehouse"
+  },
+  {
+   "id": "p-g-wodehouse-the-little-nugget",
+   "title": "The Little Nugget",
+   "author": "P. G. Wodehouse"
   }
  ],
- "waiting": 136,
- "generated_at": "2026-12-26T15:22:49+00:00"
+ "waiting": 135,
+ "generated_at": "2026-12-26T15:27:44+00:00"
 }
