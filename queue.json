@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "miles-franklin-my-brilliant-career",
-   "title": "My Brilliant Career",
-   "author": "Miles Franklin",
-   "percent": 84
-  },
-  {
    "id": "mor-jokai-midst-the-wild-carpathians-robert-nisb",
    "title": "’Midst the Wild Carpathians",
    "author": "Mór Jókai",
-   "percent": 39
+   "percent": 52
   },
   {
    "id": "mor-jokai-the-slaves-of-the-padishah-robert-nisb",
    "title": "The Slaves of the Padishah",
    "author": "Mór Jókai",
-   "percent": 3
+   "percent": 14
   },
   {
    "id": "mourning-dove-cogewea-the-half-blood",
    "title": "Cogewea, the Half-Blood",
    "author": "Mourning Dove",
+   "percent": 18
+  },
+  {
+   "id": "nathaniel-hawthorne-the-blithedale-romance",
+   "title": "The Blithedale Romance",
+   "author": "Nathaniel Hawthorne",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "nathaniel-hawthorne-the-blithedale-romance",
-   "title": "The Blithedale Romance",
-   "author": "Nathaniel Hawthorne"
-  },
   {
    "id": "nathaniel-hawthorne-the-house-of-the-seven-gable",
    "title": "The House of the Seven Gables",
@@ -177,8 +172,13 @@
    "id": "p-g-wodehouse-a-prefects-uncle",
    "title": "A Prefect’s Uncle",
    "author": "P. G. Wodehouse"
+  },
+  {
+   "id": "p-g-wodehouse-golf-stories",
+   "title": "Golf Stories",
+   "author": "P. G. Wodehouse"
   }
  ],
- "waiting": 154,
- "generated_at": "2026-12-26T09:41:09+00:00"
+ "waiting": 153,
+ "generated_at": "2026-12-26T09:57:58+00:00"
 }
