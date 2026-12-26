@@ -7910,6 +7910,15 @@
   "review": true,
   "tag": "max-weber-the-protestant-ethic-and-the-spirit-of-v1"
  },
+ "metta-victor-the-dead-letter": {
+  "bytes": 2237665,
+  "chapters": 23,
+  "date": "2026-12-26",
+  "fingerprint": "391fc15c610d3dcb",
+  "rel": "metta-victor/the-dead-letter",
+  "review": true,
+  "tag": "metta-victor-the-dead-letter-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
