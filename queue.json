@@ -6,33 +6,28 @@
    "id": "o-henry-short-fiction",
    "title": "Short Fiction",
    "author": "O. Henry",
-   "percent": 5
+   "percent": 6
   },
   {
    "id": "octave-mirbeau-calvary-louis-rich",
    "title": "Calvary",
    "author": "Octave Mirbeau",
-   "percent": 50
-  },
-  {
-   "id": "okakura-kakuzo-the-book-of-tea",
-   "title": "The Book of Tea",
-   "author": "Okakura Kakuzō",
-   "percent": 46
+   "percent": 58
   },
   {
    "id": "olaf-stapledon-last-and-first-men",
    "title": "Last and First Men",
    "author": "Olaf Stapledon",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 12
+  },
   {
    "id": "olaudah-equiano-the-interesting-narrative-of-the",
    "title": "The Interesting Narrative of the Life of Olaudah Equiano",
-   "author": "Olaudah Equiano"
-  },
+   "author": "Olaudah Equiano",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "oliver-goldsmith-she-stoops-to-conquer",
    "title": "She Stoops to Conquer",
@@ -177,8 +172,13 @@
    "id": "p-g-wodehouse-the-coming-of-bill",
    "title": "The Coming of Bill",
    "author": "P. G. Wodehouse"
+  },
+  {
+   "id": "p-g-wodehouse-the-gold-bat",
+   "title": "The Gold Bat",
+   "author": "P. G. Wodehouse"
   }
  ],
- "waiting": 138,
- "generated_at": "2026-12-26T14:44:11+00:00"
+ "waiting": 137,
+ "generated_at": "2026-12-26T14:50:15+00:00"
 }
