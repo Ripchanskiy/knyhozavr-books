@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "maurice-leblanc-the-golden-triangle-alexander-te",
-   "title": "The Golden Triangle",
-   "author": "Maurice Leblanc",
-   "percent": 76
-  },
-  {
    "id": "maurice-leblanc-the-secret-of-sarek-alexander-te",
    "title": "The Secret of Sarek",
    "author": "Maurice Leblanc",
-   "percent": 72
+   "percent": 95
   },
   {
    "id": "maurice-leblanc-the-secret-tomb-alexander-teixei",
    "title": "The Secret Tomb",
    "author": "Maurice Leblanc",
-   "percent": 68
+   "percent": 95
   },
   {
    "id": "maurice-leblanc-the-teeth-of-the-tiger-alexander",
    "title": "The Teeth of the Tiger",
    "author": "Maurice Leblanc",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 17
+  },
   {
    "id": "max-beerbohm-the-works-of-max-beerbohm",
    "title": "The Works of Max Beerbohm",
-   "author": "Max Beerbohm"
-  },
+   "author": "Max Beerbohm",
+   "percent": 4
+  }
+ ],
+ "next": [
   {
    "id": "max-beerbohm-zuleika-dobson",
    "title": "Zuleika Dobson",
@@ -109,6 +104,6 @@
    "author": "Nella Larsen"
   }
  ],
- "waiting": 16,
- "generated_at": "2026-12-26T04:31:02+00:00"
+ "waiting": 15,
+ "generated_at": "2026-12-26T05:09:17+00:00"
 }
