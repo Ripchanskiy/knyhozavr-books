@@ -1,7 +1,95 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T02:32:53+00:00",
+ "generated_at": "2026-12-26T02:56:52+00:00",
  "books": [
+  {
+   "id": "maurice-leblanc-the-crystal-stopper-alexander-te",
+   "version": 1,
+   "tag": "maurice-leblanc-the-crystal-stopper-alexander-te-v1",
+   "fingerprint": "9bed2b959bac65ec",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/maurice-leblanc-the-crystal-stopper-alexander-te-v1",
+   "date": "2026-12-26T02:56:52Z",
+   "title": "Кришталева пробка",
+   "author": "Моріс Леблан",
+   "original": "Maurice Leblanc. The Crystal Stopper",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/maurice-leblanc/the-crystal-stopper/alexander-teixeira-de-mattos",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-the-crystal-stopper-alexander-te-v1/maurice-leblanc-the-crystal-stopper-alexander-te.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "maurice-leblanc-the-crystal-stopper-alexander-te.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-the-crystal-stopper-alexander-te-v1/maurice-leblanc-the-crystal-stopper-alexander-te.uk.epub",
+     "size": 793558
+    },
+    {
+     "ext": "md",
+     "name": "maurice-leblanc-the-crystal-stopper-alexander-te.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-the-crystal-stopper-alexander-te-v1/maurice-leblanc-the-crystal-stopper-alexander-te.uk.md",
+     "size": 693395
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Спроба Арсена Люпена пограбувати депутата Добрека обернулася жахливою трагедією, залишивши по собі вбиту людину та двох його спільників у руках поліції. Тепер він опиняється втягнутим у дедалі більш змовницьку спіраль, намагаючись отримати важелі впливу на людей, які можуть звільнити його людей. Події розгортаються перед подіями, описаними у 813-му, і знову показують Люпена в зовсім іншому світлі, ніж у попередніх книгах. Часом майже впадаючи у відчай, ця історія показує, як він бореться зі своїми особистими моральними принципами, намагаючись зробити все найкраще для тих, хто йому найближчий.",
+    "Історія вперше була опублікована частинами в газеті «Le Journal» у 1912 році, а згодом вийшла окремою книгою як французькою мовою, так і в цьому англійському перекладі Александра Тейшейри де Маттоса у 1913 році."
+   ],
+   "description_lang": "uk"
+  },
+  {
+   "id": "maurice-leblanc-the-extraordinary-adventures-of",
+   "version": 1,
+   "tag": "maurice-leblanc-the-extraordinary-adventures-of-v1",
+   "fingerprint": "2f00074b833a75ab",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/maurice-leblanc-the-extraordinary-adventures-of-v1",
+   "date": "2026-12-26T02:33:39Z",
+   "title": "Надзвичайні пригоди Арсена Люпена, джентльмена-грабіжника",
+   "author": "Моріс Леблан",
+   "original": "Maurice Leblanc. The Extraordinary Adventures of Arsène Lupin, Gentleman-Burglar",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив",
+    "Пригоди",
+    "Оповідання"
+   ],
+   "source": "https://standardebooks.org/ebooks/maurice-leblanc/the-extraordinary-adventures-of-arsene-lupin-gentleman-burglar/george-morehead",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-the-extraordinary-adventures-of-v1/maurice-leblanc-the-extraordinary-adventures-of.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "maurice-leblanc-the-extraordinary-adventures-of.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-the-extraordinary-adventures-of-v1/maurice-leblanc-the-extraordinary-adventures-of.uk.epub",
+     "size": 681413
+    },
+    {
+     "ext": "md",
+     "name": "maurice-leblanc-the-extraordinary-adventures-of.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-the-extraordinary-adventures-of-v1/maurice-leblanc-the-extraordinary-adventures-of.uk.md",
+     "size": 513291
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Арсен Люпен, з його фірмовим дотепством, протягом дев’яти коротких оповідань вибудовує плани, щоб викрасти багато найкращих антикварних речей і творів мистецтва Франції просто з-під носа їхніх власників. Лише його класичний супротивник детектив Ґанімард має достатньо кмітливості, щоб спробувати зірвати плани Арсена, хоча й з неоднозначними результатами.",
+    "Ця перша збірка з дев’яти оповідань про Арсена Люпена вперше була опублікована частинами в журналі Je Sais Tout у 1905 році та перекладена англійською мовою в 1910-му. Остання історія збірки представляє Герлока Шолмса. У перших виданнях Шолмс був просто несанкціонованим Шерлоком Холмсом, але ця поява роздратувала Артура Конан Дойла; ім’я персонажа було змінено на «Герлок Шолмс» для пізніших видань і майбутніх історій. Згодом Арсен Люпен з’явився більш ніж у п’ятдесяти оповіданнях Моріса Леблана, а також у багатьох інших книгах, фільмах і п’єсах по всьому світу."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "maurice-leblanc-813-alexander-teixeira-de-mattos",
    "version": 1,
