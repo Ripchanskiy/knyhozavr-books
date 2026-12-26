@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T02:56:52+00:00",
+ "generated_at": "2026-12-26T04:30:44+00:00",
  "books": [
+  {
+   "id": "maurice-leblanc-the-hollow-needle-alexander-teix",
+   "version": 1,
+   "tag": "maurice-leblanc-the-hollow-needle-alexander-teix-v1",
+   "fingerprint": "80bb3d080110504c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/maurice-leblanc-the-hollow-needle-alexander-teix-v1",
+   "date": "2026-12-26T04:30:44Z",
+   "title": "Порожня голка",
+   "author": "Моріс Леблан",
+   "original": "Maurice Leblanc. The Hollow Needle",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/maurice-leblanc/the-hollow-needle/alexander-teixeira-de-mattos",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-the-hollow-needle-alexander-teix-v1/maurice-leblanc-the-hollow-needle-alexander-teix.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "maurice-leblanc-the-hollow-needle-alexander-teix.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-the-hollow-needle-alexander-teix-v1/maurice-leblanc-the-hollow-needle-alexander-teix.uk.epub",
+     "size": 899371
+    },
+    {
+     "ext": "md",
+     "name": "maurice-leblanc-the-hollow-needle-alexander-teix.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-the-hollow-needle-alexander-teix-v1/maurice-leblanc-the-hollow-needle-alexander-teix.uk.md",
+     "size": 613382
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У цьому першому повноцінному романі про Арсена Люпена джентльмен-злодій залишається примарною фігурою протягом більшої частини твору, діючи на крок попереду закону з прихованою метою. Щоб протистояти цьому антигерою, Леблан представляє Ісидора Бореле, юного геніального детектива. З’являються також давні вороги детектив Ганімар і (у зміненому імені, щоб уникнути порушення авторських прав) Герлок Шольмес. Війна воль, що розгортається, затягує Ісидора сільською Францією, коли він намагається з’ясувати мотиви Люпена.",
+    "«Порожниста голка» вперше була опублікована частинами в журналі Je Sais Tout у 1908–1909 роках, а англійською мовою перекладена у 1910 році. Арсен Люпен з’являвся ще в багатьох оповіданнях і п’єсах, а пряме продовження цієї історії, «Друге обличчя Арсена Люпена», було написано П’єром Буало та П’єром Аюро у 1975 році."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "maurice-leblanc-the-crystal-stopper-alexander-te",
    "version": 1,
