@@ -8189,6 +8189,15 @@
   "review": true,
   "tag": "oscar-wilde-lady-windermeres-fan-v1"
  },
+ "oscar-wilde-lord-arthur-saviles-crime-and-other": {
+  "bytes": 789786,
+  "chapters": 5,
+  "date": "2026-12-26",
+  "fingerprint": "2431f085d4fb3e52",
+  "rel": "oscar-wilde/lord-arthur-saviles-crime-and-other-stories",
+  "review": true,
+  "tag": "oscar-wilde-lord-arthur-saviles-crime-and-other-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
