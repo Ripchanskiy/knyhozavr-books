@@ -8234,6 +8234,15 @@
   "review": true,
   "tag": "p-g-wodehouse-a-damsel-in-distress-v1"
  },
+ "p-g-wodehouse-a-prefects-uncle": {
+  "bytes": 1307042,
+  "chapters": 18,
+  "date": "2026-12-26",
+  "fingerprint": "28ac1c5daffcf4a5",
+  "rel": "p-g-wodehouse/a-prefects-uncle",
+  "review": true,
+  "tag": "p-g-wodehouse-a-prefects-uncle-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
