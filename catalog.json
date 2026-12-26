@@ -1,7 +1,55 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T13:37:07+00:00",
+ "generated_at": "2026-12-26T13:46:57+00:00",
  "books": [
+  {
+   "id": "noel-loomis-short-science-fiction",
+   "version": 1,
+   "tag": "noel-loomis-short-science-fiction-v1",
+   "fingerprint": "846118b294776b92",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/noel-loomis-short-science-fiction-v1",
+   "date": "2026-12-26T13:46:57Z",
+   "title": "Коротка наукова фантастика",
+   "author": "Ноел Луміс",
+   "original": "Noel Loomis. Short Science Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив",
+    "Наукова фантастика",
+    "Оповідання",
+    "Подорожі",
+    "Релігія"
+   ],
+   "source": "https://standardebooks.org/ebooks/noel-loomis/short-science-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/noel-loomis-short-science-fiction-v1/noel-loomis-short-science-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "noel-loomis-short-science-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/noel-loomis-short-science-fiction-v1/noel-loomis-short-science-fiction.uk.epub",
+     "size": 663202
+    },
+    {
+     "ext": "md",
+     "name": "noel-loomis-short-science-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/noel-loomis-short-science-fiction-v1/noel-loomis-short-science-fiction.uk.md",
+     "size": 460666
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Ноел Луміс був плідним автором короткої прози для популярних журналів у стилі «палп» з 1930-х до 1970-х років. Хоча він написав чимало вестернів і трохи короткої прози у жанрі вестерн, більшість його творів малої форми були науковою фантастикою.",
+    "Наукова фантастика Луміса відрізняється від творів багатьох його сучасників тим, що хоча він, безумовно, писав історії про космічні подорожі та футуристичні військові дії, його твори частіше уявляли майбутню еволюцію робітничих професій, зокрема (і особливо) його власного професійного досвіду як оператора лінотипної машини.",
+    "У науковій фантастиці Луміса читачі знайдуть звичні для епохи історії про футуристичні війни, подорожі в часі та міжпланетні дослідження; але так само часто вони натраплять на розповіді про логістику футуристичних паркінгів, судові процеси щодо особистих травм і навіть про те, як згинати закони часу та простору, щоб встигнути до дедлайнів видавництва."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "noel-coward-hay-fever",
    "version": 1,
