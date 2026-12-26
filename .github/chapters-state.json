@@ -8117,6 +8117,15 @@
   "review": true,
   "tag": "okakura-kakuzo-the-book-of-tea-v1"
  },
+ "olaf-stapledon-last-and-first-men": {
+  "bytes": 2585310,
+  "chapters": 19,
+  "date": "2026-12-26",
+  "fingerprint": "920245bc5eb37d9a",
+  "rel": "olaf-stapledon/last-and-first-men",
+  "review": true,
+  "tag": "olaf-stapledon-last-and-first-men-v1"
+ },
  "olaudah-equiano-the-interesting-narrative-of-the": {
   "bytes": 1725011,
   "chapters": 15,
