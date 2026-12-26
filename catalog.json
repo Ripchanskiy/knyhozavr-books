@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T17:44:51+00:00",
+ "generated_at": "2026-12-26T18:44:25+00:00",
  "books": [
+  {
+   "id": "ovid-metamorphoses-various-translators",
+   "version": 1,
+   "tag": "ovid-metamorphoses-various-translators-v1",
+   "fingerprint": "37835be02d6166cc",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ovid-metamorphoses-various-translators-v1",
+   "date": "2026-12-26T18:44:25Z",
+   "title": "Метаморфози",
+   "author": "Овідій",
+   "original": "Ovid. Metamorphoses",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Поезія"
+   ],
+   "source": "https://standardebooks.org/ebooks/ovid/metamorphoses/various-translators",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ovid-metamorphoses-various-translators-v1/ovid-metamorphoses-various-translators.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "ovid-metamorphoses-various-translators.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ovid-metamorphoses-various-translators-v1/ovid-metamorphoses-various-translators.uk.epub",
+     "size": 1326611
+    },
+    {
+     "ext": "md",
+     "name": "ovid-metamorphoses-various-translators.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ovid-metamorphoses-various-translators-v1/ovid-metamorphoses-various-translators.uk.md",
+     "size": 1343006
+    }
+   ],
+   "versions": 1,
+   "verse": true,
+   "review": true,
+   "description": [
+    "«Метаморфози» Овідія — це епічна поема, написана латиною, що складається з п’ятнадцяти книг і досліджує тему перетворення та змін. Розповідь іде в хронологічному порядку, починаючи зі створення світу і закінчуючи правлінням Юлія Цезаря. Овідій переказує традиційні грецькі та римські міфи, зосереджуючись на перетвореннях богів, героїв і смертних, які зазнають фізичних, емоційних і психологічних змін, що відображають складність людського досвіду. До найвідоміших історій у «Метаморфозах» належать оповіді про Аполлона і Дафну, Пірама і Тісбу, Нарциса та Ехо, а також падіння Ікара.",
+    "Хоча сучасні науковці вважають цю епічну поему magnum opus Овідія, за життя твір не був добре сприйнятий: римський імператор Август навіть заслав Овідія та заборонив його книги в римських бібліотеках. Сьогодні цей твір вважається одним із найвпливовіших у західній культурі та надихнув незліченну кількість авторів, таких як Шекспір, Чосер і Данте."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "oscar-wilde-lord-arthur-saviles-crime-and-other",
    "version": 1,
