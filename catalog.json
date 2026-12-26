@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T11:58:23+00:00",
+ "generated_at": "2026-12-26T12:10:00+00:00",
  "books": [
+  {
+   "id": "mor-jokai-the-slaves-of-the-padishah-robert-nisb",
+   "version": 1,
+   "tag": "mor-jokai-the-slaves-of-the-padishah-robert-nisb-v1",
+   "fingerprint": "9e035319a11c8e5b",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/mor-jokai-the-slaves-of-the-padishah-robert-nisb-v1",
+   "date": "2026-12-26T12:10:00Z",
+   "title": "Раби падишаха",
+   "author": "Мор Йокаї",
+   "original": "Mór Jókai. The Slaves of the Padishah",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/mor-jokai/the-slaves-of-the-padishah/robert-nisbet-bain",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mor-jokai-the-slaves-of-the-padishah-robert-nisb-v1/mor-jokai-the-slaves-of-the-padishah-robert-nisb.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "mor-jokai-the-slaves-of-the-padishah-robert-nisb.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mor-jokai-the-slaves-of-the-padishah-robert-nisb-v1/mor-jokai-the-slaves-of-the-padishah-robert-nisb.uk.epub",
+     "size": 922590
+    },
+    {
+     "ext": "md",
+     "name": "mor-jokai-the-slaves-of-the-padishah-robert-nisb.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mor-jokai-the-slaves-of-the-padishah-robert-nisb-v1/mor-jokai-the-slaves-of-the-padishah-robert-nisb.uk.md",
+     "size": 1049782
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Міклош Телекі, трансильванський шляхтич і радник князя Апафі, — амбітний і хитрий політик, який прагне збільшити свою владу та соціальний статус. Для цього він намагається маніпулювати членами Османського султанату, щоб вони напали на Угорщину, сподіваючись стати її палатином.",
+    "Продовження роману «Серед диких Карпат», «Раби падишаха» знову знайомить нас із більшістю персонажів попередньої книги. Як і перша частина, цей роман є художньою версією реальних подій: у цьому випадку — втрати Туреччиною контролю над Угорщиною та розширення Священної Римської імперії на території, які раніше контролював султанат."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "nathaniel-hawthorne-the-house-of-the-seven-gable",
    "version": 1,
