@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T17:19:43+00:00",
+ "generated_at": "2026-12-26T17:35:27+00:00",
  "books": [
+  {
+   "id": "oscar-wilde-lady-windermeres-fan",
+   "version": 1,
+   "tag": "oscar-wilde-lady-windermeres-fan-v1",
+   "fingerprint": "6750883ac1e390b5",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/oscar-wilde-lady-windermeres-fan-v1",
+   "date": "2026-12-26T17:35:27Z",
+   "title": "Віяло леді Віндермір",
+   "author": "Оскар Вайлд",
+   "original": "Oscar Wilde. Lady Windermere’s Fan",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Драма"
+   ],
+   "source": "https://standardebooks.org/ebooks/oscar-wilde/lady-windermeres-fan",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/oscar-wilde-lady-windermeres-fan-v1/oscar-wilde-lady-windermeres-fan.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "oscar-wilde-lady-windermeres-fan.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/oscar-wilde-lady-windermeres-fan-v1/oscar-wilde-lady-windermeres-fan.uk.epub",
+     "size": 527886
+    },
+    {
+     "ext": "md",
+     "name": "oscar-wilde-lady-windermeres-fan.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/oscar-wilde-lady-windermeres-fan-v1/oscar-wilde-lady-windermeres-fan.uk.md",
+     "size": 201742
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Леді Віндермір, яка підозрює чоловіка у зраді, вирішує його покинути. Її колишня суперниця, місіс Ерлінн, приходить їй на допомогу та переконує повернутися до лорда Віндерміра, перш ніж ситуація перетвориться на скандал. Роблячи це, місіс Ерлінн наражає себе на скандал і мусить обирати між власною репутацією та порятунком стосунків Віндермірів.",
+    "«Віяло леді Віндермір» стало першою успішною п’єсою Оскара Вайлда та першою з його надзвичайно популярних комедій про вищий світ, яка завершилася п’єсою «Як важливо бути серйозним». Прем’єра відбулася 20 лютого 1892 року в театрі «Сент-Джеймс» у Лондоні, а згодом вистава гастролювала країною протягом кількох місяців."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "oscar-wilde-an-ideal-husband",
    "version": 1,
