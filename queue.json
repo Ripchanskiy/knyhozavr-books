@@ -6,33 +6,28 @@
    "id": "maurice-leblanc-the-teeth-of-the-tiger-alexander",
    "title": "The Teeth of the Tiger",
    "author": "Maurice Leblanc",
-   "percent": 21
-  },
-  {
-   "id": "max-beerbohm-the-works-of-max-beerbohm",
-   "title": "The Works of Max Beerbohm",
-   "author": "Max Beerbohm",
-   "percent": 37
+   "percent": 26
   },
   {
    "id": "max-beerbohm-zuleika-dobson",
    "title": "Zuleika Dobson",
    "author": "Max Beerbohm",
-   "percent": 2
+   "percent": 16
   },
   {
    "id": "max-weber-the-protestant-ethic-and-the-spirit-of",
    "title": "The Protestant Ethic and the Spirit of Capitalism",
    "author": "Max Weber",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 23
+  },
   {
    "id": "may-sinclair-mary-olivier-a-life",
    "title": "Mary Olivier: A Life",
-   "author": "May Sinclair"
-  },
+   "author": "May Sinclair",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "metta-victor-the-dead-letter",
    "title": "The Dead Letter",
@@ -94,6 +89,6 @@
    "author": "Nella Larsen"
   }
  ],
- "waiting": 13,
- "generated_at": "2026-12-26T05:17:36+00:00"
+ "waiting": 12,
+ "generated_at": "2026-12-26T05:30:01+00:00"
 }
