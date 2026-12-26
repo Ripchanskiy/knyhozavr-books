@@ -6,33 +6,28 @@
    "id": "o-henry-short-fiction",
    "title": "Short Fiction",
    "author": "O. Henry",
-   "percent": 0
+   "percent": 39
   },
   {
    "id": "owen-johnson-stover-at-yale",
    "title": "Stover at Yale",
    "author": "Owen Johnson",
-   "percent": 66
-  },
-  {
-   "id": "owen-wister-the-virginian",
-   "title": "The Virginian",
-   "author": "Owen Wister",
-   "percent": 77
+   "percent": 85
   },
   {
    "id": "p-g-wodehouse-a-damsel-in-distress",
    "title": "A Damsel in Distress",
    "author": "P. G. Wodehouse",
-   "percent": 60
-  }
- ],
- "next": [
+   "percent": 92
+  },
   {
    "id": "p-g-wodehouse-a-gentleman-of-leisure",
    "title": "A Gentleman of Leisure",
-   "author": "P. G. Wodehouse"
-  },
+   "author": "P. G. Wodehouse",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "p-g-wodehouse-a-prefects-uncle",
    "title": "A Prefect’s Uncle",
@@ -177,8 +172,13 @@
    "id": "paul-dukes-red-dusk-and-the-morrow",
    "title": "Red Dusk and the Morrow",
    "author": "Paul Dukes"
+  },
+  {
+   "id": "paul-laurence-dunbar-the-sport-of-the-gods",
+   "title": "The Sport of the Gods",
+   "author": "Paul Laurence Dunbar"
   }
  ],
- "waiting": 126,
- "generated_at": "2026-12-26T20:00:28+00:00"
+ "waiting": 125,
+ "generated_at": "2026-12-26T20:40:59+00:00"
 }
