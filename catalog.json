@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T15:22:23+00:00",
+ "generated_at": "2026-12-26T15:27:20+00:00",
  "books": [
+  {
+   "id": "olaudah-equiano-the-interesting-narrative-of-the",
+   "version": 1,
+   "tag": "olaudah-equiano-the-interesting-narrative-of-the-v1",
+   "fingerprint": "6747bec63f88c35a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/olaudah-equiano-the-interesting-narrative-of-the-v1",
+   "date": "2026-12-26T15:27:19Z",
+   "title": "Цікава розповідь про життя Олауди Еквіано",
+   "author": "Олауда Еквіано",
+   "original": "Olaudah Equiano. The Interesting Narrative of the Life of Olaudah Equiano",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/olaudah-equiano/the-interesting-narrative-of-the-life-of-olaudah-equiano",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/olaudah-equiano-the-interesting-narrative-of-the-v1/olaudah-equiano-the-interesting-narrative-of-the.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "olaudah-equiano-the-interesting-narrative-of-the.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/olaudah-equiano-the-interesting-narrative-of-the-v1/olaudah-equiano-the-interesting-narrative-of-the.uk.epub",
+     "size": 725812
+    },
+    {
+     "ext": "md",
+     "name": "olaudah-equiano-the-interesting-narrative-of-the.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/olaudah-equiano-the-interesting-narrative-of-the-v1/olaudah-equiano-the-interesting-narrative-of-the.uk.md",
+     "size": 758143
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У середині 1700-х років, приблизно в одинадцятирічному віці, Олауда Еквіано та його сестру викрали з їхнього села в екваторіальній Африці й продали работорговцям. Протягом року він уже був на борту європейського невільничого судна, що прямувало до Карибського басейну. «Цікава розповідь про життя Олауда Еквіано, або Густава Васси, африканця» була опублікована автором у 1789 році й є водночас пригодницькою історією, трактатом про корумпувальну силу рабства та памфлетом про перетворювальну силу християнства.",
+    "Розповідь Еквіано веде його з Африки до Америки, назад через Атлантику до Англії, у Середземне море, і навіть на північ до крижаних полів, у місії з пошуку Північно-Східного проходу. Він воює з французами у Семирічній війні, стає боцманом і купцем на Вест-Індії, і зрештою стає вільною людиною, що мешкає в Лондоні.",
+    "«Цікава розповідь про життя Олауда Еквіано» була одним із перших популярних оповідань про рабство і була перевидана вісім разів за життя автора. Хоча сучасні науковці цінують цей твір як важливе джерело про життя раба XVIII століття та перехід від рабства до свободи, він залишається важливим літературним твором сам по собі. Як цінна частина африканського та афроамериканського канонів, його досі часто викладають на курсах англійської та історії в університетах."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "octave-mirbeau-calvary-louis-rich",
    "version": 1,
