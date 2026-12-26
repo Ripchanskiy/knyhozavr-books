@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T20:51:49+00:00",
+ "generated_at": "2026-12-26T21:13:45+00:00",
  "books": [
+  {
+   "id": "owen-johnson-stover-at-yale",
+   "version": 1,
+   "tag": "owen-johnson-stover-at-yale-v1",
+   "fingerprint": "66e51fcf32398453",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/owen-johnson-stover-at-yale-v1",
+   "date": "2026-12-26T21:13:45Z",
+   "title": "Стовер у Єлі",
+   "author": "Овен Джонсон",
+   "original": "Owen Johnson. Stover at Yale",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/owen-johnson/stover-at-yale",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/owen-johnson-stover-at-yale-v1/owen-johnson-stover-at-yale.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "owen-johnson-stover-at-yale.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/owen-johnson-stover-at-yale-v1/owen-johnson-stover-at-yale.uk.epub",
+     "size": 709654
+    },
+    {
+     "ext": "md",
+     "name": "owen-johnson-stover-at-yale.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/owen-johnson-stover-at-yale-v1/owen-johnson-stover-at-yale.uk.md",
+     "size": 983254
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Дінк Стовер був представлений читачам у попередніх томах «Лоуренсвільських історій» як зухвалий молодий новобранець, чия найбільша амбіція — грати у футбол за свою школу. На початку «Стовера в Єлі» він здається майже тим самим, прибуваючи до престижного університету, сповнений рішучості стати капітаном футбольної команди, здобути місце в найпрестижнішому таємному товаристві та загалом стати героєм значно менш цікавого роману.",
+    "Проте поступово роман змінює свій фокус, оскільки і Стовер, і сам роман виходять за межі затишного світу шкільних друзів Стовера та досліджують способи, якими школа не відповідає своїм «демократичним» ідеалам. Джонсон ніколи не відмовляється від форми шкільного роману, але він розширює її, щоб включити види героїзму, які виходять за межі футбольного поля.",
+    "Критика могутніх і престижних таємних товариств Єльського університету, що міститься в романі, викликала суперечки після його виходу, але він був чимось більшим, ніж скандальним успіхом. Його унікальне поєднання традиції та амбіцій захопило уяву публіки, і протягом десятиліть після цього Дінк Стовер став скороченим позначенням певного типу студента. Навіть сьогодні книга згадується письменниками про американське студентське життя, і навіть з’явилася в епізоді «Сімпсонів» 1996 року."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "p-g-wodehouse-a-damsel-in-distress",
    "version": 1,
