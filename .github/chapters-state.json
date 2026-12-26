@@ -7973,6 +7973,15 @@
   "review": true,
   "tag": "mor-jokai-midst-the-wild-carpathians-robert-nisb-v1"
  },
+ "mor-jokai-the-slaves-of-the-padishah-robert-nisb": {
+  "bytes": 2987225,
+  "chapters": 34,
+  "date": "2026-12-26",
+  "fingerprint": "9e035319a11c8e5b",
+  "rel": "mor-jokai/the-slaves-of-the-padishah",
+  "review": true,
+  "tag": "mor-jokai-the-slaves-of-the-padishah-robert-nisb-v1"
+ },
  "mourning-dove-cogewea-the-half-blood": {
   "bytes": 2714626,
   "chapters": 34,
@@ -7990,6 +7999,15 @@
   "rel": "nathaniel-hawthorne/the-blithedale-romance",
   "review": true,
   "tag": "nathaniel-hawthorne-the-blithedale-romance-v1"
+ },
+ "nathaniel-hawthorne-the-house-of-the-seven-gable": {
+  "bytes": 2409642,
+  "chapters": 22,
+  "date": "2026-12-26",
+  "fingerprint": "28d16386be7d2ced",
+  "rel": "nathaniel-hawthorne/the-house-of-the-seven-gables",
+  "review": true,
+  "tag": "nathaniel-hawthorne-the-house-of-the-seven-gable-v1"
  },
  "natsume-soseki-kusamakura-takahashi-kazutomo": {
   "bytes": 1130080,
