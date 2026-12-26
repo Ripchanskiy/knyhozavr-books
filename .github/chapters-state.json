@@ -8171,6 +8171,15 @@
   "review": true,
   "tag": "oscar-wilde-a-woman-of-no-importance-v1"
  },
+ "oscar-wilde-an-ideal-husband": {
+  "bytes": 690799,
+  "chapters": 5,
+  "date": "2026-12-26",
+  "fingerprint": "758f2fa91ef5a5d3",
+  "rel": "oscar-wilde/an-ideal-husband",
+  "review": true,
+  "tag": "oscar-wilde-an-ideal-husband-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
