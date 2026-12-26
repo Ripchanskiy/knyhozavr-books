@@ -6,25 +6,25 @@
    "id": "maurice-leblanc-the-golden-triangle-alexander-te",
    "title": "The Golden Triangle",
    "author": "Maurice Leblanc",
-   "percent": 16
+   "percent": 55
   },
   {
    "id": "maurice-leblanc-the-hollow-needle-alexander-teix",
    "title": "The Hollow Needle",
    "author": "Maurice Leblanc",
-   "percent": 21
+   "percent": 72
   },
   {
    "id": "maurice-leblanc-the-secret-of-sarek-alexander-te",
    "title": "The Secret of Sarek",
    "author": "Maurice Leblanc",
-   "percent": 15
+   "percent": 51
   },
   {
    "id": "maurice-leblanc-the-secret-tomb-alexander-teixei",
    "title": "The Secret Tomb",
    "author": "Maurice Leblanc",
-   "percent": 1
+   "percent": 44
   }
  ],
  "next": [
@@ -115,5 +115,5 @@
   }
  ],
  "waiting": 17,
- "generated_at": "2026-12-26T02:57:10+00:00"
+ "generated_at": "2026-12-26T03:57:45+00:00"
 }
