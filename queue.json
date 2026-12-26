@@ -6,33 +6,28 @@
    "id": "o-henry-short-fiction",
    "title": "Short Fiction",
    "author": "O. Henry",
-   "percent": 46
-  },
-  {
-   "id": "p-g-wodehouse-a-gentleman-of-leisure",
-   "title": "A Gentleman of Leisure",
-   "author": "P. G. Wodehouse",
-   "percent": 55
+   "percent": 52
   },
   {
    "id": "p-g-wodehouse-golf-stories",
    "title": "Golf Stories",
    "author": "P. G. Wodehouse",
-   "percent": 17
+   "percent": 43
   },
   {
    "id": "p-g-wodehouse-indiscretions-of-archie",
    "title": "Indiscretions of Archie",
    "author": "P. G. Wodehouse",
+   "percent": 45
+  },
+  {
+   "id": "p-g-wodehouse-jeeves-stories",
+   "title": "Jeeves Stories",
+   "author": "P. G. Wodehouse",
    "percent": 0
   }
  ],
  "next": [
-  {
-   "id": "p-g-wodehouse-jeeves-stories",
-   "title": "Jeeves Stories",
-   "author": "P. G. Wodehouse"
-  },
   {
    "id": "p-g-wodehouse-leave-it-to-psmith",
    "title": "Leave It to Psmith",
@@ -177,8 +172,13 @@
    "id": "pauline-e-hopkins-of-one-blood",
    "title": "Of One Blood",
    "author": "Pauline E. Hopkins"
+  },
+  {
+   "id": "pearl-s-buck-the-mother",
+   "title": "The Mother",
+   "author": "Pearl S. Buck"
   }
  ],
- "waiting": 122,
- "generated_at": "2026-12-26T21:54:35+00:00"
+ "waiting": 121,
+ "generated_at": "2026-12-26T22:55:01+00:00"
 }
