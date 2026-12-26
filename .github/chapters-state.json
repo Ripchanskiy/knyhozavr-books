@@ -8207,6 +8207,15 @@
   "review": true,
   "tag": "ovid-metamorphoses-various-translators-v1"
  },
+ "owen-wister-the-virginian": {
+  "bytes": 3368311,
+  "chapters": 37,
+  "date": "2026-12-26",
+  "fingerprint": "a0fa006436a5da2c",
+  "rel": "owen-wister/the-virginian",
+  "review": true,
+  "tag": "owen-wister-the-virginian-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
