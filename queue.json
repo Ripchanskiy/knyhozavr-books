@@ -6,33 +6,28 @@
    "id": "maurice-leblanc-the-golden-triangle-alexander-te",
    "title": "The Golden Triangle",
    "author": "Maurice Leblanc",
-   "percent": 55
-  },
-  {
-   "id": "maurice-leblanc-the-hollow-needle-alexander-teix",
-   "title": "The Hollow Needle",
-   "author": "Maurice Leblanc",
-   "percent": 72
+   "percent": 76
   },
   {
    "id": "maurice-leblanc-the-secret-of-sarek-alexander-te",
    "title": "The Secret of Sarek",
    "author": "Maurice Leblanc",
-   "percent": 51
+   "percent": 72
   },
   {
    "id": "maurice-leblanc-the-secret-tomb-alexander-teixei",
    "title": "The Secret Tomb",
    "author": "Maurice Leblanc",
-   "percent": 44
-  }
- ],
- "next": [
+   "percent": 68
+  },
   {
    "id": "maurice-leblanc-the-teeth-of-the-tiger-alexander",
    "title": "The Teeth of the Tiger",
-   "author": "Maurice Leblanc"
-  },
+   "author": "Maurice Leblanc",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "max-beerbohm-the-works-of-max-beerbohm",
    "title": "The Works of Max Beerbohm",
@@ -114,6 +109,6 @@
    "author": "Nella Larsen"
   }
  ],
- "waiting": 17,
- "generated_at": "2026-12-26T03:57:45+00:00"
+ "waiting": 16,
+ "generated_at": "2026-12-26T04:31:02+00:00"
 }
