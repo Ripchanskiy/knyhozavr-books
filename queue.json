@@ -6,33 +6,28 @@
    "id": "o-henry-short-fiction",
    "title": "Short Fiction",
    "author": "O. Henry",
-   "percent": 10
-  },
-  {
-   "id": "olaf-stapledon-last-and-first-men",
-   "title": "Last and First Men",
-   "author": "Olaf Stapledon",
-   "percent": 74
+   "percent": 11
   },
   {
    "id": "oliver-goldsmith-she-stoops-to-conquer",
    "title": "She Stoops to Conquer",
    "author": "Oliver Goldsmith",
-   "percent": 11
+   "percent": 43
   },
   {
    "id": "oliver-goldsmith-the-vicar-of-wakefield",
    "title": "The Vicar of Wakefield",
    "author": "Oliver Goldsmith",
-   "percent": 3
-  }
- ],
- "next": [
+   "percent": 49
+  },
   {
    "id": "oliver-la-farge-laughing-boy",
    "title": "Laughing Boy",
-   "author": "Oliver La Farge"
-  },
+   "author": "Oliver La Farge",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "oscar-wilde-a-woman-of-no-importance",
    "title": "A Woman of No Importance",
@@ -177,8 +172,13 @@
    "id": "p-g-wodehouse-the-little-nugget",
    "title": "The Little Nugget",
    "author": "P. G. Wodehouse"
+  },
+  {
+   "id": "p-g-wodehouse-the-pothunters",
+   "title": "The Pothunters",
+   "author": "P. G. Wodehouse"
   }
  ],
- "waiting": 135,
- "generated_at": "2026-12-26T15:27:44+00:00"
+ "waiting": 134,
+ "generated_at": "2026-12-26T15:44:10+00:00"
 }
