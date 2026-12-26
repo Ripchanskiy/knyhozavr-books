@@ -1,7 +1,48 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T12:41:36+00:00",
+ "generated_at": "2026-12-26T13:04:45+00:00",
  "books": [
+  {
+   "id": "niccolo-machiavelli-discourses-on-livy-ninian-hi",
+   "version": 1,
+   "tag": "niccolo-machiavelli-discourses-on-livy-ninian-hi-v1",
+   "fingerprint": "02c706c4d63fb6b9",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/niccolo-machiavelli-discourses-on-livy-ninian-hi-v1",
+   "date": "2026-12-26T13:04:45Z",
+   "title": "Роздуми про Лівія",
+   "author": "Нікколо Мак’явеллі",
+   "original": "Niccolò Machiavelli. Discourses on Livy",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [],
+   "source": "https://standardebooks.org/ebooks/niccolo-machiavelli/discourses-on-livy/ninian-hill-thomson",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/niccolo-machiavelli-discourses-on-livy-ninian-hi-v1/niccolo-machiavelli-discourses-on-livy-ninian-hi.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "niccolo-machiavelli-discourses-on-livy-ninian-hi.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/niccolo-machiavelli-discourses-on-livy-ninian-hi-v1/niccolo-machiavelli-discourses-on-livy-ninian-hi.uk.epub",
+     "size": 1010550
+    },
+    {
+     "ext": "md",
+     "name": "niccolo-machiavelli-discourses-on-livy-ninian-hi.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/niccolo-machiavelli-discourses-on-livy-ninian-hi-v1/niccolo-machiavelli-discourses-on-livy-ninian-hi.uk.md",
+     "size": 1309294
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Цей твір дуже відрізняється від його відомого «Державця» і був опублікований посмертно за рік до нього. «Роздуми про Лівія» Мак’явеллі — один з його найбільш дискусійних творів. Деякі критики вбачають у ньому контраргумент або спростування «Державця», називаючи його ключовим документом заснування сучасного ліберального республіканізму. Інші наполягають, що він є доповненням, стверджуючи, що лідери республік повинні діяти так, як Мак’явеллі наказує в «Державці», якщо вони хочуть зберегти свободу своєї держави. У будь-якому разі, це глибокий і складний твір політичної філософії.",
+    "Водночас і компліментарні, і критичні щодо сучасної італійської політики, культури та релігії епохи Відродження, «Роздуми про Лівія» використовують римську історію, описану в перших десяти книгах «Ab urbe condita» Лівія, щоб пояснити погляди Мак’явеллі на широкий спектр тем. У 142 роздумах обговорюються політичне насильство, військова стратегія, політична корупція та реформи, змови, громадська думка, роль релігії в суспільному житті та багато іншого."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "nella-larsen-short-fiction",
    "version": 1,
