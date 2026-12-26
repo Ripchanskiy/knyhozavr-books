@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T15:27:20+00:00",
+ "generated_at": "2026-12-26T15:43:46+00:00",
  "books": [
+  {
+   "id": "olaf-stapledon-last-and-first-men",
+   "version": 1,
+   "tag": "olaf-stapledon-last-and-first-men-v1",
+   "fingerprint": "920245bc5eb37d9a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/olaf-stapledon-last-and-first-men-v1",
+   "date": "2026-12-26T15:43:45Z",
+   "title": "Останні й перші люди",
+   "author": "Олаф Стейплдон",
+   "original": "Olaf Stapledon. Last and First Men",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/olaf-stapledon/last-and-first-men",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/olaf-stapledon-last-and-first-men-v1/olaf-stapledon-last-and-first-men.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "olaf-stapledon-last-and-first-men.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/olaf-stapledon-last-and-first-men-v1/olaf-stapledon-last-and-first-men.uk.epub",
+     "size": 1096122
+    },
+    {
+     "ext": "md",
+     "name": "olaf-stapledon-last-and-first-men.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/olaf-stapledon-last-and-first-men-v1/olaf-stapledon-last-and-first-men.uk.md",
+     "size": 1214125
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Останні та перші люди» — це розгорнута філософська розвідка про можливу майбутню історію людства, що охоплює період від 1930-х років і до екстремально далекого майбутнього, за сотні мільйонів років. Її нібито розповідає один з «Останніх людей», а диктує сучасному «Першому чоловікові» за допомогою своєрідної телепатичної подорожі в часі. З плином часу, що дедалі більше віддаляється в майбутнє, Степлдон переходить до оглядів величезних проміжків часу, а не до детального опису подій у житті окремих людей. У міру того, як час невпинно плине протягом неймовірно довгого періоду, еволюціонують або створюються численні наступні та разюче відмінні версії людської подоби.",
+    "Це перший художній твір Степлдона, який вважається класикою науково-фантастичного жанру та вплинув на таких письменників, як К. С. Льюїс, Браян Олдіс, Джеймс Бліш, Артур Кларк і Говард Філіпс Лавкрафт. У 2017 році ісландський композитор Йоганн Йоганнссон створив мультимедійну адаптацію, яка згодом у 2018 році була перетворена на фільм."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "olaudah-equiano-the-interesting-narrative-of-the",
    "version": 1,
