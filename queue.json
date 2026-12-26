@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "noel-coward-the-vortex",
-   "title": "The Vortex",
-   "author": "Noël Coward",
-   "percent": 79
-  },
-  {
    "id": "norbert-jacques-dr-mabuse-the-gambler-lilian-a-c",
    "title": "Dr. Mabuse, the Gambler",
    "author": "Norbert Jacques",
-   "percent": 45
+   "percent": 65
   },
   {
    "id": "norman-angell-the-great-illusion",
    "title": "The Great Illusion",
    "author": "Norman Angell",
-   "percent": 16
+   "percent": 44
   },
   {
    "id": "o-henry-short-fiction",
    "title": "Short Fiction",
    "author": "O. Henry",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 2
+  },
   {
    "id": "octave-mirbeau-calvary-louis-rich",
    "title": "Calvary",
-   "author": "Octave Mirbeau"
-  },
+   "author": "Octave Mirbeau",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "okakura-kakuzo-the-book-of-tea",
    "title": "The Book of Tea",
@@ -177,8 +172,13 @@
    "id": "p-g-wodehouse-short-fiction",
    "title": "Short Fiction",
    "author": "P. G. Wodehouse"
+  },
+  {
+   "id": "p-g-wodehouse-something-new",
+   "title": "Something New",
+   "author": "P. G. Wodehouse"
   }
  ],
- "waiting": 141,
- "generated_at": "2026-12-26T13:47:20+00:00"
+ "waiting": 140,
+ "generated_at": "2026-12-26T14:06:20+00:00"
 }
