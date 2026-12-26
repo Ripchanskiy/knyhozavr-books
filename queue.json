@@ -6,33 +6,28 @@
    "id": "nella-larsen-short-fiction",
    "title": "Short Fiction",
    "author": "Nella Larsen",
-   "percent": 37
+   "percent": 92
   },
   {
    "id": "niccolo-machiavelli-discourses-on-livy-ninian-hi",
    "title": "Discourses on Livy",
    "author": "Niccolò Machiavelli",
-   "percent": 18
-  },
-  {
-   "id": "noah-brooks-our-baseball-club-and-how-it-won-the",
-   "title": "Our Baseball Club and How It Won the Championship",
-   "author": "Noah Brooks",
-   "percent": 33
+   "percent": 57
   },
   {
    "id": "noel-coward-hay-fever",
    "title": "Hay Fever",
    "author": "Noël Coward",
+   "percent": 32
+  },
+  {
+   "id": "noel-coward-the-vortex",
+   "title": "The Vortex",
+   "author": "Noël Coward",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "noel-coward-the-vortex",
-   "title": "The Vortex",
-   "author": "Noël Coward"
-  },
   {
    "id": "noel-loomis-short-science-fiction",
    "title": "Short Science Fiction",
@@ -177,8 +172,13 @@
    "id": "p-g-wodehouse-piccadilly-jim",
    "title": "Piccadilly Jim",
    "author": "P. G. Wodehouse"
+  },
+  {
+   "id": "p-g-wodehouse-psmith-in-the-city",
+   "title": "Psmith in the City",
+   "author": "P. G. Wodehouse"
   }
  ],
- "waiting": 146,
- "generated_at": "2026-12-26T12:10:23+00:00"
+ "waiting": 145,
+ "generated_at": "2026-12-26T12:37:20+00:00"
 }
