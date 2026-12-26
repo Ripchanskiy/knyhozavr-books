@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T20:40:35+00:00",
+ "generated_at": "2026-12-26T20:51:49+00:00",
  "books": [
+  {
+   "id": "p-g-wodehouse-a-damsel-in-distress",
+   "version": 1,
+   "tag": "p-g-wodehouse-a-damsel-in-distress-v1",
+   "fingerprint": "ff42ba620fa24ae1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/p-g-wodehouse-a-damsel-in-distress-v1",
+   "date": "2026-12-26T20:51:48Z",
+   "title": "Дівчина в біді",
+   "author": "П. Ґ. Вудгауз",
+   "original": "P. G. Wodehouse. A Damsel in Distress",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/p-g-wodehouse/a-damsel-in-distress",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-a-damsel-in-distress-v1/p-g-wodehouse-a-damsel-in-distress.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "p-g-wodehouse-a-damsel-in-distress.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-a-damsel-in-distress-v1/p-g-wodehouse-a-damsel-in-distress.uk.epub",
+     "size": 541920
+    },
+    {
+     "ext": "md",
+     "name": "p-g-wodehouse-a-damsel-in-distress.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-a-damsel-in-distress-v1/p-g-wodehouse-a-damsel-in-distress.uk.md",
+     "size": 726712
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Американський композитор Джордж Беван закохується в таємничу молоду леді, яка одного дня шукає прихистку в його таксі. Він розшукує її в англійському заміському маєтку, де помилка в ідентифікації призводить до всіляких комічних і захопливих подій.",
+    "Роман вперше публікувався частинами в журналі «The Saturday Evening Post» у 1919 році. Згодом його було екранізовано як німий фільм, поставлено як театральну п’єсу та перетворено на мюзикл за участю Фреда Астера."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "owen-wister-the-virginian",
    "version": 1,
