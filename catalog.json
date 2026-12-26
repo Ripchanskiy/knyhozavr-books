@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T18:44:25+00:00",
+ "generated_at": "2026-12-26T20:40:35+00:00",
  "books": [
+  {
+   "id": "owen-wister-the-virginian",
+   "version": 1,
+   "tag": "owen-wister-the-virginian-v1",
+   "fingerprint": "a0fa006436a5da2c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/owen-wister-the-virginian-v1",
+   "date": "2026-12-26T20:40:35Z",
+   "title": "Вірджинець",
+   "author": "Овен Вістер",
+   "original": "Owen Wister. The Virginian",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/owen-wister/the-virginian",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/owen-wister-the-virginian-v1/owen-wister-the-virginian.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "owen-wister-the-virginian.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/owen-wister-the-virginian-v1/owen-wister-the-virginian.uk.epub",
+     "size": 1123254
+    },
+    {
+     "ext": "md",
+     "name": "owen-wister-the-virginian.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/owen-wister-the-virginian-v1/owen-wister-the-virginian.uk.md",
+     "size": 1244158
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Оповідач, чоловік зі «Східних штатів», що прямує на скотарську ферму, зупиняється в Медисин-Боу, Вайомінг, і стає свідком того, як загадковий герой, названий Вірджинієць, ловить дикого мустанга після того, як це не вдалося багатьом іншим ковбоям. З’ясовується, що Вірджинієць є супутником оповідача до місця призначення, де він працює. Скуштувавши західного способу життя в містечку, вони вирушають у решту 263-мильної подорожі до ранчо, зав’язуючи дружбу. Оповідач, тепер прозваний Новачком, розповідає про роботу, романи та пригоди Вірджинця на тлі території Вайомінгу та всього американського Заходу.",
+    "«Вірджинієць» — основоположний роман жанру вестерн. Опублікований у 1902 році, він породив численні екранізації в театрі, кіно та на телебаченні, а також заклав основу для пізніших популярних авторів вестернів, таких як Зейн Ґрей."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "ovid-metamorphoses-various-translators",
    "version": 1,
