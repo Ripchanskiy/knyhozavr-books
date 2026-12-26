@@ -6,33 +6,28 @@
    "id": "mor-jokai-the-slaves-of-the-padishah-robert-nisb",
    "title": "The Slaves of the Padishah",
    "author": "Mór Jókai",
-   "percent": 67
+   "percent": 89
   },
   {
    "id": "nathaniel-hawthorne-the-house-of-the-seven-gable",
    "title": "The House of the Seven Gables",
    "author": "Nathaniel Hawthorne",
-   "percent": 40
-  },
-  {
-   "id": "natsume-soseki-kusamakura-takahashi-kazutomo",
-   "title": "Kusamakura",
-   "author": "Natsume Sōseki",
-   "percent": 36
+   "percent": 91
   },
   {
    "id": "nella-larsen-quicksand",
    "title": "Quicksand",
    "author": "Nella Larsen",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 88
+  },
   {
    "id": "nella-larsen-short-fiction",
    "title": "Short Fiction",
-   "author": "Nella Larsen"
-  },
+   "author": "Nella Larsen",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "niccolo-machiavelli-discourses-on-livy-ninian-hi",
    "title": "Discourses on Livy",
@@ -177,8 +172,13 @@
    "id": "p-g-wodehouse-leave-it-to-psmith",
    "title": "Leave It to Psmith",
    "author": "P. G. Wodehouse"
+  },
+  {
+   "id": "p-g-wodehouse-love-among-the-chickens",
+   "title": "Love Among the Chickens",
+   "author": "P. G. Wodehouse"
   }
  ],
- "waiting": 150,
- "generated_at": "2026-12-26T11:19:21+00:00"
+ "waiting": 149,
+ "generated_at": "2026-12-26T11:52:33+00:00"
 }
