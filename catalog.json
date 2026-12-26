@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T14:43:46+00:00",
+ "generated_at": "2026-12-26T14:49:47+00:00",
  "books": [
+  {
+   "id": "okakura-kakuzo-the-book-of-tea",
+   "version": 1,
+   "tag": "okakura-kakuzo-the-book-of-tea-v1",
+   "fingerprint": "8bf6ec8173b7af58",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/okakura-kakuzo-the-book-of-tea-v1",
+   "date": "2026-12-26T14:49:46Z",
+   "title": "Книга про чай",
+   "author": "Окакура Какудзо",
+   "original": "Okakura Kakuzō. The Book of Tea",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/okakura-kakuzo/the-book-of-tea",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/okakura-kakuzo-the-book-of-tea-v1/okakura-kakuzo-the-book-of-tea.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "okakura-kakuzo-the-book-of-tea.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/okakura-kakuzo-the-book-of-tea-v1/okakura-kakuzo-the-book-of-tea.uk.epub",
+     "size": 818756
+    },
+    {
+     "ext": "md",
+     "name": "okakura-kakuzo-the-book-of-tea.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/okakura-kakuzo-the-book-of-tea-v1/okakura-kakuzo-the-book-of-tea.uk.md",
+     "size": 187138
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Книга про чай», одна з видатних англійських класичних праць про чай, є розлогим есе про зв’язок між чайною філософією, даосизмом та естетикою японської культури. Її написав Окакура Какудзо англійською мовою, а опубліковано у Сполучених Штатах 1906 року.",
+    "Есе розраховане на західну аудиторію і має на меті пояснити важливість чаю в японській культурі не лише як напою, а як форми мистецтва, вираженої в різних аспектах. Після короткого вступу про ставлення Заходу до чаю, Окакура розвінчує захоплення японців цією зеленою рослиною, представляючи різні школи чаю, його зв’язок із філософією дзен і те, як він вплинув на мистецтво. Пояснюється знаменита чайна церемонія та її сувора формальність, а також внесок великих майстрів чаю.",
+    "«Книгу про чай» багато хто вважає однією з перших книг, які познайомили західний світ зі східною культурою та філософією. Це стало можливим завдяки ранньому знайомству Окакури з англійською мовою та західною думкою, а також його пізнішій участі в азійському відділі образотворчих мистецтв Бостонського музею образотворчих мистецтв, який він очолив у 1910 році."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "norman-angell-the-great-illusion",
    "version": 1,
