@@ -6,33 +6,28 @@
    "id": "mor-jokai-midst-the-wild-carpathians-robert-nisb",
    "title": "’Midst the Wild Carpathians",
    "author": "Mór Jókai",
-   "percent": 52
+   "percent": 95
   },
   {
    "id": "mor-jokai-the-slaves-of-the-padishah-robert-nisb",
    "title": "The Slaves of the Padishah",
    "author": "Mór Jókai",
-   "percent": 14
+   "percent": 51
   },
   {
    "id": "mourning-dove-cogewea-the-half-blood",
    "title": "Cogewea, the Half-Blood",
    "author": "Mourning Dove",
-   "percent": 18
+   "percent": 76
   },
   {
-   "id": "nathaniel-hawthorne-the-blithedale-romance",
-   "title": "The Blithedale Romance",
+   "id": "nathaniel-hawthorne-the-house-of-the-seven-gable",
+   "title": "The House of the Seven Gables",
    "author": "Nathaniel Hawthorne",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "nathaniel-hawthorne-the-house-of-the-seven-gable",
-   "title": "The House of the Seven Gables",
-   "author": "Nathaniel Hawthorne"
-  },
   {
    "id": "natsume-soseki-kusamakura-takahashi-kazutomo",
    "title": "Kusamakura",
@@ -177,8 +172,13 @@
    "id": "p-g-wodehouse-golf-stories",
    "title": "Golf Stories",
    "author": "P. G. Wodehouse"
+  },
+  {
+   "id": "p-g-wodehouse-indiscretions-of-archie",
+   "title": "Indiscretions of Archie",
+   "author": "P. G. Wodehouse"
   }
  ],
- "waiting": 153,
- "generated_at": "2026-12-26T09:57:58+00:00"
+ "waiting": 152,
+ "generated_at": "2026-12-26T10:54:41+00:00"
 }
