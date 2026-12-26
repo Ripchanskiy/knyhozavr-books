@@ -6,33 +6,28 @@
    "id": "maurice-leblanc-the-secret-of-sarek-alexander-te",
    "title": "The Secret of Sarek",
    "author": "Maurice Leblanc",
-   "percent": 95
-  },
-  {
-   "id": "maurice-leblanc-the-secret-tomb-alexander-teixei",
-   "title": "The Secret Tomb",
-   "author": "Maurice Leblanc",
-   "percent": 95
+   "percent": 99
   },
   {
    "id": "maurice-leblanc-the-teeth-of-the-tiger-alexander",
    "title": "The Teeth of the Tiger",
    "author": "Maurice Leblanc",
-   "percent": 17
+   "percent": 20
   },
   {
    "id": "max-beerbohm-the-works-of-max-beerbohm",
    "title": "The Works of Max Beerbohm",
    "author": "Max Beerbohm",
-   "percent": 4
-  }
- ],
- "next": [
+   "percent": 34
+  },
   {
    "id": "max-beerbohm-zuleika-dobson",
    "title": "Zuleika Dobson",
-   "author": "Max Beerbohm"
-  },
+   "author": "Max Beerbohm",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "max-weber-the-protestant-ethic-and-the-spirit-of",
    "title": "The Protestant Ethic and the Spirit of Capitalism",
@@ -104,6 +99,6 @@
    "author": "Nella Larsen"
   }
  ],
- "waiting": 15,
- "generated_at": "2026-12-26T05:09:17+00:00"
+ "waiting": 14,
+ "generated_at": "2026-12-26T05:16:48+00:00"
 }
