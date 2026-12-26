@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T16:12:13+00:00",
+ "generated_at": "2026-12-26T16:51:50+00:00",
  "books": [
+  {
+   "id": "oscar-wilde-a-woman-of-no-importance",
+   "version": 1,
+   "tag": "oscar-wilde-a-woman-of-no-importance-v1",
+   "fingerprint": "c310883470dc46ef",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/oscar-wilde-a-woman-of-no-importance-v1",
+   "date": "2026-12-26T16:51:49Z",
+   "title": "Жінка без ваги",
+   "author": "Оскар Вайлд",
+   "original": "Oscar Wilde. A Woman of No Importance",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Драма"
+   ],
+   "source": "https://standardebooks.org/ebooks/oscar-wilde/a-woman-of-no-importance",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/oscar-wilde-a-woman-of-no-importance-v1/oscar-wilde-a-woman-of-no-importance.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "oscar-wilde-a-woman-of-no-importance.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/oscar-wilde-a-woman-of-no-importance-v1/oscar-wilde-a-woman-of-no-importance.uk.epub",
+     "size": 579893
+    },
+    {
+     "ext": "md",
+     "name": "oscar-wilde-a-woman-of-no-importance.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/oscar-wilde-a-woman-of-no-importance-v1/oscar-wilde-a-woman-of-no-importance.uk.md",
+     "size": 225354
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Під час вікторіанської вечірки у вищому світі Джеральда Арбютнота запрошують на жадану посаду до лорда Іллінгворта, харизматичного вельможі. Але коли Джеральд знайомить лорда Іллінгворта зі своєю матір’ю, місіс Арбютнот, вона відмовляється дати йому дозвіл прийняти цю посаду. Джеральд спантеличений, але місіс Арбютнот сповнена рішучості зберегти причини в таємниці.",
+    "«Жінка без ваги» досліджує теми шлюбу та моралі, а також висміює лицемірство вікторіанського суспільства. П’єса вперше була поставлена в Лондоні 1893 року і є другою вітальною п’єсою Оскара Вайлда після його успішного «Віяла леді Віндермір»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "oliver-goldsmith-she-stoops-to-conquer",
    "version": 1,
