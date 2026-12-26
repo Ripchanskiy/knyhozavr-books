@@ -8027,6 +8027,15 @@
   "review": true,
   "tag": "nella-larsen-quicksand-v1"
  },
+ "nella-larsen-short-fiction": {
+  "bytes": 672187,
+  "chapters": 2,
+  "date": "2026-12-26",
+  "fingerprint": "790758bb0a2e89d4",
+  "rel": "nella-larsen/short-fiction",
+  "review": true,
+  "tag": "nella-larsen-short-fiction-v1"
+ },
  "noah-brooks-our-baseball-club-and-how-it-won-the": {
   "bytes": 1371285,
   "chapters": 18,
