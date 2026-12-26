@@ -7802,6 +7802,15 @@
   "review": true,
   "tag": "maurice-leblanc-memoirs-of-arsene-lupin-alexande-v1"
  },
+ "maurice-leblanc-the-confessions-of-arsene-lupin": {
+  "bytes": 1475528,
+  "chapters": 11,
+  "date": "2026-12-26",
+  "fingerprint": "66460b328a0fa883",
+  "rel": "maurice-leblanc/the-confessions-of-arsene-lupin",
+  "review": true,
+  "tag": "maurice-leblanc-the-confessions-of-arsene-lupin-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
