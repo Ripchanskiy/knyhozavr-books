@@ -18,7 +18,7 @@
    "id": "maurice-leblanc-the-golden-triangle-alexander-te",
    "title": "The Golden Triangle",
    "author": "Maurice Leblanc",
-   "percent": 0
+   "percent": 1
   },
   {
    "id": "maurice-leblanc-the-hollow-needle-alexander-teix",
@@ -125,5 +125,5 @@
   }
  ],
  "waiting": 19,
- "generated_at": "2026-12-26T02:32:51+00:00"
+ "generated_at": "2026-12-26T02:33:10+00:00"
 }
