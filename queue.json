@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "norbert-jacques-dr-mabuse-the-gambler-lilian-a-c",
-   "title": "Dr. Mabuse, the Gambler",
-   "author": "Norbert Jacques",
-   "percent": 65
-  },
-  {
    "id": "norman-angell-the-great-illusion",
    "title": "The Great Illusion",
    "author": "Norman Angell",
-   "percent": 44
+   "percent": 95
   },
   {
    "id": "o-henry-short-fiction",
    "title": "Short Fiction",
    "author": "O. Henry",
-   "percent": 2
+   "percent": 5
   },
   {
    "id": "octave-mirbeau-calvary-louis-rich",
    "title": "Calvary",
    "author": "Octave Mirbeau",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 44
+  },
   {
    "id": "okakura-kakuzo-the-book-of-tea",
    "title": "The Book of Tea",
-   "author": "Okakura Kakuzō"
-  },
+   "author": "Okakura Kakuzō",
+   "percent": 10
+  }
+ ],
+ "next": [
   {
    "id": "olaf-stapledon-last-and-first-men",
    "title": "Last and First Men",
@@ -177,8 +172,13 @@
    "id": "p-g-wodehouse-something-new",
    "title": "Something New",
    "author": "P. G. Wodehouse"
+  },
+  {
+   "id": "p-g-wodehouse-the-adventures-of-sally",
+   "title": "The Adventures of Sally",
+   "author": "P. G. Wodehouse"
   }
  ],
- "waiting": 140,
- "generated_at": "2026-12-26T14:06:20+00:00"
+ "waiting": 139,
+ "generated_at": "2026-12-26T14:40:22+00:00"
 }
