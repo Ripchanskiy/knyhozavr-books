@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T11:18:53+00:00",
+ "generated_at": "2026-12-26T11:52:14+00:00",
  "books": [
+  {
+   "id": "natsume-soseki-kusamakura-takahashi-kazutomo",
+   "version": 1,
+   "tag": "natsume-soseki-kusamakura-takahashi-kazutomo-v1",
+   "fingerprint": "6097135551315dcd",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/natsume-soseki-kusamakura-takahashi-kazutomo-v1",
+   "date": "2026-12-26T11:52:14Z",
+   "title": "Кусамакура",
+   "author": "Нацуме Сосекі",
+   "original": "Natsume Sōseki. Kusamakura",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/natsume-soseki/kusamakura/takahashi-kazutomo",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/natsume-soseki-kusamakura-takahashi-kazutomo-v1/natsume-soseki-kusamakura-takahashi-kazutomo.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "natsume-soseki-kusamakura-takahashi-kazutomo.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/natsume-soseki-kusamakura-takahashi-kazutomo-v1/natsume-soseki-kusamakura-takahashi-kazutomo.uk.epub",
+     "size": 454266
+    },
+    {
+     "ext": "md",
+     "name": "natsume-soseki-kusamakura-takahashi-kazutomo.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/natsume-soseki-kusamakura-takahashi-kazutomo-v1/natsume-soseki-kusamakura-takahashi-kazutomo.uk.md",
+     "size": 371972
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Ідучи гірською стежкою до віддаленого готелю з гарячими джерелами, наш безіменний герой розмірковує про свою теорію «нелюдяності» та сподівається, що вона виведе його з творчої кризи. Прибувши, саме містечко демонструє чимало нелюдяності, але хоча вірші на ці теми легко спадають на думку, малювання все ще вислизає від нього. Чи стане таємнича Намі-сан, дочка господаря готелю, каталізатором, який розблокує це неймовірно недосяжне мистецтво?",
+    "Нацуме Сосекі вже був відомим письменником у Японії після своїх попередніх романів «Я — кіт» і «Пан», але саме успіх «Кусамакури» дозволив йому залишити посаду професора англійської літератури в Токійському імператорському університеті, щоб зосередитися на письменництві. «Кусамакура» перекладається англійською як «трав’яна подушка», що для японського читача має відтінок поетичної мандрівки; для цього видання Такахасі Кадзутомо додав підзаголовок «Нелюдський тур», щоб передати те саме відчуття в перекладі."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "mourning-dove-cogewea-the-half-blood",
    "version": 1,
