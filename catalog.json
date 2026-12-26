@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T11:52:14+00:00",
+ "generated_at": "2026-12-26T11:57:21+00:00",
  "books": [
+  {
+   "id": "nella-larsen-quicksand",
+   "version": 1,
+   "tag": "nella-larsen-quicksand-v1",
+   "fingerprint": "4aaacf415658eff8",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/nella-larsen-quicksand-v1",
+   "date": "2026-12-26T11:57:20Z",
+   "title": "Рухомі піски",
+   "author": "Нелла Ларсен",
+   "original": "Nella Larsen. Quicksand",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/nella-larsen/quicksand",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/nella-larsen-quicksand-v1/nella-larsen-quicksand.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "nella-larsen-quicksand.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/nella-larsen-quicksand-v1/nella-larsen-quicksand.uk.epub",
+     "size": 421548
+    },
+    {
+     "ext": "md",
+     "name": "nella-larsen-quicksand.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/nella-larsen-quicksand-v1/nella-larsen-quicksand.uk.md",
+     "size": 476677
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Рухомі піски», дебютний роман Ларсен, починається з Гелги Крейн, жінки змішаної раси, яка намагається вписатися в Наксос, вигадану негритянську школу, де вона працює вчителькою. Незадоволена, Гелга вирушає в подорож, щоб знайти себе, переїжджаючи з Гарлема до Копенгагена в пошуках місця, де вона почуватиметься своєю. У романі досліджуються теми ідентичності та раси через боротьбу головної героїні змішаної раси.",
+    "Роман було опубліковано 1928 року, в розпал Гарлемського ренесансу. Сама Ларсен мала змішане данське та афроамериканське походження, і характер та боротьба Гелги Крейн були значною мірою навіяні власним життям авторки.",
+    "Сьогодні роман продовжують читати як прототипову рефлексію над тим, що означає бути частиною спільноти, особливо у зв’язку з расою, ідентичністю та відчуттям приналежності."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "natsume-soseki-kusamakura-takahashi-kazutomo",
    "version": 1,
