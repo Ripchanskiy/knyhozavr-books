@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T09:36:27+00:00",
+ "generated_at": "2026-12-26T09:40:48+00:00",
  "books": [
+  {
+   "id": "mignon-g-eberhart-the-patient-in-room-18",
+   "version": 1,
+   "tag": "mignon-g-eberhart-the-patient-in-room-18-v1",
+   "fingerprint": "635372070b16044f",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/mignon-g-eberhart-the-patient-in-room-18-v1",
+   "date": "2026-12-26T09:40:48Z",
+   "title": "Пацієнт у кімнаті 18",
+   "author": "Міньйон Ґ. Ебергарт",
+   "original": "Mignon G. Eberhart. The Patient in Room 18",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/mignon-g-eberhart/the-patient-in-room-18",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mignon-g-eberhart-the-patient-in-room-18-v1/mignon-g-eberhart-the-patient-in-room-18.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "mignon-g-eberhart-the-patient-in-room-18.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mignon-g-eberhart-the-patient-in-room-18-v1/mignon-g-eberhart-the-patient-in-room-18.uk.epub",
+     "size": 743608
+    },
+    {
+     "ext": "md",
+     "name": "mignon-g-eberhart-the-patient-in-room-18.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mignon-g-eberhart-the-patient-in-room-18-v1/mignon-g-eberhart-the-patient-in-room-18.uk.md",
+     "size": 778459
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Лікарня Святої Анни, розташована в неназваному місті Середнього Заходу США, є місцем дії цього детективного трилера. Пацієнт загадково помирає під час сильної грози, і незабаром стає зрозуміло, що смерть була вбивством, скоєним одним із невеликого кола старших співробітників. Коли медсестра Сара Кіт і детектив Ленс О’Лірі працюють разом, щоб розгадати таємницю, напруга зростає, а підозри поглиблюються, доки нікому не можна довіряти.",
+    "Опублікований у 1929 році, «Пацієнт у кімнаті 18» — це перший роман Міньйон Ґ. Ебергарт і перший із серії з семи книг, головною героїнею яких є Сара Кіт, розважлива медсестра, яка постійно потрапляє в детективні історії, то допомагаючи, то заважаючи розслідуванням. У ньому також з’являється капітан Ленс О’Лірі, детектив, який фігурує в кількох романах про Сару Кіт.",
+    "За цим романом у 1938 році було знято фільм."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "may-sinclair-mary-olivier-a-life",
    "version": 1,
