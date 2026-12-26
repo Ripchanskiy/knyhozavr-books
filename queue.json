@@ -6,33 +6,28 @@
    "id": "o-henry-short-fiction",
    "title": "Short Fiction",
    "author": "O. Henry",
-   "percent": 6
-  },
-  {
-   "id": "octave-mirbeau-calvary-louis-rich",
-   "title": "Calvary",
-   "author": "Octave Mirbeau",
-   "percent": 58
+   "percent": 9
   },
   {
    "id": "olaf-stapledon-last-and-first-men",
    "title": "Last and First Men",
    "author": "Olaf Stapledon",
-   "percent": 12
+   "percent": 66
   },
   {
    "id": "olaudah-equiano-the-interesting-narrative-of-the",
    "title": "The Interesting Narrative of the Life of Olaudah Equiano",
    "author": "Olaudah Equiano",
-   "percent": 3
-  }
- ],
- "next": [
+   "percent": 86
+  },
   {
    "id": "oliver-goldsmith-she-stoops-to-conquer",
    "title": "She Stoops to Conquer",
-   "author": "Oliver Goldsmith"
-  },
+   "author": "Oliver Goldsmith",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "oliver-goldsmith-the-vicar-of-wakefield",
    "title": "The Vicar of Wakefield",
@@ -177,8 +172,13 @@
    "id": "p-g-wodehouse-the-gold-bat",
    "title": "The Gold Bat",
    "author": "P. G. Wodehouse"
+  },
+  {
+   "id": "p-g-wodehouse-the-head-of-kays",
+   "title": "The Head of Kay’s",
+   "author": "P. G. Wodehouse"
   }
  ],
- "waiting": 137,
- "generated_at": "2026-12-26T14:50:15+00:00"
+ "waiting": 136,
+ "generated_at": "2026-12-26T15:22:49+00:00"
 }
