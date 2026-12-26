@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T08:20:46+00:00",
+ "generated_at": "2026-12-26T09:36:27+00:00",
  "books": [
+  {
+   "id": "may-sinclair-mary-olivier-a-life",
+   "version": 1,
+   "tag": "may-sinclair-mary-olivier-a-life-v1",
+   "fingerprint": "664ff33b83ae3da9",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/may-sinclair-mary-olivier-a-life-v1",
+   "date": "2026-12-26T09:36:26Z",
+   "title": "Мері Олівер: Життя",
+   "author": "Мей Сінклер",
+   "original": "May Sinclair. Mary Olivier: A Life",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/may-sinclair/mary-olivier-a-life",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/may-sinclair-mary-olivier-a-life-v1/may-sinclair-mary-olivier-a-life.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "may-sinclair-mary-olivier-a-life.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/may-sinclair-mary-olivier-a-life-v1/may-sinclair-mary-olivier-a-life.uk.epub",
+     "size": 661740
+    },
+    {
+     "ext": "md",
+     "name": "may-sinclair-mary-olivier-a-life.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/may-sinclair-mary-olivier-a-life-v1/may-sinclair-mary-olivier-a-life.uk.md",
+     "size": 1136209
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Життя Мері Олівер, внутрішнє та зовнішнє, представлене від дитинства до середнього віку. Ми спостерігаємо, як вона формує свої перші враження про родину та своє місце в ній, і як вона бореться з тим, чого її навчили про англіканського Бога та Його вимоги. Зростаючи, її невситима цікавість і жага знань ставлять її в протиріччя з очікуваннями вікторіанської Англії щодо жінок, її толерантністю до альтернативних духовних переконань, і особливо з тим, що прийнятно для її матері.",
+    "Мей Сінклер — це псевдонім Мері Амелії Сент-Клер, піонерки модерністської поезії та прози, а її автобіографічний роман «Мері Олівер: Життя» є особливо яскравим прикладом останньої."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "michael-arlen-the-green-hat",
    "version": 1,
