@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T08:17:36+00:00",
+ "generated_at": "2026-12-26T08:20:46+00:00",
  "books": [
+  {
+   "id": "michael-arlen-the-green-hat",
+   "version": 1,
+   "tag": "michael-arlen-the-green-hat-v1",
+   "fingerprint": "7d6d2494165010f2",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/michael-arlen-the-green-hat-v1",
+   "date": "2026-12-26T08:20:46Z",
+   "title": "Зелений капелюх",
+   "author": "Майкл Арлен",
+   "original": "Michael Arlen. The Green Hat",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/michael-arlen/the-green-hat",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/michael-arlen-the-green-hat-v1/michael-arlen-the-green-hat.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "michael-arlen-the-green-hat.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/michael-arlen-the-green-hat-v1/michael-arlen-the-green-hat.uk.epub",
+     "size": 777625
+    },
+    {
+     "ext": "md",
+     "name": "michael-arlen-the-green-hat.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/michael-arlen-the-green-hat-v1/michael-arlen-the-green-hat.uk.md",
+     "size": 874158
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Життя неназваного оповідача назавжди змінюється після зустрічі з Айріс Сторм, загадковою жінкою, яка постукала в його двері в пошуках свого брата, з яким вона давно не спілкувалася. Оповідач швидко опиняється втягнутим у бунтівне життя Айріс, сповнене гламуру, надмірностей і безтурботного роману. Розмірковуючи про її стосунки з родиною, друзями та коханцями, він поступово починає усвідомлювати секрети й суперечності, що ховаються за її більшою за життя персоною.",
+    "Опублікований у 1924 році, «Зелений капелюх» досліджує пошук щастя, справжності та щирого кохання серед молодих людей у повоєнному світі, сповненому спокус, особистих втрат і суспільних очікувань.",
+    "Гедонізм, зображений у романі, зробив його дуже контроверсійним, але попри це твір знайшов відгук у читачів і зрештою став бестселером. У 1925 році Арлен сам адаптував його для сцени, а згодом він ліг в основу фільмів, таких як «Жінка справ» і «Вигнана леді»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "maurice-leblanc-the-teeth-of-the-tiger-alexander",
    "version": 1,
