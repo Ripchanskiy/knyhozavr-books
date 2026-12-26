@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T17:35:27+00:00",
+ "generated_at": "2026-12-26T17:44:51+00:00",
  "books": [
+  {
+   "id": "oscar-wilde-lord-arthur-saviles-crime-and-other",
+   "version": 1,
+   "tag": "oscar-wilde-lord-arthur-saviles-crime-and-other-v1",
+   "fingerprint": "2431f085d4fb3e52",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/oscar-wilde-lord-arthur-saviles-crime-and-other-v1",
+   "date": "2026-12-26T17:44:51Z",
+   "title": "Злочин лорда Артура Севіла та інші історії",
+   "author": "Оскар Вайлд",
+   "original": "Oscar Wilde. Lord Arthur Savile’s Crime and Other Stories",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Оповідання"
+   ],
+   "source": "https://standardebooks.org/ebooks/oscar-wilde/lord-arthur-saviles-crime-and-other-stories",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/oscar-wilde-lord-arthur-saviles-crime-and-other-v1/oscar-wilde-lord-arthur-saviles-crime-and-other.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "oscar-wilde-lord-arthur-saviles-crime-and-other.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/oscar-wilde-lord-arthur-saviles-crime-and-other-v1/oscar-wilde-lord-arthur-saviles-crime-and-other.uk.epub",
+     "size": 592297
+    },
+    {
+     "ext": "md",
+     "name": "oscar-wilde-lord-arthur-saviles-crime-and-other.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/oscar-wilde-lord-arthur-saviles-crime-and-other-v1/oscar-wilde-lord-arthur-saviles-crime-and-other.uk.md",
+     "size": 377177
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Ця збірка коротких «детективних» оповідань Оскара Вайлда була вперше опублікована 1891 року і стала його другою виданою збіркою оповідань. Це видання відповідає виданню 1907 року, яке було опубліковане після його смерті та доповнене оповіданням «Портрет містера В. Г.», вперше опублікованим 1899 року.",
+    "Написані приблизно в той самий час, що й «Портрет Доріана Ґрея», і перед тим, як він спробував себе в драматургії, ці оповідання демонструють сутність Вайлда: похмуру іронію в поєднанні з проникливим аналізом вікторіанського суспільства, з легкою ноткою надприродного, доданою для розваги та зацікавлення його вікторіанської публіки."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "oscar-wilde-lady-windermeres-fan",
    "version": 1,
