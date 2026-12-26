@@ -6,25 +6,25 @@
    "id": "o-henry-short-fiction",
    "title": "Short Fiction",
    "author": "O. Henry",
-   "percent": 28
+   "percent": 34
   },
   {
    "id": "owen-johnson-stover-at-yale",
    "title": "Stover at Yale",
    "author": "Owen Johnson",
-   "percent": 32
+   "percent": 61
   },
   {
    "id": "owen-wister-the-virginian",
    "title": "The Virginian",
    "author": "Owen Wister",
-   "percent": 34
+   "percent": 70
   },
   {
    "id": "p-g-wodehouse-a-damsel-in-distress",
    "title": "A Damsel in Distress",
    "author": "P. G. Wodehouse",
-   "percent": 1
+   "percent": 50
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 126,
- "generated_at": "2026-12-26T18:44:45+00:00"
+ "generated_at": "2026-12-26T19:48:11+00:00"
 }
