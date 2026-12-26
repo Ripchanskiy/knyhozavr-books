@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T07:29:26+00:00",
+ "generated_at": "2026-12-26T08:17:36+00:00",
  "books": [
+  {
+   "id": "maurice-leblanc-the-teeth-of-the-tiger-alexander",
+   "version": 1,
+   "tag": "maurice-leblanc-the-teeth-of-the-tiger-alexander-v1",
+   "fingerprint": "e2fd11eade3960ac",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/maurice-leblanc-the-teeth-of-the-tiger-alexander-v1",
+   "date": "2026-12-26T08:17:36Z",
+   "title": "Зуби тигра",
+   "author": "Моріс Леблан",
+   "original": "Maurice Leblanc. The Teeth of the Tiger",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/maurice-leblanc/the-teeth-of-the-tiger/alexander-teixeira-de-mattos",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-the-teeth-of-the-tiger-alexander-v1/maurice-leblanc-the-teeth-of-the-tiger-alexander.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "maurice-leblanc-the-teeth-of-the-tiger-alexander.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-the-teeth-of-the-tiger-alexander-v1/maurice-leblanc-the-teeth-of-the-tiger-alexander.uk.epub",
+     "size": 975880
+    },
+    {
+     "ext": "md",
+     "name": "maurice-leblanc-the-teeth-of-the-tiger-alexander.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-the-teeth-of-the-tiger-alexander-v1/maurice-leblanc-the-teeth-of-the-tiger-alexander.uk.md",
+     "size": 1170914
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Статки дона Луїса Перенни, здається, приречені лише зростати після оголошення заповіту його друга, Космо Морнінгтона. Перенна має отримати один мільйон франків, якщо знайде справжнього спадкоємця, і сто мільйонів, якщо його не знайдуть. Але після того, як детектив і потенційний отримувач спадку гинуть так само, як і Морнінгтон, Перенна (він же Арсен Люпен) мусить боротися, щоб довести свою невинність і викрити справжнього вбивцю.",
+    "«Зуби тигра» було опубліковано в цьому англійському перекладі 1914 року, але французькою мовою оригінал з’явився лише після серіалізації в Le Journal 1920 року. У хронології серії «Зуби тигра» розгортаються після подій «813» і продовжують перехід Люпена від генія, подібного до бога, до вразливої, хоч і блискучої, людини."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "metta-victor-the-dead-letter",
    "version": 1,
