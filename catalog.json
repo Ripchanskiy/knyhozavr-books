@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T14:40:38+00:00",
+ "generated_at": "2026-12-26T14:43:46+00:00",
  "books": [
+  {
+   "id": "norman-angell-the-great-illusion",
+   "version": 1,
+   "tag": "norman-angell-the-great-illusion-v1",
+   "fingerprint": "9bcd910457dba6ba",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/norman-angell-the-great-illusion-v1",
+   "date": "2026-12-26T14:43:46Z",
+   "title": "Велика ілюзія",
+   "author": "Норман Енджелл",
+   "original": "Norman Angell. The Great Illusion",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/norman-angell/the-great-illusion",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/norman-angell-the-great-illusion-v1/norman-angell-the-great-illusion.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "norman-angell-the-great-illusion.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/norman-angell-the-great-illusion-v1/norman-angell-the-great-illusion.uk.epub",
+     "size": 807069
+    },
+    {
+     "ext": "md",
+     "name": "norman-angell-the-great-illusion.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/norman-angell-the-great-illusion-v1/norman-angell-the-great-illusion.uk.md",
+     "size": 1081371
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Велика ілюзія кидає виклик глибоко вкоріненій теорії, що військова перевага забезпечує національне багатство й добробут. Норман Анґелл стверджує, що людський розвиток сягнув критичного переломного моменту, коли традиційні здобичі війни — територія, торгівля і данина — більше не можуть бути здобуті силою. У глобальній системі, визначеній складною фінансовою та комерційною взаємозалежністю, нація не може захопити багатство суперника, не зруйнувавши водночас кредитну основу власної економіки. Анґелл не стверджує, що військовий конфлікт неможливий, а скоріше, що війна є принципово безплідною для забезпечення матеріальних чи моральних потреб цивілізованих суспільств.",
+    "Ґрунтуючись на економічних даних, Анґелл показує, як добробут малих, військово слабких націй часто перевищує добробут великих імперій, роблячи висновок, що сира політична влада є економічно несуттєвою. Він пояснює, як сучасна невловимість багатства та автономний характер колоній роблять традиційне імперобудування дорогим і саморуйнівним заходом. Книга критикує мілітаризм початку двадцятого століття та виступає за глобальну політичну реформацію: таку, що замінює руйнівне прагнення до військової переваги міжнародною співпрацею, вкоріненою у взаємній економічній зацікавленості."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "norbert-jacques-dr-mabuse-the-gambler-lilian-a-c",
    "version": 1,
