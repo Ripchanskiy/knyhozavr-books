@@ -7991,6 +7991,15 @@
   "review": true,
   "tag": "nathaniel-hawthorne-the-blithedale-romance-v1"
  },
+ "natsume-soseki-kusamakura-takahashi-kazutomo": {
+  "bytes": 1130080,
+  "chapters": 15,
+  "date": "2026-12-26",
+  "fingerprint": "6097135551315dcd",
+  "rel": "natsume-soseki/kusamakura",
+  "review": true,
+  "tag": "natsume-soseki-kusamakura-takahashi-kazutomo-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
