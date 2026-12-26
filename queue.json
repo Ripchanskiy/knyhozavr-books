@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "maurice-leblanc-the-teeth-of-the-tiger-alexander",
-   "title": "The Teeth of the Tiger",
-   "author": "Maurice Leblanc",
-   "percent": 79
-  },
-  {
    "id": "may-sinclair-mary-olivier-a-life",
    "title": "Mary Olivier: A Life",
    "author": "May Sinclair",
-   "percent": 48
+   "percent": 68
   },
   {
    "id": "michael-arlen-the-green-hat",
    "title": "The Green Hat",
    "author": "Michael Arlen",
-   "percent": 50
+   "percent": 98
   },
   {
    "id": "mignon-g-eberhart-the-patient-in-room-18",
    "title": "The Patient in Room 18",
    "author": "Mignon G. Eberhart",
+   "percent": 37
+  },
+  {
+   "id": "miles-franklin-my-brilliant-career",
+   "title": "My Brilliant Career",
+   "author": "Miles Franklin",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "miles-franklin-my-brilliant-career",
-   "title": "My Brilliant Career",
-   "author": "Miles Franklin"
-  },
   {
    "id": "mor-jokai-midst-the-wild-carpathians-robert-nisb",
    "title": "’Midst the Wild Carpathians",
@@ -74,6 +69,6 @@
    "author": "Nella Larsen"
   }
  ],
- "waiting": 9,
- "generated_at": "2026-12-26T07:29:46+00:00"
+ "waiting": 8,
+ "generated_at": "2026-12-26T08:18:02+00:00"
 }
