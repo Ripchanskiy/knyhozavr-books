@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "may-sinclair-mary-olivier-a-life",
-   "title": "Mary Olivier: A Life",
-   "author": "May Sinclair",
-   "percent": 94
-  },
-  {
    "id": "mignon-g-eberhart-the-patient-in-room-18",
    "title": "The Patient in Room 18",
    "author": "Mignon G. Eberhart",
-   "percent": 87
+   "percent": 97
   },
   {
    "id": "miles-franklin-my-brilliant-career",
    "title": "My Brilliant Career",
    "author": "Miles Franklin",
-   "percent": 66
+   "percent": 80
   },
   {
    "id": "mor-jokai-midst-the-wild-carpathians-robert-nisb",
    "title": "’Midst the Wild Carpathians",
    "author": "Mór Jókai",
-   "percent": 26
-  }
- ],
- "next": [
+   "percent": 36
+  },
   {
    "id": "mor-jokai-the-slaves-of-the-padishah-robert-nisb",
    "title": "The Slaves of the Padishah",
-   "author": "Mór Jókai"
-  },
+   "author": "Mór Jókai",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "mourning-dove-cogewea-the-half-blood",
    "title": "Cogewea, the Half-Blood",
@@ -177,8 +172,13 @@
    "id": "p-g-wodehouse-a-damsel-in-distress",
    "title": "A Damsel in Distress",
    "author": "P. G. Wodehouse"
+  },
+  {
+   "id": "p-g-wodehouse-a-gentleman-of-leisure",
+   "title": "A Gentleman of Leisure",
+   "author": "P. G. Wodehouse"
   }
  ],
- "waiting": 156,
- "generated_at": "2026-12-26T09:22:56+00:00"
+ "waiting": 155,
+ "generated_at": "2026-12-26T09:36:47+00:00"
 }
