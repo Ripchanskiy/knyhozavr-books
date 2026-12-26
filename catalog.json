@@ -1,7 +1,48 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T05:17:17+00:00",
+ "generated_at": "2026-12-26T05:29:45+00:00",
  "books": [
+  {
+   "id": "max-beerbohm-the-works-of-max-beerbohm",
+   "version": 1,
+   "tag": "max-beerbohm-the-works-of-max-beerbohm-v1",
+   "fingerprint": "8d8be72c509fdf59",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/max-beerbohm-the-works-of-max-beerbohm-v1",
+   "date": "2026-12-26T05:29:44Z",
+   "title": "Твори Макса Бірбома",
+   "author": "Макс Бірбом",
+   "original": "Max Beerbohm. The Works of Max Beerbohm",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [],
+   "source": "https://standardebooks.org/ebooks/max-beerbohm/the-works-of-max-beerbohm",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/max-beerbohm-the-works-of-max-beerbohm-v1/max-beerbohm-the-works-of-max-beerbohm.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "max-beerbohm-the-works-of-max-beerbohm.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/max-beerbohm-the-works-of-max-beerbohm-v1/max-beerbohm-the-works-of-max-beerbohm.uk.epub",
+     "size": 782706
+    },
+    {
+     "ext": "md",
+     "name": "max-beerbohm-the-works-of-max-beerbohm.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/max-beerbohm-the-works-of-max-beerbohm-v1/max-beerbohm-the-works-of-max-beerbohm.uk.md",
+     "size": 333349
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Твори Макса Бірбома — це збірка сатиричних есе Макса Бірбома. Вона була видана 1896 року у видавництві The Bodley Head, а видавець Джон Лейн додав детальний бібліографічний огляд творів автора, якому тоді було 24 роки. До публікації у вигляді книги есе з’являлися у відомих літературних журналах, таких як The Yellow Book і The Savoy. Більшість есе були написані, коли він був студентом Оксфорда, хоча він і покинув коледж Мертон у 1894 році. На той час він вже був відомий як карикатурист, пародист та есеїст і добре знайомий з письменниками та художниками, пов’язаними з The Bodley Head, зокрема з Обрі Бердслі та Оскаром Вайльдом.",
+    "Есе можна, мабуть, найкраще описати як вишукану пародію та злостиву сатиру. Інтимне знання Бірбомом соціальних кіл того часу та його схильність до влучних описів характерів завжди на видноті, руйнуючи уявну велич, що його оточує."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "maurice-leblanc-the-secret-of-sarek-alexander-te",
    "version": 1,
