@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T05:29:45+00:00",
+ "generated_at": "2026-12-26T06:10:54+00:00",
  "books": [
+  {
+   "id": "max-weber-the-protestant-ethic-and-the-spirit-of",
+   "version": 1,
+   "tag": "max-weber-the-protestant-ethic-and-the-spirit-of-v1",
+   "fingerprint": "04ccfadc8efc8ca8",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/max-weber-the-protestant-ethic-and-the-spirit-of-v1",
+   "date": "2026-12-26T06:10:53Z",
+   "title": "Протестантська етика і дух капіталізму",
+   "author": "Макс Вебер",
+   "original": "Max Weber. The Protestant Ethic and the Spirit of Capitalism",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Релігія"
+   ],
+   "source": "https://standardebooks.org/ebooks/max-weber/the-protestant-ethic-and-the-spirit-of-capitalism/talcott-parsons",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/max-weber-the-protestant-ethic-and-the-spirit-of-v1/max-weber-the-protestant-ethic-and-the-spirit-of.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "max-weber-the-protestant-ethic-and-the-spirit-of.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/max-weber-the-protestant-ethic-and-the-spirit-of-v1/max-weber-the-protestant-ethic-and-the-spirit-of.uk.epub",
+     "size": 790996
+    },
+    {
+     "ext": "md",
+     "name": "max-weber-the-protestant-ethic-and-the-spirit-of.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/max-weber-the-protestant-ethic-and-the-spirit-of-v1/max-weber-the-protestant-ethic-and-the-spirit-of.uk.md",
+     "size": 1008512
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Капіталізм як всеосяжна економічна система не був неминучим. Ідеї, що лежать в основі такого способу організації суспільства, мали зародитися десь.",
+    "У праці «Протестантська етика і дух капіталізму» німецький історик Макс Вебер намагається простежити економічний і філософський розвиток капіталізму, спочатку визначивши те, що він називає «духом капіталізму». Для Вебера це найкраще втілено у відомому афоризмі Бенджаміна Франкліна «час — це гроші». Ця, на перший погляд, невинна заява має сенс лише у найманій економіці, де люди звикли думати про час як про щось, що можна купити. Справді, цей та інші афоризми Франкліна малюють картину світу, який ми могли б упізнати, у якому заробляння грошей зазвичай розглядається не як засіб для кращого життя, а як мета сама по собі. Такі чесноти, як чесність і надійність, все ще важливі, але переважно тому, що вони є прибутковими якостями.",
+    "Цей раціональний утилітарний погляд, стверджує Вебер, має коріння в ранній протестантській думці. Однією з ключових ідей, які запровадила Реформація, була ідея покликання, що спонукала вірян виконувати роботу на землі на службі Богові. З часом ця етика праці почала застосовуватися до дедалі більшої кількості матеріальних питань, зокрема до прагнення прибутку. Але ідея праці як морального обов’язку ніколи повністю не зникла — радше, вона стала духовним підґрунтям індустріального капіталізму.",
+    "Сьогодні «Протестантська етика і дух капіталізму» вважається класикою соціології та була названа Міжнародною соціологічною асоціацією четвертою найважливішою соціологічною книгою XX століття."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "max-beerbohm-the-works-of-max-beerbohm",
    "version": 1,
