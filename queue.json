@@ -6,33 +6,28 @@
    "id": "o-henry-short-fiction",
    "title": "Short Fiction",
    "author": "O. Henry",
-   "percent": 40
-  },
-  {
-   "id": "owen-johnson-stover-at-yale",
-   "title": "Stover at Yale",
-   "author": "Owen Johnson",
-   "percent": 90
+   "percent": 42
   },
   {
    "id": "p-g-wodehouse-a-gentleman-of-leisure",
    "title": "A Gentleman of Leisure",
    "author": "P. G. Wodehouse",
-   "percent": 9
+   "percent": 25
   },
   {
    "id": "p-g-wodehouse-a-prefects-uncle",
    "title": "A Prefect’s Uncle",
    "author": "P. G. Wodehouse",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 36
+  },
   {
    "id": "p-g-wodehouse-golf-stories",
    "title": "Golf Stories",
-   "author": "P. G. Wodehouse"
-  },
+   "author": "P. G. Wodehouse",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "p-g-wodehouse-indiscretions-of-archie",
    "title": "Indiscretions of Archie",
@@ -177,8 +172,13 @@
    "id": "paul-laurence-dunbar-the-uncalled",
    "title": "The Uncalled",
    "author": "Paul Laurence Dunbar"
+  },
+  {
+   "id": "pauline-e-hopkins-contending-forces",
+   "title": "Contending Forces",
+   "author": "Pauline E. Hopkins"
   }
  ],
- "waiting": 124,
- "generated_at": "2026-12-26T20:52:10+00:00"
+ "waiting": 123,
+ "generated_at": "2026-12-26T21:14:02+00:00"
 }
