@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T15:43:46+00:00",
+ "generated_at": "2026-12-26T16:01:20+00:00",
  "books": [
+  {
+   "id": "oliver-goldsmith-the-vicar-of-wakefield",
+   "version": 1,
+   "tag": "oliver-goldsmith-the-vicar-of-wakefield-v1",
+   "fingerprint": "7c75e6ee289983a6",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/oliver-goldsmith-the-vicar-of-wakefield-v1",
+   "date": "2026-12-26T16:01:19Z",
+   "title": "Вікарій Вейкфілда",
+   "author": "Олівер Ґолдсміт",
+   "original": "Oliver Goldsmith. The Vicar of Wakefield",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/oliver-goldsmith/the-vicar-of-wakefield",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/oliver-goldsmith-the-vicar-of-wakefield-v1/oliver-goldsmith-the-vicar-of-wakefield.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "oliver-goldsmith-the-vicar-of-wakefield.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/oliver-goldsmith-the-vicar-of-wakefield-v1/oliver-goldsmith-the-vicar-of-wakefield.uk.epub",
+     "size": 704470
+    },
+    {
+     "ext": "md",
+     "name": "oliver-goldsmith-the-vicar-of-wakefield.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/oliver-goldsmith-the-vicar-of-wakefield-v1/oliver-goldsmith-the-vicar-of-wakefield.uk.md",
+     "size": 618665
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Хоча «Векфілдський вікарій» було опубліковано 1766 року, він був однією з найпопулярніших і найчитаніших книг вікторіанської епохи. Згадки про вікарія в літературі вікторіанської доби рясніють: Джордж Еліот, Остін, Дікенс, Мері Шеллі, Шарлотта Бронте, Олкотт, Ґете та багато інших відомих письменників згадують вікарія у своїх книгах.",
+    "Сюжет розповідає про титульного вікарія Чарльза Прімроуза, лагідного і поблажливого чоловіка, який живе з родиною в сільській парафії. Його добробут походить від обережних інвестицій його спадку, але коли один із його ділових партнерів розорюється, вікарій раптово опиняється в злиднях.",
+    "Можливо, причина довготривалої привабливості «Вікарія» полягає в його ретельному балансі між тим, щоб його сприймали або як щирий сентиментальний роман, або як сатиру на сентиментальні романи. Прімроуз — це наївний герой, абсолютно безпорадний перед злими силами світу, які постійно штовхають його та його родину. Попри це, майже безглуздий сюжет завжди знаходить deus ex machina, щоб врятувати його від чергової халепи. Сюжет настільки неймовірний, що читач починає думати, що Ґолдсміт, мабуть, мав на увазі «Вікарія» як сатиру, але водночас роман настільки щирий, що читач залишається в роздумах.",
+    "Зрештою, Прімроуз і його родина слугують застереженням читачеві, щоб не бути такими ж легковажними та безсилими, як вони. Постійне визволення родини з халеп, у які вони потрапляють, — це спосіб Ґолдсміта сказати, що життя насправді не таке панґлосіанське, як комусь може хотітися вірити, і що з добрими людьми трапляються й трапляються погані речі, хоча в реальному житті рідко з’являється герой для порятунку в останню хвилину. Цей світогляд, який так суперечить вікторіанським ідеалам романтики та сентименталізму, можливо, і зробив його таким популярним як сатиру в ту епоху."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "olaf-stapledon-last-and-first-men",
    "version": 1,
