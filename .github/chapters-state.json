@@ -8216,6 +8216,15 @@
   "review": true,
   "tag": "owen-wister-the-virginian-v1"
  },
+ "p-g-wodehouse-a-damsel-in-distress": {
+  "bytes": 2180163,
+  "chapters": 27,
+  "date": "2026-12-26",
+  "fingerprint": "ff42ba620fa24ae1",
+  "rel": "p-g-wodehouse/a-damsel-in-distress",
+  "review": true,
+  "tag": "p-g-wodehouse-a-damsel-in-distress-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
