@@ -8099,6 +8099,15 @@
   "review": true,
   "tag": "norman-angell-the-great-illusion-v1"
  },
+ "okakura-kakuzo-the-book-of-tea": {
+  "bytes": 561879,
+  "chapters": 8,
+  "date": "2026-12-26",
+  "fingerprint": "8bf6ec8173b7af58",
+  "rel": "okakura-kakuzo/the-book-of-tea",
+  "review": true,
+  "tag": "okakura-kakuzo-the-book-of-tea-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
