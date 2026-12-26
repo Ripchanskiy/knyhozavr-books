@@ -3,41 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "maurice-leblanc-the-crystal-stopper-alexander-te",
-   "title": "The Crystal Stopper",
-   "author": "Maurice Leblanc",
-   "percent": 84
-  },
-  {
-   "id": "maurice-leblanc-the-extraordinary-adventures-of",
-   "title": "The Extraordinary Adventures of Arsène Lupin, Gentleman-Burglar",
-   "author": "Maurice Leblanc",
-   "percent": 99
-  },
-  {
    "id": "maurice-leblanc-the-golden-triangle-alexander-te",
    "title": "The Golden Triangle",
    "author": "Maurice Leblanc",
-   "percent": 1
+   "percent": 16
   },
   {
    "id": "maurice-leblanc-the-hollow-needle-alexander-teix",
    "title": "The Hollow Needle",
    "author": "Maurice Leblanc",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 21
+  },
   {
    "id": "maurice-leblanc-the-secret-of-sarek-alexander-te",
    "title": "The Secret of Sarek",
-   "author": "Maurice Leblanc"
+   "author": "Maurice Leblanc",
+   "percent": 15
   },
   {
    "id": "maurice-leblanc-the-secret-tomb-alexander-teixei",
    "title": "The Secret Tomb",
-   "author": "Maurice Leblanc"
-  },
+   "author": "Maurice Leblanc",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "maurice-leblanc-the-teeth-of-the-tiger-alexander",
    "title": "The Teeth of the Tiger",
@@ -124,6 +114,6 @@
    "author": "Nella Larsen"
   }
  ],
- "waiting": 19,
- "generated_at": "2026-12-26T02:33:10+00:00"
+ "waiting": 17,
+ "generated_at": "2026-12-26T02:57:10+00:00"
 }
