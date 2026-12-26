@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T21:54:15+00:00",
+ "generated_at": "2026-12-26T22:54:42+00:00",
  "books": [
+  {
+   "id": "p-g-wodehouse-a-gentleman-of-leisure",
+   "version": 1,
+   "tag": "p-g-wodehouse-a-gentleman-of-leisure-v1",
+   "fingerprint": "bd83d4715cea4b21",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/p-g-wodehouse-a-gentleman-of-leisure-v1",
+   "date": "2026-12-26T22:54:42Z",
+   "title": "Джентльмен без клопоту",
+   "author": "П. Ґ. Вудгауз",
+   "original": "P. G. Wodehouse. A Gentleman of Leisure",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман",
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/p-g-wodehouse/a-gentleman-of-leisure",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-a-gentleman-of-leisure-v1/p-g-wodehouse-a-gentleman-of-leisure.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "p-g-wodehouse-a-gentleman-of-leisure.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-a-gentleman-of-leisure-v1/p-g-wodehouse-a-gentleman-of-leisure.uk.epub",
+     "size": 560026
+    },
+    {
+     "ext": "md",
+     "name": "p-g-wodehouse-a-gentleman-of-leisure.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-a-gentleman-of-leisure-v1/p-g-wodehouse-a-gentleman-of-leisure.uk.md",
+     "size": 657069
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Після того, як успадкував статки й повернувся до Нью-Йорка з круїзу, під час якого помітив цікаву молоду жінку, Джиммі Пітт почувається розгубленим. Тож, побачивши гучну виставу про джентльмена-злодія, він готовий посперечатися зі своїми друзями з клубу «Стрілери», що й сам міг би здійснити крадіжку. Того ж вечора він знайомиться зі справжнім злодієм із Боуері, який допомагає йому проникнути в будинок корумпованого капітана поліції, і всі отримують значно більше, ніж очікували. Згодом події переносяться до замку графа Дрівера в Англії. Там непорозуміння, погрози, обман і плутанина лише множаться, вимагаючи від Джиммі всієї його кмітливості та відваги, щоб розібратися в ситуації.",
+    "У цьому короткому романі П. Ґ. Вудгауз звертається до багатьох тем, які його шанувальники впізнають із його книг про Джівса та Вустера: до безглуздого вищого класу, до частої потреби приховувати власне підозріле походження (водночас викриваючи походження інших), а також до важливості аматорських театральних вистав, одягу на вечерю, шампанського та справжнього кохання.",
+    "Вперше опублікований у 1910 році, «Джентльмен без діла» також з’являвся в кількох інших версіях під назвами «Збирач коштовностей» і «Втручання Джиммі». Його також було адаптовано для бродвейської вистави за участю Дугласа Фербенкса-старшого, а за нею послідували німі кіноверсії у 1915 та 1923 роках. Ця стандартна електронна книга базується на виданні 1921 року, опублікованому Herbert Jenkins Ltd."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "p-g-wodehouse-a-prefects-uncle",
    "version": 1,
