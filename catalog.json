@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T11:57:21+00:00",
+ "generated_at": "2026-12-26T11:58:23+00:00",
  "books": [
+  {
+   "id": "nathaniel-hawthorne-the-house-of-the-seven-gable",
+   "version": 1,
+   "tag": "nathaniel-hawthorne-the-house-of-the-seven-gable-v1",
+   "fingerprint": "28d16386be7d2ced",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/nathaniel-hawthorne-the-house-of-the-seven-gable-v1",
+   "date": "2026-12-26T11:58:23Z",
+   "title": "Дім семи фронтонів",
+   "author": "Натаніель Готорн",
+   "original": "Nathaniel Hawthorne. The House of the Seven Gables",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/nathaniel-hawthorne/the-house-of-the-seven-gables",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/nathaniel-hawthorne-the-house-of-the-seven-gable-v1/nathaniel-hawthorne-the-house-of-the-seven-gable.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "nathaniel-hawthorne-the-house-of-the-seven-gable.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/nathaniel-hawthorne-the-house-of-the-seven-gable-v1/nathaniel-hawthorne-the-house-of-the-seven-gable.uk.epub",
+     "size": 867632
+    },
+    {
+     "ext": "md",
+     "name": "nathaniel-hawthorne-the-house-of-the-seven-gable.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/nathaniel-hawthorne-the-house-of-the-seven-gable-v1/nathaniel-hawthorne-the-house-of-the-seven-gable.uk.md",
+     "size": 1008807
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Гепзіба Пінчон — гідна, але збідніла жінка, яка мешкає в Будинку семи фронтонів — маєтку з темною історією, її родинному гнізді. Вона живе разом зі своїм братом Кліффордом, який відбув тридцятирічне покарання за вбивство, та квартирантом на ім’я Голґрейв, котрий пише книгу про історію її родини.",
+    "Давним-давно Метью Моул володів землею, на якій згодом було зведено Будинок семи фронтонів; але підступний полковник Пінчон, засновник родини Пінчонів, нечесно відібрав у нього цю землю, і Моула звинуватили у чаклунстві та засудили до смерті. Перед тим, як вирок було виконано, Моул наклав прокляття на родину — і це прокляття переслідувало їх аж до Гепзіби, тепер уже літньої старої діви, яка живе в похмурому, занепадаючому будинку та відчайдушно намагається звести кінці з кінцями.",
+    "Проте перспективи Гепзіби значно поліпшуються, коли приїздить її далека родичка, світла молода дівчина на ім’я Фібі, щоб погостювати деякий час, допомагаючи їй облаштувати та запустити невелику крамничку в бічній кімнаті маєтку. Поки вони працюють над відкриттям своєї справи в зловісному будинку та піклуються про замкнутого в собі Кліффорда, розплутується дивна таємниця.",
+    "Готорн за основу свого зображення Будинку семи фронтонів взяв реальний будинок — особняк Тернер-Інгерсолл у місті Салем, штат Массачусетс, який належав одному з його кузенів. Родина Пінчонів також є реальною родиною, предками романіста Томаса Пінчона, — хоча Готорн не знав про це, коли писав роман, і був неприємно здивований, коли після успіху роману деякі з них вийшли з тіні, щоб заявити про свій родинний зв’язок.",
+    "Роман був добре сприйнятий після публікації, заслуживши похвалу від сучасників, таких як Лонгфелло та Мелвілл. Відтоді він став класикою американської літератури, яку часто вивчають у школах разом із романом «Багряна літера»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "nella-larsen-quicksand",
    "version": 1,
