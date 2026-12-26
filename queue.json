@@ -6,25 +6,25 @@
    "id": "may-sinclair-mary-olivier-a-life",
    "title": "Mary Olivier: A Life",
    "author": "May Sinclair",
-   "percent": 69
+   "percent": 94
   },
   {
    "id": "mignon-g-eberhart-the-patient-in-room-18",
    "title": "The Patient in Room 18",
    "author": "Mignon G. Eberhart",
-   "percent": 40
+   "percent": 87
   },
   {
    "id": "miles-franklin-my-brilliant-career",
    "title": "My Brilliant Career",
    "author": "Miles Franklin",
-   "percent": 4
+   "percent": 66
   },
   {
    "id": "mor-jokai-midst-the-wild-carpathians-robert-nisb",
    "title": "’Midst the Wild Carpathians",
    "author": "Mór Jókai",
-   "percent": 1
+   "percent": 26
   }
  ],
  "next": [
@@ -62,8 +62,123 @@
    "id": "nella-larsen-short-fiction",
    "title": "Short Fiction",
    "author": "Nella Larsen"
+  },
+  {
+   "id": "niccolo-machiavelli-discourses-on-livy-ninian-hi",
+   "title": "Discourses on Livy",
+   "author": "Niccolò Machiavelli"
+  },
+  {
+   "id": "noah-brooks-our-baseball-club-and-how-it-won-the",
+   "title": "Our Baseball Club and How It Won the Championship",
+   "author": "Noah Brooks"
+  },
+  {
+   "id": "noel-coward-hay-fever",
+   "title": "Hay Fever",
+   "author": "Noël Coward"
+  },
+  {
+   "id": "noel-coward-the-vortex",
+   "title": "The Vortex",
+   "author": "Noël Coward"
+  },
+  {
+   "id": "noel-loomis-short-science-fiction",
+   "title": "Short Science Fiction",
+   "author": "Noel Loomis"
+  },
+  {
+   "id": "norbert-jacques-dr-mabuse-the-gambler-lilian-a-c",
+   "title": "Dr. Mabuse, the Gambler",
+   "author": "Norbert Jacques"
+  },
+  {
+   "id": "norman-angell-the-great-illusion",
+   "title": "The Great Illusion",
+   "author": "Norman Angell"
+  },
+  {
+   "id": "o-henry-short-fiction",
+   "title": "Short Fiction",
+   "author": "O. Henry"
+  },
+  {
+   "id": "octave-mirbeau-calvary-louis-rich",
+   "title": "Calvary",
+   "author": "Octave Mirbeau"
+  },
+  {
+   "id": "okakura-kakuzo-the-book-of-tea",
+   "title": "The Book of Tea",
+   "author": "Okakura Kakuzō"
+  },
+  {
+   "id": "olaf-stapledon-last-and-first-men",
+   "title": "Last and First Men",
+   "author": "Olaf Stapledon"
+  },
+  {
+   "id": "olaudah-equiano-the-interesting-narrative-of-the",
+   "title": "The Interesting Narrative of the Life of Olaudah Equiano",
+   "author": "Olaudah Equiano"
+  },
+  {
+   "id": "oliver-goldsmith-she-stoops-to-conquer",
+   "title": "She Stoops to Conquer",
+   "author": "Oliver Goldsmith"
+  },
+  {
+   "id": "oliver-goldsmith-the-vicar-of-wakefield",
+   "title": "The Vicar of Wakefield",
+   "author": "Oliver Goldsmith"
+  },
+  {
+   "id": "oliver-la-farge-laughing-boy",
+   "title": "Laughing Boy",
+   "author": "Oliver La Farge"
+  },
+  {
+   "id": "oscar-wilde-a-woman-of-no-importance",
+   "title": "A Woman of No Importance",
+   "author": "Oscar Wilde"
+  },
+  {
+   "id": "oscar-wilde-an-ideal-husband",
+   "title": "An Ideal Husband",
+   "author": "Oscar Wilde"
+  },
+  {
+   "id": "oscar-wilde-lady-windermeres-fan",
+   "title": "Lady Windermere’s Fan",
+   "author": "Oscar Wilde"
+  },
+  {
+   "id": "oscar-wilde-lord-arthur-saviles-crime-and-other",
+   "title": "Lord Arthur Savile’s Crime and Other Stories",
+   "author": "Oscar Wilde"
+  },
+  {
+   "id": "ovid-metamorphoses-various-translators",
+   "title": "Metamorphoses",
+   "author": "Ovid"
+  },
+  {
+   "id": "owen-johnson-stover-at-yale",
+   "title": "Stover at Yale",
+   "author": "Owen Johnson"
+  },
+  {
+   "id": "owen-wister-the-virginian",
+   "title": "The Virginian",
+   "author": "Owen Wister"
+  },
+  {
+   "id": "p-g-wodehouse-a-damsel-in-distress",
+   "title": "A Damsel in Distress",
+   "author": "P. G. Wodehouse"
   }
  ],
- "waiting": 7,
- "generated_at": "2026-12-26T08:21:07+00:00"
+ "waiting": 156,
+ "generated_at": "2026-12-26T09:22:56+00:00"
 }
