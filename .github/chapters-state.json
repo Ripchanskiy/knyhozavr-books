@@ -7865,6 +7865,15 @@
   "review": true,
   "tag": "maurice-leblanc-the-hollow-needle-alexander-teix-v1"
  },
+ "maurice-leblanc-the-secret-of-sarek-alexander-te": {
+  "bytes": 2149106,
+  "chapters": 19,
+  "date": "2026-12-26",
+  "fingerprint": "1013d8d9d92fd229",
+  "rel": "maurice-leblanc/the-secret-of-sarek",
+  "review": true,
+  "tag": "maurice-leblanc-the-secret-of-sarek-alexander-te-v1"
+ },
  "maurice-leblanc-the-secret-tomb-alexander-teixei": {
   "bytes": 1799353,
   "chapters": 18,
@@ -7873,6 +7882,15 @@
   "rel": "maurice-leblanc/the-secret-tomb",
   "review": true,
   "tag": "maurice-leblanc-the-secret-tomb-alexander-teixei-v1"
+ },
+ "max-beerbohm-the-works-of-max-beerbohm": {
+  "bytes": 832723,
+  "chapters": 9,
+  "date": "2026-12-26",
+  "fingerprint": "8d8be72c509fdf59",
+  "rel": "max-beerbohm/the-works-of-max-beerbohm",
+  "review": true,
+  "tag": "max-beerbohm-the-works-of-max-beerbohm-v1"
  },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
