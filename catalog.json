@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T04:30:44+00:00",
+ "generated_at": "2026-12-26T05:09:00+00:00",
  "books": [
+  {
+   "id": "maurice-leblanc-the-golden-triangle-alexander-te",
+   "version": 1,
+   "tag": "maurice-leblanc-the-golden-triangle-alexander-te-v1",
+   "fingerprint": "b6b85fdd010bb156",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/maurice-leblanc-the-golden-triangle-alexander-te-v1",
+   "date": "2026-12-26T05:09:00Z",
+   "title": "Золотий трикутник",
+   "author": "Моріс Леблан",
+   "original": "Maurice Leblanc. The Golden Triangle",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/maurice-leblanc/the-golden-triangle/alexander-teixeira-de-mattos",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-the-golden-triangle-alexander-te-v1/maurice-leblanc-the-golden-triangle-alexander-te.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "maurice-leblanc-the-golden-triangle-alexander-te.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-the-golden-triangle-alexander-te-v1/maurice-leblanc-the-golden-triangle-alexander-te.uk.epub",
+     "size": 825002
+    },
+    {
+     "ext": "md",
+     "name": "maurice-leblanc-the-golden-triangle-alexander-te.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-the-golden-triangle-alexander-te-v1/maurice-leblanc-the-golden-triangle-alexander-te.uk.md",
+     "size": 813428
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Капітан Бельваль, дізнавшись про загрозу його улюбленій няні Маленькій Матінці Коралі, рятує її від нападників і одразу ж втягується в змову, що стосується її чоловіка та мільйонів франків золота. Коли шар за шаром розкривається змова без жодної очевидної нитки, на яку можна було б спиратися, є лише одна людина, на яку можна покластися, щоб викрити правду.",
+    "«Золотий трикутник» (також відомий як «Повернення Арсена Люпена») було опубліковано 1917 року як в оригіналі французькою, так і в цьому англійському перекладі. Дія відбувається через кілька років після подій «Іклів тигра», і він є типовим для свого часу з темами солдатів, які одужують, та загальноконтинентальних змов."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "maurice-leblanc-the-hollow-needle-alexander-teix",
    "version": 1,
