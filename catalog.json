@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T06:39:32+00:00",
+ "generated_at": "2026-12-26T07:29:26+00:00",
  "books": [
+  {
+   "id": "metta-victor-the-dead-letter",
+   "version": 1,
+   "tag": "metta-victor-the-dead-letter-v1",
+   "fingerprint": "391fc15c610d3dcb",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/metta-victor-the-dead-letter-v1",
+   "date": "2026-12-26T07:29:26Z",
+   "title": "Мертвий лист",
+   "author": "Метта Віктор",
+   "original": "Metta Victor. The Dead Letter",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/metta-victor/the-dead-letter",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/metta-victor-the-dead-letter-v1/metta-victor-the-dead-letter.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "metta-victor-the-dead-letter.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/metta-victor-the-dead-letter-v1/metta-victor-the-dead-letter.uk.epub",
+     "size": 995333
+    },
+    {
+     "ext": "md",
+     "name": "metta-victor-the-dead-letter.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/metta-victor-the-dead-letter-v1/metta-victor-the-dead-letter.uk.md",
+     "size": 880213
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Написана Меттою Віктор під псевдонімом Сілі Реджестер у 1866 році, «Мертвий лист» — масштабний «американський роман», який вважається першим повноцінним американським детективним романом.",
+    "Молодий адвокат Річард Редфілд вплутується в розслідування вбивства, коли наречену жінки, до якої він відчуває почуття, зарізали на шляху до родини в штаті Нью-Йорк. Річард стає і підозрюваним, і слідчим, і наймає послуги містера Бертона, успішного детектива з Нью-Йорка. Дія переноситься з села в долині річки Гудзон до міста, а потім — до Каліфорнії та Мексики, перш ніж буде викрито злочинця."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "max-beerbohm-zuleika-dobson",
    "version": 1,
