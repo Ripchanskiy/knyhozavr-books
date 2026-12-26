@@ -7865,6 +7865,15 @@
   "review": true,
   "tag": "maurice-leblanc-the-hollow-needle-alexander-teix-v1"
  },
+ "maurice-leblanc-the-secret-tomb-alexander-teixei": {
+  "bytes": 1799353,
+  "chapters": 18,
+  "date": "2026-12-26",
+  "fingerprint": "8d2fbef057300745",
+  "rel": "maurice-leblanc/the-secret-tomb",
+  "review": true,
+  "tag": "maurice-leblanc-the-secret-tomb-alexander-teixei-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
