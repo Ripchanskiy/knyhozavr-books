@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T09:40:48+00:00",
+ "generated_at": "2026-12-26T09:57:39+00:00",
  "books": [
+  {
+   "id": "miles-franklin-my-brilliant-career",
+   "version": 1,
+   "tag": "miles-franklin-my-brilliant-career-v1",
+   "fingerprint": "364c4e6575ae5179",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/miles-franklin-my-brilliant-career-v1",
+   "date": "2026-12-26T09:57:39Z",
+   "title": "Моя блискуча кар’єра",
+   "author": "Майлз Франклін",
+   "original": "Miles Franklin. My Brilliant Career",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Мемуари"
+   ],
+   "source": "https://standardebooks.org/ebooks/miles-franklin/my-brilliant-career",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/miles-franklin-my-brilliant-career-v1/miles-franklin-my-brilliant-career.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "miles-franklin-my-brilliant-career.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/miles-franklin-my-brilliant-career-v1/miles-franklin-my-brilliant-career.uk.epub",
+     "size": 777824
+    },
+    {
+     "ext": "md",
+     "name": "miles-franklin-my-brilliant-career.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/miles-franklin-my-brilliant-career-v1/miles-franklin-my-brilliant-career.uk.md",
+     "size": 838272
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Мій блискучий шлях» — класичний австралійський твір, опублікований 1901 року Стеллою Майлз Франклін із передмовою Генрі Лоусона. Цей напівбіографічний роман малює яскравий, а часом і похмурий, портрет сільського австралійського життя кінця XIX століття.",
+    "Сибілла Мелвін — дочка чоловіка, який через невдалі фінансові спекуляції впадає в злидні, а згодом стає безнадійним п’яницею, нездатним прогодувати сім’ю з невеликої молочної ферми. Сибілла прагне до інтелектуальних занять, таких як книги та музика. Вона мріє стати письменницею і бунтує проти обмежень свого життя. Якийсь час їй дозволяють жити у заможніших родичів, де вона привертає увагу вродливого та багатого сусіда, Гарольда Бічема. Проте справжнє кохання не буває легким для цієї незалежної юнки.",
+    "Авторка, як і багато інших письменниць того часу, використала версію свого імені, яка натякала на те, що вона чоловік, щоб отримати можливість опублікувати свій твір. Сьогодні Літературна премія Майлз Франклін є найпрестижнішою літературною нагородою Австралії, а її супутниця, премія «Стелла», відкрита лише для авторок.",
+    "За романом «Моя блискуча кар’єра» у 1979 році було знято високо оцінений фільм. Режисеркою стрічки стала Джилліан Армстронґ, а ролі Сибілли та Гаррі Бічема виконали Джуді Девіс і Сем Ніл відповідно."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "mignon-g-eberhart-the-patient-in-room-18",
    "version": 1,
