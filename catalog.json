@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T00:28:55+00:00",
+ "generated_at": "2026-12-26T00:34:56+00:00",
  "books": [
+  {
+   "id": "maurice-leblanc-memoirs-of-arsene-lupin-alexande",
+   "version": 1,
+   "tag": "maurice-leblanc-memoirs-of-arsene-lupin-alexande-v1",
+   "fingerprint": "fbf38de9c5fd9122",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/maurice-leblanc-memoirs-of-arsene-lupin-alexande-v1",
+   "date": "2026-12-26T00:34:56Z",
+   "title": "Спогади Арсена Люпена",
+   "author": "Моріс Леблан",
+   "original": "Maurice Leblanc. Memoirs of Arsène Lupin",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/maurice-leblanc/memoirs-of-arsene-lupin/alexander-teixeira-de-mattos",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-memoirs-of-arsene-lupin-alexande-v1/maurice-leblanc-memoirs-of-arsene-lupin-alexande.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "maurice-leblanc-memoirs-of-arsene-lupin-alexande.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-memoirs-of-arsene-lupin-alexande-v1/maurice-leblanc-memoirs-of-arsene-lupin-alexande.uk.epub",
+     "size": 620805
+    },
+    {
+     "ext": "md",
+     "name": "maurice-leblanc-memoirs-of-arsene-lupin-alexande.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-memoirs-of-arsene-lupin-alexande-v1/maurice-leblanc-memoirs-of-arsene-lupin-alexande.uk.md",
+     "size": 766549
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У процесі написання своїх мемуарів Арсен Люпен повертає нас у свої ранні двадцять і до його першого кохання: Клариси д’Етіґ. Хоча батько заборонив їй зустрічатися, це не зупиняє Ральфа д’Андресі — чергового псевдоніма Люпена — від залицянь до Клариси. Але коли він знаходить на маєтку д’Етіґ докази змови з метою вбивства жінки, він не може не вплутатися в подальші перегони трьох сторін за легендарний скарб.",
+    "«Мемуари Арсена Люпена» вперше були опубліковані у Франції 1924 року під назвою «Графиня Каліостро»; цей англійський переклад вийшов наступного року. Моріс Леблан був не єдиним автором, який використав міф про Каліостро як обрамлення: і Ґете, і Дюма написали відомі романи на цю тему. Ця історія демонструє Люпена, який дорослішає та вдосконалює свої здібності, з коливаннями між відвертою впевненістю та сумнівами, що цілком очікувані від такого порівняно молодого героя."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "maurice-leblanc-arsene-lupin-versus-herlock-shol",
    "version": 1,
