@@ -8207,6 +8207,15 @@
   "review": true,
   "tag": "ovid-metamorphoses-various-translators-v1"
  },
+ "owen-johnson-stover-at-yale": {
+  "bytes": 2654726,
+  "chapters": 27,
+  "date": "2026-12-26",
+  "fingerprint": "66e51fcf32398453",
+  "rel": "owen-johnson/stover-at-yale",
+  "review": true,
+  "tag": "owen-johnson-stover-at-yale-v1"
+ },
  "owen-wister-the-virginian": {
   "bytes": 3368311,
   "chapters": 37,
