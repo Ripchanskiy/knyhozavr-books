@@ -6,33 +6,28 @@
    "id": "o-henry-short-fiction",
    "title": "Short Fiction",
    "author": "O. Henry",
-   "percent": 22
-  },
-  {
-   "id": "oscar-wilde-lord-arthur-saviles-crime-and-other",
-   "title": "Lord Arthur Savile’s Crime and Other Stories",
-   "author": "Oscar Wilde",
-   "percent": 75
+   "percent": 23
   },
   {
    "id": "ovid-metamorphoses-various-translators",
    "title": "Metamorphoses",
    "author": "Ovid",
-   "percent": 20
+   "percent": 31
   },
   {
    "id": "owen-johnson-stover-at-yale",
    "title": "Stover at Yale",
    "author": "Owen Johnson",
+   "percent": 4
+  },
+  {
+   "id": "owen-wister-the-virginian",
+   "title": "The Virginian",
+   "author": "Owen Wister",
    "percent": 0
   }
  ],
  "next": [
-  {
-   "id": "owen-wister-the-virginian",
-   "title": "The Virginian",
-   "author": "Owen Wister"
-  },
   {
    "id": "p-g-wodehouse-a-damsel-in-distress",
    "title": "A Damsel in Distress",
@@ -177,8 +172,13 @@
    "id": "p-t-barnum-the-art-of-money-getting",
    "title": "The Art of Money Getting",
    "author": "P. T. Barnum"
+  },
+  {
+   "id": "p-t-barnum-the-humbugs-of-the-world",
+   "title": "The Humbugs of the World",
+   "author": "P. T. Barnum"
   }
  ],
- "waiting": 128,
- "generated_at": "2026-12-26T17:35:51+00:00"
+ "waiting": 127,
+ "generated_at": "2026-12-26T17:45:13+00:00"
 }
