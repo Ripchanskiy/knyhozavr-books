@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T00:51:51+00:00",
+ "generated_at": "2026-12-26T02:32:31+00:00",
  "books": [
+  {
+   "id": "maurice-leblanc-the-eight-strokes-of-the-clock-a",
+   "version": 1,
+   "tag": "maurice-leblanc-the-eight-strokes-of-the-clock-a-v1",
+   "fingerprint": "295d6be92a1c4f52",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/maurice-leblanc-the-eight-strokes-of-the-clock-a-v1",
+   "date": "2026-12-26T02:32:31Z",
+   "title": "Вісім ударів годинника",
+   "author": "Моріс Леблан",
+   "original": "Maurice Leblanc. The Eight Strokes of the Clock",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди"
+   ],
+   "source": "https://standardebooks.org/ebooks/maurice-leblanc/the-eight-strokes-of-the-clock/alexander-teixeira-de-mattos",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-the-eight-strokes-of-the-clock-a-v1/maurice-leblanc-the-eight-strokes-of-the-clock-a.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "maurice-leblanc-the-eight-strokes-of-the-clock-a.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-the-eight-strokes-of-the-clock-a-v1/maurice-leblanc-the-eight-strokes-of-the-clock-a.uk.epub",
+     "size": 696964
+    },
+    {
+     "ext": "md",
+     "name": "maurice-leblanc-the-eight-strokes-of-the-clock-a.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-the-eight-strokes-of-the-clock-a-v1/maurice-leblanc-the-eight-strokes-of-the-clock-a.uk.md",
+     "size": 581118
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Намагаючись вирватися з нудного життя, Гортенза Даніель зустрічає таємничого принца Реніна (а чи не Арсена Люпена це?) і той залучає її до допомоги у розв’язанні восьми загадок, перша з яких дуже близька до її дому. Подорожі пари пролягають північною Францією, де вони допомагають справжньому коханню, виводять злодіїв і вбивць на чисту воду, і зрештою повертають те, що дуже дороге серцю Гортензи.",
+    "«Вісім ударів годинника» — це роман про Арсена Люпена під іншим ім’ям, у чому Моріс Леблан зізнається у вступному слові. Події розгортаються на початку історії персонажа, і ця збірка таємниць має всі ознаки класичного Люпена: палке бажання вразити, запаморочливі логічні висновки та двозначна віра в те, що закон може забезпечити справедливість. Цей англійський переклад було опубліковано 1922 року, того ж року, коли його друкували частинами у Франції; у вигляді роману він вийшов там друком роком пізніше."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "maurice-leblanc-the-confessions-of-arsene-lupin",
    "version": 1,
