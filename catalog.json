@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T09:57:39+00:00",
+ "generated_at": "2026-12-26T10:54:20+00:00",
  "books": [
+  {
+   "id": "nathaniel-hawthorne-the-blithedale-romance",
+   "version": 1,
+   "tag": "nathaniel-hawthorne-the-blithedale-romance-v1",
+   "fingerprint": "ba7c4877c959c818",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/nathaniel-hawthorne-the-blithedale-romance-v1",
+   "date": "2026-12-26T10:54:19Z",
+   "title": "Роман «Блайтдейл»",
+   "author": "Натаніель Готорн",
+   "original": "Nathaniel Hawthorne. The Blithedale Romance",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Мемуари"
+   ],
+   "source": "https://standardebooks.org/ebooks/nathaniel-hawthorne/the-blithedale-romance",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/nathaniel-hawthorne-the-blithedale-romance-v1/nathaniel-hawthorne-the-blithedale-romance.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "nathaniel-hawthorne-the-blithedale-romance.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/nathaniel-hawthorne-the-blithedale-romance-v1/nathaniel-hawthorne-the-blithedale-romance.uk.epub",
+     "size": 759202
+    },
+    {
+     "ext": "md",
+     "name": "nathaniel-hawthorne-the-blithedale-romance.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/nathaniel-hawthorne-the-blithedale-romance-v1/nathaniel-hawthorne-the-blithedale-romance.uk.md",
+     "size": 742650
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Майлз Ковердейл — молодий поет, який іде працювати на колективну ферму в Новій Англії. Він приєднується до інших ідеалістів, які прагнуть залишити позаду те, що вони вважають зіпсованим суспільством, і жити з землі чесною працею. Вони втечуть від світу, і водночас покращать його своїм прикладом. Однак це бачення нової утопії вступає в конфлікт із романтичними бажаннями, минулими прив’язаностями та особистими планами товаришів Ковердейла.",
+    "Критики відзначили тісний зв’язок між вигаданою історією та подіями в реальному житті Готорна, хоча у передмові Готорн наполягає, що будь-яка така схожість випадкова і не відображає реальних осіб чи подій.",
+    "Це один із кількох «романів», написаних Готорном, у яких він дає більше простору уяві та дослідженню людського серця. Існує різкий контраст між пуританською практичністю та мораллю і мрійливою розповіддю Ковердейла."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "miles-franklin-my-brilliant-career",
    "version": 1,
