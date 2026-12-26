@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T13:46:57+00:00",
+ "generated_at": "2026-12-26T14:06:01+00:00",
  "books": [
+  {
+   "id": "noel-coward-the-vortex",
+   "version": 1,
+   "tag": "noel-coward-the-vortex-v1",
+   "fingerprint": "7f7f12605adce4cd",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/noel-coward-the-vortex-v1",
+   "date": "2026-12-26T14:06:01Z",
+   "title": "Вир",
+   "author": "Ноел Ковард",
+   "original": "Noël Coward. The Vortex",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Драма"
+   ],
+   "source": "https://standardebooks.org/ebooks/noel-coward/the-vortex",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/noel-coward-the-vortex-v1/noel-coward-the-vortex.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "noel-coward-the-vortex.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/noel-coward-the-vortex-v1/noel-coward-the-vortex.uk.epub",
+     "size": 398329
+    },
+    {
+     "ext": "md",
+     "name": "noel-coward-the-vortex.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/noel-coward-the-vortex-v1/noel-coward-the-vortex.uk.md",
+     "size": 169234
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Коли Нікі повертається додому в Лондон із новою нареченою Банті після Парижа, стосунки з друзями, родиною, а особливо з матір’ю Флоренс, здаються такими ж добрими, як завжди. Проте незабаром починають з’являтися тріщини: у Нікі з’являється нова наркотична залежність (і натякається на інші провини); Банті некомфортно в новій ролі серед друзів і родини Нікі; і фасад, який Флоренс марно намагається підтримувати проти старіння та невдоволення життям, починає руйнуватися.",
+    "«Вир» — це рання п’єса Ноеля Кауарда, яка принесла йому перший великий успіх. З огляду на теми зловживання наркотиками, цензори у Великій Британії того часу ледь не заборонили її постановку, і навіть після схвалення Кауард (як автор, режисер і виконавець головної ролі) мав труднощі з пошуком місця для вистави. Зрештою її взяв невеликий театр на півночі Лондона, і після успіху в критиків та зацікавлення публіки вона переїхала до лондонського Вест-Енду.",
+    "П’єсу багато разів екранізували для телебачення, кіно та радіо протягом багатьох років, і вона досі є популярним вибором для театрів. Хоча зловживання наркотиками та закодована гомосексуальність мають меншу шокову цінність, ніж під час першої постановки, дедалі очевидні труднощі Нікі та Флоренс, які живуть поза рамками, створеними для них суспільством, — тема, що витримала випробування часом."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "noel-loomis-short-science-fiction",
    "version": 1,
