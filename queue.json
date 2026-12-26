@@ -6,33 +6,28 @@
    "id": "may-sinclair-mary-olivier-a-life",
    "title": "Mary Olivier: A Life",
    "author": "May Sinclair",
-   "percent": 68
-  },
-  {
-   "id": "michael-arlen-the-green-hat",
-   "title": "The Green Hat",
-   "author": "Michael Arlen",
-   "percent": 98
+   "percent": 69
   },
   {
    "id": "mignon-g-eberhart-the-patient-in-room-18",
    "title": "The Patient in Room 18",
    "author": "Mignon G. Eberhart",
-   "percent": 37
+   "percent": 40
   },
   {
    "id": "miles-franklin-my-brilliant-career",
    "title": "My Brilliant Career",
    "author": "Miles Franklin",
+   "percent": 4
+  },
+  {
+   "id": "mor-jokai-midst-the-wild-carpathians-robert-nisb",
+   "title": "’Midst the Wild Carpathians",
+   "author": "Mór Jókai",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "mor-jokai-midst-the-wild-carpathians-robert-nisb",
-   "title": "’Midst the Wild Carpathians",
-   "author": "Mór Jókai"
-  },
   {
    "id": "mor-jokai-the-slaves-of-the-padishah-robert-nisb",
    "title": "The Slaves of the Padishah",
@@ -69,6 +64,6 @@
    "author": "Nella Larsen"
   }
  ],
- "waiting": 8,
- "generated_at": "2026-12-26T08:18:02+00:00"
+ "waiting": 7,
+ "generated_at": "2026-12-26T08:21:07+00:00"
 }
