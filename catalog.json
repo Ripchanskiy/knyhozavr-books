@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T02:32:31+00:00",
+ "generated_at": "2026-12-26T02:32:53+00:00",
  "books": [
+  {
+   "id": "maurice-leblanc-813-alexander-teixeira-de-mattos",
+   "version": 1,
+   "tag": "maurice-leblanc-813-alexander-teixeira-de-mattos-v1",
+   "fingerprint": "b632a8b5a10e1bff",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/maurice-leblanc-813-alexander-teixeira-de-mattos-v1",
+   "date": "2026-12-26T02:32:36Z",
+   "title": "813",
+   "author": "Моріс Леблан",
+   "original": "Maurice Leblanc. 813",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/maurice-leblanc/813/alexander-teixeira-de-mattos",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-813-alexander-teixeira-de-mattos-v1/maurice-leblanc-813-alexander-teixeira-de-mattos.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "maurice-leblanc-813-alexander-teixeira-de-mattos.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-813-alexander-teixeira-de-mattos-v1/maurice-leblanc-813-alexander-teixeira-de-mattos.uk.epub",
+     "size": 669563
+    },
+    {
+     "ext": "md",
+     "name": "maurice-leblanc-813-alexander-teixeira-de-mattos.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-813-alexander-teixeira-de-mattos-v1/maurice-leblanc-813-alexander-teixeira-de-mattos.uk.md",
+     "size": 1013994
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Коли Арсен Люпен зник наприкінці «Порожньої голки», публіка та поліція припустили, що він мертвий; але виявилося, що він просто вичікував і чекав на гідного супротивника. На щастя, таємниця, пов’язана зі схованкою прихованих документів та аристократичними родинами Європи, більш ніж достатньо зацікавила Люпена та його невідомого конкурента. Цей роман розказано більше з точки зору Люпена, ніж попередні історії, і це зменшує деяку всемогутність, якою наділив його Леблан, водночас підкреслюючи його більш емоційні якості.",
+    "Спочатку публікувався в Le Journal, роман «813» вийшов окремою книгою 1910 року. Через обсяг у понад 500 сторінок його визнали занадто великим і згодом 1917 року розділили на два томи з незначною редакцією, щоб посилити своєчасний антинімецький настрій. Тут представлено англійський переклад 1910 року."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "maurice-leblanc-the-eight-strokes-of-the-clock-a",
    "version": 1,
