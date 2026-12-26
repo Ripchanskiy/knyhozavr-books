@@ -3,12 +3,6 @@
  "every": 60,
  "running": [
   {
-   "id": "norman-angell-the-great-illusion",
-   "title": "The Great Illusion",
-   "author": "Norman Angell",
-   "percent": 96
-  },
-  {
    "id": "o-henry-short-fiction",
    "title": "Short Fiction",
    "author": "O. Henry",
@@ -18,21 +12,22 @@
    "id": "octave-mirbeau-calvary-louis-rich",
    "title": "Calvary",
    "author": "Octave Mirbeau",
-   "percent": 45
+   "percent": 50
   },
   {
    "id": "okakura-kakuzo-the-book-of-tea",
    "title": "The Book of Tea",
    "author": "Okakura Kakuzō",
-   "percent": 17
-  }
- ],
- "next": [
+   "percent": 46
+  },
   {
    "id": "olaf-stapledon-last-and-first-men",
    "title": "Last and First Men",
-   "author": "Olaf Stapledon"
-  },
+   "author": "Olaf Stapledon",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "olaudah-equiano-the-interesting-narrative-of-the",
    "title": "The Interesting Narrative of the Life of Olaudah Equiano",
@@ -177,8 +172,13 @@
    "id": "p-g-wodehouse-the-adventures-of-sally",
    "title": "The Adventures of Sally",
    "author": "P. G. Wodehouse"
+  },
+  {
+   "id": "p-g-wodehouse-the-coming-of-bill",
+   "title": "The Coming of Bill",
+   "author": "P. G. Wodehouse"
   }
  ],
- "waiting": 139,
- "generated_at": "2026-12-26T14:41:03+00:00"
+ "waiting": 138,
+ "generated_at": "2026-12-26T14:44:11+00:00"
 }
