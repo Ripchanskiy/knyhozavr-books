@@ -6,33 +6,28 @@
    "id": "mor-jokai-the-slaves-of-the-padishah-robert-nisb",
    "title": "The Slaves of the Padishah",
    "author": "Mór Jókai",
-   "percent": 56
-  },
-  {
-   "id": "mourning-dove-cogewea-the-half-blood",
-   "title": "Cogewea, the Half-Blood",
-   "author": "Mourning Dove",
-   "percent": 83
+   "percent": 67
   },
   {
    "id": "nathaniel-hawthorne-the-house-of-the-seven-gable",
    "title": "The House of the Seven Gables",
    "author": "Nathaniel Hawthorne",
-   "percent": 12
+   "percent": 40
   },
   {
    "id": "natsume-soseki-kusamakura-takahashi-kazutomo",
    "title": "Kusamakura",
    "author": "Natsume Sōseki",
+   "percent": 36
+  },
+  {
+   "id": "nella-larsen-quicksand",
+   "title": "Quicksand",
+   "author": "Nella Larsen",
    "percent": 2
   }
  ],
  "next": [
-  {
-   "id": "nella-larsen-quicksand",
-   "title": "Quicksand",
-   "author": "Nella Larsen"
-  },
   {
    "id": "nella-larsen-short-fiction",
    "title": "Short Fiction",
@@ -177,8 +172,13 @@
    "id": "p-g-wodehouse-jeeves-stories",
    "title": "Jeeves Stories",
    "author": "P. G. Wodehouse"
+  },
+  {
+   "id": "p-g-wodehouse-leave-it-to-psmith",
+   "title": "Leave It to Psmith",
+   "author": "P. G. Wodehouse"
   }
  ],
- "waiting": 151,
- "generated_at": "2026-12-26T11:01:52+00:00"
+ "waiting": 150,
+ "generated_at": "2026-12-26T11:19:21+00:00"
 }
