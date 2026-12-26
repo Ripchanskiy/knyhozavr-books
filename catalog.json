@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T06:10:54+00:00",
+ "generated_at": "2026-12-26T06:39:32+00:00",
  "books": [
+  {
+   "id": "max-beerbohm-zuleika-dobson",
+   "version": 1,
+   "tag": "max-beerbohm-zuleika-dobson-v1",
+   "fingerprint": "ea46e549832d3b9e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/max-beerbohm-zuleika-dobson-v1",
+   "date": "2026-12-26T06:39:32Z",
+   "title": "Зулейка Добсон",
+   "author": "Макс Бірбом",
+   "original": "Max Beerbohm. Zuleika Dobson",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/max-beerbohm/zuleika-dobson",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/max-beerbohm-zuleika-dobson-v1/max-beerbohm-zuleika-dobson.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "max-beerbohm-zuleika-dobson.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/max-beerbohm-zuleika-dobson-v1/max-beerbohm-zuleika-dobson.uk.epub",
+     "size": 763114
+    },
+    {
+     "ext": "md",
+     "name": "max-beerbohm-zuleika-dobson.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/max-beerbohm-zuleika-dobson-v1/max-beerbohm-zuleika-dobson.uk.md",
+     "size": 785199
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Макс Бірбом здобув славу як карикатурист та есеїст, а «Зулейка Добсон» — його єдиний роман. Попри це, «Зулейка» завоювала чималу славу, посівши 59-те місце у списку «100 найкращих англомовних романів XX століття» за версією Modern Library. Есе Бірбома славилися гострим розумом і гумором, і «Зулейка» продовжує цю традицію — сам Бірбом назвав роман «плодом розваг неквапливого есеїста, який бавиться наративною ідеєю».",
+    "Роман розповідає про Зулейку Добсон, жінку посередньої зовнішності та без особливих талантів, яка, проте, має майже містичну силу привабливості над чоловіками, з якими зустрічається. Коли вона починає відвідувати Оксфорд, вона привертає увагу не лише герцога Дорсетського, а й усього чоловічого студентства.",
+    "«Зулейка Добсон» — це водночас легка комедія та гостра сатира на едвардіанські суспільні норми й на чоловічу студентську культуру Оксфорда. Бірбом також, здається, з моторошною точністю передбачає культурну одержимість безталанними знаменитостями, яка стала домінувати на зламі XXI століття."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "max-weber-the-protestant-ethic-and-the-spirit-of",
    "version": 1,
