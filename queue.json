@@ -6,33 +6,28 @@
    "id": "noel-coward-the-vortex",
    "title": "The Vortex",
    "author": "Noël Coward",
-   "percent": 68
-  },
-  {
-   "id": "noel-loomis-short-science-fiction",
-   "title": "Short Science Fiction",
-   "author": "Noel Loomis",
-   "percent": 86
+   "percent": 79
   },
   {
    "id": "norbert-jacques-dr-mabuse-the-gambler-lilian-a-c",
    "title": "Dr. Mabuse, the Gambler",
    "author": "Norbert Jacques",
-   "percent": 35
+   "percent": 45
   },
   {
    "id": "norman-angell-the-great-illusion",
    "title": "The Great Illusion",
    "author": "Norman Angell",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 16
+  },
   {
    "id": "o-henry-short-fiction",
    "title": "Short Fiction",
-   "author": "O. Henry"
-  },
+   "author": "O. Henry",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "octave-mirbeau-calvary-louis-rich",
    "title": "Calvary",
@@ -177,8 +172,13 @@
    "id": "p-g-wodehouse-school-stories",
    "title": "School Stories",
    "author": "P. G. Wodehouse"
+  },
+  {
+   "id": "p-g-wodehouse-short-fiction",
+   "title": "Short Fiction",
+   "author": "P. G. Wodehouse"
   }
  ],
- "waiting": 142,
- "generated_at": "2026-12-26T13:37:29+00:00"
+ "waiting": 141,
+ "generated_at": "2026-12-26T13:47:20+00:00"
 }
