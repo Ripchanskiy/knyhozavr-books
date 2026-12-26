@@ -6,7 +6,7 @@
    "id": "norman-angell-the-great-illusion",
    "title": "The Great Illusion",
    "author": "Norman Angell",
-   "percent": 95
+   "percent": 96
   },
   {
    "id": "o-henry-short-fiction",
@@ -18,13 +18,13 @@
    "id": "octave-mirbeau-calvary-louis-rich",
    "title": "Calvary",
    "author": "Octave Mirbeau",
-   "percent": 44
+   "percent": 45
   },
   {
    "id": "okakura-kakuzo-the-book-of-tea",
    "title": "The Book of Tea",
    "author": "Okakura Kakuzō",
-   "percent": 10
+   "percent": 17
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 139,
- "generated_at": "2026-12-26T14:40:22+00:00"
+ "generated_at": "2026-12-26T14:41:03+00:00"
 }
