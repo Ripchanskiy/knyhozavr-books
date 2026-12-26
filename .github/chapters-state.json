@@ -8135,6 +8135,15 @@
   "review": true,
   "tag": "olaudah-equiano-the-interesting-narrative-of-the-v1"
  },
+ "oliver-goldsmith-she-stoops-to-conquer": {
+  "bytes": 703396,
+  "chapters": 9,
+  "date": "2026-12-26",
+  "fingerprint": "e1257ab908bcc752",
+  "rel": "oliver-goldsmith/she-stoops-to-conquer",
+  "review": true,
+  "tag": "oliver-goldsmith-she-stoops-to-conquer-v1"
+ },
  "oliver-goldsmith-the-vicar-of-wakefield": {
   "bytes": 2108586,
   "chapters": 33,
