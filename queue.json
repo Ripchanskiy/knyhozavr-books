@@ -6,33 +6,28 @@
    "id": "o-henry-short-fiction",
    "title": "Short Fiction",
    "author": "O. Henry",
-   "percent": 11
+   "percent": 13
   },
   {
    "id": "oliver-goldsmith-she-stoops-to-conquer",
    "title": "She Stoops to Conquer",
    "author": "Oliver Goldsmith",
-   "percent": 43
-  },
-  {
-   "id": "oliver-goldsmith-the-vicar-of-wakefield",
-   "title": "The Vicar of Wakefield",
-   "author": "Oliver Goldsmith",
-   "percent": 49
+   "percent": 79
   },
   {
    "id": "oliver-la-farge-laughing-boy",
    "title": "Laughing Boy",
    "author": "Oliver La Farge",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 21
+  },
   {
    "id": "oscar-wilde-a-woman-of-no-importance",
    "title": "A Woman of No Importance",
-   "author": "Oscar Wilde"
-  },
+   "author": "Oscar Wilde",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "oscar-wilde-an-ideal-husband",
    "title": "An Ideal Husband",
@@ -177,8 +172,13 @@
    "id": "p-g-wodehouse-the-pothunters",
    "title": "The Pothunters",
    "author": "P. G. Wodehouse"
+  },
+  {
+   "id": "p-g-wodehouse-the-small-bachelor",
+   "title": "The Small Bachelor",
+   "author": "P. G. Wodehouse"
   }
  ],
- "waiting": 134,
- "generated_at": "2026-12-26T15:44:10+00:00"
+ "waiting": 133,
+ "generated_at": "2026-12-26T16:01:42+00:00"
 }
