@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T16:51:50+00:00",
+ "generated_at": "2026-12-26T17:09:39+00:00",
  "books": [
+  {
+   "id": "oliver-la-farge-laughing-boy",
+   "version": 1,
+   "tag": "oliver-la-farge-laughing-boy-v1",
+   "fingerprint": "155e009fa1ccab19",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/oliver-la-farge-laughing-boy-v1",
+   "date": "2026-12-26T17:09:38Z",
+   "title": "Сміхотливий хлопець",
+   "author": "Олівер Лафарж",
+   "original": "Oliver La Farge. Laughing Boy",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/oliver-la-farge/laughing-boy",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/oliver-la-farge-laughing-boy-v1/oliver-la-farge-laughing-boy.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "oliver-la-farge-laughing-boy.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/oliver-la-farge-laughing-boy-v1/oliver-la-farge-laughing-boy.uk.epub",
+     "size": 569433
+    },
+    {
+     "ext": "md",
+     "name": "oliver-la-farge-laughing-boy.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/oliver-la-farge-laughing-boy-v1/oliver-la-farge-laughing-boy.uk.md",
+     "size": 616664
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Сміхотливий Хлопець — ім’я молодого навахо, який живе на американському Південному Заході в епоху, коли американці рішуче просуваються на захід. Він шукає свій шлях у житті та прагне здобути повагу свого племені, коли зустрічає таємничу й запальну молоду жінку, Струнку Дівчину, на племінних зборах.",
+    "Струнка Дівчина виросла в американській індіанській школі, своєрідному інтернаті, створеному місіонерами, щоб «цивілізувати» корінне населення. Її досвід там залишив глибоку образу, і ця гіркота супроводжує її у ставленні до світу: там, де Сміхотливий Хлопець оптимістичний, шанобливий до традицій і впевнений у собі, Струнка Дівчина розважлива, сувора й потайна. Вони швидко закохуються одне в одного, але родина Сміхотливого Хлопця застерігає проти цього союзу — здається, Струнка Дівчина має репутацію, яка випереджає її. Попри застереження, вони починають спільне життя, поєднуючи традиційне з новим американським, аж поки темна таємниця з минулого Стрункої Дівчини не загрожує їхньому щастю.",
+    "Здавалося б, це історія кохання, але Лафарж використовує рамки роману, щоб дослідити глибші питання традицій, протистояння корінного та західного способу життя й те, як невблаганне просування американців на Захід змінило життя цивілізацій, що там існували.",
+    "Лафарж був не лише романістом — він також був антропологом, який значну частину своєї кар’єри присвятив вивченню корінних американців, зокрема навахо. Його глибоке знання їхньої культури, звичаїв і мови дозволяє йому створити переконливу атмосферу автентичності в оповіді, яка згодом отримала Пулітцерівську премію за художню літературу в 1930 році."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "oscar-wilde-a-woman-of-no-importance",
    "version": 1,
