@@ -7793,6 +7793,15 @@
   "review": true,
   "tag": "maurice-leblanc-arsene-lupin-versus-herlock-shol-v1"
  },
+ "maurice-leblanc-memoirs-of-arsene-lupin-alexande": {
+  "bytes": 1923235,
+  "chapters": 17,
+  "date": "2026-12-26",
+  "fingerprint": "fbf38de9c5fd9122",
+  "rel": "maurice-leblanc/memoirs-of-arsene-lupin",
+  "review": true,
+  "tag": "maurice-leblanc-memoirs-of-arsene-lupin-alexande-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
