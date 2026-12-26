@@ -6,33 +6,28 @@
    "id": "maurice-leblanc-the-teeth-of-the-tiger-alexander",
    "title": "The Teeth of the Tiger",
    "author": "Maurice Leblanc",
-   "percent": 45
-  },
-  {
-   "id": "max-beerbohm-zuleika-dobson",
-   "title": "Zuleika Dobson",
-   "author": "Max Beerbohm",
-   "percent": 66
+   "percent": 57
   },
   {
    "id": "may-sinclair-mary-olivier-a-life",
    "title": "Mary Olivier: A Life",
    "author": "May Sinclair",
-   "percent": 17
+   "percent": 28
   },
   {
    "id": "metta-victor-the-dead-letter",
    "title": "The Dead Letter",
    "author": "Metta Victor",
+   "percent": 38
+  },
+  {
+   "id": "michael-arlen-the-green-hat",
+   "title": "The Green Hat",
+   "author": "Michael Arlen",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "michael-arlen-the-green-hat",
-   "title": "The Green Hat",
-   "author": "Michael Arlen"
-  },
   {
    "id": "mignon-g-eberhart-the-patient-in-room-18",
    "title": "The Patient in Room 18",
@@ -84,6 +79,6 @@
    "author": "Nella Larsen"
   }
  ],
- "waiting": 11,
- "generated_at": "2026-12-26T06:11:12+00:00"
+ "waiting": 10,
+ "generated_at": "2026-12-26T06:39:54+00:00"
 }
