@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T17:09:39+00:00",
+ "generated_at": "2026-12-26T17:19:43+00:00",
  "books": [
+  {
+   "id": "oscar-wilde-an-ideal-husband",
+   "version": 1,
+   "tag": "oscar-wilde-an-ideal-husband-v1",
+   "fingerprint": "758f2fa91ef5a5d3",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/oscar-wilde-an-ideal-husband-v1",
+   "date": "2026-12-26T17:19:43Z",
+   "title": "Ідеальний чоловік",
+   "author": "Оскар Вайлд",
+   "original": "Oscar Wilde. An Ideal Husband",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Драма"
+   ],
+   "source": "https://standardebooks.org/ebooks/oscar-wilde/an-ideal-husband",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/oscar-wilde-an-ideal-husband-v1/oscar-wilde-an-ideal-husband.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "oscar-wilde-an-ideal-husband.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/oscar-wilde-an-ideal-husband-v1/oscar-wilde-an-ideal-husband.uk.epub",
+     "size": 525811
+    },
+    {
+     "ext": "md",
+     "name": "oscar-wilde-an-ideal-husband.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/oscar-wilde-an-ideal-husband-v1/oscar-wilde-an-ideal-husband.uk.md",
+     "size": 301303
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Сер і леді Чілтерн – взірець відповідальності: він – член Палати громад, вона – членкиня Жіночої ліберальної асоціації. Коли місіс Чівлі прибуває до Лондона, вона привозить із собою листа, який загрожує назавжди зруйнувати сера Чілтерна – все його життя загрожує розвалитися на друзки. Наступні двадцять чотири години сповнені крадіжок, шантажу, фарсу та дошкульної соціальної критики.",
+    "«Ідеальний чоловік» вперше був поставлений у 1893 році в театрі «Геймаркет» і мав миттєвий успіх. 6 квітня, в той самий день, коли виставу перенесли до театру «Критеріон», Оскара Вайлда заарештували за непристойну поведінку, і його ім’я прибрали з афіші п’єси. Вайлд переробив п’єсу для публікації в 1899 році, додавши письмові режисерські вказівки та описи персонажів, щоб зробити твір більш доступним для публіки. Сьогодні це друга за популярністю п’єса Вайлда після «Як важливо бути серйозним»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "oliver-la-farge-laughing-boy",
    "version": 1,
