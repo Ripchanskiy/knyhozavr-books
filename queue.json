@@ -6,33 +6,28 @@
    "id": "maurice-leblanc-813-alexander-teixeira-de-mattos",
    "title": "813",
    "author": "Maurice Leblanc",
-   "percent": 36
-  },
-  {
-   "id": "maurice-leblanc-arsene-lupin-versus-herlock-shol",
-   "title": "Arsène Lupin Versus Herlock Sholmes",
-   "author": "Maurice Leblanc",
-   "percent": 70
+   "percent": 53
   },
   {
    "id": "maurice-leblanc-memoirs-of-arsene-lupin-alexande",
    "title": "Memoirs of Arsène Lupin",
    "author": "Maurice Leblanc",
-   "percent": 63
+   "percent": 96
   },
   {
    "id": "maurice-leblanc-the-confessions-of-arsene-lupin",
    "title": "The Confessions of Arsène Lupin",
    "author": "Maurice Leblanc",
-   "percent": 51
-  }
- ],
- "next": [
+   "percent": 83
+  },
   {
    "id": "maurice-leblanc-the-crystal-stopper-alexander-te",
    "title": "The Crystal Stopper",
-   "author": "Maurice Leblanc"
-  },
+   "author": "Maurice Leblanc",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "maurice-leblanc-the-eight-strokes-of-the-clock-a",
    "title": "The Eight Strokes of the Clock",
@@ -149,6 +144,6 @@
    "author": "Nella Larsen"
   }
  ],
- "waiting": 24,
- "generated_at": "2026-12-25T23:47:37+00:00"
+ "waiting": 23,
+ "generated_at": "2026-12-26T00:29:14+00:00"
 }
