@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T05:16:29+00:00",
+ "generated_at": "2026-12-26T05:17:17+00:00",
  "books": [
+  {
+   "id": "maurice-leblanc-the-secret-of-sarek-alexander-te",
+   "version": 1,
+   "tag": "maurice-leblanc-the-secret-of-sarek-alexander-te-v1",
+   "fingerprint": "1013d8d9d92fd229",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/maurice-leblanc-the-secret-of-sarek-alexander-te-v1",
+   "date": "2026-12-26T05:17:16Z",
+   "title": "Таємниця Сарека",
+   "author": "Моріс Леблан",
+   "original": "Maurice Leblanc. The Secret of Sarek",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/maurice-leblanc/the-secret-of-sarek/alexander-teixeira-de-mattos",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-the-secret-of-sarek-alexander-te-v1/maurice-leblanc-the-secret-of-sarek-alexander-te.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "maurice-leblanc-the-secret-of-sarek-alexander-te.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-the-secret-of-sarek-alexander-te-v1/maurice-leblanc-the-secret-of-sarek-alexander-te.uk.epub",
+     "size": 632408
+    },
+    {
+     "ext": "md",
+     "name": "maurice-leblanc-the-secret-of-sarek-alexander-te.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-the-secret-of-sarek-alexander-te-v1/maurice-leblanc-the-secret-of-sarek-alexander-te.uk.md",
+     "size": 845214
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Дивлячись фільм, Веронік д’Ержемон помічає свій дитячий підпис, таємниче написаний на стіні хатини, що видніється на задньому плані однієї зі сцен. Її візит до місця зйомок, що розташоване в глибині країни, лише поглиблює таємницю, але водночас дає нові підказки, які приводять її до давно втрачених родичів і великої таємниці з давньої історії: таємниці, для розгадки якої знадобиться допомога певної людини.",
+    "«Таємниця Сарека» вперше була опублікована французькою мовою 1919 року, а англійською — 1920-го. Це був перший роман про Арсена Люпена, який Моріс Леблан написав після Першої світової війни, і її вплив на автора відчувається: твір має значно похмуріший тон, ніж попередні роботи, і навіть знаменитий оптимістичний шарм Люпена приглушений. У результаті вийшла класична історія жахів, яка додала серії новий вимір."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "maurice-leblanc-the-secret-tomb-alexander-teixei",
    "version": 1,
