@@ -7784,6 +7784,15 @@
   "review": true,
   "tag": "matthew-henson-a-negro-explorer-at-the-north-pol-v1"
  },
+ "maurice-leblanc-arsene-lupin-versus-herlock-shol": {
+  "bytes": 1322444,
+  "chapters": 8,
+  "date": "2026-12-26",
+  "fingerprint": "061aef32f766a01a",
+  "rel": "maurice-leblanc/arsene-lupin-versus-herlock-sholmes",
+  "review": true,
+  "tag": "maurice-leblanc-arsene-lupin-versus-herlock-shol-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
