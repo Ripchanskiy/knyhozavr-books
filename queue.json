@@ -6,25 +6,25 @@
    "id": "o-henry-short-fiction",
    "title": "Short Fiction",
    "author": "O. Henry",
-   "percent": 52
+   "percent": 58
   },
   {
    "id": "p-g-wodehouse-golf-stories",
    "title": "Golf Stories",
    "author": "P. G. Wodehouse",
-   "percent": 43
+   "percent": 69
   },
   {
    "id": "p-g-wodehouse-indiscretions-of-archie",
    "title": "Indiscretions of Archie",
    "author": "P. G. Wodehouse",
-   "percent": 45
+   "percent": 89
   },
   {
    "id": "p-g-wodehouse-jeeves-stories",
    "title": "Jeeves Stories",
    "author": "P. G. Wodehouse",
-   "percent": 0
+   "percent": 18
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 121,
- "generated_at": "2026-12-26T22:55:01+00:00"
+ "generated_at": "2026-12-26T23:55:34+00:00"
 }
