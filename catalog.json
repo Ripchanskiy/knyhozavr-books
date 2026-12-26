@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T13:04:45+00:00",
+ "generated_at": "2026-12-26T13:37:07+00:00",
  "books": [
+  {
+   "id": "noel-coward-hay-fever",
+   "version": 1,
+   "tag": "noel-coward-hay-fever-v1",
+   "fingerprint": "53a82bf233870ee1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/noel-coward-hay-fever-v1",
+   "date": "2026-12-26T13:37:06Z",
+   "title": "Сінна лихоманка",
+   "author": "Ноел Ковард",
+   "original": "Noël Coward. Hay Fever",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор",
+    "Драма"
+   ],
+   "source": "https://standardebooks.org/ebooks/noel-coward/hay-fever",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/noel-coward-hay-fever-v1/noel-coward-hay-fever.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "noel-coward-hay-fever.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/noel-coward-hay-fever-v1/noel-coward-hay-fever.uk.epub",
+     "size": 498798
+    },
+    {
+     "ext": "md",
+     "name": "noel-coward-hay-fever.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/noel-coward-hay-fever-v1/noel-coward-hay-fever.uk.md",
+     "size": 184995
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Попри те, що Блісси живуть в одному будинку, вони проголошують себе «незалежною родиною» — тобто родиною, в якій кожен член приймає своїх друзів окремо. Але великий будинок починає здаватися дивно тісним, коли виявляється, що кожен запросив різних гостей на ті самі вихідні. Проте здивування родини ніщо порівняно з тим, що відчувають її гості, чий ідеалізований погляд на життя знаменитих Бліссів розбивається вщент у вирі родинних інтриг і несподіваних ситуацій.",
+    "«Сімейна вечеря» з’явилася після проривного хіта Ноеля Коварда «Вир» і стала поверненням до його комедійних коренів. Сухий гумор Коварда в поєднанні зі спостереженнями за його сучасним оточенням забезпечили п’єсі схвальні відгуки, хоча її вважали дещо легкою. Її незмінна привабливість гарантувала, що сценічні постановки тривають і донині."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "niccolo-machiavelli-discourses-on-livy-ninian-hi",
    "version": 1,
