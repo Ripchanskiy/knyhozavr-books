@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "mor-jokai-midst-the-wild-carpathians-robert-nisb",
-   "title": "’Midst the Wild Carpathians",
-   "author": "Mór Jókai",
-   "percent": 95
-  },
-  {
    "id": "mor-jokai-the-slaves-of-the-padishah-robert-nisb",
    "title": "The Slaves of the Padishah",
    "author": "Mór Jókai",
-   "percent": 51
+   "percent": 56
   },
   {
    "id": "mourning-dove-cogewea-the-half-blood",
    "title": "Cogewea, the Half-Blood",
    "author": "Mourning Dove",
-   "percent": 76
+   "percent": 83
   },
   {
    "id": "nathaniel-hawthorne-the-house-of-the-seven-gable",
    "title": "The House of the Seven Gables",
    "author": "Nathaniel Hawthorne",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 12
+  },
   {
    "id": "natsume-soseki-kusamakura-takahashi-kazutomo",
    "title": "Kusamakura",
-   "author": "Natsume Sōseki"
-  },
+   "author": "Natsume Sōseki",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "nella-larsen-quicksand",
    "title": "Quicksand",
@@ -177,8 +172,13 @@
    "id": "p-g-wodehouse-indiscretions-of-archie",
    "title": "Indiscretions of Archie",
    "author": "P. G. Wodehouse"
+  },
+  {
+   "id": "p-g-wodehouse-jeeves-stories",
+   "title": "Jeeves Stories",
+   "author": "P. G. Wodehouse"
   }
  ],
- "waiting": 152,
- "generated_at": "2026-12-26T10:54:41+00:00"
+ "waiting": 151,
+ "generated_at": "2026-12-26T11:01:52+00:00"
 }
