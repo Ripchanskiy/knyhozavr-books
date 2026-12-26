@@ -6,33 +6,28 @@
    "id": "o-henry-short-fiction",
    "title": "Short Fiction",
    "author": "O. Henry",
-   "percent": 18
-  },
-  {
-   "id": "oliver-la-farge-laughing-boy",
-   "title": "Laughing Boy",
-   "author": "Oliver La Farge",
-   "percent": 80
+   "percent": 19
   },
   {
    "id": "oscar-wilde-an-ideal-husband",
    "title": "An Ideal Husband",
    "author": "Oscar Wilde",
-   "percent": 59
+   "percent": 86
   },
   {
    "id": "oscar-wilde-lady-windermeres-fan",
    "title": "Lady Windermere’s Fan",
    "author": "Oscar Wilde",
+   "percent": 43
+  },
+  {
+   "id": "oscar-wilde-lord-arthur-saviles-crime-and-other",
+   "title": "Lord Arthur Savile’s Crime and Other Stories",
+   "author": "Oscar Wilde",
    "percent": 2
   }
  ],
  "next": [
-  {
-   "id": "oscar-wilde-lord-arthur-saviles-crime-and-other",
-   "title": "Lord Arthur Savile’s Crime and Other Stories",
-   "author": "Oscar Wilde"
-  },
   {
    "id": "ovid-metamorphoses-various-translators",
    "title": "Metamorphoses",
@@ -177,8 +172,13 @@
    "id": "p-g-wodehouse-ukridge-stories",
    "title": "Ukridge Stories",
    "author": "P. G. Wodehouse"
+  },
+  {
+   "id": "p-g-wodehouse-uneasy-money",
+   "title": "Uneasy Money",
+   "author": "P. G. Wodehouse"
   }
  ],
- "waiting": 131,
- "generated_at": "2026-12-26T16:52:20+00:00"
+ "waiting": 130,
+ "generated_at": "2026-12-26T17:10:04+00:00"
 }
