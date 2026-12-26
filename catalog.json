@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T14:49:47+00:00",
+ "generated_at": "2026-12-26T15:22:23+00:00",
  "books": [
+  {
+   "id": "octave-mirbeau-calvary-louis-rich",
+   "version": 1,
+   "tag": "octave-mirbeau-calvary-louis-rich-v1",
+   "fingerprint": "9477ee7233007f78",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/octave-mirbeau-calvary-louis-rich-v1",
+   "date": "2026-12-26T15:22:23Z",
+   "title": "Голгофа",
+   "author": "Октав Мірбо",
+   "original": "Octave Mirbeau. Calvary",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/octave-mirbeau/calvary/louis-rich",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/octave-mirbeau-calvary-louis-rich-v1/octave-mirbeau-calvary-louis-rich.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "octave-mirbeau-calvary-louis-rich.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/octave-mirbeau-calvary-louis-rich-v1/octave-mirbeau-calvary-louis-rich.uk.epub",
+     "size": 654082
+    },
+    {
+     "ext": "md",
+     "name": "octave-mirbeau-calvary-louis-rich.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/octave-mirbeau-calvary-louis-rich-v1/octave-mirbeau-calvary-louis-rich.uk.md",
+     "size": 735257
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Попри неспокійну юність і жахливі переживання під час франко-прусської війни, Жан Мінтьє робить кар’єру в Парижі. Він обертається в мистецьких колах і має скромний успіх зі своїми першими творами.",
+    "Усе змінюється, коли він знайомиться з світською левицею Жулі Ру. Заінтригований і водночас стривожений її марнотратством та відвертістю, він не може викинути її з голови. Їхній роман, спочатку захопливий, різко змінює напрямок, коли на поверхню вилазять інші риси характеру Жулі.",
+    "«Голгофа», яку також часто називають за французькою назвою «Кальвар», — це історія про руїну, одержимість і спокуту. Вона ознаменувала дебют Октава Мірбо під власним ім’ям після того, як він анонімно написав аж десять творів для інших. Йому не довелося далеко шукати натхнення: зображення стосунків Жана та Жулі в романі паралельне власному катастрофічному роману Мірбо з сумнозвісною Жюдит Венмер. Пізніше він повернеться до цієї вправи «письма як терапії від травми» у своїй третій книзі «Себастьєн Рош», романі про сексуальне насильство в єзуїтській школі для хлопчиків."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "okakura-kakuzo-the-book-of-tea",
    "version": 1,
