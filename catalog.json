@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T00:34:56+00:00",
+ "generated_at": "2026-12-26T00:51:51+00:00",
  "books": [
+  {
+   "id": "maurice-leblanc-the-confessions-of-arsene-lupin",
+   "version": 1,
+   "tag": "maurice-leblanc-the-confessions-of-arsene-lupin-v1",
+   "fingerprint": "66460b328a0fa883",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/maurice-leblanc-the-confessions-of-arsene-lupin-v1",
+   "date": "2026-12-26T00:51:50Z",
+   "title": "Сповіді Арсена Люпена",
+   "author": "Моріс Леблан",
+   "original": "Maurice Leblanc. The Confessions of Arsène Lupin",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди"
+   ],
+   "source": "https://standardebooks.org/ebooks/maurice-leblanc/the-confessions-of-arsene-lupin/alexander-teixeira-de-mattos",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-the-confessions-of-arsene-lupin-v1/maurice-leblanc-the-confessions-of-arsene-lupin.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "maurice-leblanc-the-confessions-of-arsene-lupin.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-the-confessions-of-arsene-lupin-v1/maurice-leblanc-the-confessions-of-arsene-lupin.uk.epub",
+     "size": 712934
+    },
+    {
+     "ext": "md",
+     "name": "maurice-leblanc-the-confessions-of-arsene-lupin.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-the-confessions-of-arsene-lupin-v1/maurice-leblanc-the-confessions-of-arsene-lupin.uk.md",
+     "size": 613963
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Джентльмен-злодій Арсен Люпен повертається в цій збірці з десяти оповідань, щоб зізнатися — або, можливо, похизуватися — своїми злочинами неназваному оповідачеві. Здебільшого вони розгортаються навколо спроб Люпена перехитрити головного інспектора Ґанімара та покласти собі в кишеню трохи грошей, а також демонструють його вміння виплутуватися зі здавалося б неможливих ситуацій і навіть грати роль майстерного детектива.",
+    "У хронології Арсена Люпена ці історії були опубліковані після, але відбуваються до, похмуріших оповідей «Порожниста голка» та «813». Вони друкувалися в журналі Je Sais Tout з 1911 року, а зібрані в окрему публікацію у 1913 році."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "maurice-leblanc-memoirs-of-arsene-lupin-alexande",
    "version": 1,
