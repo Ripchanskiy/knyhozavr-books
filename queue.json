@@ -6,33 +6,28 @@
    "id": "o-henry-short-fiction",
    "title": "Short Fiction",
    "author": "O. Henry",
-   "percent": 20
-  },
-  {
-   "id": "oscar-wilde-lady-windermeres-fan",
-   "title": "Lady Windermere’s Fan",
-   "author": "Oscar Wilde",
-   "percent": 65
+   "percent": 22
   },
   {
    "id": "oscar-wilde-lord-arthur-saviles-crime-and-other",
    "title": "Lord Arthur Savile’s Crime and Other Stories",
    "author": "Oscar Wilde",
-   "percent": 31
+   "percent": 75
   },
   {
    "id": "ovid-metamorphoses-various-translators",
    "title": "Metamorphoses",
    "author": "Ovid",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 20
+  },
   {
    "id": "owen-johnson-stover-at-yale",
    "title": "Stover at Yale",
-   "author": "Owen Johnson"
-  },
+   "author": "Owen Johnson",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "owen-wister-the-virginian",
    "title": "The Virginian",
@@ -177,8 +172,13 @@
    "id": "p-t-barnum-struggles-and-triumphs",
    "title": "Struggles and Triumphs",
    "author": "P. T. Barnum"
+  },
+  {
+   "id": "p-t-barnum-the-art-of-money-getting",
+   "title": "The Art of Money Getting",
+   "author": "P. T. Barnum"
   }
  ],
- "waiting": 129,
- "generated_at": "2026-12-26T17:20:07+00:00"
+ "waiting": 128,
+ "generated_at": "2026-12-26T17:35:51+00:00"
 }
