@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-25T22:43:52+00:00",
+ "generated_at": "2026-12-26T00:28:55+00:00",
  "books": [
+  {
+   "id": "maurice-leblanc-arsene-lupin-versus-herlock-shol",
+   "version": 1,
+   "tag": "maurice-leblanc-arsene-lupin-versus-herlock-shol-v1",
+   "fingerprint": "061aef32f766a01a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/maurice-leblanc-arsene-lupin-versus-herlock-shol-v1",
+   "date": "2026-12-26T00:28:54Z",
+   "title": "Арсен Люпен проти Шерлока Холмса",
+   "author": "Моріс Леблан",
+   "original": "Maurice Leblanc. Arsène Lupin Versus Herlock Sholmes",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди"
+   ],
+   "source": "https://standardebooks.org/ebooks/maurice-leblanc/arsene-lupin-versus-herlock-sholmes/george-morehead",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-arsene-lupin-versus-herlock-shol-v1/maurice-leblanc-arsene-lupin-versus-herlock-shol.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "maurice-leblanc-arsene-lupin-versus-herlock-shol.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-arsene-lupin-versus-herlock-shol-v1/maurice-leblanc-arsene-lupin-versus-herlock-shol.uk.epub",
+     "size": 722331
+    },
+    {
+     "ext": "md",
+     "name": "maurice-leblanc-arsene-lupin-versus-herlock-shol.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/maurice-leblanc-arsene-lupin-versus-herlock-shol-v1/maurice-leblanc-arsene-lupin-versus-herlock-shol.uk.md",
+     "size": 578565
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Арсен Люпен зустрічається зі своїм найстрашнішим супротивником у цій другій збірці його злодійських пригод. Швидше любовна ода, ніж пряма копія, Герлок Шолмс (змінений достатньо, щоб уникнути наслідків позову про авторське право від Конан Дойла) та його супутник Вілсон викликані до Франції спочатку для розслідування справи Блондинки. Зустрівшись раніше з Арсеном Люпеном, Шолмс тільки й чекає нагоди помститися.",
+    "Ця збірка з двох оповідань спочатку публікувалася в журналі «Je Sais Tout» з 1906 по 1907 рік, а англійською мовою була перекладена в 1910 році. Після ранішої історії з несанкціонованим Шерлоком Холмсом Моріс Леблан був змушений перейменувати свого антагоніста для цих оповідань."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "matthew-henson-a-negro-explorer-at-the-north-pol",
    "version": 1,
