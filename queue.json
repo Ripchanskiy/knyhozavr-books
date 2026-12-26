@@ -6,25 +6,25 @@
    "id": "mor-jokai-the-slaves-of-the-padishah-robert-nisb",
    "title": "The Slaves of the Padishah",
    "author": "Mór Jókai",
-   "percent": 92
+   "percent": 93
   },
   {
    "id": "nella-larsen-short-fiction",
    "title": "Short Fiction",
    "author": "Nella Larsen",
-   "percent": 12
+   "percent": 14
   },
   {
    "id": "niccolo-machiavelli-discourses-on-livy-ninian-hi",
    "title": "Discourses on Livy",
    "author": "Niccolò Machiavelli",
-   "percent": 1
+   "percent": 3
   },
   {
    "id": "noah-brooks-our-baseball-club-and-how-it-won-the",
    "title": "Our Baseball Club and How It Won the Championship",
    "author": "Noah Brooks",
-   "percent": 0
+   "percent": 3
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 147,
- "generated_at": "2026-12-26T11:57:46+00:00"
+ "generated_at": "2026-12-26T11:58:48+00:00"
 }
