@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T16:01:20+00:00",
+ "generated_at": "2026-12-26T16:12:13+00:00",
  "books": [
+  {
+   "id": "oliver-goldsmith-she-stoops-to-conquer",
+   "version": 1,
+   "tag": "oliver-goldsmith-she-stoops-to-conquer-v1",
+   "fingerprint": "e1257ab908bcc752",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/oliver-goldsmith-she-stoops-to-conquer-v1",
+   "date": "2026-12-26T16:12:13Z",
+   "title": "Вона прикидається покоївкою",
+   "author": "Олівер Ґолдсміт",
+   "original": "Oliver Goldsmith. She Stoops to Conquer",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Драма"
+   ],
+   "source": "https://standardebooks.org/ebooks/oliver-goldsmith/she-stoops-to-conquer",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/oliver-goldsmith-she-stoops-to-conquer-v1/oliver-goldsmith-she-stoops-to-conquer.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "oliver-goldsmith-she-stoops-to-conquer.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/oliver-goldsmith-she-stoops-to-conquer-v1/oliver-goldsmith-she-stoops-to-conquer.uk.epub",
+     "size": 442642
+    },
+    {
+     "ext": "md",
+     "name": "oliver-goldsmith-she-stoops-to-conquer.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/oliver-goldsmith-she-stoops-to-conquer-v1/oliver-goldsmith-she-stoops-to-conquer.uk.md",
+     "size": 232113
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Вона підкоряється, щоб перемогти — одна з небагатьох п’єс XVIII століття, що витримали випробування часом. Вперше поставлена 1773 року в Ковент-Гардені, вона неодноразово відроджувалася, одного разу навіть протримавшись 1777 вистав у 1860-х роках.",
+    "Події розгортаються протягом одного вечора в заміському будинку, де дві молоді панянки чекають на потенційних наречених. Молодий сквайр цього дому, жартівник і ледар (якого родина планує одружити з однією з дівчат), запускає ланцюг комічних непорозумінь і фарсових інтриг, коли зустрічає наречених у сусідньому трактирі та посилає їх до будинку, переконавши, що вони приїхали до заїзду.",
+    "Вплив п’єси «Вона підкоряється, щоб перемогти» був настільки великим, що її проголосили такою, що відродила «комедію сміху» на англійській сцені після десятиліть сентиментальності. Вона також є джерелом вислову: «Не питай мене нічого, і я не скажу тобі жодної неправди»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "oliver-goldsmith-the-vicar-of-wakefield",
    "version": 1,
