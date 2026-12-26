@@ -3,41 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "maurice-leblanc-813-alexander-teixeira-de-mattos",
-   "title": "813",
-   "author": "Maurice Leblanc",
-   "percent": 85
-  },
-  {
    "id": "maurice-leblanc-the-crystal-stopper-alexander-te",
    "title": "The Crystal Stopper",
    "author": "Maurice Leblanc",
-   "percent": 56
-  },
-  {
-   "id": "maurice-leblanc-the-eight-strokes-of-the-clock-a",
-   "title": "The Eight Strokes of the Clock",
-   "author": "Maurice Leblanc",
-   "percent": 67
+   "percent": 84
   },
   {
    "id": "maurice-leblanc-the-extraordinary-adventures-of",
    "title": "The Extraordinary Adventures of Arsène Lupin, Gentleman-Burglar",
    "author": "Maurice Leblanc",
-   "percent": 60
-  }
- ],
- "next": [
+   "percent": 99
+  },
   {
    "id": "maurice-leblanc-the-golden-triangle-alexander-te",
    "title": "The Golden Triangle",
-   "author": "Maurice Leblanc"
+   "author": "Maurice Leblanc",
+   "percent": 0
   },
   {
    "id": "maurice-leblanc-the-hollow-needle-alexander-teix",
    "title": "The Hollow Needle",
-   "author": "Maurice Leblanc"
-  },
+   "author": "Maurice Leblanc",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "maurice-leblanc-the-secret-of-sarek-alexander-te",
    "title": "The Secret of Sarek",
@@ -134,6 +124,6 @@
    "author": "Nella Larsen"
   }
  ],
- "waiting": 21,
- "generated_at": "2026-12-26T01:52:41+00:00"
+ "waiting": 19,
+ "generated_at": "2026-12-26T02:32:51+00:00"
 }
