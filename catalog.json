@@ -1,7 +1,48 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T12:10:00+00:00",
+ "generated_at": "2026-12-26T12:37:00+00:00",
  "books": [
+  {
+   "id": "noah-brooks-our-baseball-club-and-how-it-won-the",
+   "version": 1,
+   "tag": "noah-brooks-our-baseball-club-and-how-it-won-the-v1",
+   "fingerprint": "5d3e13465ce72bab",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/noah-brooks-our-baseball-club-and-how-it-won-the-v1",
+   "date": "2026-12-26T12:37:00Z",
+   "title": "Наш бейсбольний клуб і як він виграв чемпіонат",
+   "author": "Ной Брукс",
+   "original": "Noah Brooks. Our Baseball Club and How It Won the Championship",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [],
+   "source": "https://standardebooks.org/ebooks/noah-brooks/our-baseball-club-and-how-it-won-the-championship",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/noah-brooks-our-baseball-club-and-how-it-won-the-v1/noah-brooks-our-baseball-club-and-how-it-won-the.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "noah-brooks-our-baseball-club-and-how-it-won-the.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/noah-brooks-our-baseball-club-and-how-it-won-the-v1/noah-brooks-our-baseball-club-and-how-it-won-the.uk.epub",
+     "size": 1017171
+    },
+    {
+     "ext": "md",
+     "name": "noah-brooks-our-baseball-club-and-how-it-won-the.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/noah-brooks-our-baseball-club-and-how-it-won-the-v1/noah-brooks-our-baseball-club-and-how-it-won-the.uk.md",
+     "size": 451940
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Час – кінець ХІХ століття. У сільському містечку Ката́лпа, що в штаті Іллінойс, нове національне захоплення – бейсбол – стало визначальним явищем місцевої культури. Завдяки зростаючій популярності цього виду спорту, заможні та впливові мешканці Ката́лпи спонсорують свою місцеву команду, щоб вона змагалася з деякими з найуспішніших і найвідоміших команд штату, навіть доходячи до того, що платять гравцям з інших міст величезні суми, щоб ті грали за Ката́лпу проти найкращих команд штату – шокуючий і скандальний крок, який здається майже пророчим, якщо дивитися на нього з позицій сучасного професійного спорту ХХІ століття.",
+    "Вважається, що «Наш бейсбольний клуб і як він виграв чемпіонат» – це перший роман, написаний переважно про бейсбол і виданий протягом десятиліття після заснування Національної ліги. Він пропонує захопливий погляд на найдавнішу форму цього виду спорту, в який досі грають у всьому світі. Ной Брукс, журналіст, найвідоміший як один із перших біографів Авраама Лінкольна, розповідає, начебто, вигадану історію для дітей; але сьогодні ця книга слугує свідченням перших років гри та є корисним орієнтиром для відстеження її еволюції – від зародження до наших днів."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "mor-jokai-the-slaves-of-the-padishah-robert-nisb",
    "version": 1,
