@@ -8135,6 +8135,15 @@
   "review": true,
   "tag": "olaudah-equiano-the-interesting-narrative-of-the-v1"
  },
+ "oliver-goldsmith-the-vicar-of-wakefield": {
+  "bytes": 2108586,
+  "chapters": 33,
+  "date": "2026-12-26",
+  "fingerprint": "7c75e6ee289983a6",
+  "rel": "oliver-goldsmith/the-vicar-of-wakefield",
+  "review": true,
+  "tag": "oliver-goldsmith-the-vicar-of-wakefield-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
