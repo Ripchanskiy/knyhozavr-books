@@ -7892,6 +7892,15 @@
   "review": true,
   "tag": "max-beerbohm-the-works-of-max-beerbohm-v1"
  },
+ "max-beerbohm-zuleika-dobson": {
+  "bytes": 2174954,
+  "chapters": 26,
+  "date": "2026-12-26",
+  "fingerprint": "ea46e549832d3b9e",
+  "rel": "max-beerbohm/zuleika-dobson",
+  "review": true,
+  "tag": "max-beerbohm-zuleika-dobson-v1"
+ },
  "max-weber-the-protestant-ethic-and-the-spirit-of": {
   "bytes": 1951762,
   "chapters": 9,
