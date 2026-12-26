@@ -6,38 +6,28 @@
    "id": "mor-jokai-the-slaves-of-the-padishah-robert-nisb",
    "title": "The Slaves of the Padishah",
    "author": "Mór Jókai",
-   "percent": 89
-  },
-  {
-   "id": "nathaniel-hawthorne-the-house-of-the-seven-gable",
-   "title": "The House of the Seven Gables",
-   "author": "Nathaniel Hawthorne",
-   "percent": 91
-  },
-  {
-   "id": "nella-larsen-quicksand",
-   "title": "Quicksand",
-   "author": "Nella Larsen",
-   "percent": 88
+   "percent": 92
   },
   {
    "id": "nella-larsen-short-fiction",
    "title": "Short Fiction",
    "author": "Nella Larsen",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 12
+  },
   {
    "id": "niccolo-machiavelli-discourses-on-livy-ninian-hi",
    "title": "Discourses on Livy",
-   "author": "Niccolò Machiavelli"
+   "author": "Niccolò Machiavelli",
+   "percent": 1
   },
   {
    "id": "noah-brooks-our-baseball-club-and-how-it-won-the",
    "title": "Our Baseball Club and How It Won the Championship",
-   "author": "Noah Brooks"
-  },
+   "author": "Noah Brooks",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "noel-coward-hay-fever",
    "title": "Hay Fever",
@@ -177,8 +167,18 @@
    "id": "p-g-wodehouse-love-among-the-chickens",
    "title": "Love Among the Chickens",
    "author": "P. G. Wodehouse"
+  },
+  {
+   "id": "p-g-wodehouse-mike",
+   "title": "Mike",
+   "author": "P. G. Wodehouse"
+  },
+  {
+   "id": "p-g-wodehouse-mr-mulliner-stories",
+   "title": "Mr. Mulliner Stories",
+   "author": "P. G. Wodehouse"
   }
  ],
- "waiting": 149,
- "generated_at": "2026-12-26T11:52:33+00:00"
+ "waiting": 147,
+ "generated_at": "2026-12-26T11:57:46+00:00"
 }
