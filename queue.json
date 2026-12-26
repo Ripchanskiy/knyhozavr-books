@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "nella-larsen-short-fiction",
-   "title": "Short Fiction",
-   "author": "Nella Larsen",
-   "percent": 92
-  },
-  {
    "id": "niccolo-machiavelli-discourses-on-livy-ninian-hi",
    "title": "Discourses on Livy",
    "author": "Niccolò Machiavelli",
-   "percent": 57
+   "percent": 64
   },
   {
    "id": "noel-coward-hay-fever",
    "title": "Hay Fever",
    "author": "Noël Coward",
-   "percent": 32
+   "percent": 37
   },
   {
    "id": "noel-coward-the-vortex",
    "title": "The Vortex",
    "author": "Noël Coward",
+   "percent": 6
+  },
+  {
+   "id": "noel-loomis-short-science-fiction",
+   "title": "Short Science Fiction",
+   "author": "Noel Loomis",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "noel-loomis-short-science-fiction",
-   "title": "Short Science Fiction",
-   "author": "Noel Loomis"
-  },
   {
    "id": "norbert-jacques-dr-mabuse-the-gambler-lilian-a-c",
    "title": "Dr. Mabuse, the Gambler",
@@ -177,8 +172,13 @@
    "id": "p-g-wodehouse-psmith-in-the-city",
    "title": "Psmith in the City",
    "author": "P. G. Wodehouse"
+  },
+  {
+   "id": "p-g-wodehouse-psmith-journalist",
+   "title": "Psmith, Journalist",
+   "author": "P. G. Wodehouse"
   }
  ],
- "waiting": 145,
- "generated_at": "2026-12-26T12:37:20+00:00"
+ "waiting": 144,
+ "generated_at": "2026-12-26T12:42:00+00:00"
 }
