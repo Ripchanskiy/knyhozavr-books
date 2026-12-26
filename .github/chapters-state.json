@@ -8063,6 +8063,15 @@
   "review": true,
   "tag": "noel-coward-hay-fever-v1"
  },
+ "noel-loomis-short-science-fiction": {
+  "bytes": 1076973,
+  "chapters": 9,
+  "date": "2026-12-26",
+  "fingerprint": "846118b294776b92",
+  "rel": "noel-loomis/short-science-fiction",
+  "review": true,
+  "tag": "noel-loomis-short-science-fiction-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
