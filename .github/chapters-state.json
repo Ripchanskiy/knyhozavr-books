@@ -7928,6 +7928,15 @@
   "review": true,
   "tag": "metta-victor-the-dead-letter-v1"
  },
+ "michael-arlen-the-green-hat": {
+  "bytes": 1826130,
+  "chapters": 11,
+  "date": "2026-12-26",
+  "fingerprint": "7d6d2494165010f2",
+  "rel": "michael-arlen/the-green-hat",
+  "review": true,
+  "tag": "michael-arlen-the-green-hat-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
