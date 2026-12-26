@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T10:54:20+00:00",
+ "generated_at": "2026-12-26T11:01:25+00:00",
  "books": [
+  {
+   "id": "mor-jokai-midst-the-wild-carpathians-robert-nisb",
+   "version": 1,
+   "tag": "mor-jokai-midst-the-wild-carpathians-robert-nisb-v1",
+   "fingerprint": "beab2966e4fba03e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/mor-jokai-midst-the-wild-carpathians-robert-nisb-v1",
+   "date": "2026-12-26T11:01:25Z",
+   "title": "Серед диких Карпат",
+   "author": "Мор Йокаї",
+   "original": "Mór Jókai. ’Midst the Wild Carpathians",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/mor-jokai/midst-the-wild-carpathians/robert-nisbet-bain",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mor-jokai-midst-the-wild-carpathians-robert-nisb-v1/mor-jokai-midst-the-wild-carpathians-robert-nisb.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "mor-jokai-midst-the-wild-carpathians-robert-nisb.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mor-jokai-midst-the-wild-carpathians-robert-nisb-v1/mor-jokai-midst-the-wild-carpathians-robert-nisb.uk.epub",
+     "size": 852086
+    },
+    {
+     "ext": "md",
+     "name": "mor-jokai-midst-the-wild-carpathians-robert-nisb.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/mor-jokai-midst-the-wild-carpathians-robert-nisb-v1/mor-jokai-midst-the-wild-carpathians-robert-nisb.uk.md",
+     "size": 929822
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Після звільнення з татарського полону трансільванського шляхтича Міхая Апафі було призначено князем Трансільванії османським султаном. Тепер він мусить зміцнити свою владу та мати справу з суперечливими інтересами як усередині країни, так і за її межами. Оскільки його володіння розташовані між османським султаном та австрійським імператором, їхня незалежність постійно під загрозою.",
+    "«Серед диких Карпат» — один із найвідоміших творів Мора Йокаї. Написаний у контексті зародження угорського націоналізму, роман є художньою інтерпретацією реальних подій XVII століття в Трансільванії."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "nathaniel-hawthorne-the-blithedale-romance",
    "version": 1,
