@@ -7964,6 +7964,15 @@
   "review": true,
   "tag": "miles-franklin-my-brilliant-career-v1"
  },
+ "nathaniel-hawthorne-the-blithedale-romance": {
+  "bytes": 2251404,
+  "chapters": 30,
+  "date": "2026-12-26",
+  "fingerprint": "ba7c4877c959c818",
+  "rel": "nathaniel-hawthorne/the-blithedale-romance",
+  "review": true,
+  "tag": "nathaniel-hawthorne-the-blithedale-romance-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
