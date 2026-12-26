@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T21:13:45+00:00",
+ "generated_at": "2026-12-26T21:54:15+00:00",
  "books": [
+  {
+   "id": "p-g-wodehouse-a-prefects-uncle",
+   "version": 1,
+   "tag": "p-g-wodehouse-a-prefects-uncle-v1",
+   "fingerprint": "28ac1c5daffcf4a5",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/p-g-wodehouse-a-prefects-uncle-v1",
+   "date": "2026-12-26T21:54:15Z",
+   "title": "Дядько префекта",
+   "author": "П. Ґ. Вудгауз",
+   "original": "P. G. Wodehouse. A Prefect’s Uncle",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/p-g-wodehouse/a-prefects-uncle",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-a-prefects-uncle-v1/p-g-wodehouse-a-prefects-uncle.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "p-g-wodehouse-a-prefects-uncle.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-a-prefects-uncle-v1/p-g-wodehouse-a-prefects-uncle.uk.epub",
+     "size": 629057
+    },
+    {
+     "ext": "md",
+     "name": "p-g-wodehouse-a-prefects-uncle.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-a-prefects-uncle-v1/p-g-wodehouse-a-prefects-uncle.uk.md",
+     "size": 408319
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У Бекфордському коледжі починається новий семестр, і «Бішоп» Ґетрін, здається, має все: він старший префект свого шкільного будинку, провідний спортсмен як у крикеті, так і в регбі, і користується повагою однокласників та директора. Але коли до школи прибуває його дядько, світ Ґетріна (і крикетної команди школи) перевертається з ніг на голову.",
+    "«Дядько префекта» — другий роман П. Ґ. Вудгауза, вперше опублікований у 1903 році."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "owen-johnson-stover-at-yale",
    "version": 1,
