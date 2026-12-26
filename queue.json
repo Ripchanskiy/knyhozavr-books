@@ -6,33 +6,28 @@
    "id": "o-henry-short-fiction",
    "title": "Short Fiction",
    "author": "O. Henry",
-   "percent": 23
-  },
-  {
-   "id": "ovid-metamorphoses-various-translators",
-   "title": "Metamorphoses",
-   "author": "Ovid",
-   "percent": 31
+   "percent": 28
   },
   {
    "id": "owen-johnson-stover-at-yale",
    "title": "Stover at Yale",
    "author": "Owen Johnson",
-   "percent": 4
+   "percent": 32
   },
   {
    "id": "owen-wister-the-virginian",
    "title": "The Virginian",
    "author": "Owen Wister",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 34
+  },
   {
    "id": "p-g-wodehouse-a-damsel-in-distress",
    "title": "A Damsel in Distress",
-   "author": "P. G. Wodehouse"
-  },
+   "author": "P. G. Wodehouse",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "p-g-wodehouse-a-gentleman-of-leisure",
    "title": "A Gentleman of Leisure",
@@ -177,8 +172,13 @@
    "id": "p-t-barnum-the-humbugs-of-the-world",
    "title": "The Humbugs of the World",
    "author": "P. T. Barnum"
+  },
+  {
+   "id": "paul-dukes-red-dusk-and-the-morrow",
+   "title": "Red Dusk and the Morrow",
+   "author": "Paul Dukes"
   }
  ],
- "waiting": 127,
- "generated_at": "2026-12-26T17:45:13+00:00"
+ "waiting": 126,
+ "generated_at": "2026-12-26T18:44:45+00:00"
 }
