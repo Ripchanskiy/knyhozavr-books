@@ -8198,6 +8198,15 @@
   "review": true,
   "tag": "oscar-wilde-lord-arthur-saviles-crime-and-other-v1"
  },
+ "ovid-metamorphoses-various-translators": {
+  "bytes": 2742228,
+  "chapters": 15,
+  "date": "2026-12-26",
+  "fingerprint": "37835be02d6166cc",
+  "rel": "ovid/metamorphoses",
+  "review": true,
+  "tag": "ovid-metamorphoses-various-translators-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
