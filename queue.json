@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "p-g-wodehouse-the-small-bachelor",
-   "title": "The Small Bachelor",
-   "author": "P. G. Wodehouse",
-   "percent": 77
-  },
-  {
    "id": "p-g-wodehouse-ukridge-stories",
    "title": "Ukridge Stories",
    "author": "P. G. Wodehouse",
-   "percent": 34
+   "percent": 57
   },
   {
    "id": "p-g-wodehouse-uneasy-money",
    "title": "Uneasy Money",
    "author": "P. G. Wodehouse",
-   "percent": 26
+   "percent": 64
   },
   {
    "id": "p-t-barnum-struggles-and-triumphs",
    "title": "Struggles and Triumphs",
    "author": "P. T. Barnum",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 23
+  },
   {
    "id": "p-t-barnum-the-art-of-money-getting",
    "title": "The Art of Money Getting",
-   "author": "P. T. Barnum"
-  },
+   "author": "P. T. Barnum",
+   "percent": 6
+  }
+ ],
+ "next": [
   {
    "id": "p-t-barnum-the-humbugs-of-the-world",
    "title": "The Humbugs of the World",
@@ -177,8 +172,13 @@
    "id": "rabindranath-tagore-my-reminiscences-the-macmill",
    "title": "My Reminiscences",
    "author": "Rabindranath Tagore"
+  },
+  {
+   "id": "rabindranath-tagore-the-home-and-the-world-suren",
+   "title": "The Home and the World",
+   "author": "Rabindranath Tagore"
   }
  ],
- "waiting": 99,
- "generated_at": "2026-12-27T13:37:47+00:00"
+ "waiting": 98,
+ "generated_at": "2026-12-27T14:18:38+00:00"
 }
