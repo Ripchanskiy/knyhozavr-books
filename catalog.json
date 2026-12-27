@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T08:25:01+00:00",
+ "generated_at": "2026-12-27T08:38:08+00:00",
  "books": [
+  {
+   "id": "p-g-wodehouse-school-stories",
+   "version": 1,
+   "tag": "p-g-wodehouse-school-stories-v1",
+   "fingerprint": "da93c50b4a76a1a0",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/p-g-wodehouse-school-stories-v1",
+   "date": "2026-12-27T08:38:08Z",
+   "title": "Шкільні історії",
+   "author": "П. Ґ. Вудгауз",
+   "original": "P. G. Wodehouse. School Stories",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/p-g-wodehouse/school-stories",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-school-stories-v1/p-g-wodehouse-school-stories.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "p-g-wodehouse-school-stories.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-school-stories-v1/p-g-wodehouse-school-stories.uk.epub",
+     "size": 914593
+    },
+    {
+     "ext": "md",
+     "name": "p-g-wodehouse-school-stories.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-school-stories-v1/p-g-wodehouse-school-stories.uk.md",
+     "size": 709940
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Шкільні історії» – це збірка гумористичних оповідань П. Ґ. Вудгауза, що розповідають про випробування, негаразди та пригоди мешканців англійських інтернатів кінця дев’ятнадцятого – початку двадцятого століття.",
+    "Уперше опубліковані в шкільних журналах, починаючи з 1901 року, ці оповідання спочатку з’являлися у виданнях на кшталт «Капітана» та «Журналу публічної школи». Деякі з них згодом були зібрані в книги. Написані більш ніж за десятиліття до того, як він перейшов до своїх більш відомих персонажів, таких як Джівс і Вустер, ці історії представляють перші продані Вудгаузом твори для журналів і демонструють його ранню кар’єру. Хоча деякі з цих оповідань, безперечно, є дітищем свого часу, вони сповнені чудових моментів, які миттєво впізнають учні та вчителі будь-якого віку. Справді, ці історії пережили певне відродження в другій половині XX століття і залишаються гідною частиною творчого доробку Вудгауза."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "p-g-wodehouse-right-ho-jeeves",
    "version": 1,
