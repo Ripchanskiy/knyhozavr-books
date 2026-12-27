@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T16:41:05+00:00",
+ "generated_at": "2026-12-27T16:45:18+00:00",
  "books": [
+  {
+   "id": "paul-laurence-dunbar-the-uncalled",
+   "version": 1,
+   "tag": "paul-laurence-dunbar-the-uncalled-v1",
+   "fingerprint": "ae1820971a88fbcc",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/paul-laurence-dunbar-the-uncalled-v1",
+   "date": "2026-12-27T16:45:18Z",
+   "title": "Непокликані",
+   "author": "Пол Лоренс Данбар",
+   "original": "Paul Laurence Dunbar. The Uncalled",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Релігія"
+   ],
+   "source": "https://standardebooks.org/ebooks/paul-laurence-dunbar/the-uncalled",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/paul-laurence-dunbar-the-uncalled-v1/paul-laurence-dunbar-the-uncalled.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "paul-laurence-dunbar-the-uncalled.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/paul-laurence-dunbar-the-uncalled-v1/paul-laurence-dunbar-the-uncalled.uk.epub",
+     "size": 903971
+    },
+    {
+     "ext": "md",
+     "name": "paul-laurence-dunbar-the-uncalled.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/paul-laurence-dunbar-the-uncalled-v1/paul-laurence-dunbar-the-uncalled.uk.md",
+     "size": 468202
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Непокликаний розповідає історію Фредеріка Брента, чоловіка, якого покинув батько і осиротив у юному віці, якого його побожний опікун силоміць втягує в релігійне життя, попри відсутність у нього покликання до нього.",
+    "«Непокликаний» був першим романом Пола Лоренса Данбара. Він не мав ані критичного, ані комерційного успіху, оскільки був затьмарений його більш успішним романом «Забавка богів»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "p-t-barnum-struggles-and-triumphs",
    "version": 1,
