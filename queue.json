@@ -6,33 +6,28 @@
    "id": "o-henry-short-fiction",
    "title": "Short Fiction",
    "author": "O. Henry",
-   "percent": 89
+   "percent": 90
   },
   {
    "id": "p-g-wodehouse-mike",
    "title": "Mike",
    "author": "P. G. Wodehouse",
-   "percent": 83
+   "percent": 87
   },
   {
    "id": "p-g-wodehouse-piccadilly-jim",
    "title": "Piccadilly Jim",
    "author": "P. G. Wodehouse",
-   "percent": 46
+   "percent": 52
   },
-  {
-   "id": "p-g-wodehouse-psmith-in-the-city",
-   "title": "Psmith in the City",
-   "author": "P. G. Wodehouse",
-   "percent": 89
-  }
- ],
- "next": [
   {
    "id": "p-g-wodehouse-psmith-journalist",
    "title": "Psmith, Journalist",
-   "author": "P. G. Wodehouse"
-  },
+   "author": "P. G. Wodehouse",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "p-g-wodehouse-right-ho-jeeves",
    "title": "Right Ho, Jeeves",
@@ -177,8 +172,13 @@
    "id": "philip-macdonald-the-rasp",
    "title": "The Rasp",
    "author": "Philip MacDonald"
+  },
+  {
+   "id": "philip-wylie-gladiator",
+   "title": "Gladiator",
+   "author": "Philip Wylie"
   }
  ],
- "waiting": 115,
- "generated_at": "2026-12-27T05:20:45+00:00"
+ "waiting": 114,
+ "generated_at": "2026-12-27T05:29:18+00:00"
 }
