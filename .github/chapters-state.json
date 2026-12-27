@@ -8099,6 +8099,15 @@
   "review": true,
   "tag": "norman-angell-the-great-illusion-v1"
  },
+ "o-henry-short-fiction": {
+  "bytes": 28527797,
+  "chapters": 409,
+  "date": "2026-12-27",
+  "fingerprint": "26fcf5764f804dec",
+  "rel": "o-henry/short-fiction",
+  "review": true,
+  "tag": "o-henry-short-fiction-v1"
+ },
  "octave-mirbeau-calvary-louis-rich": {
   "bytes": 1638934,
   "chapters": 12,
