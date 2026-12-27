@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T06:38:19+00:00",
+ "generated_at": "2026-12-27T07:04:39+00:00",
  "books": [
+  {
+   "id": "p-g-wodehouse-psmith-journalist",
+   "version": 1,
+   "tag": "p-g-wodehouse-psmith-journalist-v1",
+   "fingerprint": "a98055bfb5e8b9c1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/p-g-wodehouse-psmith-journalist-v1",
+   "date": "2026-12-27T07:04:39Z",
+   "title": "Псміт, журналіст",
+   "author": "П. Ґ. Вудгауз",
+   "original": "P. G. Wodehouse. Psmith, Journalist",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/p-g-wodehouse/psmith-journalist",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-psmith-journalist-v1/p-g-wodehouse-psmith-journalist.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "p-g-wodehouse-psmith-journalist.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-psmith-journalist-v1/p-g-wodehouse-psmith-journalist.uk.epub",
+     "size": 598228
+    },
+    {
+     "ext": "md",
+     "name": "p-g-wodehouse-psmith-journalist.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-psmith-journalist-v1/p-g-wodehouse-psmith-journalist.uk.md",
+     "size": 555648
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Набриднувши супроводжувати свого кембриджського приятеля Майка в крикетному турне Сполученими Штатами, Псміт шукає пригод у Нью-Йорку. Він знаходить їх у вигляді щотижневої газети «Cosy Moments» — абсолютно прісної та нешкідливої публікації, в якій, завдяки чарівності та самій лише силі особистості, Псміт призначає себе неоплачуваним заступником редактора, звільняє весь штат авторів і розпочинає хрестовий похід проти домовласників, банд і боксерських менеджерів свого місця відпочинку.",
+    "«Псміт, журналіст» — третій роман Вудгауса про Псміта і помітна відмінність від звичних для автора місць дії та тем. У ньому порушено дуже сильну тему соціальної справедливості з прямим і суворим засудженням експлуатації, корупції, расизму та нерівності в Америці початку двадцятого століття, і його теми продовжують відгукуватися в серцях читачів і через століття.",
+    "Історія вперше з’явилася в журналі «The Captain» з жовтня 1909 по лютий 1910 року, а вперше була опублікована як книга, що містить вісім ілюстрацій, видавництвом A & C Black у 1915 році. Ця електронна книга стандарту базується на виданні 1923 року того ж видавництва."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "p-g-wodehouse-piccadilly-jim",
    "version": 1,
