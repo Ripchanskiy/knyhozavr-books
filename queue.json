@@ -6,33 +6,28 @@
    "id": "p-g-wodehouse-ukridge-stories",
    "title": "Ukridge Stories",
    "author": "P. G. Wodehouse",
-   "percent": 63
-  },
-  {
-   "id": "p-g-wodehouse-uneasy-money",
-   "title": "Uneasy Money",
-   "author": "P. G. Wodehouse",
-   "percent": 73
+   "percent": 80
   },
   {
    "id": "p-t-barnum-struggles-and-triumphs",
    "title": "Struggles and Triumphs",
    "author": "P. T. Barnum",
-   "percent": 28
+   "percent": 46
   },
   {
    "id": "p-t-barnum-the-humbugs-of-the-world",
    "title": "The Humbugs of the World",
    "author": "P. T. Barnum",
+   "percent": 38
+  },
+  {
+   "id": "paul-dukes-red-dusk-and-the-morrow",
+   "title": "Red Dusk and the Morrow",
+   "author": "Paul Dukes",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "paul-dukes-red-dusk-and-the-morrow",
-   "title": "Red Dusk and the Morrow",
-   "author": "Paul Dukes"
-  },
   {
    "id": "paul-laurence-dunbar-the-sport-of-the-gods",
    "title": "The Sport of the Gods",
@@ -177,8 +172,13 @@
    "id": "radclyffe-hall-adams-breed",
    "title": "Adam’s Breed",
    "author": "Radclyffe Hall"
+  },
+  {
+   "id": "radclyffe-hall-the-well-of-loneliness",
+   "title": "The Well of Loneliness",
+   "author": "Radclyffe Hall"
   }
  ],
- "waiting": 97,
- "generated_at": "2026-12-27T14:29:14+00:00"
+ "waiting": 96,
+ "generated_at": "2026-12-27T14:58:13+00:00"
 }
