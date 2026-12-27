@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T21:29:36+00:00",
+ "generated_at": "2026-12-27T21:31:01+00:00",
  "books": [
+  {
+   "id": "pierre-joseph-proudhon-what-is-property-benjamin",
+   "version": 1,
+   "tag": "pierre-joseph-proudhon-what-is-property-benjamin-v1",
+   "fingerprint": "077f30245db676aa",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/pierre-joseph-proudhon-what-is-property-benjamin-v1",
+   "date": "2026-12-27T21:31:00Z",
+   "title": "Що таке власність?",
+   "author": "П’єр-Жозеф Прудон",
+   "original": "Pierre-Joseph Proudhon. What Is Property?",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [],
+   "source": "https://standardebooks.org/ebooks/pierre-joseph-proudhon/what-is-property/benjamin-tucker",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/pierre-joseph-proudhon-what-is-property-benjamin-v1/pierre-joseph-proudhon-what-is-property-benjamin.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "pierre-joseph-proudhon-what-is-property-benjamin.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/pierre-joseph-proudhon-what-is-property-benjamin-v1/pierre-joseph-proudhon-what-is-property-benjamin.uk.epub",
+     "size": 970195
+    },
+    {
+     "ext": "md",
+     "name": "pierre-joseph-proudhon-what-is-property-benjamin.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/pierre-joseph-proudhon-what-is-property-benjamin-v1/pierre-joseph-proudhon-what-is-property-benjamin.uk.md",
+     "size": 1521308
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Власність — це крадіжка!» Цей слоган, вигаданий французьким політичним філософом П’єром-Жозефом Прудоном, є однією з його відповідей на головне питання його трактату 1840 року «Що таке власність?». Палкий напад на усталений лад капіталізму та приватної власності, публікація «Що таке власність?» майже одразу призвела до офіційного переслідування Прудона та скасування його стипендії Академією Безансона. (Прудон, самоук із скромного походження, який розпочав трудове життя як друкар, залежав від стипендії у фінансовому плані.) Прудону вдалося уникнути найгірших наслідків завдяки втручанню економіста Жерома-Адольфа Бланкі, якому адресовано другий мемуар, що міститься в книзі.",
+    "У цьому трактаті Прудон протиставляє законне право на володіння, за яким окремі особи володіють продуктами своєї праці та необхідними засобами виробництва, і незаконне право на власність, абсолютне право, надане власникам цивільними законами, «використовувати та зловживати». Прудон досліджує наслідки права на власність і робить висновок, що, серед іншого, власність є «неможливою», «вбивчою» та «матір’ю тиранії». Як альтернативу як власницькій, так і комуністичній системам економічної організації, Прудон просуває свою анархістську економічну теорію «взаємності», в якій соціалістичне суспільство було б організоване на основі вільних ринкових обмінів, де вартість товару чи послуги визначається часом і витратами, які робітник витратив на його виробництво.",
+    "Це видання «Що таке власність?» було перекладено 1876 року Бенджаміном Такером, який був відомим прихильником індивідуалістичного анархізму у Сполучених Штатах."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "philip-k-dick-short-fiction",
    "version": 1,
