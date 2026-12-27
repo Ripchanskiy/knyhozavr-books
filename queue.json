@@ -6,33 +6,28 @@
    "id": "p-t-barnum-struggles-and-triumphs",
    "title": "Struggles and Triumphs",
    "author": "P. T. Barnum",
-   "percent": 64
-  },
-  {
-   "id": "p-t-barnum-the-humbugs-of-the-world",
-   "title": "The Humbugs of the World",
-   "author": "P. T. Barnum",
-   "percent": 80
+   "percent": 74
   },
   {
    "id": "paul-dukes-red-dusk-and-the-morrow",
    "title": "Red Dusk and the Morrow",
    "author": "Paul Dukes",
-   "percent": 46
+   "percent": 69
   },
   {
    "id": "paul-laurence-dunbar-the-sport-of-the-gods",
    "title": "The Sport of the Gods",
    "author": "Paul Laurence Dunbar",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 33
+  },
   {
    "id": "paul-laurence-dunbar-the-uncalled",
    "title": "The Uncalled",
-   "author": "Paul Laurence Dunbar"
-  },
+   "author": "Paul Laurence Dunbar",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "pauline-e-hopkins-contending-forces",
    "title": "Contending Forces",
@@ -177,8 +172,13 @@
    "id": "rafael-sabatini-bellarion-the-fortunate",
    "title": "Bellarion the Fortunate",
    "author": "Rafael Sabatini"
+  },
+  {
+   "id": "rafael-sabatini-scaramouche",
+   "title": "Scaramouche",
+   "author": "Rafael Sabatini"
   }
  ],
- "waiting": 95,
- "generated_at": "2026-12-27T15:32:18+00:00"
+ "waiting": 94,
+ "generated_at": "2026-12-27T15:50:00+00:00"
 }
