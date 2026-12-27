@@ -8648,6 +8648,15 @@
   "review": true,
   "tag": "procopius-the-secret-history-richard-atwater-v1"
  },
+ "r-a-lafferty-short-fiction": {
+  "bytes": 967704,
+  "chapters": 10,
+  "date": "2026-12-27",
+  "fingerprint": "4da3b8e9af914575",
+  "rel": "r-a-lafferty/short-fiction",
+  "review": true,
+  "tag": "r-a-lafferty-short-fiction-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
