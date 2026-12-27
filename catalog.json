@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T21:56:07+00:00",
+ "generated_at": "2026-12-27T22:07:45+00:00",
  "books": [
+  {
+   "id": "pierre-souvestre-marcel-allain-fantomas-cranstou",
+   "version": 1,
+   "tag": "pierre-souvestre-marcel-allain-fantomas-cranstou-v1",
+   "fingerprint": "d80d88039869d827",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/pierre-souvestre-marcel-allain-fantomas-cranstou-v1",
+   "date": "2026-12-27T22:07:45Z",
+   "title": "Фантомас",
+   "author": "П’єр Сувестр, Марсель Аллен",
+   "original": "Pierre Souvestre, Marcel Allain. Fantômas",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/pierre-souvestre_marcel-allain/fantomas/cranstoun-metcalfe",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/pierre-souvestre-marcel-allain-fantomas-cranstou-v1/pierre-souvestre-marcel-allain-fantomas-cranstou.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "pierre-souvestre-marcel-allain-fantomas-cranstou.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/pierre-souvestre-marcel-allain-fantomas-cranstou-v1/pierre-souvestre-marcel-allain-fantomas-cranstou.uk.epub",
+     "size": 868098
+    },
+    {
+     "ext": "md",
+     "name": "pierre-souvestre-marcel-allain-fantomas-cranstou.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/pierre-souvestre-marcel-allain-fantomas-cranstou-v1/pierre-souvestre-marcel-allain-fantomas-cranstou.uk.md",
+     "size": 934316
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Жорстоке вбивство маркізи де Лангрюн у її замку спантеличує місцеву владу, але найвидатніший детектив з Парижа, інспектор Жюв, у цій справі впізнає руку Фантомаса — злочинця настільки надзвичайно лихого й невловимого, що багато хто вважає його міфом. Слідуючи за кривавим слідом убивств, пограбувань коштовностей і вибухів, незламний Жюв вистежує підозрюваних від забігайлівок злочинного світу до бальних залів вищого суспільства, перевдягаючись у стільки ж масок, скільки й його мінливий ворог, у своєму невпинному переслідуванні.",
+    "Фантомас з’явився у 1911 році, і його було створено, коли видавець Артем Файяр залучив П’єра Сувестра та Марселя Аллена до написання нової серії, яка мала б скористатися з апетиту французької публіки до детективних романів — Арсен Люпен, Зігомар і Нік Картер вже були популярними персонажами, чиї пригоди можна було прочитати в тогочасних періодичних виданнях. Двоє співавторів використали геніальну форму літературного масового виробництва, коли кожен з них писав по черзі розділи, щоб щомісяця протягом кількох років випускати продовження. Витончені злочини, технологічні пристосування та жахливе насильство зробили серію хітом серед публіки — 32 томи, написані Сувестром і Алленом, розійшлися накладом понад п’ять мільйонів примірників, — але Фантомас вийшов за межі типової аудиторії бульварного чтива. Світила авангарду — Ґійом Аполлінер, Андре Бретон, Макс Жакоб, Рене Маґрітт та інші — хвалили Фантомаса та віддавали йому шану в прозі, поезії та живописі, цінуючи сюрреалістичну та уявну природу неможливих парадоксів і мінливих ідентичностей романів."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "procopius-the-secret-history-richard-atwater",
    "version": 1,
