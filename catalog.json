@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T04:16:41+00:00",
+ "generated_at": "2026-12-27T05:29:01+00:00",
  "books": [
+  {
+   "id": "p-g-wodehouse-psmith-in-the-city",
+   "version": 1,
+   "tag": "p-g-wodehouse-psmith-in-the-city-v1",
+   "fingerprint": "c155036c2c5f1cea",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/p-g-wodehouse-psmith-in-the-city-v1",
+   "date": "2026-12-27T05:29:01Z",
+   "title": "Псміт у місті",
+   "author": "П. Ґ. Вудгауз",
+   "original": "P. G. Wodehouse. Psmith in the City",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/p-g-wodehouse/psmith-in-the-city",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-psmith-in-the-city-v1/p-g-wodehouse-psmith-in-the-city.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "p-g-wodehouse-psmith-in-the-city.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-psmith-in-the-city-v1/p-g-wodehouse-psmith-in-the-city.uk.epub",
+     "size": 425618
+    },
+    {
+     "ext": "md",
+     "name": "p-g-wodehouse-psmith-in-the-city.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-psmith-in-the-city-v1/p-g-wodehouse-psmith-in-the-city.uk.md",
+     "size": 511605
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Майк Джексон — зірка крикету, яка сподівається навчатися та грати в Кембриджі, але його мріям загрожують фінансові труднощі батька. Він влаштовується на роботу в Новоазійський банк у Лондоні. Там він дізнається, що його чепурний і говіркий друг Псміт також новий співробітник, і разом вони долають перипетії офісного життя початку двадцятого століття, викручуються з різних ситуацій і час від часу знаходять можливість пограти в крикет.",
+    "Сер Пелем Ґренвіль Вудгауз був англійським письменником і одним із найпопулярніших гумористів двадцятого століття. Після закінчення школи він працював у банку, але не любив цю роботу і писав у вільний час. Його ранні романи були переважно шкільними історіями, але згодом він перейшов до комічної прози, створивши кількох постійних персонажів, які стали добре знайомі публіці протягом багатьох років.",
+    "«Псміт у місті» спочатку друкувався частинами в журналі The Captain у 1908 та 1909 роках під назвою «Новий звід» і є продовженням більш раннього роману Вудгауза «Майк»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "p-g-wodehouse-jeeves-stories",
    "version": 1,
