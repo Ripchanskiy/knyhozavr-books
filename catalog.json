@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T19:46:40+00:00",
+ "generated_at": "2026-12-27T19:47:06+00:00",
  "books": [
+  {
+   "id": "philip-wylie-gladiator",
+   "version": 1,
+   "tag": "philip-wylie-gladiator-v1",
+   "fingerprint": "f1f4a9a7e831d002",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/philip-wylie-gladiator-v1",
+   "date": "2026-12-27T19:46:41Z",
+   "title": "Гладіатор",
+   "author": "Філіп Вайлі",
+   "original": "Philip Wylie. Gladiator",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/philip-wylie/gladiator",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/philip-wylie-gladiator-v1/philip-wylie-gladiator.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "philip-wylie-gladiator.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/philip-wylie-gladiator-v1/philip-wylie-gladiator.uk.epub",
+     "size": 637294
+    },
+    {
+     "ext": "md",
+     "name": "philip-wylie-gladiator.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/philip-wylie-gladiator-v1/philip-wylie-gladiator.uk.md",
+     "size": 738633
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Гладіатор», вперше опублікований у 1930 році, розповідає історію Г’юго Даннера, якому батько надав надлюдську швидкість, витривалість, силу та інтелект як експеримент зі створення кращої людини. Ми стежимо за життям Г’юго, побаченим з його точки зору, від дитинства, коли Г’юго вперше усвідомлює, що він відрізняється від інших, до дорослого віку, коли Г’юго намагається знайти позитивне застосування своїм здібностям приблизно в часи Першої світової війни.",
+    "За мотивами «Гладіатора» у 1938 році було знято комедійний фільм, і вважається, що він надихнув творців коміксів про Супермена, хоча це й не було підтверджено."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "philip-macdonald-the-rasp",
    "version": 1,
