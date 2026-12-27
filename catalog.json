@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T14:57:54+00:00",
+ "generated_at": "2026-12-27T15:32:00+00:00",
  "books": [
+  {
+   "id": "p-g-wodehouse-ukridge-stories",
+   "version": 1,
+   "tag": "p-g-wodehouse-ukridge-stories-v1",
+   "fingerprint": "343a3e893068ef8a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/p-g-wodehouse-ukridge-stories-v1",
+   "date": "2026-12-27T15:32:00Z",
+   "title": "Оповідання про Укріджа",
+   "author": "П. Ґ. Вудгауз",
+   "original": "P. G. Wodehouse. Ukridge Stories",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/p-g-wodehouse/ukridge-stories",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-ukridge-stories-v1/p-g-wodehouse-ukridge-stories.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "p-g-wodehouse-ukridge-stories.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-ukridge-stories-v1/p-g-wodehouse-ukridge-stories.uk.epub",
+     "size": 758760
+    },
+    {
+     "ext": "md",
+     "name": "p-g-wodehouse-ukridge-stories.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-ukridge-stories-v1/p-g-wodehouse-ukridge-stories.uk.md",
+     "size": 978853
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Стенлі Фезестонгх Укрідж — один із менш відомих персонажів П. Ґ. Вудгауза. Він уперше з’являється в романі «Кохання серед курей» 1906 року, а потім продовжує з’являтися ще в 19 оповіданнях аж до 1966 року, що робить його найдовготривалішим персонажем Вудгауза.",
+    "Укрідж — невиправний авантюрист, і ці історії розповідають про його витівки в молодості: про його випробування та негаразди як людини, якій судилося досягти величі, якби тільки решта світу захотіла співпрацювати. Розказані з точки зору його довготерпеливого друга та колеги-холостяка «Коркі» Коркорана, вони описують їхні численні зустрічі в роки, що передували періоду «Кохання серед курей».",
+    "Як і більшість його історій, Вудгауз опублікував перші 10 оповідань і в США («Cosmopolitan»), і у Великій Британії («Strand Magazine»), перш ніж вони вийшли у збірці «Укрідж» 1924 року."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "p-g-wodehouse-uneasy-money",
    "version": 1,
