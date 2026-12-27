@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T09:13:41+00:00",
+ "generated_at": "2026-12-27T10:27:26+00:00",
  "books": [
+  {
+   "id": "p-g-wodehouse-the-adventures-of-sally",
+   "version": 1,
+   "tag": "p-g-wodehouse-the-adventures-of-sally-v1",
+   "fingerprint": "67589c27f6d1d8bf",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/p-g-wodehouse-the-adventures-of-sally-v1",
+   "date": "2026-12-27T10:27:26Z",
+   "title": "Пригоди Саллі",
+   "author": "П. Ґ. Вудгауз",
+   "original": "P. G. Wodehouse. The Adventures of Sally",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/p-g-wodehouse/the-adventures-of-sally",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-the-adventures-of-sally-v1/p-g-wodehouse-the-adventures-of-sally.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "p-g-wodehouse-the-adventures-of-sally.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-the-adventures-of-sally-v1/p-g-wodehouse-the-adventures-of-sally.uk.epub",
+     "size": 711604
+    },
+    {
+     "ext": "md",
+     "name": "p-g-wodehouse-the-adventures-of-sally.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-the-adventures-of-sally-v1/p-g-wodehouse-the-adventures-of-sally.uk.md",
+     "size": 743961
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Ньюйоркерка Саллі Ніколас відзначає двадцять перший день народження, отримує спадок і прощається з життям у пансіоні та бальними танцями. Вона фінансує нову бродвейську виставу свого нареченого, коли вона втрачає первісного спонсора, і вирушає у відпустку до Франції, де випадково зустрічає чоловіка на ім’я Джинджер Кемп. І її, і родина Джинджера змушують її долати безліч несподіваних викликів і нових пригод, намагаючись водночас зберегти свою фінансову незалежність.",
+    "Вудгаус писав і співпрацював над численними бродвейськими шоу під час і після Першої світової війни. Цей роман відображає як його бродвейський досвід, так і англійське походження, поєднуючи їх із його фірмовим дотепністю та гумором у зворушливу любовну історію, що охоплює континенти."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "p-g-wodehouse-something-new",
    "version": 1,
