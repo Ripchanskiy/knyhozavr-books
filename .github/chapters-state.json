@@ -8288,6 +8288,15 @@
   "review": true,
   "tag": "p-g-wodehouse-love-among-the-chickens-v1"
  },
+ "p-g-wodehouse-mr-mulliner-stories": {
+  "bytes": 1211100,
+  "chapters": 9,
+  "date": "2026-12-27",
+  "fingerprint": "e73a04ace7cc1efc",
+  "rel": "p-g-wodehouse/mr-mulliner-stories",
+  "review": true,
+  "tag": "p-g-wodehouse-mr-mulliner-stories-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
