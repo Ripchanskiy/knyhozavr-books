@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "o-henry-short-fiction",
-   "title": "Short Fiction",
-   "author": "O. Henry",
-   "percent": 99
-  },
-  {
    "id": "p-g-wodehouse-right-ho-jeeves",
    "title": "Right Ho, Jeeves",
    "author": "P. G. Wodehouse",
-   "percent": 46
+   "percent": 57
   },
   {
    "id": "p-g-wodehouse-school-stories",
    "title": "School Stories",
    "author": "P. G. Wodehouse",
-   "percent": 22
+   "percent": 35
   },
   {
    "id": "p-g-wodehouse-short-fiction",
    "title": "Short Fiction",
    "author": "P. G. Wodehouse",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 5
+  },
   {
    "id": "p-g-wodehouse-something-new",
    "title": "Something New",
-   "author": "P. G. Wodehouse"
-  },
+   "author": "P. G. Wodehouse",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "p-g-wodehouse-the-adventures-of-sally",
    "title": "The Adventures of Sally",
@@ -177,8 +172,13 @@
    "id": "plato-dialogues-benjamin-jowett",
    "title": "Dialogues",
    "author": "Plato"
+  },
+  {
+   "id": "procopius-the-secret-history-richard-atwater",
+   "title": "The Secret History",
+   "author": "Procopius"
   }
  ],
- "waiting": 111,
- "generated_at": "2026-12-27T07:05:00+00:00"
+ "waiting": 110,
+ "generated_at": "2026-12-27T07:20:56+00:00"
 }
