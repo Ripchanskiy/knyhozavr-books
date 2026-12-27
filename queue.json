@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "pauline-e-hopkins-contending-forces",
-   "title": "Contending Forces",
-   "author": "Pauline E. Hopkins",
-   "percent": 99
-  },
-  {
    "id": "percy-marks-the-plastic-age",
    "title": "The Plastic Age",
    "author": "Percy Marks",
-   "percent": 59
+   "percent": 62
   },
   {
    "id": "philip-francis-nowlan-armageddon-2419-a-d",
    "title": "Armageddon 2419 A.D.",
    "author": "Philip Francis Nowlan",
-   "percent": 16
+   "percent": 22
   },
   {
    "id": "philip-francis-nowlan-the-airlords-of-han",
    "title": "The Airlords of Han",
    "author": "Philip Francis Nowlan",
-   "percent": 3
-  }
- ],
- "next": [
+   "percent": 9
+  },
   {
    "id": "philip-gibbs-now-it-can-be-told",
    "title": "Now It Can Be Told",
-   "author": "Philip Gibbs"
-  },
+   "author": "Philip Gibbs",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "philip-k-dick-short-fiction",
    "title": "Short Fiction",
@@ -177,8 +172,13 @@
    "id": "richard-brinsley-sheridan-the-school-for-scandal",
    "title": "The School for Scandal",
    "author": "Richard Brinsley Sheridan"
+  },
+  {
+   "id": "richard-f-burton-vikram-and-the-vampire",
+   "title": "Vikram and the Vampire",
+   "author": "Richard F. Burton"
   }
  ],
- "waiting": 88,
- "generated_at": "2026-12-27T17:31:32+00:00"
+ "waiting": 87,
+ "generated_at": "2026-12-27T17:33:18+00:00"
 }
