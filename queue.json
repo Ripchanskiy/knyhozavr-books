@@ -6,33 +6,28 @@
    "id": "o-henry-short-fiction",
    "title": "Short Fiction",
    "author": "O. Henry",
-   "percent": 59
-  },
-  {
-   "id": "p-g-wodehouse-golf-stories",
-   "title": "Golf Stories",
-   "author": "P. G. Wodehouse",
-   "percent": 75
+   "percent": 65
   },
   {
    "id": "p-g-wodehouse-jeeves-stories",
    "title": "Jeeves Stories",
    "author": "P. G. Wodehouse",
-   "percent": 23
+   "percent": 40
   },
   {
    "id": "p-g-wodehouse-leave-it-to-psmith",
    "title": "Leave It to Psmith",
    "author": "P. G. Wodehouse",
+   "percent": 39
+  },
+  {
+   "id": "p-g-wodehouse-love-among-the-chickens",
+   "title": "Love Among the Chickens",
+   "author": "P. G. Wodehouse",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "p-g-wodehouse-love-among-the-chickens",
-   "title": "Love Among the Chickens",
-   "author": "P. G. Wodehouse"
-  },
   {
    "id": "p-g-wodehouse-mike",
    "title": "Mike",
@@ -177,8 +172,13 @@
    "id": "percy-marks-the-plastic-age",
    "title": "The Plastic Age",
    "author": "Percy Marks"
+  },
+  {
+   "id": "philip-francis-nowlan-armageddon-2419-a-d",
+   "title": "Armageddon 2419 A.D.",
+   "author": "Philip Francis Nowlan"
   }
  ],
- "waiting": 120,
- "generated_at": "2026-12-27T00:10:38+00:00"
+ "waiting": 119,
+ "generated_at": "2026-12-27T01:07:01+00:00"
 }
