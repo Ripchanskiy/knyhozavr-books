@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T05:29:01+00:00",
+ "generated_at": "2026-12-27T05:55:29+00:00",
  "books": [
+  {
+   "id": "p-g-wodehouse-mike",
+   "version": 1,
+   "tag": "p-g-wodehouse-mike-v1",
+   "fingerprint": "c034c73c39e78d1e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/p-g-wodehouse-mike-v1",
+   "date": "2026-12-27T05:55:29Z",
+   "title": "Майк",
+   "author": "П. Ґ. Вудгауз",
+   "original": "P. G. Wodehouse. Mike",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/p-g-wodehouse/mike",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-mike-v1/p-g-wodehouse-mike.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "p-g-wodehouse-mike.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-mike-v1/p-g-wodehouse-mike.uk.epub",
+     "size": 662321
+    },
+    {
+     "ext": "md",
+     "name": "p-g-wodehouse-mike.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-mike-v1/p-g-wodehouse-mike.uk.md",
+     "size": 1009726
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Майк Джексон — наймолодший син у родині чудових гравців у крикет і найперспективніший бетсмен серед них. У Врайкіні, приватній школі, яку колись відвідували його старші брати, його бажання довести себе як крикетиста ставиться під сумнів його байдужістю до навчання та схильністю до витівок. У другій половині роману його погані оцінки призводять до того, що його відправляють до Седлі, де він одразу ж знайомиться з Псмітом, ексцентричним студентом у моноклі, який опинився в подібній ситуації. Разом вони долають соціальні води школи, яку жоден з них не хоче відвідувати.",
+    "«Майк» був одним із ранніх романів П. Ґ. Вудгауза й одним з його особистих улюбленців. У передмові до пізнішого видання він зазначив, що шкільне середовище дозволило «м’яким зіткненням» Псміта з «Владою» по-справжньому розкритися. Сцени з крикету пам’ятні та захопливі, але суть історії полягає у шкільних витівках Майка та Псміта.",
+    "«Майк» спочатку публікувався в журналі The Captain у двох частинах: «Джексон-молодший» (опублікований у 1953 році як «Майк у Врайкіні») та «Загублені ягнята» (також опублікований пізніше як «Псміт з’являється» у 1935 році та «Майк і Псміт» у 1953 році)."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "p-g-wodehouse-psmith-in-the-city",
    "version": 1,
