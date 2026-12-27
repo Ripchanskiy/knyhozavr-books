@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T21:31:01+00:00",
+ "generated_at": "2026-12-27T21:56:07+00:00",
  "books": [
+  {
+   "id": "procopius-the-secret-history-richard-atwater",
+   "version": 1,
+   "tag": "procopius-the-secret-history-richard-atwater-v1",
+   "fingerprint": "96ea7cb3e2460159",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/procopius-the-secret-history-richard-atwater-v1",
+   "date": "2026-12-27T21:56:07Z",
+   "title": "Таємна історія",
+   "author": "Прокопій",
+   "original": "Procopius. The Secret History",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/procopius/the-secret-history/richard-atwater",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/procopius-the-secret-history-richard-atwater-v1/procopius-the-secret-history-richard-atwater.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "procopius-the-secret-history-richard-atwater.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/procopius-the-secret-history-richard-atwater-v1/procopius-the-secret-history-richard-atwater.uk.epub",
+     "size": 620158
+    },
+    {
+     "ext": "md",
+     "name": "procopius-the-secret-history-richard-atwater.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/procopius-the-secret-history-richard-atwater-v1/procopius-the-secret-history-richard-atwater.uk.md",
+     "size": 416177
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Прокопій Кесарійський, військовий чиновник і літописець за часів східноримського імператора Юстиніана, є ключовим першоджерелом для істориків, які вивчають правління Юстиніана. Окрім написання традиційної історії війн Юстиніана під назвою «Історія війн» та панегірика його будівельним проєктам під назвою «Про споруди», Прокопій склав «Таємну історію», яка нібито містить події, що він приховав від своїх попередніх книг.",
+    "У своїй «Таємній історії», яка була втрачена на століття, перш ніж знову з’явилася у Ватиканській бібліотеці в Римі в XVII столітті, Прокопій нібито розкриває справжню сутність прославлених візантійських монархів Юстиніана та Феодори: корумпованих, свавільних і буквально демонічних тиранів. Хоча цей текст вважається автентичним, його звинувачувальний тон щодо Юстиніана та Феодори та іноді надмірні звинувачення (наприклад, що Юстиніан був демоном у людській подобі з головою, яка зникала) ставлять його в непевне становище між художньою вигадкою та історією. Проте «Таємна історія» й досі є об’єктом вивчення класиків, а мета Прокопія щодо написання такого нищівного тексту залишається предметом спекуляцій."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "pierre-joseph-proudhon-what-is-property-benjamin",
    "version": 1,
