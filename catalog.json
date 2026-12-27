@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-26T22:54:42+00:00",
+ "generated_at": "2026-12-27T00:10:19+00:00",
  "books": [
+  {
+   "id": "p-g-wodehouse-indiscretions-of-archie",
+   "version": 1,
+   "tag": "p-g-wodehouse-indiscretions-of-archie-v1",
+   "fingerprint": "3bd405f5289f00b5",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/p-g-wodehouse-indiscretions-of-archie-v1",
+   "date": "2026-12-27T00:10:19Z",
+   "title": "Необачність Арчі",
+   "author": "П. Ґ. Вудгауз",
+   "original": "P. G. Wodehouse. Indiscretions of Archie",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/p-g-wodehouse/indiscretions-of-archie",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-indiscretions-of-archie-v1/p-g-wodehouse-indiscretions-of-archie.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "p-g-wodehouse-indiscretions-of-archie.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-indiscretions-of-archie-v1/p-g-wodehouse-indiscretions-of-archie.uk.epub",
+     "size": 788337
+    },
+    {
+     "ext": "md",
+     "name": "p-g-wodehouse-indiscretions-of-archie.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-indiscretions-of-archie-v1/p-g-wodehouse-indiscretions-of-archie.uk.md",
+     "size": 698193
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Нескромності Арчі» — це гумористичний роман, написаний на основі серії оповідань, що публікувалися в журналі «Стренд» між березнем 1920 і лютим 1921 року у Великій Британії та між травнем 1920 і лютим 1921 року в журналі «Космополітен» у Сполучених Штатах. Роман вперше вийшов друком у Великій Британії 14 лютого 1921 року у видавництві Herbert Jenkins, а в Сполучених Штатах — 15 липня 1921 року у видавництві George H. Doran.",
+    "Головний герой, Арчі, — це Арчібальд Моффем, схильний до промахів, але приємний англієць, який після закінчення Першої світової війни, в якій він відзначився, опинився в Нью-Йорку. Після стрімкого роману Арчі одружується з Люсіль, дочкою заможного власника готелю та колекціонера мистецтва Даніеля Брюстера. Багато наступних подій обертаються навколо спроб Арчі завоювати прихильність свого нового тестя."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "p-g-wodehouse-a-gentleman-of-leisure",
    "version": 1,
