@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "philip-k-dick-short-fiction",
-   "title": "Short Fiction",
-   "author": "Philip K. Dick",
-   "percent": 87
-  },
-  {
    "id": "pierre-joseph-proudhon-what-is-property-benjamin",
    "title": "What Is Property?",
    "author": "Pierre-Joseph Proudhon",
-   "percent": 73
+   "percent": 99
   },
   {
    "id": "pierre-souvestre-marcel-allain-fantomas-cranstou",
    "title": "Fantômas",
    "author": "Pierre Souvestre, Marcel Allain",
-   "percent": 53
+   "percent": 73
   },
   {
    "id": "plato-dialogues-benjamin-jowett",
    "title": "Dialogues",
    "author": "Plato",
-   "percent": 5
-  }
- ],
- "next": [
+   "percent": 8
+  },
   {
    "id": "procopius-the-secret-history-richard-atwater",
    "title": "The Secret History",
-   "author": "Procopius"
-  },
+   "author": "Procopius",
+   "percent": 4
+  }
+ ],
+ "next": [
   {
    "id": "r-a-lafferty-short-fiction",
    "title": "Short Fiction",
@@ -177,8 +172,13 @@
    "id": "richard-jefferies-greene-ferne-farm",
    "title": "Greene Ferne Farm",
    "author": "Richard Jefferies"
+  },
+  {
+   "id": "richard-jefferies-the-dewy-morn",
+   "title": "The Dewy Morn",
+   "author": "Richard Jefferies"
   }
  ],
- "waiting": 81,
- "generated_at": "2026-12-27T21:01:10+00:00"
+ "waiting": 80,
+ "generated_at": "2026-12-27T21:29:59+00:00"
 }
