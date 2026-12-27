@@ -8297,6 +8297,15 @@
   "review": true,
   "tag": "p-g-wodehouse-love-among-the-chickens-v1"
  },
+ "p-g-wodehouse-mike": {
+  "bytes": 3775242,
+  "chapters": 59,
+  "date": "2026-12-27",
+  "fingerprint": "c034c73c39e78d1e",
+  "rel": "p-g-wodehouse/mike",
+  "review": true,
+  "tag": "p-g-wodehouse-mike-v1"
+ },
  "p-g-wodehouse-mr-mulliner-stories": {
   "bytes": 1211100,
   "chapters": 9,
