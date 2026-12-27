@@ -6,33 +6,28 @@
    "id": "o-henry-short-fiction",
    "title": "Short Fiction",
    "author": "O. Henry",
-   "percent": 92
-  },
-  {
-   "id": "p-g-wodehouse-piccadilly-jim",
-   "title": "Piccadilly Jim",
-   "author": "P. G. Wodehouse",
-   "percent": 70
+   "percent": 96
   },
   {
    "id": "p-g-wodehouse-psmith-journalist",
    "title": "Psmith, Journalist",
    "author": "P. G. Wodehouse",
-   "percent": 28
+   "percent": 73
   },
   {
    "id": "p-g-wodehouse-right-ho-jeeves",
    "title": "Right Ho, Jeeves",
    "author": "P. G. Wodehouse",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 29
+  },
   {
    "id": "p-g-wodehouse-school-stories",
    "title": "School Stories",
-   "author": "P. G. Wodehouse"
-  },
+   "author": "P. G. Wodehouse",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "p-g-wodehouse-short-fiction",
    "title": "Short Fiction",
@@ -177,8 +172,13 @@
    "id": "pierre-joseph-proudhon-what-is-property-benjamin",
    "title": "What Is Property?",
    "author": "Pierre-Joseph Proudhon"
+  },
+  {
+   "id": "pierre-souvestre-marcel-allain-fantomas-cranstou",
+   "title": "Fantômas",
+   "author": "Pierre Souvestre, Marcel Allain"
   }
  ],
- "waiting": 113,
- "generated_at": "2026-12-27T05:55:48+00:00"
+ "waiting": 112,
+ "generated_at": "2026-12-27T06:38:38+00:00"
 }
