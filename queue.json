@@ -6,33 +6,28 @@
    "id": "p-g-wodehouse-short-fiction",
    "title": "Short Fiction",
    "author": "P. G. Wodehouse",
-   "percent": 56
-  },
-  {
-   "id": "p-g-wodehouse-the-coming-of-bill",
-   "title": "The Coming of Bill",
-   "author": "P. G. Wodehouse",
-   "percent": 73
+   "percent": 67
   },
   {
    "id": "p-g-wodehouse-the-head-of-kays",
    "title": "The Head of Kay’s",
    "author": "P. G. Wodehouse",
-   "percent": 2
+   "percent": 72
   },
   {
    "id": "p-g-wodehouse-the-little-nugget",
    "title": "The Little Nugget",
    "author": "P. G. Wodehouse",
+   "percent": 32
+  },
+  {
+   "id": "p-g-wodehouse-the-pothunters",
+   "title": "The Pothunters",
+   "author": "P. G. Wodehouse",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "p-g-wodehouse-the-pothunters",
-   "title": "The Pothunters",
-   "author": "P. G. Wodehouse"
-  },
   {
    "id": "p-g-wodehouse-the-small-bachelor",
    "title": "The Small Bachelor",
@@ -177,8 +172,13 @@
    "id": "r-austin-freeman-the-red-thumbmark",
    "title": "The Red Thumbmark",
    "author": "R. Austin Freeman"
+  },
+  {
+   "id": "r-d-blackmore-lorna-doone",
+   "title": "Lorna Doone",
+   "author": "R. D. Blackmore"
   }
  ],
- "waiting": 105,
- "generated_at": "2026-12-27T10:28:14+00:00"
+ "waiting": 104,
+ "generated_at": "2026-12-27T11:09:21+00:00"
 }
