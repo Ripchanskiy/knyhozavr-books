@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T11:09:00+00:00",
+ "generated_at": "2026-12-27T11:25:52+00:00",
  "books": [
+  {
+   "id": "p-g-wodehouse-the-head-of-kays",
+   "version": 1,
+   "tag": "p-g-wodehouse-the-head-of-kays-v1",
+   "fingerprint": "a5be41ef46c383b0",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/p-g-wodehouse-the-head-of-kays-v1",
+   "date": "2026-12-27T11:25:52Z",
+   "title": "Голова Кея",
+   "author": "П. Ґ. Вудгауз",
+   "original": "P. G. Wodehouse. The Head of Kay’s",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/p-g-wodehouse/the-head-of-kays",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-the-head-of-kays-v1/p-g-wodehouse-the-head-of-kays.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "p-g-wodehouse-the-head-of-kays.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-the-head-of-kays-v1/p-g-wodehouse-the-head-of-kays.uk.epub",
+     "size": 665549
+    },
+    {
+     "ext": "md",
+     "name": "p-g-wodehouse-the-head-of-kays.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-the-head-of-kays-v1/p-g-wodehouse-the-head-of-kays.uk.md",
+     "size": 425013
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Голова Кея» – це хроніка пригод двох хлопців, Фенна та Кеннеді, які змовилися замінити свого нечемного директора, містера Кея. По дорозі ці товариські хлопці беруть участь у матчах з крикету та регбі між пансіонами, музичному концерті, що пішов шкереберть, та інших пригодах у цій захопливій історії, яка досліджує життя та стосунки хлопців-пансіонерів.",
+    "Книга вперше публікувалася частинами в журналі «Капітан» з жовтня 1904 по березень 1905 року, а вже у 1905 році вийшла окремим виданням. Опублікована на початку його плідної кар’єри, це п’ята книга П. Ґ. Вудгауза."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "p-g-wodehouse-the-coming-of-bill",
    "version": 1,
