@@ -8630,6 +8630,15 @@
   "review": true,
   "tag": "pierre-joseph-proudhon-what-is-property-benjamin-v1"
  },
+ "procopius-the-secret-history-richard-atwater": {
+  "bytes": 1808415,
+  "chapters": 33,
+  "date": "2026-12-27",
+  "fingerprint": "96ea7cb3e2460159",
+  "rel": "procopius/the-secret-history",
+  "review": true,
+  "tag": "procopius-the-secret-history-richard-atwater-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
