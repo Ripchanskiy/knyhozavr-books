@@ -8270,6 +8270,15 @@
   "review": true,
   "tag": "p-g-wodehouse-indiscretions-of-archie-v1"
  },
+ "p-g-wodehouse-love-among-the-chickens": {
+  "bytes": 1648885,
+  "chapters": 24,
+  "date": "2026-12-27",
+  "fingerprint": "3971115707ffe4d5",
+  "rel": "p-g-wodehouse/love-among-the-chickens",
+  "review": true,
+  "tag": "p-g-wodehouse-love-among-the-chickens-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
