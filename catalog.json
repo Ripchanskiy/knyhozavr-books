@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T00:10:19+00:00",
+ "generated_at": "2026-12-27T01:06:44+00:00",
  "books": [
+  {
+   "id": "p-g-wodehouse-golf-stories",
+   "version": 1,
+   "tag": "p-g-wodehouse-golf-stories-v1",
+   "fingerprint": "10a6afd9b3f7c6b0",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/p-g-wodehouse-golf-stories-v1",
+   "date": "2026-12-27T01:06:44Z",
+   "title": "Історії про гольф",
+   "author": "П. Ґ. Вудгауз",
+   "original": "P. G. Wodehouse. Golf Stories",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/p-g-wodehouse/golf-stories",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-golf-stories-v1/p-g-wodehouse-golf-stories.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "p-g-wodehouse-golf-stories.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-golf-stories-v1/p-g-wodehouse-golf-stories.uk.epub",
+     "size": 754969
+    },
+    {
+     "ext": "md",
+     "name": "p-g-wodehouse-golf-stories.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-golf-stories-v1/p-g-wodehouse-golf-stories.uk.md",
+     "size": 1330381
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Короткі оповідання П. Ґ. Вудгауза часто розгортаються у салонах і міських будинках Англії, але він також писав про гольф, знову і знову повертаючись до одного зі своїх улюблених видів спорту.",
+    "На тлі унікального й часто химерного світу гольфу початку 1920-х років Вудгауз створив чудову збірку оповідань, що описують кохання та життя фанатів цього спорту. Починаючи приблизно з 1919 року, він регулярно писав ці гольф-історії для американських та англійських журналів і видав дві збірки: «Клацання Катберта» (1922) та «Серце дурника» (1926). Він продовжував писати гольф-історії до середини 1960-х років.",
+    "Більшість цих оповідань веде Найстаріший член, говіркий тип, який обрамлює більшість історій, заманюючи інших членів клубу вислухати його «слова мудрості».",
+    "Оповідання в цій збірці розташовані за датою їхньої першої публікації в журнальному форматі та переважно взяті з англійських видань — основна відмінність від американських видань полягає в назвах і розташуванні гольф-клубів."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "p-g-wodehouse-indiscretions-of-archie",
    "version": 1,
