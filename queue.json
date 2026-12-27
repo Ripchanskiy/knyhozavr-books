@@ -6,33 +6,28 @@
    "id": "o-henry-short-fiction",
    "title": "Short Fiction",
    "author": "O. Henry",
-   "percent": 71
+   "percent": 73
   },
   {
    "id": "p-g-wodehouse-jeeves-stories",
    "title": "Jeeves Stories",
    "author": "P. G. Wodehouse",
-   "percent": 60
+   "percent": 66
   },
   {
    "id": "p-g-wodehouse-leave-it-to-psmith",
    "title": "Leave It to Psmith",
    "author": "P. G. Wodehouse",
-   "percent": 84
+   "percent": 99
   },
-  {
-   "id": "p-g-wodehouse-love-among-the-chickens",
-   "title": "Love Among the Chickens",
-   "author": "P. G. Wodehouse",
-   "percent": 75
-  }
- ],
- "next": [
   {
    "id": "p-g-wodehouse-mike",
    "title": "Mike",
-   "author": "P. G. Wodehouse"
-  },
+   "author": "P. G. Wodehouse",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "p-g-wodehouse-mr-mulliner-stories",
    "title": "Mr. Mulliner Stories",
@@ -177,8 +172,13 @@
    "id": "philip-francis-nowlan-armageddon-2419-a-d",
    "title": "Armageddon 2419 A.D.",
    "author": "Philip Francis Nowlan"
+  },
+  {
+   "id": "philip-francis-nowlan-the-airlords-of-han",
+   "title": "The Airlords of Han",
+   "author": "Philip Francis Nowlan"
   }
  ],
- "waiting": 119,
- "generated_at": "2026-12-27T02:10:38+00:00"
+ "waiting": 118,
+ "generated_at": "2026-12-27T02:31:48+00:00"
 }
