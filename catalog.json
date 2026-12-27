@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T17:56:04+00:00",
+ "generated_at": "2026-12-27T17:58:53+00:00",
  "books": [
+  {
+   "id": "philip-francis-nowlan-the-airlords-of-han",
+   "version": 1,
+   "tag": "philip-francis-nowlan-the-airlords-of-han-v1",
+   "fingerprint": "9101a0e9a0219224",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/philip-francis-nowlan-the-airlords-of-han-v1",
+   "date": "2026-12-27T17:58:53Z",
+   "title": "Повітряні лорди Хану",
+   "author": "Філіп Френсіс Ноулан",
+   "original": "Philip Francis Nowlan. The Airlords of Han",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/philip-francis-nowlan/the-airlords-of-han",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/philip-francis-nowlan-the-airlords-of-han-v1/philip-francis-nowlan-the-airlords-of-han.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "philip-francis-nowlan-the-airlords-of-han.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/philip-francis-nowlan-the-airlords-of-han-v1/philip-francis-nowlan-the-airlords-of-han.uk.epub",
+     "size": 753098
+    },
+    {
+     "ext": "md",
+     "name": "philip-francis-nowlan-the-airlords-of-han.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/philip-francis-nowlan-the-airlords-of-han-v1/philip-francis-nowlan-the-airlords-of-han.uk.md",
+     "size": 310791
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Авіало́рди Ха́ну, продовження «Армаге́ддону 2419 року на́шої е́ри», продовжує приго́ди Ба́ка Ро́джерса, відо́мого героя науково-фантасти́чних при́год ранніх комі́ксів і радіопе́редач. Споча́тку надруко́вана в журна́лі «Amazing Stories» у 1929 ро́ці, у 1960-х ця нове́ла була пізніше об’єдна́на з оригіна́льним тво́ром На́улана і переви́дана під назвою «Армаге́ддон 2419 року на́шої е́ри».",
+    "У ній Бак Роджерс і його дружина, Вілма Дірінг, очолюють американців у вирішальній битві зі злою імперією Хан. Розповідь відображає поширений на час написання погляд на «жовту небезпеку» і успішно передбачає багато майбутніх технологій, зокрема, базуки, прилади нічного бачення та парашутисти."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "philip-francis-nowlan-armageddon-2419-a-d",
    "version": 1,
