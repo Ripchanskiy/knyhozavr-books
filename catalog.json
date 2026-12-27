@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T13:10:44+00:00",
+ "generated_at": "2026-12-27T13:37:29+00:00",
  "books": [
+  {
+   "id": "p-g-wodehouse-the-white-feather",
+   "version": 1,
+   "tag": "p-g-wodehouse-the-white-feather-v1",
+   "fingerprint": "f52034f5fe37685e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/p-g-wodehouse-the-white-feather-v1",
+   "date": "2026-12-27T13:37:28Z",
+   "title": "Біле перо",
+   "author": "П. Ґ. Вудгауз",
+   "original": "P. G. Wodehouse. The White Feather",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/p-g-wodehouse/the-white-feather",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-the-white-feather-v1/p-g-wodehouse-the-white-feather.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "p-g-wodehouse-the-white-feather.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-the-white-feather-v1/p-g-wodehouse-the-white-feather.uk.epub",
+     "size": 581941
+    },
+    {
+     "ext": "md",
+     "name": "p-g-wodehouse-the-white-feather.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-the-white-feather-v1/p-g-wodehouse-the-white-feather.uk.md",
+     "size": 427554
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Шин — тихий, непримітний учень, чиє становище в соціальній ієрархії школи безповоротно погіршується, коли він скоює гріх малодушності: тікає з бійки між деякими однокласниками та групою місцевих хлопців. Це рішення призводить до того, що його швидко й суворо відкидає шкільна спільнота. Зіткнувшись із цим презирством, Шин мусить знайти спосіб відновити свою честь.",
+    "Спочатку публікований у журналі «The Captain» з 1905 по 1906 рік, «Біле перо» — один із перших романів П. Ґ. Вудгауза. Вудгауз, знаний своїм дотепністю, гумором і захопливим оповіданням, згодом став одним із найулюбленіших англійських авторів XX століття."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "p-g-wodehouse-short-fiction",
    "version": 1,
