@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "p-g-wodehouse-school-stories",
-   "title": "School Stories",
-   "author": "P. G. Wodehouse",
-   "percent": 89
-  },
-  {
    "id": "p-g-wodehouse-short-fiction",
    "title": "Short Fiction",
    "author": "P. G. Wodehouse",
-   "percent": 22
+   "percent": 26
   },
   {
    "id": "p-g-wodehouse-something-new",
    "title": "Something New",
    "author": "P. G. Wodehouse",
-   "percent": 59
+   "percent": 70
   },
   {
    "id": "p-g-wodehouse-the-adventures-of-sally",
    "title": "The Adventures of Sally",
    "author": "P. G. Wodehouse",
+   "percent": 11
+  },
+  {
+   "id": "p-g-wodehouse-the-coming-of-bill",
+   "title": "The Coming of Bill",
+   "author": "P. G. Wodehouse",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "p-g-wodehouse-the-coming-of-bill",
-   "title": "The Coming of Bill",
-   "author": "P. G. Wodehouse"
-  },
   {
    "id": "p-g-wodehouse-the-gold-bat",
    "title": "The Gold Bat",
@@ -177,8 +172,13 @@
    "id": "r-a-lafferty-short-fiction",
    "title": "Short Fiction",
    "author": "R. A. Lafferty"
+  },
+  {
+   "id": "r-austin-freeman-the-darblay-mystery",
+   "title": "The D’Arblay Mystery",
+   "author": "R. Austin Freeman"
   }
  ],
- "waiting": 109,
- "generated_at": "2026-12-27T08:25:21+00:00"
+ "waiting": 108,
+ "generated_at": "2026-12-27T08:38:26+00:00"
 }
