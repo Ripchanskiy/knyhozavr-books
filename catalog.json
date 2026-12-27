@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T11:25:52+00:00",
+ "generated_at": "2026-12-27T12:18:35+00:00",
  "books": [
+  {
+   "id": "p-g-wodehouse-the-pothunters",
+   "version": 1,
+   "tag": "p-g-wodehouse-the-pothunters-v1",
+   "fingerprint": "3c7fba223aebe821",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/p-g-wodehouse-the-pothunters-v1",
+   "date": "2026-12-27T12:18:35Z",
+   "title": "Мисливці за горщиками",
+   "author": "П. Ґ. Вудгауз",
+   "original": "P. G. Wodehouse. The Pothunters",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/p-g-wodehouse/the-pothunters",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-the-pothunters-v1/p-g-wodehouse-the-pothunters.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "p-g-wodehouse-the-pothunters.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-the-pothunters-v1/p-g-wodehouse-the-pothunters.uk.epub",
+     "size": 654787
+    },
+    {
+     "ext": "md",
+     "name": "p-g-wodehouse-the-pothunters.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-the-pothunters-v1/p-g-wodehouse-the-pothunters.uk.md",
+     "size": 394720
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У своєму першому романі П. Ґ. Вудгаус дає зазирнути в замкнутий світ англійської приватної школи, яку сколихнула нещодавня крадіжка її найцінніших спортивних трофеїв («горщиків») з павільйону для крикету. Спочатку надто ревний викладач несправедливо звинувачує одного з учнів, якому якраз потрібні гроші, щоб сплатити борг за картярську гру, що він винен братові. Але завдяки інспекторові Скотланд-Ярду, якого спеціально викликали для розслідування цієї справи, хлопця виправдовують, і його перспективна кар’єра серед еліти залишається неушкодженою.",
+    "По ходу розповіді Вудгаус малює замальовки з повсякденного життя різних хлопців: від того, як вони дають раду дивацтвам однокласників, до збирання пташиних яєць і таємного куріння в сусідньому лісі, намагаючись уникнути лісників, до випуску підпільного журналу, щоб зібрати необхідні кошти. У всьому цьому хлопці, разом зі своїм директором, поводяться з дотепністю та витонченістю. Відповідно до світогляду, згідно з яким «чоловік передусім має бути спортсменом», спортивні змагання відіграють важливу роль: хлопець піднімається з підлоги, щоб здобути несподіваний нокаут, а інший благородно приймає свою поразку в останню секунду на фінішній прямій."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "p-g-wodehouse-the-head-of-kays",
    "version": 1,
