@@ -6,25 +6,25 @@
    "id": "philip-k-dick-short-fiction",
    "title": "Short Fiction",
    "author": "Philip K. Dick",
-   "percent": 57
+   "percent": 87
   },
   {
    "id": "pierre-joseph-proudhon-what-is-property-benjamin",
    "title": "What Is Property?",
    "author": "Pierre-Joseph Proudhon",
-   "percent": 10
+   "percent": 73
   },
   {
    "id": "pierre-souvestre-marcel-allain-fantomas-cranstou",
    "title": "Fantômas",
    "author": "Pierre Souvestre, Marcel Allain",
-   "percent": 8
+   "percent": 53
   },
   {
    "id": "plato-dialogues-benjamin-jowett",
    "title": "Dialogues",
    "author": "Plato",
-   "percent": 0
+   "percent": 5
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 81,
- "generated_at": "2026-12-27T19:57:15+00:00"
+ "generated_at": "2026-12-27T21:01:10+00:00"
 }
