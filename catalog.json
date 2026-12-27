@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T22:39:04+00:00",
+ "generated_at": "2026-12-27T23:22:22+00:00",
  "books": [
+  {
+   "id": "r-austin-freeman-the-darblay-mystery",
+   "version": 1,
+   "tag": "r-austin-freeman-the-darblay-mystery-v1",
+   "fingerprint": "7967745690e719f8",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/r-austin-freeman-the-darblay-mystery-v1",
+   "date": "2026-12-27T23:22:22Z",
+   "title": "Таємниця Д’Арблея",
+   "author": "Р. Остін Фрімен",
+   "original": "R. Austin Freeman. The D’Arblay Mystery",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/r-austin-freeman/the-darblay-mystery",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/r-austin-freeman-the-darblay-mystery-v1/r-austin-freeman-the-darblay-mystery.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "r-austin-freeman-the-darblay-mystery.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/r-austin-freeman-the-darblay-mystery-v1/r-austin-freeman-the-darblay-mystery.uk.epub",
+     "size": 582286
+    },
+    {
+     "ext": "md",
+     "name": "r-austin-freeman-the-darblay-mystery.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/r-austin-freeman-the-darblay-mystery-v1/r-austin-freeman-the-darblay-mystery.uk.md",
+     "size": 766904
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Збираючи зразки води зі ставка одного раннього ранку, новоспечений лікар Стівен Ґрей випадково натрапляє на мертве тіло в Королівському лісі. Тіло виявляється тілом художника, Юліуса Д’Арбле. За допомогою відомого судового медика доктора Джона Торндайка та доньки Д’Арбле, Меріон, Ґрей опиняється втягнутим у змову, яка випробує його кмітливість, наразить на небезпеку його життя, і, можливо, навіть приведе до кохання.",
+    "Хоча розповідь ведеться від імені старанного молодого лікаря Стівена Ґрея, таємницю справи Д’Арбле розкриває відомий судовий вчений доктор Джон Торндайк, головний герой двадцяти одного роману та численних оповідань Р. Остіна Фрімена."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "r-a-lafferty-short-fiction",
    "version": 1,
