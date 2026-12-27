@@ -8657,6 +8657,15 @@
   "review": true,
   "tag": "r-a-lafferty-short-fiction-v1"
  },
+ "r-austin-freeman-the-darblay-mystery": {
+  "bytes": 1940607,
+  "chapters": 19,
+  "date": "2026-12-27",
+  "fingerprint": "7967745690e719f8",
+  "rel": "r-austin-freeman/the-darblay-mystery",
+  "review": true,
+  "tag": "r-austin-freeman-the-darblay-mystery-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
