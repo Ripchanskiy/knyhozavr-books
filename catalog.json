@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T16:28:07+00:00",
+ "generated_at": "2026-12-27T16:41:05+00:00",
  "books": [
+  {
+   "id": "p-t-barnum-struggles-and-triumphs",
+   "version": 1,
+   "tag": "p-t-barnum-struggles-and-triumphs-v1",
+   "fingerprint": "040d47870664196a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/p-t-barnum-struggles-and-triumphs-v1",
+   "date": "2026-12-27T16:41:04Z",
+   "title": "Злети і падіння",
+   "author": "П. Т. Барнум",
+   "original": "P. T. Barnum. Struggles and Triumphs",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/p-t-barnum/struggles-and-triumphs",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-t-barnum-struggles-and-triumphs-v1/p-t-barnum-struggles-and-triumphs.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "p-t-barnum-struggles-and-triumphs.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-t-barnum-struggles-and-triumphs-v1/p-t-barnum-struggles-and-triumphs.uk.epub",
+     "size": 1347788
+    },
+    {
+     "ext": "md",
+     "name": "p-t-barnum-struggles-and-triumphs.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-t-barnum-struggles-and-triumphs-v1/p-t-barnum-struggles-and-triumphs.uk.md",
+     "size": 2411027
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Боротьба і тріумфи — автобіографія П. Т. Барнума, знаменитого американського шоумена. Хоча вона має підзаголовок «Сорок років спогадів», вона охоплює період понад 60 років, від його народження в 1810 році до пізніх років його кар’єри в 1870-х.",
+    "Барнум має захопливий стиль, і його автобіографія переповнена багатьма кумедними та цікавими випадками, коли він розповідає, як навчився заробляти гроші, розважаючи публіку через цирки, «виставки потвор», театральні вистави, концертні тури тощо. По дорозі він наживає вражаючі статки, щоб потім втратити все через шахрайську спекуляцію, в яку його втягнули. Тоді він починає знову, виплачує борги та наживає ще більший статок. Хоча його часто називали «шарлатаном» або «звичайним пройдисвітом», очевидно, що більшість його сучасників-американців ставилися до нього з прихильністю.",
+    "Проте сучасних читачів може обурити доволі легковажне ставлення Барнума до тварин, які перебували під його опікою в різних звіринцях та акваріумах, що він створив, і засмутити деталі про те, як вони гинули в численних пожежах, які знищували Музеї Барнума.",
+    "Також великий інтерес викликають філантропічні починання Барнума: лекції про тверезість; підтримка рівноправ’я негрів; і фінансування розвитку міст."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "paul-laurence-dunbar-the-sport-of-the-gods",
    "version": 1,
