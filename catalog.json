@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T16:14:06+00:00",
+ "generated_at": "2026-12-27T16:28:07+00:00",
  "books": [
+  {
+   "id": "paul-laurence-dunbar-the-sport-of-the-gods",
+   "version": 1,
+   "tag": "paul-laurence-dunbar-the-sport-of-the-gods-v1",
+   "fingerprint": "4f262b2e18f16780",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/paul-laurence-dunbar-the-sport-of-the-gods-v1",
+   "date": "2026-12-27T16:28:07Z",
+   "title": "Спорт богів",
+   "author": "Пол Лоренс Данбар",
+   "original": "Paul Laurence Dunbar. The Sport of the Gods",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/paul-laurence-dunbar/the-sport-of-the-gods",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/paul-laurence-dunbar-the-sport-of-the-gods-v1/paul-laurence-dunbar-the-sport-of-the-gods.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "paul-laurence-dunbar-the-sport-of-the-gods.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/paul-laurence-dunbar-the-sport-of-the-gods-v1/paul-laurence-dunbar-the-sport-of-the-gods.uk.epub",
+     "size": 586551
+    },
+    {
+     "ext": "md",
+     "name": "paul-laurence-dunbar-the-sport-of-the-gods.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/paul-laurence-dunbar-the-sport-of-the-gods-v1/paul-laurence-dunbar-the-sport-of-the-gods.uk.md",
+     "size": 382716
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Спорт богів — це роман, дія якого розгортається у Сполучених Штатах наприкінці дев’ятнадцятого століття. У ньому йдеться про поневіряння родини Оклі, афроамериканської сім’ї з чотирьох осіб, які намагаються вижити та зберегти свою гідність у південному містечку, а потім у Нью-Йорку. Упередження, провінційність і спокуси беруть своє, а система правосуддя завжди готова схопити невдах.",
+    "Це був останній роман Пола Лоуренса Данбара, який спочатку вийшов у травневому номері журналу «Ліппінкотс манслі меґезін» за 1901 рік. У 1902 році видавництво «Додд, Мід енд Ко.» опублікувало його у вигляді книги."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "paul-dukes-red-dusk-and-the-morrow",
    "version": 1,
