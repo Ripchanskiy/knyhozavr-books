@@ -15,24 +15,19 @@
    "percent": 67
   },
   {
-   "id": "p-g-wodehouse-leave-it-to-psmith",
-   "title": "Leave It to Psmith",
-   "author": "P. G. Wodehouse",
-   "percent": 99
-  },
-  {
    "id": "p-g-wodehouse-mike",
    "title": "Mike",
+   "author": "P. G. Wodehouse",
+   "percent": 1
+  },
+  {
+   "id": "p-g-wodehouse-mr-mulliner-stories",
+   "title": "Mr. Mulliner Stories",
    "author": "P. G. Wodehouse",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "p-g-wodehouse-mr-mulliner-stories",
-   "title": "Mr. Mulliner Stories",
-   "author": "P. G. Wodehouse"
-  },
   {
    "id": "p-g-wodehouse-piccadilly-jim",
    "title": "Piccadilly Jim",
@@ -177,8 +172,13 @@
    "id": "philip-francis-nowlan-the-airlords-of-han",
    "title": "The Airlords of Han",
    "author": "Philip Francis Nowlan"
+  },
+  {
+   "id": "philip-gibbs-now-it-can-be-told",
+   "title": "Now It Can Be Told",
+   "author": "Philip Gibbs"
   }
  ],
- "waiting": 118,
- "generated_at": "2026-12-27T02:32:18+00:00"
+ "waiting": 117,
+ "generated_at": "2026-12-27T02:33:50+00:00"
 }
