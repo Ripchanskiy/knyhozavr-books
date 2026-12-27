@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T14:28:55+00:00",
+ "generated_at": "2026-12-27T14:57:54+00:00",
  "books": [
+  {
+   "id": "p-g-wodehouse-uneasy-money",
+   "version": 1,
+   "tag": "p-g-wodehouse-uneasy-money-v1",
+   "fingerprint": "2fcfc8e0dffbe7f0",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/p-g-wodehouse-uneasy-money-v1",
+   "date": "2026-12-27T14:57:53Z",
+   "title": "Непрості гроші",
+   "author": "П. Ґ. Вудгауз",
+   "original": "P. G. Wodehouse. Uneasy Money",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман",
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/p-g-wodehouse/uneasy-money",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-uneasy-money-v1/p-g-wodehouse-uneasy-money.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "p-g-wodehouse-uneasy-money.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-uneasy-money-v1/p-g-wodehouse-uneasy-money.uk.epub",
+     "size": 638553
+    },
+    {
+     "ext": "md",
+     "name": "p-g-wodehouse-uneasy-money.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-uneasy-money-v1/p-g-wodehouse-uneasy-money.uk.md",
+     "size": 656146
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Привітний і поважний, лорд Доліш — другий найбідніший пер Англії, який живе на доходи секретаря клубу. Його прекрасна наречена Клер Фенвік не погодиться вийти за нього заміж, доки він не розбагатіє, тому він розробляє плани поїздки до Нью-Йорка, щоб заробити статки. Коли він несподівано успадковує гроші, він намагається віддати їх тому, кого вважає більш гідним. Однак це виявляється складнішим, ніж він очікував.",
+    "Сер Пелем Ґренвіль Вудгауз був англійським письменником і одним із найпопулярніших гумористів двадцятого століття. Після закінчення школи він працював у банку, але не любив цю роботу і почав писати у вільний час. На початку творчості він здебільшого писав шкільні історії, але згодом перейшов до написання комічної прози, створивши кількох постійних персонажів, які з роками стали знайомі публіці, таких як Берті Вустер і Джівс."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "p-t-barnum-the-art-of-money-getting",
    "version": 1,
