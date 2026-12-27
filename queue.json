@@ -6,33 +6,28 @@
    "id": "p-g-wodehouse-short-fiction",
    "title": "Short Fiction",
    "author": "P. G. Wodehouse",
-   "percent": 86
-  },
-  {
-   "id": "p-g-wodehouse-the-little-nugget",
-   "title": "The Little Nugget",
-   "author": "P. G. Wodehouse",
-   "percent": 85
+   "percent": 91
   },
   {
    "id": "p-g-wodehouse-the-small-bachelor",
    "title": "The Small Bachelor",
    "author": "P. G. Wodehouse",
-   "percent": 31
+   "percent": 43
   },
   {
    "id": "p-g-wodehouse-the-white-feather",
    "title": "The White Feather",
    "author": "P. G. Wodehouse",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 26
+  },
   {
    "id": "p-g-wodehouse-ukridge-stories",
    "title": "Ukridge Stories",
-   "author": "P. G. Wodehouse"
-  },
+   "author": "P. G. Wodehouse",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "p-g-wodehouse-uneasy-money",
    "title": "Uneasy Money",
@@ -177,8 +172,13 @@
    "id": "r-h-tawney-religion-and-the-rise-of-capitalism",
    "title": "Religion and the Rise of Capitalism",
    "author": "R. H. Tawney"
+  },
+  {
+   "id": "r-h-tawney-the-acquisitive-society",
+   "title": "The Acquisitive Society",
+   "author": "R. H. Tawney"
   }
  ],
- "waiting": 102,
- "generated_at": "2026-12-27T12:18:56+00:00"
+ "waiting": 101,
+ "generated_at": "2026-12-27T12:39:14+00:00"
 }
