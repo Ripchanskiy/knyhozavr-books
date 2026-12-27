@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T08:38:08+00:00",
+ "generated_at": "2026-12-27T09:13:41+00:00",
  "books": [
+  {
+   "id": "p-g-wodehouse-something-new",
+   "version": 1,
+   "tag": "p-g-wodehouse-something-new-v1",
+   "fingerprint": "655a05a9cc1d59ea",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/p-g-wodehouse-something-new-v1",
+   "date": "2026-12-27T09:13:41Z",
+   "title": "Щось нове",
+   "author": "П. Ґ. Вудгауз",
+   "original": "P. G. Wodehouse. Something New",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/p-g-wodehouse/something-new",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-something-new-v1/p-g-wodehouse-something-new.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "p-g-wodehouse-something-new.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-something-new-v1/p-g-wodehouse-something-new.uk.epub",
+     "size": 705006
+    },
+    {
+     "ext": "md",
+     "name": "p-g-wodehouse-something-new.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-something-new-v1/p-g-wodehouse-something-new.uk.md",
+     "size": 714546
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Щось нове» — це перший роман, який започаткував відому «Сагу про замок Бландінгс» Пелема Вудгауса, і був опублікований у Сполучених Штатах 1915 року. Двоє американців, Еш Марсон і Джоан Валентайн, намагаються повернути скарабея, викраденого в американського мільйонера забудькуватим лордом Емсвортом. Марсон і Валентайн невдовзі опиняються в ролі служників, намагаючись уникнути невсипущого Бакстера.",
+    "Спочатку історія була опублікована частинами в журналі Saturday Evening Post під назвою «Щось свіже» 1915 року. Вона представила персонажів, які згодом стали постійними героями «Саги про замок Бландінгс»: лорда Емсворта, Фредді Тріпвуда, Руперта Бакстера та Себастіана Біча."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "p-g-wodehouse-school-stories",
    "version": 1,
