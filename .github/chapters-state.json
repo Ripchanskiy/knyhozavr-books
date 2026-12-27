@@ -8459,6 +8459,15 @@
   "review": true,
   "tag": "p-g-wodehouse-the-white-feather-v1"
  },
+ "p-g-wodehouse-uneasy-money": {
+  "bytes": 1978332,
+  "chapters": 25,
+  "date": "2026-12-27",
+  "fingerprint": "2fcfc8e0dffbe7f0",
+  "rel": "p-g-wodehouse/uneasy-money",
+  "review": true,
+  "tag": "p-g-wodehouse-uneasy-money-v1"
+ },
  "p-t-barnum-the-art-of-money-getting": {
   "bytes": 282678,
   "chapters": 2,
