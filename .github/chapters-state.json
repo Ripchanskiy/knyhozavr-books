@@ -8369,6 +8369,15 @@
   "review": true,
   "tag": "p-g-wodehouse-school-stories-v1"
  },
+ "p-g-wodehouse-short-fiction": {
+  "bytes": 4860951,
+  "chapters": 40,
+  "date": "2026-12-27",
+  "fingerprint": "77a7a28881f90366",
+  "rel": "p-g-wodehouse/short-fiction",
+  "review": true,
+  "tag": "p-g-wodehouse-short-fiction-v1"
+ },
  "p-g-wodehouse-something-new": {
   "bytes": 1636148,
   "chapters": 12,
