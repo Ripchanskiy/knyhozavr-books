@@ -8369,6 +8369,15 @@
   "review": true,
   "tag": "p-g-wodehouse-school-stories-v1"
  },
+ "p-g-wodehouse-something-new": {
+  "bytes": 1636148,
+  "chapters": 12,
+  "date": "2026-12-27",
+  "fingerprint": "655a05a9cc1d59ea",
+  "rel": "p-g-wodehouse/something-new",
+  "review": true,
+  "tag": "p-g-wodehouse-something-new-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
