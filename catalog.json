@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T04:16:17+00:00",
+ "generated_at": "2026-12-27T04:16:41+00:00",
  "books": [
+  {
+   "id": "p-g-wodehouse-jeeves-stories",
+   "version": 1,
+   "tag": "p-g-wodehouse-jeeves-stories-v1",
+   "fingerprint": "6767fc717961c6ec",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/p-g-wodehouse-jeeves-stories-v1",
+   "date": "2026-12-27T04:16:40Z",
+   "title": "Оповідання про Джівса",
+   "author": "П. Ґ. Вудгауз",
+   "original": "P. G. Wodehouse. Jeeves Stories",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор",
+    "Оповідання"
+   ],
+   "source": "https://standardebooks.org/ebooks/p-g-wodehouse/jeeves-stories",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-jeeves-stories-v1/p-g-wodehouse-jeeves-stories.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "p-g-wodehouse-jeeves-stories.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-jeeves-stories-v1/p-g-wodehouse-jeeves-stories.uk.epub",
+     "size": 714286
+    },
+    {
+     "ext": "md",
+     "name": "p-g-wodehouse-jeeves-stories.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-jeeves-stories-v1/p-g-wodehouse-jeeves-stories.uk.md",
+     "size": 1554480
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Історії про Джівса» – це збірка гумористичних оповідань П. Ґ. Вудгауса, у яких фігурують пригоди його найвідоміших персонажів, Джівса та Вустера. Вустер – заможний і ледачий молодий англійський джентльмен міжвоєнного періоду. Джівс – його надзвичайно компетентний камердинер, чиє ім’я відтоді стало синонімом бездоганного обслуговування. Оповідання розповідають про блукання Вустера Лондоном, Англією та через Атлантику до Нью-Йорка, а Джівс слідує за ним і намагається підтримувати належний вигляд і поведінку свого роботодавця. По дорозі Джівсу якимось чином також доводиться витягувати Вустера та його друзів із різних халеп і дурниць, у які вони потрапляють.",
+    "Вперше опубліковані ще у 1915 році, ці оповідання з’явилися по обидва боки Атлантики у таких виданнях, як «The Saturday Evening Post» і «The Strand Magazine». Пізніше їх зібрали у книги або переробили в романи. Хоча лише менше ніж 50 з понад 300 коротких оповідань Вудгауса присвячені Джівсу та Вустеру, вони залишаються його найвідомішими персонажами. Їх копіювали, наслідували та представляли у незліченних інтерпретаціях та адаптаціях. Через століття ці історії все ще такі ж дотепні та розважальні, як і тоді, коли їх було вперше опубліковано."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "p-g-wodehouse-mr-mulliner-stories",
    "version": 1,
