@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T02:33:32+00:00",
+ "generated_at": "2026-12-27T04:16:17+00:00",
  "books": [
+  {
+   "id": "p-g-wodehouse-mr-mulliner-stories",
+   "version": 1,
+   "tag": "p-g-wodehouse-mr-mulliner-stories-v1",
+   "fingerprint": "e73a04ace7cc1efc",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/p-g-wodehouse-mr-mulliner-stories-v1",
+   "date": "2026-12-27T04:16:17Z",
+   "title": "Оповідання містера Малінера",
+   "author": "П. Ґ. Вудгауз",
+   "original": "P. G. Wodehouse. Mr. Mulliner Stories",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор",
+    "Оповідання"
+   ],
+   "source": "https://standardebooks.org/ebooks/p-g-wodehouse/mr-mulliner-stories",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-mr-mulliner-stories-v1/p-g-wodehouse-mr-mulliner-stories.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "p-g-wodehouse-mr-mulliner-stories.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-mr-mulliner-stories-v1/p-g-wodehouse-mr-mulliner-stories.uk.epub",
+     "size": 548871
+    },
+    {
+     "ext": "md",
+     "name": "p-g-wodehouse-mr-mulliner-stories.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-mr-mulliner-stories-v1/p-g-wodehouse-mr-mulliner-stories.uk.md",
+     "size": 516763
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Ексцентричний і дотепний містер Маллінер завжди готовий розповісти історію своїм охочим слухачам у пабі «Прихисток рибалки». Він майстерний оповідач, і, в найкращих традиціях рибалок усього світу, його історії — справжнісінькі вигадки, кожна з яких розповідає про його славетних — і часом дивакуватих — родичів. Усі Маллінери — до єдиного — дотепні, талановиті та незворушні, і все ж вони постійно потрапляють у такі халепи, які міг створити тільки П. Ґ. Вудгауз.",
+    "Ця збірка містить усі історії про містера Маллінера, що перебувають у суспільному надбанні США."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "p-g-wodehouse-leave-it-to-psmith",
    "version": 1,
