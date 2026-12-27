@@ -6,33 +6,28 @@
    "id": "p-g-wodehouse-ukridge-stories",
    "title": "Ukridge Stories",
    "author": "P. G. Wodehouse",
-   "percent": 57
+   "percent": 63
   },
   {
    "id": "p-g-wodehouse-uneasy-money",
    "title": "Uneasy Money",
    "author": "P. G. Wodehouse",
-   "percent": 64
+   "percent": 73
   },
   {
    "id": "p-t-barnum-struggles-and-triumphs",
    "title": "Struggles and Triumphs",
    "author": "P. T. Barnum",
-   "percent": 23
+   "percent": 28
   },
-  {
-   "id": "p-t-barnum-the-art-of-money-getting",
-   "title": "The Art of Money Getting",
-   "author": "P. T. Barnum",
-   "percent": 6
-  }
- ],
- "next": [
   {
    "id": "p-t-barnum-the-humbugs-of-the-world",
    "title": "The Humbugs of the World",
-   "author": "P. T. Barnum"
-  },
+   "author": "P. T. Barnum",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "paul-dukes-red-dusk-and-the-morrow",
    "title": "Red Dusk and the Morrow",
@@ -177,8 +172,13 @@
    "id": "rabindranath-tagore-the-home-and-the-world-suren",
    "title": "The Home and the World",
    "author": "Rabindranath Tagore"
+  },
+  {
+   "id": "radclyffe-hall-adams-breed",
+   "title": "Adam’s Breed",
+   "author": "Radclyffe Hall"
   }
  ],
- "waiting": 98,
- "generated_at": "2026-12-27T14:18:38+00:00"
+ "waiting": 97,
+ "generated_at": "2026-12-27T14:29:14+00:00"
 }
