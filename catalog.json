@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T05:55:29+00:00",
+ "generated_at": "2026-12-27T06:38:19+00:00",
  "books": [
+  {
+   "id": "p-g-wodehouse-piccadilly-jim",
+   "version": 1,
+   "tag": "p-g-wodehouse-piccadilly-jim-v1",
+   "fingerprint": "c48d4ba8d389da26",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/p-g-wodehouse-piccadilly-jim-v1",
+   "date": "2026-12-27T06:38:19Z",
+   "title": "Пікаділлі Джим",
+   "author": "П. Ґ. Вудгауз",
+   "original": "P. G. Wodehouse. Piccadilly Jim",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/p-g-wodehouse/piccadilly-jim",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-piccadilly-jim-v1/p-g-wodehouse-piccadilly-jim.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "p-g-wodehouse-piccadilly-jim.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-piccadilly-jim-v1/p-g-wodehouse-piccadilly-jim.uk.epub",
+     "size": 627052
+    },
+    {
+     "ext": "md",
+     "name": "p-g-wodehouse-piccadilly-jim.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-piccadilly-jim-v1/p-g-wodehouse-piccadilly-jim.uk.md",
+     "size": 769768
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Пікаділлі Джим» П. Ґ. Вудгауза вперше був опублікований 24 лютого 1917 року видавництвом Dodd, Mead and Company в Нью-Йорку. Згодом його видали в Лондоні в травні 1918 року Гербертом Дженкінсом. Книга базується на історії, яка спочатку публікувалася в Saturday Evening Post з 16 вересня по 11 листопада 1916 року. У книзі Джиммі Крокер, також відомий як «Пікаділлі Джим», намагається втекти від своєї дедалі гіршої репутації, повернувшись до Нью-Йорка з Лондона. Дорогою він зустрічає та закохується в Анну Честер і погоджується допомогти їй викрасти її кузена Оґдена заради його ж блага. Їхні плани йдуть шкереберть і стають дедалі заплутанішими через самозванців, вибухівку та наполегливого детектива."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "p-g-wodehouse-mike",
    "version": 1,
