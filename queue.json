@@ -6,25 +6,25 @@
    "id": "philip-gibbs-now-it-can-be-told",
    "title": "Now It Can Be Told",
    "author": "Philip Gibbs",
-   "percent": 21
+   "percent": 66
   },
   {
    "id": "philip-k-dick-short-fiction",
    "title": "Short Fiction",
    "author": "Philip K. Dick",
-   "percent": 4
+   "percent": 32
   },
   {
    "id": "philip-macdonald-the-rasp",
    "title": "The Rasp",
    "author": "Philip MacDonald",
-   "percent": 5
+   "percent": 63
   },
   {
    "id": "philip-wylie-gladiator",
    "title": "Gladiator",
    "author": "Philip Wylie",
-   "percent": 1
+   "percent": 61
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 84,
- "generated_at": "2026-12-27T18:03:47+00:00"
+ "generated_at": "2026-12-27T19:06:06+00:00"
 }
