@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T12:18:35+00:00",
+ "generated_at": "2026-12-27T12:38:45+00:00",
  "books": [
+  {
+   "id": "p-g-wodehouse-the-little-nugget",
+   "version": 1,
+   "tag": "p-g-wodehouse-the-little-nugget-v1",
+   "fingerprint": "70e4353163839008",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/p-g-wodehouse-the-little-nugget-v1",
+   "date": "2026-12-27T12:38:45Z",
+   "title": "Маленький Самородок",
+   "author": "П. Ґ. Вудгауз",
+   "original": "P. G. Wodehouse. The Little Nugget",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/p-g-wodehouse/the-little-nugget",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-the-little-nugget-v1/p-g-wodehouse-the-little-nugget.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "p-g-wodehouse-the-little-nugget.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-the-little-nugget-v1/p-g-wodehouse-the-little-nugget.uk.epub",
+     "size": 722068
+    },
+    {
+     "ext": "md",
+     "name": "p-g-wodehouse-the-little-nugget.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-the-little-nugget-v1/p-g-wodehouse-the-little-nugget.uk.md",
+     "size": 671753
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Після розбитого серця від раптового від’їзду колишньої нареченої, молодий і незалежно заможний англієць Пітер Бернс вважає, що влаштовує своє життя, зробивши пропозицію соціально амбітній Синтії Драсіліс. Але майже одразу він змушений доводити свою відданість цьому шлюбу, плануючи викрадення запального, невпинно палючого Огдена Форда, відомого як «Маленький Самородок» серед викрадачів, — сина патронеси та благодійниці Синтії, Нести Форд, і американського бізнес-магната.",
+    "Після того як перша спроба Синтії повернути Огдена матері зривається підручними його батька, Пітер вирішує, що його найкращий шанс на успіх — влаштуватися вчителем у школу-інтернат, де навчається хлопчик. Він знає, що там йому доведеться спочатку завадити вуличним бандитам із Боуері Баку Мак-Гіннісу та красномовному шахраєві Гладкому Сему Фішеру викрасти Самородка, але він і гадки не має, наскільки глибоко його власне недавнє минуле та впертість Огдена заплутають його плани.",
+    "Разом із романом «Прихід Білла», написаним приблизно в той самий час, це один із небагатьох негумористичних романів Вудгауса, створений для публікації в журналі на прохання редактора журналу «Мансі» Боба Девіса та вперше опублікований там під назвою «Вісімнадцяти-каратний малюк»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "p-g-wodehouse-the-pothunters",
    "version": 1,
