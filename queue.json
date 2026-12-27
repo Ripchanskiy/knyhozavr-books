@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "pierre-souvestre-marcel-allain-fantomas-cranstou",
-   "title": "Fantômas",
-   "author": "Pierre Souvestre, Marcel Allain",
-   "percent": 92
-  },
-  {
    "id": "plato-dialogues-benjamin-jowett",
    "title": "Dialogues",
    "author": "Plato",
-   "percent": 10
+   "percent": 11
   },
   {
    "id": "r-a-lafferty-short-fiction",
    "title": "Short Fiction",
    "author": "R. A. Lafferty",
-   "percent": 38
+   "percent": 55
   },
   {
    "id": "r-austin-freeman-the-darblay-mystery",
    "title": "The D’Arblay Mystery",
    "author": "R. Austin Freeman",
+   "percent": 14
+  },
+  {
+   "id": "r-austin-freeman-the-eye-of-osiris",
+   "title": "The Eye of Osiris",
+   "author": "R. Austin Freeman",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "r-austin-freeman-the-eye-of-osiris",
-   "title": "The Eye of Osiris",
-   "author": "R. Austin Freeman"
-  },
   {
    "id": "r-austin-freeman-the-mystery-of-31-new-inn",
    "title": "The Mystery of 31, New Inn",
@@ -177,8 +172,13 @@
    "id": "richard-marsh-the-beetle",
    "title": "The Beetle",
    "author": "Richard Marsh"
+  },
+  {
+   "id": "richard-steele-the-conscious-lovers",
+   "title": "The Conscious Lovers",
+   "author": "Richard Steele"
   }
  ],
- "waiting": 78,
- "generated_at": "2026-12-27T21:56:32+00:00"
+ "waiting": 77,
+ "generated_at": "2026-12-27T22:08:06+00:00"
 }
