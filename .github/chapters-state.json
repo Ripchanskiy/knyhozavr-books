@@ -8585,6 +8585,15 @@
   "review": true,
   "tag": "philip-francis-nowlan-the-airlords-of-han-v1"
  },
+ "philip-gibbs-now-it-can-be-told": {
+  "bytes": 3247618,
+  "chapters": 9,
+  "date": "2026-12-27",
+  "fingerprint": "eaf77ebdbcbd403d",
+  "rel": "philip-gibbs/now-it-can-be-told",
+  "review": true,
+  "tag": "philip-gibbs-now-it-can-be-told-v1"
+ },
  "philip-macdonald-the-rasp": {
   "bytes": 1831714,
   "chapters": 18,
@@ -8593,6 +8602,15 @@
   "rel": "philip-macdonald/the-rasp",
   "review": true,
   "tag": "philip-macdonald-the-rasp-v1"
+ },
+ "philip-wylie-gladiator": {
+  "bytes": 2019479,
+  "chapters": 23,
+  "date": "2026-12-27",
+  "fingerprint": "f1f4a9a7e831d002",
+  "rel": "philip-wylie/gladiator",
+  "review": true,
+  "tag": "philip-wylie-gladiator-v1"
  },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
