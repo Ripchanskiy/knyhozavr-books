@@ -6,33 +6,28 @@
    "id": "percy-marks-the-plastic-age",
    "title": "The Plastic Age",
    "author": "Percy Marks",
-   "percent": 92
-  },
-  {
-   "id": "philip-francis-nowlan-the-airlords-of-han",
-   "title": "The Airlords of Han",
-   "author": "Philip Francis Nowlan",
-   "percent": 92
+   "percent": 95
   },
   {
    "id": "philip-gibbs-now-it-can-be-told",
    "title": "Now It Can Be Told",
    "author": "Philip Gibbs",
-   "percent": 16
+   "percent": 18
   },
   {
    "id": "philip-k-dick-short-fiction",
    "title": "Short Fiction",
    "author": "Philip K. Dick",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 2
+  },
   {
    "id": "philip-macdonald-the-rasp",
    "title": "The Rasp",
-   "author": "Philip MacDonald"
-  },
+   "author": "Philip MacDonald",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "philip-wylie-gladiator",
    "title": "Gladiator",
@@ -177,8 +172,13 @@
    "id": "richard-henry-dana-jr-to-cuba-and-back",
    "title": "To Cuba and Back",
    "author": "Richard Henry Dana Jr."
+  },
+  {
+   "id": "richard-henry-dana-jr-two-years-before-the-mast",
+   "title": "Two Years Before the Mast",
+   "author": "Richard Henry Dana Jr."
   }
  ],
- "waiting": 86,
- "generated_at": "2026-12-27T17:56:25+00:00"
+ "waiting": 85,
+ "generated_at": "2026-12-27T17:59:15+00:00"
 }
