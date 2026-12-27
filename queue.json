@@ -6,33 +6,28 @@
    "id": "pauline-e-hopkins-contending-forces",
    "title": "Contending Forces",
    "author": "Pauline E. Hopkins",
-   "percent": 94
-  },
-  {
-   "id": "pearl-s-buck-the-mother",
-   "title": "The Mother",
-   "author": "Pearl S. Buck",
-   "percent": 94
+   "percent": 99
   },
   {
    "id": "percy-marks-the-plastic-age",
    "title": "The Plastic Age",
    "author": "Percy Marks",
-   "percent": 54
+   "percent": 59
   },
   {
    "id": "philip-francis-nowlan-armageddon-2419-a-d",
    "title": "Armageddon 2419 A.D.",
    "author": "Philip Francis Nowlan",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 16
+  },
   {
    "id": "philip-francis-nowlan-the-airlords-of-han",
    "title": "The Airlords of Han",
-   "author": "Philip Francis Nowlan"
-  },
+   "author": "Philip Francis Nowlan",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "philip-gibbs-now-it-can-be-told",
    "title": "Now It Can Be Told",
@@ -177,8 +172,13 @@
    "id": "rene-descartes-philosophical-works-john-veitch",
    "title": "Philosophical Works",
    "author": "René Descartes"
+  },
+  {
+   "id": "richard-brinsley-sheridan-the-school-for-scandal",
+   "title": "The School for Scandal",
+   "author": "Richard Brinsley Sheridan"
   }
  ],
- "waiting": 89,
- "generated_at": "2026-12-27T17:27:37+00:00"
+ "waiting": 88,
+ "generated_at": "2026-12-27T17:31:32+00:00"
 }
