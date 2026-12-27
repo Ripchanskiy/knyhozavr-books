@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T07:04:39+00:00",
+ "generated_at": "2026-12-27T07:20:33+00:00",
  "books": [
+  {
+   "id": "o-henry-short-fiction",
+   "version": 1,
+   "tag": "o-henry-short-fiction-v1",
+   "fingerprint": "26fcf5764f804dec",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/o-henry-short-fiction-v1",
+   "date": "2026-12-27T07:20:33Z",
+   "title": "Коротка проза",
+   "author": "О. Генрі",
+   "original": "O. Henry. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Оповідання"
+   ],
+   "source": "https://standardebooks.org/ebooks/o-henry/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/o-henry-short-fiction-v1/o-henry-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "o-henry-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/o-henry-short-fiction-v1/o-henry-short-fiction.uk.epub",
+     "size": 3748720
+    },
+    {
+     "ext": "md",
+     "name": "o-henry-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/o-henry-short-fiction-v1/o-henry-short-fiction.uk.md",
+     "size": 8660191
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Вільям Сідні Портер, відомий читачам як О. Генрі, був справжнім оповідачем. Працюючи креслярем, касиром у банку, газетним репортером, утікачем від правосуддя в Центральній Америці та письменником, що жив у Нью-Йорку, він розповідав історії на кожній зупинці та про кожну зупинку. Його оповідання відомі своїми яскравими персонажами, які оживають, а іноді й помирають, лише на кількох сторінках. Але найвідомішою особливістю оповідань О. Генрі є знамениті «несподівані» кінцівки, де результат стає сюрпризом як для персонажів, так і для читачів. Творчість О. Генрі була широко визнана та відзначена, настільки, що через кілька років після його смерті було засновано премію в його ім’я, щоб відзначати найкраще американське коротке оповідання (а тепер і оповідання) року.",
+    "Ця збірка містить усі доступні його короткі оповідання, які перебувають у суспільному надбанні США. Вони були опубліковані в різних популярних журналах того часу, а також у газеті «Х’юстон пост», де їх не приписували йому аж до багатьох років після його смерті."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "p-g-wodehouse-psmith-journalist",
    "version": 1,
