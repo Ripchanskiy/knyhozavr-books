@@ -3,16 +3,10 @@
  "every": 60,
  "running": [
   {
-   "id": "pierre-joseph-proudhon-what-is-property-benjamin",
-   "title": "What Is Property?",
-   "author": "Pierre-Joseph Proudhon",
-   "percent": 99
-  },
-  {
    "id": "pierre-souvestre-marcel-allain-fantomas-cranstou",
    "title": "Fantômas",
    "author": "Pierre Souvestre, Marcel Allain",
-   "percent": 73
+   "percent": 74
   },
   {
    "id": "plato-dialogues-benjamin-jowett",
@@ -24,15 +18,16 @@
    "id": "procopius-the-secret-history-richard-atwater",
    "title": "The Secret History",
    "author": "Procopius",
-   "percent": 4
-  }
- ],
- "next": [
+   "percent": 9
+  },
   {
    "id": "r-a-lafferty-short-fiction",
    "title": "Short Fiction",
-   "author": "R. A. Lafferty"
-  },
+   "author": "R. A. Lafferty",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "r-austin-freeman-the-darblay-mystery",
    "title": "The D’Arblay Mystery",
@@ -177,8 +172,13 @@
    "id": "richard-jefferies-the-dewy-morn",
    "title": "The Dewy Morn",
    "author": "Richard Jefferies"
+  },
+  {
+   "id": "richard-jefferies-worlds-end",
+   "title": "World’s End",
+   "author": "Richard Jefferies"
   }
  ],
- "waiting": 80,
- "generated_at": "2026-12-27T21:29:59+00:00"
+ "waiting": 79,
+ "generated_at": "2026-12-27T21:31:21+00:00"
 }
