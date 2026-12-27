@@ -6,33 +6,28 @@
    "id": "percy-marks-the-plastic-age",
    "title": "The Plastic Age",
    "author": "Percy Marks",
-   "percent": 62
-  },
-  {
-   "id": "philip-francis-nowlan-armageddon-2419-a-d",
-   "title": "Armageddon 2419 A.D.",
-   "author": "Philip Francis Nowlan",
-   "percent": 22
+   "percent": 92
   },
   {
    "id": "philip-francis-nowlan-the-airlords-of-han",
    "title": "The Airlords of Han",
    "author": "Philip Francis Nowlan",
-   "percent": 9
+   "percent": 92
   },
   {
    "id": "philip-gibbs-now-it-can-be-told",
    "title": "Now It Can Be Told",
    "author": "Philip Gibbs",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 16
+  },
   {
    "id": "philip-k-dick-short-fiction",
    "title": "Short Fiction",
-   "author": "Philip K. Dick"
-  },
+   "author": "Philip K. Dick",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "philip-macdonald-the-rasp",
    "title": "The Rasp",
@@ -177,8 +172,13 @@
    "id": "richard-f-burton-vikram-and-the-vampire",
    "title": "Vikram and the Vampire",
    "author": "Richard F. Burton"
+  },
+  {
+   "id": "richard-henry-dana-jr-to-cuba-and-back",
+   "title": "To Cuba and Back",
+   "author": "Richard Henry Dana Jr."
   }
  ],
- "waiting": 87,
- "generated_at": "2026-12-27T17:33:18+00:00"
+ "waiting": 86,
+ "generated_at": "2026-12-27T17:56:25+00:00"
 }
