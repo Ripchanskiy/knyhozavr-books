@@ -6,33 +6,28 @@
    "id": "pierre-souvestre-marcel-allain-fantomas-cranstou",
    "title": "Fantômas",
    "author": "Pierre Souvestre, Marcel Allain",
-   "percent": 74
+   "percent": 92
   },
   {
    "id": "plato-dialogues-benjamin-jowett",
    "title": "Dialogues",
    "author": "Plato",
-   "percent": 8
-  },
-  {
-   "id": "procopius-the-secret-history-richard-atwater",
-   "title": "The Secret History",
-   "author": "Procopius",
-   "percent": 9
+   "percent": 10
   },
   {
    "id": "r-a-lafferty-short-fiction",
    "title": "Short Fiction",
    "author": "R. A. Lafferty",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 38
+  },
   {
    "id": "r-austin-freeman-the-darblay-mystery",
    "title": "The D’Arblay Mystery",
-   "author": "R. Austin Freeman"
-  },
+   "author": "R. Austin Freeman",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "r-austin-freeman-the-eye-of-osiris",
    "title": "The Eye of Osiris",
@@ -177,8 +172,13 @@
    "id": "richard-jefferies-worlds-end",
    "title": "World’s End",
    "author": "Richard Jefferies"
+  },
+  {
+   "id": "richard-marsh-the-beetle",
+   "title": "The Beetle",
+   "author": "Richard Marsh"
   }
  ],
- "waiting": 79,
- "generated_at": "2026-12-27T21:31:21+00:00"
+ "waiting": 78,
+ "generated_at": "2026-12-27T21:56:32+00:00"
 }
