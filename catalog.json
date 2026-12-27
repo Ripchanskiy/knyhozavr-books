@@ -1,7 +1,48 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T19:47:06+00:00",
+ "generated_at": "2026-12-27T19:56:51+00:00",
  "books": [
+  {
+   "id": "philip-gibbs-now-it-can-be-told",
+   "version": 1,
+   "tag": "philip-gibbs-now-it-can-be-told-v1",
+   "fingerprint": "eaf77ebdbcbd403d",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/philip-gibbs-now-it-can-be-told-v1",
+   "date": "2026-12-27T19:56:51Z",
+   "title": "Тепер можна розповісти",
+   "author": "Філіп Ґіббс",
+   "original": "Philip Gibbs. Now It Can Be Told",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [],
+   "source": "https://standardebooks.org/ebooks/philip-gibbs/now-it-can-be-told",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/philip-gibbs-now-it-can-be-told-v1/philip-gibbs-now-it-can-be-told.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "philip-gibbs-now-it-can-be-told.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/philip-gibbs-now-it-can-be-told-v1/philip-gibbs-now-it-can-be-told.uk.epub",
+     "size": 1115838
+    },
+    {
+     "ext": "md",
+     "name": "philip-gibbs-now-it-can-be-told.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/philip-gibbs-now-it-can-be-told-v1/philip-gibbs-now-it-can-be-told.uk.md",
+     "size": 1794151
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "З початком війни 1914 року репортер газети Філіп Ґіббс виїхав до Бельгії, щоб висвітлювати німецьке вторгнення та спричинений ним масовий відступ союзників. У розпал цих катастроф на початку бойових дій британське командування неохоче дозволяло будь-яке висвітлення подій поза армійськими повідомленнями, і лише після суспільного обурення вимогою інформації Ґіббса призначили одним із п’яти офіційних британських військових кореспондентів. Він супроводжував британську армію в усіх її боях на Західному фронті, включно з битвами при Іпрі, на Соммі та у Фландрії, аж до їхньої остаточної перемоги 1918 року.",
+    "Як військовий кореспондент, Ґіббс мав досить унікальну можливість спілкуватися як із солдатами в окопах, так і з генералами у вищому командуванні. В обмін на цей привілейований доступ усі оригінальні репортажі кореспондентів підлягали суворій цензурі, і Ґіббс постійно обурювався через перо цензора. Видана 1920 року після війни, ця книга містить його непідцензурні розповіді про жорстокість сучасної окопної війни та британський Генеральний штаб, який намагався до неї пристосуватися."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "philip-wylie-gladiator",
    "version": 1,
