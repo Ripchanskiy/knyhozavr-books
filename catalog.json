@@ -1,7 +1,55 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T22:07:45+00:00",
+ "generated_at": "2026-12-27T22:39:04+00:00",
  "books": [
+  {
+   "id": "r-a-lafferty-short-fiction",
+   "version": 1,
+   "tag": "r-a-lafferty-short-fiction-v1",
+   "fingerprint": "4da3b8e9af914575",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/r-a-lafferty-short-fiction-v1",
+   "date": "2026-12-27T22:39:02Z",
+   "title": "Коротка проза",
+   "author": "Р. А. Лафферті",
+   "original": "R. A. Lafferty. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив",
+    "Наукова фантастика",
+    "Фентезі",
+    "Оповідання",
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/r-a-lafferty/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/r-a-lafferty-short-fiction-v1/r-a-lafferty-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "r-a-lafferty-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/r-a-lafferty-short-fiction-v1/r-a-lafferty-short-fiction.uk.epub",
+     "size": 674763
+    },
+    {
+     "ext": "md",
+     "name": "r-a-lafferty-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/r-a-lafferty-short-fiction-v1/r-a-lafferty-short-fiction.uk.md",
+     "size": 368585
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Хоч його часто зараховують до жанру наукової фантастики, Р. А. Лафферті, можливо, краще було б віднести до категорії химерного. Завдяки поєднанню народних оповідей, американських вигадок, наукової фантастики та фентезі, усе це пронизане його глибокою католицькою вірою, він створив неповторний, жанрово-руйнівний, єдиний у своєму роді стиль.",
+    "Лафферті був номінований на багато премій «Г’юґо» та «Неб’юла» і отримав премію «Г’юґо» за найкраще оповідання 1973 року.",
+    "У цій збірці зібрано всі його короткі оповідання, які перебувають у суспільному надбанні, всі вони були спочатку опубліковані в науково-фантастичних журналах у 1960-х роках."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "pierre-souvestre-marcel-allain-fantomas-cranstou",
    "version": 1,
