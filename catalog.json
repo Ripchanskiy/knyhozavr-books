@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T14:18:18+00:00",
+ "generated_at": "2026-12-27T14:28:55+00:00",
  "books": [
+  {
+   "id": "p-t-barnum-the-art-of-money-getting",
+   "version": 1,
+   "tag": "p-t-barnum-the-art-of-money-getting-v1",
+   "fingerprint": "0f7b47f40f104089",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/p-t-barnum-the-art-of-money-getting-v1",
+   "date": "2026-12-27T14:28:55Z",
+   "title": "Мистецтво заробляти гроші",
+   "author": "П. Т. Барнум",
+   "original": "P. T. Barnum. The Art of Money Getting",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/p-t-barnum/the-art-of-money-getting",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-t-barnum-the-art-of-money-getting-v1/p-t-barnum-the-art-of-money-getting.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "p-t-barnum-the-art-of-money-getting.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-t-barnum-the-art-of-money-getting-v1/p-t-barnum-the-art-of-money-getting.uk.epub",
+     "size": 600502
+    },
+    {
+     "ext": "md",
+     "name": "p-t-barnum-the-art-of-money-getting.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-t-barnum-the-art-of-money-getting-v1/p-t-barnum-the-art-of-money-getting.uk.md",
+     "size": 139595
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "П. Т. Барнум, легендарний артист і співзасновник цирку «Барнум і Бейлі», був не лише успішним бізнесменом, а й філантропом та письменником. Цей короткий твір, що за обсягом нагадує брошуру, містить поради Барнума щодо досягнення успіху та багатства, викладені його власними словами."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "p-g-wodehouse-the-small-bachelor",
    "version": 1,
