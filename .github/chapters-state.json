@@ -8315,6 +8315,15 @@
   "review": true,
   "tag": "p-g-wodehouse-mr-mulliner-stories-v1"
  },
+ "p-g-wodehouse-piccadilly-jim": {
+  "bytes": 2229410,
+  "chapters": 26,
+  "date": "2026-12-27",
+  "fingerprint": "c48d4ba8d389da26",
+  "rel": "p-g-wodehouse/piccadilly-jim",
+  "review": true,
+  "tag": "p-g-wodehouse-piccadilly-jim-v1"
+ },
  "p-g-wodehouse-psmith-in-the-city": {
   "bytes": 1890195,
   "chapters": 30,
