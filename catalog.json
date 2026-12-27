@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T12:38:45+00:00",
+ "generated_at": "2026-12-27T13:10:44+00:00",
  "books": [
+  {
+   "id": "p-g-wodehouse-short-fiction",
+   "version": 1,
+   "tag": "p-g-wodehouse-short-fiction-v1",
+   "fingerprint": "77a7a28881f90366",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/p-g-wodehouse-short-fiction-v1",
+   "date": "2026-12-27T13:10:44Z",
+   "title": "Коротка проза",
+   "author": "П. Ґ. Вудгауз",
+   "original": "P. G. Wodehouse. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор",
+    "Оповідання"
+   ],
+   "source": "https://standardebooks.org/ebooks/p-g-wodehouse/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-short-fiction-v1/p-g-wodehouse-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "p-g-wodehouse-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-short-fiction-v1/p-g-wodehouse-short-fiction.uk.epub",
+     "size": 1347422
+    },
+    {
+     "ext": "md",
+     "name": "p-g-wodehouse-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-short-fiction-v1/p-g-wodehouse-short-fiction.uk.md",
+     "size": 1999415
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "П. Ґ. Вудгаус був неймовірно плідним письменником, який протягом усієї кар’єри продавав оповідання журналам по всьому світу. Місця дії його історій варіюються від казино Монте-Карло до танцювальних залів Нью-Йорка, часто з відхиленнями в сільське англійське життя, де ми стежимо за його різноманітними колоритними персонажами та їхніми випробуваннями, негараздами й витівками.",
+    "Оповідання в цьому томі складаються з більшості того, що доступне в суспільному надбанні США, за винятком деяких історій, які ніколи не були зібрані в антології, та історій, що увійшли до тематичних збірок (оповідання про Джівса, гольф, Укрі́джа та шкільні історії). Вони розташовані за датою їхньої першої публікації в журнальному форматі."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "p-g-wodehouse-the-little-nugget",
    "version": 1,
