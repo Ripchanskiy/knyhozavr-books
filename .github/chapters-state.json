@@ -8252,6 +8252,15 @@
   "review": true,
   "tag": "p-g-wodehouse-a-prefects-uncle-v1"
  },
+ "p-g-wodehouse-golf-stories": {
+  "bytes": 3026778,
+  "chapters": 21,
+  "date": "2026-12-27",
+  "fingerprint": "10a6afd9b3f7c6b0",
+  "rel": "p-g-wodehouse/golf-stories",
+  "review": true,
+  "tag": "p-g-wodehouse-golf-stories-v1"
+ },
  "p-g-wodehouse-indiscretions-of-archie": {
   "bytes": 2155713,
   "chapters": 27,
