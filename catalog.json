@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T13:37:29+00:00",
+ "generated_at": "2026-12-27T14:18:18+00:00",
  "books": [
+  {
+   "id": "p-g-wodehouse-the-small-bachelor",
+   "version": 1,
+   "tag": "p-g-wodehouse-the-small-bachelor-v1",
+   "fingerprint": "35b5d2acd3fe5eb0",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/p-g-wodehouse-the-small-bachelor-v1",
+   "date": "2026-12-27T14:18:18Z",
+   "title": "Маленький холостяк",
+   "author": "П. Ґ. Вудгауз",
+   "original": "P. G. Wodehouse. The Small Bachelor",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/p-g-wodehouse/the-small-bachelor",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-the-small-bachelor-v1/p-g-wodehouse-the-small-bachelor.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "p-g-wodehouse-the-small-bachelor.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-the-small-bachelor-v1/p-g-wodehouse-the-small-bachelor.uk.epub",
+     "size": 608186
+    },
+    {
+     "ext": "md",
+     "name": "p-g-wodehouse-the-small-bachelor.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-the-small-bachelor-v1/p-g-wodehouse-the-small-bachelor.uk.md",
+     "size": 701116
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Події «Малого холостяка» розгортаються в Нью-Йорку часів Сухого закону. У центрі оповіді — Джордж Фінч, молодий чоловік, який, попри брак таланту, прагне стати художником у великому місті. Отримавши два роки тому чималий спадок, Джордж живе безтурботним життям, іноді малюючи картини сумнівної мистецької вартості, іноді шукаючи порад у свого друга, багатогранного автора Дж. Гамільтона Біміша, а останнім часом набравшись сміливості, щоб освідчитися Моллі Ваддінгтон, дівчині своєї мрії.",
+    "Шляхетне прагнення Джорджа до кохання виявляється нелегким викликом, як він невдовзі переконується, зустрівши батька Моллі та раптово отримавши запрошення на вечерю в родині Ваддінгтонів. Джорджу доводиться долати дедалі більше перешкод, щоб завоювати серце Моллі та довести свою цінність як чоловіка, починаючи з необхідності заслужити схвалення місіс Ваддінгтон, яка вже замислювалася про те, щоб видати Моллі за лорда, і не має наміру дозволяти їй одружитися з чоловіком, який ледь заробляє на життя, прикидаючись художником.",
+    "Читач також отримує змогу зазирнути в життя несподіваної групи людей, які оточують історію кохання Джорджа та Моллі, як-от поліцейський, що має схильність до поезії, автор книг із самодопомоги, який захоплюється ворожкою, колишній в’язень, який задивляється на кишенькову злодійку, та інші.",
+    "Опублікований у 1927 році, «Маленький холостяк» є чудовим прикладом здатності П. Ґ. Вудгауза створювати комічну прозу, поєднуючи сюжетні лінії, що сходяться в центрі романтичних негараздів, з веселими та дивакуватими витівками, багатим словниковим запасом і контрольованим наративним хаосом. Історія та персонажі роману були навіяні книгою, написаною для мюзиклу 1918 року «О, леді! Леді!!» Вудгауза та Ґая Болтона. Згодом історія була адаптована у німий фільм 1927 року з такою ж назвою та у сценічну постановку 2003 року «Over the Moon»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "p-g-wodehouse-the-white-feather",
    "version": 1,
