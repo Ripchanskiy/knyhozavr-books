@@ -6,33 +6,28 @@
    "id": "p-g-wodehouse-short-fiction",
    "title": "Short Fiction",
    "author": "P. G. Wodehouse",
-   "percent": 26
-  },
-  {
-   "id": "p-g-wodehouse-something-new",
-   "title": "Something New",
-   "author": "P. G. Wodehouse",
-   "percent": 70
+   "percent": 36
   },
   {
    "id": "p-g-wodehouse-the-adventures-of-sally",
    "title": "The Adventures of Sally",
    "author": "P. G. Wodehouse",
-   "percent": 11
+   "percent": 40
   },
   {
    "id": "p-g-wodehouse-the-coming-of-bill",
    "title": "The Coming of Bill",
    "author": "P. G. Wodehouse",
+   "percent": 24
+  },
+  {
+   "id": "p-g-wodehouse-the-gold-bat",
+   "title": "The Gold Bat",
+   "author": "P. G. Wodehouse",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "p-g-wodehouse-the-gold-bat",
-   "title": "The Gold Bat",
-   "author": "P. G. Wodehouse"
-  },
   {
    "id": "p-g-wodehouse-the-head-of-kays",
    "title": "The Head of Kay’s",
@@ -177,8 +172,13 @@
    "id": "r-austin-freeman-the-darblay-mystery",
    "title": "The D’Arblay Mystery",
    "author": "R. Austin Freeman"
+  },
+  {
+   "id": "r-austin-freeman-the-eye-of-osiris",
+   "title": "The Eye of Osiris",
+   "author": "R. Austin Freeman"
   }
  ],
- "waiting": 108,
- "generated_at": "2026-12-27T08:38:26+00:00"
+ "waiting": 107,
+ "generated_at": "2026-12-27T09:14:04+00:00"
 }
