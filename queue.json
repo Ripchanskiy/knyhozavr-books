@@ -6,38 +6,28 @@
    "id": "o-henry-short-fiction",
    "title": "Short Fiction",
    "author": "O. Henry",
-   "percent": 79
-  },
-  {
-   "id": "p-g-wodehouse-jeeves-stories",
-   "title": "Jeeves Stories",
-   "author": "P. G. Wodehouse",
-   "percent": 86
+   "percent": 83
   },
   {
    "id": "p-g-wodehouse-mike",
    "title": "Mike",
    "author": "P. G. Wodehouse",
-   "percent": 31
+   "percent": 51
   },
-  {
-   "id": "p-g-wodehouse-mr-mulliner-stories",
-   "title": "Mr. Mulliner Stories",
-   "author": "P. G. Wodehouse",
-   "percent": 60
-  }
- ],
- "next": [
   {
    "id": "p-g-wodehouse-piccadilly-jim",
    "title": "Piccadilly Jim",
-   "author": "P. G. Wodehouse"
+   "author": "P. G. Wodehouse",
+   "percent": 0
   },
   {
    "id": "p-g-wodehouse-psmith-in-the-city",
    "title": "Psmith in the City",
-   "author": "P. G. Wodehouse"
-  },
+   "author": "P. G. Wodehouse",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "p-g-wodehouse-psmith-journalist",
    "title": "Psmith, Journalist",
@@ -177,8 +167,18 @@
    "id": "philip-gibbs-now-it-can-be-told",
    "title": "Now It Can Be Told",
    "author": "Philip Gibbs"
+  },
+  {
+   "id": "philip-k-dick-short-fiction",
+   "title": "Short Fiction",
+   "author": "Philip K. Dick"
+  },
+  {
+   "id": "philip-macdonald-the-rasp",
+   "title": "The Rasp",
+   "author": "Philip MacDonald"
   }
  ],
- "waiting": 117,
- "generated_at": "2026-12-27T03:35:41+00:00"
+ "waiting": 115,
+ "generated_at": "2026-12-27T04:16:39+00:00"
 }
