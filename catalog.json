@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T17:32:57+00:00",
+ "generated_at": "2026-12-27T17:56:04+00:00",
  "books": [
+  {
+   "id": "philip-francis-nowlan-armageddon-2419-a-d",
+   "version": 1,
+   "tag": "philip-francis-nowlan-armageddon-2419-a-d-v1",
+   "fingerprint": "c8d65281ec765d48",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/philip-francis-nowlan-armageddon-2419-a-d-v1",
+   "date": "2026-12-27T17:56:04Z",
+   "title": "Армагеддон 2419 р. н. е.",
+   "author": "Філіп Френсіс Ноулан",
+   "original": "Philip Francis Nowlan. Armageddon 2419 A.D.",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/philip-francis-nowlan/armageddon-2419-a-d",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/philip-francis-nowlan-armageddon-2419-a-d-v1/philip-francis-nowlan-armageddon-2419-a-d.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "philip-francis-nowlan-armageddon-2419-a-d.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/philip-francis-nowlan-armageddon-2419-a-d-v1/philip-francis-nowlan-armageddon-2419-a-d.uk.epub",
+     "size": 639390
+    },
+    {
+     "ext": "md",
+     "name": "philip-francis-nowlan-armageddon-2419-a-d.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/philip-francis-nowlan-armageddon-2419-a-d-v1/philip-francis-nowlan-armageddon-2419-a-d.uk.md",
+     "size": 279803
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Армогедон 2419 року н. е. знаменує появу Бака Роджерса, знаменитого героя науково-фантастичних пригод ранніх коміксів і радіошоу. Спочатку опубліковане в журналі «Amazing Stories» у 1928 році, це оповідання пізніше було об’єднане з продовженням Ноулана «Повітряні лорди Хана» та перевидане під тією ж назвою в 1960-х роках.",
+    "У ньому ми стежимо за Баком Роджерсом і його таємничим перенесенням у Америку далекого майбутнього. Землі були завойовані злою імперією Хан століття тому, а місцеві американці, розсіяні по конкуруючих бандах, тепер починають повстання. Бак зустрічає лідерів однієї з банд і потрапляє у вир подій."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "pauline-e-hopkins-contending-forces",
    "version": 1,
