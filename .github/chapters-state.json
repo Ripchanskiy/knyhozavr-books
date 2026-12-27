@@ -8459,6 +8459,15 @@
   "review": true,
   "tag": "p-g-wodehouse-the-white-feather-v1"
  },
+ "p-t-barnum-the-art-of-money-getting": {
+  "bytes": 282678,
+  "chapters": 2,
+  "date": "2026-12-27",
+  "fingerprint": "0f7b47f40f104089",
+  "rel": "p-t-barnum/the-art-of-money-getting",
+  "review": true,
+  "tag": "p-t-barnum-the-art-of-money-getting-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
