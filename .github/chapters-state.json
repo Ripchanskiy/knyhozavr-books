@@ -8459,6 +8459,15 @@
   "review": true,
   "tag": "p-g-wodehouse-the-white-feather-v1"
  },
+ "p-g-wodehouse-ukridge-stories": {
+  "bytes": 2183999,
+  "chapters": 14,
+  "date": "2026-12-27",
+  "fingerprint": "343a3e893068ef8a",
+  "rel": "p-g-wodehouse/ukridge-stories",
+  "review": true,
+  "tag": "p-g-wodehouse-ukridge-stories-v1"
+ },
  "p-g-wodehouse-uneasy-money": {
   "bytes": 1978332,
   "chapters": 25,
