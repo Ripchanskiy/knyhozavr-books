@@ -6,25 +6,25 @@
    "id": "p-g-wodehouse-short-fiction",
    "title": "Short Fiction",
    "author": "P. G. Wodehouse",
-   "percent": 36
+   "percent": 52
   },
   {
    "id": "p-g-wodehouse-the-adventures-of-sally",
    "title": "The Adventures of Sally",
    "author": "P. G. Wodehouse",
-   "percent": 40
+   "percent": 91
   },
   {
    "id": "p-g-wodehouse-the-coming-of-bill",
    "title": "The Coming of Bill",
    "author": "P. G. Wodehouse",
-   "percent": 24
+   "percent": 65
   },
   {
    "id": "p-g-wodehouse-the-gold-bat",
    "title": "The Gold Bat",
    "author": "P. G. Wodehouse",
-   "percent": 1
+   "percent": 84
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 107,
- "generated_at": "2026-12-27T09:14:04+00:00"
+ "generated_at": "2026-12-27T10:15:52+00:00"
 }
