@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T17:27:18+00:00",
+ "generated_at": "2026-12-27T17:31:10+00:00",
  "books": [
+  {
+   "id": "pearl-s-buck-the-mother",
+   "version": 1,
+   "tag": "pearl-s-buck-the-mother-v1",
+   "fingerprint": "60e5f66e257cd475",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/pearl-s-buck-the-mother-v1",
+   "date": "2026-12-27T17:31:10Z",
+   "title": "Мати",
+   "author": "Перл С. Бак",
+   "original": "Pearl S. Buck. The Mother",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/pearl-s-buck/the-mother",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/pearl-s-buck-the-mother-v1/pearl-s-buck-the-mother.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "pearl-s-buck-the-mother.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/pearl-s-buck-the-mother-v1/pearl-s-buck-the-mother.uk.epub",
+     "size": 569698
+    },
+    {
+     "ext": "md",
+     "name": "pearl-s-buck-the-mother.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/pearl-s-buck-the-mother-v1/pearl-s-buck-the-mother.uk.md",
+     "size": 688393
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У «Матері» розповідь починається в сільській китайській землеробській громаді, де мати поєднує працю на землі з турботою про дітей. Обстановка проста, але вимоглива, відображаючи теми виживання, материнства та сімейного обов’язку. Її глибокий зв’язок із землею водночас живить і обтяжує, натякаючи на приховані напруження. Тихі труднощі в повсякденному житті цієї родини породжують питання про те, які виклики можуть розгорнутися в міру розвитку сюжету.",
+    "«Мати», опублікована лише через два роки після того, як Перл Бак отримала Пулітцерівську премію за «Землю», також розгортається в сільському Китаї, але зосереджується на житті матері та її родини. Хоча «Мати» не набула такої популярності, як «Земля», її визнали за просту й безпосередню розповідь."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "pauline-e-hopkins-of-one-blood",
    "version": 1,
