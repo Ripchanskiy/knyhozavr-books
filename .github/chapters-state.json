@@ -8270,6 +8270,15 @@
   "review": true,
   "tag": "p-g-wodehouse-indiscretions-of-archie-v1"
  },
+ "p-g-wodehouse-leave-it-to-psmith": {
+  "bytes": 1945926,
+  "chapters": 14,
+  "date": "2026-12-27",
+  "fingerprint": "7b51924cab1e79dc",
+  "rel": "p-g-wodehouse/leave-it-to-psmith",
+  "review": true,
+  "tag": "p-g-wodehouse-leave-it-to-psmith-v1"
+ },
  "p-g-wodehouse-love-among-the-chickens": {
   "bytes": 1648885,
   "chapters": 24,
