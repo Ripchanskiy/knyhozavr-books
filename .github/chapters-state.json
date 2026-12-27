@@ -8486,6 +8486,15 @@
   "review": true,
   "tag": "p-t-barnum-the-art-of-money-getting-v1"
  },
+ "p-t-barnum-the-humbugs-of-the-world": {
+  "bytes": 3540500,
+  "chapters": 52,
+  "date": "2026-12-27",
+  "fingerprint": "cd8e4e422330812f",
+  "rel": "p-t-barnum/the-humbugs-of-the-world",
+  "review": true,
+  "tag": "p-t-barnum-the-humbugs-of-the-world-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
