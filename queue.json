@@ -6,33 +6,28 @@
    "id": "p-g-wodehouse-the-small-bachelor",
    "title": "The Small Bachelor",
    "author": "P. G. Wodehouse",
-   "percent": 61
-  },
-  {
-   "id": "p-g-wodehouse-the-white-feather",
-   "title": "The White Feather",
-   "author": "P. G. Wodehouse",
-   "percent": 66
+   "percent": 77
   },
   {
    "id": "p-g-wodehouse-ukridge-stories",
    "title": "Ukridge Stories",
    "author": "P. G. Wodehouse",
-   "percent": 19
+   "percent": 34
   },
   {
    "id": "p-g-wodehouse-uneasy-money",
    "title": "Uneasy Money",
    "author": "P. G. Wodehouse",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 26
+  },
   {
    "id": "p-t-barnum-struggles-and-triumphs",
    "title": "Struggles and Triumphs",
-   "author": "P. T. Barnum"
-  },
+   "author": "P. T. Barnum",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "p-t-barnum-the-art-of-money-getting",
    "title": "The Art of Money Getting",
@@ -177,8 +172,13 @@
    "id": "r-m-ballantyne-the-coral-island",
    "title": "The Coral Island",
    "author": "R. M. Ballantyne"
+  },
+  {
+   "id": "rabindranath-tagore-my-reminiscences-the-macmill",
+   "title": "My Reminiscences",
+   "author": "Rabindranath Tagore"
   }
  ],
- "waiting": 100,
- "generated_at": "2026-12-27T13:11:09+00:00"
+ "waiting": 99,
+ "generated_at": "2026-12-27T13:37:47+00:00"
 }
