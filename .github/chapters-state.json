@@ -8414,6 +8414,15 @@
   "review": true,
   "tag": "p-g-wodehouse-the-head-of-kays-v1"
  },
+ "p-g-wodehouse-the-little-nugget": {
+  "bytes": 1885606,
+  "chapters": 21,
+  "date": "2026-12-27",
+  "fingerprint": "70e4353163839008",
+  "rel": "p-g-wodehouse/the-little-nugget",
+  "review": true,
+  "tag": "p-g-wodehouse-the-little-nugget-v1"
+ },
  "p-g-wodehouse-the-pothunters": {
   "bytes": 1292368,
   "chapters": 18,
