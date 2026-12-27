@@ -8594,6 +8594,15 @@
   "review": true,
   "tag": "philip-gibbs-now-it-can-be-told-v1"
  },
+ "philip-k-dick-short-fiction": {
+  "bytes": 2245098,
+  "chapters": 13,
+  "date": "2026-12-27",
+  "fingerprint": "d84c677ba53fe113",
+  "rel": "philip-k-dick/short-fiction",
+  "review": true,
+  "tag": "philip-k-dick-short-fiction-v1"
+ },
  "philip-macdonald-the-rasp": {
   "bytes": 1831714,
   "chapters": 18,
