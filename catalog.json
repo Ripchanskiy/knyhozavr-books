@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T10:27:26+00:00",
+ "generated_at": "2026-12-27T10:27:54+00:00",
  "books": [
+  {
+   "id": "p-g-wodehouse-the-gold-bat",
+   "version": 1,
+   "tag": "p-g-wodehouse-the-gold-bat-v1",
+   "fingerprint": "88bc3fc02784f4b7",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/p-g-wodehouse-the-gold-bat-v1",
+   "date": "2026-12-27T10:27:54Z",
+   "title": "Золота Біта",
+   "author": "П. Ґ. Вудгауз",
+   "original": "P. G. Wodehouse. The Gold Bat",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор",
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/p-g-wodehouse/the-gold-bat",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-the-gold-bat-v1/p-g-wodehouse-the-gold-bat.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "p-g-wodehouse-the-gold-bat.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-the-gold-bat-v1/p-g-wodehouse-the-gold-bat.uk.epub",
+     "size": 928646
+    },
+    {
+     "ext": "md",
+     "name": "p-g-wodehouse-the-gold-bat.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-the-gold-bat-v1/p-g-wodehouse-the-gold-bat.uk.md",
+     "size": 413854
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Тревор, капітан футбольної команди Врайкіна, опиняється під загрозою втрати шкільної честі, коли мініатюрна золота бита, що перебувала в нього на зберіганні, зникає внаслідок витівки нестримного ірландця О’Хари. Тревор, О’Хара та інші мусять знайти биту, щоб зберегти честь Тревора, водночас забезпечивши перемогу Врайкіна у футболі над їхнім заклятим суперником Ріптоном, і потерпаючи від дедалі зухваліших нападів таємничої та анонімної Ліги.",
+    "«Золота бита» — один із ранніх творів П. Ґ. Вудгауза та перший із кількох, дія яких відбувається у вигаданій приватній школі для хлопчиків Врайкін. Спочатку він друкувався частинами в журналі «The Captain», а згодом був виданий лондонським видавництвом A & C Black."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "p-g-wodehouse-the-adventures-of-sally",
    "version": 1,
