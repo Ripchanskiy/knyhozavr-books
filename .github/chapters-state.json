@@ -8252,6 +8252,15 @@
   "review": true,
   "tag": "p-g-wodehouse-a-prefects-uncle-v1"
  },
+ "p-g-wodehouse-indiscretions-of-archie": {
+  "bytes": 2155713,
+  "chapters": 27,
+  "date": "2026-12-27",
+  "fingerprint": "3bd405f5289f00b5",
+  "rel": "p-g-wodehouse/indiscretions-of-archie",
+  "review": true,
+  "tag": "p-g-wodehouse-indiscretions-of-archie-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
