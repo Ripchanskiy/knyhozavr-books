@@ -6,33 +6,28 @@
    "id": "p-g-wodehouse-short-fiction",
    "title": "Short Fiction",
    "author": "P. G. Wodehouse",
-   "percent": 67
-  },
-  {
-   "id": "p-g-wodehouse-the-head-of-kays",
-   "title": "The Head of Kay’s",
-   "author": "P. G. Wodehouse",
-   "percent": 72
+   "percent": 71
   },
   {
    "id": "p-g-wodehouse-the-little-nugget",
    "title": "The Little Nugget",
    "author": "P. G. Wodehouse",
-   "percent": 32
+   "percent": 45
   },
   {
    "id": "p-g-wodehouse-the-pothunters",
    "title": "The Pothunters",
    "author": "P. G. Wodehouse",
+   "percent": 25
+  },
+  {
+   "id": "p-g-wodehouse-the-small-bachelor",
+   "title": "The Small Bachelor",
+   "author": "P. G. Wodehouse",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "p-g-wodehouse-the-small-bachelor",
-   "title": "The Small Bachelor",
-   "author": "P. G. Wodehouse"
-  },
   {
    "id": "p-g-wodehouse-the-white-feather",
    "title": "The White Feather",
@@ -177,8 +172,13 @@
    "id": "r-d-blackmore-lorna-doone",
    "title": "Lorna Doone",
    "author": "R. D. Blackmore"
+  },
+  {
+   "id": "r-d-blackmore-the-maid-of-sker",
+   "title": "The Maid of Sker",
+   "author": "R. D. Blackmore"
   }
  ],
- "waiting": 104,
- "generated_at": "2026-12-27T11:09:21+00:00"
+ "waiting": 103,
+ "generated_at": "2026-12-27T11:26:21+00:00"
 }
