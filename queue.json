@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "philip-gibbs-now-it-can-be-told",
-   "title": "Now It Can Be Told",
-   "author": "Philip Gibbs",
-   "percent": 94
-  },
-  {
    "id": "philip-k-dick-short-fiction",
    "title": "Short Fiction",
    "author": "Philip K. Dick",
-   "percent": 52
+   "percent": 57
   },
   {
    "id": "pierre-joseph-proudhon-what-is-property-benjamin",
    "title": "What Is Property?",
    "author": "Pierre-Joseph Proudhon",
-   "percent": 1
+   "percent": 10
   },
   {
    "id": "pierre-souvestre-marcel-allain-fantomas-cranstou",
    "title": "Fantômas",
    "author": "Pierre Souvestre, Marcel Allain",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 8
+  },
   {
    "id": "plato-dialogues-benjamin-jowett",
    "title": "Dialogues",
-   "author": "Plato"
-  },
+   "author": "Plato",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "procopius-the-secret-history-richard-atwater",
    "title": "The Secret History",
@@ -177,8 +172,13 @@
    "id": "richard-jefferies-amaryllis-at-the-fair",
    "title": "Amaryllis at the Fair",
    "author": "Richard Jefferies"
+  },
+  {
+   "id": "richard-jefferies-greene-ferne-farm",
+   "title": "Greene Ferne Farm",
+   "author": "Richard Jefferies"
   }
  ],
- "waiting": 82,
- "generated_at": "2026-12-27T19:47:31+00:00"
+ "waiting": 81,
+ "generated_at": "2026-12-27T19:57:15+00:00"
 }
