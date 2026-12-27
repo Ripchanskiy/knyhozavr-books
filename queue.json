@@ -6,33 +6,28 @@
    "id": "p-g-wodehouse-short-fiction",
    "title": "Short Fiction",
    "author": "P. G. Wodehouse",
-   "percent": 71
+   "percent": 86
   },
   {
    "id": "p-g-wodehouse-the-little-nugget",
    "title": "The Little Nugget",
    "author": "P. G. Wodehouse",
-   "percent": 45
-  },
-  {
-   "id": "p-g-wodehouse-the-pothunters",
-   "title": "The Pothunters",
-   "author": "P. G. Wodehouse",
-   "percent": 25
+   "percent": 85
   },
   {
    "id": "p-g-wodehouse-the-small-bachelor",
    "title": "The Small Bachelor",
    "author": "P. G. Wodehouse",
+   "percent": 31
+  },
+  {
+   "id": "p-g-wodehouse-the-white-feather",
+   "title": "The White Feather",
+   "author": "P. G. Wodehouse",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "p-g-wodehouse-the-white-feather",
-   "title": "The White Feather",
-   "author": "P. G. Wodehouse"
-  },
   {
    "id": "p-g-wodehouse-ukridge-stories",
    "title": "Ukridge Stories",
@@ -177,8 +172,13 @@
    "id": "r-d-blackmore-the-maid-of-sker",
    "title": "The Maid of Sker",
    "author": "R. D. Blackmore"
+  },
+  {
+   "id": "r-h-tawney-religion-and-the-rise-of-capitalism",
+   "title": "Religion and the Rise of Capitalism",
+   "author": "R. H. Tawney"
   }
  ],
- "waiting": 103,
- "generated_at": "2026-12-27T11:26:21+00:00"
+ "waiting": 102,
+ "generated_at": "2026-12-27T12:18:56+00:00"
 }
