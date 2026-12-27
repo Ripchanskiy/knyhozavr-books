@@ -6,33 +6,28 @@
    "id": "o-henry-short-fiction",
    "title": "Short Fiction",
    "author": "O. Henry",
-   "percent": 58
+   "percent": 59
   },
   {
    "id": "p-g-wodehouse-golf-stories",
    "title": "Golf Stories",
    "author": "P. G. Wodehouse",
-   "percent": 69
-  },
-  {
-   "id": "p-g-wodehouse-indiscretions-of-archie",
-   "title": "Indiscretions of Archie",
-   "author": "P. G. Wodehouse",
-   "percent": 89
+   "percent": 75
   },
   {
    "id": "p-g-wodehouse-jeeves-stories",
    "title": "Jeeves Stories",
    "author": "P. G. Wodehouse",
-   "percent": 18
-  }
- ],
- "next": [
+   "percent": 23
+  },
   {
    "id": "p-g-wodehouse-leave-it-to-psmith",
    "title": "Leave It to Psmith",
-   "author": "P. G. Wodehouse"
-  },
+   "author": "P. G. Wodehouse",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "p-g-wodehouse-love-among-the-chickens",
    "title": "Love Among the Chickens",
@@ -177,8 +172,13 @@
    "id": "pearl-s-buck-the-mother",
    "title": "The Mother",
    "author": "Pearl S. Buck"
+  },
+  {
+   "id": "percy-marks-the-plastic-age",
+   "title": "The Plastic Age",
+   "author": "Percy Marks"
   }
  ],
- "waiting": 121,
- "generated_at": "2026-12-26T23:55:34+00:00"
+ "waiting": 120,
+ "generated_at": "2026-12-27T00:10:38+00:00"
 }
