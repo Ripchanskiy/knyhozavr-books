@@ -8351,6 +8351,15 @@
   "review": true,
   "tag": "p-g-wodehouse-psmith-journalist-v1"
  },
+ "p-g-wodehouse-right-ho-jeeves": {
+  "bytes": 2010319,
+  "chapters": 23,
+  "date": "2026-12-27",
+  "fingerprint": "d9b6a71b7aa436f2",
+  "rel": "p-g-wodehouse/right-ho-jeeves",
+  "review": true,
+  "tag": "p-g-wodehouse-right-ho-jeeves-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
