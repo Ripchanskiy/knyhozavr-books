@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T15:49:41+00:00",
+ "generated_at": "2026-12-27T16:14:06+00:00",
  "books": [
+  {
+   "id": "paul-dukes-red-dusk-and-the-morrow",
+   "version": 1,
+   "tag": "paul-dukes-red-dusk-and-the-morrow-v1",
+   "fingerprint": "42eec1468df5176e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/paul-dukes-red-dusk-and-the-morrow-v1",
+   "date": "2026-12-27T16:14:06Z",
+   "title": "Червоний присмерк і світанок",
+   "author": "Пол Дюкc",
+   "original": "Paul Dukes. Red Dusk and the Morrow",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/paul-dukes/red-dusk-and-the-morrow",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/paul-dukes-red-dusk-and-the-morrow-v1/paul-dukes-red-dusk-and-the-morrow.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "paul-dukes-red-dusk-and-the-morrow.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/paul-dukes-red-dusk-and-the-morrow-v1/paul-dukes-red-dusk-and-the-morrow.uk.epub",
+     "size": 1460328
+    },
+    {
+     "ext": "md",
+     "name": "paul-dukes-red-dusk-and-the-morrow.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/paul-dukes-red-dusk-and-the-morrow-v1/paul-dukes-red-dusk-and-the-morrow.uk.md",
+     "size": 886317
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Викликаний до Лондона таємничою телеграмою, Пол Дюк опиняється завербованим до лав Британської секретної розвідувальної служби. Вбивство капітана Кромі в Петроградському посольстві вкинуло британські шпигунські мережі в Росії в хаос, а наступ Червоного терору загрожує знищити їх остаточно. Не маючи жодного попереднього досвіду в шпигунстві, Дюк отримує завдання відновити зруйновані мережі під носом у більшовицького режиму, постійно випереджаючи агентів таємної поліції.",
+    "Опубліковані 1922 року мемуари дають змогу зазирнути в перші дні Секретної розвідувальної служби, нині більш відомої як MI6. Попри небажання розголошувати інформацію про свою таємну діяльність, MI6 дозволила публікацію ранніх уривків цієї книги, щоб заручитися підтримкою громадськості для британського втручання в Північній Росії. Будучи цивільною особою, Дюк не мав права на Хрест Вікторії після своєї служби, тому натомість його посвятили в лицарі королем Георгом V."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "p-t-barnum-the-humbugs-of-the-world",
    "version": 1,
