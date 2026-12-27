@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T17:31:10+00:00",
+ "generated_at": "2026-12-27T17:32:57+00:00",
  "books": [
+  {
+   "id": "pauline-e-hopkins-contending-forces",
+   "version": 1,
+   "tag": "pauline-e-hopkins-contending-forces-v1",
+   "fingerprint": "dbbbc6ceff9be368",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/pauline-e-hopkins-contending-forces-v1",
+   "date": "2026-12-27T17:32:57Z",
+   "title": "Супротивні сили",
+   "author": "Полін Е. Гопкінс",
+   "original": "Pauline E. Hopkins. Contending Forces",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/pauline-e-hopkins/contending-forces",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/pauline-e-hopkins-contending-forces-v1/pauline-e-hopkins-contending-forces.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "pauline-e-hopkins-contending-forces.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/pauline-e-hopkins-contending-forces-v1/pauline-e-hopkins-contending-forces.uk.epub",
+     "size": 581810
+    },
+    {
+     "ext": "md",
+     "name": "pauline-e-hopkins-contending-forces.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/pauline-e-hopkins-contending-forces-v1/pauline-e-hopkins-contending-forces.uk.md",
+     "size": 811878
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У відповідь на майбутню відміну рабства в Британській імперії, Чарльз Монтфорт, англійський плантатор із Бермуд, вирішує перевезти свою родину (і своїх рабів) до південних штатів Америки, щоб звільнити їх за власним графіком. Проте прибуття Монтфорта викликає заздрість і гнів його сусідів, які вбивають Монтфорта та захоплюють його дружину й синів у рабство.",
+    "Через кілька десятиліть нащадки Чарльза Монтфорта виживають у родині Смітів, сім’ї чорношкірих бостонців, на чолі з матріархом Ма Сміт, яка утримує пансіон разом зі своєю дочкою Дорою та сином Віллом. Коли до пансіону прибуває прекрасна, але загадкова жінка кольору шкіри на ім’я Сапфо Кларк, наречений Дори Джон П. Ленглі захоплюється нею та починає змагатися за її увагу разом із Віллом Смітом. Змагання залицяльників відбувається на тлі постійного расового насильства в Сполучених Штатах, розкриваючи болісні історії всіх причетних."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "pearl-s-buck-the-mother",
    "version": 1,
