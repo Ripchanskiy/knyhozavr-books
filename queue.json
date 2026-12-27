@@ -6,33 +6,28 @@
    "id": "p-t-barnum-struggles-and-triumphs",
    "title": "Struggles and Triumphs",
    "author": "P. T. Barnum",
-   "percent": 74
-  },
-  {
-   "id": "paul-dukes-red-dusk-and-the-morrow",
-   "title": "Red Dusk and the Morrow",
-   "author": "Paul Dukes",
-   "percent": 69
+   "percent": 86
   },
   {
    "id": "paul-laurence-dunbar-the-sport-of-the-gods",
    "title": "The Sport of the Gods",
    "author": "Paul Laurence Dunbar",
-   "percent": 33
+   "percent": 76
   },
   {
    "id": "paul-laurence-dunbar-the-uncalled",
    "title": "The Uncalled",
    "author": "Paul Laurence Dunbar",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 45
+  },
   {
    "id": "pauline-e-hopkins-contending-forces",
    "title": "Contending Forces",
-   "author": "Pauline E. Hopkins"
-  },
+   "author": "Pauline E. Hopkins",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "pauline-e-hopkins-of-one-blood",
    "title": "Of One Blood",
@@ -177,8 +172,13 @@
    "id": "rafael-sabatini-scaramouche",
    "title": "Scaramouche",
    "author": "Rafael Sabatini"
+  },
+  {
+   "id": "rafael-sabatini-the-sea-hawk",
+   "title": "The Sea Hawk",
+   "author": "Rafael Sabatini"
   }
  ],
- "waiting": 94,
- "generated_at": "2026-12-27T15:50:00+00:00"
+ "waiting": 93,
+ "generated_at": "2026-12-27T16:14:28+00:00"
 }
