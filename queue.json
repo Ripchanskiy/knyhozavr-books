@@ -12,7 +12,7 @@
    "id": "p-g-wodehouse-jeeves-stories",
    "title": "Jeeves Stories",
    "author": "P. G. Wodehouse",
-   "percent": 66
+   "percent": 67
   },
   {
    "id": "p-g-wodehouse-leave-it-to-psmith",
@@ -24,7 +24,7 @@
    "id": "p-g-wodehouse-mike",
    "title": "Mike",
    "author": "P. G. Wodehouse",
-   "percent": 0
+   "percent": 1
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 118,
- "generated_at": "2026-12-27T02:31:48+00:00"
+ "generated_at": "2026-12-27T02:32:18+00:00"
 }
