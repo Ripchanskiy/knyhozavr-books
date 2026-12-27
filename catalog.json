@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T16:45:18+00:00",
+ "generated_at": "2026-12-27T17:27:18+00:00",
  "books": [
+  {
+   "id": "pauline-e-hopkins-of-one-blood",
+   "version": 1,
+   "tag": "pauline-e-hopkins-of-one-blood-v1",
+   "fingerprint": "f14eaa27c898847c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/pauline-e-hopkins-of-one-blood-v1",
+   "date": "2026-12-27T17:27:18Z",
+   "title": "З однієї крові",
+   "author": "Полін Е. Гопкінс",
+   "original": "Pauline E. Hopkins. Of One Blood",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/pauline-e-hopkins/of-one-blood",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/pauline-e-hopkins-of-one-blood-v1/pauline-e-hopkins-of-one-blood.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "pauline-e-hopkins-of-one-blood.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/pauline-e-hopkins-of-one-blood-v1/pauline-e-hopkins-of-one-blood.uk.epub",
+     "size": 720690
+    },
+    {
+     "ext": "md",
+     "name": "pauline-e-hopkins-of-one-blood.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/pauline-e-hopkins-of-one-blood-v1/pauline-e-hopkins-of-one-blood.uk.md",
+     "size": 524138
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Навчаючись у медичній школі в Бостоні, Реюел Бріґґз не має ні багатства, ні гарної зовнішності, притаманних тому вищому білому суспільству, в якому він обертається. Проте він неймовірно талановитий і має рідкісний дар у психологічному вивченні містики та надприродних явищ. Навіть якщо його однолітки не надто прихильні до нього, вони не можуть не захоплюватися його талантом і, відповідно, звертаються до нього по допомогу, щоб досягти розуму хворих і вмираючих, які інакше були б втрачені. Хоча ця сфера містики є справою всього його життя і єдиним талантом, вона може незабаром стати його падінням, оскільки веде його темним шляхом секретів і відкриттів.",
+    "«Одне походження» вперше було опубліковано частинами в журналі «The Colored American Magazine», який на той час редагувала Гопкінс. Написаний на межі століть і невдовзі після Громадянської війни, роман досліджує спадок рабства, питання ідентичності та межі любові й вірності."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "paul-laurence-dunbar-the-uncalled",
    "version": 1,
