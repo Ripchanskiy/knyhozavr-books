@@ -8495,6 +8495,15 @@
   "review": true,
   "tag": "p-t-barnum-the-humbugs-of-the-world-v1"
  },
+ "paul-dukes-red-dusk-and-the-morrow": {
+  "bytes": 2006075,
+  "chapters": 16,
+  "date": "2026-12-27",
+  "fingerprint": "42eec1468df5176e",
+  "rel": "paul-dukes/red-dusk-and-the-morrow",
+  "review": true,
+  "tag": "paul-dukes-red-dusk-and-the-morrow-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
