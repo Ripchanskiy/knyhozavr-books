@@ -8360,6 +8360,15 @@
   "review": true,
   "tag": "p-g-wodehouse-right-ho-jeeves-v1"
  },
+ "p-g-wodehouse-school-stories": {
+  "bytes": 2008569,
+  "chapters": 23,
+  "date": "2026-12-27",
+  "fingerprint": "da93c50b4a76a1a0",
+  "rel": "p-g-wodehouse/school-stories",
+  "review": true,
+  "tag": "p-g-wodehouse-school-stories-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
