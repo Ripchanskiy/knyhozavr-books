@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T07:20:33+00:00",
+ "generated_at": "2026-12-27T08:25:01+00:00",
  "books": [
+  {
+   "id": "p-g-wodehouse-right-ho-jeeves",
+   "version": 1,
+   "tag": "p-g-wodehouse-right-ho-jeeves-v1",
+   "fingerprint": "d9b6a71b7aa436f2",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/p-g-wodehouse-right-ho-jeeves-v1",
+   "date": "2026-12-27T08:25:00Z",
+   "title": "Дживс, усе гаразд",
+   "author": "П. Ґ. Вудгауз",
+   "original": "P. G. Wodehouse. Right Ho, Jeeves",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/p-g-wodehouse/right-ho-jeeves",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-right-ho-jeeves-v1/p-g-wodehouse-right-ho-jeeves.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "p-g-wodehouse-right-ho-jeeves.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-right-ho-jeeves-v1/p-g-wodehouse-right-ho-jeeves.uk.epub",
+     "size": 826089
+    },
+    {
+     "ext": "md",
+     "name": "p-g-wodehouse-right-ho-jeeves.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-right-ho-jeeves-v1/p-g-wodehouse-right-ho-jeeves.uk.md",
+     "size": 684132
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Усе гаразд, Джівс» — другий роман, у якому фігурують популярні персонажі П. Ґ. Вудгауса — Берті Вустер і Джівс. Берті, представник англійського вищого класу та один з «ледарів-багатіїв», щосили намагається влаштувати стосунки між двома парами своїх друзів. Хоча він і має добрі наміри, його недолугі спроби, як завжди, завдають більше шкоди, ніж користі, і залишається сподіватися, що його камердинер Джівс зможе все виправити.",
+    "«Усе гаразд, Джівс» — плавне, легке й часто веселе читання, чудовий приклад того, чому Берті Вустер і Джівс стали такими культовими літературними персонажами."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "o-henry-short-fiction",
    "version": 1,
