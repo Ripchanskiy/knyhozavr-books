@@ -8270,6 +8270,15 @@
   "review": true,
   "tag": "p-g-wodehouse-indiscretions-of-archie-v1"
  },
+ "p-g-wodehouse-jeeves-stories": {
+  "bytes": 3684079,
+  "chapters": 26,
+  "date": "2026-12-27",
+  "fingerprint": "6767fc717961c6ec",
+  "rel": "p-g-wodehouse/jeeves-stories",
+  "review": true,
+  "tag": "p-g-wodehouse-jeeves-stories-v1"
+ },
  "p-g-wodehouse-leave-it-to-psmith": {
   "bytes": 1945926,
   "chapters": 14,
@@ -8296,6 +8305,15 @@
   "rel": "p-g-wodehouse/mr-mulliner-stories",
   "review": true,
   "tag": "p-g-wodehouse-mr-mulliner-stories-v1"
+ },
+ "p-g-wodehouse-psmith-in-the-city": {
+  "bytes": 1890195,
+  "chapters": 30,
+  "date": "2026-12-27",
+  "fingerprint": "c155036c2c5f1cea",
+  "rel": "p-g-wodehouse/psmith-in-the-city",
+  "review": true,
+  "tag": "p-g-wodehouse-psmith-in-the-city-v1"
  },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
