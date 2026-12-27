@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T01:06:44+00:00",
+ "generated_at": "2026-12-27T02:31:31+00:00",
  "books": [
+  {
+   "id": "p-g-wodehouse-love-among-the-chickens",
+   "version": 1,
+   "tag": "p-g-wodehouse-love-among-the-chickens-v1",
+   "fingerprint": "3971115707ffe4d5",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/p-g-wodehouse-love-among-the-chickens-v1",
+   "date": "2026-12-27T02:31:31Z",
+   "title": "Кохання серед курей",
+   "author": "П. Ґ. Вудгауз",
+   "original": "P. G. Wodehouse. Love Among the Chickens",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/p-g-wodehouse/love-among-the-chickens",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-love-among-the-chickens-v1/p-g-wodehouse-love-among-the-chickens.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "p-g-wodehouse-love-among-the-chickens.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-love-among-the-chickens-v1/p-g-wodehouse-love-among-the-chickens.uk.epub",
+     "size": 703633
+    },
+    {
+     "ext": "md",
+     "name": "p-g-wodehouse-love-among-the-chickens.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-love-among-the-chickens-v1/p-g-wodehouse-love-among-the-chickens.uk.md",
+     "size": 478805
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Wodehouse once described his writing as “musical comedy without music,” and Love Among the Chickens is one of the earliest examples of his trademark style. The narrator, Jeremy Garnet, is a mild-mannered author attempting to finish his next novel in peace and quiet. Enter Stanley Ukridge, a man brimming with endless schemes, who draws the narrator into his latest, “the idea of a lifetime”—running a chicken farm.",
+    "With little practical knowledge, yet boundless ambition, they move to a country house and put the plan into action. Along the way, Garnet falls headlong in love with a woman on the train, and becomes consumed with winning her heart, despite formidable obstacles.",
+    "The original edition of Love Among the Chickens was published in the UK in 1906. This newer edition dates from 1921 and is described as “entirely rewritten by the author.” It is the first introduction in print of the character Ukridge, who would appear again in other short stories and novels by Wodehouse."
+   ],
+   "description_lang": "en"
+  },
   {
    "id": "p-g-wodehouse-golf-stories",
    "version": 1,
