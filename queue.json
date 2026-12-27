@@ -6,38 +6,28 @@
    "id": "philip-gibbs-now-it-can-be-told",
    "title": "Now It Can Be Told",
    "author": "Philip Gibbs",
-   "percent": 66
+   "percent": 94
   },
   {
    "id": "philip-k-dick-short-fiction",
    "title": "Short Fiction",
    "author": "Philip K. Dick",
-   "percent": 32
+   "percent": 52
   },
-  {
-   "id": "philip-macdonald-the-rasp",
-   "title": "The Rasp",
-   "author": "Philip MacDonald",
-   "percent": 63
-  },
-  {
-   "id": "philip-wylie-gladiator",
-   "title": "Gladiator",
-   "author": "Philip Wylie",
-   "percent": 61
-  }
- ],
- "next": [
   {
    "id": "pierre-joseph-proudhon-what-is-property-benjamin",
    "title": "What Is Property?",
-   "author": "Pierre-Joseph Proudhon"
+   "author": "Pierre-Joseph Proudhon",
+   "percent": 1
   },
   {
    "id": "pierre-souvestre-marcel-allain-fantomas-cranstou",
    "title": "Fantômas",
-   "author": "Pierre Souvestre, Marcel Allain"
-  },
+   "author": "Pierre Souvestre, Marcel Allain",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "plato-dialogues-benjamin-jowett",
    "title": "Dialogues",
@@ -177,8 +167,18 @@
    "id": "richard-hughes-a-high-wind-in-jamaica",
    "title": "A High Wind in Jamaica",
    "author": "Richard Hughes"
+  },
+  {
+   "id": "richard-jefferies-after-london",
+   "title": "After London",
+   "author": "Richard Jefferies"
+  },
+  {
+   "id": "richard-jefferies-amaryllis-at-the-fair",
+   "title": "Amaryllis at the Fair",
+   "author": "Richard Jefferies"
   }
  ],
- "waiting": 84,
- "generated_at": "2026-12-27T19:06:06+00:00"
+ "waiting": 82,
+ "generated_at": "2026-12-27T19:47:05+00:00"
 }
