@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T02:32:01+00:00",
+ "generated_at": "2026-12-27T02:33:32+00:00",
  "books": [
+  {
+   "id": "p-g-wodehouse-leave-it-to-psmith",
+   "version": 1,
+   "tag": "p-g-wodehouse-leave-it-to-psmith-v1",
+   "fingerprint": "7b51924cab1e79dc",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/p-g-wodehouse-leave-it-to-psmith-v1",
+   "date": "2026-12-27T02:33:32Z",
+   "title": "Залиши це на Псміта",
+   "author": "П. Ґ. Вудгауз",
+   "original": "P. G. Wodehouse. Leave It to Psmith",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/p-g-wodehouse/leave-it-to-psmith",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-leave-it-to-psmith-v1/p-g-wodehouse-leave-it-to-psmith.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "p-g-wodehouse-leave-it-to-psmith.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-leave-it-to-psmith-v1/p-g-wodehouse-leave-it-to-psmith.uk.epub",
+     "size": 656587
+    },
+    {
+     "ext": "md",
+     "name": "p-g-wodehouse-leave-it-to-psmith.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-leave-it-to-psmith-v1/p-g-wodehouse-leave-it-to-psmith.uk.md",
+     "size": 841843
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Псміт, який опинився у скрутному становищі, подає оголошення в газету про те, що береться за будь-яку роботу, і почесний Фредді Тріпвуд, молодший син лорда Емсворта, наймає Псміта, щоб той викрав діамантове намисто його тітки Констанс. Псміт проникає в замок Блендінґс, видаючи себе за канадського поета. Він закохується в Ів Голлідей і мусить витримувати підозри та нагляд невсипущого й ефективного Бакстера. Тим часом інші мешканці замку Блендінґс теж полюють за намистом.",
+    "Сер Пелем Ґренвіль Вудгауз був англійським письменником і одним із найпопулярніших гумористів двадцятого століття. Після закінчення школи він працював у банку, але не любив цю роботу і у вільний час почав писати. Його ранні романи були переважно шкільними історіями, але згодом він перейшов до комічної прози, створивши кількох постійних персонажів, які з роками стали добре знайомі публіці.",
+    "«Залиште це Псміту» спочатку публікувався частинами в американському журналі «Saturday Evening Post» та британському «Grand Magazine» у 1923 році. Це продовження роману «Псміт, журналіст»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "p-g-wodehouse-love-among-the-chickens",
    "version": 1,
