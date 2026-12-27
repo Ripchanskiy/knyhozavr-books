@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T15:32:00+00:00",
+ "generated_at": "2026-12-27T15:49:41+00:00",
  "books": [
+  {
+   "id": "p-t-barnum-the-humbugs-of-the-world",
+   "version": 1,
+   "tag": "p-t-barnum-the-humbugs-of-the-world-v1",
+   "fingerprint": "cd8e4e422330812f",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/p-t-barnum-the-humbugs-of-the-world-v1",
+   "date": "2026-12-27T15:49:41Z",
+   "title": "Світові ошуканці",
+   "author": "П. Т. Барнум",
+   "original": "P. T. Barnum. The Humbugs of the World",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/p-t-barnum/the-humbugs-of-the-world",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-t-barnum-the-humbugs-of-the-world-v1/p-t-barnum-the-humbugs-of-the-world.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "p-t-barnum-the-humbugs-of-the-world.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-t-barnum-the-humbugs-of-the-world-v1/p-t-barnum-the-humbugs-of-the-world.uk.epub",
+     "size": 921044
+    },
+    {
+     "ext": "md",
+     "name": "p-t-barnum-the-humbugs-of-the-world.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-t-barnum-the-humbugs-of-the-world-v1/p-t-barnum-the-humbugs-of-the-world.uk.md",
+     "size": 1090129
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Нісенітниця… Я не повірю цьому», — так відповідає Скрудж, коли стикається з привидом свого померлого компаньйона Джейкоба Марлі у «Різдвяній пісні», і так само впевнено, як Дікенс знає, що привиди — це нісенітниця, так само вважає й П. Т. Барнум, який пише через покоління. Для Барнума нісенітниця починається в Едемському саду зі спокуси Єви і пронизує всю історію, крізь кожну епоху і в кожній країні, аж до його власного часу, коли «Великий Дух Поштмейстер» публікує листи від привидів ветеранів, які нещодавно загинули під час Громадянської війни.",
+    "Самому Барнуму часто давали прізвисько «Принц Нісенітниць», але він не був циніком. У цій книзі він намагається зробити своїх співгромадян трохи мудрішими за допомогою каталогу колоритних персонажів і подій, а також глузливих коментарів про те, як розважливій людині варто бути більш скептичною. Він виступає проти всіляких класичних нісенітниць, як-от привиди, відьми та спіритуалісти, але також називає нісенітницею сумнівні інвестиційні схеми, містифікації, шахраїв, партизанський маркетинг і політичних брудних трюкачів, перш ніж висвітлити патентні ліки свого часу, недоброякісні продукти та фальсифіковані напої. Як оповідач, Барнум розмовний і по-батьківськи привітний, ділиться мудрістю своїх років і відкриває інтимне вікно в Нову Англію середини ХІХ століття."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "p-g-wodehouse-ukridge-stories",
    "version": 1,
