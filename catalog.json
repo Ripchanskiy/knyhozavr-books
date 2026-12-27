@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T19:56:51+00:00",
+ "generated_at": "2026-12-27T21:29:36+00:00",
  "books": [
+  {
+   "id": "philip-k-dick-short-fiction",
+   "version": 1,
+   "tag": "philip-k-dick-short-fiction-v1",
+   "fingerprint": "d84c677ba53fe113",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/philip-k-dick-short-fiction-v1",
+   "date": "2026-12-27T21:29:35Z",
+   "title": "Коротка проза",
+   "author": "Філіп К. Дік",
+   "original": "Philip K. Dick. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика",
+    "Фентезі",
+    "Гумор",
+    "Оповідання",
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/philip-k-dick/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/philip-k-dick-short-fiction-v1/philip-k-dick-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "philip-k-dick-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/philip-k-dick-short-fiction-v1/philip-k-dick-short-fiction.uk.epub",
+     "size": 658172
+    },
+    {
+     "ext": "md",
+     "name": "philip-k-dick-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/philip-k-dick-short-fiction-v1/philip-k-dick-short-fiction.uk.md",
+     "size": 1026694
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Філіп К. Дік створив собі міцну літературну репутацію, пишучи потужну наукову фантастику для дешевих журналів 50-х років і пізніше. Ця збірка кількох його коротких творів, розташованих у хронологічному порядку та всі опубліковані в нині неіснуючих журналах наукової фантастики, є зрізом його ранньої кар’єри. Багато з цих оповідань досліджують теми війни та питання, чи є людство за своєю суттю насильницьким і розірваним конфліктами. Кожне з них – це захоплива перлина спекулятивної фантастики."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "philip-gibbs-now-it-can-be-told",
    "version": 1,
