@@ -6,25 +6,25 @@
    "id": "o-henry-short-fiction",
    "title": "Short Fiction",
    "author": "O. Henry",
-   "percent": 65
+   "percent": 71
   },
   {
    "id": "p-g-wodehouse-jeeves-stories",
    "title": "Jeeves Stories",
    "author": "P. G. Wodehouse",
-   "percent": 40
+   "percent": 60
   },
   {
    "id": "p-g-wodehouse-leave-it-to-psmith",
    "title": "Leave It to Psmith",
    "author": "P. G. Wodehouse",
-   "percent": 39
+   "percent": 84
   },
   {
    "id": "p-g-wodehouse-love-among-the-chickens",
    "title": "Love Among the Chickens",
    "author": "P. G. Wodehouse",
-   "percent": 1
+   "percent": 75
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 119,
- "generated_at": "2026-12-27T01:07:01+00:00"
+ "generated_at": "2026-12-27T02:10:38+00:00"
 }
