@@ -6,33 +6,28 @@
    "id": "o-henry-short-fiction",
    "title": "Short Fiction",
    "author": "O. Henry",
-   "percent": 90
-  },
-  {
-   "id": "p-g-wodehouse-mike",
-   "title": "Mike",
-   "author": "P. G. Wodehouse",
-   "percent": 87
+   "percent": 92
   },
   {
    "id": "p-g-wodehouse-piccadilly-jim",
    "title": "Piccadilly Jim",
    "author": "P. G. Wodehouse",
-   "percent": 52
+   "percent": 70
   },
   {
    "id": "p-g-wodehouse-psmith-journalist",
    "title": "Psmith, Journalist",
    "author": "P. G. Wodehouse",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 28
+  },
   {
    "id": "p-g-wodehouse-right-ho-jeeves",
    "title": "Right Ho, Jeeves",
-   "author": "P. G. Wodehouse"
-  },
+   "author": "P. G. Wodehouse",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "p-g-wodehouse-school-stories",
    "title": "School Stories",
@@ -177,8 +172,13 @@
    "id": "philip-wylie-gladiator",
    "title": "Gladiator",
    "author": "Philip Wylie"
+  },
+  {
+   "id": "pierre-joseph-proudhon-what-is-property-benjamin",
+   "title": "What Is Property?",
+   "author": "Pierre-Joseph Proudhon"
   }
  ],
- "waiting": 114,
- "generated_at": "2026-12-27T05:29:18+00:00"
+ "waiting": 113,
+ "generated_at": "2026-12-27T05:55:48+00:00"
 }
