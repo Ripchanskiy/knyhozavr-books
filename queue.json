@@ -6,33 +6,28 @@
    "id": "plato-dialogues-benjamin-jowett",
    "title": "Dialogues",
    "author": "Plato",
-   "percent": 14
-  },
-  {
-   "id": "r-austin-freeman-the-darblay-mystery",
-   "title": "The D’Arblay Mystery",
-   "author": "R. Austin Freeman",
-   "percent": 51
+   "percent": 17
   },
   {
    "id": "r-austin-freeman-the-eye-of-osiris",
    "title": "The Eye of Osiris",
    "author": "R. Austin Freeman",
-   "percent": 27
+   "percent": 63
   },
   {
    "id": "r-austin-freeman-the-mystery-of-31-new-inn",
    "title": "The Mystery of 31, New Inn",
    "author": "R. Austin Freeman",
+   "percent": 49
+  },
+  {
+   "id": "r-austin-freeman-the-red-thumbmark",
+   "title": "The Red Thumbmark",
+   "author": "R. Austin Freeman",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "r-austin-freeman-the-red-thumbmark",
-   "title": "The Red Thumbmark",
-   "author": "R. Austin Freeman"
-  },
   {
    "id": "r-d-blackmore-lorna-doone",
    "title": "Lorna Doone",
@@ -177,8 +172,13 @@
    "id": "richmal-crompton-just-william",
    "title": "Just William",
    "author": "Richmal Crompton"
+  },
+  {
+   "id": "ring-lardner-fred-gross-stories",
+   "title": "Fred Gross Stories",
+   "author": "Ring Lardner"
   }
  ],
- "waiting": 76,
- "generated_at": "2026-12-27T22:39:27+00:00"
+ "waiting": 75,
+ "generated_at": "2026-12-27T23:22:53+00:00"
 }
