@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "p-g-wodehouse-ukridge-stories",
-   "title": "Ukridge Stories",
-   "author": "P. G. Wodehouse",
-   "percent": 80
-  },
-  {
    "id": "p-t-barnum-struggles-and-triumphs",
    "title": "Struggles and Triumphs",
    "author": "P. T. Barnum",
-   "percent": 46
+   "percent": 64
   },
   {
    "id": "p-t-barnum-the-humbugs-of-the-world",
    "title": "The Humbugs of the World",
    "author": "P. T. Barnum",
-   "percent": 38
+   "percent": 80
   },
   {
    "id": "paul-dukes-red-dusk-and-the-morrow",
    "title": "Red Dusk and the Morrow",
    "author": "Paul Dukes",
+   "percent": 46
+  },
+  {
+   "id": "paul-laurence-dunbar-the-sport-of-the-gods",
+   "title": "The Sport of the Gods",
+   "author": "Paul Laurence Dunbar",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "paul-laurence-dunbar-the-sport-of-the-gods",
-   "title": "The Sport of the Gods",
-   "author": "Paul Laurence Dunbar"
-  },
   {
    "id": "paul-laurence-dunbar-the-uncalled",
    "title": "The Uncalled",
@@ -177,8 +172,13 @@
    "id": "radclyffe-hall-the-well-of-loneliness",
    "title": "The Well of Loneliness",
    "author": "Radclyffe Hall"
+  },
+  {
+   "id": "rafael-sabatini-bellarion-the-fortunate",
+   "title": "Bellarion the Fortunate",
+   "author": "Rafael Sabatini"
   }
  ],
- "waiting": 96,
- "generated_at": "2026-12-27T14:58:13+00:00"
+ "waiting": 95,
+ "generated_at": "2026-12-27T15:32:18+00:00"
 }
