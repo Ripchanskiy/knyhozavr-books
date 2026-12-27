@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "percy-marks-the-plastic-age",
-   "title": "The Plastic Age",
-   "author": "Percy Marks",
-   "percent": 95
-  },
-  {
    "id": "philip-gibbs-now-it-can-be-told",
    "title": "Now It Can Be Told",
    "author": "Philip Gibbs",
-   "percent": 18
+   "percent": 21
   },
   {
    "id": "philip-k-dick-short-fiction",
    "title": "Short Fiction",
    "author": "Philip K. Dick",
-   "percent": 2
+   "percent": 4
   },
   {
    "id": "philip-macdonald-the-rasp",
    "title": "The Rasp",
    "author": "Philip MacDonald",
+   "percent": 5
+  },
+  {
+   "id": "philip-wylie-gladiator",
+   "title": "Gladiator",
+   "author": "Philip Wylie",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "philip-wylie-gladiator",
-   "title": "Gladiator",
-   "author": "Philip Wylie"
-  },
   {
    "id": "pierre-joseph-proudhon-what-is-property-benjamin",
    "title": "What Is Property?",
@@ -177,8 +172,13 @@
    "id": "richard-henry-dana-jr-two-years-before-the-mast",
    "title": "Two Years Before the Mast",
    "author": "Richard Henry Dana Jr."
+  },
+  {
+   "id": "richard-hughes-a-high-wind-in-jamaica",
+   "title": "A High Wind in Jamaica",
+   "author": "Richard Hughes"
   }
  ],
- "waiting": 85,
- "generated_at": "2026-12-27T17:59:15+00:00"
+ "waiting": 84,
+ "generated_at": "2026-12-27T18:03:47+00:00"
 }
