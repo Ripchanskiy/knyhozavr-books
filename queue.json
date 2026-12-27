@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "p-t-barnum-struggles-and-triumphs",
-   "title": "Struggles and Triumphs",
-   "author": "P. T. Barnum",
-   "percent": 94
-  },
-  {
    "id": "paul-laurence-dunbar-the-uncalled",
    "title": "The Uncalled",
    "author": "Paul Laurence Dunbar",
-   "percent": 70
+   "percent": 94
   },
   {
    "id": "pauline-e-hopkins-contending-forces",
    "title": "Contending Forces",
    "author": "Pauline E. Hopkins",
-   "percent": 19
+   "percent": 35
   },
   {
    "id": "pauline-e-hopkins-of-one-blood",
    "title": "Of One Blood",
    "author": "Pauline E. Hopkins",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 23
+  },
   {
    "id": "pearl-s-buck-the-mother",
    "title": "The Mother",
-   "author": "Pearl S. Buck"
-  },
+   "author": "Pearl S. Buck",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "percy-marks-the-plastic-age",
    "title": "The Plastic Age",
@@ -177,8 +172,13 @@
    "id": "ralph-waldo-emerson-essays",
    "title": "Essays",
    "author": "Ralph Waldo Emerson"
+  },
+  {
+   "id": "ralph-waldo-emerson-representative-men",
+   "title": "Representative Men",
+   "author": "Ralph Waldo Emerson"
   }
  ],
- "waiting": 92,
- "generated_at": "2026-12-27T16:28:26+00:00"
+ "waiting": 91,
+ "generated_at": "2026-12-27T16:41:31+00:00"
 }
