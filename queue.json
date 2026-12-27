@@ -6,33 +6,28 @@
    "id": "o-henry-short-fiction",
    "title": "Short Fiction",
    "author": "O. Henry",
-   "percent": 96
-  },
-  {
-   "id": "p-g-wodehouse-psmith-journalist",
-   "title": "Psmith, Journalist",
-   "author": "P. G. Wodehouse",
-   "percent": 73
+   "percent": 99
   },
   {
    "id": "p-g-wodehouse-right-ho-jeeves",
    "title": "Right Ho, Jeeves",
    "author": "P. G. Wodehouse",
-   "percent": 29
+   "percent": 46
   },
   {
    "id": "p-g-wodehouse-school-stories",
    "title": "School Stories",
    "author": "P. G. Wodehouse",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 22
+  },
   {
    "id": "p-g-wodehouse-short-fiction",
    "title": "Short Fiction",
-   "author": "P. G. Wodehouse"
-  },
+   "author": "P. G. Wodehouse",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "p-g-wodehouse-something-new",
    "title": "Something New",
@@ -177,8 +172,13 @@
    "id": "pierre-souvestre-marcel-allain-fantomas-cranstou",
    "title": "Fantômas",
    "author": "Pierre Souvestre, Marcel Allain"
+  },
+  {
+   "id": "plato-dialogues-benjamin-jowett",
+   "title": "Dialogues",
+   "author": "Plato"
   }
  ],
- "waiting": 112,
- "generated_at": "2026-12-27T06:38:38+00:00"
+ "waiting": 111,
+ "generated_at": "2026-12-27T07:05:00+00:00"
 }
