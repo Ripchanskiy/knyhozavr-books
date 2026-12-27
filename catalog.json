@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T10:27:54+00:00",
+ "generated_at": "2026-12-27T11:09:00+00:00",
  "books": [
+  {
+   "id": "p-g-wodehouse-the-coming-of-bill",
+   "version": 1,
+   "tag": "p-g-wodehouse-the-coming-of-bill-v1",
+   "fingerprint": "d03dbea2154d1e37",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/p-g-wodehouse-the-coming-of-bill-v1",
+   "date": "2026-12-27T11:09:00Z",
+   "title": "Наближення Білла",
+   "author": "П. Ґ. Вудгауз",
+   "original": "P. G. Wodehouse. The Coming of Bill",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/p-g-wodehouse/the-coming-of-bill",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-the-coming-of-bill-v1/p-g-wodehouse-the-coming-of-bill.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "p-g-wodehouse-the-coming-of-bill.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-the-coming-of-bill-v1/p-g-wodehouse-the-coming-of-bill.uk.epub",
+     "size": 665046
+    },
+    {
+     "ext": "md",
+     "name": "p-g-wodehouse-the-coming-of-bill.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/p-g-wodehouse-the-coming-of-bill-v1/p-g-wodehouse-the-coming-of-bill.uk.md",
+     "size": 794311
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Чудовий фізично розвинений і незалежно заможний англієць Кірк Вінфілд живе богемним життям художника-початківця в Нью-Йорку, змагаючись із другом-боксером Стівом і малюючи на полотнах, аж поки його життя не перевертає випадкова зустріч із Лорою Делейн Портер, авторитарною авторкою книг з євгеніки та гігієни. Вона одразу вирішує, що він одружиться з її племінницею Рут Бенністер, дочкою магната з Волл-стріт, і що їхня дитина виховуватиметься за її безжальними принципами. Коли народжується їхній син Білл, Кірк і Рут повинні знайти спосіб зорієнтуватися в їхньому новому житті разом, протистоячи течіям багатства її родини, його художнім прагненням і втручанню Лори.",
+    "Разом із «Маленьким самородком», написаним приблизно в той самий час, це один із небагатьох негумористичних романів Вудгауса, написаний для серійної публікації на прохання редактора журналу Munsey’s Magazine Боба Девіса і вперше опублікований там під назвою The White Hope. У Сполучених Штатах він вийшов під назвою Their Mutual Child, а у Великій Британії — під сучасною назвою."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "p-g-wodehouse-the-gold-bat",
    "version": 1,
