@@ -18,13 +18,13 @@
    "id": "p-g-wodehouse-the-head-of-kays",
    "title": "The Head of Kay’s",
    "author": "P. G. Wodehouse",
-   "percent": 1
+   "percent": 2
   },
   {
    "id": "p-g-wodehouse-the-little-nugget",
    "title": "The Little Nugget",
    "author": "P. G. Wodehouse",
-   "percent": 0
+   "percent": 1
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 105,
- "generated_at": "2026-12-27T10:27:48+00:00"
+ "generated_at": "2026-12-27T10:28:14+00:00"
 }
