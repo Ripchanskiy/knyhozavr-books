@@ -8333,6 +8333,15 @@
   "review": true,
   "tag": "p-g-wodehouse-psmith-in-the-city-v1"
  },
+ "p-g-wodehouse-psmith-journalist": {
+  "bytes": 2012882,
+  "chapters": 31,
+  "date": "2026-12-27",
+  "fingerprint": "a98055bfb5e8b9c1",
+  "rel": "p-g-wodehouse/psmith-journalist",
+  "review": true,
+  "tag": "p-g-wodehouse-psmith-journalist-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
