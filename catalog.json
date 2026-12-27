@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T18:03:24+00:00",
+ "generated_at": "2026-12-27T19:46:40+00:00",
  "books": [
+  {
+   "id": "philip-macdonald-the-rasp",
+   "version": 1,
+   "tag": "philip-macdonald-the-rasp-v1",
+   "fingerprint": "a3371f8003876201",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/philip-macdonald-the-rasp-v1",
+   "date": "2026-12-27T19:46:40Z",
+   "title": "Терпуг",
+   "author": "Філіп Макдональд",
+   "original": "Philip MacDonald. The Rasp",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/philip-macdonald/the-rasp",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/philip-macdonald-the-rasp-v1/philip-macdonald-the-rasp.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "philip-macdonald-the-rasp.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/philip-macdonald-the-rasp-v1/philip-macdonald-the-rasp.uk.epub",
+     "size": 503861
+    },
+    {
+     "ext": "md",
+     "name": "philip-macdonald-the-rasp.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/philip-macdonald-the-rasp-v1/philip-macdonald-the-rasp.uk.md",
+     "size": 720642
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Ентоні Ґетрін, полковник секретної служби у відставці, отримує від щотижневої газети доручення розслідувати вбивство міністра кабінету міністрів Джона Гуда. Прибувши в Ебботшол, він виявляє, що залізні алібі всіх причетних свідчать про те, що пошук убивці буде нелегким завданням. Завдяки своїй кмітливості, кільком друзям і трохи вдачі, Ентоні доведеться викрити злочинця, а можливо, й дещо інше, що він проґавив.",
+    "«Рашп» — це класичний детективний роман із замкненим колом підозрюваних. Філіп Макдональд майстерно дезорієнтує читача неодноразово, змушуючи його гадати до самого кінця."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "percy-marks-the-plastic-age",
    "version": 1,
