@@ -6,33 +6,28 @@
    "id": "pauline-e-hopkins-contending-forces",
    "title": "Contending Forces",
    "author": "Pauline E. Hopkins",
-   "percent": 40
-  },
-  {
-   "id": "pauline-e-hopkins-of-one-blood",
-   "title": "Of One Blood",
-   "author": "Pauline E. Hopkins",
-   "percent": 30
+   "percent": 94
   },
   {
    "id": "pearl-s-buck-the-mother",
    "title": "The Mother",
    "author": "Pearl S. Buck",
-   "percent": 10
+   "percent": 94
   },
   {
    "id": "percy-marks-the-plastic-age",
    "title": "The Plastic Age",
    "author": "Percy Marks",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 54
+  },
   {
    "id": "philip-francis-nowlan-armageddon-2419-a-d",
    "title": "Armageddon 2419 A.D.",
-   "author": "Philip Francis Nowlan"
-  },
+   "author": "Philip Francis Nowlan",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "philip-francis-nowlan-the-airlords-of-han",
    "title": "The Airlords of Han",
@@ -177,8 +172,13 @@
    "id": "ray-bradbury-short-fiction",
    "title": "Short Fiction",
    "author": "Ray Bradbury"
+  },
+  {
+   "id": "rene-descartes-philosophical-works-john-veitch",
+   "title": "Philosophical Works",
+   "author": "René Descartes"
   }
  ],
- "waiting": 90,
- "generated_at": "2026-12-27T16:45:38+00:00"
+ "waiting": 89,
+ "generated_at": "2026-12-27T17:27:37+00:00"
 }
