@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "p-g-wodehouse-right-ho-jeeves",
-   "title": "Right Ho, Jeeves",
-   "author": "P. G. Wodehouse",
-   "percent": 57
-  },
-  {
    "id": "p-g-wodehouse-school-stories",
    "title": "School Stories",
    "author": "P. G. Wodehouse",
-   "percent": 35
+   "percent": 89
   },
   {
    "id": "p-g-wodehouse-short-fiction",
    "title": "Short Fiction",
    "author": "P. G. Wodehouse",
-   "percent": 5
+   "percent": 22
   },
   {
    "id": "p-g-wodehouse-something-new",
    "title": "Something New",
    "author": "P. G. Wodehouse",
-   "percent": 3
-  }
- ],
- "next": [
+   "percent": 59
+  },
   {
    "id": "p-g-wodehouse-the-adventures-of-sally",
    "title": "The Adventures of Sally",
-   "author": "P. G. Wodehouse"
-  },
+   "author": "P. G. Wodehouse",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "p-g-wodehouse-the-coming-of-bill",
    "title": "The Coming of Bill",
@@ -177,8 +172,13 @@
    "id": "procopius-the-secret-history-richard-atwater",
    "title": "The Secret History",
    "author": "Procopius"
+  },
+  {
+   "id": "r-a-lafferty-short-fiction",
+   "title": "Short Fiction",
+   "author": "R. A. Lafferty"
   }
  ],
- "waiting": 110,
- "generated_at": "2026-12-27T07:20:56+00:00"
+ "waiting": 109,
+ "generated_at": "2026-12-27T08:25:21+00:00"
 }
