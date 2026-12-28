@@ -6,33 +6,28 @@
    "id": "plato-dialogues-benjamin-jowett",
    "title": "Dialogues",
    "author": "Plato",
-   "percent": 67
-  },
-  {
-   "id": "rafael-sabatini-the-sea-hawk",
-   "title": "The Sea Hawk",
-   "author": "Rafael Sabatini",
-   "percent": 97
+   "percent": 68
   },
   {
    "id": "ralph-waldo-emerson-essays",
    "title": "Essays",
    "author": "Ralph Waldo Emerson",
-   "percent": 82
+   "percent": 89
   },
   {
    "id": "ralph-waldo-emerson-representative-men",
    "title": "Representative Men",
    "author": "Ralph Waldo Emerson",
-   "percent": 5
-  }
- ],
- "next": [
+   "percent": 24
+  },
   {
    "id": "ray-bradbury-short-fiction",
    "title": "Short Fiction",
-   "author": "Ray Bradbury"
-  },
+   "author": "Ray Bradbury",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "rene-descartes-philosophical-works-john-veitch",
    "title": "Philosophical Works",
@@ -177,8 +172,13 @@
    "id": "rolf-boldrewood-robbery-under-arms",
    "title": "Robbery Under Arms",
    "author": "Rolf Boldrewood"
+  },
+  {
+   "id": "romain-rolland-clerambault-katherine-miller",
+   "title": "Clerambault",
+   "author": "Romain Rolland"
   }
  ],
- "waiting": 98,
- "generated_at": "2026-12-28T08:40:35+00:00"
+ "waiting": 97,
+ "generated_at": "2026-12-28T08:45:45+00:00"
 }
