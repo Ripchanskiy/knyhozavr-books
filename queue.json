@@ -3,16 +3,10 @@
  "every": 60,
  "running": [
   {
-   "id": "ring-lardner-gullibles-travels",
-   "title": "Gullible’s Travels",
-   "author": "Ring Lardner",
-   "percent": 99
-  },
-  {
    "id": "ring-lardner-jack-keefe-stories",
    "title": "Jack Keefe Stories",
    "author": "Ring Lardner",
-   "percent": 50
+   "percent": 51
   },
   {
    "id": "ring-lardner-short-fiction",
@@ -24,15 +18,16 @@
    "id": "robert-derby-holmes-a-yankee-in-the-trenches",
    "title": "A Yankee in the Trenches",
    "author": "Robert Derby Holmes",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 5
+  },
   {
    "id": "robert-e-howard-conan-stories",
    "title": "Conan Stories",
-   "author": "Robert E. Howard"
-  },
+   "author": "Robert E. Howard",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "robert-e-howard-short-fiction",
    "title": "Short Fiction",
@@ -177,8 +172,13 @@
    "id": "samuel-johnson-the-history-of-rasselas-prince-of",
    "title": "The History of Rasselas, Prince of Abyssinia",
    "author": "Samuel Johnson"
+  },
+  {
+   "id": "samuel-pepys-the-diary",
+   "title": "The Diary",
+   "author": "Samuel Pepys"
   }
  ],
- "waiting": 76,
- "generated_at": "2026-12-28T17:13:42+00:00"
+ "waiting": 75,
+ "generated_at": "2026-12-28T17:15:04+00:00"
 }
