@@ -6,33 +6,28 @@
    "id": "plato-dialogues-benjamin-jowett",
    "title": "Dialogues",
    "author": "Plato",
-   "percent": 36
-  },
-  {
-   "id": "r-d-blackmore-lorna-doone",
-   "title": "Lorna Doone",
-   "author": "R. D. Blackmore",
-   "percent": 95
+   "percent": 37
   },
   {
    "id": "r-m-ballantyne-the-coral-island",
    "title": "The Coral Island",
    "author": "R. M. Ballantyne",
-   "percent": 58
+   "percent": 71
   },
   {
    "id": "rabindranath-tagore-the-home-and-the-world-suren",
    "title": "The Home and the World",
    "author": "Rabindranath Tagore",
+   "percent": 13
+  },
+  {
+   "id": "radclyffe-hall-adams-breed",
+   "title": "Adam’s Breed",
+   "author": "Radclyffe Hall",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "radclyffe-hall-adams-breed",
-   "title": "Adam’s Breed",
-   "author": "Radclyffe Hall"
-  },
   {
    "id": "radclyffe-hall-the-well-of-loneliness",
    "title": "The Well of Loneliness",
@@ -177,8 +172,13 @@
    "id": "robert-e-howard-conan-stories",
    "title": "Conan Stories",
    "author": "Robert E. Howard"
+  },
+  {
+   "id": "robert-e-howard-short-fiction",
+   "title": "Short Fiction",
+   "author": "Robert E. Howard"
   }
  ],
- "waiting": 68,
- "generated_at": "2026-12-28T03:08:31+00:00"
+ "waiting": 67,
+ "generated_at": "2026-12-28T03:18:24+00:00"
 }
