@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T14:57:11+00:00",
+ "generated_at": "2026-12-28T15:29:02+00:00",
  "books": [
+  {
+   "id": "ring-lardner-fred-gross-stories",
+   "version": 1,
+   "tag": "ring-lardner-fred-gross-stories-v1",
+   "fingerprint": "4afd1bebb1b1ada4",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ring-lardner-fred-gross-stories-v1",
+   "date": "2026-12-28T15:29:01Z",
+   "title": "Історії Фреда Ґросса",
+   "author": "Рінг Ларднер",
+   "original": "Ring Lardner. Fred Gross Stories",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/ring-lardner/fred-gross-stories",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ring-lardner-fred-gross-stories-v1/ring-lardner-fred-gross-stories.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "ring-lardner-fred-gross-stories.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ring-lardner-fred-gross-stories-v1/ring-lardner-fred-gross-stories.uk.epub",
+     "size": 685620
+    },
+    {
+     "ext": "md",
+     "name": "ring-lardner-fred-gross-stories.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ring-lardner-fred-gross-stories-v1/ring-lardner-fred-gross-stories.uk.md",
+     "size": 459667
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Ну що ж, Чарлі, після всього сказаного й зробленого, це єдине життя, коли маєш дітей, і якби я був на твоєму місці, я б не гаяв часу, а взявся за справу».",
+    "Фред А. Ґросс, помічник начальника детективів чиказької поліції, втілює американську мрію, покидаючи свою квартиру на півдні Чикаго, щоб збудувати дім на зеленіших пасовищах у передмісті Еллісон, штат Іллінойс. Через серію листів до свого брата Чарлі в Нью-Йорку Фред пропонує відвертий погляд на конфлікти та інтриги свого нового життя. Чи то він має справу з нечесними підрядниками, свариться із сусідами, чи то вигадує схему швидкого збагачення на воєнному ринку акцій, Фред нічого не приховує і ділиться з братом майже кожною деталлю свого нового життя — незалежно від того, як ці деталі його виставляють.",
+    "Рінг Ларднер спочатку опублікував історії про Фреда Ґросса в журналі «Ред Бук Меґезін» з 1915 по 1917 рік. Перші чотири історії згодом були перероблені в роман під назвою «Май власний дім».",
+    "Як це часто буває з головними героями в епістолярних творах Ларднера, Фред Ґросс пише неграмотно і заповнює сторінки незліченними орфографічними та граматичними помилками. Також, як і інші епістолярні герої Ларднера, він часто не помічає соціальних подій навколо себе, залишаючись блаженно невігласом щодо того факту, що справжній лиходій його історії — не його грубі сусіди, не сумнівні підрядники чи автосалони, а радше його власна відсутність передбачливості, імпульсивний контроль та загальна соціальна пристойність.",
+    "Хоча історії про Фреда Ґросса не такі відомі, як історії про Джека Кіфа, Ґросс має подібну безпорадну некомпетентність, як і Кіф, але на тлі середньокласового побуту, а не професійного бейсболу. Читачі сприймають Фреда Ґросса не як пародію на своїх кумирів, а як пародію на самих себе та на своє власне соціальне коло."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "plato-dialogues-benjamin-jowett",
    "version": 1,
@@ -43324,89 +43370,6 @@
    "description": [
     "«Голос з Півдня» було опубліковано 1892 року Анною Джулією Купер, освітянкою, яка стала однією з перших двох афроамериканок, що здобули ступінь магістра. Відтоді цей твір визнано однією з перших праць, присвячених теорії чорного фемінізму.",
     "Висловлюючи погляд, який у сучасних термінах можна описати як «інтерсекційний», Купер досліджує власний життєвий досвід освіченої афроамериканки та виступає за освіту афроамериканок як необхідний засіб досягнення расової рівності. Однак її виразна увага до ролі жінок у домогосподарстві була піддана критиці пізнішими теоретиками як поступка «культу домогосподарства» ХІХ століття, або ж, альтернативно, як стратегічна взаємодія з панівним культурним поглядом на жінок у її час. «Голос з Півдня» й досі читають та аналізують як новаторську працю в галузі афроамериканських жіночих досліджень."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "aesop-fables-v-s-vernon-jones",
-   "version": 1,
-   "tag": "aesop-fables-v-s-vernon-jones-v1",
-   "fingerprint": "4c23991233ddd809",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/aesop-fables-v-s-vernon-jones-v1",
-   "date": "2026-11-26T17:48:43Z",
-   "title": "Байки",
-   "author": "Езоп",
-   "original": "Aesop. Fables",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [],
-   "source": "https://standardebooks.org/ebooks/aesop/fables/v-s-vernon-jones",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aesop-fables-v-s-vernon-jones-v1/aesop-fables-v-s-vernon-jones.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "aesop-fables-v-s-vernon-jones.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aesop-fables-v-s-vernon-jones-v1/aesop-fables-v-s-vernon-jones.uk.epub",
-     "size": 519658
-    },
-    {
-     "ext": "md",
-     "name": "aesop-fables-v-s-vernon-jones.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aesop-fables-v-s-vernon-jones-v1/aesop-fables-v-s-vernon-jones.uk.md",
-     "size": 339000
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Чи то йдеться про користь повільного й стабільного поступу («Черепаха і Заєць»), необхідність винахідливості («Ворона і Глек»), чи про проблеми когнітивного дисонансу («Лисиця і Виноград»), у Езопа є байка на будь-який випадок. Езоп жив у Греції в VI столітті до нашої ери, настільки давно, що стало неможливо приписати йому авторство всіх цих байок. Деякі, безсумнівно, були переказами давніших міфів, деякі мають спільне коріння зі збірками байок з Індії та інших країв, а багато було додано вже після його смерті. Проте всі вони мають певну якість прози, яка вирізняє їх як такі, що належать до збірки, незалежно від авторства. Саме ця якість, у поєднанні з їхнім розумінням людської природи, означає, що вони витримали випробування часом протягом двадцяти п’яти століть.",
-    "Ця збірка — переклад 1912 року, здійснений В. С. Верноном Джонсом, і містить двісті вісімдесят чотири байки."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "aeschylus-the-libation-bearers-gilbert-murray",
-   "version": 1,
-   "tag": "aeschylus-the-libation-bearers-gilbert-murray-v1",
-   "fingerprint": "5889be69451acaae",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/aeschylus-the-libation-bearers-gilbert-murray-v1",
-   "date": "2026-11-26T17:42:25Z",
-   "title": "Жертвоприношення",
-   "author": "Есхіл",
-   "original": "Aeschylus. The Libation Bearers",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Драма"
-   ],
-   "source": "https://standardebooks.org/ebooks/aeschylus/the-libation-bearers/gilbert-murray",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aeschylus-the-libation-bearers-gilbert-murray-v1/aeschylus-the-libation-bearers-gilbert-murray.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "aeschylus-the-libation-bearers-gilbert-murray.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aeschylus-the-libation-bearers-gilbert-murray-v1/aeschylus-the-libation-bearers-gilbert-murray.uk.epub",
-     "size": 442557
-    },
-    {
-     "ext": "md",
-     "name": "aeschylus-the-libation-bearers-gilbert-murray.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aeschylus-the-libation-bearers-gilbert-murray-v1/aeschylus-the-libation-bearers-gilbert-murray.uk.md",
-     "size": 152047
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "У трагедії Есхіла «Хоефори», другій частині його трилогії «Орестея», триває цикл помсти, що почався з убивства Агамемнона. П’єса відкривається поверненням Ореста, сина Агамемнона та Клітемнестри, до Аргоса, щоб помститися за смерть батька. За наказом Аполлона, Орест і його сестра Електра планують убити вбивць Агамемнона — їхню матір Клітемнестру та її коханця Егісфа."
    ],
    "description_lang": "uk"
   }
