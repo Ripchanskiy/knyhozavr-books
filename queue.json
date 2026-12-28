@@ -6,33 +6,28 @@
    "id": "plato-dialogues-benjamin-jowett",
    "title": "Dialogues",
    "author": "Plato",
-   "percent": 32
+   "percent": 36
   },
   {
    "id": "r-d-blackmore-lorna-doone",
    "title": "Lorna Doone",
    "author": "R. D. Blackmore",
-   "percent": 73
+   "percent": 95
   },
   {
    "id": "r-m-ballantyne-the-coral-island",
    "title": "The Coral Island",
    "author": "R. M. Ballantyne",
-   "percent": 5
+   "percent": 58
   },
-  {
-   "id": "rabindranath-tagore-my-reminiscences-the-macmill",
-   "title": "My Reminiscences",
-   "author": "Rabindranath Tagore",
-   "percent": 3
-  }
- ],
- "next": [
   {
    "id": "rabindranath-tagore-the-home-and-the-world-suren",
    "title": "The Home and the World",
-   "author": "Rabindranath Tagore"
-  },
+   "author": "Rabindranath Tagore",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "radclyffe-hall-adams-breed",
    "title": "Adam’s Breed",
@@ -177,8 +172,13 @@
    "id": "robert-derby-holmes-a-yankee-in-the-trenches",
    "title": "A Yankee in the Trenches",
    "author": "Robert Derby Holmes"
+  },
+  {
+   "id": "robert-e-howard-conan-stories",
+   "title": "Conan Stories",
+   "author": "Robert E. Howard"
   }
  ],
- "waiting": 69,
- "generated_at": "2026-12-28T02:26:26+00:00"
+ "waiting": 68,
+ "generated_at": "2026-12-28T03:08:31+00:00"
 }
