@@ -8,24 +8,6 @@
   "review": true,
   "tag": "adam-smith-the-wealth-of-nations-v1"
  },
- "aeschylus-the-libation-bearers-gilbert-murray": {
-  "bytes": 355755,
-  "chapters": 3,
-  "date": "2026-11-26",
-  "fingerprint": "5889be69451acaae",
-  "rel": "aeschylus/the-libation-bearers",
-  "review": true,
-  "tag": "aeschylus-the-libation-bearers-gilbert-murray-v1"
- },
- "aesop-fables-v-s-vernon-jones": {
-  "bytes": 616392,
-  "chapters": 2,
-  "date": "2026-11-26",
-  "fingerprint": "4c23991233ddd809",
-  "rel": "aesop/fables",
-  "review": true,
-  "tag": "aesop-fables-v-s-vernon-jones-v1"
- },
  "agatha-christie-giants-bread": {
   "bytes": 2701543,
   "chapters": 29,
@@ -8836,6 +8818,15 @@
   "rel": "richard-steele/the-conscious-lovers",
   "review": true,
   "tag": "richard-steele-the-conscious-lovers-v1"
+ },
+ "ring-lardner-fred-gross-stories": {
+  "bytes": 978687,
+  "chapters": 7,
+  "date": "2026-12-28",
+  "fingerprint": "4afd1bebb1b1ada4",
+  "rel": "ring-lardner/fred-gross-stories",
+  "review": true,
+  "tag": "ring-lardner-fred-gross-stories-v1"
  },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
