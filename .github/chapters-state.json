@@ -8783,6 +8783,15 @@
   "review": true,
   "tag": "rafael-sabatini-bellarion-the-fortunate-v1"
  },
+ "rafael-sabatini-scaramouche": {
+  "bytes": 3417330,
+  "chapters": 38,
+  "date": "2026-12-28",
+  "fingerprint": "c23a327d16e7d61c",
+  "rel": "rafael-sabatini/scaramouche",
+  "review": true,
+  "tag": "rafael-sabatini-scaramouche-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
