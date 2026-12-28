@@ -494,15 +494,6 @@
   "review": true,
   "tag": "anne-parrish-the-perennial-bachelor-v1"
  },
- "anonymous-barlaam-and-ioasaph-george-ratcliffe-w": {
-  "bytes": 2669076,
-  "chapters": 43,
-  "date": "2026-11-26",
-  "fingerprint": "52e01c114b00a3da",
-  "rel": "anonymous/barlaam-and-ioasaph",
-  "review": true,
-  "tag": "anonymous-barlaam-and-ioasaph-george-ratcliffe-w-v1"
- },
  "anonymous-beowulf-john-lesslie-hall": {
   "bytes": 1986057,
   "chapters": 46,
@@ -8809,6 +8800,15 @@
   "rel": "richard-steele/the-conscious-lovers",
   "review": true,
   "tag": "richard-steele-the-conscious-lovers-v1"
+ },
+ "richmal-crompton-just-william": {
+  "bytes": 1233044,
+  "chapters": 12,
+  "date": "2026-12-28",
+  "fingerprint": "d5de0dedadb65f75",
+  "rel": "richmal-crompton/just-william",
+  "review": true,
+  "tag": "richmal-crompton-just-william-v1"
  },
  "ring-lardner-fred-gross-stories": {
   "bytes": 978687,

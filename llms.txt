@@ -6,7 +6,7 @@
 
 Free Ukrainian translations of public-domain classics: read online by chapter or download EPUB/Markdown.
 
-- Книжок: 988, авторів: 429; оновлено 2026-12-28.
+- Книжок: 988, авторів: 430; оновлено 2026-12-28.
 - Переклад машинний (MamayLM, модель для української від INSAIT). Біля кожної книжки сказано, чи її вже
   повністю вичитали люди; кожна нова версія містить схвалені правки.
 - Оригінали в суспільному надбанні; переклади вільні (CC0), їх можна читати, копіювати й поширювати.
@@ -1998,6 +1998,10 @@ Free Ukrainian translations of public-domain classics: read online by chapter or
 
 - [Вікрам і вампір](https://knyhozavr.org/richard-f-burton/vikram-and-the-vampire/): оригінал: Richard F. Burton. Vikram and the Vampire; жахи; читати онлайн: 15 розд.; машинний переклад
 
+### [Річмал Кромптон](https://knyhozavr.org/richmal-crompton/)
+
+- [Просто Вільям](https://knyhozavr.org/richmal-crompton/just-william/): оригінал: Richmal Crompton. Just William; гумор, дитяча література; читати онлайн: 12 розд.; машинний переклад
+
 ### [Серпень Стріндберг](https://knyhozavr.org/august-strindberg/)
 
 - [Пекло](https://knyhozavr.org/august-strindberg/the-inferno/): оригінал: August Strindberg. The Inferno; біографія, мемуари; читати онлайн: 18 розд.; машинний переклад
@@ -2279,7 +2283,6 @@ Free Ukrainian translations of public-domain classics: read online by chapter or
 ### Анонімні твори й книжки кількох авторів
 
 - [Беовульф](https://knyhozavr.org/anonymous/beowulf/): оригінал: Anonymous. Beowulf; поезія; читати онлайн: 46 розд.; машинний переклад
-- [Варлаам та Іоасаф](https://knyhozavr.org/anonymous/barlaam-and-ioasaph/): оригінал: Anonymous. Barlaam and Ioasaph; любовний роман, релігія; читати онлайн: 43 розд.; машинний переклад
 - [Гамільтон](https://knyhozavr.org/book/mary-p-hamlin-george-arliss-hamilton/): оригінал: Mary P. Hamlin, George Arliss. Hamilton; драма; читати онлайн: 6 розд.; машинний переклад
 - [Документи у справі](https://knyhozavr.org/book/dorothy-l-sayers-robert-eustace-the-documents-in/): оригінал: Dorothy L. Sayers, Robert Eustace. The Documents in the Case; детектив; читати онлайн: 52 розд.; машинний переклад
 - [Жерміні Ласерте](https://knyhozavr.org/book/edmond-de-goncourt-jules-de-goncourt-germinie-la/): оригінал: Edmond de Goncourt, Jules de Goncourt. Germinie Lacerteux; художня проза; читати онлайн: 73 розд.; машинний переклад
