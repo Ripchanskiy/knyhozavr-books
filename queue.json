@@ -6,33 +6,28 @@
    "id": "plato-dialogues-benjamin-jowett",
    "title": "Dialogues",
    "author": "Plato",
-   "percent": 86
-  },
-  {
-   "id": "richard-henry-dana-jr-two-years-before-the-mast",
-   "title": "Two Years Before the Mast",
-   "author": "Richard Henry Dana Jr.",
-   "percent": 84
+   "percent": 87
   },
   {
    "id": "richard-jefferies-amaryllis-at-the-fair",
    "title": "Amaryllis at the Fair",
    "author": "Richard Jefferies",
-   "percent": 4
+   "percent": 23
   },
   {
    "id": "richard-jefferies-greene-ferne-farm",
    "title": "Greene Ferne Farm",
    "author": "Richard Jefferies",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 28
+  },
   {
    "id": "richard-jefferies-the-dewy-morn",
    "title": "The Dewy Morn",
-   "author": "Richard Jefferies"
-  },
+   "author": "Richard Jefferies",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "richard-jefferies-worlds-end",
    "title": "World’s End",
@@ -177,8 +172,13 @@
    "id": "rudyard-kipling-captains-courageous",
    "title": "Captains Courageous",
    "author": "Rudyard Kipling"
+  },
+  {
+   "id": "rudyard-kipling-kim",
+   "title": "Kim",
+   "author": "Rudyard Kipling"
   }
  ],
- "waiting": 88,
- "generated_at": "2026-12-28T12:14:22+00:00"
+ "waiting": 87,
+ "generated_at": "2026-12-28T12:27:25+00:00"
 }
