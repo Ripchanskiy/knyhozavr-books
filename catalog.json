@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T05:47:44+00:00",
+ "generated_at": "2026-12-28T06:09:55+00:00",
  "books": [
+  {
+   "id": "radclyffe-hall-the-well-of-loneliness",
+   "version": 1,
+   "tag": "radclyffe-hall-the-well-of-loneliness-v1",
+   "fingerprint": "2fd27315c21dc23e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/radclyffe-hall-the-well-of-loneliness-v1",
+   "date": "2026-12-28T06:09:55Z",
+   "title": "Колодязь самотності",
+   "author": "Редкліф Голл",
+   "original": "Radclyffe Hall. The Well of Loneliness",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/radclyffe-hall/the-well-of-loneliness",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/radclyffe-hall-the-well-of-loneliness-v1/radclyffe-hall-the-well-of-loneliness.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "radclyffe-hall-the-well-of-loneliness.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/radclyffe-hall-the-well-of-loneliness-v1/radclyffe-hall-the-well-of-loneliness.uk.epub",
+     "size": 953969
+    },
+    {
+     "ext": "md",
+     "name": "radclyffe-hall-the-well-of-loneliness.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/radclyffe-hall-the-well-of-loneliness-v1/radclyffe-hall-the-well-of-loneliness.uk.md",
+     "size": 1594699
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Впевнені, що матимуть сина, сер Філіп і леді Анна Ґордон планують назвати свою першу дитину Стівеном. Натомість у них народжується донька, але вони вирішують залишити ім’я. Молода Стівен Ґордон продовжує дивувати своїх батьків своєю галасливою грою, вимогою коротшої зачіски та наполяганням на тому, щоб їздити верхи в чоловічій позі. Після дитячого захоплення покоївкою Стівен починає усвідомлювати, що вона відрізняється від того, чого від неї очікує світ. Зростаючи та покидаючи рідний дім, а потім і Англію, життя Стівен постійно формується її любов’ю та прихильністю до інших жінок.",
+    "Редкліфф Голл, як і її головна героїня, мала низку романтичних стосунків з іншими жінками та ідентифікувала себе як «інвертку», спираючись на теорію сексуальної інверсії, що розвивалася в той час. Голл написала цей роман частково для популяризації теорії та безпосередньо згадує в книзі деяких її прихильників.",
+    "Роман викликав сенсацію, коли його було опубліковано, що призвело до пародій, наслідувань і навіть театральної адаптації. Тиск на видавця з метою цензурувати роман змусив їх припинити його друк в Англії, але вони швидко імпортували примірники з Франції, щоб задовольнити попит. Сьогодні він залишається наріжним каменем квір-літератури."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "radclyffe-hall-adams-breed",
    "version": 1,
