@@ -8,15 +8,6 @@
   "review": true,
   "tag": "adam-smith-the-wealth-of-nations-v1"
  },
- "aeschylus-the-eumenides-gilbert-murray": {
-  "bytes": 350817,
-  "chapters": 3,
-  "date": "2026-11-26",
-  "fingerprint": "4757b1eaf58d7f18",
-  "rel": "aeschylus/the-eumenides",
-  "review": true,
-  "tag": "aeschylus-the-eumenides-gilbert-murray-v1"
- },
  "aeschylus-the-libation-bearers-gilbert-murray": {
   "bytes": 355755,
   "chapters": 3,
@@ -8827,6 +8818,15 @@
   "rel": "richard-jefferies/worlds-end",
   "review": true,
   "tag": "richard-jefferies-worlds-end-v1"
+ },
+ "richard-steele-the-conscious-lovers": {
+  "bytes": 831635,
+  "chapters": 11,
+  "date": "2026-12-28",
+  "fingerprint": "87b37b9cb87854e3",
+  "rel": "richard-steele/the-conscious-lovers",
+  "review": true,
+  "tag": "richard-steele-the-conscious-lovers-v1"
  },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
