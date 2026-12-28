@@ -8792,6 +8792,15 @@
   "review": true,
   "tag": "rafael-sabatini-scaramouche-v1"
  },
+ "rafael-sabatini-the-sea-hawk": {
+  "bytes": 3127134,
+  "chapters": 35,
+  "date": "2026-12-28",
+  "fingerprint": "4936e13e8815ce4c",
+  "rel": "rafael-sabatini/the-sea-hawk",
+  "review": true,
+  "tag": "rafael-sabatini-the-sea-hawk-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
