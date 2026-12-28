@@ -1,13 +1,4 @@
 {
- "a-merritt-the-moon-pool": {
-  "bytes": 2877948,
-  "chapters": 37,
-  "date": "2026-11-26",
-  "fingerprint": "59f3c0c1bf4945db",
-  "rel": "a-merritt/the-moon-pool",
-  "review": true,
-  "tag": "a-merritt-the-moon-pool-v1"
- },
  "a-p-herbert-the-house-by-the-river": {
   "bytes": 1607488,
   "chapters": 18,
@@ -8818,6 +8809,15 @@
   "rel": "richard-henry-dana-jr/to-cuba-and-back",
   "review": true,
   "tag": "richard-henry-dana-jr-to-cuba-and-back-v1"
+ },
+ "richard-jefferies-after-london": {
+  "bytes": 2413760,
+  "chapters": 33,
+  "date": "2026-12-28",
+  "fingerprint": "c60d925b80a8222d",
+  "rel": "richard-jefferies/after-london",
+  "review": true,
+  "tag": "richard-jefferies-after-london-v1"
  },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
