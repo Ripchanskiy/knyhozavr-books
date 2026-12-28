@@ -6,25 +6,25 @@
    "id": "richard-marsh-the-beetle",
    "title": "The Beetle",
    "author": "Richard Marsh",
-   "percent": 59
+   "percent": 0
   },
   {
    "id": "richmal-crompton-just-william",
    "title": "Just William",
    "author": "Richmal Crompton",
-   "percent": 17
+   "percent": 19
   },
   {
    "id": "ring-lardner-fred-gross-stories",
    "title": "Fred Gross Stories",
    "author": "Ring Lardner",
-   "percent": 15
+   "percent": 24
   },
   {
    "id": "ring-lardner-george-s-kaufman-june-moon",
    "title": "June Moon",
    "author": "Ring Lardner, George S. Kaufman",
-   "percent": 4
+   "percent": 7
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 81,
- "generated_at": "2026-12-28T14:57:39+00:00"
+ "generated_at": "2026-12-28T15:00:29+00:00"
 }
