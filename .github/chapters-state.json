@@ -1,22 +1,4 @@
 {
- "a-e-w-mason-the-house-of-the-arrow": {
-  "bytes": 2398847,
-  "chapters": 26,
-  "date": "2026-11-26",
-  "fingerprint": "ef21df328d3c7c0b",
-  "rel": "a-e-w-mason/the-house-of-the-arrow",
-  "review": true,
-  "tag": "a-e-w-mason-the-house-of-the-arrow-v1"
- },
- "a-e-w-mason-the-prisoner-in-the-opal": {
-  "bytes": 2596849,
-  "chapters": 29,
-  "date": "2026-11-26",
-  "fingerprint": "0149a27109c24224",
-  "rel": "a-e-w-mason/the-prisoner-in-the-opal",
-  "review": true,
-  "tag": "a-e-w-mason-the-prisoner-in-the-opal-v1"
- },
  "a-merritt-the-moon-pool": {
   "bytes": 2877948,
   "chapters": 37,
@@ -8791,6 +8773,15 @@
   "rel": "ralph-waldo-emerson/representative-men",
   "review": true,
   "tag": "ralph-waldo-emerson-representative-men-v1"
+ },
+ "ray-bradbury-short-fiction": {
+  "bytes": 1899058,
+  "chapters": 17,
+  "date": "2026-12-28",
+  "fingerprint": "1408dcf2195b3150",
+  "rel": "ray-bradbury/short-fiction",
+  "review": true,
+  "tag": "ray-bradbury-short-fiction-v1"
  },
  "rene-descartes-philosophical-works-john-veitch": {
   "bytes": 1620961,
