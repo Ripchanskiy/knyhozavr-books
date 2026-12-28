@@ -422,15 +422,6 @@
   "review": true,
   "tag": "ann-radcliffe-the-mysteries-of-udolpho-v1"
  },
- "anna-julia-cooper-a-voice-from-the-south": {
-  "bytes": 1392625,
-  "chapters": 12,
-  "date": "2026-11-26",
-  "fingerprint": "7fcb1221f2a317dd",
-  "rel": "anna-julia-cooper/a-voice-from-the-south",
-  "review": true,
-  "tag": "anna-julia-cooper-a-voice-from-the-south-v1"
- },
  "anna-katharine-green-a-strange-disappearance": {
   "bytes": 1466505,
   "chapters": 20,
@@ -8827,6 +8818,15 @@
   "rel": "ring-lardner/fred-gross-stories",
   "review": true,
   "tag": "ring-lardner-fred-gross-stories-v1"
+ },
+ "ring-lardner-george-s-kaufman-june-moon": {
+  "bytes": 587567,
+  "chapters": 5,
+  "date": "2026-12-28",
+  "fingerprint": "1b5585b1d1b5e45a",
+  "rel": "book/ring-lardner-george-s-kaufman-june-moon",
+  "review": true,
+  "tag": "ring-lardner-george-s-kaufman-june-moon-v1"
  },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
