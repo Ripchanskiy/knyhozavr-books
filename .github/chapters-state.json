@@ -8693,6 +8693,15 @@
   "review": true,
   "tag": "r-austin-freeman-the-red-thumbmark-v1"
  },
+ "r-d-blackmore-lorna-doone": {
+  "bytes": 6649594,
+  "chapters": 76,
+  "date": "2026-12-28",
+  "fingerprint": "4c7d15a0c8153e69",
+  "rel": "r-d-blackmore/lorna-doone",
+  "review": true,
+  "tag": "r-d-blackmore-lorna-doone-v1"
+ },
  "r-d-blackmore-the-maid-of-sker": {
   "bytes": 5555972,
   "chapters": 69,
