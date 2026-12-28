@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T13:03:12+00:00",
+ "generated_at": "2026-12-28T13:19:44+00:00",
  "books": [
+  {
+   "id": "richard-jefferies-amaryllis-at-the-fair",
+   "version": 1,
+   "tag": "richard-jefferies-amaryllis-at-the-fair-v1",
+   "fingerprint": "e94eedd1c921904a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/richard-jefferies-amaryllis-at-the-fair-v1",
+   "date": "2026-12-28T13:19:43Z",
+   "title": "Амариліс на ярмарку",
+   "author": "Річард Джефферіс",
+   "original": "Richard Jefferies. Amaryllis at the Fair",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/richard-jefferies/amaryllis-at-the-fair",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/richard-jefferies-amaryllis-at-the-fair-v1/richard-jefferies-amaryllis-at-the-fair.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "richard-jefferies-amaryllis-at-the-fair.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/richard-jefferies-amaryllis-at-the-fair-v1/richard-jefferies-amaryllis-at-the-fair.uk.epub",
+     "size": 629728
+    },
+    {
+     "ext": "md",
+     "name": "richard-jefferies-amaryllis-at-the-fair.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/richard-jefferies-amaryllis-at-the-fair-v1/richard-jefferies-amaryllis-at-the-fair.uk.md",
+     "size": 594676
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Амариліс на ярмарку — це художній твір, значною мірою заснований на дитинстві Річарда Джефферіса в сільській Англії. Автор із ніжністю показує труднощі та красу сільського життя в родині, яка ледь зводить кінці з кінцями. Оповідь, наскільки вона взагалі існує, зосереджується на юній Амариліс та її спостереженнях і взаємодіях із родиною та людьми з навколишніх містечок.",
+    "Роман написаний у стилі, який не надто наголошує на сюжеті, а натомість детально описує найрізноманітніші теми: сільське життя, міцне пиво, будівництво добротного паркану, розчарування старості, радощі та клопоти родини, бідність. Ці теми часто коментує оповідач, який виступає як alter ego Джефферіса.",
+    "«Амариліс на ярмарку» — останній роман, написаний Річардом Джефферісом перед смертю. «Книга не є романом», або щось подібне, була поширеною реакцією критиків. Вона йде власним шляхом і часто нехтує традиційним сюжетом, натомість даруючи плинний і чіткий погляд на життя родини, що лежить у серці книги."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "richard-jefferies-greene-ferne-farm",
    "version": 1,
@@ -43315,51 +43359,6 @@
     "У «Теорії моральних почуттів» Адам Сміт оцінює джерела людської моралі та роль людських симпатій у судженні про доречність наших дій і поведінки. Вперше опублікована 1759 року та переглянута Смітом 1790 року (як 6-те видання), ця праця стала завершенням його письменницької кар’єри та слугувала підґрунтям для деяких його інших робіт, як-от «Дослідження про природу і причини багатства народів».",
     "У «Моральних почуттях» Сміт заглиблюється у внутрішні механізми та ймовірні джерела людської моралі. Одним важливим поняттям, до якого часто звертається Сміт, є «неупереджений спостерігач». Цей уявний глядач — яким може бути незнайомець, друг, член родини або навіть власне сумління — спостерігає за всіма нашими діями та судить про їхню доречність і пристойність. Який би ми не виявляли смуток, гнів, вдячність, доброзичливість чи інше почуття, неупереджений спостерігач може схвалити нашу поведінку лише тією мірою, якою він здатен «погодитися» з нею, якби уявив себе в нашій ситуації.",
     "Сміт розглядає такі питання, як особистий інтерес, самопожертва, великодушність, виховання, культурні очікування, самоконтроль, справедливість та інші чинники, що визначають наш вибір. Він часто посилається на видатних мислителів античності, водночас полемізуючи з деякими своїми майже сучасниками, критикуючи їхні твердження та вказуючи, де, на його думку, вони помилялися. «Моральні почуття» не лише вплинули на «Дослідження про природу і причини багатства народів», але й самі є впливовим твором ранньої новочасної моральної філософії, вплинувши на багатьох видатних мислителів XVIII, XIX і XX століть, зокрема на творців сучасних демократій."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "ada-elizabeth-chesterton-in-darkest-london",
-   "version": 1,
-   "tag": "ada-elizabeth-chesterton-in-darkest-london-v1",
-   "fingerprint": "3ee6c241eb766dba",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ada-elizabeth-chesterton-in-darkest-london-v1",
-   "date": "2026-11-26T13:36:56Z",
-   "title": "У найтемнішому Лондоні",
-   "author": "Ада Елізабет Честертон",
-   "original": "Ada Elizabeth Chesterton. In Darkest London",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Нон-фікшн"
-   ],
-   "source": "https://standardebooks.org/ebooks/ada-elizabeth-chesterton/in-darkest-london",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ada-elizabeth-chesterton-in-darkest-london-v1/ada-elizabeth-chesterton-in-darkest-london.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "ada-elizabeth-chesterton-in-darkest-london.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ada-elizabeth-chesterton-in-darkest-london-v1/ada-elizabeth-chesterton-in-darkest-london.uk.epub",
-     "size": 588497
-    },
-    {
-     "ext": "md",
-     "name": "ada-elizabeth-chesterton-in-darkest-london.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ada-elizabeth-chesterton-in-darkest-london-v1/ada-elizabeth-chesterton-in-darkest-london.uk.md",
-     "size": 535903
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "У 1925 році журналістка Ада Елізабет Честертон, піддавшись на парі, вирішила жити на вулицях Лондона. «У найтемнішому Лондоні» — хроніка її двотижневого досвіду.",
-    "Те, що вона побачила, — це клас людей, усі без постійного житла, які переміщувалися між притулками, де надмірно бюрократичні організації неймовірно ускладнювали життя. Честертон робить висновок, що кількість притулків, особливо тих, що приймали жінок, була недостатньою, щоб впоратися з обсягом людей, які потребували допомоги, а ті, що існували, надто часто були без потреби обмежувальними. Вона стверджує, що державні притулки зокрема були створені не для того, щоб допомогти жінкам, а щоб їх перевиховати, що є двома зовсім різними речами.",
-    "Честертон з симпатією зображує жінок, з якими зустрічається. На той час існувало багато непривабливих портретів бездомних, деякі з яких збереглися до сьогодні. Твердження про проблеми з наркотиками чи алкоголем, психічні розлади, злочинність, низьку мораль чи інтелект виявляються перебільшеннями, якщо не відвертою вигадкою. Проблему бездомності слід розглядати як політичне та економічне питання, що веде до висновку, що люди мають право на гідність, якої їм так часто бракувало.",
-    "Публікація «В найтемнішому Лондоні» викликала підвищений інтерес до життя бездомних людей та покращення громадських притулків. Сама Честертон заснувала будинки Сесіла, систему притулків, яка діє й донині, і названа на честь її покійного чоловіка Сесіла Честертона, брата Ґ. К. Честертона."
    ],
    "description_lang": "uk"
   }
