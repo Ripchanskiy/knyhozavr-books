@@ -1,13 +1,4 @@
 {
- "a-a-milne-the-red-house-mystery": {
-  "bytes": 1737921,
-  "chapters": 22,
-  "date": "2026-11-26",
-  "fingerprint": "e1cde1688154540b",
-  "rel": "a-a-milne/the-red-house-mystery",
-  "review": true,
-  "tag": "a-a-milne-the-red-house-mystery-v1"
- },
  "a-e-w-mason-at-the-villa-rose": {
   "bytes": 1858874,
   "chapters": 21,
@@ -8818,6 +8809,15 @@
   "rel": "ralph-waldo-emerson/representative-men",
   "review": true,
   "tag": "ralph-waldo-emerson-representative-men-v1"
+ },
+ "rene-descartes-philosophical-works-john-veitch": {
+  "bytes": 1620961,
+  "chapters": 5,
+  "date": "2026-12-28",
+  "fingerprint": "20e7d1008828a4dd",
+  "rel": "rene-descartes/philosophical-works",
+  "review": true,
+  "tag": "rene-descartes-philosophical-works-john-veitch-v1"
  },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
