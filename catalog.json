@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T04:28:19+00:00",
+ "generated_at": "2026-12-28T05:47:44+00:00",
  "books": [
+  {
+   "id": "radclyffe-hall-adams-breed",
+   "version": 1,
+   "tag": "radclyffe-hall-adams-breed-v1",
+   "fingerprint": "2ce0ed62bedf1c81",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/radclyffe-hall-adams-breed-v1",
+   "date": "2026-12-28T05:47:43Z",
+   "title": "Плем’я Адама",
+   "author": "Редкліф Голл",
+   "original": "Radclyffe Hall. Adam’s Breed",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/radclyffe-hall/adams-breed",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/radclyffe-hall-adams-breed-v1/radclyffe-hall-adams-breed.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "radclyffe-hall-adams-breed.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/radclyffe-hall-adams-breed-v1/radclyffe-hall-adams-breed.uk.epub",
+     "size": 870000
+    },
+    {
+     "ext": "md",
+     "name": "radclyffe-hall-adams-breed.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/radclyffe-hall-adams-breed-v1/radclyffe-hall-adams-breed.uk.md",
+     "size": 1257887
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Ольга Боселлі, молода італійка, яка на початку століття емігрувала до Лондона з батьками, помирає під час пологів. Її син, Джан-Лука, виростає у дідуся й бабусі, але бабуся, сувора жінка з хистом до бізнесу, зненавиділа його — і Бога — за те, що вони забрали життя її доньки.",
+    "Коли Джан-Лука досягає повноліття, він намагається знайти свою ідентичність і сенс життя. Його бабуся, яка стала для нього материнською фігурою, холодна; він зростає в італійському гетто, тому почувається водночас відірваним від своїх англійських однолітків, але й не зовсім приналежним до культури італійських іммігрантів навколо нього.",
+    "Він звертається до поезії, щоб заповнити цю порожнечу, а потім влаштовується працювати офіціантом в елегантному ресторані. Але навіть після того, як він одружується з люблячою жінкою, яка ставиться до нього як до короля, він усе одно почувається відірваним від суспільства навколо нього, — а потім починається Перша світова війна, яка штовхає його в огиду до їжі та життя, яке він собі влаштував.",
+    "«Рід Адама» свого часу став бестселером, який отримав високу оцінку критиків, завоювавши премію імені Джеймса Тейта Блека з художньої літератури та Prix Femina—Vie Heureuse. Його сюжет сприятливо порівнювали з «Сіддгартхою», ще одним романом виховання, зосередженим на пошуках релігійного сенсу."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "rabindranath-tagore-the-home-and-the-world-suren",
    "version": 1,
