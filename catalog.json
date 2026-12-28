@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T00:56:24+00:00",
+ "generated_at": "2026-12-28T02:01:15+00:00",
  "books": [
+  {
+   "id": "r-h-tawney-religion-and-the-rise-of-capitalism",
+   "version": 1,
+   "tag": "r-h-tawney-religion-and-the-rise-of-capitalism-v1",
+   "fingerprint": "7bbce2ea61ce9013",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/r-h-tawney-religion-and-the-rise-of-capitalism-v1",
+   "date": "2026-12-28T02:01:15Z",
+   "title": "Релігія і становлення капіталізму",
+   "author": "Р. Г. Тоуні",
+   "original": "R. H. Tawney. Religion and the Rise of Capitalism",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Релігія"
+   ],
+   "source": "https://standardebooks.org/ebooks/r-h-tawney/religion-and-the-rise-of-capitalism",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/r-h-tawney-religion-and-the-rise-of-capitalism-v1/r-h-tawney-religion-and-the-rise-of-capitalism.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "r-h-tawney-religion-and-the-rise-of-capitalism.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/r-h-tawney-religion-and-the-rise-of-capitalism-v1/r-h-tawney-religion-and-the-rise-of-capitalism.uk.epub",
+     "size": 998546
+    },
+    {
+     "ext": "md",
+     "name": "r-h-tawney-religion-and-the-rise-of-capitalism.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/r-h-tawney-religion-and-the-rise-of-capitalism-v1/r-h-tawney-religion-and-the-rise-of-capitalism.uk.md",
+     "size": 1107867
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Розвиток релігійної думки, і зокрема те, як вона пов’язана з діловими питаннями, обговорюється в цій класичній праці Р. Г. Тоуні. У середні віки церковна доктрина, незважаючи на численні приклади невідповідностей і відвертого лицемірства, розглядала матеріальне багатство як потенційну ознаку жадібності, а отже, з великою підозрою. Цей погляд проникав у дискусії про економічні справи. Зокрема, прибутки, отримані від оплати за виробництво, вважалися прийнятними, а прибутки від торгівлі — необхідними, але прибутки, отримані виключно від фінансових операцій (наприклад, стягнення відсотків), прямо ототожнювалися з жадібністю, а отже, не були етично допустимими і потенційно каралися відлученням від церкви.",
+    "Тоуні стверджує, що цей погляд почав змінюватися приблизно в період Реформації. Він показує, як релігійні рухи, проголошені Лютером і Кальвіном, почали з визнання законності стягнення відсотків за обмеженого кола обставин. Реформовані церкви спочатку все ще зберігали за собою право коментувати та критикувати ділові практики. Стягнення лихварських відсотків, особливо з людей, які не могли собі цього дозволити, все ще вважалося гріхом і чимось, що цілком належить до церковної сфери. Однак із піднесенням пуританізму в Англії цей погляд поступово зник. Пуританізм заохочував більшу покладатися на індивідуалізм у духовності та менше цікавився контролем за економічними операціями. Це, своєю чергою, призвело зрештою до нової системи цінностей, «в якій традиційна схема християнських чеснот була майже точно перевернута», допомагаючи прокласти шлях до піднесення фінансового капіталізму та етичного виправдання надзвичайної нерівності багатства і вічного матеріального, замість духовного, зростання.",
+    "Хоча Тоуні завершує свій аналіз на зорі промислової революції, неважко побачити його актуальність для сучасного світу. Значна частина мови, що сьогодні використовується навколо багатства (і бідності) зокрема, має безсумнівний, якщо не явний, борг перед християнською думкою."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "r-austin-freeman-the-red-thumbmark",
    "version": 1,
