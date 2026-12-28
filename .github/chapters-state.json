@@ -1,22 +1,4 @@
 {
- "a-p-herbert-the-house-by-the-river": {
-  "bytes": 1607488,
-  "chapters": 18,
-  "date": "2026-11-26",
-  "fingerprint": "c333573b7e2b3366",
-  "rel": "a-p-herbert/the-house-by-the-river",
-  "review": true,
-  "tag": "a-p-herbert-the-house-by-the-river-v1"
- },
- "a-w-tozer-the-pursuit-of-god": {
-  "bytes": 838922,
-  "chapters": 12,
-  "date": "2026-11-26",
-  "fingerprint": "cc26930ab0f8b59c",
-  "rel": "a-w-tozer/the-pursuit-of-god",
-  "review": true,
-  "tag": "a-w-tozer-the-pursuit-of-god-v1"
- },
  "ada-elizabeth-chesterton-in-darkest-london": {
   "bytes": 1487472,
   "chapters": 18,
@@ -8809,6 +8791,15 @@
   "rel": "richard-henry-dana-jr/to-cuba-and-back",
   "review": true,
   "tag": "richard-henry-dana-jr-to-cuba-and-back-v1"
+ },
+ "richard-henry-dana-jr-two-years-before-the-mast": {
+  "bytes": 3932734,
+  "chapters": 40,
+  "date": "2026-12-28",
+  "fingerprint": "02ef47c94ef1cb39",
+  "rel": "richard-henry-dana-jr/two-years-before-the-mast",
+  "review": true,
+  "tag": "richard-henry-dana-jr-two-years-before-the-mast-v1"
  },
  "richard-hughes-a-high-wind-in-jamaica": {
   "bytes": 1323123,
