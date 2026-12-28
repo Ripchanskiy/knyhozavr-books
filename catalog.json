@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T14:08:16+00:00",
+ "generated_at": "2026-12-28T14:41:35+00:00",
  "books": [
+  {
+   "id": "richard-jefferies-worlds-end",
+   "version": 1,
+   "tag": "richard-jefferies-worlds-end-v1",
+   "fingerprint": "5d852bb3e55ec962",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/richard-jefferies-worlds-end-v1",
+   "date": "2026-12-28T14:41:35Z",
+   "title": "Кінець світу",
+   "author": "Річард Джефферіс",
+   "original": "Richard Jefferies. World’s End",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/richard-jefferies/worlds-end",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/richard-jefferies-worlds-end-v1/richard-jefferies-worlds-end.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "richard-jefferies-worlds-end.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/richard-jefferies-worlds-end-v1/richard-jefferies-worlds-end.uk.epub",
+     "size": 1180528
+    },
+    {
+     "ext": "md",
+     "name": "richard-jefferies-worlds-end.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/richard-jefferies-worlds-end-v1/richard-jefferies-worlds-end.uk.md",
+     "size": 1229543
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Кінець світу» — третя книга Річарда Джефферіса. Він ще не виробив природоцентричного стилю, який стане визначальним для його пізніших творів, і вона була лише трохи успішнішою за його попередні два романи. Проте сучасні критики відзначили покращення сюжету та більш правдоподібні мотиви його персонажів.",
+    "Роман документує піднесення великого міста, Стірмінгема, величезні статки його засновника та змову з метою заволодіти маєтком засновника будь-якою ціною. У вирі цих подій опиняються Аймер і Віолет, двоє закоханих, які заручені."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "richard-jefferies-the-dewy-morn",
    "version": 1,
@@ -43316,48 +43359,6 @@
    "review": true,
    "description": [
     "В «Евменідах» Есхіла, останній частині трилогії «Орестея», Ореста переслідують Еринії після того, як він помстився за свого батька Агамемнона, вбивши свою матір Клітемнестру. Шукаючи притулку в храмі Аполлона в Дельфах, його направляють до Афін, де він постає перед судом за свої дії. Богиня Афіна втручається, засновуючи суд для розгляду справи Ореста, що символізує перехід у Греції від особистої помсти до структурованої правової системи."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "aeschylus-agamemnon-gilbert-murray",
-   "version": 1,
-   "tag": "aeschylus-agamemnon-gilbert-murray-v1",
-   "fingerprint": "5e6bdffaa1769417",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/aeschylus-agamemnon-gilbert-murray-v1",
-   "date": "2026-11-26T16:34:17Z",
-   "title": "Агамемнон",
-   "author": "Есхіл",
-   "original": "Aeschylus. Agamemnon",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Драма"
-   ],
-   "source": "https://standardebooks.org/ebooks/aeschylus/agamemnon/gilbert-murray",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aeschylus-agamemnon-gilbert-murray-v1/aeschylus-agamemnon-gilbert-murray.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "aeschylus-agamemnon-gilbert-murray.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aeschylus-agamemnon-gilbert-murray-v1/aeschylus-agamemnon-gilbert-murray.uk.epub",
-     "size": 503961
-    },
-    {
-     "ext": "md",
-     "name": "aeschylus-agamemnon-gilbert-murray.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aeschylus-agamemnon-gilbert-murray-v1/aeschylus-agamemnon-gilbert-murray.uk.md",
-     "size": 212310
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "«Агамемнон» Есхіла починається з вартівника, який з нетерпінням чекає повернення царя Агамемнона з Троянської війни. Коли Агамемнон повертається додому переможцем, його зустрічає дружина Клітемнестра, яка вдає вірність, але приховує смертельну таємницю: вона замислила його вбивство в помсту за принесення в жертву їхньої доньки Іфігенії, що Агамемнон зробив, аби забезпечити сприятливий вітер для грецького флоту. Маніпуляції та хитрість Клітемнестри розкриваються в міру розвитку сюжету, і п’єса закінчується зловісним передчуттям подальшої відплати, готуючи ґрунт для трагедій, що розгортатимуться в решті «Орестеї»."
    ],
    "description_lang": "uk"
   }
