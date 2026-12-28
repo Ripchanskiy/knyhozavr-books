@@ -6,33 +6,28 @@
    "id": "ring-lardner-short-fiction",
    "title": "Short Fiction",
    "author": "Ring Lardner",
-   "percent": 44
-  },
-  {
-   "id": "robert-e-howard-short-fiction",
-   "title": "Short Fiction",
-   "author": "Robert E. Howard",
-   "percent": 88
+   "percent": 48
   },
   {
    "id": "robert-louis-stevenson-the-master-of-ballantrae",
    "title": "The Master of Ballantrae",
    "author": "Robert Louis Stevenson",
-   "percent": 2
+   "percent": 43
   },
   {
    "id": "robert-sheckley-short-fiction",
    "title": "Short Fiction",
    "author": "Robert Sheckley",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 15
+  },
   {
    "id": "rolf-boldrewood-robbery-under-arms",
    "title": "Robbery Under Arms",
-   "author": "Rolf Boldrewood"
-  },
+   "author": "Rolf Boldrewood",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "romain-rolland-clerambault-katherine-miller",
    "title": "Clerambault",
@@ -177,8 +172,13 @@
    "id": "selma-lagerlof-short-fiction-various-translators",
    "title": "Short Fiction",
    "author": "Selma Lagerlöf"
+  },
+  {
+   "id": "selma-lagerlof-the-emperor-of-portugallia-velma",
+   "title": "The Emperor of Portugallia",
+   "author": "Selma Lagerlöf"
   }
  ],
- "waiting": 69,
- "generated_at": "2026-12-28T21:48:00+00:00"
+ "waiting": 68,
+ "generated_at": "2026-12-28T22:19:05+00:00"
 }
