@@ -179,15 +179,6 @@
   "review": true,
   "tag": "alexander-mackenzie-journals-v1"
  },
- "alexandre-dumas-the-black-tulip-p-f-collier-and": {
-  "bytes": 2307420,
-  "chapters": 33,
-  "date": "2026-11-27",
-  "fingerprint": "d54bb1291a9d15bd",
-  "rel": "alexandre-dumas/the-black-tulip",
-  "review": true,
-  "tag": "alexandre-dumas-the-black-tulip-p-f-collier-and-v1"
- },
  "alexandre-dumas-the-vicomte-de-bragelonne-george": {
   "bytes": 21057745,
   "chapters": 272,
@@ -8827,6 +8818,15 @@
   "rel": "robert-hugh-benson/the-necromancers",
   "review": true,
   "tag": "robert-hugh-benson-the-necromancers-v1"
+ },
+ "robert-louis-stevenson-kidnapped": {
+  "bytes": 2329525,
+  "chapters": 33,
+  "date": "2026-12-28",
+  "fingerprint": "ded46d0aa2b89f16",
+  "rel": "robert-louis-stevenson/kidnapped",
+  "review": true,
+  "tag": "robert-louis-stevenson-kidnapped-v1"
  },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
