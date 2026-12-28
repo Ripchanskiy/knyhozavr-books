@@ -6,33 +6,28 @@
    "id": "plato-dialogues-benjamin-jowett",
    "title": "Dialogues",
    "author": "Plato",
-   "percent": 17
-  },
-  {
-   "id": "r-austin-freeman-the-eye-of-osiris",
-   "title": "The Eye of Osiris",
-   "author": "R. Austin Freeman",
-   "percent": 63
+   "percent": 21
   },
   {
    "id": "r-austin-freeman-the-mystery-of-31-new-inn",
    "title": "The Mystery of 31, New Inn",
    "author": "R. Austin Freeman",
-   "percent": 49
+   "percent": 98
   },
   {
    "id": "r-austin-freeman-the-red-thumbmark",
    "title": "The Red Thumbmark",
    "author": "R. Austin Freeman",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 48
+  },
   {
    "id": "r-d-blackmore-lorna-doone",
    "title": "Lorna Doone",
-   "author": "R. D. Blackmore"
-  },
+   "author": "R. D. Blackmore",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "r-d-blackmore-the-maid-of-sker",
    "title": "The Maid of Sker",
@@ -177,8 +172,13 @@
    "id": "ring-lardner-fred-gross-stories",
    "title": "Fred Gross Stories",
    "author": "Ring Lardner"
+  },
+  {
+   "id": "ring-lardner-george-s-kaufman-june-moon",
+   "title": "June Moon",
+   "author": "Ring Lardner, George S. Kaufman"
   }
  ],
- "waiting": 75,
- "generated_at": "2026-12-27T23:22:53+00:00"
+ "waiting": 74,
+ "generated_at": "2026-12-28T00:07:40+00:00"
 }
