@@ -6,33 +6,28 @@
    "id": "plato-dialogues-benjamin-jowett",
    "title": "Dialogues",
    "author": "Plato",
-   "percent": 63
-  },
-  {
-   "id": "rafael-sabatini-scaramouche",
-   "title": "Scaramouche",
-   "author": "Rafael Sabatini",
-   "percent": 73
+   "percent": 67
   },
   {
    "id": "rafael-sabatini-the-sea-hawk",
    "title": "The Sea Hawk",
    "author": "Rafael Sabatini",
-   "percent": 65
+   "percent": 97
   },
   {
    "id": "ralph-waldo-emerson-essays",
    "title": "Essays",
    "author": "Ralph Waldo Emerson",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 82
+  },
   {
    "id": "ralph-waldo-emerson-representative-men",
    "title": "Representative Men",
-   "author": "Ralph Waldo Emerson"
-  },
+   "author": "Ralph Waldo Emerson",
+   "percent": 5
+  }
+ ],
+ "next": [
   {
    "id": "ray-bradbury-short-fiction",
    "title": "Short Fiction",
@@ -177,8 +172,13 @@
    "id": "robert-sheckley-short-fiction",
    "title": "Short Fiction",
    "author": "Robert Sheckley"
+  },
+  {
+   "id": "rolf-boldrewood-robbery-under-arms",
+   "title": "Robbery Under Arms",
+   "author": "Rolf Boldrewood"
   }
  ],
- "waiting": 99,
- "generated_at": "2026-12-28T07:52:15+00:00"
+ "waiting": 98,
+ "generated_at": "2026-12-28T08:40:35+00:00"
 }
