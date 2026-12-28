@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T03:41:22+00:00",
+ "generated_at": "2026-12-28T04:28:19+00:00",
  "books": [
+  {
+   "id": "rabindranath-tagore-the-home-and-the-world-suren",
+   "version": 1,
+   "tag": "rabindranath-tagore-the-home-and-the-world-suren-v1",
+   "fingerprint": "7f53915ea6a8d276",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/rabindranath-tagore-the-home-and-the-world-suren-v1",
+   "date": "2026-12-28T04:28:19Z",
+   "title": "Дім і світ",
+   "author": "Рабіндранат Тагор",
+   "original": "Rabindranath Tagore. The Home and the World",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/rabindranath-tagore/the-home-and-the-world/surendranath-tagore",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/rabindranath-tagore-the-home-and-the-world-suren-v1/rabindranath-tagore-the-home-and-the-world-suren.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "rabindranath-tagore-the-home-and-the-world-suren.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/rabindranath-tagore-the-home-and-the-world-suren-v1/rabindranath-tagore-the-home-and-the-world-suren.uk.epub",
+     "size": 575120
+    },
+    {
+     "ext": "md",
+     "name": "rabindranath-tagore-the-home-and-the-world-suren.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/rabindranath-tagore-the-home-and-the-world-suren-v1/rabindranath-tagore-the-home-and-the-world-suren.uk.md",
+     "size": 622464
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Заможний бенгальський землевласник Нікхіл останні дев’ять років подружнього життя намагається модернізувати та вестернізувати свою дружину Бімалу. Але коли він запрошує додому свого друга Сандіпа, палкого активіста руху свадеші, який бореться за незалежність Індії, Бімала захоплюється націоналістичною ідеєю — і самим чарівним чоловіком.",
+    "«Дім і світ» — це складне дослідження суперечностей антибританського руху свадеші на початку 1900-х років. Сам Рабіндранат Тагор був активним у перші дні цього руху, але згодом розчарувався, і причини цього романіст глибоко аналізує. Твір також є дослідженням традиційної організації заможних бенгальських родин, у яких жінок тримають осторонь від зовнішнього світу.",
+    "За романом «Дім і світ» Сатьяджит Рей у 1984 році зняв фільм, який був номінований на «Золоту пальмову гілку»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "r-m-ballantyne-the-coral-island",
    "version": 1,
