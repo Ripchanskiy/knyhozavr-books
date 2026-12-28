@@ -8774,6 +8774,15 @@
   "review": true,
   "tag": "radclyffe-hall-the-well-of-loneliness-v1"
  },
+ "rafael-sabatini-bellarion-the-fortunate": {
+  "bytes": 3975055,
+  "chapters": 47,
+  "date": "2026-12-28",
+  "fingerprint": "88036f72ee37a7b6",
+  "rel": "rafael-sabatini/bellarion-the-fortunate",
+  "review": true,
+  "tag": "rafael-sabatini-bellarion-the-fortunate-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
