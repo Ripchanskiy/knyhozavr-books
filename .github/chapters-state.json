@@ -1,13 +1,4 @@
 {
- "adam-smith-the-wealth-of-nations": {
-  "bytes": 8276415,
-  "chapters": 41,
-  "date": "2026-11-27",
-  "fingerprint": "5b6cc9880c812441",
-  "rel": "adam-smith/the-wealth-of-nations",
-  "review": true,
-  "tag": "adam-smith-the-wealth-of-nations-v1"
- },
  "agatha-christie-partners-in-crime": {
   "bytes": 1755459,
   "chapters": 17,
@@ -8827,6 +8818,15 @@
   "rel": "robert-derby-holmes/a-yankee-in-the-trenches",
   "review": true,
   "tag": "robert-derby-holmes-a-yankee-in-the-trenches-v1"
+ },
+ "robert-e-howard-conan-stories": {
+  "bytes": 3196604,
+  "chapters": 10,
+  "date": "2026-12-28",
+  "fingerprint": "fa74f295e7a39959",
+  "rel": "robert-e-howard/conan-stories",
+  "review": true,
+  "tag": "robert-e-howard-conan-stories-v1"
  },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
