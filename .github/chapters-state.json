@@ -8747,6 +8747,15 @@
   "review": true,
   "tag": "rabindranath-tagore-my-reminiscences-the-macmill-v1"
  },
+ "rabindranath-tagore-the-home-and-the-world-suren": {
+  "bytes": 1493413,
+  "chapters": 13,
+  "date": "2026-12-28",
+  "fingerprint": "7f53915ea6a8d276",
+  "rel": "rabindranath-tagore/the-home-and-the-world",
+  "review": true,
+  "tag": "rabindranath-tagore-the-home-and-the-world-suren-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
