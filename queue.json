@@ -12,27 +12,22 @@
    "id": "r-d-blackmore-lorna-doone",
    "title": "Lorna Doone",
    "author": "R. D. Blackmore",
-   "percent": 71
-  },
-  {
-   "id": "r-d-blackmore-the-maid-of-sker",
-   "title": "The Maid of Sker",
-   "author": "R. D. Blackmore",
-   "percent": 98
+   "percent": 73
   },
   {
    "id": "r-m-ballantyne-the-coral-island",
    "title": "The Coral Island",
    "author": "R. M. Ballantyne",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 5
+  },
   {
    "id": "rabindranath-tagore-my-reminiscences-the-macmill",
    "title": "My Reminiscences",
-   "author": "Rabindranath Tagore"
-  },
+   "author": "Rabindranath Tagore",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "rabindranath-tagore-the-home-and-the-world-suren",
    "title": "The Home and the World",
@@ -177,8 +172,13 @@
    "id": "ring-lardner-short-fiction",
    "title": "Short Fiction",
    "author": "Ring Lardner"
+  },
+  {
+   "id": "robert-derby-holmes-a-yankee-in-the-trenches",
+   "title": "A Yankee in the Trenches",
+   "author": "Robert Derby Holmes"
   }
  ],
- "waiting": 70,
- "generated_at": "2026-12-28T02:23:12+00:00"
+ "waiting": 69,
+ "generated_at": "2026-12-28T02:26:26+00:00"
 }
