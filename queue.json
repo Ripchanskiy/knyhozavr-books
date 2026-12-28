@@ -6,33 +6,28 @@
    "id": "plato-dialogues-benjamin-jowett",
    "title": "Dialogues",
    "author": "Plato",
-   "percent": 68
-  },
-  {
-   "id": "ralph-waldo-emerson-representative-men",
-   "title": "Representative Men",
-   "author": "Ralph Waldo Emerson",
-   "percent": 51
+   "percent": 70
   },
   {
    "id": "ray-bradbury-short-fiction",
    "title": "Short Fiction",
    "author": "Ray Bradbury",
-   "percent": 5
+   "percent": 14
   },
   {
    "id": "rene-descartes-philosophical-works-john-veitch",
    "title": "Philosophical Works",
    "author": "René Descartes",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 24
+  },
   {
    "id": "richard-brinsley-sheridan-the-school-for-scandal",
    "title": "The School for Scandal",
-   "author": "Richard Brinsley Sheridan"
-  },
+   "author": "Richard Brinsley Sheridan",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "richard-f-burton-vikram-and-the-vampire",
    "title": "Vikram and the Vampire",
@@ -177,8 +172,13 @@
    "id": "romain-rolland-jean-christophe-gilbert-cannan",
    "title": "Jean-Christophe",
    "author": "Romain Rolland"
+  },
+  {
+   "id": "ronald-a-knox-the-footsteps-at-the-lock",
+   "title": "The Footsteps at the Lock",
+   "author": "Ronald A. Knox"
   }
  ],
- "waiting": 96,
- "generated_at": "2026-12-28T08:53:31+00:00"
+ "waiting": 95,
+ "generated_at": "2026-12-28T09:07:27+00:00"
 }
