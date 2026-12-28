@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "richard-marsh-the-beetle",
-   "title": "The Beetle",
-   "author": "Richard Marsh",
-   "percent": 78
-  },
-  {
    "id": "richmal-crompton-just-william",
    "title": "Just William",
    "author": "Richmal Crompton",
-   "percent": 47
+   "percent": 82
   },
   {
    "id": "ring-lardner-george-s-kaufman-june-moon",
    "title": "June Moon",
    "author": "Ring Lardner, George S. Kaufman",
-   "percent": 42
+   "percent": 87
   },
   {
    "id": "ring-lardner-gullibles-travels",
    "title": "Gullible’s Travels",
    "author": "Ring Lardner",
+   "percent": 37
+  },
+  {
+   "id": "ring-lardner-jack-keefe-stories",
+   "title": "Jack Keefe Stories",
+   "author": "Ring Lardner",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "ring-lardner-jack-keefe-stories",
-   "title": "Jack Keefe Stories",
-   "author": "Ring Lardner"
-  },
   {
    "id": "ring-lardner-my-four-weeks-in-france",
    "title": "My Four Weeks in France",
@@ -177,8 +172,13 @@
    "id": "s-s-van-dine-the-greene-murder-case",
    "title": "The Greene Murder Case",
    "author": "S. S. Van Dine"
+  },
+  {
+   "id": "saki-short-fiction",
+   "title": "Short Fiction",
+   "author": "Saki"
   }
  ],
- "waiting": 80,
- "generated_at": "2026-12-28T15:29:25+00:00"
+ "waiting": 79,
+ "generated_at": "2026-12-28T16:07:50+00:00"
 }
