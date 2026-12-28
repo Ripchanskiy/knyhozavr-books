@@ -6,33 +6,28 @@
    "id": "plato-dialogues-benjamin-jowett",
    "title": "Dialogues",
    "author": "Plato",
-   "percent": 92
-  },
-  {
-   "id": "richard-jefferies-the-dewy-morn",
-   "title": "The Dewy Morn",
-   "author": "Richard Jefferies",
-   "percent": 53
+   "percent": 96
   },
   {
    "id": "richard-jefferies-worlds-end",
    "title": "World’s End",
    "author": "Richard Jefferies",
-   "percent": 18
+   "percent": 68
   },
   {
    "id": "richard-marsh-the-beetle",
    "title": "The Beetle",
    "author": "Richard Marsh",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 30
+  },
   {
    "id": "richard-steele-the-conscious-lovers",
    "title": "The Conscious Lovers",
-   "author": "Richard Steele"
-  },
+   "author": "Richard Steele",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "richmal-crompton-just-william",
    "title": "Just William",
@@ -177,8 +172,13 @@
    "id": "russell-thorndike-doctor-syn",
    "title": "Doctor Syn",
    "author": "Russell Thorndike"
+  },
+  {
+   "id": "s-fowler-wright-the-world-below",
+   "title": "The World Below",
+   "author": "S. Fowler Wright"
   }
  ],
- "waiting": 85,
- "generated_at": "2026-12-28T13:20:05+00:00"
+ "waiting": 84,
+ "generated_at": "2026-12-28T14:08:40+00:00"
 }
