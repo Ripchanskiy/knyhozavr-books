@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T08:53:10+00:00",
+ "generated_at": "2026-12-28T09:07:04+00:00",
  "books": [
+  {
+   "id": "ralph-waldo-emerson-representative-men",
+   "version": 1,
+   "tag": "ralph-waldo-emerson-representative-men-v1",
+   "fingerprint": "659b367eb7a6b807",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ralph-waldo-emerson-representative-men-v1",
+   "date": "2026-12-28T09:07:03Z",
+   "title": "Представники людства",
+   "author": "Ральф Волдо Емерсон",
+   "original": "Ralph Waldo Emerson. Representative Men",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/ralph-waldo-emerson/representative-men",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ralph-waldo-emerson-representative-men-v1/ralph-waldo-emerson-representative-men.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "ralph-waldo-emerson-representative-men.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ralph-waldo-emerson-representative-men-v1/ralph-waldo-emerson-representative-men.uk.epub",
+     "size": 674413
+    },
+    {
+     "ext": "md",
+     "name": "ralph-waldo-emerson-representative-men.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ralph-waldo-emerson-representative-men-v1/ralph-waldo-emerson-representative-men.uk.md",
+     "size": 579841
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Представницькі люди» – це збірка семи лекцій Ральфа Волдо Емерсона, опублікованих як книга есе 1850 року. У першому есе Емерсон обговорює роль великих людей та їхнє значення для суспільства. Він стверджує, що великі люди своїми діями та досягненнями надихають інших прагнути власної величі. Потім Емерсон розглядає життя та творчість шести чоловіків, яких вважає прикладами того, що можливо для решти людства: Платона-філософа, Сведенборга-містика, Монтеня-скептика, Шекспіра-поета, Наполеона-людини світу та Ґете-письменника."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "ralph-waldo-emerson-essays",
    "version": 1,
