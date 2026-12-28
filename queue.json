@@ -6,33 +6,28 @@
    "id": "plato-dialogues-benjamin-jowett",
    "title": "Dialogues",
    "author": "Plato",
-   "percent": 90
-  },
-  {
-   "id": "richard-jefferies-amaryllis-at-the-fair",
-   "title": "Amaryllis at the Fair",
-   "author": "Richard Jefferies",
-   "percent": 76
+   "percent": 92
   },
   {
    "id": "richard-jefferies-the-dewy-morn",
    "title": "The Dewy Morn",
    "author": "Richard Jefferies",
-   "percent": 36
+   "percent": 53
   },
   {
    "id": "richard-jefferies-worlds-end",
    "title": "World’s End",
    "author": "Richard Jefferies",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 18
+  },
   {
    "id": "richard-marsh-the-beetle",
    "title": "The Beetle",
-   "author": "Richard Marsh"
-  },
+   "author": "Richard Marsh",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "richard-steele-the-conscious-lovers",
    "title": "The Conscious Lovers",
@@ -177,8 +172,13 @@
    "id": "rufus-king-murder-by-the-clock",
    "title": "Murder by the Clock",
    "author": "Rufus King"
+  },
+  {
+   "id": "russell-thorndike-doctor-syn",
+   "title": "Doctor Syn",
+   "author": "Russell Thorndike"
   }
  ],
- "waiting": 86,
- "generated_at": "2026-12-28T13:03:34+00:00"
+ "waiting": 85,
+ "generated_at": "2026-12-28T13:20:05+00:00"
 }
