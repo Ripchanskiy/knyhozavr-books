@@ -8810,6 +8810,15 @@
   "review": true,
   "tag": "richard-henry-dana-jr-to-cuba-and-back-v1"
  },
+ "richard-hughes-a-high-wind-in-jamaica": {
+  "bytes": 1323123,
+  "chapters": 10,
+  "date": "2026-12-28",
+  "fingerprint": "bf3dd644fb8cccb3",
+  "rel": "richard-hughes/a-high-wind-in-jamaica",
+  "review": true,
+  "tag": "richard-hughes-a-high-wind-in-jamaica-v1"
+ },
  "richard-jefferies-after-london": {
   "bytes": 2413760,
   "chapters": 33,
