@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T14:41:35+00:00",
+ "generated_at": "2026-12-28T14:55:00+00:00",
  "books": [
+  {
+   "id": "richard-steele-the-conscious-lovers",
+   "version": 1,
+   "tag": "richard-steele-the-conscious-lovers-v1",
+   "fingerprint": "87b37b9cb87854e3",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/richard-steele-the-conscious-lovers-v1",
+   "date": "2026-12-28T14:55:00Z",
+   "title": "Свідомі коханці",
+   "author": "Річард Стіл",
+   "original": "Richard Steele. The Conscious Lovers",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор",
+    "Драма"
+   ],
+   "source": "https://standardebooks.org/ebooks/richard-steele/the-conscious-lovers",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/richard-steele-the-conscious-lovers-v1/richard-steele-the-conscious-lovers.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "richard-steele-the-conscious-lovers.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/richard-steele-the-conscious-lovers-v1/richard-steele-the-conscious-lovers.uk.epub",
+     "size": 693035
+    },
+    {
+     "ext": "md",
+     "name": "richard-steele-the-conscious-lovers.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/richard-steele-the-conscious-lovers-v1/richard-steele-the-conscious-lovers.uk.md",
+     "size": 275857
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Свідомі коханці» вперше були поставлені 1722 року в театрі «Друрі-Лейн» і загалом визнані першою «сентиментальною комедією». Річард Стіл, запозичивши чимало з п’єси «Андрія» римського драматурга Теренція, відходить від традиційної розпусності реставраційної комедії, навмисно зосереджуючись на стриманій пристрасті та терпінні, а не на непристойній чи непристойній поведінці. Сміх замінюється більш сентиментальним набором комедійних цінностей. Модель Стіла виявилася настільки впливовою, що лише 1773 року з «Вона прикидається дурною» Ґолдсміта «сміхова комедія» повертається на англійську сцену.",
+    "Сюжет розгортається навколо Бевіла-молодшого, якого батько пообіцяв віддати заміж за молоду жінку, але він закохався в іншу. У день свого весілля він дізнається, що його друг Міртл кохає ту молоду жінку, на якій він має одружитися, і його охоплює ревнощі.",
+    "Стіл зазначає у своїй Передмові, що він навмисно написав п’єсу навколо вирішальної «двобойної» сцени, намагаючись підштовхнути свою публіку до більш стриманої та витонченої поведінки, сподіваючись, що «це матиме певний вплив на готів і вандалів, які відвідують театри». Чи досяг він цього, чи ні, — питання дискусійне, але це, безумовно, вплинуло на характер англійської комедії на десятиліття вперед."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "richard-jefferies-worlds-end",
    "version": 1,
@@ -43317,48 +43362,6 @@
    "review": true,
    "description": [
     "У трагедії Есхіла «Хоефори», другій частині його трилогії «Орестея», триває цикл помсти, що почався з убивства Агамемнона. П’єса відкривається поверненням Ореста, сина Агамемнона та Клітемнестри, до Аргоса, щоб помститися за смерть батька. За наказом Аполлона, Орест і його сестра Електра планують убити вбивць Агамемнона — їхню матір Клітемнестру та її коханця Егісфа."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "aeschylus-the-eumenides-gilbert-murray",
-   "version": 1,
-   "tag": "aeschylus-the-eumenides-gilbert-murray-v1",
-   "fingerprint": "4757b1eaf58d7f18",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/aeschylus-the-eumenides-gilbert-murray-v1",
-   "date": "2026-11-26T16:52:49Z",
-   "title": "Євменіди",
-   "author": "Есхіл",
-   "original": "Aeschylus. The Eumenides",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Драма"
-   ],
-   "source": "https://standardebooks.org/ebooks/aeschylus/the-eumenides/gilbert-murray",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aeschylus-the-eumenides-gilbert-murray-v1/aeschylus-the-eumenides-gilbert-murray.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "aeschylus-the-eumenides-gilbert-murray.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aeschylus-the-eumenides-gilbert-murray-v1/aeschylus-the-eumenides-gilbert-murray.uk.epub",
-     "size": 479446
-    },
-    {
-     "ext": "md",
-     "name": "aeschylus-the-eumenides-gilbert-murray.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aeschylus-the-eumenides-gilbert-murray-v1/aeschylus-the-eumenides-gilbert-murray.uk.md",
-     "size": 152308
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "В «Евменідах» Есхіла, останній частині трилогії «Орестея», Ореста переслідують Еринії після того, як він помстився за свого батька Агамемнона, вбивши свою матір Клітемнестру. Шукаючи притулку в храмі Аполлона в Дельфах, його направляють до Афін, де він постає перед судом за свої дії. Богиня Афіна втручається, засновуючи суд для розгляду справи Ореста, що символізує перехід у Греції від особистої помсти до структурованої правової системи."
    ],
    "description_lang": "uk"
   }
