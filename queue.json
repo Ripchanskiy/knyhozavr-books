@@ -6,33 +6,28 @@
    "id": "ring-lardner-jack-keefe-stories",
    "title": "Jack Keefe Stories",
    "author": "Ring Lardner",
-   "percent": 51
+   "percent": 86
   },
   {
    "id": "ring-lardner-short-fiction",
    "title": "Short Fiction",
    "author": "Ring Lardner",
-   "percent": 7
-  },
-  {
-   "id": "robert-derby-holmes-a-yankee-in-the-trenches",
-   "title": "A Yankee in the Trenches",
-   "author": "Robert Derby Holmes",
-   "percent": 5
+   "percent": 13
   },
   {
    "id": "robert-e-howard-conan-stories",
    "title": "Conan Stories",
    "author": "Robert E. Howard",
+   "percent": 27
+  },
+  {
+   "id": "robert-e-howard-short-fiction",
+   "title": "Short Fiction",
+   "author": "Robert E. Howard",
    "percent": 0
   }
  ],
  "next": [
-  {
-   "id": "robert-e-howard-short-fiction",
-   "title": "Short Fiction",
-   "author": "Robert E. Howard"
-  },
   {
    "id": "robert-hugh-benson-the-necromancers",
    "title": "The Necromancers",
@@ -177,8 +172,13 @@
    "id": "samuel-pepys-the-diary",
    "title": "The Diary",
    "author": "Samuel Pepys"
+  },
+  {
+   "id": "samuel-r-delany-the-jewels-of-aptor",
+   "title": "The Jewels of Aptor",
+   "author": "Samuel R. Delany"
   }
  ],
- "waiting": 75,
- "generated_at": "2026-12-28T17:15:04+00:00"
+ "waiting": 74,
+ "generated_at": "2026-12-28T18:04:05+00:00"
 }
