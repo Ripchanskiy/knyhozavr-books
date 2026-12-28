@@ -6,33 +6,28 @@
    "id": "ring-lardner-short-fiction",
    "title": "Short Fiction",
    "author": "Ring Lardner",
-   "percent": 24
-  },
-  {
-   "id": "robert-e-howard-conan-stories",
-   "title": "Conan Stories",
-   "author": "Robert E. Howard",
-   "percent": 68
+   "percent": 32
   },
   {
    "id": "robert-e-howard-short-fiction",
    "title": "Short Fiction",
    "author": "Robert E. Howard",
-   "percent": 30
+   "percent": 54
   },
   {
    "id": "robert-hugh-benson-the-necromancers",
    "title": "The Necromancers",
    "author": "Robert Hugh Benson",
-   "percent": 44
-  }
- ],
- "next": [
+   "percent": 92
+  },
   {
    "id": "robert-louis-stevenson-kidnapped",
    "title": "Kidnapped",
-   "author": "Robert Louis Stevenson"
-  },
+   "author": "Robert Louis Stevenson",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "robert-louis-stevenson-prince-otto",
    "title": "Prince Otto",
@@ -177,8 +172,13 @@
    "id": "samuel-richardson-clarissa",
    "title": "Clarissa",
    "author": "Samuel Richardson"
+  },
+  {
+   "id": "sarah-orne-jewett-the-country-of-the-pointed-fir",
+   "title": "The Country of the Pointed Firs",
+   "author": "Sarah Orne Jewett"
   }
  ],
- "waiting": 73,
- "generated_at": "2026-12-28T19:25:35+00:00"
+ "waiting": 72,
+ "generated_at": "2026-12-28T20:24:52+00:00"
 }
