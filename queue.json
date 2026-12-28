@@ -6,33 +6,28 @@
    "id": "ring-lardner-short-fiction",
    "title": "Short Fiction",
    "author": "Ring Lardner",
-   "percent": 32
+   "percent": 33
   },
   {
    "id": "robert-e-howard-short-fiction",
    "title": "Short Fiction",
    "author": "Robert E. Howard",
-   "percent": 54
-  },
-  {
-   "id": "robert-hugh-benson-the-necromancers",
-   "title": "The Necromancers",
-   "author": "Robert Hugh Benson",
-   "percent": 92
+   "percent": 59
   },
   {
    "id": "robert-louis-stevenson-kidnapped",
    "title": "Kidnapped",
    "author": "Robert Louis Stevenson",
+   "percent": 15
+  },
+  {
+   "id": "robert-louis-stevenson-prince-otto",
+   "title": "Prince Otto",
+   "author": "Robert Louis Stevenson",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "robert-louis-stevenson-prince-otto",
-   "title": "Prince Otto",
-   "author": "Robert Louis Stevenson"
-  },
   {
    "id": "robert-louis-stevenson-the-master-of-ballantrae",
    "title": "The Master of Ballantrae",
@@ -177,8 +172,13 @@
    "id": "sarah-orne-jewett-the-country-of-the-pointed-fir",
    "title": "The Country of the Pointed Firs",
    "author": "Sarah Orne Jewett"
+  },
+  {
+   "id": "sax-rohmer-brood-of-the-witch-queen",
+   "title": "Brood of the Witch-Queen",
+   "author": "Sax Rohmer"
   }
  ],
- "waiting": 72,
- "generated_at": "2026-12-28T20:24:52+00:00"
+ "waiting": 71,
+ "generated_at": "2026-12-28T20:35:40+00:00"
 }
