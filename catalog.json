@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T20:35:16+00:00",
+ "generated_at": "2026-12-28T21:47:02+00:00",
  "books": [
+  {
+   "id": "robert-louis-stevenson-kidnapped",
+   "version": 1,
+   "tag": "robert-louis-stevenson-kidnapped-v1",
+   "fingerprint": "ded46d0aa2b89f16",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/robert-louis-stevenson-kidnapped-v1",
+   "date": "2026-12-28T21:47:02Z",
+   "title": "Викрадений",
+   "author": "Роберт Льюїс Стівенсон",
+   "original": "Robert Louis Stevenson. Kidnapped",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/robert-louis-stevenson/kidnapped",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/robert-louis-stevenson-kidnapped-v1/robert-louis-stevenson-kidnapped.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "robert-louis-stevenson-kidnapped.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/robert-louis-stevenson-kidnapped-v1/robert-louis-stevenson-kidnapped.uk.epub",
+     "size": 720990
+    },
+    {
+     "ext": "md",
+     "name": "robert-louis-stevenson-kidnapped.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/robert-louis-stevenson-kidnapped-v1/robert-louis-stevenson-kidnapped.uk.md",
+     "size": 715805
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Написаний 1886 року, «Викрадений» — це пригодницький роман, дія якого відбувається в Шотландії в середині 1700-х років, невдовзі після повстання якобітів у горах, яке намагалося посадити на трон прекрасного принца Чарлі. Це повстання було жорстоко придушене, а згодом уряд запровадив суворий контроль над горянами, заборонивши багатьох вождів кланів.",
+    "Головний герой роману Стівенсона — юний Девід Белфур, якому трохи замало двадцяти. Після смерті обох батьків Девід вирушає з рідного міста, щоб розшукати свого єдиного родича, дядька Ебінізера. Очікуючи на привітний прийом, він шокований ворожістю, з якою старий відлюдник, якого зневажають сусіди, зустрічає його. Ебінізер обманює молодого Девіда та домовляється про його викрадення й продаж у рабство. Однак стається низка несподіваних подій, і Девід опиняється на волі в горах, шукаючи допомоги в розбійника Алана Брека Стюарта, який втягує його в нові ускладнення.",
+    "«Викрадений» — один із найпопулярніших романів Стівенсона для юних читачів, який неодноразово екранізували для кіно та телебачення."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "robert-hugh-benson-the-necromancers",
    "version": 1,
@@ -43196,49 +43241,6 @@
    "description": [
     "Епічна поема «Ґудрун» (або «Кудрун») — це героїчний епос середньоверхньонімецькою мовою XIII століття, написаний невідомим поетом, який, ймовірно, був баварцем або австрійцем. Твір зберігся в єдиному рукописі й часто розглядається як антитеза до «Пісні про Нібелунгів»; там, де «Пісня про Нібелунгів» наголошує на трагічній помсті, «Ґудрун» підкреслює жіночу стійкість і примирення.",
     "Історія починається з викрадення матері Ґудрун, Гільди, воїном Гаґеном, який згодом стає її чоловіком. Їхня дочка Ґудрун заручена з Гервіком із Зеландії, але її викрадає Гартмут із Нормандії та тримає в полоні багато років, змушуючи її зазнавати злигоднів і відмовляючись одружитися з ним. Після тривалої боротьби її наречений Гервік і її родина на чолі з братом Ортвіном розпочинають війну, щоб її врятувати."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "alexandre-dumas-the-black-tulip-p-f-collier-and",
-   "version": 1,
-   "tag": "alexandre-dumas-the-black-tulip-p-f-collier-and-v1",
-   "fingerprint": "d54bb1291a9d15bd",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/alexandre-dumas-the-black-tulip-p-f-collier-and-v1",
-   "date": "2026-11-27T13:53:08Z",
-   "title": "Чорний тюльпан",
-   "author": "Александр Дюма",
-   "original": "Alexandre Dumas. The Black Tulip",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Художня проза"
-   ],
-   "source": "https://standardebooks.org/ebooks/alexandre-dumas/the-black-tulip/p-f-collier-and-son",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexandre-dumas-the-black-tulip-p-f-collier-and-v1/alexandre-dumas-the-black-tulip-p-f-collier-and.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "alexandre-dumas-the-black-tulip-p-f-collier-and.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexandre-dumas-the-black-tulip-p-f-collier-and-v1/alexandre-dumas-the-black-tulip-p-f-collier-and.uk.epub",
-     "size": 783462
-    },
-    {
-     "ext": "md",
-     "name": "alexandre-dumas-the-black-tulip-p-f-collier-and.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexandre-dumas-the-black-tulip-p-f-collier-and-v1/alexandre-dumas-the-black-tulip-p-f-collier-and.uk.md",
-     "size": 672220
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Після засудження двох видатних політиків за державну зраду, історія зосереджується на суді над обвинуваченим у колабораціонізмі: Корнеліусом ван Берле, чиє єдине бажання — вирощувати тюльпани в спокої. Його головним досягненням має стати неможливий чорний тюльпан, за який Садівниче товариство Гарлема готове заплатити сто тисяч гульденів, але перш ніж він зможе проростити цибулину, його ув’язнюють, і лише дочка тюремного наглядача дарує йому промінь надії.",
-    "Дія роману Александра Дюма відбувається через кілька десятиліть після тюльпаноманії 1630-х років і починається з історичної події: вбивства натовпом Йогана та Корнеліуса де Віттів, які на той час займали високі посади в уряді. Дюма успішно поєднує романтику кохання головного героя до героїні та його дорогого тюльпана з прагненням довести свою невинність і зірвати підступні плани свого суперника-любителя тюльпанів Бокстеля. «Чорний тюльпан» вперше був опублікований французькою мовою в трьох томах у 1850 році; тут представлено переклад 1902 року, здійснений видавництвом P. F. Collier & Son."
    ],
    "description_lang": "uk"
   },
