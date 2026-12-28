@@ -8810,6 +8810,15 @@
   "review": true,
   "tag": "ralph-waldo-emerson-essays-v1"
  },
+ "ralph-waldo-emerson-representative-men": {
+  "bytes": 1159676,
+  "chapters": 7,
+  "date": "2026-12-28",
+  "fingerprint": "659b367eb7a6b807",
+  "rel": "ralph-waldo-emerson/representative-men",
+  "review": true,
+  "tag": "ralph-waldo-emerson-representative-men-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
