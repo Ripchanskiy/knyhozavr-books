@@ -1,7 +1,47 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T17:14:39+00:00",
+ "generated_at": "2026-12-28T18:03:37+00:00",
  "books": [
+  {
+   "id": "robert-derby-holmes-a-yankee-in-the-trenches",
+   "version": 1,
+   "tag": "robert-derby-holmes-a-yankee-in-the-trenches-v1",
+   "fingerprint": "9e9f6dc337524008",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/robert-derby-holmes-a-yankee-in-the-trenches-v1",
+   "date": "2026-12-28T18:03:37Z",
+   "title": "Американець в окопах",
+   "author": "Роберт Дербі Голмс",
+   "original": "Robert Derby Holmes. A Yankee in the Trenches",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [],
+   "source": "https://standardebooks.org/ebooks/robert-derby-holmes/a-yankee-in-the-trenches",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/robert-derby-holmes-a-yankee-in-the-trenches-v1/robert-derby-holmes-a-yankee-in-the-trenches.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "robert-derby-holmes-a-yankee-in-the-trenches.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/robert-derby-holmes-a-yankee-in-the-trenches-v1/robert-derby-holmes-a-yankee-in-the-trenches.uk.epub",
+     "size": 2308483
+    },
+    {
+     "ext": "md",
+     "name": "robert-derby-holmes-a-yankee-in-the-trenches.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/robert-derby-holmes-a-yankee-in-the-trenches-v1/robert-derby-holmes-a-yankee-in-the-trenches.uk.md",
+     "size": 378739
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Перш ніж Сполучені Штати вступили в Першу світову війну, Роберт Дербі Голмс дістався з Бостона до Англії, щоб приєднатися до британської армії. Він шукає пригод і має якесь невиразне співчуття до союзників. Згодом він написав ці особисті мемуари про свій досвід. Розповідь охоплює повсякденні незручності життя в окопах — із багнюкою, «вошами» та робочими завданнями — до жахливих і смертельних боїв проти німців на Західному фронті. Жах війни пом’якшується почуттям гумору Голмса, а сцени включають вихід «наверх», таємні патрулювання та спостереження за одними з перших танків у дії."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "ring-lardner-gullibles-travels",
    "version": 1,
@@ -43283,93 +43323,6 @@
     "«Багатство народів» – головний твір економіста Адама Сміта і основоположний текст того, що сьогодні ми називаємо класичною економікою. Його публікація започаткувала нову еру мислення та дискусій про те, як функціонують економіки, кардинальну зміну від старих, дедалі більш неактуальних меркантилістських і фізіократичних поглядів на економіку до нового практичного застосування економіки для народження індустріальної ери. Його обсяг величезний, він торкається таких понять, як вільні ринки, попит і пропозиція, поділ праці, війна та державний борг. Його основний меседж полягає в тому, що багатство нації вимірюється не золотом у скарбниці монарха, а її національним доходом, який, у свою чергу, виробляється працею, землею та капіталом.",
     "«Багатство народів», над яким працювали близько десяти років, є результатом майже двох десятиліть нотаток, досліджень і дискусій. Його вихід супроводжувався захопленими відгуками, перший тираж розійшовся лише за шість місяців, а за життя Сміта вийшло ще п’ять видань і незліченна кількість перевидань. Він майже одразу почав надихати законодавців і продовжував це робити аж до 1800-х років, вплинувши на таких мислителів, як Олександр Гамільтон і Карл Маркс.",
     "Сьогодні це друга за цитованістю книга в суспільних науках, видана до 1950 року, і її спадщина як основоположного тексту ставить її в один ряд із книгами, що змінили цивілізацію, такими як «Математичні начала натуральної філософії» та «Походження видів»."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "anonymous-sir-gawain-and-the-green-knight-s-o-an",
-   "version": 1,
-   "tag": "anonymous-sir-gawain-and-the-green-knight-s-o-an-v1",
-   "fingerprint": "9ecfe26ba8984bc2",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anonymous-sir-gawain-and-the-green-knight-s-o-an-v1",
-   "date": "2026-11-26T19:52:51Z",
-   "title": "Сер Ґавейн і Зелений Лицар",
-   "author": "Анонім",
-   "original": "Anonymous. Sir Gawain and the Green Knight",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Любовний роман"
-   ],
-   "source": "https://standardebooks.org/ebooks/anonymous/sir-gawain-and-the-green-knight/s-o-andrew",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anonymous-sir-gawain-and-the-green-knight-s-o-an-v1/anonymous-sir-gawain-and-the-green-knight-s-o-an.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "anonymous-sir-gawain-and-the-green-knight-s-o-an.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anonymous-sir-gawain-and-the-green-knight-s-o-an-v1/anonymous-sir-gawain-and-the-green-knight-s-o-an.uk.epub",
-     "size": 651781
-    },
-    {
-     "ext": "md",
-     "name": "anonymous-sir-gawain-and-the-green-knight-s-o-an.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anonymous-sir-gawain-and-the-green-knight-s-o-an-v1/anonymous-sir-gawain-and-the-green-knight-s-o-an.uk.md",
-     "size": 370183
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Двір короля Артура святкує новорічний бенкет, коли за їхнім столом раптово з’являється таємничий лицар. Його шкіра, волосся, одяг і навіть кінь — усе зелене, і він несе гілку падуба, а також велику сокиру, що символізує і життя, і смерть. Цей Зелений Лицар пропонує гру з відрубуванням голови, щоб випробувати мужність та честь лицарів Артура: будь-який лицар може вдарити його сокирою за умови, що Зелений Лицар матиме право завдати удару у відповідь через рік і день. Щоб захистити короля Артура, його племінник сер Гавейн приймає виклик і відрубує голову Зеленому Лицарю, — лише для того, щоб спостерігати, як Зелений Лицар спокійно піднімає свою відтяту голову й від’їжджає верхи на зеленому коні. Коли зелений велетень їде геть, він нагадує Гавейну зустрітися з ним у Зеленій Каплиці наступного року, щоб отримати відплату.",
-    "«Сер Гавейн і Зелений Лицар» — це пізньочотирнадцятистолітній середньоанглійський романс, написаний невідомим поетом, якого тепер називають Поетом Гавейна, що, ймовірно, походив із північно-західних Мідлендсів Англії. Поема збереглася в єдиному рукописі й відображає поєднання регіонального діалекту, християнської моралі та придворного романсу. Спираючись на артурівську легенду, вона зосереджується на серові Гавейні, традиційно зображуваному як ідеальний лицар, водночас включаючи давніший кельтський фольклор, особливо мотив гри з відрубуванням голови, що зустрічається в ірландських та валлійських казках. Твір досліджує середньовічні лицарські цінності, як-от честь, мужність і ввічливість, але й ставить під сумнів їхню досконалість, змальовуючи людську слабкість. Завдяки поєднанню християнської символіки, надприродних елементів і моральних випробувань поема ілюструє культурні та літературні впливи, що сформували пізньосередньовічну Англію."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "anonymous-the-life-of-lazarillo-de-tormes-clemen",
-   "version": 1,
-   "tag": "anonymous-the-life-of-lazarillo-de-tormes-clemen-v1",
-   "fingerprint": "0a0dd64c44422684",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anonymous-the-life-of-lazarillo-de-tormes-clemen-v1",
-   "date": "2026-11-26T19:02:55Z",
-   "title": "Життя Ласарільйо де Тормеса",
-   "author": "Анонімний",
-   "original": "Anonymous. The Life of Lazarillo de Tormes",
-   "models": "MamayLM 27B",
-   "reviewed": 1,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Художня проза"
-   ],
-   "source": "https://standardebooks.org/ebooks/anonymous/the-life-of-lazarillo-de-tormes/clements-markham",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anonymous-the-life-of-lazarillo-de-tormes-clemen-v1/anonymous-the-life-of-lazarillo-de-tormes-clemen.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "anonymous-the-life-of-lazarillo-de-tormes-clemen.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anonymous-the-life-of-lazarillo-de-tormes-clemen-v1/anonymous-the-life-of-lazarillo-de-tormes-clemen.uk.epub",
-     "size": 768508
-    },
-    {
-     "ext": "md",
-     "name": "anonymous-the-life-of-lazarillo-de-tormes-clemen.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anonymous-the-life-of-lazarillo-de-tormes-clemen-v1/anonymous-the-life-of-lazarillo-de-tormes-clemen.uk.md",
-     "size": 206332
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Ласарільйо де Тормес ледь виповнилося десять, коли, після кількох нещасливих рішень його вітчима, його вигнали з дому, щоб він став провідником для сліпого чоловіка, який подорожував з місця на місце, продаючи ліки від усіх видів хвороб. Для обох це складалося досить непогано, поки Ласарільйо, пристрастившись до глечика вина свого нового господаря, не випив зайвого і не був жорстоко покараний. Пошук другого господаря лише посилив його труднощі, адже цей був настільки скупий на їжу, що це стало небезпечним; після чергової пригоди він змушений був знову рушити в дорогу. Протягом багатьох років, служачи в різних господарів, Ласарільйо розповідає історію свого дитинства.",
-    "Опублікована анонімно 1554 року, «Життя Ласарільйо де Тормеса та його злети й падіння» вважається першою пікарескною новелою і здобула чималу славу та скандальну популярність. Її не надто прихильна характеристика духовенства призвела до того, що інквізиція внесла її до списку заборонених книг, хоча через пару десятиліть було дозволено видавати виправлену версію. Навіть пів століття потому, Сервантес згадував цей твір у «Дон Кіхоті», вважаючи, що його читачі будуть з ним знайомі.",
-    "Хоча перекладач цього видання 1908 року, Клементс Маркгем, упевнено стверджує у вступі, що автором цієї книги є Дон Дієго Уртадо де Мендоса, питання авторства залишається спірним і донині."
    ],
    "description_lang": "uk"
   },
