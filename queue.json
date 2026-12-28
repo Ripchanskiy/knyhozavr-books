@@ -6,25 +6,25 @@
    "id": "plato-dialogues-benjamin-jowett",
    "title": "Dialogues",
    "author": "Plato",
-   "percent": 53
+   "percent": 59
   },
   {
    "id": "rafael-sabatini-bellarion-the-fortunate",
    "title": "Bellarion the Fortunate",
    "author": "Rafael Sabatini",
-   "percent": 50
+   "percent": 80
   },
   {
    "id": "rafael-sabatini-scaramouche",
    "title": "Scaramouche",
    "author": "Rafael Sabatini",
-   "percent": 13
+   "percent": 49
   },
   {
    "id": "rafael-sabatini-the-sea-hawk",
    "title": "The Sea Hawk",
    "author": "Rafael Sabatini",
-   "percent": 1
+   "percent": 39
   }
  ],
  "next": [
@@ -179,6 +179,6 @@
    "author": "Robert Louis Stevenson"
   }
  ],
- "waiting": 63,
- "generated_at": "2026-12-28T06:10:17+00:00"
+ "waiting": 89,
+ "generated_at": "2026-12-28T07:11:30+00:00"
 }
