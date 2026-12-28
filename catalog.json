@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T08:40:12+00:00",
+ "generated_at": "2026-12-28T08:45:16+00:00",
  "books": [
+  {
+   "id": "rafael-sabatini-the-sea-hawk",
+   "version": 1,
+   "tag": "rafael-sabatini-the-sea-hawk-v1",
+   "fingerprint": "4936e13e8815ce4c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/rafael-sabatini-the-sea-hawk-v1",
+   "date": "2026-12-28T08:45:16Z",
+   "title": "Морський яструб",
+   "author": "Рафаель Сабатіні",
+   "original": "Rafael Sabatini. The Sea Hawk",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/rafael-sabatini/the-sea-hawk",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/rafael-sabatini-the-sea-hawk-v1/rafael-sabatini-the-sea-hawk.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "rafael-sabatini-the-sea-hawk.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/rafael-sabatini-the-sea-hawk-v1/rafael-sabatini-the-sea-hawk.uk.epub",
+     "size": 1068255
+    },
+    {
+     "ext": "md",
+     "name": "rafael-sabatini-the-sea-hawk.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/rafael-sabatini-the-sea-hawk-v1/rafael-sabatini-the-sea-hawk.uk.md",
+     "size": 1145976
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Сер Олівер Тресіліан, відставний моряк, живе в Корнуолі зі своїм зведеним братом Ліонелем. Після того як Ліонель убиває брата коханої Олівера Розамунди, Олівер захищає його, дозволивши вважати, що злочин скоїв він сам. Ліонель, ставши параноїком, що Олівер колись викриє його, наказує викрасти Олівера та продати в рабство. Після того як на корабель Олівера нападають мусульманські корсари, він повертає собі свободу, приєднавшись до них і прийнявши іслам. Згодом він підіймається до посади правої руки ватажка та отримує титул Сакр-ель-Бахр — «Морський Яструб» — за свою відвагу.",
+    "Попри успіх серед корсарів, Олівер ніколи не забуває зла, яке йому заподіяли, і, коли випадає нагода, він маневрує, щоб помститися Ліонелю та повернути серце Розамунди. Далі розгортається велична, сповнена шабель і пригод історія, яку міг написати лише Сабатіні.",
+    "«Морський Яструб» надихнув два фільми, останній з яких вийшов у 1940 році та в головній ролі знявся Еррол Флінн."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "rafael-sabatini-scaramouche",
    "version": 1,
