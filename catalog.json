@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-27T23:22:22+00:00",
+ "generated_at": "2026-12-28T00:07:12+00:00",
  "books": [
+  {
+   "id": "r-austin-freeman-the-eye-of-osiris",
+   "version": 1,
+   "tag": "r-austin-freeman-the-eye-of-osiris-v1",
+   "fingerprint": "ffac28276f9f1a02",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/r-austin-freeman-the-eye-of-osiris-v1",
+   "date": "2026-12-28T00:07:12Z",
+   "title": "Око Осіріса",
+   "author": "Р. Остін Фрімен",
+   "original": "R. Austin Freeman. The Eye of Osiris",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/r-austin-freeman/the-eye-of-osiris",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/r-austin-freeman-the-eye-of-osiris-v1/r-austin-freeman-the-eye-of-osiris.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "r-austin-freeman-the-eye-of-osiris.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/r-austin-freeman-the-eye-of-osiris-v1/r-austin-freeman-the-eye-of-osiris.uk.epub",
+     "size": 860536
+    },
+    {
+     "ext": "md",
+     "name": "r-austin-freeman-the-eye-of-osiris.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/r-austin-freeman-the-eye-of-osiris-v1/r-austin-freeman-the-eye-of-osiris.uk.md",
+     "size": 904078
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Молодий лікар Пол Берклі бере під свою опіку Ґодфрі Беллінґема, чий старший брат Джон, знаний колекціонер єгипетських старожитностей, зник за таємничих обставин. Оскільки місце перебування Джона невідоме, а його заповіт — нерозв’язний клубок, родинний статок опиняється у підвішеному стані, і Ґодфрі та його дочка Рут опиняються на межі зубожіння. Берклі, дедалі більше занурюючись у цю справу та її наслідки, звертається по допомогу до свого колишнього вчителя, відомого судового медика доктора Джона Торндайка, щоб розгадати цю таємницю."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "r-austin-freeman-the-darblay-mystery",
    "version": 1,
