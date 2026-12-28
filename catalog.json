@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T07:51:54+00:00",
+ "generated_at": "2026-12-28T08:40:12+00:00",
  "books": [
+  {
+   "id": "rafael-sabatini-scaramouche",
+   "version": 1,
+   "tag": "rafael-sabatini-scaramouche-v1",
+   "fingerprint": "c23a327d16e7d61c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/rafael-sabatini-scaramouche-v1",
+   "date": "2026-12-28T08:40:12Z",
+   "title": "Скарамуш",
+   "author": "Рафаель Сабатіні",
+   "original": "Rafael Sabatini. Scaramouche",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/rafael-sabatini/scaramouche",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/rafael-sabatini-scaramouche-v1/rafael-sabatini-scaramouche.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "rafael-sabatini-scaramouche.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/rafael-sabatini-scaramouche-v1/rafael-sabatini-scaramouche.uk.epub",
+     "size": 854927
+    },
+    {
+     "ext": "md",
+     "name": "rafael-sabatini-scaramouche.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/rafael-sabatini-scaramouche-v1/rafael-sabatini-scaramouche.uk.md",
+     "size": 1245295
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Скарамуш розповідає історію Андре-Луї Моро, молодого адвоката в Бретані. Коли його друга вбиває безжальний землевласник, Моро присягається помститися й починає життя, сповнене пригод, у втечах. Його мандри приводять його до мандрівної театральної трупи, він стає майстром фехтування, і навіть до революції.",
+    "Попри те, що історія Скарамуша є вигадкою, Сабатіні завжди дуже ретельно намагався зобразити історію якомога точніше у своїх романах. Таким чином, тло Французької революції є яскравим, безпосереднім і ретельно описаним. Загалом проза Сабатіні є гострою та захопливою.",
+    "«Скарамуш» був неймовірно популярним у свій час і став найвідомішим романом Сабатіні. Перший рядок твору викарбувано на його могилі."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "rafael-sabatini-bellarion-the-fortunate",
    "version": 1,
