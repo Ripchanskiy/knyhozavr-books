@@ -8,15 +8,6 @@
   "review": true,
   "tag": "adam-smith-the-wealth-of-nations-v1"
  },
- "agatha-christie-giants-bread": {
-  "bytes": 2701543,
-  "chapters": 29,
-  "date": "2026-11-27",
-  "fingerprint": "530903956c7a4c35",
-  "rel": "agatha-christie/giants-bread",
-  "review": true,
-  "tag": "agatha-christie-giants-bread-v1"
- },
  "agatha-christie-partners-in-crime": {
   "bytes": 1755459,
   "chapters": 17,
@@ -8809,6 +8800,15 @@
   "rel": "richard-jefferies/worlds-end",
   "review": true,
   "tag": "richard-jefferies-worlds-end-v1"
+ },
+ "richard-marsh-the-beetle": {
+  "bytes": 3376127,
+  "chapters": 48,
+  "date": "2026-12-28",
+  "fingerprint": "db83ce933c452f6d",
+  "rel": "richard-marsh/the-beetle",
+  "review": true,
+  "tag": "richard-marsh-the-beetle-v1"
  },
  "richard-steele-the-conscious-lovers": {
   "bytes": 831635,
