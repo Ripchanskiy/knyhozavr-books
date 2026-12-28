@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T13:19:44+00:00",
+ "generated_at": "2026-12-28T14:08:16+00:00",
  "books": [
+  {
+   "id": "richard-jefferies-the-dewy-morn",
+   "version": 1,
+   "tag": "richard-jefferies-the-dewy-morn-v1",
+   "fingerprint": "b20feaa4afae628f",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/richard-jefferies-the-dewy-morn-v1",
+   "date": "2026-12-28T14:08:15Z",
+   "title": "Росяний ранок",
+   "author": "Річард Джефферіс",
+   "original": "Richard Jefferies. The Dewy Morn",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/richard-jefferies/the-dewy-morn",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/richard-jefferies-the-dewy-morn-v1/richard-jefferies-the-dewy-morn.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "richard-jefferies-the-dewy-morn.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/richard-jefferies-the-dewy-morn-v1/richard-jefferies-the-dewy-morn.uk.epub",
+     "size": 810568
+    },
+    {
+     "ext": "md",
+     "name": "richard-jefferies-the-dewy-morn.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/richard-jefferies-the-dewy-morn-v1/richard-jefferies-the-dewy-morn.uk.md",
+     "size": 916601
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Фелісе — незалежна молода жінка, яка живе на фермі свого дядька. Вона закохана в Марціала, власника сусідньої ферми. Вона намагається завоювати його, хоча він був поранений попередніми стосунками й опирається її сміливим залицянням. Їхній роман переплітається з історіями інших людей, які працюють на сусідніх фермах.",
+    "Як і багато творів Річарда Джефферіса, «Росяний ранок» насправді не про сюжет, а про відчуття героїв та змалювання сільського життя. Ця історія має багато спільного з пізнішим романом Джефферіса «Амариліс на ярмарку», хоча в «Росяному ранку» дещо більший акцент на сюжеті та менше відступів. Не будучи однією з його найвідоміших книг, «Росяний ранок» демонструє подальший потяг до орієнтованого на природу стилю, за який він згодом став відомим."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "richard-jefferies-amaryllis-at-the-fair",
    "version": 1,
@@ -43315,50 +43358,6 @@
    "review": true,
    "description": [
     "«Агамемнон» Есхіла починається з вартівника, який з нетерпінням чекає повернення царя Агамемнона з Троянської війни. Коли Агамемнон повертається додому переможцем, його зустрічає дружина Клітемнестра, яка вдає вірність, але приховує смертельну таємницю: вона замислила його вбивство в помсту за принесення в жертву їхньої доньки Іфігенії, що Агамемнон зробив, аби забезпечити сприятливий вітер для грецького флоту. Маніпуляції та хитрість Клітемнестри розкриваються в міру розвитку сюжету, і п’єса закінчується зловісним передчуттям подальшої відплати, готуючи ґрунт для трагедій, що розгортатимуться в решті «Орестеї»."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "adam-smith-the-theory-of-moral-sentiments",
-   "version": 1,
-   "tag": "adam-smith-the-theory-of-moral-sentiments-v1",
-   "fingerprint": "a58ba7ca3041cbb3",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/adam-smith-the-theory-of-moral-sentiments-v1",
-   "date": "2026-11-26T15:31:37Z",
-   "title": "Теорія моральних почуттів",
-   "author": "Адам Сміт",
-   "original": "Adam Smith. The Theory of Moral Sentiments",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Філософія"
-   ],
-   "source": "https://standardebooks.org/ebooks/adam-smith/the-theory-of-moral-sentiments",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/adam-smith-the-theory-of-moral-sentiments-v1/adam-smith-the-theory-of-moral-sentiments.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "adam-smith-the-theory-of-moral-sentiments.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/adam-smith-the-theory-of-moral-sentiments-v1/adam-smith-the-theory-of-moral-sentiments.uk.epub",
-     "size": 944665
-    },
-    {
-     "ext": "md",
-     "name": "adam-smith-the-theory-of-moral-sentiments.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/adam-smith-the-theory-of-moral-sentiments-v1/adam-smith-the-theory-of-moral-sentiments.uk.md",
-     "size": 1574831
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "У «Теорії моральних почуттів» Адам Сміт оцінює джерела людської моралі та роль людських симпатій у судженні про доречність наших дій і поведінки. Вперше опублікована 1759 року та переглянута Смітом 1790 року (як 6-те видання), ця праця стала завершенням його письменницької кар’єри та слугувала підґрунтям для деяких його інших робіт, як-от «Дослідження про природу і причини багатства народів».",
-    "У «Моральних почуттях» Сміт заглиблюється у внутрішні механізми та ймовірні джерела людської моралі. Одним важливим поняттям, до якого часто звертається Сміт, є «неупереджений спостерігач». Цей уявний глядач — яким може бути незнайомець, друг, член родини або навіть власне сумління — спостерігає за всіма нашими діями та судить про їхню доречність і пристойність. Який би ми не виявляли смуток, гнів, вдячність, доброзичливість чи інше почуття, неупереджений спостерігач може схвалити нашу поведінку лише тією мірою, якою він здатен «погодитися» з нею, якби уявив себе в нашій ситуації.",
-    "Сміт розглядає такі питання, як особистий інтерес, самопожертва, великодушність, виховання, культурні очікування, самоконтроль, справедливість та інші чинники, що визначають наш вибір. Він часто посилається на видатних мислителів античності, водночас полемізуючи з деякими своїми майже сучасниками, критикуючи їхні твердження та вказуючи, де, на його думку, вони помилялися. «Моральні почуття» не лише вплинули на «Дослідження про природу і причини багатства народів», але й самі є впливовим твором ранньої новочасної моральної філософії, вплинувши на багатьох видатних мислителів XVIII, XIX і XX століть, зокрема на творців сучасних демократій."
    ],
    "description_lang": "uk"
   }
