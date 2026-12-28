@@ -6,38 +6,28 @@
    "id": "ring-lardner-short-fiction",
    "title": "Short Fiction",
    "author": "Ring Lardner",
-   "percent": 42
+   "percent": 44
   },
   {
    "id": "robert-e-howard-short-fiction",
    "title": "Short Fiction",
    "author": "Robert E. Howard",
-   "percent": 83
+   "percent": 88
   },
-  {
-   "id": "robert-louis-stevenson-kidnapped",
-   "title": "Kidnapped",
-   "author": "Robert Louis Stevenson",
-   "percent": 87
-  },
-  {
-   "id": "robert-louis-stevenson-prince-otto",
-   "title": "Prince Otto",
-   "author": "Robert Louis Stevenson",
-   "percent": 84
-  }
- ],
- "next": [
   {
    "id": "robert-louis-stevenson-the-master-of-ballantrae",
    "title": "The Master of Ballantrae",
-   "author": "Robert Louis Stevenson"
+   "author": "Robert Louis Stevenson",
+   "percent": 1
   },
   {
    "id": "robert-sheckley-short-fiction",
    "title": "Short Fiction",
-   "author": "Robert Sheckley"
-  },
+   "author": "Robert Sheckley",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "rolf-boldrewood-robbery-under-arms",
    "title": "Robbery Under Arms",
@@ -177,8 +167,18 @@
    "id": "sax-rohmer-brood-of-the-witch-queen",
    "title": "Brood of the Witch-Queen",
    "author": "Sax Rohmer"
+  },
+  {
+   "id": "sax-rohmer-the-insidious-dr-fu-manchu",
+   "title": "The Insidious Dr. Fu-Manchu",
+   "author": "Sax Rohmer"
+  },
+  {
+   "id": "selma-lagerlof-short-fiction-various-translators",
+   "title": "Short Fiction",
+   "author": "Selma Lagerlöf"
   }
  ],
- "waiting": 71,
- "generated_at": "2026-12-28T21:35:40+00:00"
+ "waiting": 69,
+ "generated_at": "2026-12-28T21:47:23+00:00"
 }
