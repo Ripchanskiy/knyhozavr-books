@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T12:13:58+00:00",
+ "generated_at": "2026-12-28T12:27:04+00:00",
  "books": [
+  {
+   "id": "richard-henry-dana-jr-two-years-before-the-mast",
+   "version": 1,
+   "tag": "richard-henry-dana-jr-two-years-before-the-mast-v1",
+   "fingerprint": "02ef47c94ef1cb39",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/richard-henry-dana-jr-two-years-before-the-mast-v1",
+   "date": "2026-12-28T12:27:03Z",
+   "title": "За два роки до щогли",
+   "author": "Річард Генрі Дана-молодший",
+   "original": "Richard Henry Dana Jr.. Two Years Before the Mast",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/richard-henry-dana-jr/two-years-before-the-mast",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/richard-henry-dana-jr-two-years-before-the-mast-v1/richard-henry-dana-jr-two-years-before-the-mast.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "richard-henry-dana-jr-two-years-before-the-mast.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/richard-henry-dana-jr-two-years-before-the-mast-v1/richard-henry-dana-jr-two-years-before-the-mast.uk.epub",
+     "size": 956355
+    },
+    {
+     "ext": "md",
+     "name": "richard-henry-dana-jr-two-years-before-the-mast.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/richard-henry-dana-jr-two-years-before-the-mast-v1/richard-henry-dana-jr-two-years-before-the-mast.uk.md",
+     "size": 1590638
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Річард Генрі Дана-молодший вступив до Гарвардського університету 1831 року, але змушений був покинути навчання через два роки через проблеми із зором, спричинені кором. Дана найнявся звичайним матросом на американський торговельний корабель «Пілігрим», переконаний, що час у морі допоможе вилікувати його недугу. Корабель вийшов з Бостона 14 серпня 1834 року, лише через два тижні після його дев’ятнадцятого дня народження, з місією до тодішньої мексиканської Каліфорнії для збору шкур тварин.",
+    "З моменту, як він ступає на борт, Дана стикається з виснажливою природою життя в морі. Він яскраво описує жорстокі умови праці, підступні шторми, важку роботу, необхідну для управління вітрильним кораблем, та гнітючу ієрархію серед команди. Коли «Пілігрим» вирушає в подорож уздовж тихоокеанського узбережжя, Дана описує свої зустрічі з різними краєвидами, зокрема з гамірними портами Каліфорнії, неосяжними просторами Тихого океану та суворою красою каліфорнійського узбережжя. Він також дає уявлення про життя та культуру людей, яких зустрічає, як-от каліфорнійські ранчеро та корінні народи регіону. Письмо Дани часто межує з поетичним, з мальовничими описами каліфорнійського узбережжя, а також крижаної пустелі навколо мису Горн.",
+    "«Два роки перед щоглою» слугує важливим історичним документом, проливаючи світло на часто ігнорований досвід звичайних моряків та реалії торговельного мореплавства. Мемуари Дани й досі знаходять відгук у читачів, захоплюючи їх своєю автентичністю, описовою силою та унікальним поглядом на морське життя ХІХ століття. Вони переносять читачів у минулу епоху, сповнену пригод, труднощів та невпинної краси моря.",
+    "Це видання Standard Ebooks базується на перевиданні 1916 року публікації Macmillan Company 1909 року, з додаванням своєрідного епілогу «Через двадцять чотири роки», в якому описано повернення Дани до Каліфорнії в 1859 році, щоб знову відвідати місця та людей, про яких він писав в оригінальному творі. Також включено примітки до тексту Гомера Ітона Кіза, доцента мистецтва в Дартмутському коледжі."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "richard-hughes-a-high-wind-in-jamaica",
    "version": 1,
@@ -43230,50 +43276,6 @@
    "description_lang": "uk"
   },
   {
-   "id": "a-w-tozer-the-pursuit-of-god",
-   "version": 1,
-   "tag": "a-w-tozer-the-pursuit-of-god-v1",
-   "fingerprint": "cc26930ab0f8b59c",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/a-w-tozer-the-pursuit-of-god-v1",
-   "date": "2026-11-26T13:38:45Z",
-   "title": "У пошуках Бога",
-   "author": "Е. В. Тозер",
-   "original": "A. W. Tozer. The Pursuit of God",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Релігія"
-   ],
-   "source": "https://standardebooks.org/ebooks/a-w-tozer/the-pursuit-of-god",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/a-w-tozer-the-pursuit-of-god-v1/a-w-tozer-the-pursuit-of-god.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "a-w-tozer-the-pursuit-of-god.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/a-w-tozer-the-pursuit-of-god-v1/a-w-tozer-the-pursuit-of-god.uk.epub",
-     "size": 706718
-    },
-    {
-     "ext": "md",
-     "name": "a-w-tozer-the-pursuit-of-god.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/a-w-tozer-the-pursuit-of-god-v1/a-w-tozer-the-pursuit-of-god.uk.md",
-     "size": 278930
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Написана за одну ніч у поїзді та вперше опублікована 1948 року, «У пошуках Бога» Е. В. Тозера — це класична християнська книга для духовних роздумів, яка досліджує характер стосунків віруючого з Богом. У ній Тозер наголошує на важливості прагнення до глибоких і щирих стосунків із Богом, а не просто до релігійних знань чи дотримання певних правил. Тозер стверджує, що пошуки Бога вимагають цілковитої віддачі себе Йому, а також готовності прийняти таємниці та парадокси віри. Він також підкреслює важливість плекання життя молитви та медитації, а також прагнення відчувати присутність Бога в кожному аспекті свого життя.",
-    "Упродовж усієї книги «У пошуках Бога» Тозер пропонує практичні поради тим, хто прагне зростати у своїх стосунках із Богом. Він заохочує читачів шукати Бога всім серцем, довіряти Його доброті та любові, а також дозволити Святому Духу перетворити їхні серця та розум. Зрештою, послання Тозера сповнене надії та підбадьорення, нагадуючи віруючим, що пошуки Бога — це не обтяжливий обов’язок, а радісна й сповнена подорож, яка веде до повноцінного життя та духовного зростання.",
-    "У 2000 році «У пошуках Бога» було внесено до списку 100 «Книг століття» журналу Christianity Today."
-   ],
-   "description_lang": "uk"
-  },
-  {
    "id": "ada-elizabeth-chesterton-in-darkest-london",
    "version": 1,
    "tag": "ada-elizabeth-chesterton-in-darkest-london-v1",
@@ -43315,49 +43317,6 @@
     "Те, що вона побачила, — це клас людей, усі без постійного житла, які переміщувалися між притулками, де надмірно бюрократичні організації неймовірно ускладнювали життя. Честертон робить висновок, що кількість притулків, особливо тих, що приймали жінок, була недостатньою, щоб впоратися з обсягом людей, які потребували допомоги, а ті, що існували, надто часто були без потреби обмежувальними. Вона стверджує, що державні притулки зокрема були створені не для того, щоб допомогти жінкам, а щоб їх перевиховати, що є двома зовсім різними речами.",
     "Честертон з симпатією зображує жінок, з якими зустрічається. На той час існувало багато непривабливих портретів бездомних, деякі з яких збереглися до сьогодні. Твердження про проблеми з наркотиками чи алкоголем, психічні розлади, злочинність, низьку мораль чи інтелект виявляються перебільшеннями, якщо не відвертою вигадкою. Проблему бездомності слід розглядати як політичне та економічне питання, що веде до висновку, що люди мають право на гідність, якої їм так часто бракувало.",
     "Публікація «В найтемнішому Лондоні» викликала підвищений інтерес до життя бездомних людей та покращення громадських притулків. Сама Честертон заснувала будинки Сесіла, систему притулків, яка діє й донині, і названа на честь її покійного чоловіка Сесіла Честертона, брата Ґ. К. Честертона."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "a-p-herbert-the-house-by-the-river",
-   "version": 1,
-   "tag": "a-p-herbert-the-house-by-the-river-v1",
-   "fingerprint": "c333573b7e2b3366",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/a-p-herbert-the-house-by-the-river-v1",
-   "date": "2026-11-26T11:34:58Z",
-   "title": "Дім над річкою",
-   "author": "А. П. Герберт",
-   "original": "A. P. Herbert. The House by the River",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Художня проза"
-   ],
-   "source": "https://standardebooks.org/ebooks/a-p-herbert/the-house-by-the-river",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/a-p-herbert-the-house-by-the-river-v1/a-p-herbert-the-house-by-the-river.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "a-p-herbert-the-house-by-the-river.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/a-p-herbert-the-house-by-the-river-v1/a-p-herbert-the-house-by-the-river.uk.epub",
-     "size": 751332
-    },
-    {
-     "ext": "md",
-     "name": "a-p-herbert-the-house-by-the-river.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/a-p-herbert-the-house-by-the-river-v1/a-p-herbert-the-house-by-the-river.uk.md",
-     "size": 621756
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "У престижному, але не позбавленому приземленості районі західного Лондона, на березі Темзи, розташована вулиця. Її мешканці всі досягли певних успіхів у житті, але сяючою зіркою, що привертає їхню увагу, є Стівен Берн, поет-фронтовик. Проте Стівен не є тим ідеальним взірцем, яким його уявляють: він спонтанно нападає на свою нову покоївку, вбиваючи її, і цим запускає своє життя — і життя свого друга Джона Егертона — на небезпечну, неконтрольовану траєкторію.",
-    "«Будинок над річкою» — другий роман А. П. Герберта, що вийшов після успіху «Таємної битви», і саме в ньому він почав розвивати — попри тематику — свій фірмовий гумор. Нині цей роман, мабуть, найбільше відомий як джерело натхнення для однойменного фільму Фріца Ланґа 1950 року."
    ],
    "description_lang": "uk"
   }
