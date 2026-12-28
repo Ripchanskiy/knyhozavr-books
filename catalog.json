@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T16:07:27+00:00",
+ "generated_at": "2026-12-28T16:18:16+00:00",
  "books": [
+  {
+   "id": "ring-lardner-george-s-kaufman-june-moon",
+   "version": 1,
+   "tag": "ring-lardner-george-s-kaufman-june-moon-v1",
+   "fingerprint": "1b5585b1d1b5e45a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ring-lardner-george-s-kaufman-june-moon-v1",
+   "date": "2026-12-28T16:18:16Z",
+   "title": "Червневий місяць",
+   "author": "Рінг Ларднер, Джордж С. Кауфман",
+   "original": "Ring Lardner, George S. Kaufman. June Moon",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Драма"
+   ],
+   "source": "https://standardebooks.org/ebooks/ring-lardner_george-s-kaufman/june-moon",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ring-lardner-george-s-kaufman-june-moon-v1/ring-lardner-george-s-kaufman-june-moon.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "ring-lardner-george-s-kaufman-june-moon.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ring-lardner-george-s-kaufman-june-moon-v1/ring-lardner-george-s-kaufman-june-moon.uk.epub",
+     "size": 465945
+    },
+    {
+     "ext": "md",
+     "name": "ring-lardner-george-s-kaufman-june-moon.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ring-lardner-george-s-kaufman-june-moon-v1/ring-lardner-george-s-kaufman-june-moon.uk.md",
+     "size": 225036
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Фред Стівенс, початківець-лірик, звільнився з роботи в «Дженерал Електрик» і переїхав зі Скенектаді до Нью-Йорка, щоб співпрацювати з Полом Сірсом, композитором, який мав один хіт і тепер ганяється за наступним великим проривом. Життя в Нью-Йорку виявилося для Фреда справжнім культурним шоком, оскільки він, не підозрюючи, розтринькує свої заощадження в нью-йоркському суспільстві, підбурюваний дружиною та зовицею Пола, і зрештою змушений вибирати між двома жінками.",
+    "П’єса «Джун Мун» заснована на оповіданні Рінга Ларднера «Дехто любить їх холодними» 1921 року та висміює видавців музики з Тін Пен-Алі початку XX століття, а також композиторів і авторів текстів, які в них працювали. П’єса офіційно відкрилася 9 жовтня 1929 року в театрі «Бродгерст» у Нью-Йорку та була неодноразово адаптована для кіно, радіо й телебачення.",
+    "Хоча «Джун Мун» однозначно призначена для сценічного виконання, сценарій має стилістичну схожість із «безглуздими п’єсами» Ларднера, зокрема використанням діалектних написань реплік персонажів і режисерських указівок, які часом коментують сценічну дію в такий спосіб, що читач сценарію отримує певне забарвлення, яке може бути непомітним під час живої вистави."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "richard-marsh-the-beetle",
    "version": 1,
@@ -43327,49 +43371,6 @@
    "description": [
     "Батько розбитий горем після втрати своєї маленької доньки, яку він вважає прекрасною перлиною, котру вже ніколи не поверне. Одного дня, оплакуючи її в саду, він засинає і бачить дивний, досконалий світ, де знову зустрічає її — тільки тепер вона постає перед ним сяйливою, спокійною юною жінкою на небесах. Вона намагається його втішити, пояснюючи, що вона в безпеці та щаслива з Богом, і що її місце там — не те, що вона заслужила, а те, що їй було даровано через божественну любов. Батько відчайдушно хоче бути з нею знову, але йому важко до кінця зрозуміти й прийняти те, що вона говорить. Коли він намагається перейти річку, щоб дістатися до неї, він раптом прокидається.",
     "«Перлина» була написана наприкінці XIV століття невідомим поетом Ґавейна, якого вважають також автором «Сер Ґавейн і Зелений Лицар». Це середньоанглійська поема, що відображає сильні християнські переконання, особливо скорботу, спасіння та божественну благодать, які були центральними темами середньовічного життя. Поема належить до традиції «сновидінь», де оповідач засинає і переживає символічний сон, що розкриває глибші духовні істини."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "anna-julia-cooper-a-voice-from-the-south",
-   "version": 1,
-   "tag": "anna-julia-cooper-a-voice-from-the-south-v1",
-   "fingerprint": "7fcb1221f2a317dd",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anna-julia-cooper-a-voice-from-the-south-v1",
-   "date": "2026-11-26T18:26:06Z",
-   "title": "Голос із Півдня",
-   "author": "Анна Джулія Купер",
-   "original": "Anna Julia Cooper. A Voice from the South",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Нон-фікшн"
-   ],
-   "source": "https://standardebooks.org/ebooks/anna-julia-cooper/a-voice-from-the-south",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-julia-cooper-a-voice-from-the-south-v1/anna-julia-cooper-a-voice-from-the-south.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "anna-julia-cooper-a-voice-from-the-south.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-julia-cooper-a-voice-from-the-south-v1/anna-julia-cooper-a-voice-from-the-south.uk.epub",
-     "size": 590012
-    },
-    {
-     "ext": "md",
-     "name": "anna-julia-cooper-a-voice-from-the-south.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-julia-cooper-a-voice-from-the-south-v1/anna-julia-cooper-a-voice-from-the-south.uk.md",
-     "size": 620670
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "«Голос з Півдня» було опубліковано 1892 року Анною Джулією Купер, освітянкою, яка стала однією з перших двох афроамериканок, що здобули ступінь магістра. Відтоді цей твір визнано однією з перших праць, присвячених теорії чорного фемінізму.",
-    "Висловлюючи погляд, який у сучасних термінах можна описати як «інтерсекційний», Купер досліджує власний життєвий досвід освіченої афроамериканки та виступає за освіту афроамериканок як необхідний засіб досягнення расової рівності. Однак її виразна увага до ролі жінок у домогосподарстві була піддана критиці пізнішими теоретиками як поступка «культу домогосподарства» ХІХ століття, або ж, альтернативно, як стратегічна взаємодія з панівним культурним поглядом на жінок у її час. «Голос з Півдня» й досі читають та аналізують як новаторську працю в галузі афроамериканських жіночих досліджень."
    ],
    "description_lang": "uk"
   }
