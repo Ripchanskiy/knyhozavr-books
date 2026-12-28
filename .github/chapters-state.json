@@ -8531,6 +8531,15 @@
   "review": true,
   "tag": "pierre-souvestre-marcel-allain-fantomas-cranstou-v1"
  },
+ "plato-dialogues-benjamin-jowett": {
+  "bytes": 19795984,
+  "chapters": 29,
+  "date": "2026-12-28",
+  "fingerprint": "dfd24851e9d629bb",
+  "rel": "plato/dialogues",
+  "review": true,
+  "tag": "plato-dialogues-benjamin-jowett-v1"
+ },
  "procopius-the-secret-history-richard-atwater": {
   "bytes": 1808415,
   "chapters": 33,
