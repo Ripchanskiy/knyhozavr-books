@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T21:47:38+00:00",
+ "generated_at": "2026-12-28T22:18:42+00:00",
  "books": [
+  {
+   "id": "robert-e-howard-short-fiction",
+   "version": 1,
+   "tag": "robert-e-howard-short-fiction-v1",
+   "fingerprint": "f931bbd83d663b8f",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/robert-e-howard-short-fiction-v1",
+   "date": "2026-12-28T22:18:41Z",
+   "title": "Коротка проза",
+   "author": "Роберт І. Говард",
+   "original": "Robert E. Howard. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Фентезі",
+    "Жахи",
+    "Оповідання"
+   ],
+   "source": "https://standardebooks.org/ebooks/robert-e-howard/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/robert-e-howard-short-fiction-v1/robert-e-howard-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "robert-e-howard-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/robert-e-howard-short-fiction-v1/robert-e-howard-short-fiction.uk.epub",
+     "size": 1006793
+    },
+    {
+     "ext": "md",
+     "name": "robert-e-howard-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/robert-e-howard-short-fiction-v1/robert-e-howard-short-fiction.uk.md",
+     "size": 2121398
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Найбільш відомий завдяки своєму персонажу Конану-варвару, протягом свого недовгого життя Роберт Говард також плідно писав в інших жанрах, зокрема жахи, пригодницьку літературу, вестерни та історичну прозу. Екзотичні землі, чаклунство та суворі характери є відмінними рисами літературної творчості Говарда. Хоча теми та зміст кількох його творів згодом стали образливими, його доробок є гарним відображенням культури та переконань його часу.",
+    "У цій збірці представлено деякі з коротких оповідань Говарда, які, як відомо, перебувають у суспільному надбанні. Ці твори вперше були опубліковані переважно в тогочасних газетах і дешевих журналах, особливо у «Weird Tales»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "robert-louis-stevenson-prince-otto",
    "version": 1,
@@ -40371,7 +40417,7 @@
      "size": 781277
     }
    ],
-   "versions": 2,
+   "versions": 1,
    "review": true,
    "description": [
     "Тібо, французький швець років двадцяти п’яти, має своє ремесло та можливість одружитися з Аньєлет, але він не задоволений своїм становищем у суспільстві й прагне піднятися соціальними сходами. Конфлікт із бароном де Везом призводить до невдалої спроби Тібо вполювати оленя на землях барона, але бажання Тібо несподівано здійснюються, коли чорний вовк, який ходить на задніх лапах і говорить, приносить йому оленя. Вовк пояснює, що Тібо може отримати все, чого забажає, в обмін на лише кілька волосин. Бажання, здійснені завдяки цій угоді, стають реальністю, але не зовсім так, як очікував Тібо.",
@@ -43370,51 +43416,6 @@
    "review": true,
    "description": [
     "Джон Сайленс — лікар, який став детективом і використовує свої психічні здібності для розслідування дивних справ, що надходять до нього від знайомих. Ця збірка містить усі шість оповідань, які Алджернон Блеквуд написав про цього персонажа. Сайленс — один із перших прикладів образу окультного детектива, чий вплив згодом простежується в таких медіа, як «Цілком таємно» та фільмі 1999 року «Сонна лощина»."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "alfred-lord-tennyson-idylls-of-the-king",
-   "version": 1,
-   "tag": "alfred-lord-tennyson-idylls-of-the-king-v1",
-   "fingerprint": "c1af641e931cc1e5",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/alfred-lord-tennyson-idylls-of-the-king-v1",
-   "date": "2026-11-27T08:15:43Z",
-   "title": "Ідилії Короля",
-   "author": "Альфред, лорд Теннісон",
-   "original": "Alfred, Lord Tennyson. Idylls of the King",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Любовний роман",
-    "Поезія"
-   ],
-   "source": "https://standardebooks.org/ebooks/alfred-lord-tennyson/idylls-of-the-king",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alfred-lord-tennyson-idylls-of-the-king-v1/alfred-lord-tennyson-idylls-of-the-king.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "alfred-lord-tennyson-idylls-of-the-king.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alfred-lord-tennyson-idylls-of-the-king-v1/alfred-lord-tennyson-idylls-of-the-king.uk.epub",
-     "size": 919324
-    },
-    {
-     "ext": "md",
-     "name": "alfred-lord-tennyson-idylls-of-the-king.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alfred-lord-tennyson-idylls-of-the-king-v1/alfred-lord-tennyson-idylls-of-the-king.uk.md",
-     "size": 823993
-    }
-   ],
-   "versions": 1,
-   "verse": true,
-   "review": true,
-   "description": [
-    "«Ідилії» — це серія з дванадцяти довгих віршів білим віршем Альфреда, лорда Теннісона, що розповідають історію Артура та його круглого столу. Хоча деякі з них — це історії про пригоди та відвагу, яких можна очікувати від артурівського епосу, багато з них мають похмуріший тон, розповідаючи про те, як Артура зрадили і як його королівство занепало та зрештою впало.",
-    "Ці вірші самостійно постають як ретельно сконструйовані та майстерні зразки поезії білим віршем великої форми, і їх цікаво читати суто як історії про лицарство та інтриги, — але багато хто також сприймає «Ідилії» як алегоричні посилання на вікторіанські суспільні норми."
    ],
    "description_lang": "uk"
   }
