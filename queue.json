@@ -6,25 +6,25 @@
    "id": "plato-dialogues-benjamin-jowett",
    "title": "Dialogues",
    "author": "Plato",
-   "percent": 96
+   "percent": 0
   },
   {
    "id": "richard-jefferies-worlds-end",
    "title": "World’s End",
    "author": "Richard Jefferies",
-   "percent": 68
+   "percent": 94
   },
   {
    "id": "richard-marsh-the-beetle",
    "title": "The Beetle",
    "author": "Richard Marsh",
-   "percent": 30
+   "percent": 45
   },
   {
    "id": "richard-steele-the-conscious-lovers",
    "title": "The Conscious Lovers",
    "author": "Richard Steele",
-   "percent": 2
+   "percent": 55
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 84,
- "generated_at": "2026-12-28T14:08:40+00:00"
+ "generated_at": "2026-12-28T14:34:11+00:00"
 }
