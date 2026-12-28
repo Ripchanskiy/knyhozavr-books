@@ -6,33 +6,28 @@
    "id": "plato-dialogues-benjamin-jowett",
    "title": "Dialogues",
    "author": "Plato",
-   "percent": 51
-  },
-  {
-   "id": "radclyffe-hall-the-well-of-loneliness",
-   "title": "The Well of Loneliness",
-   "author": "Radclyffe Hall",
-   "percent": 86
+   "percent": 53
   },
   {
    "id": "rafael-sabatini-bellarion-the-fortunate",
    "title": "Bellarion the Fortunate",
    "author": "Rafael Sabatini",
-   "percent": 39
+   "percent": 50
   },
   {
    "id": "rafael-sabatini-scaramouche",
    "title": "Scaramouche",
    "author": "Rafael Sabatini",
+   "percent": 13
+  },
+  {
+   "id": "rafael-sabatini-the-sea-hawk",
+   "title": "The Sea Hawk",
+   "author": "Rafael Sabatini",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "rafael-sabatini-the-sea-hawk",
-   "title": "The Sea Hawk",
-   "author": "Rafael Sabatini"
-  },
   {
    "id": "ralph-waldo-emerson-essays",
    "title": "Essays",
@@ -177,8 +172,13 @@
    "id": "robert-louis-stevenson-prince-otto",
    "title": "Prince Otto",
    "author": "Robert Louis Stevenson"
+  },
+  {
+   "id": "robert-louis-stevenson-the-master-of-ballantrae",
+   "title": "The Master of Ballantrae",
+   "author": "Robert Louis Stevenson"
   }
  ],
- "waiting": 64,
- "generated_at": "2026-12-28T05:48:08+00:00"
+ "waiting": 63,
+ "generated_at": "2026-12-28T06:10:17+00:00"
 }
