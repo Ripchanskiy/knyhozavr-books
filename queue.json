@@ -6,25 +6,25 @@
    "id": "ring-lardner-short-fiction",
    "title": "Short Fiction",
    "author": "Ring Lardner",
-   "percent": 33
+   "percent": 42
   },
   {
    "id": "robert-e-howard-short-fiction",
    "title": "Short Fiction",
    "author": "Robert E. Howard",
-   "percent": 59
+   "percent": 83
   },
   {
    "id": "robert-louis-stevenson-kidnapped",
    "title": "Kidnapped",
    "author": "Robert Louis Stevenson",
-   "percent": 15
+   "percent": 87
   },
   {
    "id": "robert-louis-stevenson-prince-otto",
    "title": "Prince Otto",
    "author": "Robert Louis Stevenson",
-   "percent": 1
+   "percent": 84
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 71,
- "generated_at": "2026-12-28T20:35:40+00:00"
+ "generated_at": "2026-12-28T21:35:40+00:00"
 }
