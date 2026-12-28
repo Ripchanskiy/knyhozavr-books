@@ -512,15 +512,6 @@
   "review": true,
   "tag": "anonymous-the-nibelungenlied-alice-horton-v1"
  },
- "anonymous-the-pearl-sophie-jewett": {
-  "bytes": 860436,
-  "chapters": 21,
-  "date": "2026-11-26",
-  "fingerprint": "b5ea5fc7c89482b3",
-  "rel": "anonymous/the-pearl",
-  "review": true,
-  "tag": "anonymous-the-pearl-sophie-jewett-v1"
- },
  "anthony-berkeley-the-layton-court-mystery": {
   "bytes": 2190108,
   "chapters": 29,
@@ -8809,6 +8800,15 @@
   "rel": "ring-lardner/gullibles-travels",
   "review": true,
   "tag": "ring-lardner-gullibles-travels-v1"
+ },
+ "ring-lardner-jack-keefe-stories": {
+  "bytes": 3946878,
+  "chapters": 24,
+  "date": "2026-12-28",
+  "fingerprint": "c00189d4115cbd8a",
+  "rel": "ring-lardner/jack-keefe-stories",
+  "review": true,
+  "tag": "ring-lardner-jack-keefe-stories-v1"
  },
  "ring-lardner-my-four-weeks-in-france": {
   "bytes": 796565,
