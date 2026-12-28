@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T16:18:16+00:00",
+ "generated_at": "2026-12-28T16:26:27+00:00",
  "books": [
+  {
+   "id": "richmal-crompton-just-william",
+   "version": 1,
+   "tag": "richmal-crompton-just-william-v1",
+   "fingerprint": "d5de0dedadb65f75",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/richmal-crompton-just-william-v1",
+   "date": "2026-12-28T16:26:26Z",
+   "title": "Просто Вільям",
+   "author": "Річмал Кромптон",
+   "original": "Richmal Crompton. Just William",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор",
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/richmal-crompton/just-william",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/richmal-crompton-just-william-v1/richmal-crompton-just-william.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "richmal-crompton-just-william.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/richmal-crompton-just-william-v1/richmal-crompton-just-william.uk.epub",
+     "size": 532946
+    },
+    {
+     "ext": "md",
+     "name": "richmal-crompton-just-william.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/richmal-crompton-just-william-v1/richmal-crompton-just-william.uk.md",
+     "size": 472029
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Просто Вільям», виданий 1922 року, був першою з довгої серії улюблених книжок про Вільяма Брауна, одинадцятирічного англійського школяра, написаних Річмал Кромптон. Вільям постійно неохайний і сумнівної репутації, а також має талант потрапляти в халепи та ставати учасником різноманітних винахідливих планів і пригод, на превеликий жаль своїх терплячих батьків і старших братів та сестер.",
+    "Кромптон продовжувала писати історії про кумедні пригоди та невдачі Вільяма Брауна аж до своєї смерті 1969 року. Зрештою було видано 39 книжкових збірок оповідань про Вільяма, які розважали кілька поколінь дітей. Попри це, Кромптон вважала, що її справжня робота полягала в написанні романів для дорослих, яких вона написала близько 41 — більшість з яких тепер забуті й не перевидаються."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "ring-lardner-george-s-kaufman-june-moon",
    "version": 1,
@@ -43151,50 +43195,6 @@
     "«Багатство народів» – головний твір економіста Адама Сміта і основоположний текст того, що сьогодні ми називаємо класичною економікою. Його публікація започаткувала нову еру мислення та дискусій про те, як функціонують економіки, кардинальну зміну від старих, дедалі більш неактуальних меркантилістських і фізіократичних поглядів на економіку до нового практичного застосування економіки для народження індустріальної ери. Його обсяг величезний, він торкається таких понять, як вільні ринки, попит і пропозиція, поділ праці, війна та державний борг. Його основний меседж полягає в тому, що багатство нації вимірюється не золотом у скарбниці монарха, а її національним доходом, який, у свою чергу, виробляється працею, землею та капіталом.",
     "«Багатство народів», над яким працювали близько десяти років, є результатом майже двох десятиліть нотаток, досліджень і дискусій. Його вихід супроводжувався захопленими відгуками, перший тираж розійшовся лише за шість місяців, а за життя Сміта вийшло ще п’ять видань і незліченна кількість перевидань. Він майже одразу почав надихати законодавців і продовжував це робити аж до 1800-х років, вплинувши на таких мислителів, як Олександр Гамільтон і Карл Маркс.",
     "Сьогодні це друга за цитованістю книга в суспільних науках, видана до 1950 року, і її спадщина як основоположного тексту ставить її в один ряд із книгами, що змінили цивілізацію, такими як «Математичні начала натуральної філософії» та «Походження видів»."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "anonymous-barlaam-and-ioasaph-george-ratcliffe-w",
-   "version": 1,
-   "tag": "anonymous-barlaam-and-ioasaph-george-ratcliffe-w-v1",
-   "fingerprint": "52e01c114b00a3da",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anonymous-barlaam-and-ioasaph-george-ratcliffe-w-v1",
-   "date": "2026-11-26T20:26:11Z",
-   "title": "Варлаам та Іоасаф",
-   "author": "Анонімний",
-   "original": "Anonymous. Barlaam and Ioasaph",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Любовний роман",
-    "Релігія"
-   ],
-   "source": "https://standardebooks.org/ebooks/anonymous/barlaam-and-ioasaph/george-ratcliffe-woodward_harold-mattingly",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anonymous-barlaam-and-ioasaph-george-ratcliffe-w-v1/anonymous-barlaam-and-ioasaph-george-ratcliffe-w.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "anonymous-barlaam-and-ioasaph-george-ratcliffe-w.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anonymous-barlaam-and-ioasaph-george-ratcliffe-w-v1/anonymous-barlaam-and-ioasaph-george-ratcliffe-w.uk.epub",
-     "size": 767457
-    },
-    {
-     "ext": "md",
-     "name": "anonymous-barlaam-and-ioasaph-george-ratcliffe-w.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anonymous-barlaam-and-ioasaph-george-ratcliffe-w-v1/anonymous-barlaam-and-ioasaph-george-ratcliffe-w.uk.md",
-     "size": 757585
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "«Варлаам і Йоасаф», агіографічний роман, був одним із найпопулярніших літературних творів середньовічної Європи. У ньому зображено життя юного принца на ім’я Йоасаф (частіше пишеться як «Йосафат» в інших джерелах), який навертається до християнства завдяки ченцю Варлааму, перш ніж проходить через кілька випробувань, що перевіряють його новознайдену віру. Хоча «Варлаам і Йоасаф» навчає християнської доктрини та рясно цитує Біблію та пізніші християнські джерела, його сюжет можна простежити до історії Будди. Навіть ім’я «Йоасаф» походить від санскритського слова «бодхісаттва», що стосується істот у буддійській космології Махаяни, які відкладають особисте звільнення від циклу перероджень, щоб врятувати інших. Зображення Йоасафа зберігає сліди історії Будди. Наприклад, і Йоасафа, і Будду їхні батьки замикають у палацах, перш ніж вони вирушають у світ, щоб зіткнутися з хворобою, старістю та смертю.",
-    "Не знаючи, що Варлаам і Йоасаф були вигаданими персонажами, не кажучи вже про те, що вони походять з іншої релігійної традиції, середньовічні європейці ставилися до них як до історичних осіб і канонізували їх як у східній, так і в західній церквах. Варлаам і Йоасаф досі визнаються святими в католицькому та східноправославному релігійних календарях."
    ],
    "description_lang": "uk"
   },
