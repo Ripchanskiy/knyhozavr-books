@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T06:09:55+00:00",
+ "generated_at": "2026-12-28T07:51:54+00:00",
  "books": [
+  {
+   "id": "rafael-sabatini-bellarion-the-fortunate",
+   "version": 1,
+   "tag": "rafael-sabatini-bellarion-the-fortunate-v1",
+   "fingerprint": "88036f72ee37a7b6",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/rafael-sabatini-bellarion-the-fortunate-v1",
+   "date": "2026-12-28T07:51:54Z",
+   "title": "Беларіон Щасливий",
+   "author": "Рафаель Сабатіні",
+   "original": "Rafael Sabatini. Bellarion the Fortunate",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/rafael-sabatini/bellarion-the-fortunate",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/rafael-sabatini-bellarion-the-fortunate-v1/rafael-sabatini-bellarion-the-fortunate.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "rafael-sabatini-bellarion-the-fortunate.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/rafael-sabatini-bellarion-the-fortunate-v1/rafael-sabatini-bellarion-the-fortunate.uk.epub",
+     "size": 1002405
+    },
+    {
+     "ext": "md",
+     "name": "rafael-sabatini-bellarion-the-fortunate.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/rafael-sabatini-bellarion-the-fortunate-v1/rafael-sabatini-bellarion-the-fortunate.uk.md",
+     "size": 1386464
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Беларіон, молодий сирота, залишає абатство, де його виховали, щоб вступити до університету та вивчати грецьку мову. Він швидко дізнається про небезпеки життя в Італії п’ятнадцятого століття, коли його обкрадають, він потрапляє в бунт і тікає від влади. Він вплутується в змову проти місцевого регента, грає одну сторону проти іншої та заявляє про свою відданість прекрасній, але байдужій Валерії.",
+    "Попри неодноразові спроби Беларіона зректися життєвих насолод, його всиновлює шляхетний кондотьєр, він опановує практичний бік війни та безпорадно ухиляється від чарівних жінок, яких нестримно вабить його магнетизм. І ніби цього було замало, він стає ватажком найманої роти, використовуючи свою хитрість і знання військової справи, щоб перехитрити ворогів.",
+    "Сабатіні відомий своїми історичними романами, а його чіткий сюжет, гострі діалоги та несподівані повороти роблять цю книгу захопливим чтивом. Багато персонажів засновані на історичних постатях, і Сабатіні майстерно поєднує вигадку з історичними фактами."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "radclyffe-hall-the-well-of-loneliness",
    "version": 1,
