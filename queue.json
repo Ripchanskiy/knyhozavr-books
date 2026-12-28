@@ -6,25 +6,25 @@
    "id": "ring-lardner-short-fiction",
    "title": "Short Fiction",
    "author": "Ring Lardner",
-   "percent": 16
+   "percent": 24
   },
   {
    "id": "robert-e-howard-conan-stories",
    "title": "Conan Stories",
    "author": "Robert E. Howard",
-   "percent": 38
+   "percent": 68
   },
   {
    "id": "robert-e-howard-short-fiction",
    "title": "Short Fiction",
    "author": "Robert E. Howard",
-   "percent": 8
+   "percent": 30
   },
   {
    "id": "robert-hugh-benson-the-necromancers",
    "title": "The Necromancers",
    "author": "Robert Hugh Benson",
-   "percent": 1
+   "percent": 44
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 73,
- "generated_at": "2026-12-28T18:23:50+00:00"
+ "generated_at": "2026-12-28T19:25:35+00:00"
 }
