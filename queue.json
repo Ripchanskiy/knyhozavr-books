@@ -3,41 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "plato-dialogues-benjamin-jowett",
-   "title": "Dialogues",
-   "author": "Plato",
-   "percent": 99
-  },
-  {
    "id": "richard-marsh-the-beetle",
    "title": "The Beetle",
    "author": "Richard Marsh",
-   "percent": 50
-  },
-  {
-   "id": "richard-steele-the-conscious-lovers",
-   "title": "The Conscious Lovers",
-   "author": "Richard Steele",
-   "percent": 72
+   "percent": 58
   },
   {
    "id": "richmal-crompton-just-william",
    "title": "Just William",
    "author": "Richmal Crompton",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 14
+  },
   {
    "id": "ring-lardner-fred-gross-stories",
    "title": "Fred Gross Stories",
-   "author": "Ring Lardner"
+   "author": "Ring Lardner",
+   "percent": 9
   },
   {
    "id": "ring-lardner-george-s-kaufman-june-moon",
    "title": "June Moon",
-   "author": "Ring Lardner, George S. Kaufman"
-  },
+   "author": "Ring Lardner, George S. Kaufman",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "ring-lardner-gullibles-travels",
    "title": "Gullible’s Travels",
@@ -177,8 +167,18 @@
    "id": "s-m-mitra-hindu-tales-from-the-sanskrit",
    "title": "Hindu Tales from the Sanskrit",
    "author": "S. M. Mitra"
+  },
+  {
+   "id": "s-s-van-dine-the-benson-murder-case",
+   "title": "The Benson Murder Case",
+   "author": "S. S. Van Dine"
+  },
+  {
+   "id": "s-s-van-dine-the-canary-murder-case",
+   "title": "The Canary Murder Case",
+   "author": "S. S. Van Dine"
   }
  ],
- "waiting": 83,
- "generated_at": "2026-12-28T14:41:54+00:00"
+ "waiting": 81,
+ "generated_at": "2026-12-28T14:55:31+00:00"
 }
