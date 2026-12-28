@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T22:18:42+00:00",
+ "generated_at": "2026-12-28T23:02:00+00:00",
  "books": [
+  {
+   "id": "robert-louis-stevenson-the-master-of-ballantrae",
+   "version": 1,
+   "tag": "robert-louis-stevenson-the-master-of-ballantrae-v1",
+   "fingerprint": "e2bf2e88ae05f8b4",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/robert-louis-stevenson-the-master-of-ballantrae-v1",
+   "date": "2026-12-28T23:01:59Z",
+   "title": "Господар Баллантре",
+   "author": "Роберт Льюїс Стівенсон",
+   "original": "Robert Louis Stevenson. The Master of Ballantrae",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/robert-louis-stevenson/the-master-of-ballantrae",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/robert-louis-stevenson-the-master-of-ballantrae-v1/robert-louis-stevenson-the-master-of-ballantrae.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "robert-louis-stevenson-the-master-of-ballantrae.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/robert-louis-stevenson-the-master-of-ballantrae-v1/robert-louis-stevenson-the-master-of-ballantrae.uk.epub",
+     "size": 1048487
+    },
+    {
+     "ext": "md",
+     "name": "robert-louis-stevenson-the-master-of-ballantrae.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/robert-louis-stevenson-the-master-of-ballantrae-v1/robert-louis-stevenson-the-master-of-ballantrae.uk.md",
+     "size": 808623
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Захоплення Роберта Льюїса Стівенсона повстанням якобітів у Шотландії середини XVIII століття призвело до створення його класичного роману «Викрадений», а згодом і продовження «Кетріона». «Володар Баллантре» — написаний лише через кілька років після «Викраденого» — має таке саме мальовниче історичне тло.",
+    "Оповідь обертається навколо напружених стосунків двох синів лорда Деррісдіра: старшого й лицемірного Джеймса та молодшого, стійкого Генрі. Розділені ворогуючими сторонами під час повстання якобітів 1745 року, здається, що Джеймс загинув на полі бою під Каллоденом, тоді як Генрі не лише здобуває любов життя Джеймса, а й має успадкувати титул і маєток. Проте Джеймс виявляється і живучішим, і зловіснішим, ніж здається, і сцена готова для страждань та трагедії.",
+    "Оповідачем історії є відданий управитель маєтку Ефраїм Макеллар, який використовує документальні свідчення інших персонажів, щоб розповісти про події. Разом із передмовою Стівенсона, що пропонує розповідь про те, як він (нібито) натрапив на цю історію, оповідь стає приємно складною: хто розповідає цю історію і наскільки можна довіряти його розповіді? Тим часом ця оповідь про пригоди, пристрасть і помсту має власну позачасову привабливість, що породила кілька адаптацій для радіо, екрану та сцени."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "robert-e-howard-short-fiction",
    "version": 1,
@@ -43374,48 +43418,6 @@
     "«Мешканка Дикого Холу» був другим романом, написаним Енн Бронте, наймолодшою з сестер Бронте.",
     "Роман починається з приїзду молодої вдови, місіс Ґрем, у сільську місцевість. Вона привозить із собою п’ятирічного сина Артура й оселяється в напівзруйнованому Дикому Холі. Невдовзі навколо неї починають кружляти плітки, які ставлять під сумнів її таємниче минуле та близькість її стосунків із домовласником.",
     "Вперше опублікований у 1848 році під псевдонімом Ектон Белл, роман «Мешканка Дикого Холу» вважався шокуючим за тогочасними мірками через теми сімейної незлагоди, пияцтва та подружньої зради. Можливо, саме тому він швидко став успішним видавничим проєктом. Однак, коли Енн померла від туберкульозу, її сестра Шарлотта заборонила перевидання роману до 1854 року, можливо, побоюючись за репутацію сестри, хоча дехто приписував її дії заздрощам."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "algernon-blackwood-john-silence-stories",
-   "version": 1,
-   "tag": "algernon-blackwood-john-silence-stories-v1",
-   "fingerprint": "4d761b7444113622",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/algernon-blackwood-john-silence-stories-v1",
-   "date": "2026-11-27T08:29:58Z",
-   "title": "Оповіді про Джона Сайленса",
-   "author": "Алджернон Блеквуд",
-   "original": "Algernon Blackwood. John Silence Stories",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Жахи"
-   ],
-   "source": "https://standardebooks.org/ebooks/algernon-blackwood/john-silence-stories",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/algernon-blackwood-john-silence-stories-v1/algernon-blackwood-john-silence-stories.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "algernon-blackwood-john-silence-stories.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/algernon-blackwood-john-silence-stories-v1/algernon-blackwood-john-silence-stories.uk.epub",
-     "size": 900622
-    },
-    {
-     "ext": "md",
-     "name": "algernon-blackwood-john-silence-stories.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/algernon-blackwood-john-silence-stories-v1/algernon-blackwood-john-silence-stories.uk.md",
-     "size": 1097172
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Джон Сайленс — лікар, який став детективом і використовує свої психічні здібності для розслідування дивних справ, що надходять до нього від знайомих. Ця збірка містить усі шість оповідань, які Алджернон Блеквуд написав про цього персонажа. Сайленс — один із перших прикладів образу окультного детектива, чий вплив згодом простежується в таких медіа, як «Цілком таємно» та фільмі 1999 року «Сонна лощина»."
    ],
    "description_lang": "uk"
   }
