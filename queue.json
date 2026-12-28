@@ -6,33 +6,28 @@
    "id": "plato-dialogues-benjamin-jowett",
    "title": "Dialogues",
    "author": "Plato",
-   "percent": 87
+   "percent": 90
   },
   {
    "id": "richard-jefferies-amaryllis-at-the-fair",
    "title": "Amaryllis at the Fair",
    "author": "Richard Jefferies",
-   "percent": 23
-  },
-  {
-   "id": "richard-jefferies-greene-ferne-farm",
-   "title": "Greene Ferne Farm",
-   "author": "Richard Jefferies",
-   "percent": 28
+   "percent": 76
   },
   {
    "id": "richard-jefferies-the-dewy-morn",
    "title": "The Dewy Morn",
    "author": "Richard Jefferies",
+   "percent": 36
+  },
+  {
+   "id": "richard-jefferies-worlds-end",
+   "title": "World’s End",
+   "author": "Richard Jefferies",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "richard-jefferies-worlds-end",
-   "title": "World’s End",
-   "author": "Richard Jefferies"
-  },
   {
    "id": "richard-marsh-the-beetle",
    "title": "The Beetle",
@@ -177,8 +172,13 @@
    "id": "rudyard-kipling-kim",
    "title": "Kim",
    "author": "Rudyard Kipling"
+  },
+  {
+   "id": "rufus-king-murder-by-the-clock",
+   "title": "Murder by the Clock",
+   "author": "Rufus King"
   }
  ],
- "waiting": 87,
- "generated_at": "2026-12-28T12:27:25+00:00"
+ "waiting": 86,
+ "generated_at": "2026-12-28T13:03:34+00:00"
 }
