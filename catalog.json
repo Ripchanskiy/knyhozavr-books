@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T17:13:18+00:00",
+ "generated_at": "2026-12-28T17:14:39+00:00",
  "books": [
+  {
+   "id": "ring-lardner-gullibles-travels",
+   "version": 1,
+   "tag": "ring-lardner-gullibles-travels-v1",
+   "fingerprint": "9746ec7309f2d8d1",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ring-lardner-gullibles-travels-v1",
+   "date": "2026-12-28T17:14:39Z",
+   "title": "Мандри довірливого",
+   "author": "Рінг Ларднер",
+   "original": "Ring Lardner. Gullible’s Travels",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Гумор",
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/ring-lardner/gullibles-travels",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ring-lardner-gullibles-travels-v1/ring-lardner-gullibles-travels.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "ring-lardner-gullibles-travels.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ring-lardner-gullibles-travels-v1/ring-lardner-gullibles-travels.uk.epub",
+     "size": 672477
+    },
+    {
+     "ext": "md",
+     "name": "ring-lardner-gullibles-travels.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ring-lardner-gullibles-travels-v1/ring-lardner-gullibles-travels.uk.md",
+     "size": 472367
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Опубліковані в журналі «The Saturday Evening Post» між 1916 і 1917 роками, історії, що складають «Мандри простака», розповідають про комічні пригоди довготерпеливого чоловіка та його дружини-вискочки. Безіменні герої та їхні нещасливі спроби піднятися соціальними сходами слугують полотном для Рінга Ларднера, щоб висміяти шлюб, соціальну динаміку та новонароджений середній клас кінця 1910-х років.",
+    "У 1917 році перші п’ять історій про безіменного оповідача та його «Місіс» були зібрані в книзі під назвою «Мандри простака» та інше. Це видання Standard Ebooks також містить пізнішу, шосту історію «Дружня гра», яка не була надрукована до остаточного оформлення змісту тієї книги. Кожна історія має спільну тему «риби, викинутої на берег», де оповідач і його дружина опиняються в соціальних ситуаціях, у яких вони явно не в своїй тарілці, зокрема на великих операх, курортах Палм-Біч і в клубах бриджу. Історії також досліджують вічні, знайомі труднощі сімейного життя, як-от сварки через родичів і знайомство з новими знайомими у вже сформованих соціальних колах.",
+    "На відміну від багатьох творів Ларднера, тематика цих історій є набагато більш загально зрозумілою. Це, у поєднанні з більш доступним стилем письма порівняно з деякими його епістолярними творами, такими як історії про Джека Кіфа, зробило ці історії добре відомими. Вони здобули достатню популярність для другого видання в 1925 році і, зрештою, для видання в м’якій обкладинці в 1960-х роках — хоча в цих наступних виданнях все ще не було шостої історії."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "ring-lardner-my-four-weeks-in-france",
    "version": 1,
