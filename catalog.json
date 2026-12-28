@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T02:22:52+00:00",
+ "generated_at": "2026-12-28T02:26:02+00:00",
  "books": [
+  {
+   "id": "r-d-blackmore-the-maid-of-sker",
+   "version": 1,
+   "tag": "r-d-blackmore-the-maid-of-sker-v1",
+   "fingerprint": "5365fcf3eaba1d11",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/r-d-blackmore-the-maid-of-sker-v1",
+   "date": "2026-12-28T02:26:01Z",
+   "title": "Дівчина зі Скеру",
+   "author": "Р. Д. Блекмор",
+   "original": "R. D. Blackmore. The Maid of Sker",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/r-d-blackmore/the-maid-of-sker",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/r-d-blackmore-the-maid-of-sker-v1/r-d-blackmore-the-maid-of-sker.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "r-d-blackmore-the-maid-of-sker.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/r-d-blackmore-the-maid-of-sker-v1/r-d-blackmore-the-maid-of-sker.uk.epub",
+     "size": 1077030
+    },
+    {
+     "ext": "md",
+     "name": "r-d-blackmore-the-maid-of-sker.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/r-d-blackmore-the-maid-of-sker-v1/r-d-blackmore-the-maid-of-sker.uk.md",
+     "size": 1959001
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Вибувши з британського флоту через поранення, Деві Ллевелін заробляє на життя рибальством на південному узбережжі Уельсу. Розслідуючи уламки човна під час шаленої бурі, він знаходить немовля — ту саму «дівицю Скер», яку він і всиновлює. Її врода та дотепність завойовують місце в його серці, з яким не може змагатися навіть його власна онука-сирота. Морська діяльність Ллевеліна також приводить його на узбережжя Девонширу, що навпроти його дому, де він вплутується в конфлікт із корумпованим пастором. Минають роки, протягом яких Деві знову опиняється на службі у флоті та бере участь у багатьох пригодах, деякі з яких наближають його до розкриття правди про особу дівиці Скер, але лише через майже двадцять років її історія нарешті розкривається повністю.",
+    "Р. Д. Блекмор написав «Дівицю Скер» задовго до свого найуспішнішого роману «Лорна Дун», який був його особистим фаворитом. Після того, як успіх «Лорни Дун» змусив публіку вимагати ще його творів, він зміг переробити «Дівицю Скер» для публікації частинами. Цей роман має багато спільного з «Лорною Дун»: історичне тло, розповідь від першої особи ключового персонажа та мальовничі описи місцевого середовища.",
+    "Пізніші читачі не поділяють прихильності Блекмора до «Дівиці Скер»; проте, попри те, що Деві Ллевелін дещо шахраюватий і менш надійний, або навіть менш симпатичний оповідач, ніж Джон Рідд, його розповідь має власний гумор, чарівність, драматизм і незабутні моменти."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "r-h-tawney-the-acquisitive-society",
    "version": 1,
