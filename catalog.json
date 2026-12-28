@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T10:52:36+00:00",
+ "generated_at": "2026-12-28T10:54:47+00:00",
  "books": [
+  {
+   "id": "richard-f-burton-vikram-and-the-vampire",
+   "version": 1,
+   "tag": "richard-f-burton-vikram-and-the-vampire-v1",
+   "fingerprint": "21c78a88fcb21815",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/richard-f-burton-vikram-and-the-vampire-v1",
+   "date": "2026-12-28T10:54:47Z",
+   "title": "Вікрам і вампір",
+   "author": "Річард Ф. Бертон",
+   "original": "Richard F. Burton. Vikram and the Vampire",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Жахи"
+   ],
+   "source": "https://standardebooks.org/ebooks/richard-f-burton/vikram-and-the-vampire",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/richard-f-burton-vikram-and-the-vampire-v1/richard-f-burton-vikram-and-the-vampire.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "richard-f-burton-vikram-and-the-vampire.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/richard-f-burton-vikram-and-the-vampire-v1/richard-f-burton-vikram-and-the-vampire.uk.epub",
+     "size": 858172
+    },
+    {
+     "ext": "md",
+     "name": "richard-f-burton-vikram-and-the-vampire.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/richard-f-burton-vikram-and-the-vampire-v1/richard-f-burton-vikram-and-the-vampire.uk.md",
+     "size": 735928
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Байтал Пачісі», також відомий як «Вікрам-Бетал», — це збірка індуїстських оповідей, головним героєм яких є цар Вікрамадітья. Одинадцять із цих історій були адаптовані з санскриту на англійську Річардом Ф. Бертоном під назвою «Вікрам і вампір».",
+    "Тантричний йог полює на життя царя Вікрама через гріхи його батька. Він обманює хороброго царя, змушуючи його принести йому Байтала (вампіра), що висить на дереві сірас. Байтал, своєю чергою, заманює царя в нескінченний цикл історій. Якщо цар Вікрам відповість на будь-яке запитання, поставлене вампіром під час його оповідання, вампір втече назад до дерева, і цареві доведеться починати все спочатку. Чи зможе цар Вікрам вирватися з пастки Байтала? Яка доля чекає на царя, коли він нарешті зустріне свого ворога?"
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "richard-henry-dana-jr-to-cuba-and-back",
    "version": 1,
