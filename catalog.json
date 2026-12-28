@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T12:27:04+00:00",
+ "generated_at": "2026-12-28T13:03:12+00:00",
  "books": [
+  {
+   "id": "richard-jefferies-greene-ferne-farm",
+   "version": 1,
+   "tag": "richard-jefferies-greene-ferne-farm-v1",
+   "fingerprint": "af52feaad51e370f",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/richard-jefferies-greene-ferne-farm-v1",
+   "date": "2026-12-28T13:03:12Z",
+   "title": "Ферма Ґрін Ферн",
+   "author": "Річард Джефферіс",
+   "original": "Richard Jefferies. Greene Ferne Farm",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/richard-jefferies/greene-ferne-farm",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/richard-jefferies-greene-ferne-farm-v1/richard-jefferies-greene-ferne-farm.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "richard-jefferies-greene-ferne-farm.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/richard-jefferies-greene-ferne-farm-v1/richard-jefferies-greene-ferne-farm.uk.epub",
+     "size": 676972
+    },
+    {
+     "ext": "md",
+     "name": "richard-jefferies-greene-ferne-farm.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/richard-jefferies-greene-ferne-farm-v1/richard-jefferies-greene-ferne-farm.uk.md",
+     "size": 392423
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Історія ферми Ґрін Ферн зосереджується навколо Марґарет Естекорт та її двох залицяльників: Джеффрі та Валентайна. Тріо, а також їхні друзі, подорожують сільською місцевістю, переживають пригоди на фермі та розбурхують плітки в навколишніх містечках. У багатьох відношеннях ферма та її околиці є персонажами історії, а їхня історія та соціальні ускладнення швидко поглинають основну розповідь на користь створення картини землі, звичаїв, радощів і смутку юності та фермерського життя.",
+    "Ферма Ґрін Ферн була першим романом Річарда Джефферіса, в якому з’явився літературний стиль, що згодом став його фірмовим: поєднання його сільськогосподарських есе, якими він був добре знаний на той час, та розповіді, заснованої на сюжеті. Він продовжив розвивати цей стиль у низці інших романів, але ніколи так просто й безпосередньо, як у Фермі Ґрін Ферн."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "richard-henry-dana-jr-two-years-before-the-mast",
    "version": 1,
