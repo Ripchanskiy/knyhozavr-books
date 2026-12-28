@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T02:01:15+00:00",
+ "generated_at": "2026-12-28T02:22:52+00:00",
  "books": [
+  {
+   "id": "r-h-tawney-the-acquisitive-society",
+   "version": 1,
+   "tag": "r-h-tawney-the-acquisitive-society-v1",
+   "fingerprint": "a49181dc822388ab",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/r-h-tawney-the-acquisitive-society-v1",
+   "date": "2026-12-28T02:22:52Z",
+   "title": "Суспільство споживання",
+   "author": "Р. Г. Тоуні",
+   "original": "R. H. Tawney. The Acquisitive Society",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [],
+   "source": "https://standardebooks.org/ebooks/r-h-tawney/the-acquisitive-society",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/r-h-tawney-the-acquisitive-society-v1/r-h-tawney-the-acquisitive-society.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "r-h-tawney-the-acquisitive-society.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/r-h-tawney-the-acquisitive-society-v1/r-h-tawney-the-acquisitive-society.uk.epub",
+     "size": 927175
+    },
+    {
+     "ext": "md",
+     "name": "r-h-tawney-the-acquisitive-society.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/r-h-tawney-the-acquisitive-society-v1/r-h-tawney-the-acquisitive-society.uk.md",
+     "size": 505810
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Віра, на якій ґрунтується наша економічна цивілізація, віра в те, що багатство — не засіб, а мета, передбачає, що вся економічна діяльність однаково цінна, незалежно від того, підпорядкована вона суспільній меті чи ні».",
+    "Так стверджує Р. Г. Тоуні в цьому трактаті про відмінність між Суспільством Наживи, яке керується виключно прибутком, і Функціональним Суспільством, яке керується професійними мотивами. У першому — яке значною мірою є світом, у якому ми живемо сьогодні, — підприємства переймаються лише отриманням прибутку для своїх власників, які мають мало або зовсім не мають зв’язку з тією галуззю, якою володіють, а високоякісне обслуговування та ефективне використання праці є в кращому разі лише приємним побічним продуктом. Тоуні протиставляє цей погляд на суспільство іншому, в якому підприємствами керують професіонали, а не власники. У такому сценарії професійні міркування, не пов’язані з фінансовим прибутком, призведуть до кращого обслуговування та вищої ефективності, а також до щасливіших працівників.",
+    "Як керівник соціалістичного Фабіанського товариства, Тоуні вважався одним із найвпливовіших істориків початку XX століття, особливо в політиці, де він був головним ідеологом Британської лейбористської партії. Його вплив поширювався й за межі Великої Британії, і його вважають одним із тих, хто вплинув на політику шведських соціал-демократів."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "r-h-tawney-religion-and-the-rise-of-capitalism",
    "version": 1,
