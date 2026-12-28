@@ -12,27 +12,22 @@
    "id": "richard-henry-dana-jr-two-years-before-the-mast",
    "title": "Two Years Before the Mast",
    "author": "Richard Henry Dana Jr.",
-   "percent": 82
-  },
-  {
-   "id": "richard-hughes-a-high-wind-in-jamaica",
-   "title": "A High Wind in Jamaica",
-   "author": "Richard Hughes",
-   "percent": 98
+   "percent": 84
   },
   {
    "id": "richard-jefferies-amaryllis-at-the-fair",
    "title": "Amaryllis at the Fair",
    "author": "Richard Jefferies",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 4
+  },
   {
    "id": "richard-jefferies-greene-ferne-farm",
    "title": "Greene Ferne Farm",
-   "author": "Richard Jefferies"
-  },
+   "author": "Richard Jefferies",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "richard-jefferies-the-dewy-morn",
    "title": "The Dewy Morn",
@@ -177,8 +172,13 @@
    "id": "rudolph-fisher-the-walls-of-jericho",
    "title": "The Walls of Jericho",
    "author": "Rudolph Fisher"
+  },
+  {
+   "id": "rudyard-kipling-captains-courageous",
+   "title": "Captains Courageous",
+   "author": "Rudyard Kipling"
   }
  ],
- "waiting": 89,
- "generated_at": "2026-12-28T12:12:23+00:00"
+ "waiting": 88,
+ "generated_at": "2026-12-28T12:14:22+00:00"
 }
