@@ -8666,6 +8666,15 @@
   "review": true,
   "tag": "r-austin-freeman-the-darblay-mystery-v1"
  },
+ "r-austin-freeman-the-eye-of-osiris": {
+  "bytes": 2223617,
+  "chapters": 20,
+  "date": "2026-12-28",
+  "fingerprint": "ffac28276f9f1a02",
+  "rel": "r-austin-freeman/the-eye-of-osiris",
+  "review": true,
+  "tag": "r-austin-freeman-the-eye-of-osiris-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
