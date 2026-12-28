@@ -6,33 +6,28 @@
    "id": "plato-dialogues-benjamin-jowett",
    "title": "Dialogues",
    "author": "Plato",
-   "percent": 59
-  },
-  {
-   "id": "rafael-sabatini-bellarion-the-fortunate",
-   "title": "Bellarion the Fortunate",
-   "author": "Rafael Sabatini",
-   "percent": 80
+   "percent": 63
   },
   {
    "id": "rafael-sabatini-scaramouche",
    "title": "Scaramouche",
    "author": "Rafael Sabatini",
-   "percent": 49
+   "percent": 73
   },
   {
    "id": "rafael-sabatini-the-sea-hawk",
    "title": "The Sea Hawk",
    "author": "Rafael Sabatini",
-   "percent": 39
-  }
- ],
- "next": [
+   "percent": 65
+  },
   {
    "id": "ralph-waldo-emerson-essays",
    "title": "Essays",
-   "author": "Ralph Waldo Emerson"
-  },
+   "author": "Ralph Waldo Emerson",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "ralph-waldo-emerson-representative-men",
    "title": "Representative Men",
@@ -177,8 +172,13 @@
    "id": "robert-louis-stevenson-the-master-of-ballantrae",
    "title": "The Master of Ballantrae",
    "author": "Robert Louis Stevenson"
+  },
+  {
+   "id": "robert-sheckley-short-fiction",
+   "title": "Short Fiction",
+   "author": "Robert Sheckley"
   }
  ],
- "waiting": 89,
- "generated_at": "2026-12-28T07:11:30+00:00"
+ "waiting": 99,
+ "generated_at": "2026-12-28T07:52:15+00:00"
 }
