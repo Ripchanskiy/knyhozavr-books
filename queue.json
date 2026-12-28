@@ -6,33 +6,28 @@
    "id": "plato-dialogues-benjamin-jowett",
    "title": "Dialogues",
    "author": "Plato",
-   "percent": 0
-  },
-  {
-   "id": "richard-jefferies-worlds-end",
-   "title": "World’s End",
-   "author": "Richard Jefferies",
-   "percent": 94
+   "percent": 99
   },
   {
    "id": "richard-marsh-the-beetle",
    "title": "The Beetle",
    "author": "Richard Marsh",
-   "percent": 45
+   "percent": 50
   },
   {
    "id": "richard-steele-the-conscious-lovers",
    "title": "The Conscious Lovers",
    "author": "Richard Steele",
-   "percent": 55
-  }
- ],
- "next": [
+   "percent": 72
+  },
   {
    "id": "richmal-crompton-just-william",
    "title": "Just William",
-   "author": "Richmal Crompton"
-  },
+   "author": "Richmal Crompton",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "ring-lardner-fred-gross-stories",
    "title": "Fred Gross Stories",
@@ -177,8 +172,13 @@
    "id": "s-fowler-wright-the-world-below",
    "title": "The World Below",
    "author": "S. Fowler Wright"
+  },
+  {
+   "id": "s-m-mitra-hindu-tales-from-the-sanskrit",
+   "title": "Hindu Tales from the Sanskrit",
+   "author": "S. M. Mitra"
   }
  ],
- "waiting": 84,
- "generated_at": "2026-12-28T14:34:11+00:00"
+ "waiting": 83,
+ "generated_at": "2026-12-28T14:41:54+00:00"
 }
