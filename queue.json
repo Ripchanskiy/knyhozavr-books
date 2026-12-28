@@ -6,33 +6,28 @@
    "id": "plato-dialogues-benjamin-jowett",
    "title": "Dialogues",
    "author": "Plato",
-   "percent": 70
+   "percent": 74
   },
   {
    "id": "ray-bradbury-short-fiction",
    "title": "Short Fiction",
    "author": "Ray Bradbury",
-   "percent": 14
-  },
-  {
-   "id": "rene-descartes-philosophical-works-john-veitch",
-   "title": "Philosophical Works",
-   "author": "René Descartes",
-   "percent": 24
+   "percent": 39
   },
   {
    "id": "richard-brinsley-sheridan-the-school-for-scandal",
    "title": "The School for Scandal",
    "author": "Richard Brinsley Sheridan",
+   "percent": 51
+  },
+  {
+   "id": "richard-f-burton-vikram-and-the-vampire",
+   "title": "Vikram and the Vampire",
+   "author": "Richard F. Burton",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "richard-f-burton-vikram-and-the-vampire",
-   "title": "Vikram and the Vampire",
-   "author": "Richard F. Burton"
-  },
   {
    "id": "richard-henry-dana-jr-to-cuba-and-back",
    "title": "To Cuba and Back",
@@ -177,8 +172,13 @@
    "id": "ronald-a-knox-the-footsteps-at-the-lock",
    "title": "The Footsteps at the Lock",
    "author": "Ronald A. Knox"
+  },
+  {
+   "id": "ronald-a-knox-the-three-taps",
+   "title": "The Three Taps",
+   "author": "Ronald A. Knox"
   }
  ],
- "waiting": 95,
- "generated_at": "2026-12-28T09:07:27+00:00"
+ "waiting": 94,
+ "generated_at": "2026-12-28T09:47:45+00:00"
 }
