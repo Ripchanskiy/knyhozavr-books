@@ -6,33 +6,28 @@
    "id": "plato-dialogues-benjamin-jowett",
    "title": "Dialogues",
    "author": "Plato",
-   "percent": 50
-  },
-  {
-   "id": "radclyffe-hall-adams-breed",
-   "title": "Adam’s Breed",
-   "author": "Radclyffe Hall",
-   "percent": 89
+   "percent": 51
   },
   {
    "id": "radclyffe-hall-the-well-of-loneliness",
    "title": "The Well of Loneliness",
    "author": "Radclyffe Hall",
-   "percent": 74
+   "percent": 86
   },
   {
    "id": "rafael-sabatini-bellarion-the-fortunate",
    "title": "Bellarion the Fortunate",
    "author": "Rafael Sabatini",
-   "percent": 31
-  }
- ],
- "next": [
+   "percent": 39
+  },
   {
    "id": "rafael-sabatini-scaramouche",
    "title": "Scaramouche",
-   "author": "Rafael Sabatini"
-  },
+   "author": "Rafael Sabatini",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "rafael-sabatini-the-sea-hawk",
    "title": "The Sea Hawk",
@@ -177,8 +172,13 @@
    "id": "robert-louis-stevenson-kidnapped",
    "title": "Kidnapped",
    "author": "Robert Louis Stevenson"
+  },
+  {
+   "id": "robert-louis-stevenson-prince-otto",
+   "title": "Prince Otto",
+   "author": "Robert Louis Stevenson"
   }
  ],
- "waiting": 65,
- "generated_at": "2026-12-28T05:31:25+00:00"
+ "waiting": 64,
+ "generated_at": "2026-12-28T05:48:08+00:00"
 }
