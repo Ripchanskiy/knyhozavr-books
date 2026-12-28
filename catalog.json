@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T12:12:03+00:00",
+ "generated_at": "2026-12-28T12:13:58+00:00",
  "books": [
+  {
+   "id": "richard-hughes-a-high-wind-in-jamaica",
+   "version": 1,
+   "tag": "richard-hughes-a-high-wind-in-jamaica-v1",
+   "fingerprint": "bf3dd644fb8cccb3",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/richard-hughes-a-high-wind-in-jamaica-v1",
+   "date": "2026-12-28T12:13:58Z",
+   "title": "Сильний вітер на Ямайці",
+   "author": "Річард Г’юз",
+   "original": "Richard Hughes. A High Wind in Jamaica",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/richard-hughes/a-high-wind-in-jamaica",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/richard-hughes-a-high-wind-in-jamaica-v1/richard-hughes-a-high-wind-in-jamaica.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "richard-hughes-a-high-wind-in-jamaica.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/richard-hughes-a-high-wind-in-jamaica-v1/richard-hughes-a-high-wind-in-jamaica.uk.epub",
+     "size": 578106
+    },
+    {
+     "ext": "md",
+     "name": "richard-hughes-a-high-wind-in-jamaica.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/richard-hughes-a-high-wind-in-jamaica-v1/richard-hughes-a-high-wind-in-jamaica.uk.md",
+     "size": 586489
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Після нищівного урагану, що спустошив їхню ямайську плантацію, батьки відправляють дітей Бес-Торнтон у подорож до Англії. По дорозі їхній корабель захоплюють пірати, і діти потрапляють у світ насильства та моральної невизначеності, де на кону їхня невинність.",
+    "«Високий вітер на Ямайці», що спочатку мав назву «Невинна подорож», — це перший і найвідоміший роман Річарда Г’юза. Книгу, яка вплинула на написання «Володаря мух», надихнув неопублікований звіт людини, котру в дитинстві захопили пірати."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "richard-jefferies-after-london",
    "version": 1,
