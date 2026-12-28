@@ -1,13 +1,4 @@
 {
- "ada-elizabeth-chesterton-in-darkest-london": {
-  "bytes": 1487472,
-  "chapters": 18,
-  "date": "2026-11-26",
-  "fingerprint": "3ee6c241eb766dba",
-  "rel": "ada-elizabeth-chesterton/in-darkest-london",
-  "review": true,
-  "tag": "ada-elizabeth-chesterton-in-darkest-london-v1"
- },
  "adam-smith-the-theory-of-moral-sentiments": {
   "bytes": 4529147,
   "chapters": 58,
@@ -8818,6 +8809,15 @@
   "rel": "richard-jefferies/after-london",
   "review": true,
   "tag": "richard-jefferies-after-london-v1"
+ },
+ "richard-jefferies-amaryllis-at-the-fair": {
+  "bytes": 2181674,
+  "chapters": 35,
+  "date": "2026-12-28",
+  "fingerprint": "e94eedd1c921904a",
+  "rel": "richard-jefferies/amaryllis-at-the-fair",
+  "review": true,
+  "tag": "richard-jefferies-amaryllis-at-the-fair-v1"
  },
  "richard-jefferies-greene-ferne-farm": {
   "bytes": 1026119,
