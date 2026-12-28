@@ -8819,6 +8819,15 @@
   "review": true,
   "tag": "richard-jefferies-after-london-v1"
  },
+ "richard-jefferies-greene-ferne-farm": {
+  "bytes": 1026119,
+  "chapters": 11,
+  "date": "2026-12-28",
+  "fingerprint": "af52feaad51e370f",
+  "rel": "richard-jefferies/greene-ferne-farm",
+  "review": true,
+  "tag": "richard-jefferies-greene-ferne-farm-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
