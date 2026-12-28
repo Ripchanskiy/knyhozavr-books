@@ -494,15 +494,6 @@
   "review": true,
   "tag": "anne-parrish-the-perennial-bachelor-v1"
  },
- "anonymous-beowulf-john-lesslie-hall": {
-  "bytes": 1986057,
-  "chapters": 46,
-  "date": "2026-11-26",
-  "fingerprint": "da8628f012e4d584",
-  "rel": "anonymous/beowulf",
-  "review": true,
-  "tag": "anonymous-beowulf-john-lesslie-hall-v1"
- },
  "anonymous-gudrun-mary-pickering-nichols": {
   "bytes": 2492161,
   "chapters": 35,
@@ -8827,6 +8818,15 @@
   "rel": "book/ring-lardner-george-s-kaufman-june-moon",
   "review": true,
   "tag": "ring-lardner-george-s-kaufman-june-moon-v1"
+ },
+ "ring-lardner-my-four-weeks-in-france": {
+  "bytes": 796565,
+  "chapters": 8,
+  "date": "2026-12-28",
+  "fingerprint": "55856da9742b3d40",
+  "rel": "ring-lardner/my-four-weeks-in-france",
+  "review": true,
+  "tag": "ring-lardner-my-four-weeks-in-france-v1"
  },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
