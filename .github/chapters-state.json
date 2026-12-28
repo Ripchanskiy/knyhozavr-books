@@ -8801,6 +8801,15 @@
   "review": true,
   "tag": "rafael-sabatini-the-sea-hawk-v1"
  },
+ "ralph-waldo-emerson-essays": {
+  "bytes": 2758872,
+  "chapters": 21,
+  "date": "2026-12-28",
+  "fingerprint": "c78302d937bbc7ae",
+  "rel": "ralph-waldo-emerson/essays",
+  "review": true,
+  "tag": "ralph-waldo-emerson-essays-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
