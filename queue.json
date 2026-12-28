@@ -9,30 +9,25 @@
    "percent": 21
   },
   {
-   "id": "r-austin-freeman-the-mystery-of-31-new-inn",
-   "title": "The Mystery of 31, New Inn",
-   "author": "R. Austin Freeman",
-   "percent": 98
-  },
-  {
    "id": "r-austin-freeman-the-red-thumbmark",
    "title": "The Red Thumbmark",
    "author": "R. Austin Freeman",
-   "percent": 48
+   "percent": 51
   },
   {
    "id": "r-d-blackmore-lorna-doone",
    "title": "Lorna Doone",
    "author": "R. D. Blackmore",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 1
+  },
   {
    "id": "r-d-blackmore-the-maid-of-sker",
    "title": "The Maid of Sker",
-   "author": "R. D. Blackmore"
-  },
+   "author": "R. D. Blackmore",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "r-h-tawney-religion-and-the-rise-of-capitalism",
    "title": "Religion and the Rise of Capitalism",
@@ -177,8 +172,13 @@
    "id": "ring-lardner-george-s-kaufman-june-moon",
    "title": "June Moon",
    "author": "Ring Lardner, George S. Kaufman"
+  },
+  {
+   "id": "ring-lardner-gullibles-travels",
+   "title": "Gullible’s Travels",
+   "author": "Ring Lardner"
   }
  ],
- "waiting": 74,
- "generated_at": "2026-12-28T00:07:40+00:00"
+ "waiting": 73,
+ "generated_at": "2026-12-28T00:09:42+00:00"
 }
