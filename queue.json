@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "ring-lardner-jack-keefe-stories",
-   "title": "Jack Keefe Stories",
-   "author": "Ring Lardner",
-   "percent": 86
-  },
-  {
    "id": "ring-lardner-short-fiction",
    "title": "Short Fiction",
    "author": "Ring Lardner",
-   "percent": 13
+   "percent": 16
   },
   {
    "id": "robert-e-howard-conan-stories",
    "title": "Conan Stories",
    "author": "Robert E. Howard",
-   "percent": 27
+   "percent": 38
   },
   {
    "id": "robert-e-howard-short-fiction",
    "title": "Short Fiction",
    "author": "Robert E. Howard",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 8
+  },
   {
    "id": "robert-hugh-benson-the-necromancers",
    "title": "The Necromancers",
-   "author": "Robert Hugh Benson"
-  },
+   "author": "Robert Hugh Benson",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "robert-louis-stevenson-kidnapped",
    "title": "Kidnapped",
@@ -177,8 +172,13 @@
    "id": "samuel-r-delany-the-jewels-of-aptor",
    "title": "The Jewels of Aptor",
    "author": "Samuel R. Delany"
+  },
+  {
+   "id": "samuel-richardson-clarissa",
+   "title": "Clarissa",
+   "author": "Samuel Richardson"
   }
  ],
- "waiting": 74,
- "generated_at": "2026-12-28T18:04:05+00:00"
+ "waiting": 73,
+ "generated_at": "2026-12-28T18:23:50+00:00"
 }
