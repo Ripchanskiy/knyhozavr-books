@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T16:26:27+00:00",
+ "generated_at": "2026-12-28T17:13:18+00:00",
  "books": [
+  {
+   "id": "ring-lardner-my-four-weeks-in-france",
+   "version": 1,
+   "tag": "ring-lardner-my-four-weeks-in-france-v1",
+   "fingerprint": "55856da9742b3d40",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ring-lardner-my-four-weeks-in-france-v1",
+   "date": "2026-12-28T17:13:18Z",
+   "title": "Мої чотири тижні у Франції",
+   "author": "Рінг Ларднер",
+   "original": "Ring Lardner. My Four Weeks in France",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [],
+   "source": "https://standardebooks.org/ebooks/ring-lardner/my-four-weeks-in-france",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ring-lardner-my-four-weeks-in-france-v1/ring-lardner-my-four-weeks-in-france.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "ring-lardner-my-four-weeks-in-france.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ring-lardner-my-four-weeks-in-france-v1/ring-lardner-my-four-weeks-in-france.uk.epub",
+     "size": 677858
+    },
+    {
+     "ext": "md",
+     "name": "ring-lardner-my-four-weeks-in-france.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ring-lardner-my-four-weeks-in-france-v1/ring-lardner-my-four-weeks-in-france.uk.md",
+     "size": 310466
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У 1917 році Рінґа Ларднера відрядили на фронт у Францію як військового кореспондента для серії репортажів у журнал «Кольєрз». Спочатку опубліковані в журналі частинами, а згодом видані окремою книжкою, «Мої чотири тижні у Франції» згадують про досвід Ларднера в його новій воєнній ролі.",
+    "Будучи гумористом і сатириком, було б не в його стилі писати жахливі історії про жахіття війни. Тому ця книжка складається переважно з жахливих історій про воєнну бюрократію. Попри його зусилля дістатися до передової, щоб написати справжні репортажі про війну, Ларднер постійно наштовхувався на чергову бюрократичну перешкоду і рідко доходив до окопів. Ті бойові історії, які йому все ж вдалося написати, здебільшого відхиляли цензори. Однак його зусилля з отримання дозволів, ліцензій, прес-карт тощо дали достатньо матеріалу для цілої книжки.",
+    "«Мої чотири тижні у Франції» пропонує унікальну перспективу, яка вирізняє її серед багатьох дорожніх нотаток і мемуарів, написаних про війну. Знаходячи моменти легкості в тому, що тоді називали «війною, яка покладе край усім війнам», Ларднер демонструє, що він може писати документальні історії на похмурі теми, залишаючись вірним своєму типовому гумористичному, дещо сатиричному стилю письма."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "richmal-crompton-just-william",
    "version": 1,
@@ -43195,50 +43237,6 @@
     "«Багатство народів» – головний твір економіста Адама Сміта і основоположний текст того, що сьогодні ми називаємо класичною економікою. Його публікація започаткувала нову еру мислення та дискусій про те, як функціонують економіки, кардинальну зміну від старих, дедалі більш неактуальних меркантилістських і фізіократичних поглядів на економіку до нового практичного застосування економіки для народження індустріальної ери. Його обсяг величезний, він торкається таких понять, як вільні ринки, попит і пропозиція, поділ праці, війна та державний борг. Його основний меседж полягає в тому, що багатство нації вимірюється не золотом у скарбниці монарха, а її національним доходом, який, у свою чергу, виробляється працею, землею та капіталом.",
     "«Багатство народів», над яким працювали близько десяти років, є результатом майже двох десятиліть нотаток, досліджень і дискусій. Його вихід супроводжувався захопленими відгуками, перший тираж розійшовся лише за шість місяців, а за життя Сміта вийшло ще п’ять видань і незліченна кількість перевидань. Він майже одразу почав надихати законодавців і продовжував це робити аж до 1800-х років, вплинувши на таких мислителів, як Олександр Гамільтон і Карл Маркс.",
     "Сьогодні це друга за цитованістю книга в суспільних науках, видана до 1950 року, і її спадщина як основоположного тексту ставить її в один ряд із книгами, що змінили цивілізацію, такими як «Математичні начала натуральної філософії» та «Походження видів»."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "anonymous-beowulf-john-lesslie-hall",
-   "version": 1,
-   "tag": "anonymous-beowulf-john-lesslie-hall-v1",
-   "fingerprint": "da8628f012e4d584",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anonymous-beowulf-john-lesslie-hall-v1",
-   "date": "2026-11-26T19:54:09Z",
-   "title": "Беовульф",
-   "author": "Анонімний",
-   "original": "Anonymous. Beowulf",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Поезія"
-   ],
-   "source": "https://standardebooks.org/ebooks/anonymous/beowulf/john-lesslie-hall",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anonymous-beowulf-john-lesslie-hall-v1/anonymous-beowulf-john-lesslie-hall.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "anonymous-beowulf-john-lesslie-hall.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anonymous-beowulf-john-lesslie-hall-v1/anonymous-beowulf-john-lesslie-hall.uk.epub",
-     "size": 412499
-    },
-    {
-     "ext": "md",
-     "name": "anonymous-beowulf-john-lesslie-hall.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anonymous-beowulf-john-lesslie-hall-v1/anonymous-beowulf-john-lesslie-hall.uk.md",
-     "size": 269227
-    }
-   ],
-   "versions": 1,
-   "verse": true,
-   "review": true,
-   "description": [
-    "Горо́тгар, король данів, запрошує воїнів із сусідніх королівств до своєї великої зали для бенкетів, сподіваючись, що хтось із них розв’яже його проблему. Монстр на ім’я Ґрендель тероризує землю й убиває його людей. Один із воїнів, який відгукується на цей заклик, — наш епічний герой Беовульф.",
-    "Рукопис «Беовульфа», також відомий як Кодекс Новелла, датується кінцем X або початком XI століття і є єдиною існуючою копією. У 1731 році під час пожежі в бібліотеці Коттона рукопис було пошкоджено, що зробило кілька рядків поеми нечитабельними. Сьогодні, за допомогою сучасних технологій, застосовуються передові методи не лише для збереження документа від подальшого руйнування, а й для виявлення відсутніх літер. Усе це робиться для того, щоб ця епічна історія продовжувала жити ще багато поколінь."
    ],
    "description_lang": "uk"
   },
