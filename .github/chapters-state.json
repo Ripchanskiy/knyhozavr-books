@@ -1,13 +1,4 @@
 {
- "adam-smith-the-theory-of-moral-sentiments": {
-  "bytes": 4529147,
-  "chapters": 58,
-  "date": "2026-11-26",
-  "fingerprint": "a58ba7ca3041cbb3",
-  "rel": "adam-smith/the-theory-of-moral-sentiments",
-  "review": true,
-  "tag": "adam-smith-the-theory-of-moral-sentiments-v1"
- },
  "adam-smith-the-wealth-of-nations": {
   "bytes": 8276415,
   "chapters": 41,
@@ -8827,6 +8818,15 @@
   "rel": "richard-jefferies/greene-ferne-farm",
   "review": true,
   "tag": "richard-jefferies-greene-ferne-farm-v1"
+ },
+ "richard-jefferies-the-dewy-morn": {
+  "bytes": 3397118,
+  "chapters": 55,
+  "date": "2026-12-28",
+  "fingerprint": "b20feaa4afae628f",
+  "rel": "richard-jefferies/the-dewy-morn",
+  "review": true,
+  "tag": "richard-jefferies-the-dewy-morn-v1"
  },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
