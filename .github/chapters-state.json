@@ -503,24 +503,6 @@
   "review": true,
   "tag": "anonymous-gudrun-mary-pickering-nichols-v1"
  },
- "anonymous-sir-gawain-and-the-green-knight-s-o-an": {
-  "bytes": 840572,
-  "chapters": 8,
-  "date": "2026-11-26",
-  "fingerprint": "9ecfe26ba8984bc2",
-  "rel": "anonymous/sir-gawain-and-the-green-knight",
-  "review": true,
-  "tag": "anonymous-sir-gawain-and-the-green-knight-s-o-an-v1"
- },
- "anonymous-the-life-of-lazarillo-de-tormes-clemen": {
-  "bytes": 701267,
-  "chapters": 11,
-  "date": "2026-11-26",
-  "fingerprint": "0a0dd64c44422684",
-  "rel": "anonymous/the-life-of-lazarillo-de-tormes",
-  "review": true,
-  "tag": "anonymous-the-life-of-lazarillo-de-tormes-clemen-v1"
- },
  "anonymous-the-nibelungenlied-alice-horton": {
   "bytes": 3075177,
   "chapters": 40,
@@ -8819,6 +8801,15 @@
   "review": true,
   "tag": "ring-lardner-george-s-kaufman-june-moon-v1"
  },
+ "ring-lardner-gullibles-travels": {
+  "bytes": 1074501,
+  "chapters": 7,
+  "date": "2026-12-28",
+  "fingerprint": "9746ec7309f2d8d1",
+  "rel": "ring-lardner/gullibles-travels",
+  "review": true,
+  "tag": "ring-lardner-gullibles-travels-v1"
+ },
  "ring-lardner-my-four-weeks-in-france": {
   "bytes": 796565,
   "chapters": 8,
@@ -8827,6 +8818,15 @@
   "rel": "ring-lardner/my-four-weeks-in-france",
   "review": true,
   "tag": "ring-lardner-my-four-weeks-in-france-v1"
+ },
+ "robert-derby-holmes-a-yankee-in-the-trenches": {
+  "bytes": 1241832,
+  "chapters": 18,
+  "date": "2026-12-28",
+  "fingerprint": "9e9f6dc337524008",
+  "rel": "robert-derby-holmes/a-yankee-in-the-trenches",
+  "review": true,
+  "tag": "robert-derby-holmes-a-yankee-in-the-trenches-v1"
  },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
