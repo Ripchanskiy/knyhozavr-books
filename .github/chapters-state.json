@@ -206,15 +206,6 @@
   "review": true,
   "tag": "alexandre-dumas-twenty-years-after-estes-and-lau-v1"
  },
- "alfred-lord-tennyson-idylls-of-the-king": {
-  "bytes": 1823948,
-  "chapters": 14,
-  "date": "2026-11-27",
-  "fingerprint": "c1af641e931cc1e5",
-  "rel": "alfred-lord-tennyson/idylls-of-the-king",
-  "review": true,
-  "tag": "alfred-lord-tennyson-idylls-of-the-king-v1"
- },
  "algernon-blackwood-john-silence-stories": {
   "bytes": 2028864,
   "chapters": 6,
@@ -8810,6 +8801,15 @@
   "review": true,
   "tag": "robert-e-howard-conan-stories-v1"
  },
+ "robert-e-howard-short-fiction": {
+  "bytes": 4539564,
+  "chapters": 29,
+  "date": "2026-12-28",
+  "fingerprint": "f931bbd83d663b8f",
+  "rel": "robert-e-howard/short-fiction",
+  "review": true,
+  "tag": "robert-e-howard-short-fiction-v1"
+ },
  "robert-hugh-benson-the-necromancers": {
   "bytes": 1975576,
   "chapters": 19,
@@ -8827,6 +8827,15 @@
   "rel": "robert-louis-stevenson/kidnapped",
   "review": true,
   "tag": "robert-louis-stevenson-kidnapped-v1"
+ },
+ "robert-louis-stevenson-prince-otto": {
+  "bytes": 1833951,
+  "chapters": 24,
+  "date": "2026-12-28",
+  "fingerprint": "055eef1cc1b6c8f3",
+  "rel": "robert-louis-stevenson/prince-otto",
+  "review": true,
+  "tag": "robert-louis-stevenson-prince-otto-v1"
  },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
