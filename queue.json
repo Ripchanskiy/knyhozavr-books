@@ -6,25 +6,25 @@
    "id": "plato-dialogues-benjamin-jowett",
    "title": "Dialogues",
    "author": "Plato",
-   "percent": 43
+   "percent": 50
   },
   {
    "id": "radclyffe-hall-adams-breed",
    "title": "Adam’s Breed",
    "author": "Radclyffe Hall",
-   "percent": 47
+   "percent": 89
   },
   {
    "id": "radclyffe-hall-the-well-of-loneliness",
    "title": "The Well of Loneliness",
    "author": "Radclyffe Hall",
-   "percent": 32
+   "percent": 74
   },
   {
    "id": "rafael-sabatini-bellarion-the-fortunate",
    "title": "Bellarion the Fortunate",
    "author": "Rafael Sabatini",
-   "percent": 0
+   "percent": 31
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 65,
- "generated_at": "2026-12-28T04:28:45+00:00"
+ "generated_at": "2026-12-28T05:31:25+00:00"
 }
