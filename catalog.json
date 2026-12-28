@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T14:55:00+00:00",
+ "generated_at": "2026-12-28T14:57:11+00:00",
  "books": [
+  {
+   "id": "plato-dialogues-benjamin-jowett",
+   "version": 1,
+   "tag": "plato-dialogues-benjamin-jowett-v1",
+   "fingerprint": "dfd24851e9d629bb",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/plato-dialogues-benjamin-jowett-v1",
+   "date": "2026-12-28T14:57:10Z",
+   "title": "Діалоги",
+   "author": "Платон",
+   "original": "Plato. Dialogues",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Філософія"
+   ],
+   "source": "https://standardebooks.org/ebooks/plato/dialogues/benjamin-jowett",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/plato-dialogues-benjamin-jowett-v1/plato-dialogues-benjamin-jowett.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "plato-dialogues-benjamin-jowett.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/plato-dialogues-benjamin-jowett-v1/plato-dialogues-benjamin-jowett.uk.epub",
+     "size": 3483062
+    },
+    {
+     "ext": "md",
+     "name": "plato-dialogues-benjamin-jowett.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/plato-dialogues-benjamin-jowett-v1/plato-dialogues-benjamin-jowett.uk.md",
+     "size": 11005061
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Альфред Норт Вайтгед колись сказав: «Найбезпечніша загальна характеристика європейської філософської традиції полягає в тому, що вона складається з серії приміток до Платона».",
+    "Важко переоцінити вплив Платона на філософську спадщину та цивілізацію Заходу. Як перший філософ, чиї праці збереглися до наших днів, його писання та ідеї часто характеризують як відправну точку західної філософії. Та й вплив його не обмежувався сучасною формою філософії — Платон також вплинув на політичних, релігійних і духовних мислителів, зокрема на ранніх християнських теологів.",
+    "Твори Платона написані у формі драматичних діалогів. Його увага часто зосереджена на самому ході аргументації — «діалектиці», а не на досягненні конкретного висновку. Його наставник, Сократ, часто є головним промовцем, але вчені досі сперечаються, чи Платон висловлював погляди Сократа, чи просто використовував Сократа як рупор для власних ідей.",
+    "Загалом, Платону приписують сорок п’ять основних праць, і всі, крім однієї, є діалогами. Сучасні вчені погоджуються, що приблизно половина з них безсумнівно написана ним, деякі з них безсумнівно є підробками, а щодо решти вони досі не впевнені. У цьому перекладі Джоветт включив усі, крім однієї, праці, які сучасні вчені вважають автентичними, а також додаток із вибраних сумнівних діалогів. З часом думка про те, які праці, приписувані Платону, були безсумнівно написані ним, змінювалася; єдиний твір, який сучасні вчені вважають автентичним, але якого Джоветт не включив до цієї збірки, — це «Гіппій Старший»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "richard-steele-the-conscious-lovers",
    "version": 1,
