@@ -8765,6 +8765,15 @@
   "review": true,
   "tag": "radclyffe-hall-adams-breed-v1"
  },
+ "radclyffe-hall-the-well-of-loneliness": {
+  "bytes": 4591735,
+  "chapters": 57,
+  "date": "2026-12-28",
+  "fingerprint": "2fd27315c21dc23e",
+  "rel": "radclyffe-hall/the-well-of-loneliness",
+  "review": true,
+  "tag": "radclyffe-hall-the-well-of-loneliness-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
