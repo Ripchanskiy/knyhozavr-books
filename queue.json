@@ -6,33 +6,28 @@
    "id": "plato-dialogues-benjamin-jowett",
    "title": "Dialogues",
    "author": "Plato",
-   "percent": 21
-  },
-  {
-   "id": "r-austin-freeman-the-red-thumbmark",
-   "title": "The Red Thumbmark",
-   "author": "R. Austin Freeman",
-   "percent": 51
+   "percent": 25
   },
   {
    "id": "r-d-blackmore-lorna-doone",
    "title": "Lorna Doone",
    "author": "R. D. Blackmore",
-   "percent": 1
+   "percent": 26
   },
   {
    "id": "r-d-blackmore-the-maid-of-sker",
    "title": "The Maid of Sker",
    "author": "R. D. Blackmore",
+   "percent": 36
+  },
+  {
+   "id": "r-h-tawney-religion-and-the-rise-of-capitalism",
+   "title": "Religion and the Rise of Capitalism",
+   "author": "R. H. Tawney",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "r-h-tawney-religion-and-the-rise-of-capitalism",
-   "title": "Religion and the Rise of Capitalism",
-   "author": "R. H. Tawney"
-  },
   {
    "id": "r-h-tawney-the-acquisitive-society",
    "title": "The Acquisitive Society",
@@ -177,8 +172,13 @@
    "id": "ring-lardner-gullibles-travels",
    "title": "Gullible’s Travels",
    "author": "Ring Lardner"
+  },
+  {
+   "id": "ring-lardner-jack-keefe-stories",
+   "title": "Jack Keefe Stories",
+   "author": "Ring Lardner"
   }
  ],
- "waiting": 73,
- "generated_at": "2026-12-28T00:09:42+00:00"
+ "waiting": 72,
+ "generated_at": "2026-12-28T00:56:42+00:00"
 }
