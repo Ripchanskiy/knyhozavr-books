@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T00:09:20+00:00",
+ "generated_at": "2026-12-28T00:56:24+00:00",
  "books": [
+  {
+   "id": "r-austin-freeman-the-red-thumbmark",
+   "version": 1,
+   "tag": "r-austin-freeman-the-red-thumbmark-v1",
+   "fingerprint": "58abfe4103659fd3",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/r-austin-freeman-the-red-thumbmark-v1",
+   "date": "2026-12-28T00:56:23Z",
+   "title": "Червоний відбиток пальця",
+   "author": "Р. Остін Фрімен",
+   "original": "R. Austin Freeman. The Red Thumbmark",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/r-austin-freeman/the-red-thumbmark",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/r-austin-freeman-the-red-thumbmark-v1/r-austin-freeman-the-red-thumbmark.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "r-austin-freeman-the-red-thumbmark.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/r-austin-freeman-the-red-thumbmark-v1/r-austin-freeman-the-red-thumbmark.uk.epub",
+     "size": 723101
+    },
+    {
+     "ext": "md",
+     "name": "r-austin-freeman-the-red-thumbmark.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/r-austin-freeman-the-red-thumbmark-v1/r-austin-freeman-the-red-thumbmark.uk.md",
+     "size": 677381
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Коштовності викрадено з сейфа компанії, а на місці злочину знайдено листа з відбитком великого пальця племінника власника компанії. Докази здаються незаперечними, і його швидко заарештовують та звинувачують у крадіжці. Але чи був це злочин зсередини?",
+    "Доктора Торндайка викликають для розслідування справи. З його медичною, науковою та юридичною освітою він намагається виявити нові докази, які могли б пролити світло на злочин.",
+    "Цей роман є першим у довготривалій серії детективних історій за участю доктора Торндайка."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "r-austin-freeman-the-mystery-of-31-new-inn",
    "version": 1,
