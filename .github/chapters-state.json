@@ -107,15 +107,6 @@
   "review": true,
   "tag": "agatha-christie-the-seven-dials-mystery-v1"
  },
- "akutagawa-ryunosuke-short-fiction-various-transl": {
-  "bytes": 1118178,
-  "chapters": 15,
-  "date": "2026-11-27",
-  "fingerprint": "5f1b3ed190070867",
-  "rel": "akutagawa-ryunosuke/short-fiction",
-  "review": true,
-  "tag": "akutagawa-ryunosuke-short-fiction-various-transl-v1"
- },
  "alain-rene-lesage-gil-blas-tobias-smollett": {
   "bytes": 9304067,
   "chapters": 136,
@@ -8827,6 +8818,15 @@
   "rel": "robert-e-howard/conan-stories",
   "review": true,
   "tag": "robert-e-howard-conan-stories-v1"
+ },
+ "robert-hugh-benson-the-necromancers": {
+  "bytes": 1975576,
+  "chapters": 19,
+  "date": "2026-12-28",
+  "fingerprint": "cd4114bf6c520c61",
+  "rel": "robert-hugh-benson/the-necromancers",
+  "review": true,
+  "tag": "robert-hugh-benson-the-necromancers-v1"
  },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
