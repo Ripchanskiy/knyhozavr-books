@@ -6,33 +6,28 @@
    "id": "plato-dialogues-benjamin-jowett",
    "title": "Dialogues",
    "author": "Plato",
-   "percent": 39
-  },
-  {
-   "id": "rabindranath-tagore-the-home-and-the-world-suren",
-   "title": "The Home and the World",
-   "author": "Rabindranath Tagore",
-   "percent": 42
+   "percent": 43
   },
   {
    "id": "radclyffe-hall-adams-breed",
    "title": "Adam’s Breed",
    "author": "Radclyffe Hall",
-   "percent": 16
+   "percent": 47
   },
   {
    "id": "radclyffe-hall-the-well-of-loneliness",
    "title": "The Well of Loneliness",
    "author": "Radclyffe Hall",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 32
+  },
   {
    "id": "rafael-sabatini-bellarion-the-fortunate",
    "title": "Bellarion the Fortunate",
-   "author": "Rafael Sabatini"
-  },
+   "author": "Rafael Sabatini",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "rafael-sabatini-scaramouche",
    "title": "Scaramouche",
@@ -177,8 +172,13 @@
    "id": "robert-hugh-benson-the-necromancers",
    "title": "The Necromancers",
    "author": "Robert Hugh Benson"
+  },
+  {
+   "id": "robert-louis-stevenson-kidnapped",
+   "title": "Kidnapped",
+   "author": "Robert Louis Stevenson"
   }
  ],
- "waiting": 66,
- "generated_at": "2026-12-28T03:41:43+00:00"
+ "waiting": 65,
+ "generated_at": "2026-12-28T04:28:45+00:00"
 }
