@@ -8756,6 +8756,15 @@
   "review": true,
   "tag": "rabindranath-tagore-the-home-and-the-world-suren-v1"
  },
+ "radclyffe-hall-adams-breed": {
+  "bytes": 3259704,
+  "chapters": 34,
+  "date": "2026-12-28",
+  "fingerprint": "2ce0ed62bedf1c81",
+  "rel": "radclyffe-hall/adams-breed",
+  "review": true,
+  "tag": "radclyffe-hall-adams-breed-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
