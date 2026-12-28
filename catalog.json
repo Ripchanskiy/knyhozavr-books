@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T18:23:28+00:00",
+ "generated_at": "2026-12-28T20:24:27+00:00",
  "books": [
+  {
+   "id": "robert-e-howard-conan-stories",
+   "version": 1,
+   "tag": "robert-e-howard-conan-stories-v1",
+   "fingerprint": "fa74f295e7a39959",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/robert-e-howard-conan-stories-v1",
+   "date": "2026-12-28T20:24:27Z",
+   "title": "Оповідання про Конана",
+   "author": "Роберт І. Говард",
+   "original": "Robert E. Howard. Conan Stories",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/robert-e-howard/conan-stories",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/robert-e-howard-conan-stories-v1/robert-e-howard-conan-stories.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "robert-e-howard-conan-stories.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/robert-e-howard-conan-stories-v1/robert-e-howard-conan-stories.uk.epub",
+     "size": 1044526
+    },
+    {
+     "ext": "md",
+     "name": "robert-e-howard-conan-stories.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/robert-e-howard-conan-stories-v1/robert-e-howard-conan-stories.uk.md",
+     "size": 1714453
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Конан, кімерійський варвар, проноситься світом Гіборії Роберта Говарда, розтинаючи ворога за ворогом і намагаючись не надто захопитися низкою дам, які потребують порятунку. Хоча він є цілком продуктом дешевих фентезійних журналів 1930-х років, Конан перевершив своїх сучасників і став квінтесенцією варвара у фентезійному жанрі: м’язистий і керований інстинктами герой, завжди готовий виборсатися з будь-якої халепи.",
+    "У цій збірці представлені короткі історії про Конана Роберта Говарда, які перебувають у суспільному надбанні США, а також історія Гіборії, написана Говардом як посібник для письменників. Майже всі пригоди Конана вперше були опубліковані в журналі «Weird Tales»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "ring-lardner-jack-keefe-stories",
    "version": 1,
@@ -43326,48 +43369,6 @@
    "review": true,
    "description": [
     "Рюноске Акутаґава був шанованим автором у Японії до Другої світової війни. Він був начитаним, і, отримавши західну освіту, його творчість поєднує традиційні теми японської культури із західними концепціями. Це видання містить невелику кількість англійських перекладів його майже двохсот оповідань, що перебувають у суспільному надбанні США. Оповідання торкаються різноманітних тем і концепцій: «Ніс» — це історія про марнославство та сприйняття власного образу, «Ворота Расьомон» розглядають мораль перед обличчям необхідності, а «Історія відрубаної голови» — антивоєнна розповідь. Акутаґава часто завершує свої історії роздумами, пов’язаними з сюжетом, які промовляє або персонаж, або оповідач до читача."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "adam-smith-the-wealth-of-nations",
-   "version": 1,
-   "tag": "adam-smith-the-wealth-of-nations-v1",
-   "fingerprint": "5b6cc9880c812441",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/adam-smith-the-wealth-of-nations-v1",
-   "date": "2026-11-27T08:02:24Z",
-   "title": "Багатство народів",
-   "author": "Адам Сміт",
-   "original": "Adam Smith. The Wealth of Nations",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [],
-   "source": "https://standardebooks.org/ebooks/adam-smith/the-wealth-of-nations",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/adam-smith-the-wealth-of-nations-v1/adam-smith-the-wealth-of-nations.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "adam-smith-the-wealth-of-nations.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/adam-smith-the-wealth-of-nations-v1/adam-smith-the-wealth-of-nations.uk.epub",
-     "size": 1534752
-    },
-    {
-     "ext": "md",
-     "name": "adam-smith-the-wealth-of-nations.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/adam-smith-the-wealth-of-nations-v1/adam-smith-the-wealth-of-nations.uk.md",
-     "size": 4183008
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "«Багатство народів» – головний твір економіста Адама Сміта і основоположний текст того, що сьогодні ми називаємо класичною економікою. Його публікація започаткувала нову еру мислення та дискусій про те, як функціонують економіки, кардинальну зміну від старих, дедалі більш неактуальних меркантилістських і фізіократичних поглядів на економіку до нового практичного застосування економіки для народження індустріальної ери. Його обсяг величезний, він торкається таких понять, як вільні ринки, попит і пропозиція, поділ праці, війна та державний борг. Його основний меседж полягає в тому, що багатство нації вимірюється не золотом у скарбниці монарха, а її національним доходом, який, у свою чергу, виробляється працею, землею та капіталом.",
-    "«Багатство народів», над яким працювали близько десяти років, є результатом майже двох десятиліть нотаток, досліджень і дискусій. Його вихід супроводжувався захопленими відгуками, перший тираж розійшовся лише за шість місяців, а за життя Сміта вийшло ще п’ять видань і незліченна кількість перевидань. Він майже одразу почав надихати законодавців і продовжував це робити аж до 1800-х років, вплинувши на таких мислителів, як Олександр Гамільтон і Карл Маркс.",
-    "Сьогодні це друга за цитованістю книга в суспільних науках, видана до 1950 року, і її спадщина як основоположного тексту ставить її в один ряд із книгами, що змінили цивілізацію, такими як «Математичні начала натуральної філософії» та «Походження видів»."
    ],
    "description_lang": "uk"
   }
