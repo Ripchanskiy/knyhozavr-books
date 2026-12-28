@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T00:07:12+00:00",
+ "generated_at": "2026-12-28T00:09:20+00:00",
  "books": [
+  {
+   "id": "r-austin-freeman-the-mystery-of-31-new-inn",
+   "version": 1,
+   "tag": "r-austin-freeman-the-mystery-of-31-new-inn-v1",
+   "fingerprint": "fc31455e4d04b607",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/r-austin-freeman-the-mystery-of-31-new-inn-v1",
+   "date": "2026-12-28T00:09:20Z",
+   "title": "Таємниця будинку № 31 на Нью-Інн",
+   "author": "Р. Остін Фрімен",
+   "original": "R. Austin Freeman. The Mystery of 31, New Inn",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/r-austin-freeman/the-mystery-of-31-new-inn",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/r-austin-freeman-the-mystery-of-31-new-inn-v1/r-austin-freeman-the-mystery-of-31-new-inn.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "r-austin-freeman-the-mystery-of-31-new-inn.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/r-austin-freeman-the-mystery-of-31-new-inn-v1/r-austin-freeman-the-mystery-of-31-new-inn.uk.epub",
+     "size": 812689
+    },
+    {
+     "ext": "md",
+     "name": "r-austin-freeman-the-mystery-of-31-new-inn.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/r-austin-freeman-the-mystery-of-31-new-inn-v1/r-austin-freeman-the-mystery-of-31-new-inn.uk.md",
+     "size": 744434
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Доктора Джервіса викликають на допомогу до вмираючого чоловіка, але, прибувши, він виявляє, що той уже мертвий від передозування опіуму. Чи може смерть чоловіка бути пов’язана із заповітом, який раптово і нещодавно змінили без жодної очевидної причини? Доктора Торндайка просять розслідувати і з’ясувати, чи можна пов’язати ці дві справи.",
+    "«Таємниця будинку № 31 на Нью-Інн» була написана як новела 1905 року і розширена до роману 1912 року. Доктор Джервіс, ватсонівський помічник, представлений у «Червоній відмітці пальця», відіграє тут помітну роль."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "r-austin-freeman-the-eye-of-osiris",
    "version": 1,
