@@ -1,7 +1,56 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T10:54:47+00:00",
+ "generated_at": "2026-12-28T11:22:25+00:00",
  "books": [
+  {
+   "id": "ray-bradbury-short-fiction",
+   "version": 1,
+   "tag": "ray-bradbury-short-fiction-v1",
+   "fingerprint": "1408dcf2195b3150",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ray-bradbury-short-fiction-v1",
+   "date": "2026-12-28T11:22:25Z",
+   "title": "Коротка проза",
+   "author": "Рей Бредбері",
+   "original": "Ray Bradbury. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Наукова фантастика",
+    "Жахи",
+    "Оповідання",
+    "Дитяча література",
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/ray-bradbury/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ray-bradbury-short-fiction-v1/ray-bradbury-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "ray-bradbury-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ray-bradbury-short-fiction-v1/ray-bradbury-short-fiction.uk.epub",
+     "size": 944789
+    },
+    {
+     "ext": "md",
+     "name": "ray-bradbury-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ray-bradbury-short-fiction-v1/ray-bradbury-short-fiction.uk.md",
+     "size": 760790
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Рей Бредбері — велетень наукової фантастики та фентезі. Його дитяча уява, туга за Марсом і любов до всього страшного, жахливого та таємничого відлунюють у сучасній спекулятивній літературі та нашій культурі загалом.",
+    "Він отримав безліч нагород, зокрема премію імені Артура Кларка, премію «Світ Фентезі» за життєві досягнення, премію «Еммі» та Національну медаль мистецтв. Окрім почесних назв вулиць на Землі, на честь Бредбері названо чимало позаземних локацій, як-от місце посадки марсохода «К’юріосіті» — Bradbury Landing.",
+    "Деякі з його перших опублікованих оповідань з’явилися у фензині «Futuria Fantasia», який він створив, коли йому було 18 років. Усі його оповідання, опубліковані у «Futuria Fantasia», включено до цієї збірки. Ця збірка також містить оповідання, написані вже в розквіті його кар’єри, як-от «Нульова година», що згодом було перевидано у його знаменитій збірці «Чоловік в ілюстрованому піджаку»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "richard-f-burton-vikram-and-the-vampire",
    "version": 1,
@@ -43265,93 +43314,6 @@
    "description": [
     "У престижному, але не позбавленому приземленості районі західного Лондона, на березі Темзи, розташована вулиця. Її мешканці всі досягли певних успіхів у житті, але сяючою зіркою, що привертає їхню увагу, є Стівен Берн, поет-фронтовик. Проте Стівен не є тим ідеальним взірцем, яким його уявляють: він спонтанно нападає на свою нову покоївку, вбиваючи її, і цим запускає своє життя — і життя свого друга Джона Егертона — на небезпечну, неконтрольовану траєкторію.",
     "«Будинок над річкою» — другий роман А. П. Герберта, що вийшов після успіху «Таємної битви», і саме в ньому він почав розвивати — попри тематику — свій фірмовий гумор. Нині цей роман, мабуть, найбільше відомий як джерело натхнення для однойменного фільму Фріца Ланґа 1950 року."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "a-e-w-mason-the-prisoner-in-the-opal",
-   "version": 1,
-   "tag": "a-e-w-mason-the-prisoner-in-the-opal-v1",
-   "fingerprint": "0149a27109c24224",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/a-e-w-mason-the-prisoner-in-the-opal-v1",
-   "date": "2026-11-26T11:34:20Z",
-   "title": "В’язень в опалі",
-   "author": "А. Е. В. Мейсон",
-   "original": "A. E. W. Mason. The Prisoner in the Opal",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Детектив"
-   ],
-   "source": "https://standardebooks.org/ebooks/a-e-w-mason/the-prisoner-in-the-opal",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/a-e-w-mason-the-prisoner-in-the-opal-v1/a-e-w-mason-the-prisoner-in-the-opal.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "a-e-w-mason-the-prisoner-in-the-opal.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/a-e-w-mason-the-prisoner-in-the-opal-v1/a-e-w-mason-the-prisoner-in-the-opal.uk.epub",
-     "size": 1009896
-    },
-    {
-     "ext": "md",
-     "name": "a-e-w-mason-the-prisoner-in-the-opal.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/a-e-w-mason-the-prisoner-in-the-opal-v1/a-e-w-mason-the-prisoner-in-the-opal.uk.md",
-     "size": 954298
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Вродлива американка благає знавця вин Рікардо змінити плани майбутньої поїздки виноградниками Франції, щоб захистити її подругу, якій, як вона побоюється, загрожують зловісні окультні сили. Він намагається ухилитися від відповідальності, але з’ясовує, що його плани змінено без його відома. Несподівано опинившись серед незнайомих гостей у замку, зокрема й тієї вродливої американки, він стає свідком дивних подій і відчуває зловісну інтригу. Неспокійне зібрання перетворюється на хаос, коли зникають дві молоді жінки.",
-    "Відомий паризький детектив інспектор Ано, який розслідує серію зникнень молодих жінок, тепер стикається з черговим зникненням і вбивством. Заплутані докази збирають під час детективної роботи, збігів обставин і випадкових розмов, а в поле зору потрапляють складні персонажі, які приховують секрети — від кумедних до підступних і сатанинських. Ано відчайдушно намагається запобігти ще одному вбивству свідка, поки група поспішає її знайти."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "a-e-w-mason-the-house-of-the-arrow",
-   "version": 1,
-   "tag": "a-e-w-mason-the-house-of-the-arrow-v1",
-   "fingerprint": "ef21df328d3c7c0b",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/a-e-w-mason-the-house-of-the-arrow-v1",
-   "date": "2026-11-26T09:54:33Z",
-   "title": "Дім Стріли",
-   "author": "А. Е. В. Мейсон",
-   "original": "A. E. W. Mason. The House of the Arrow",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Детектив"
-   ],
-   "source": "https://standardebooks.org/ebooks/a-e-w-mason/the-house-of-the-arrow",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/a-e-w-mason-the-house-of-the-arrow-v1/a-e-w-mason-the-house-of-the-arrow.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "a-e-w-mason-the-house-of-the-arrow.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/a-e-w-mason-the-house-of-the-arrow-v1/a-e-w-mason-the-house-of-the-arrow.uk.epub",
-     "size": 779758
-    },
-    {
-     "ext": "md",
-     "name": "a-e-w-mason-the-house-of-the-arrow.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/a-e-w-mason-the-house-of-the-arrow-v1/a-e-w-mason-the-house-of-the-arrow.uk.md",
-     "size": 886326
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Після очевидно природної смерті багатої вдови мадам Гарлоу шантажист звинувачує її племінницю у вбивстві отрутою — звинувачення, яке він знає, що неправдиве. Відомого французького детектива інспектора Ано викликають, а смерть мадам Гарлоу є лише приводом для розслідування серії анонімних шантажів, які місцева поліція виявилася безсилою розв’язати.",
-    "Поліція ексгумує тіло мадам Гарлоу і не знаходить жодного сліду отрути, спростовуючи звинувачення шантажиста — проте в бібліотеці будинку є трактат про отрути, які неможливо виявити. Можливо, звинувачення насправді було правдивим?",
-    "А. Е. В. Мейсон дізнався про отрути, які неможливо виявити, під час роботи агентом секретної служби в 1915 році."
    ],
    "description_lang": "uk"
   }
