@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T20:24:27+00:00",
+ "generated_at": "2026-12-28T20:35:16+00:00",
  "books": [
+  {
+   "id": "robert-hugh-benson-the-necromancers",
+   "version": 1,
+   "tag": "robert-hugh-benson-the-necromancers-v1",
+   "fingerprint": "cd4114bf6c520c61",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/robert-hugh-benson-the-necromancers-v1",
+   "date": "2026-12-28T20:35:16Z",
+   "title": "Некроманти",
+   "author": "Роберт Г’ю Бенсон",
+   "original": "Robert Hugh Benson. The Necromancers",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/robert-hugh-benson/the-necromancers",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/robert-hugh-benson-the-necromancers-v1/robert-hugh-benson-the-necromancers.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "robert-hugh-benson-the-necromancers.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/robert-hugh-benson-the-necromancers-v1/robert-hugh-benson-the-necromancers.uk.epub",
+     "size": 687562
+    },
+    {
+     "ext": "md",
+     "name": "robert-hugh-benson-the-necromancers.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/robert-hugh-benson-the-necromancers-v1/robert-hugh-benson-the-necromancers.uk.md",
+     "size": 771174
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Унаслідок смерті нареченої Лорі Бакстера знайомлять зі спіритичним рухом початку XX століття. Його горе штовхає його до дослідження підземного світу трансу та спіритичних сеансів, і він опиняється розірваним між багатьма паралельними світами: його католицькою вірою та спіритичним скептицизмом, його домом у селі та життям у місті, його покійною нареченою та Меґґі Деронне, прийомною сестрою, яка прагне підтримати Лорі в його стражданнях. Її щирі спроби втримати Лорі на землі не знаходять відгуку, і він лише відштовхується ще далі — попри небезпеки, що на нього чекають.",
+    "Як католицький священник, Роберт Г’ю Бенсон цілком природно має що заперечити в нерелігійній природі спіритизму, і презирство до цього руху присутнє в цій книзі. Однак, у розповіді зберігається співчуття до Лорі, коли він відвертається від віри, і автор відмовляється робити якісь гучні заяви щодо спіритичних ідей. Реалістичність того, що переживають Лорі та Меґґі, залишається під питанням, і чи правильні спіритичні уявлення про смерть, швидко стає несуттєвим, навіть коли роман поступово переходить до жаху, яким Бенсон, можливо, найбільше відомий."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "robert-e-howard-conan-stories",
    "version": 1,
@@ -43327,48 +43370,6 @@
    "description": [
     "«Ідилії» — це серія з дванадцяти довгих віршів білим віршем Альфреда, лорда Теннісона, що розповідають історію Артура та його круглого столу. Хоча деякі з них — це історії про пригоди та відвагу, яких можна очікувати від артурівського епосу, багато з них мають похмуріший тон, розповідаючи про те, як Артура зрадили і як його королівство занепало та зрештою впало.",
     "Ці вірші самостійно постають як ретельно сконструйовані та майстерні зразки поезії білим віршем великої форми, і їх цікаво читати суто як історії про лицарство та інтриги, — але багато хто також сприймає «Ідилії» як алегоричні посилання на вікторіанські суспільні норми."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "akutagawa-ryunosuke-short-fiction-various-transl",
-   "version": 1,
-   "tag": "akutagawa-ryunosuke-short-fiction-various-transl-v1",
-   "fingerprint": "5f1b3ed190070867",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/akutagawa-ryunosuke-short-fiction-various-transl-v1",
-   "date": "2026-11-27T08:03:17Z",
-   "title": "Коротка проза",
-   "author": "Акутаґава Рюноске",
-   "original": "Akutagawa Ryūnosuke. Short Fiction",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Оповідання"
-   ],
-   "source": "https://standardebooks.org/ebooks/akutagawa-ryunosuke/short-fiction/various-translators",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/akutagawa-ryunosuke-short-fiction-various-transl-v1/akutagawa-ryunosuke-short-fiction-various-transl.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "akutagawa-ryunosuke-short-fiction-various-transl.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/akutagawa-ryunosuke-short-fiction-various-transl-v1/akutagawa-ryunosuke-short-fiction-various-transl.uk.epub",
-     "size": 545800
-    },
-    {
-     "ext": "md",
-     "name": "akutagawa-ryunosuke-short-fiction-various-transl.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/akutagawa-ryunosuke-short-fiction-various-transl-v1/akutagawa-ryunosuke-short-fiction-various-transl.uk.md",
-     "size": 371154
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Рюноске Акутаґава був шанованим автором у Японії до Другої світової війни. Він був начитаним, і, отримавши західну освіту, його творчість поєднує традиційні теми японської культури із західними концепціями. Це видання містить невелику кількість англійських перекладів його майже двохсот оповідань, що перебувають у суспільному надбанні США. Оповідання торкаються різноманітних тем і концепцій: «Ніс» — це історія про марнославство та сприйняття власного образу, «Ворота Расьомон» розглядають мораль перед обличчям необхідності, а «Історія відрубаної голови» — антивоєнна розповідь. Акутаґава часто завершує свої історії роздумами, пов’язаними з сюжетом, які промовляє або персонаж, або оповідач до читача."
    ],
    "description_lang": "uk"
   }
