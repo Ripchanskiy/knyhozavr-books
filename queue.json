@@ -6,33 +6,28 @@
    "id": "ring-lardner-short-fiction",
    "title": "Short Fiction",
    "author": "Ring Lardner",
-   "percent": 48
-  },
-  {
-   "id": "robert-louis-stevenson-the-master-of-ballantrae",
-   "title": "The Master of Ballantrae",
-   "author": "Robert Louis Stevenson",
-   "percent": 43
+   "percent": 54
   },
   {
    "id": "robert-sheckley-short-fiction",
    "title": "Short Fiction",
    "author": "Robert Sheckley",
-   "percent": 15
+   "percent": 37
   },
   {
    "id": "rolf-boldrewood-robbery-under-arms",
    "title": "Robbery Under Arms",
    "author": "Rolf Boldrewood",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 24
+  },
   {
    "id": "romain-rolland-clerambault-katherine-miller",
    "title": "Clerambault",
-   "author": "Romain Rolland"
-  },
+   "author": "Romain Rolland",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "romain-rolland-jean-christophe-gilbert-cannan",
    "title": "Jean-Christophe",
@@ -177,8 +172,13 @@
    "id": "selma-lagerlof-the-emperor-of-portugallia-velma",
    "title": "The Emperor of Portugallia",
    "author": "Selma Lagerlöf"
+  },
+  {
+   "id": "seneca-dialogues-aubrey-stewart",
+   "title": "Dialogues",
+   "author": "Seneca"
   }
  ],
- "waiting": 68,
- "generated_at": "2026-12-28T22:19:05+00:00"
+ "waiting": 67,
+ "generated_at": "2026-12-28T23:02:24+00:00"
 }
