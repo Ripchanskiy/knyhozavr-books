@@ -6,33 +6,28 @@
    "id": "ring-lardner-gullibles-travels",
    "title": "Gullible’s Travels",
    "author": "Ring Lardner",
-   "percent": 55
+   "percent": 99
   },
   {
    "id": "ring-lardner-jack-keefe-stories",
    "title": "Jack Keefe Stories",
    "author": "Ring Lardner",
-   "percent": 16
-  },
-  {
-   "id": "ring-lardner-my-four-weeks-in-france",
-   "title": "My Four Weeks in France",
-   "author": "Ring Lardner",
-   "percent": 16
+   "percent": 50
   },
   {
    "id": "ring-lardner-short-fiction",
    "title": "Short Fiction",
    "author": "Ring Lardner",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 7
+  },
   {
    "id": "robert-derby-holmes-a-yankee-in-the-trenches",
    "title": "A Yankee in the Trenches",
-   "author": "Robert Derby Holmes"
-  },
+   "author": "Robert Derby Holmes",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "robert-e-howard-conan-stories",
    "title": "Conan Stories",
@@ -177,8 +172,13 @@
    "id": "samuel-butler-erewhon-revisited",
    "title": "Erewhon Revisited",
    "author": "Samuel Butler"
+  },
+  {
+   "id": "samuel-johnson-the-history-of-rasselas-prince-of",
+   "title": "The History of Rasselas, Prince of Abyssinia",
+   "author": "Samuel Johnson"
   }
  ],
- "waiting": 77,
- "generated_at": "2026-12-28T16:26:49+00:00"
+ "waiting": 76,
+ "generated_at": "2026-12-28T17:13:42+00:00"
 }
