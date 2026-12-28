@@ -8720,6 +8720,15 @@
   "review": true,
   "tag": "r-h-tawney-the-acquisitive-society-v1"
  },
+ "rabindranath-tagore-my-reminiscences-the-macmill": {
+  "bytes": 2480135,
+  "chapters": 46,
+  "date": "2026-12-28",
+  "fingerprint": "2dec5c896dbc2f0d",
+  "rel": "rabindranath-tagore/my-reminiscences",
+  "review": true,
+  "tag": "rabindranath-tagore-my-reminiscences-the-macmill-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
