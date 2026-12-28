@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T02:26:02+00:00",
+ "generated_at": "2026-12-28T03:08:10+00:00",
  "books": [
+  {
+   "id": "rabindranath-tagore-my-reminiscences-the-macmill",
+   "version": 1,
+   "tag": "rabindranath-tagore-my-reminiscences-the-macmill-v1",
+   "fingerprint": "2dec5c896dbc2f0d",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/rabindranath-tagore-my-reminiscences-the-macmill-v1",
+   "date": "2026-12-28T03:08:10Z",
+   "title": "Мої спогади",
+   "author": "Рабіндранат Тагор",
+   "original": "Rabindranath Tagore. My Reminiscences",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/rabindranath-tagore/my-reminiscences/the-macmillan-company",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/rabindranath-tagore-my-reminiscences-the-macmill-v1/rabindranath-tagore-my-reminiscences-the-macmill.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "rabindranath-tagore-my-reminiscences-the-macmill.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/rabindranath-tagore-my-reminiscences-the-macmill-v1/rabindranath-tagore-my-reminiscences-the-macmill.uk.epub",
+     "size": 757930
+    },
+    {
+     "ext": "md",
+     "name": "rabindranath-tagore-my-reminiscences-the-macmill.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/rabindranath-tagore-my-reminiscences-the-macmill-v1/rabindranath-tagore-my-reminiscences-the-macmill.uk.md",
+     "size": 551291
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Рабіндранат Тагор, якого іноді називають бардом Бенгалії, був поетом, композитором і художником, активним у другій половині XIX століття та в першій половині XX століття. Його поезія мала глибокий вплив на бенгальську літературу — настільки, що в 1913 році він став першим неєвропейцем, який отримав Нобелівську премію з літератури.",
+    "Сьогодні Тагора визнають за те, що він перетворив бенгальське мистецтво, відійшовши від його класичних форм, прийнявши Відродження Бенгалії. Хоча його творчість охоплювала багато дисциплін, найвідомішим є, мабуть, «Ґітанджалі», його збірка віршів, яку він сам пізніше переклав англійською. Його вплив на індійську та бенгальську літературу можна проілюструвати тим фактом, що два його твори були обрані національними гімнами — «Джана Ґана Мана» для Індії та «Амар Шонар Банґла» для Бангладеш, — а натхненням для національного гімну Шрі-Ланки стала його творчість.",
+    "У цих автобіографічних нарисах Тагор дає нам змогу зазирнути в його дитинство, юність і становлення як письменника та поета-пісняра. Він наголошує, що це не автобіографія, а скоріше палімпсест спогадів: відблиски та тіні, які ілюструють його мистецький розвиток, а не сухий запис його життя."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "r-d-blackmore-the-maid-of-sker",
    "version": 1,
