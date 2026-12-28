@@ -206,15 +206,6 @@
   "review": true,
   "tag": "alexandre-dumas-twenty-years-after-estes-and-lau-v1"
  },
- "algernon-blackwood-john-silence-stories": {
-  "bytes": 2028864,
-  "chapters": 6,
-  "date": "2026-11-27",
-  "fingerprint": "4d761b7444113622",
-  "rel": "algernon-blackwood/john-silence-stories",
-  "review": true,
-  "tag": "algernon-blackwood-john-silence-stories-v1"
- },
  "algis-budrys-short-fiction": {
   "bytes": 1443426,
   "chapters": 10,
@@ -8836,6 +8827,15 @@
   "rel": "robert-louis-stevenson/prince-otto",
   "review": true,
   "tag": "robert-louis-stevenson-prince-otto-v1"
+ },
+ "robert-louis-stevenson-the-master-of-ballantrae": {
+  "bytes": 1847350,
+  "chapters": 15,
+  "date": "2026-12-28",
+  "fingerprint": "e2bf2e88ae05f8b4",
+  "rel": "robert-louis-stevenson/the-master-of-ballantrae",
+  "review": true,
+  "tag": "robert-louis-stevenson-the-master-of-ballantrae-v1"
  },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
