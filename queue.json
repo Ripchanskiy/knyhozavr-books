@@ -9,30 +9,25 @@
    "percent": 68
   },
   {
-   "id": "ralph-waldo-emerson-essays",
-   "title": "Essays",
-   "author": "Ralph Waldo Emerson",
-   "percent": 89
-  },
-  {
    "id": "ralph-waldo-emerson-representative-men",
    "title": "Representative Men",
    "author": "Ralph Waldo Emerson",
-   "percent": 24
+   "percent": 51
   },
   {
    "id": "ray-bradbury-short-fiction",
    "title": "Short Fiction",
    "author": "Ray Bradbury",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 5
+  },
   {
    "id": "rene-descartes-philosophical-works-john-veitch",
    "title": "Philosophical Works",
-   "author": "René Descartes"
-  },
+   "author": "René Descartes",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "richard-brinsley-sheridan-the-school-for-scandal",
    "title": "The School for Scandal",
@@ -177,8 +172,13 @@
    "id": "romain-rolland-clerambault-katherine-miller",
    "title": "Clerambault",
    "author": "Romain Rolland"
+  },
+  {
+   "id": "romain-rolland-jean-christophe-gilbert-cannan",
+   "title": "Jean-Christophe",
+   "author": "Romain Rolland"
   }
  ],
- "waiting": 97,
- "generated_at": "2026-12-28T08:45:45+00:00"
+ "waiting": 96,
+ "generated_at": "2026-12-28T08:53:31+00:00"
 }
