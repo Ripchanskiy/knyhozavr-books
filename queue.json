@@ -6,33 +6,28 @@
    "id": "romain-rolland-jean-christophe-gilbert-cannan",
    "title": "Jean-Christophe",
    "author": "Romain Rolland",
-   "percent": 91
-  },
-  {
-   "id": "rudyard-kipling-kim",
-   "title": "Kim",
-   "author": "Rudyard Kipling",
-   "percent": 89
+   "percent": 95
   },
   {
    "id": "rufus-king-murder-by-the-clock",
    "title": "Murder by the Clock",
    "author": "Rufus King",
-   "percent": 77
+   "percent": 92
   },
   {
    "id": "s-fowler-wright-the-world-below",
    "title": "The World Below",
    "author": "S. Fowler Wright",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 19
+  },
   {
    "id": "s-m-mitra-hindu-tales-from-the-sanskrit",
    "title": "Hindu Tales from the Sanskrit",
-   "author": "S. M. Mitra"
-  },
+   "author": "S. M. Mitra",
+   "percent": 4
+  }
+ ],
+ "next": [
   {
    "id": "s-s-van-dine-the-benson-murder-case",
    "title": "The Benson Murder Case",
@@ -177,8 +172,13 @@
    "id": "stanley-g-weinbaum-the-dark-other",
    "title": "The Dark Other",
    "author": "Stanley G. Weinbaum"
+  },
+  {
+   "id": "stella-benson-the-faraway-bride",
+   "title": "The Faraway Bride",
+   "author": "Stella Benson"
   }
  ],
- "waiting": 54,
- "generated_at": "2026-12-29T07:17:48+00:00"
+ "waiting": 53,
+ "generated_at": "2026-12-29T07:34:29+00:00"
 }
