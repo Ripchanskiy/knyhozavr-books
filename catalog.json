@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-29T18:57:38+00:00",
+ "generated_at": "2026-12-29T19:35:58+00:00",
  "books": [
+  {
+   "id": "siegfried-sassoon-memoirs-of-an-infantry-officer",
+   "version": 1,
+   "tag": "siegfried-sassoon-memoirs-of-an-infantry-officer-v1",
+   "fingerprint": "f4ef27e4b05ed677",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/siegfried-sassoon-memoirs-of-an-infantry-officer-v1",
+   "date": "2026-12-29T19:35:57Z",
+   "title": "Спогади піхотного офіцера",
+   "author": "Зіґфрід Сассун",
+   "original": "Siegfried Sassoon. Memoirs of an Infantry Officer",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [],
+   "source": "https://standardebooks.org/ebooks/siegfried-sassoon/memoirs-of-an-infantry-officer",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/siegfried-sassoon-memoirs-of-an-infantry-officer-v1/siegfried-sassoon-memoirs-of-an-infantry-officer.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "siegfried-sassoon-memoirs-of-an-infantry-officer.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/siegfried-sassoon-memoirs-of-an-infantry-officer-v1/siegfried-sassoon-memoirs-of-an-infantry-officer.uk.epub",
+     "size": 683220
+    },
+    {
+     "ext": "md",
+     "name": "siegfried-sassoon-memoirs-of-an-infantry-officer.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/siegfried-sassoon-memoirs-of-an-infantry-officer-v1/siegfried-sassoon-memoirs-of-an-infantry-officer.uk.md",
+     "size": 827490
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У «Спогадах мисливця на лисиць» ми знайомимося з Джорджем Шерстоном, юнаком, який дорослішає в ідилічній англійській провінції незадовго до того, як Велика війна прокотиться Європою. Книга завершується його вступом до лав Єгерського полку, а «Спогади піхотного офіцера» починаються з його перебування в окопах Франції.",
+    "Ми стежимо за Шерстоном, коли його переводять до Армійської школи, потім знову в окопи, а далі — на битву на Соммі. На Соммі його поранено, і поки він одужує, психологічний тягар війни, що накопичувався в ньому, нарешті призводить до зриву і змушує його схилитися до пацифізму.",
+    "Джордж Шерстон — це літературне альтер-его Зігфріда Сассуна. Цей роман-а-клеф, як і серія про Джорджа Шерстона в цілому, є художньою розповіддю про реальне життя та досвід Сассуна під час Великої війни. Кілька реальних людей зображено під псевдонімами, як-от солдат Девід Кромлех для Роберта Ґрейвза та Дік Тілтвуд для Девіда Катберта Томаса, людини, яка згодом стала об’єктом деяких воєнних віршів як Сассуна, так і Ґрейвза.",
+    "Мемуари мали величезний успіх, продавшись у більшій кількості примірників, ніж навіть попередня книга серії, і забезпечивши Сассуну місце серед провідних літературних голосів Першої світової війни."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "siegfried-sassoon-memoirs-of-a-foxhunting-man",
    "version": 1,
@@ -43006,49 +43049,6 @@
    "description": [
     "Теодор Ґамбріл-молодший набрид собі як учитель і вирішує спробувати себе в ролі винахідника пневматичних штанів. Розробка та маркетинг цих штанів відбувається на тлі його спроб знайти кохання, а також на тлі пошуків сенсу життя його друзями та знайомими, які вважають, що живуть у безглуздому світі.",
     "Олдос Гакслі, хоча сьогодні найбільше відомий своїм знаковим твором «Прекрасний новий світ», здобув славу в 1920-х роках як автор соціальних сатир, як-от цей, його другий роман. Книгу засуджували свого часу за відверте зображення сексуальності та подружньої зради — її навіть заборонили в Австралії, — але комічна нестабільність її персонажів після суспільного зламу, спричиненого Першою світовою війною, й досі знаходить відгук у читачів."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "alan-sullivan-the-jade-god",
-   "version": 1,
-   "tag": "alan-sullivan-the-jade-god-v1",
-   "fingerprint": "5d6001a4a444c3dc",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/alan-sullivan-the-jade-god-v1",
-   "date": "2026-12-01T20:07:33Z",
-   "title": "Нефритовий бог",
-   "author": "Алан Салліван",
-   "original": "Alan Sullivan. The Jade God",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Детектив"
-   ],
-   "source": "https://standardebooks.org/ebooks/alan-sullivan/the-jade-god",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alan-sullivan-the-jade-god-v1/alan-sullivan-the-jade-god.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "alan-sullivan-the-jade-god.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alan-sullivan-the-jade-god-v1/alan-sullivan-the-jade-god.uk.epub",
-     "size": 591650
-    },
-    {
-     "ext": "md",
-     "name": "alan-sullivan-the-jade-god.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alan-sullivan-the-jade-god-v1/alan-sullivan-the-jade-god.uk.md",
-     "size": 701567
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Письменник Джек Деррік і його сестра Едіт переїжджають у підозріло дешевий заміський маєток. Вони швидко з’ясовують причину своєї удачі — два роки тому в кабінеті сталося нерозкрите вбивство. Джек надзвичайно чутливий і відчуває, що і будинок, і покійний колишній власник спілкуються з ним. Але з якою метою?",
-    "Алан Салліван став лауреатом премії генерал-губернатора Канади за англомовну художню літературу в 1941 році за свій роман «Троє прийшли до Віль-Марі». У романі «Нефритовий бог» він поєднує детектив, містику та романтику, щоб створити моторошну, але зрештою підбадьорливу історію про одержимість, яка пішла не так."
    ],
    "description_lang": "uk"
   },
