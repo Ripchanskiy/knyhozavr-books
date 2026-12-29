@@ -314,15 +314,6 @@
   "review": true,
   "tag": "anthony-hope-the-prisoner-of-zenda-v1"
  },
- "anthony-trollope-barchester-towers": {
-  "bytes": 4870189,
-  "chapters": 53,
-  "date": "2026-12-01",
-  "fingerprint": "b2e49f047d917641",
-  "rel": "anthony-trollope/barchester-towers",
-  "review": true,
-  "tag": "anthony-trollope-barchester-towers-v1"
- },
  "anthony-trollope-can-you-forgive-her": {
   "bytes": 7491867,
   "chapters": 80,
@@ -8881,6 +8872,15 @@
   "rel": "sigrid-undset/jenny",
   "review": true,
   "tag": "sigrid-undset-jenny-w-emme-v1"
+ },
+ "sigrid-undset-the-bridal-wreath-charles-archer-j": {
+  "bytes": 2469608,
+  "chapters": 23,
+  "date": "2026-12-29",
+  "fingerprint": "10bee3223a58af10",
+  "rel": "sigrid-undset/the-bridal-wreath",
+  "review": true,
+  "tag": "sigrid-undset-the-bridal-wreath-charles-archer-j-v1"
  },
  "walter-pater-marius-the-epicurean": {
   "bytes": 2665715,
