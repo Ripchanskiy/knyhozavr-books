@@ -6,25 +6,25 @@
    "id": "samuel-pepys-the-diary",
    "title": "The Diary",
    "author": "Samuel Pepys",
-   "percent": 88
+   "percent": 99
   },
   {
    "id": "samuel-richardson-clarissa",
    "title": "Clarissa",
    "author": "Samuel Richardson",
-   "percent": 66
+   "percent": 72
   },
   {
    "id": "sigrid-undset-the-bridal-wreath-charles-archer-j",
    "title": "The Bridal Wreath",
    "author": "Sigrid Undset",
-   "percent": 20
+   "percent": 71
   },
   {
    "id": "sinclair-lewis-arrowsmith",
    "title": "Arrowsmith",
    "author": "Sinclair Lewis",
-   "percent": 0
+   "percent": 34
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 111,
- "generated_at": "2026-12-29T22:05:10+00:00"
+ "generated_at": "2026-12-29T23:06:23+00:00"
 }
