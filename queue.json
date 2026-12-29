@@ -6,25 +6,25 @@
    "id": "ring-lardner-short-fiction",
    "title": "Short Fiction",
    "author": "Ring Lardner",
-   "percent": 62
+   "percent": 72
   },
   {
    "id": "robert-sheckley-short-fiction",
    "title": "Short Fiction",
    "author": "Robert Sheckley",
-   "percent": 65
+   "percent": 97
   },
   {
    "id": "rolf-boldrewood-robbery-under-arms",
    "title": "Robbery Under Arms",
    "author": "Rolf Boldrewood",
-   "percent": 56
+   "percent": 92
   },
   {
    "id": "romain-rolland-jean-christophe-gilbert-cannan",
    "title": "Jean-Christophe",
    "author": "Romain Rolland",
-   "percent": 0
+   "percent": 14
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 66,
- "generated_at": "2026-12-29T00:01:05+00:00"
+ "generated_at": "2026-12-29T01:05:46+00:00"
 }
