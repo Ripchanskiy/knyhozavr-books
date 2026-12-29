@@ -6,33 +6,28 @@
    "id": "saki-short-fiction",
    "title": "Short Fiction",
    "author": "Saki",
-   "percent": 40
-  },
-  {
-   "id": "samuel-butler-erewhon",
-   "title": "Erewhon",
-   "author": "Samuel Butler",
-   "percent": 68
+   "percent": 46
   },
   {
    "id": "samuel-butler-erewhon-revisited",
    "title": "Erewhon Revisited",
    "author": "Samuel Butler",
-   "percent": 27
+   "percent": 46
   },
   {
    "id": "samuel-johnson-the-history-of-rasselas-prince-of",
    "title": "The History of Rasselas, Prince of Abyssinia",
    "author": "Samuel Johnson",
-   "percent": 4
-  }
- ],
- "next": [
+   "percent": 48
+  },
   {
    "id": "samuel-pepys-the-diary",
    "title": "The Diary",
-   "author": "Samuel Pepys"
-  },
+   "author": "Samuel Pepys",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "samuel-r-delany-the-jewels-of-aptor",
    "title": "The Jewels of Aptor",
@@ -177,8 +172,13 @@
    "id": "thea-von-harbou-metropolis-the-readers-library",
    "title": "Metropolis",
    "author": "Thea von Harbou"
+  },
+  {
+   "id": "theodore-dreiser-the-financier",
+   "title": "The Financier",
+   "author": "Theodore Dreiser"
   }
  ],
- "waiting": 77,
- "generated_at": "2026-12-29T10:33:34+00:00"
+ "waiting": 76,
+ "generated_at": "2026-12-29T10:47:14+00:00"
 }
