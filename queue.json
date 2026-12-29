@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "s-s-van-dine-the-canary-murder-case",
-   "title": "The Canary Murder Case",
-   "author": "S. S. Van Dine",
-   "percent": 98
-  },
-  {
    "id": "s-s-van-dine-the-greene-murder-case",
    "title": "The Greene Murder Case",
    "author": "S. S. Van Dine",
-   "percent": 83
+   "percent": 85
   },
   {
    "id": "saki-short-fiction",
    "title": "Short Fiction",
    "author": "Saki",
-   "percent": 29
+   "percent": 31
   },
   {
    "id": "samuel-butler-erewhon",
    "title": "Erewhon",
    "author": "Samuel Butler",
-   "percent": 3
-  }
- ],
- "next": [
+   "percent": 10
+  },
   {
    "id": "samuel-butler-erewhon-revisited",
    "title": "Erewhon Revisited",
-   "author": "Samuel Butler"
-  },
+   "author": "Samuel Butler",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "samuel-johnson-the-history-of-rasselas-prince-of",
    "title": "The History of Rasselas, Prince of Abyssinia",
@@ -177,8 +172,13 @@
    "id": "sylvia-townsend-warner-lolly-willowes",
    "title": "Lolly Willowes",
    "author": "Sylvia Townsend Warner"
+  },
+  {
+   "id": "tanizaki-junichiro-short-fiction-various-transla",
+   "title": "Short Fiction",
+   "author": "Tanizaki Jun’ichirō"
   }
  ],
- "waiting": 48,
- "generated_at": "2026-12-29T10:05:48+00:00"
+ "waiting": 78,
+ "generated_at": "2026-12-29T10:09:04+00:00"
 }
