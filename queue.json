@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "s-s-van-dine-the-benson-murder-case",
-   "title": "The Benson Murder Case",
-   "author": "S. S. Van Dine",
-   "percent": 94
-  },
-  {
    "id": "s-s-van-dine-the-canary-murder-case",
    "title": "The Canary Murder Case",
    "author": "S. S. Van Dine",
-   "percent": 91
+   "percent": 98
   },
   {
    "id": "s-s-van-dine-the-greene-murder-case",
    "title": "The Greene Murder Case",
    "author": "S. S. Van Dine",
-   "percent": 76
+   "percent": 83
   },
   {
    "id": "saki-short-fiction",
    "title": "Short Fiction",
    "author": "Saki",
-   "percent": 25
-  }
- ],
- "next": [
+   "percent": 29
+  },
   {
    "id": "samuel-butler-erewhon",
    "title": "Erewhon",
-   "author": "Samuel Butler"
-  },
+   "author": "Samuel Butler",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "samuel-butler-erewhon-revisited",
    "title": "Erewhon Revisited",
@@ -177,8 +172,13 @@
    "id": "susanna-haswell-rowson-charlotte-temple",
    "title": "Charlotte Temple",
    "author": "Susanna Haswell Rowson"
+  },
+  {
+   "id": "sylvia-townsend-warner-lolly-willowes",
+   "title": "Lolly Willowes",
+   "author": "Sylvia Townsend Warner"
   }
  ],
- "waiting": 49,
- "generated_at": "2026-12-29T09:55:59+00:00"
+ "waiting": 48,
+ "generated_at": "2026-12-29T10:05:48+00:00"
 }
