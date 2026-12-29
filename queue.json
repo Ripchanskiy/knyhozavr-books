@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "s-fowler-wright-the-world-below",
-   "title": "The World Below",
-   "author": "S. Fowler Wright",
-   "percent": 45
-  },
-  {
    "id": "s-s-van-dine-the-benson-murder-case",
    "title": "The Benson Murder Case",
    "author": "S. S. Van Dine",
-   "percent": 12
+   "percent": 49
   },
   {
    "id": "s-s-van-dine-the-canary-murder-case",
    "title": "The Canary Murder Case",
    "author": "S. S. Van Dine",
-   "percent": 2
+   "percent": 42
   },
   {
    "id": "s-s-van-dine-the-greene-murder-case",
    "title": "The Greene Murder Case",
    "author": "S. S. Van Dine",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 35
+  },
   {
    "id": "saki-short-fiction",
    "title": "Short Fiction",
-   "author": "Saki"
-  },
+   "author": "Saki",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "samuel-butler-erewhon",
    "title": "Erewhon",
@@ -177,8 +172,13 @@
    "id": "suetonius-the-lives-of-the-caesars-j-c-rolfe",
    "title": "The Lives of the Caesars",
    "author": "Suetonius"
+  },
+  {
+   "id": "susanna-haswell-rowson-charlotte-temple",
+   "title": "Charlotte Temple",
+   "author": "Susanna Haswell Rowson"
   }
  ],
- "waiting": 50,
- "generated_at": "2026-12-29T08:00:08+00:00"
+ "waiting": 49,
+ "generated_at": "2026-12-29T08:52:31+00:00"
 }
