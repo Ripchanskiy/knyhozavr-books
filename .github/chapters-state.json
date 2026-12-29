@@ -917,15 +917,6 @@
   "review": true,
   "tag": "ben-jonson-the-alchemist-v1"
  },
- "benito-perez-galdos-trafalgar-clara-bell": {
-  "bytes": 1411021,
-  "chapters": 17,
-  "date": "2026-11-29",
-  "fingerprint": "b57e627d3d24447e",
-  "rel": "benito-perez-galdos/trafalgar",
-  "review": true,
-  "tag": "benito-perez-galdos-trafalgar-clara-bell-v1"
- },
  "benjamin-disraeli-sybil": {
   "bytes": 4991482,
   "chapters": 73,
@@ -1087,15 +1078,6 @@
   "rel": "camille-flammarion/omega",
   "review": true,
   "tag": "camille-flammarion-omega-j-b-walker-v1"
- },
- "captain-charles-johnson-a-general-history-of-the": {
-  "bytes": 2740539,
-  "chapters": 22,
-  "date": "2026-11-29",
-  "fingerprint": "333a68aacc0493b7",
-  "rel": "captain-charles-johnson/a-general-history-of-the-pirates",
-  "review": true,
-  "tag": "captain-charles-johnson-a-general-history-of-the-v1"
  },
  "carey-rockwell-stand-by-for-mars": {
   "bytes": 1727232,
@@ -8845,6 +8827,15 @@
   "rel": "s-s-van-dine/the-canary-murder-case",
   "review": true,
   "tag": "s-s-van-dine-the-canary-murder-case-v1"
+ },
+ "s-s-van-dine-the-greene-murder-case": {
+  "bytes": 2577032,
+  "chapters": 28,
+  "date": "2026-12-29",
+  "fingerprint": "f49718a90a3afc92",
+  "rel": "s-s-van-dine/the-greene-murder-case",
+  "review": true,
+  "tag": "s-s-van-dine-the-greene-murder-case-v1"
  },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
