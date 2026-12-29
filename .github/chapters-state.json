@@ -8837,6 +8837,15 @@
   "review": true,
   "tag": "s-s-van-dine-the-benson-murder-case-v1"
  },
+ "s-s-van-dine-the-canary-murder-case": {
+  "bytes": 2556468,
+  "chapters": 33,
+  "date": "2026-12-29",
+  "fingerprint": "c325e54481e96d0d",
+  "rel": "s-s-van-dine/the-canary-murder-case",
+  "review": true,
+  "tag": "s-s-van-dine-the-canary-murder-case-v1"
+ },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
   "chapters": 13,
