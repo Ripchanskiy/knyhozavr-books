@@ -6,25 +6,25 @@
    "id": "s-s-van-dine-the-benson-murder-case",
    "title": "The Benson Murder Case",
    "author": "S. S. Van Dine",
-   "percent": 49
+   "percent": 94
   },
   {
    "id": "s-s-van-dine-the-canary-murder-case",
    "title": "The Canary Murder Case",
    "author": "S. S. Van Dine",
-   "percent": 42
+   "percent": 91
   },
   {
    "id": "s-s-van-dine-the-greene-murder-case",
    "title": "The Greene Murder Case",
    "author": "S. S. Van Dine",
-   "percent": 35
+   "percent": 76
   },
   {
    "id": "saki-short-fiction",
    "title": "Short Fiction",
    "author": "Saki",
-   "percent": 0
+   "percent": 25
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 49,
- "generated_at": "2026-12-29T08:52:31+00:00"
+ "generated_at": "2026-12-29T09:55:59+00:00"
 }
