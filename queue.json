@@ -6,33 +6,28 @@
    "id": "romain-rolland-jean-christophe-gilbert-cannan",
    "title": "Jean-Christophe",
    "author": "Romain Rolland",
-   "percent": 56
-  },
-  {
-   "id": "rose-wilder-lane-diverging-roads",
-   "title": "Diverging Roads",
-   "author": "Rose Wilder Lane",
-   "percent": 85
+   "percent": 59
   },
   {
    "id": "roswitha-of-gandersheim-plays-christopher-st-joh",
    "title": "Plays",
    "author": "Roswitha of Gandersheim",
-   "percent": 54
+   "percent": 70
   },
   {
    "id": "rudolph-fisher-the-walls-of-jericho",
    "title": "The Walls of Jericho",
    "author": "Rudolph Fisher",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 17
+  },
   {
    "id": "rudyard-kipling-captains-courageous",
    "title": "Captains Courageous",
-   "author": "Rudyard Kipling"
-  },
+   "author": "Rudyard Kipling",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "rudyard-kipling-kim",
    "title": "Kim",
@@ -177,8 +172,13 @@
    "id": "sinclair-lewis-dodsworth",
    "title": "Dodsworth",
    "author": "Sinclair Lewis"
+  },
+  {
+   "id": "sinclair-lewis-elmer-gantry",
+   "title": "Elmer Gantry",
+   "author": "Sinclair Lewis"
   }
  ],
- "waiting": 59,
- "generated_at": "2026-12-29T04:28:31+00:00"
+ "waiting": 58,
+ "generated_at": "2026-12-29T04:42:45+00:00"
 }
