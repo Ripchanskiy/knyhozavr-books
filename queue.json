@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "samuel-pepys-the-diary",
-   "title": "The Diary",
-   "author": "Samuel Pepys",
-   "percent": 99
-  },
-  {
    "id": "samuel-richardson-clarissa",
    "title": "Clarissa",
    "author": "Samuel Richardson",
-   "percent": 72
+   "percent": 73
   },
   {
    "id": "sigrid-undset-the-bridal-wreath-charles-archer-j",
    "title": "The Bridal Wreath",
    "author": "Sigrid Undset",
-   "percent": 71
+   "percent": 80
   },
   {
    "id": "sinclair-lewis-arrowsmith",
    "title": "Arrowsmith",
    "author": "Sinclair Lewis",
-   "percent": 34
-  }
- ],
- "next": [
+   "percent": 39
+  },
   {
    "id": "sinclair-lewis-babbitt",
    "title": "Babbitt",
-   "author": "Sinclair Lewis"
-  },
+   "author": "Sinclair Lewis",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "sinclair-lewis-dodsworth",
    "title": "Dodsworth",
@@ -177,8 +172,13 @@
    "id": "thomas-hardy-the-return-of-the-native",
    "title": "The Return of the Native",
    "author": "Thomas Hardy"
+  },
+  {
+   "id": "thomas-hardy-the-woodlanders",
+   "title": "The Woodlanders",
+   "author": "Thomas Hardy"
   }
  ],
- "waiting": 111,
- "generated_at": "2026-12-29T23:06:23+00:00"
+ "waiting": 110,
+ "generated_at": "2026-12-29T23:16:25+00:00"
 }
