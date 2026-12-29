@@ -8846,6 +8846,15 @@
   "review": true,
   "tag": "samuel-butler-erewhon-v1"
  },
+ "samuel-butler-erewhon-revisited": {
+  "bytes": 2304375,
+  "chapters": 29,
+  "date": "2026-12-29",
+  "fingerprint": "bf8a74cac4bdc6ba",
+  "rel": "samuel-butler/erewhon-revisited",
+  "review": true,
+  "tag": "samuel-butler-erewhon-revisited-v1"
+ },
  "samuel-johnson-the-history-of-rasselas-prince-of": {
   "bytes": 2375688,
   "chapters": 50,
@@ -8854,15 +8863,6 @@
   "rel": "samuel-johnson/the-history-of-rasselas-prince-of-abyssinia",
   "review": true,
   "tag": "samuel-johnson-the-history-of-rasselas-prince-of-v1"
- },
- "wallace-thurman-the-blacker-the-berry": {
-  "bytes": 1043213,
-  "chapters": 5,
-  "date": "2026-11-29",
-  "fingerprint": "59b43d53494f8058",
-  "rel": "wallace-thurman/the-blacker-the-berry",
-  "review": true,
-  "tag": "wallace-thurman-the-blacker-the-berry-v1"
  },
  "walter-pater-marius-the-epicurean": {
   "bytes": 2665715,
