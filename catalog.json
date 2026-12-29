@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-29T10:08:42+00:00",
+ "generated_at": "2026-12-29T10:33:07+00:00",
  "books": [
+  {
+   "id": "s-s-van-dine-the-greene-murder-case",
+   "version": 1,
+   "tag": "s-s-van-dine-the-greene-murder-case-v1",
+   "fingerprint": "f49718a90a3afc92",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/s-s-van-dine-the-greene-murder-case-v1",
+   "date": "2026-12-29T10:33:06Z",
+   "title": "Справа про вбивство Ґріна",
+   "author": "С. С. Ван Дайн",
+   "original": "S. S. Van Dine. The Greene Murder Case",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/s-s-van-dine/the-greene-murder-case",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/s-s-van-dine-the-greene-murder-case-v1/s-s-van-dine-the-greene-murder-case.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "s-s-van-dine-the-greene-murder-case.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/s-s-van-dine-the-greene-murder-case-v1/s-s-van-dine-the-greene-murder-case.uk.epub",
+     "size": 1208348
+    },
+    {
+     "ext": "md",
+     "name": "s-s-van-dine-the-greene-murder-case.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/s-s-van-dine-the-greene-murder-case-v1/s-s-van-dine-the-greene-murder-case.uk.md",
+     "size": 942823
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Філо Венс, сноб-колекціонер творів мистецтва, що став детективом-аматором, зацікавився розстрілом двох членів родини Ґрін. Спочатку це вважали невдалим пограбуванням, але ретельний огляд виявив, що вбивства були ретельно сплановані, а злочинець залишається невловимим. Поки Венс і поліція Нью-Йорка намагаються навести лад у маєтку Ґрін, замахи на вбивство тривають невпинно.",
+    "«Зелена справа про вбивство» — третя книга серії про Філо Венса, яка повертає нас до готичних витоків детективного жанру. Мелодраматичний акторський склад, замкнений разом у похмурому маєтку й поступово зменшується в кількості, створює майже вікторіанський настрій. Проте розслідування йде за усталеною траєкторією С. С. Ван Дайна, з безліччю підказок для Філо Венса (і читача), які потрібно перебрати, щоб розкрити правду."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "s-s-van-dine-the-canary-murder-case",
    "version": 1,
@@ -43246,51 +43289,6 @@
    "description_lang": "uk"
   },
   {
-   "id": "benito-perez-galdos-trafalgar-clara-bell",
-   "version": 1,
-   "tag": "benito-perez-galdos-trafalgar-clara-bell-v1",
-   "fingerprint": "b57e627d3d24447e",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/benito-perez-galdos-trafalgar-clara-bell-v1",
-   "date": "2026-11-29T06:57:54Z",
-   "title": "Трафальгар",
-   "author": "Беніто Перес Ґальдос",
-   "original": "Benito Pérez Galdós. Trafalgar",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Художня проза"
-   ],
-   "source": "https://standardebooks.org/ebooks/benito-perez-galdos/trafalgar/clara-bell",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/benito-perez-galdos-trafalgar-clara-bell-v1/benito-perez-galdos-trafalgar-clara-bell.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "benito-perez-galdos-trafalgar-clara-bell.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/benito-perez-galdos-trafalgar-clara-bell-v1/benito-perez-galdos-trafalgar-clara-bell.uk.epub",
-     "size": 801102
-    },
-    {
-     "ext": "md",
-     "name": "benito-perez-galdos-trafalgar-clara-bell.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/benito-perez-galdos-trafalgar-clara-bell-v1/benito-perez-galdos-trafalgar-clara-bell.uk.md",
-     "size": 525306
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Габріель де Араселі — молодий сирота, що живе в Кадісі, Іспанія. Його опікуни, відставний морський офіцер та його дружина, пильно стежать за ним, аж поки до них у гості не приходить старий приятель по флоту, щоб розповісти про велику майбутню битву між Англією з одного боку та Францією і Іспанією, що об’єдналися, з іншого.",
-    "Господар Габріеля збуджений спогадами про зухвальство та пригоди, і, коли його дружина, яка не схвалює цього, зайнята іншим, крадькома вирушає з Габріелем на борт «Сантісіми Тринідад» — тоді найбільшого лінкора у світі, — щоб поплисти й покрити себе славою.",
-    "Бій, свідками якого вони стають згодом, увійде в історію як Трафальгарська битва, одна з найбільших морських перемог Англії та одна з найтрагічніших поразок Іспанії, остання лаврова гілка на короні легенди про Гораціо Нельсона.",
-    "Ґальдос написав цей роман, перший у тому, що згодом стане його багатотомною серією «Національні епізоди», з огляду на реалізм і правдоподібність. Він брав інтерв’ю в учасника битви та провів значні дослідження, щоб його історія була якомога більш історично точною, наскільки дозволяла її художня рамка. Роман мав величезний успіх і став наріжним каменем жанру історичного реалізму."
-   ],
-   "description_lang": "uk"
-  },
-  {
    "id": "w-e-b-du-bois-darkwater",
    "version": 1,
    "tag": "w-e-b-du-bois-darkwater-v1",
@@ -43330,51 +43328,6 @@
    "description": [
     "У праці «Душі чорношкірих людей» соціолог В. Е. Б. Дюбуа ввів поняття «завіси» — відокремлення внутрішнього світу чорношкірих американців від їхніх білих співвітчизників. «Темні води: голоси з-за завіси» — це збірка есе, віршів і короткої прози, яка намагається дати багатогранний погляд за завісу на життя чорношкірих американців і висловити їхні часто ігноровані проблеми.",
     "Написана після Першої світової війни, сімнадцять років по тому, як з’явилися «Душі чорношкірих людей», і в час, коли расова напруга була закріплена в сумнозвісних законах Джима Кроу, ця праця торкається широкого кола тем — від філософських до конкретних. Головний меседж Дюбуа — прагнення до рівності. Він рішуче виступає проти колоніалізму, надмірного матеріалізму та законів Джима Кроу, а також розмірковує про те, що лише належна освіта та загальне виборче право можуть закласти основу для більш справедливого суспільства. Унікальне поєднання різних стилів письма яскраво передає як його розчарування, так і віру в можливість майбутнього, в якому люди всіх кольорів шкіри житимуть на рівних."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "captain-charles-johnson-a-general-history-of-the",
-   "version": 1,
-   "tag": "captain-charles-johnson-a-general-history-of-the-v1",
-   "fingerprint": "333a68aacc0493b7",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/captain-charles-johnson-a-general-history-of-the-v1",
-   "date": "2026-11-29T06:56:34Z",
-   "title": "Загальна історія піратів",
-   "author": "Капітан Чарльз Джонсон",
-   "original": "Captain Charles Johnson. A General History of the Pirates",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Пригоди"
-   ],
-   "source": "https://standardebooks.org/ebooks/captain-charles-johnson/a-general-history-of-the-pirates",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/captain-charles-johnson-a-general-history-of-the-v1/captain-charles-johnson-a-general-history-of-the.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "captain-charles-johnson-a-general-history-of-the.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/captain-charles-johnson-a-general-history-of-the-v1/captain-charles-johnson-a-general-history-of-the.uk.epub",
-     "size": 1127765
-    },
-    {
-     "ext": "md",
-     "name": "captain-charles-johnson-a-general-history-of-the.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/captain-charles-johnson-a-general-history-of-the-v1/captain-charles-johnson-a-general-history-of-the.uk.md",
-     "size": 1215754
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "За часів Золотої доби піратства письменник, який називав себе «капітаном» Чарльзом Джонсоном, познайомив лондонських читачів із мешканцями дикого світу, що лежав за межами їхніх берегів. Ці пірати оселилися в уяві читачів, де вони й досі є невід’ємною частиною популярної культури.",
-    "Особливо відгукується історія піратів в американських читачів, адже те, що згодом стало диким Заходом Америки, почалося з піратського східного узбережжя колоніальних часів. Коли революціонери зібралися у Філадельфії, щоб заснувати континентальну республіку, вони пам’ятали про Піратську Республіку, засновану вісімдесят років раніше в Нассау та її спробу самоврядування, корабельної демократії й непокори імперії. Коли Ґрант прибув до Вірджинії, щоб повернути тринадцять штатів-відступників до республіки, він згадав про прибуття Вудса Роджерса на Багами, щоб повернути ці острови до імперії. Спадщина трикутної торгівлі, на яку полювали й від якої залежали ці пірати, продовжує відігравати свою роль в історії нації.",
-    "Для сучасних йому читачів піратство було серйозною справою, і ця книга описує їхні подвиги в журналістському дусі. Джонсон пише історію, але історію в теперішньому часі. Він робить редакційні зауваження, ділиться своїми особистими знаннями мореплавства та дає практичні поради як морським купцям, так і впливовим політикам. Він черпає історії з інтерв’ю з живими піратами, з публічних і юридичних документів, а також розвиває історичний контекст, застосовуючи власний соціальний аналіз. У деяких частинах він подає історії про людей як таблоїдна журналістика «з легким відтінком роману», переказуючи їх переважно тому, що вони цікаві.",
-    "І вони цікаві: нудьгуючий джентльмен і незграбний пірат Стіде Боннет, коли він беззбройний прибуває на битву розумів з досвідченим, жорстоким і багатожонним Едвардом Тічем; Тіч, який сказав про свою команду, що «якби він не вбивав час від часу когось із них, вони б забули, хто він такий»; скандальна піратська трійця Мері Рід, Енн Бонні та «Каліко» Джека Рекгема. До сьогодні, у незліченних творах, у різних медіа, пірати Джонсона та світ, у якому вони живуть, продовжують існувати."
    ],
    "description_lang": "uk"
   },
