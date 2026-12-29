@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-29T19:35:58+00:00",
+ "generated_at": "2026-12-29T19:37:45+00:00",
  "books": [
+  {
+   "id": "selma-lagerlof-short-fiction-various-translators",
+   "version": 1,
+   "tag": "selma-lagerlof-short-fiction-various-translators-v1",
+   "fingerprint": "07e9b860742d021a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/selma-lagerlof-short-fiction-various-translators-v1",
+   "date": "2026-12-29T19:37:45Z",
+   "title": "Коротка проза",
+   "author": "Сельма Лагерлеф",
+   "original": "Selma Lagerlöf. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Оповідання"
+   ],
+   "source": "https://standardebooks.org/ebooks/selma-lagerlof/short-fiction/various-translators",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/selma-lagerlof-short-fiction-various-translators-v1/selma-lagerlof-short-fiction-various-translators.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "selma-lagerlof-short-fiction-various-translators.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/selma-lagerlof-short-fiction-various-translators-v1/selma-lagerlof-short-fiction-various-translators.uk.epub",
+     "size": 1200197
+    },
+    {
+     "ext": "md",
+     "name": "selma-lagerlof-short-fiction-various-translators.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/selma-lagerlof-short-fiction-various-translators-v1/selma-lagerlof-short-fiction-various-translators.uk.md",
+     "size": 2352532
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Сельма Лагерлеф була шведською письменницею, яка, починаючи з 1891 року з «Історії Ґьости Берлінґа», створила серію романів і оповідань, що невдовзі здобули як національне, так і міжнародне визнання. Це призвело до того, що вона отримала Нобелівську премію з літератури 1909 року «на знак визнання високого ідеалізму, яскравої уяви та духовного проникнення, що характеризують її твори», ставши першою жінкою, яка цього досягла. Вона з радістю писала як для дорослих, так і для дітей, але те саме відчуття романтичного захоплення духовними таємницями життя пронизує всю її творчість, часто пов’язану з її рідним краєм Вермланд у центральній Швеції.",
+    "Ця збірка об’єднує доступні переклади на англійську мову, що перебувають у суспільному надбанні, у хронологічному порядку їх першої публікації. Тематика різноманітна і включає шведські народні казки, біблійні легенди та історії про розбійників, королів і королев, рибалок і святих. Перекладали їх Полін Бенкрофт Флеч, Джессі Брохнер і Велма Свонстон Говард."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "siegfried-sassoon-memoirs-of-an-infantry-officer",
    "version": 1,
