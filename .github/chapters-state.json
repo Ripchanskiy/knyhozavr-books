@@ -8846,14 +8846,14 @@
   "review": true,
   "tag": "samuel-butler-erewhon-v1"
  },
- "w-e-b-du-bois-darkwater": {
-  "bytes": 1516548,
-  "chapters": 12,
-  "date": "2026-11-29",
-  "fingerprint": "665f5aa0d3e13c6a",
-  "rel": "w-e-b-du-bois/darkwater",
+ "samuel-johnson-the-history-of-rasselas-prince-of": {
+  "bytes": 2375688,
+  "chapters": 50,
+  "date": "2026-12-29",
+  "fingerprint": "0a792438ca88b2bc",
+  "rel": "samuel-johnson/the-history-of-rasselas-prince-of-abyssinia",
   "review": true,
-  "tag": "w-e-b-du-bois-darkwater-v1"
+  "tag": "samuel-johnson-the-history-of-rasselas-prince-of-v1"
  },
  "wallace-thurman-the-blacker-the-berry": {
   "bytes": 1043213,
