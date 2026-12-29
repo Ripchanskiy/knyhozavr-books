@@ -8846,6 +8846,15 @@
   "review": true,
   "tag": "sax-rohmer-the-insidious-dr-fu-manchu-v1"
  },
+ "selma-lagerlof-short-fiction-various-translators": {
+  "bytes": 5584649,
+  "chapters": 46,
+  "date": "2026-12-29",
+  "fingerprint": "07e9b860742d021a",
+  "rel": "selma-lagerlof/short-fiction",
+  "review": true,
+  "tag": "selma-lagerlof-short-fiction-various-translators-v1"
+ },
  "selma-lagerlof-the-emperor-of-portugallia-velma": {
   "bytes": 2524128,
   "chapters": 46,
