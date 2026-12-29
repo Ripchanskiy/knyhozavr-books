@@ -1,13 +1,4 @@
 {
- "agatha-christie-the-secret-adversary": {
-  "bytes": 2273877,
-  "chapters": 29,
-  "date": "2026-11-30",
-  "fingerprint": "29099936af2b7f2c",
-  "rel": "agatha-christie/the-secret-adversary",
-  "review": true,
-  "tag": "agatha-christie-the-secret-adversary-v1"
- },
  "agatha-christie-the-secret-of-chimneys": {
   "bytes": 2353272,
   "chapters": 31,
@@ -8872,6 +8863,15 @@
   "rel": "samuel-r-delany/the-jewels-of-aptor",
   "review": true,
   "tag": "samuel-r-delany-the-jewels-of-aptor-v1"
+ },
+ "sarah-orne-jewett-the-country-of-the-pointed-fir": {
+  "bytes": 1370913,
+  "chapters": 21,
+  "date": "2026-12-29",
+  "fingerprint": "af0601340a424985",
+  "rel": "sarah-orne-jewett/the-country-of-the-pointed-firs",
+  "review": true,
+  "tag": "sarah-orne-jewett-the-country-of-the-pointed-fir-v1"
  },
  "walter-pater-marius-the-epicurean": {
   "bytes": 2665715,
