@@ -1,13 +1,4 @@
 {
- "agatha-christie-the-man-in-the-brown-suit": {
-  "bytes": 2481878,
-  "chapters": 37,
-  "date": "2026-11-29",
-  "fingerprint": "d8dc73995ffd88c7",
-  "rel": "agatha-christie/the-man-in-the-brown-suit",
-  "review": true,
-  "tag": "agatha-christie-the-man-in-the-brown-suit-v1"
- },
  "agatha-christie-the-murder-at-the-vicarage": {
   "bytes": 2276728,
   "chapters": 32,
@@ -8827,6 +8818,15 @@
   "rel": "rudyard-kipling/captains-courageous",
   "review": true,
   "tag": "rudyard-kipling-captains-courageous-v1"
+ },
+ "rudyard-kipling-kim": {
+  "bytes": 2248234,
+  "chapters": 16,
+  "date": "2026-12-29",
+  "fingerprint": "8ee56b550d712380",
+  "rel": "rudyard-kipling/kim",
+  "review": true,
+  "tag": "rudyard-kipling-kim-v1"
  },
  "russell-thorndike-doctor-syn": {
   "bytes": 2406630,
