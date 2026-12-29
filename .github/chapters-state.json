@@ -440,15 +440,6 @@
   "review": true,
   "tag": "anne-parrish-the-perennial-bachelor-v1"
  },
- "anonymous-gudrun-mary-pickering-nichols": {
-  "bytes": 2492161,
-  "chapters": 35,
-  "date": "2026-11-27",
-  "fingerprint": "8ae16af8a0cd869d",
-  "rel": "anonymous/gudrun",
-  "review": true,
-  "tag": "anonymous-gudrun-mary-pickering-nichols-v1"
- },
  "anonymous-the-nibelungenlied-alice-horton": {
   "bytes": 3075177,
   "chapters": 40,
@@ -8827,6 +8818,15 @@
   "rel": "robert-louis-stevenson/the-master-of-ballantrae",
   "review": true,
   "tag": "robert-louis-stevenson-the-master-of-ballantrae-v1"
+ },
+ "robert-sheckley-short-fiction": {
+  "bytes": 2250413,
+  "chapters": 19,
+  "date": "2026-12-29",
+  "fingerprint": "fa3e0f4b5909397a",
+  "rel": "robert-sheckley/short-fiction",
+  "review": true,
+  "tag": "robert-sheckley-short-fiction-v1"
  },
  "romain-rolland-clerambault-katherine-miller": {
   "bytes": 1545592,
