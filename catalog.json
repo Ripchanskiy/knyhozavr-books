@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-29T04:27:59+00:00",
+ "generated_at": "2026-12-29T04:42:24+00:00",
  "books": [
+  {
+   "id": "rose-wilder-lane-diverging-roads",
+   "version": 1,
+   "tag": "rose-wilder-lane-diverging-roads-v1",
+   "fingerprint": "1a4eb68582be59e2",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/rose-wilder-lane-diverging-roads-v1",
+   "date": "2026-12-29T04:42:24Z",
+   "title": "Роздоріжжя",
+   "author": "Роуз Вайлдер Лейн",
+   "original": "Rose Wilder Lane. Diverging Roads",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/rose-wilder-lane/diverging-roads",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/rose-wilder-lane-diverging-roads-v1/rose-wilder-lane-diverging-roads.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "rose-wilder-lane-diverging-roads.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/rose-wilder-lane-diverging-roads-v1/rose-wilder-lane-diverging-roads.uk.epub",
+     "size": 798297
+    },
+    {
+     "ext": "md",
+     "name": "rose-wilder-lane-diverging-roads.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/rose-wilder-lane-diverging-roads-v1/rose-wilder-lane-diverging-roads.uk.md",
+     "size": 806735
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Гелен закінчує середню школу і хоче покинути каліфорнійську ферму своїх батьків, де вони ледь зводять кінці з кінцями, щоб знайти роботу та заробляти на життя самостійно. Зі своїм сильним характером вона прагне незалежності. У неї є домовленість із молодим чоловіком, Полом, що вони колись одружаться, але він теж мусить поїхати з міста, щоб почати працювати. Гелен вважає, що якщо вона навчиться телеграфії та заробить трохи грошей, то зможе наблизити день, коли вона та Пол одружаться. Вона уявляє, як працюватиме з Полом у парі — чоловіком і дружиною, — але відразу стає зрозуміло, що Полу не подобається ідея працюючої дружини.",
+    "Коли Гелен починає прокладати собі шлях у житті, вона виявляє, що її бажання часто суперечать одне одному. Робота — це тяжка праця, але вона дає їй певну свободу. Вона намагається знайти задоволення в компанії своїх друзів, які відкидають консервативні обмеження того часу у великих містах, як-от Сан-Франциско. Її захоплює привабливий чоловік, Берт, який має власне уявлення про те, якою має бути жінка. Після швидкого одруження вони стикаються з фінансовими труднощами, і Гелен розуміє, що мусить самостійно виборювати свою незалежність. Гелен прагне шлюбу, дому та дітей, але влаштування життя заради цих речей завадить їй стати тією, ким вона насправді хоче бути.",
+    "Роуз Вайлдер Лейн була донькою письменниці Лори Інґаллс Вайлдер, а «Роздоріжжя» — її перший роман. Ця художня розповідь є відображенням її власного досвіду як телеграфістки, авторки рекламних і журнальних статей та продавчині землі на півночі Каліфорнії. Ми бачимо сади, нафтові концесії та злиденні фермерські ділянки навколо Тихоокеанського узбережжя на самому початку двадцятого століття."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "ring-lardner-short-fiction",
    "version": 1,
@@ -43379,49 +43423,6 @@
     "Попри свої досягнення, Франклін, здавалося, зберігав приземлену вдачу, віддаючи перевагу народним висловам і простій, прямій, чесній прозі — такій, що сяє в цій автобіографії.",
     "Сама автобіографія має довгу та складну історію публікацій. Франклін писав її з перервами між 1771 і 1790 роками, так і не встиг її завершити, не кажучи вже про те, щоб видати за життя. Вперше вона була опублікована як неякісний французький переклад непереглянутого видання рукопису, а потім як сильно зредаговане та неточне англійське видання, здійснене сином Франкліна, Вільямом Темплом Франкліном. У 1868 році Джон Біґелоу придбав оригінальну копію автобіографії та опублікував перше точне видання, на основі якого згодом було видано й це видання.",
     "Попри свою незавершеність, ця автобіографія є надзвичайно цікавим і захопливим поглядом на легендарне життя людини, яку дехто називає «першим американцем»."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "benito-perez-galdos-saragossa-minna-caroline-smi",
-   "version": 1,
-   "tag": "benito-perez-galdos-saragossa-minna-caroline-smi-v1",
-   "fingerprint": "fca9dc41666dab73",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/benito-perez-galdos-saragossa-minna-caroline-smi-v1",
-   "date": "2026-11-28T19:32:37Z",
-   "title": "Сарагоса",
-   "author": "Беніто Перес Ґальдос",
-   "original": "Benito Pérez Galdós. Saragossa",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Історичний роман"
-   ],
-   "source": "https://standardebooks.org/ebooks/benito-perez-galdos/saragossa/minna-caroline-smith",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/benito-perez-galdos-saragossa-minna-caroline-smi-v1/benito-perez-galdos-saragossa-minna-caroline-smi.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "benito-perez-galdos-saragossa-minna-caroline-smi.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/benito-perez-galdos-saragossa-minna-caroline-smi-v1/benito-perez-galdos-saragossa-minna-caroline-smi.uk.epub",
-     "size": 765157
-    },
-    {
-     "ext": "md",
-     "name": "benito-perez-galdos-saragossa-minna-caroline-smi.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/benito-perez-galdos-saragossa-minna-caroline-smi-v1/benito-perez-galdos-saragossa-minna-caroline-smi.uk.md",
-     "size": 645429
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Габріель де Араселі — молодий доброволець в іспанській армії, який прибуває до міста Сарагоса, сповнений бажання захищати його від очікуваного нападу французів. Габріель швидко знайомиться з місцевим юнаком Августином Монторією, який стикається не лише із зовнішньою боротьбою проти французьких загарбників, але й з внутрішніми особистими переживаннями, спричиненими його коханням до Марікільї, дочки ворога його батька.",
-    "Ця шоста книга з «Національних епізодів» Беніто Переса Гальдоса показує людське обличчя жорстоких історичних подій облоги Сарагоси 1809 року. «Сарагоса» досліджує теми мужності, патріотизму та обов’язку перед лицем нездоланних перешкод."
    ],
    "description_lang": "uk"
   }
