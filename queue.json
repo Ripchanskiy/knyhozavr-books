@@ -6,33 +6,28 @@
    "id": "samuel-richardson-clarissa",
    "title": "Clarissa",
    "author": "Samuel Richardson",
-   "percent": 73
-  },
-  {
-   "id": "sigrid-undset-the-bridal-wreath-charles-archer-j",
-   "title": "The Bridal Wreath",
-   "author": "Sigrid Undset",
-   "percent": 80
+   "percent": 76
   },
   {
    "id": "sinclair-lewis-arrowsmith",
    "title": "Arrowsmith",
    "author": "Sinclair Lewis",
-   "percent": 39
+   "percent": 53
   },
   {
    "id": "sinclair-lewis-babbitt",
    "title": "Babbitt",
    "author": "Sinclair Lewis",
-   "percent": 3
-  }
- ],
- "next": [
+   "percent": 20
+  },
   {
    "id": "sinclair-lewis-dodsworth",
    "title": "Dodsworth",
-   "author": "Sinclair Lewis"
-  },
+   "author": "Sinclair Lewis",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "sinclair-lewis-elmer-gantry",
    "title": "Elmer Gantry",
@@ -177,8 +172,13 @@
    "id": "thomas-hardy-the-woodlanders",
    "title": "The Woodlanders",
    "author": "Thomas Hardy"
+  },
+  {
+   "id": "thomas-hobbes-leviathan",
+   "title": "Leviathan",
+   "author": "Thomas Hobbes"
   }
  ],
- "waiting": 110,
- "generated_at": "2026-12-29T23:16:25+00:00"
+ "waiting": 109,
+ "generated_at": "2026-12-29T23:41:12+00:00"
 }
