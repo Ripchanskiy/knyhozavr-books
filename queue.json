@@ -6,33 +6,28 @@
    "id": "ring-lardner-short-fiction",
    "title": "Short Fiction",
    "author": "Ring Lardner",
-   "percent": 72
-  },
-  {
-   "id": "robert-sheckley-short-fiction",
-   "title": "Short Fiction",
-   "author": "Robert Sheckley",
-   "percent": 97
+   "percent": 73
   },
   {
    "id": "rolf-boldrewood-robbery-under-arms",
    "title": "Robbery Under Arms",
    "author": "Rolf Boldrewood",
-   "percent": 92
+   "percent": 96
   },
   {
    "id": "romain-rolland-jean-christophe-gilbert-cannan",
    "title": "Jean-Christophe",
    "author": "Romain Rolland",
-   "percent": 14
-  }
- ],
- "next": [
+   "percent": 15
+  },
   {
    "id": "ronald-a-knox-the-footsteps-at-the-lock",
    "title": "The Footsteps at the Lock",
-   "author": "Ronald A. Knox"
-  },
+   "author": "Ronald A. Knox",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "ronald-a-knox-the-three-taps",
    "title": "The Three Taps",
@@ -177,8 +172,13 @@
    "id": "siegfried-sassoon-memoirs-of-a-foxhunting-man",
    "title": "Memoirs of a Foxhunting Man",
    "author": "Siegfried Sassoon"
+  },
+  {
+   "id": "siegfried-sassoon-memoirs-of-an-infantry-officer",
+   "title": "Memoirs of an Infantry Officer",
+   "author": "Siegfried Sassoon"
   }
  ],
- "waiting": 66,
- "generated_at": "2026-12-29T01:05:46+00:00"
+ "waiting": 65,
+ "generated_at": "2026-12-29T01:13:50+00:00"
 }
