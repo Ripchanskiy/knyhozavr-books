@@ -12,27 +12,22 @@
    "id": "samuel-richardson-clarissa",
    "title": "Clarissa",
    "author": "Samuel Richardson",
-   "percent": 21
-  },
-  {
-   "id": "sax-rohmer-the-insidious-dr-fu-manchu",
-   "title": "The Insidious Dr. Fu-Manchu",
-   "author": "Sax Rohmer",
-   "percent": 94
+   "percent": 22
   },
   {
    "id": "selma-lagerlof-short-fiction-various-translators",
    "title": "Short Fiction",
    "author": "Selma Lagerlöf",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 3
+  },
   {
    "id": "selma-lagerlof-the-emperor-of-portugallia-velma",
    "title": "The Emperor of Portugallia",
-   "author": "Selma Lagerlöf"
-  },
+   "author": "Selma Lagerlöf",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "seneca-dialogues-aubrey-stewart",
    "title": "Dialogues",
@@ -177,8 +172,13 @@
    "id": "thomas-de-quincey-confessions-of-an-english-opiu",
    "title": "Confessions of an English Opium-Eater",
    "author": "Thomas De Quincey"
+  },
+  {
+   "id": "thomas-de-quincey-suspiria-de-profundis",
+   "title": "Suspiria de Profundis",
+   "author": "Thomas De Quincey"
   }
  ],
- "waiting": 119,
- "generated_at": "2026-12-29T15:00:24+00:00"
+ "waiting": 118,
+ "generated_at": "2026-12-29T15:08:23+00:00"
 }
