@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-29T07:57:16+00:00",
+ "generated_at": "2026-12-29T07:59:49+00:00",
  "books": [
+  {
+   "id": "romain-rolland-jean-christophe-gilbert-cannan",
+   "version": 1,
+   "tag": "romain-rolland-jean-christophe-gilbert-cannan-v1",
+   "fingerprint": "91a89ebe3ae60881",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/romain-rolland-jean-christophe-gilbert-cannan-v1",
+   "date": "2026-12-29T07:59:49Z",
+   "title": "Жан-Крістоф",
+   "author": "Ромен Роллан",
+   "original": "Romain Rolland. Jean-Christophe",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/romain-rolland/jean-christophe/gilbert-cannan",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/romain-rolland-jean-christophe-gilbert-cannan-v1/romain-rolland-jean-christophe-gilbert-cannan.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "romain-rolland-jean-christophe-gilbert-cannan.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/romain-rolland-jean-christophe-gilbert-cannan-v1/romain-rolland-jean-christophe-gilbert-cannan.uk.epub",
+     "size": 2545990
+    },
+    {
+     "ext": "md",
+     "name": "romain-rolland-jean-christophe-gilbert-cannan.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/romain-rolland-jean-christophe-gilbert-cannan-v1/romain-rolland-jean-christophe-gilbert-cannan.uk.md",
+     "size": 5509962
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Жан-Крістоф Крафт, народжений у бельгійсько-німецькій родині музикантів, змалку здається приреченим на музику: він чутливий до звуків, навчається грати на фортепіано, а за допомогою дідуся невдовзі пише свої перші композиції. Це приводить його до того, що він стає придворним музикантом Великого герцогства на Рейні, де й живе. На цьому шляху він зазнає кохання, невдач, бідності, але й успіху.",
+    "Після насильницького інциденту, який змушує його тікати, він знаходить притулок у Парижі, де зустрічає друга на все життя: Олів’є. Але його ідеалістичний світогляд і впертий характер знову й знову втягують його в халепи, змушуючи шукати прихистку у Швейцарії.",
+    "«Жан-Крістоф» — це історія життя людини, описана від народження до смерті. Ромен Роллан, натхненний власною біографією Бетховена, завжди уявляв її як роман, що плине «наче річка»: звивистий, керований власною силою, а не сюжетною лінією. Це втілено в «Жан-Крістофі» через розлогі відступи, в яких автор висловлює свої погляди на національність, політику, музику та культуру Європи початку двадцятого століття. Таким чином, «Жан-Крістоф» став першим романом-рікою, термін, який найчастіше застосовують до «У пошуках утраченого часу» Пруста. За цей внесок у літературу Роллан отримав Нобелівську премію з літератури в 1915 році.",
+    "«Жан-Крістоф» був опублікований у десяти томах французькою мовою, тоді як англійський переклад Гілберта Кеннена вийшов у трьох томах, які приблизно охоплюють юність і підліткові роки Жан-Крістофа, його зрілість і останні роки життя. Це видання Standard Ebooks об’єднує всі томи перекладу Кеннена."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "s-m-mitra-hindu-tales-from-the-sanskrit",
    "version": 1,
