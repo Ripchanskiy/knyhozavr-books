@@ -6,38 +6,28 @@
    "id": "samuel-pepys-the-diary",
    "title": "The Diary",
    "author": "Samuel Pepys",
-   "percent": 57
+   "percent": 63
   },
   {
    "id": "samuel-richardson-clarissa",
    "title": "Clarissa",
    "author": "Samuel Richardson",
-   "percent": 46
+   "percent": 50
   },
-  {
-   "id": "selma-lagerlof-short-fiction-various-translators",
-   "title": "Short Fiction",
-   "author": "Selma Lagerlöf",
-   "percent": 86
-  },
-  {
-   "id": "siegfried-sassoon-memoirs-of-an-infantry-officer",
-   "title": "Memoirs of an Infantry Officer",
-   "author": "Siegfried Sassoon",
-   "percent": 3
-  }
- ],
- "next": [
   {
    "id": "sigfrid-siwertz-downstream-e-classen",
    "title": "Downstream",
-   "author": "Sigfrid Siwertz"
+   "author": "Sigfrid Siwertz",
+   "percent": 1
   },
   {
    "id": "sigrid-undset-jenny-w-emme",
    "title": "Jenny",
-   "author": "Sigrid Undset"
-  },
+   "author": "Sigrid Undset",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "sigrid-undset-the-bridal-wreath-charles-archer-j",
    "title": "The Bridal Wreath",
@@ -177,8 +167,18 @@
    "id": "thomas-hardy-jude-the-obscure",
    "title": "Jude the Obscure",
    "author": "Thomas Hardy"
+  },
+  {
+   "id": "thomas-hardy-short-fiction",
+   "title": "Short Fiction",
+   "author": "Thomas Hardy"
+  },
+  {
+   "id": "thomas-hardy-tess-of-the-durbervilles",
+   "title": "Tess of the d’Urbervilles",
+   "author": "Thomas Hardy"
   }
  ],
- "waiting": 115,
- "generated_at": "2026-12-29T18:58:02+00:00"
+ "waiting": 113,
+ "generated_at": "2026-12-29T19:36:28+00:00"
 }
