@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-29T11:34:15+00:00",
+ "generated_at": "2026-12-29T12:30:50+00:00",
  "books": [
+  {
+   "id": "samuel-r-delany-the-jewels-of-aptor",
+   "version": 1,
+   "tag": "samuel-r-delany-the-jewels-of-aptor-v1",
+   "fingerprint": "58ecb083d4e9fdbc",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/samuel-r-delany-the-jewels-of-aptor-v1",
+   "date": "2026-12-29T12:30:50Z",
+   "title": "Коштовності Аптору",
+   "author": "Семюел Р. Делані",
+   "original": "Samuel R. Delany. The Jewels of Aptor",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/samuel-r-delany/the-jewels-of-aptor",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/samuel-r-delany-the-jewels-of-aptor-v1/samuel-r-delany-the-jewels-of-aptor.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "samuel-r-delany-the-jewels-of-aptor.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/samuel-r-delany-the-jewels-of-aptor-v1/samuel-r-delany-the-jewels-of-aptor.uk.epub",
+     "size": 711773
+    },
+    {
+     "ext": "md",
+     "name": "samuel-r-delany-the-jewels-of-aptor.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/samuel-r-delany-the-jewels-of-aptor-v1/samuel-r-delany-the-jewels-of-aptor.uk.md",
+     "size": 503966
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "За наказом богині Арго поет Гео та його супутники Урсон, Змій і Ііммі вирушають на острів Аптор, щоб викрасти могутній коштовний камінь у бога Гами. Вони стикаються з монстрами, таємницями та руїнами давнішої епохи, але їхнє прагнення не є тим, чим здається.",
+    "«Коштовності Аптора» — це перший опублікований роман Семюела Р. Ділейні, написаний ним у підлітковому віці. У ньому ми бачимо багато тем, які займали його в пізніших творах: мова, поезія, міф, сприйняття та напруження між світоглядами, загорнуті в розкішну поетичну прозу."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "samuel-butler-erewhon-revisited",
    "version": 1,
@@ -43371,49 +43414,6 @@
     "Таємничий супротивник, другий роман Агати Крісті, знайомить нас із Томмі та Таппенс, двома улюбленими читачами шукачами пригод і розгадувачами таємниць.",
     "Роман обертається навколо таємничої молодої дівчини, яка страждає на амнезію та була присутня на борту «Лузитанії» під час її затоплення. Намагаючись розгадати цю таємницю, Томмі та Таппенс опиняються вплутаними в інтриги з таємничими мільйонерами та небезпечну політику держав.",
     "Сучасні рецензії на «Таємничого супротивника» були позитивними, а успіх роману проклав шлях не лише для майбутніх пригод Томмі та Таппенс, а й для довгої та славної кар’єри Крісті як письменниці."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "walter-white-the-fire-in-the-flint",
-   "version": 1,
-   "tag": "walter-white-the-fire-in-the-flint-v1",
-   "fingerprint": "75166207b723bf65",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/walter-white-the-fire-in-the-flint-v1",
-   "date": "2026-11-29T06:55:26Z",
-   "title": "Вогонь у кремені",
-   "author": "Волтер Вайт",
-   "original": "Walter White. The Fire in the Flint",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Художня проза"
-   ],
-   "source": "https://standardebooks.org/ebooks/walter-white/the-fire-in-the-flint",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/walter-white-the-fire-in-the-flint-v1/walter-white-the-fire-in-the-flint.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "walter-white-the-fire-in-the-flint.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/walter-white-the-fire-in-the-flint-v1/walter-white-the-fire-in-the-flint.uk.epub",
-     "size": 830398
-    },
-    {
-     "ext": "md",
-     "name": "walter-white-the-fire-in-the-flint.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/walter-white-the-fire-in-the-flint-v1/walter-white-the-fire-in-the-flint.uk.md",
-     "size": 705139
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Події роману «Вогонь у кремені» розгортаються на Півдні США в період дії законів Джима Кроу після Першої світової війни. У центрі сюжету — молодий, часом наївний темношкірий лікар і ветеран війни Кеннет Гарпер. Закінчивши медичний університет на Півночі, він повертається до рідного міста Централ-Сіті, штат Джорджія, щоб відкрити власну практику. Він приїжджає з переконанням, що зможе уникнути дискримінації, просто не втручаючись у расові справи міста, але швидко переконується у протилежному й мусить зіткнутися з реальністю життя в місці, де панують системний расизм і Ку-клукс-клан.",
-    "«Вогонь у кремені», опублікований 1924 року, є дебютним романом американського борця за громадянські права Волтера Вайта. Написаний у розпал Гарлемського ренесансу — періоду розквіту афроамериканської літератури — Вайт прагнув пропагувати антирасистські теми та показати утиски, з якими стикалися темношкірі люди на початку двадцятого століття."
    ],
    "description_lang": "uk"
   }
