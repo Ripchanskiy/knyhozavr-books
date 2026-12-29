@@ -6,25 +6,25 @@
    "id": "romain-rolland-jean-christophe-gilbert-cannan",
    "title": "Jean-Christophe",
    "author": "Romain Rolland",
-   "percent": 75
+   "percent": 88
   },
   {
    "id": "rudyard-kipling-kim",
    "title": "Kim",
    "author": "Rudyard Kipling",
-   "percent": 34
+   "percent": 77
   },
   {
    "id": "rufus-king-murder-by-the-clock",
    "title": "Murder by the Clock",
    "author": "Rufus King",
-   "percent": 6
+   "percent": 61
   },
   {
    "id": "russell-thorndike-doctor-syn",
    "title": "Doctor Syn",
    "author": "Russell Thorndike",
-   "percent": 1
+   "percent": 79
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 55,
- "generated_at": "2026-12-29T06:00:07+00:00"
+ "generated_at": "2026-12-29T07:00:55+00:00"
 }
