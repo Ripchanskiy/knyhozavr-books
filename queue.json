@@ -6,7 +6,7 @@
    "id": "samuel-pepys-the-diary",
    "title": "The Diary",
    "author": "Samuel Pepys",
-   "percent": 63
+   "percent": 64
   },
   {
    "id": "samuel-richardson-clarissa",
@@ -18,13 +18,13 @@
    "id": "sigfrid-siwertz-downstream-e-classen",
    "title": "Downstream",
    "author": "Sigfrid Siwertz",
-   "percent": 1
+   "percent": 2
   },
   {
    "id": "sigrid-undset-jenny-w-emme",
    "title": "Jenny",
    "author": "Sigrid Undset",
-   "percent": 0
+   "percent": 1
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 113,
- "generated_at": "2026-12-29T19:36:28+00:00"
+ "generated_at": "2026-12-29T19:38:10+00:00"
 }
