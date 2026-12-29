@@ -1,13 +1,4 @@
 {
- "alan-sullivan-the-jade-god": {
-  "bytes": 1658159,
-  "chapters": 14,
-  "date": "2026-12-01",
-  "fingerprint": "5d6001a4a444c3dc",
-  "rel": "alan-sullivan/the-jade-god",
-  "review": true,
-  "tag": "alan-sullivan-the-jade-god-v1"
- },
  "aldous-huxley-antic-hay": {
   "bytes": 2201746,
   "chapters": 22,
@@ -8881,6 +8872,15 @@
   "rel": "siegfried-sassoon/memoirs-of-a-foxhunting-man",
   "review": true,
   "tag": "siegfried-sassoon-memoirs-of-a-foxhunting-man-v1"
+ },
+ "siegfried-sassoon-memoirs-of-an-infantry-officer": {
+  "bytes": 1664716,
+  "chapters": 10,
+  "date": "2026-12-29",
+  "fingerprint": "f4ef27e4b05ed677",
+  "rel": "siegfried-sassoon/memoirs-of-an-infantry-officer",
+  "review": true,
+  "tag": "siegfried-sassoon-memoirs-of-an-infantry-officer-v1"
  },
  "walter-pater-marius-the-epicurean": {
   "bytes": 2665715,
