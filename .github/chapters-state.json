@@ -998,15 +998,6 @@
   "review": true,
   "tag": "ben-jonson-the-alchemist-v1"
  },
- "benito-perez-galdos-saragossa-minna-caroline-smi": {
-  "bytes": 2107397,
-  "chapters": 31,
-  "date": "2026-11-28",
-  "fingerprint": "fca9dc41666dab73",
-  "rel": "benito-perez-galdos/saragossa",
-  "review": true,
-  "tag": "benito-perez-galdos-saragossa-minna-caroline-smi-v1"
- },
  "benito-perez-galdos-trafalgar-clara-bell": {
   "bytes": 1411021,
   "chapters": 17,
@@ -8836,6 +8827,15 @@
   "rel": "rose-macaulay/dangerous-ages",
   "review": true,
   "tag": "rose-macaulay-dangerous-ages-v1"
+ },
+ "rose-wilder-lane-diverging-roads": {
+  "bytes": 2180730,
+  "chapters": 25,
+  "date": "2026-12-29",
+  "fingerprint": "1a4eb68582be59e2",
+  "rel": "rose-wilder-lane/diverging-roads",
+  "review": true,
+  "tag": "rose-wilder-lane-diverging-roads-v1"
  },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
