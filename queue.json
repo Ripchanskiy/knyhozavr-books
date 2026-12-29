@@ -6,25 +6,25 @@
    "id": "samuel-pepys-the-diary",
    "title": "The Diary",
    "author": "Samuel Pepys",
-   "percent": 17
+   "percent": 23
   },
   {
    "id": "samuel-richardson-clarissa",
    "title": "Clarissa",
    "author": "Samuel Richardson",
-   "percent": 9
+   "percent": 16
   },
   {
    "id": "sax-rohmer-brood-of-the-witch-queen",
    "title": "Brood of the Witch-Queen",
    "author": "Sax Rohmer",
-   "percent": 3
+   "percent": 55
   },
   {
    "id": "sax-rohmer-the-insidious-dr-fu-manchu",
    "title": "The Insidious Dr. Fu-Manchu",
    "author": "Sax Rohmer",
-   "percent": 1
+   "percent": 50
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 120,
- "generated_at": "2026-12-29T13:05:14+00:00"
+ "generated_at": "2026-12-29T14:06:05+00:00"
 }
