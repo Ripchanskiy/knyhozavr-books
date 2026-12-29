@@ -8828,6 +8828,15 @@
   "review": true,
   "tag": "s-s-van-dine-the-greene-murder-case-v1"
  },
+ "saki-short-fiction": {
+  "bytes": 8539274,
+  "chapters": 142,
+  "date": "2026-12-29",
+  "fingerprint": "68356d2cdde85717",
+  "rel": "saki/short-fiction",
+  "review": true,
+  "tag": "saki-short-fiction-v1"
+ },
  "samuel-butler-erewhon": {
   "bytes": 2346554,
   "chapters": 32,
