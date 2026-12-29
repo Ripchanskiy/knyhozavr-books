@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-29T03:38:12+00:00",
+ "generated_at": "2026-12-29T04:27:59+00:00",
  "books": [
+  {
+   "id": "ring-lardner-short-fiction",
+   "version": 1,
+   "tag": "ring-lardner-short-fiction-v1",
+   "fingerprint": "3e1b202de4417ede",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ring-lardner-short-fiction-v1",
+   "date": "2026-12-29T04:27:59Z",
+   "title": "Коротка проза",
+   "author": "Рінг Ларднер",
+   "original": "Ring Lardner. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор",
+    "Сатира",
+    "Оповідання"
+   ],
+   "source": "https://standardebooks.org/ebooks/ring-lardner/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ring-lardner-short-fiction-v1/ring-lardner-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "ring-lardner-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ring-lardner-short-fiction-v1/ring-lardner-short-fiction.uk.epub",
+     "size": 1628018
+    },
+    {
+     "ext": "md",
+     "name": "ring-lardner-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ring-lardner-short-fiction-v1/ring-lardner-short-fiction.uk.md",
+     "size": 4200388
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Рінг Ларднер був плодовитим американським гумористом і журналістом XX століття, найбільш відомим своїми бейсбольними оповіданнями та репортажами, чий доробок, проте, охоплює широкий спектр жанрів і стилів. Він розпочав свою професійну кар’єру як спортивний репортер, але його літературна кар’єра почалася по-справжньому в 1913 році, коли він перейняв популярну колонку «Услід за новинами» газети «Чикаго триб’юн», для якої писав щодня до 1919 року.",
+    "Його кар’єра автора короткої прози стрімко пішла вгору, коли його «Оповідання про Джека Кіфа» стали миттєвим хітом у «Saturday Evening Post», започаткувавши його кар’єру автора художньої літератури, що публікувалася насамперед у журналах, і охоплювала понад сто різних оповідань, надрукованих у найпопулярніших журналах епохи, зокрема «The Saturday Evening Post», «Collier’s», «Redbook» і «Cosmopolitan».",
+    "Розчарування в бейсболі після сумнозвісного скандалу з підкупом гравців, у який була втягнута його улюблена команда «Чикаго Вайт Сокс» у Світовій серії 1919 року, а також діагноз туберкульозу, знаменують різке скорочення обсягу його оповідань, відхід від бейсболу як теми та перехід до загалом похмурішого тону. Однак саме в цю епоху він написав деякі зі своїх найвідоміших і часто цитованих оповідань, як-от «Стрижка» та «Дехто любить їх холодними», останнє з яких згодом було адаптовано в його повноцінну п’єсу «Червневий місяць». Ларднер створив так багато творів короткої прози, що оповідання продовжували з’являтися в популярних журналах протягом багатьох років після його смерті. Багато з оповідань у цьому виданні ніколи не передруковувалися, залишаючись недоступними для читачів майже століття."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "rose-macaulay-dangerous-ages",
    "version": 1,
@@ -43376,50 +43422,6 @@
    "description": [
     "Габріель де Араселі — молодий доброволець в іспанській армії, який прибуває до міста Сарагоса, сповнений бажання захищати його від очікуваного нападу французів. Габріель швидко знайомиться з місцевим юнаком Августином Монторією, який стикається не лише із зовнішньою боротьбою проти французьких загарбників, але й з внутрішніми особистими переживаннями, спричиненими його коханням до Марікільї, дочки ворога його батька.",
     "Ця шоста книга з «Національних епізодів» Беніто Переса Гальдоса показує людське обличчя жорстоких історичних подій облоги Сарагоси 1809 року. «Сарагоса» досліджує теми мужності, патріотизму та обов’язку перед лицем нездоланних перешкод."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "arthur-machen-the-secret-glory",
-   "version": 1,
-   "tag": "arthur-machen-the-secret-glory-v1",
-   "fingerprint": "74e2d9ad9e798d4c",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arthur-machen-the-secret-glory-v1",
-   "date": "2026-11-28T18:40:22Z",
-   "title": "Таємна слава",
-   "author": "Артур Мекен",
-   "original": "Arthur Machen. The Secret Glory",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Художня проза"
-   ],
-   "source": "https://standardebooks.org/ebooks/arthur-machen/the-secret-glory",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-machen-the-secret-glory-v1/arthur-machen-the-secret-glory.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "arthur-machen-the-secret-glory.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-machen-the-secret-glory-v1/arthur-machen-the-secret-glory.uk.epub",
-     "size": 780925
-    },
-    {
-     "ext": "md",
-     "name": "arthur-machen-the-secret-glory.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-machen-the-secret-glory-v1/arthur-machen-the-secret-glory.uk.md",
-     "size": 614805
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Емброз Мейрик має високі очікування від світу й розчаровується буденним фабричним містечком навколо нього. Він помічає, що інші не бачать і навіть не намагаються оцінити те, що він вважає прекрасним і досконалим, але він дає собі раду, прикидаючись, що підкоряється, поки англійська публічна школа намагається вибити з нього будь-яку індивідуальність чи уяву.",
-    "Поки Емброз має труднощі з тим, щоб відповідати шкільним вимогам, він занурюється у спогади про час, проведений з батьком, та їхню подорож до старого валлійського фермера, який мав стародавній священний кубок. Цей кубок відкриває Емброзу містичний світ краси та пишності, що стає порятунком від його неспокійного життя.",
-    "Цю книжку вважають фентезі, що спирається на тему святого Ґрааля. Це один з пізніших творів Махена, і його іноді порівнюють з його раннішою та значнішою роботою «Пагорб мрій»."
    ],
    "description_lang": "uk"
   }
