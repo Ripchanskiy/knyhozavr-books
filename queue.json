@@ -6,33 +6,28 @@
    "id": "samuel-pepys-the-diary",
    "title": "The Diary",
    "author": "Samuel Pepys",
-   "percent": 84
+   "percent": 88
   },
   {
    "id": "samuel-richardson-clarissa",
    "title": "Clarissa",
    "author": "Samuel Richardson",
-   "percent": 63
-  },
-  {
-   "id": "sigfrid-siwertz-downstream-e-classen",
-   "title": "Downstream",
-   "author": "Sigfrid Siwertz",
-   "percent": 84
+   "percent": 66
   },
   {
    "id": "sigrid-undset-the-bridal-wreath-charles-archer-j",
    "title": "The Bridal Wreath",
    "author": "Sigrid Undset",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 20
+  },
   {
    "id": "sinclair-lewis-arrowsmith",
    "title": "Arrowsmith",
-   "author": "Sinclair Lewis"
-  },
+   "author": "Sinclair Lewis",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "sinclair-lewis-babbitt",
    "title": "Babbitt",
@@ -177,8 +172,13 @@
    "id": "thomas-hardy-the-mayor-of-casterbridge",
    "title": "The Mayor of Casterbridge",
    "author": "Thomas Hardy"
+  },
+  {
+   "id": "thomas-hardy-the-return-of-the-native",
+   "title": "The Return of the Native",
+   "author": "Thomas Hardy"
   }
  ],
- "waiting": 112,
- "generated_at": "2026-12-29T21:41:14+00:00"
+ "waiting": 111,
+ "generated_at": "2026-12-29T22:05:10+00:00"
 }
