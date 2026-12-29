@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-29T05:54:23+00:00",
+ "generated_at": "2026-12-29T05:59:39+00:00",
  "books": [
+  {
+   "id": "rudolph-fisher-the-walls-of-jericho",
+   "version": 1,
+   "tag": "rudolph-fisher-the-walls-of-jericho-v1",
+   "fingerprint": "d08677229df891ea",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/rudolph-fisher-the-walls-of-jericho-v1",
+   "date": "2026-12-29T05:59:38Z",
+   "title": "Мури Єрихону",
+   "author": "Рудольф Фішер",
+   "original": "Rudolph Fisher. The Walls of Jericho",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/rudolph-fisher/the-walls-of-jericho",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/rudolph-fisher-the-walls-of-jericho-v1/rudolph-fisher-the-walls-of-jericho.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "rudolph-fisher-the-walls-of-jericho.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/rudolph-fisher-the-walls-of-jericho-v1/rudolph-fisher-the-walls-of-jericho.uk.epub",
+     "size": 435296
+    },
+    {
+     "ext": "md",
+     "name": "rudolph-fisher-the-walls-of-jericho.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/rudolph-fisher-the-walls-of-jericho-v1/rudolph-fisher-the-walls-of-jericho.uk.md",
+     "size": 471238
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Коли Фред Мерріт, заможний і світлошкірий чорношкірий адвокат, вирішує переїхати в суто білий район Мангеттена, він наймає трьох найсильніших вантажників Гарлема, Джошуа «Шайн» Джонса, Джинкса Дженкінса та Баббера Брауна, щоб ті безпечно занесли його речі в новий дім. Під поверхнею не все гаразд. Нові сусіди Фреда Мерріта, як-от пихата міс Агата Крамп, не в захваті від його вторгнення в їхній район, а робітничий клас «щурів» із громади Гарлема не схвалює культурні норми професійних «денді» на кшталт Фреда Мерріта. Усі ці конфронтації виходять на перший план у «Стінах Єрихону» — комедії звичаїв, що зображує повсякденне життя під час Гарлемського ренесансу."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "rudyard-kipling-captains-courageous",
    "version": 1,
