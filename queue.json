@@ -6,33 +6,28 @@
    "id": "ring-lardner-short-fiction",
    "title": "Short Fiction",
    "author": "Ring Lardner",
-   "percent": 74
+   "percent": 81
   },
   {
    "id": "romain-rolland-jean-christophe-gilbert-cannan",
    "title": "Jean-Christophe",
    "author": "Romain Rolland",
-   "percent": 17
-  },
-  {
-   "id": "ronald-a-knox-the-footsteps-at-the-lock",
-   "title": "The Footsteps at the Lock",
-   "author": "Ronald A. Knox",
-   "percent": 17
+   "percent": 27
   },
   {
    "id": "ronald-a-knox-the-three-taps",
    "title": "The Three Taps",
    "author": "Ronald A. Knox",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 77
+  },
   {
    "id": "ronald-a-knox-the-viaduct-murder",
    "title": "The Viaduct Murder",
-   "author": "Ronald A. Knox"
-  },
+   "author": "Ronald A. Knox",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "rose-macaulay-dangerous-ages",
    "title": "Dangerous Ages",
@@ -177,8 +172,13 @@
    "id": "sigfrid-siwertz-downstream-e-classen",
    "title": "Downstream",
    "author": "Sigfrid Siwertz"
+  },
+  {
+   "id": "sigrid-undset-jenny-w-emme",
+   "title": "Jenny",
+   "author": "Sigrid Undset"
   }
  ],
- "waiting": 64,
- "generated_at": "2026-12-29T01:22:20+00:00"
+ "waiting": 63,
+ "generated_at": "2026-12-29T02:09:34+00:00"
 }
