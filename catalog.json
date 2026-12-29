@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-29T03:14:39+00:00",
+ "generated_at": "2026-12-29T03:38:12+00:00",
  "books": [
+  {
+   "id": "rose-macaulay-dangerous-ages",
+   "version": 1,
+   "tag": "rose-macaulay-dangerous-ages-v1",
+   "fingerprint": "e84913fd468f9642",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/rose-macaulay-dangerous-ages-v1",
+   "date": "2026-12-29T03:38:12Z",
+   "title": "Небезпечні віки",
+   "author": "Роза Маколей",
+   "original": "Rose Macaulay. Dangerous Ages",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/rose-macaulay/dangerous-ages",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/rose-macaulay-dangerous-ages-v1/rose-macaulay-dangerous-ages.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "rose-macaulay-dangerous-ages.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/rose-macaulay-dangerous-ages-v1/rose-macaulay-dangerous-ages.uk.epub",
+     "size": 754887
+    },
+    {
+     "ext": "md",
+     "name": "rose-macaulay-dangerous-ages.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/rose-macaulay-dangerous-ages-v1/rose-macaulay-dangerous-ages.uk.md",
+     "size": 643401
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Невіль Бендіш почувається розгубленою після того, як виконала свою роль люблячої дружини та матері двох дітей. Відсвяткувавши сорок третій день народження, вона вирішує вступити до університету, щоб здійснити свою мрію про медичний ступінь, як спосіб покинути межі рідної домівки та використати свої знання й таланти, поки вони не почали згасати з кожним роком.",
+    "Історія Невіль також дає читачеві змогу зазирнути в життя місіс Гіларі, вдови матері Невіль, яка пливе за течією, займаючись хатньою роботою та допомагаючи місцевій парафії; сестри Невіль Нен, письменниці, яка думає про те, щоб осісти з другом Баррі Бріско, але не набралася сміливості прийняти його пропозицію; і дочки Невіль Герди, молодої бунтарки, яка знайшла прихисток в ідеалізмі та протистоянні традиційним суспільним цінностям, але яка також закохалася в чоловіка, чиї погляди на світ суперечать її власним.",
+    "У романі «Небезпечні віки» Роуз Маколей пропонує сатиричний погляд на суспільні норми, психоаналіз, кохання та гендерні ролі 1920-х років крізь призму життя чотирьох поколінь жінок родини Бендіш. Кожна з них ставить під сумнів буденність їхнього спільного домашнього життя, а також те, як їхні відповідні цілі, розчарування та засоби досягнення щастя поступово змінюються залежно від їхніх пріоритетів, етапів життя, на яких вони перебувають, та очікувань, пов’язаних з їхнім становищем у сім’ї та в суспільстві загалом."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "ronald-a-knox-the-viaduct-murder",
    "version": 1,
@@ -43376,50 +43420,6 @@
     "Емброз Мейрик має високі очікування від світу й розчаровується буденним фабричним містечком навколо нього. Він помічає, що інші не бачать і навіть не намагаються оцінити те, що він вважає прекрасним і досконалим, але він дає собі раду, прикидаючись, що підкоряється, поки англійська публічна школа намагається вибити з нього будь-яку індивідуальність чи уяву.",
     "Поки Емброз має труднощі з тим, щоб відповідати шкільним вимогам, він занурюється у спогади про час, проведений з батьком, та їхню подорож до старого валлійського фермера, який мав стародавній священний кубок. Цей кубок відкриває Емброзу містичний світ краси та пишності, що стає порятунком від його неспокійного життя.",
     "Цю книжку вважають фентезі, що спирається на тему святого Ґрааля. Це один з пізніших творів Махена, і його іноді порівнюють з його раннішою та значнішою роботою «Пагорб мрій»."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "arthur-machen-the-hill-of-dreams",
-   "version": 1,
-   "tag": "arthur-machen-the-hill-of-dreams-v1",
-   "fingerprint": "82b244cabbbb776b",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arthur-machen-the-hill-of-dreams-v1",
-   "date": "2026-11-28T17:57:10Z",
-   "title": "Пагорб мрій",
-   "author": "Артур Мекен",
-   "original": "Arthur Machen. The Hill of Dreams",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Художня проза"
-   ],
-   "source": "https://standardebooks.org/ebooks/arthur-machen/the-hill-of-dreams",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-machen-the-hill-of-dreams-v1/arthur-machen-the-hill-of-dreams.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "arthur-machen-the-hill-of-dreams.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-machen-the-hill-of-dreams-v1/arthur-machen-the-hill-of-dreams.uk.epub",
-     "size": 521980
-    },
-    {
-     "ext": "md",
-     "name": "arthur-machen-the-hill-of-dreams.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-machen-the-hill-of-dreams-v1/arthur-machen-the-hill-of-dreams.uk.md",
-     "size": 643905
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Стародавній римський форт на вершині пагорба виявляється непереборною принадою для Луціана Тейлора, але нагорі на нього чекає не лише вид на навколишній валлійський пейзаж, а й містичний досвід, до якого його юна душа не готова. Цей досвід визначає його подальший шлях, коли він намагається перенести свої дедалі вишуканіші видіння на сторінки ідеальної книги; книги, яка насправді матиме більше значення, ніж банальні романи, що їх, на його думку, видавництва просувають на ринок.",
-    "«Пагорб мрій» — напівавтобіографічний твір, у якому Артур Мекен повторює подібну фізичну подорож, що й головний герой роману: дитинство в сільському Уельсі, за яким ідуть спроби стати письменником у Лондоні. Мекен надихнувся рецензією на «Трістрама Шенді», де його назвали «пікарескним романом розуму», і вирішив написати «Робінзона Крузо душі». Ізоляція головного героя від решти суспільства цілком відповідає цьому опису.",
-    "Мекен написав цей твір за десять років до його першої публікації 1907 року, оскільки тогочасні видавці відхилили його. Хоча на момент виходу він здебільшого залишився непоміченим, з роками він здобув чимало прихильників і тепер вважається одним із найважливіших творів Мекенa."
    ],
    "description_lang": "uk"
   }
