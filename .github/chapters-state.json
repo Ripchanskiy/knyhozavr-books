@@ -8837,14 +8837,14 @@
   "review": true,
   "tag": "s-s-van-dine-the-greene-murder-case-v1"
  },
- "voltairine-de-cleyre-short-fiction": {
-  "bytes": 838751,
-  "chapters": 13,
-  "date": "2026-11-29",
-  "fingerprint": "bb80e84a657a8f9a",
-  "rel": "voltairine-de-cleyre/short-fiction",
+ "samuel-butler-erewhon": {
+  "bytes": 2346554,
+  "chapters": 32,
+  "date": "2026-12-29",
+  "fingerprint": "47cae803a8d40758",
+  "rel": "samuel-butler/erewhon",
   "review": true,
-  "tag": "voltairine-de-cleyre-short-fiction-v1"
+  "tag": "samuel-butler-erewhon-v1"
  },
  "w-e-b-du-bois-darkwater": {
   "bytes": 1516548,
