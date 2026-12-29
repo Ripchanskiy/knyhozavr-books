@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-29T19:37:45+00:00",
+ "generated_at": "2026-12-29T21:40:56+00:00",
  "books": [
+  {
+   "id": "sigrid-undset-jenny-w-emme",
+   "version": 1,
+   "tag": "sigrid-undset-jenny-w-emme-v1",
+   "fingerprint": "8f05c64606c7014b",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/sigrid-undset-jenny-w-emme-v1",
+   "date": "2026-12-29T21:40:56Z",
+   "title": "Дженні",
+   "author": "Сіґрід Унсет",
+   "original": "Sigrid Undset. Jenny",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/sigrid-undset/jenny/w-emme",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/sigrid-undset-jenny-w-emme-v1/sigrid-undset-jenny-w-emme.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "sigrid-undset-jenny-w-emme.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/sigrid-undset-jenny-w-emme-v1/sigrid-undset-jenny-w-emme.uk.epub",
+     "size": 729289
+    },
+    {
+     "ext": "md",
+     "name": "sigrid-undset-jenny-w-emme.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/sigrid-undset-jenny-w-emme-v1/sigrid-undset-jenny-w-emme.uk.md",
+     "size": 884558
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Дженні Вінґе, молода норвезька художниця, шукає натхнення, приєднавшись до спільноти митців у Римі. Але її світ починає руйнуватися з приїздом Гельґе Ґрама, молодшого норвежця, чию романтичну увагу вона приймає, попри дедалі більші докази невідповідності. Це спричиняє серію любовних криз, що досліджують, чи можуть мистецька амбітність та моральний ідеалізм співіснувати з романтичним коханням."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "selma-lagerlof-short-fiction-various-translators",
    "version": 1,
@@ -43004,94 +43046,6 @@
     "Поки ця малоймовірна група спілкується, вони обговорюють безліч великих тем: кохання, мистецтво, мову, життя, культуру. Проте дуже швидко читач розуміє, що за пишномовністю їхніх вишуканих дискусій ховається лише порожнеча — ці персонажі є сатирою на самовпевнених інтелектуалів епохи Гакслі.",
     "Його викриття їхньої інтелектуальної безплідності триває, коли група вирушає в подорож навколишньою країною, у сатирі на традицію Гранд-туру. Під час мандрівки Римом вони виставляють напоказ свою англійську снобістську пиху, впевнені лише в тому, що Італія культурно вища за інші країни просто тому, що це Італія.",
     "Коли відпустка добігає кінця, ми залишаємося з дошкульним висміюванням еліти, яка вважає себе вершиною мистецтва й культури — таких особистостей, що з’являються в кожному поколінні, впевнених у власній величі, але неспроможних насправді зробити будь-який внесок у світ мистецтва й культури, який вони вважають таким важливим."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "aldous-huxley-point-counter-point",
-   "version": 1,
-   "tag": "aldous-huxley-point-counter-point-v1",
-   "fingerprint": "7a74a9026f62caa7",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/aldous-huxley-point-counter-point-v1",
-   "date": "2026-12-02T00:49:14Z",
-   "title": "Точка — протиточка",
-   "author": "Олдос Гакслі",
-   "original": "Aldous Huxley. Point Counter Point",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Художня проза"
-   ],
-   "source": "https://standardebooks.org/ebooks/aldous-huxley/point-counter-point",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aldous-huxley-point-counter-point-v1/aldous-huxley-point-counter-point.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "aldous-huxley-point-counter-point.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aldous-huxley-point-counter-point-v1/aldous-huxley-point-counter-point.uk.epub",
-     "size": 1136944
-    },
-    {
-     "ext": "md",
-     "name": "aldous-huxley-point-counter-point.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aldous-huxley-point-counter-point-v1/aldous-huxley-point-counter-point.uk.md",
-     "size": 1728092
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "«Точка зустрічі — точка розриву» — четвертий роман Олдоса Гакслі. Складніший і серйозніший за його попередні твори, він переплітає кілька історій, щоб дотепно висміяти англійське інтелектуальне життя та поміркувати над фундаментальними людськими проблемами.",
-    "За допомогою цих пов’язаних історій і персонажів Гакслі намагається знайти сенс у суспільстві, що стрімко змінюється наприкінці 1920-х років. Точки зору подаються разом з їхніми контраргументами: любов і секс, життя і смерть, релігія і наука, суспільство та індивідуалізм. Багато з тих самих тем знову розглядаються, але вже зовсім по-іншому, в наступному романі Гакслі «Прекрасний новий світ».",
-    "«Точка зустрічі — точка розриву» — роман з ключем, у якому багато персонажів засновані на реальних особистостях. Окрім самого Гакслі, інші персонажі створені за зразком людей, яких він знав особисто, таких як письменник Д. Г. Лоуренс, політична активістка Ненсі Кюнар і художник Огастес Джон."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "aldous-huxley-antic-hay",
-   "version": 1,
-   "tag": "aldous-huxley-antic-hay-v1",
-   "fingerprint": "79844efd25979d9d",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/aldous-huxley-antic-hay-v1",
-   "date": "2026-12-01T21:51:02Z",
-   "title": "Шалений танок",
-   "author": "Олдос Гакслі",
-   "original": "Aldous Huxley. Antic Hay",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Гумор",
-    "Сатира"
-   ],
-   "source": "https://standardebooks.org/ebooks/aldous-huxley/antic-hay",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aldous-huxley-antic-hay-v1/aldous-huxley-antic-hay.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "aldous-huxley-antic-hay.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aldous-huxley-antic-hay-v1/aldous-huxley-antic-hay.uk.epub",
-     "size": 727825
-    },
-    {
-     "ext": "md",
-     "name": "aldous-huxley-antic-hay.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aldous-huxley-antic-hay-v1/aldous-huxley-antic-hay.uk.md",
-     "size": 876013
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Теодор Ґамбріл-молодший набрид собі як учитель і вирішує спробувати себе в ролі винахідника пневматичних штанів. Розробка та маркетинг цих штанів відбувається на тлі його спроб знайти кохання, а також на тлі пошуків сенсу життя його друзями та знайомими, які вважають, що живуть у безглуздому світі.",
-    "Олдос Гакслі, хоча сьогодні найбільше відомий своїм знаковим твором «Прекрасний новий світ», здобув славу в 1920-х роках як автор соціальних сатир, як-от цей, його другий роман. Книгу засуджували свого часу за відверте зображення сексуальності та подружньої зради — її навіть заборонили в Австралії, — але комічна нестабільність її персонажів після суспільного зламу, спричиненого Першою світовою війною, й досі знаходить відгук у читачів."
    ],
    "description_lang": "uk"
   },
