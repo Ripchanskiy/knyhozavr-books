@@ -1,22 +1,4 @@
 {
- "agatha-christie-the-secret-of-chimneys": {
-  "bytes": 2353272,
-  "chapters": 31,
-  "date": "2026-11-30",
-  "fingerprint": "b914d085d0f41955",
-  "rel": "agatha-christie/the-secret-of-chimneys",
-  "review": true,
-  "tag": "agatha-christie-the-secret-of-chimneys-v1"
- },
- "agatha-christie-the-seven-dials-mystery": {
-  "bytes": 2314312,
-  "chapters": 34,
-  "date": "2026-11-30",
-  "fingerprint": "8a38cd924a15a9e6",
-  "rel": "agatha-christie/the-seven-dials-mystery",
-  "review": true,
-  "tag": "agatha-christie-the-seven-dials-mystery-v1"
- },
  "alain-rene-lesage-gil-blas-tobias-smollett": {
   "bytes": 9304067,
   "chapters": 136,
@@ -8881,6 +8863,15 @@
   "rel": "sarah-orne-jewett/the-country-of-the-pointed-firs",
   "review": true,
   "tag": "sarah-orne-jewett-the-country-of-the-pointed-fir-v1"
+ },
+ "sax-rohmer-brood-of-the-witch-queen": {
+  "bytes": 2163356,
+  "chapters": 31,
+  "date": "2026-12-29",
+  "fingerprint": "989527ed401e693a",
+  "rel": "sax-rohmer/brood-of-the-witch-queen",
+  "review": true,
+  "tag": "sax-rohmer-brood-of-the-witch-queen-v1"
  },
  "walter-pater-marius-the-epicurean": {
   "bytes": 2665715,
