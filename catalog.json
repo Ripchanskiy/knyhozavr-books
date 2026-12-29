@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-29T07:59:49+00:00",
+ "generated_at": "2026-12-29T08:52:08+00:00",
  "books": [
+  {
+   "id": "s-fowler-wright-the-world-below",
+   "version": 1,
+   "tag": "s-fowler-wright-the-world-below-v1",
+   "fingerprint": "9a94b5b449b0ad6a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/s-fowler-wright-the-world-below-v1",
+   "date": "2026-12-29T08:52:07Z",
+   "title": "Світ під нами",
+   "author": "С. Фаулер Райт",
+   "original": "S. Fowler Wright. The World Below",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/s-fowler-wright/the-world-below",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/s-fowler-wright-the-world-below-v1/s-fowler-wright-the-world-below.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "s-fowler-wright-the-world-below.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/s-fowler-wright-the-world-below-v1/s-fowler-wright-the-world-below.uk.epub",
+     "size": 573017
+    },
+    {
+     "ext": "md",
+     "name": "s-fowler-wright-the-world-below.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/s-fowler-wright-the-world-below-v1/s-fowler-wright-the-world-below.uk.md",
+     "size": 966198
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "За допомогою машини часу неназваний оповідач вирушає на пів мільйона років у майбутнє, щоб з’ясувати, що сталося з двома чоловіками, яких раніше відправили в той самий період і які не повернулися. Прибувши туди, він знайомиться з Амфібіями — телепатичною гуманоїдною расою, які живуть у неспокійному мирі з Мешканцями, жителями підземних територій Землі.",
+    "С. Фаулер Райт спочатку планував написати трилогію. Перша частина, «Амфібії», була опублікована 1924 року, за нею 1929 року вийшла друга частина. Третю частину так і не було написано. Це видання містить обидві опубліковані частини, а фінал є свідченням того, що Райт залишив трилогію незавершеною."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "romain-rolland-jean-christophe-gilbert-cannan",
    "version": 1,
@@ -43115,93 +43158,6 @@
     "Таємниця «Блакитного експреса» обертається навколо набору розкішних рубінів, які, за переказами, носила Катерина Велика, а тепер їх придбав американський мільйонер як подарунок для своєї доньки. Коли вона бере їх із собою на розкішному поїзді до Рив’єри, вона й не підозрює, що серед її попутників — її невірний чоловік, його не надто таємна коханка, спокійна англійка, яка вважає, що з нею ніколи нічого цікавого не трапляється, і знаменитий відставний детектив Еркюль Пуаро. І, можливо, вбивця.",
     "Попри позитивне сприйняття цього твору в каноні Пуаро, Крісті назвала цей роман найменш улюбленим серед своїх власних. Однак це майже напевно пов’язано з подіями в її особистому житті в той час: смерть її матері, за якою невдовзі пішла звістка про зраду чоловіка та його прохання про розлучення. Страждаючи, вочевидь, від нервового зриву, Крісті прославилася тим, що зникла на понад тиждень у грудні 1926 року, спровокувавши загальнонаціональний пошук, перш ніж з’ясувалося, що вона зареєструвалася в готелі під вигаданим ім’ям. Цей роман був написаний частково під час тримісячного періоду відновлення після тих подій.",
     "Книгу присвячено секретарці Крісті Шарлотті Фішер та її тер’єрові Пітеру, яких вона називає «видатними членами О.В.П.». «Орден вірних псів» — так Крісті називала своє найближче коло друзів."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "agatha-christie-the-mysterious-affair-at-styles",
-   "version": 1,
-   "tag": "agatha-christie-the-mysterious-affair-at-styles-v1",
-   "fingerprint": "4fb9cf20e1e2ac7b",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/agatha-christie-the-mysterious-affair-at-styles-v1",
-   "date": "2026-11-29T20:18:02Z",
-   "title": "Таємнича справа в Стайлзі",
-   "author": "Аґата Крісті",
-   "original": "Agatha Christie. The Mysterious Affair at Styles",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Детектив"
-   ],
-   "source": "https://standardebooks.org/ebooks/agatha-christie/the-mysterious-affair-at-styles",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-mysterious-affair-at-styles-v1/agatha-christie-the-mysterious-affair-at-styles.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "agatha-christie-the-mysterious-affair-at-styles.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-mysterious-affair-at-styles-v1/agatha-christie-the-mysterious-affair-at-styles.uk.epub",
-     "size": 804404
-    },
-    {
-     "ext": "md",
-     "name": "agatha-christie-the-mysterious-affair-at-styles.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-mysterious-affair-at-styles-v1/agatha-christie-the-mysterious-affair-at-styles.uk.md",
-     "size": 549576
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "«Таємнича справа в Стайлзі» – це не лише перший роман Агати Крісті про Пуаро, це був єдиний роман про Пуаро, який перебував у суспільному надбанні до 2019 року. Його було написано на парі, що Крісті не зможе написати детективний роман, у якому читач не зможе вирахувати злочинця. Її спроба заклала основу для одного з найвідоміших детективів у літературі.",
-    "У цьому романі ми знайомимося з Пуаро, який влаштовується до нового життя в Англії. Після того, як жінку вбивають у заміському маєтку, який він відвідує, він мусить застосувати свої детективні здібності, щоб спіймати злочинця. «Таємнича справа в Стайлзі» задає тон Золотій добі детективної прози, і має все, чого можна очікувати від історії, багатої на класичні детективні кліше."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "agatha-christie-the-murder-on-the-links",
-   "version": 1,
-   "tag": "agatha-christie-the-murder-on-the-links-v1",
-   "fingerprint": "015bedc12089d385",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/agatha-christie-the-murder-on-the-links-v1",
-   "date": "2026-11-29T17:25:34Z",
-   "title": "Вбивство на полі для гольфу",
-   "author": "Аґата Крісті",
-   "original": "Agatha Christie. The Murder on the Links",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Детектив"
-   ],
-   "source": "https://standardebooks.org/ebooks/agatha-christie/the-murder-on-the-links",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-murder-on-the-links-v1/agatha-christie-the-murder-on-the-links.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "agatha-christie-the-murder-on-the-links.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-murder-on-the-links-v1/agatha-christie-the-murder-on-the-links.uk.epub",
-     "size": 607463
-    },
-    {
-     "ext": "md",
-     "name": "agatha-christie-the-murder-on-the-links.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-murder-on-the-links-v1/agatha-christie-the-murder-on-the-links.uk.md",
-     "size": 611129
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "«Вбивство на полі для гольфу» — другий роман Агати Крісті про Пуаро, в якому фігурує блискучий бельгійський детектив та його помічник, капітан Гастінгс.",
-    "У цій характерній детективній історії Пуаро викликають до приморського містечка на півночі Франції відчайдушним листом від багатого бізнесмена, який боїться, що за ним полюють. Пуаро прибуває, щоб виявити, що бізнесмен уже мертвий, його тіло лежить обличчям донизу у відкритій могилі на полі для гольфу, з ножем у спині — жертва таємничого вбивства. Протягом наступних днів Пуаро змагається в кмітливості з зарозумілим паризьким детективом Жиро, а Гастінгс відчуває тугу за вродливою, але загадковою американською емігранткою, відомою йому лише як «Попелюшка». Разом Пуаро та Гастінгс розплутують складну мережу таємниць і обману, що стоять за вбивством.",
-    "Крісті заснувала цю таємницю на реальній французькій справі про вбивство, і вважається, що це перший детективний роман, який використав фразу «місце злочину»."
    ],
    "description_lang": "uk"
   },
