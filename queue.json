@@ -6,33 +6,28 @@
    "id": "ring-lardner-short-fiction",
    "title": "Short Fiction",
    "author": "Ring Lardner",
-   "percent": 81
+   "percent": 83
   },
   {
    "id": "romain-rolland-jean-christophe-gilbert-cannan",
    "title": "Jean-Christophe",
    "author": "Romain Rolland",
-   "percent": 27
-  },
-  {
-   "id": "ronald-a-knox-the-three-taps",
-   "title": "The Three Taps",
-   "author": "Ronald A. Knox",
-   "percent": 77
+   "percent": 30
   },
   {
    "id": "ronald-a-knox-the-viaduct-murder",
    "title": "The Viaduct Murder",
    "author": "Ronald A. Knox",
+   "percent": 25
+  },
+  {
+   "id": "rose-macaulay-dangerous-ages",
+   "title": "Dangerous Ages",
+   "author": "Rose Macaulay",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "rose-macaulay-dangerous-ages",
-   "title": "Dangerous Ages",
-   "author": "Rose Macaulay"
-  },
   {
    "id": "rose-wilder-lane-diverging-roads",
    "title": "Diverging Roads",
@@ -177,8 +172,13 @@
    "id": "sigrid-undset-jenny-w-emme",
    "title": "Jenny",
    "author": "Sigrid Undset"
+  },
+  {
+   "id": "sigrid-undset-the-bridal-wreath-charles-archer-j",
+   "title": "The Bridal Wreath",
+   "author": "Sigrid Undset"
   }
  ],
- "waiting": 63,
- "generated_at": "2026-12-29T02:09:34+00:00"
+ "waiting": 62,
+ "generated_at": "2026-12-29T02:24:35+00:00"
 }
