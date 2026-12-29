@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-29T01:21:52+00:00",
+ "generated_at": "2026-12-29T02:09:12+00:00",
  "books": [
+  {
+   "id": "ronald-a-knox-the-footsteps-at-the-lock",
+   "version": 1,
+   "tag": "ronald-a-knox-the-footsteps-at-the-lock-v1",
+   "fingerprint": "f50a8b9b7d9766fc",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ronald-a-knox-the-footsteps-at-the-lock-v1",
+   "date": "2026-12-29T02:09:11Z",
+   "title": "Сліди біля шлюзу",
+   "author": "Рональд А. Нокс",
+   "original": "Ronald A. Knox. The Footsteps at the Lock",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/ronald-a-knox/the-footsteps-at-the-lock",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ronald-a-knox-the-footsteps-at-the-lock-v1/ronald-a-knox-the-footsteps-at-the-lock.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "ronald-a-knox-the-footsteps-at-the-lock.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ronald-a-knox-the-footsteps-at-the-lock-v1/ronald-a-knox-the-footsteps-at-the-lock.uk.epub",
+     "size": 967310
+    },
+    {
+     "ext": "md",
+     "name": "ronald-a-knox-the-footsteps-at-the-lock.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ronald-a-knox-the-footsteps-at-the-lock-v1/ronald-a-knox-the-footsteps-at-the-lock.uk.md",
+     "size": 613004
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Дерек Бертел — грубий молодик, відданий випивці та наркотикам, і по вуха в боргах. Його молодший кузен, Найджел Бертел, — пихатий естет, який закінчує навчання в Оксфорді. Їх об’єднує дитинство без батьків і взаємна неприязнь. Дерек має успадкувати родинний статок із маєтку діда, коли йому виповниться двадцять п’ять, але якщо він помре раніше, бенефіціаром стане Найджел. Ускладнює ситуацію ще й можливість спадку від їхньої прабабусі, якщо вони доведуть, що припинили ворогувати.",
+    "Це фактори, що спонукають їх вирішити разом провести літню каное-відпустку на Темзі, попри їхню неприязнь. Коли вони повертаються з екскурсії, Найджелу потрібно повернутися до Оксфорда, щоб скласти іспити, і він залишає Дерека біля шлюзу Шипкот. За відсутності Найджела Дерек зникає — якраз перед своїм двадцять п’ятим днем народження. Враховуючи його саморуйнівний спосіб життя, його кредитори застрахували його життя. Тож Майлз Бредон, приватний детектив компанії «Неописане страхування», береться за розслідування.",
+    "Бредон знову подорожує у супроводі своєї кмітливої дружини Анджели, а також до них приєднується офіційний слідчий поліції, його друг часів війни, детектив Лейланд. «Сліди біля шлюзу» містить усі ознаки детективної прози Рональда Нокса: вишуканий стиль, переконливі характери та приємно заплутаний сюжет."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "rolf-boldrewood-robbery-under-arms",
    "version": 1,
@@ -43377,50 +43421,6 @@
     "Досліджуючи найглибшу частину Атлантичного океану, команда під керівництвом доктора Маракота втрачає зв’язок зі своїм кораблем і падає на дно океану. Там вони опиняються серед руїн стародавньої цивілізації Атлантиди.",
     "Як і деякі інші пізніші твори Артура Конан Дойла, цей роман містить елементи спіритизму та надприродного, теми й ідеї, що цікавили його в пізніші роки життя.",
     "«Безодня Маракота» вперше публікувалася частинами в журналах «The Saturday Evening Post» і «The Strand Magazine» у 1927–1928 роках, а згодом вийшла окремою книгою разом з іншими оповіданнями в 1929 році. Це видання Standard Ebooks базується на виданні 1929 року."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "arthur-conan-doyle-sir-nigel",
-   "version": 1,
-   "tag": "arthur-conan-doyle-sir-nigel-v1",
-   "fingerprint": "9579a834dc9d58e4",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arthur-conan-doyle-sir-nigel-v1",
-   "date": "2026-11-27T19:44:06Z",
-   "title": "Сер Найджел",
-   "author": "Артур Конан Дойл",
-   "original": "Arthur Conan Doyle. Sir Nigel",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Історичний роман"
-   ],
-   "source": "https://standardebooks.org/ebooks/arthur-conan-doyle/sir-nigel",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-conan-doyle-sir-nigel-v1/arthur-conan-doyle-sir-nigel.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "arthur-conan-doyle-sir-nigel.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-conan-doyle-sir-nigel-v1/arthur-conan-doyle-sir-nigel.uk.epub",
-     "size": 956604
-    },
-    {
-     "ext": "md",
-     "name": "arthur-conan-doyle-sir-nigel.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-conan-doyle-sir-nigel-v1/arthur-conan-doyle-sir-nigel.uk.md",
-     "size": 1201261
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Найджел Лорінг, останній нащадок знатного і колись процвітаючого роду воїнів, разом зі своєю бабусею намагається втримати їхній занепадаючий маєток. Найджел мріє стати лицарем і звершувати благородні вчинки, але не має засобів, щоб належно спорядитися. Завдяки щасливому випадку та власній вправності він невдовзі стає власником могутнього бойового коня та лицарських лат. Він приєднується до старого сімейного друга як зброєносець і вирушає з ним на війну до Франції. Перед тим, як покинути береги Англії, Найджел обіцяє своїй коханій, що не повернеться, щоб взяти її за дружину, доки не звершить три великі подвиги.",
-    "Події розгортаються від Англії до морської війни, а потім до Франції. У вирі численних небезпек лицарська дружина завжди прагне звершувати благородні вчинки, щоб здобути собі славу, і завжди керується найвищими ідеалами лицарства.",
-    "«Сер Найджел» уперше було опубліковано частинами 1905 року. Це приквел до «Білої роти», дія якого відбувається на початку Столітньої війни."
    ],
    "description_lang": "uk"
   }
