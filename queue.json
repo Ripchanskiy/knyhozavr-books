@@ -6,33 +6,28 @@
    "id": "ring-lardner-short-fiction",
    "title": "Short Fiction",
    "author": "Ring Lardner",
-   "percent": 73
-  },
-  {
-   "id": "rolf-boldrewood-robbery-under-arms",
-   "title": "Robbery Under Arms",
-   "author": "Rolf Boldrewood",
-   "percent": 96
+   "percent": 74
   },
   {
    "id": "romain-rolland-jean-christophe-gilbert-cannan",
    "title": "Jean-Christophe",
    "author": "Romain Rolland",
-   "percent": 15
+   "percent": 17
   },
   {
    "id": "ronald-a-knox-the-footsteps-at-the-lock",
    "title": "The Footsteps at the Lock",
    "author": "Ronald A. Knox",
+   "percent": 17
+  },
+  {
+   "id": "ronald-a-knox-the-three-taps",
+   "title": "The Three Taps",
+   "author": "Ronald A. Knox",
    "percent": 2
   }
  ],
  "next": [
-  {
-   "id": "ronald-a-knox-the-three-taps",
-   "title": "The Three Taps",
-   "author": "Ronald A. Knox"
-  },
   {
    "id": "ronald-a-knox-the-viaduct-murder",
    "title": "The Viaduct Murder",
@@ -177,8 +172,13 @@
    "id": "siegfried-sassoon-memoirs-of-an-infantry-officer",
    "title": "Memoirs of an Infantry Officer",
    "author": "Siegfried Sassoon"
+  },
+  {
+   "id": "sigfrid-siwertz-downstream-e-classen",
+   "title": "Downstream",
+   "author": "Sigfrid Siwertz"
   }
  ],
- "waiting": 65,
- "generated_at": "2026-12-29T01:13:50+00:00"
+ "waiting": 64,
+ "generated_at": "2026-12-29T01:22:20+00:00"
 }
