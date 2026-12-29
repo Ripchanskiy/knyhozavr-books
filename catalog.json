@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-29T12:30:50+00:00",
+ "generated_at": "2026-12-29T13:01:23+00:00",
  "books": [
+  {
+   "id": "sarah-orne-jewett-the-country-of-the-pointed-fir",
+   "version": 1,
+   "tag": "sarah-orne-jewett-the-country-of-the-pointed-fir-v1",
+   "fingerprint": "af0601340a424985",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/sarah-orne-jewett-the-country-of-the-pointed-fir-v1",
+   "date": "2026-12-29T13:01:22Z",
+   "title": "Країна гострих ялин",
+   "author": "Сара Орн Джуетт",
+   "original": "Sarah Orne Jewett. The Country of the Pointed Firs",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/sarah-orne-jewett/the-country-of-the-pointed-firs",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/sarah-orne-jewett-the-country-of-the-pointed-fir-v1/sarah-orne-jewett-the-country-of-the-pointed-fir.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "sarah-orne-jewett-the-country-of-the-pointed-fir.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/sarah-orne-jewett-the-country-of-the-pointed-fir-v1/sarah-orne-jewett-the-country-of-the-pointed-fir.uk.epub",
+     "size": 550562
+    },
+    {
+     "ext": "md",
+     "name": "sarah-orne-jewett-the-country-of-the-pointed-fir.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/sarah-orne-jewett-the-country-of-the-pointed-fir-v1/sarah-orne-jewett-the-country-of-the-pointed-fir.uk.md",
+     "size": 398484
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Країна гострих ялин» уперше була опублікована частинами в 1896 році в журналі «Атлантик», а згодом розширена до обсягу роману.",
+    "Оповідачка, як і сама Джуїтт, — письменниця середнього віку. Вона їде до вигаданого прибережного містечка Даннет-Лендінг у штаті Мен, щоб знайти час і місце для писання. Там вона знайомиться з його мешканцями, зокрема зі своєю господинею, місіс Алмірою Тодд, вдовою та травницею; вона винаймає порожній будинок школи як місце для роботи; і разом із місіс Тодд вирушає на човні, щоб зустрітися з братом місіс Тодд та її літньою матір’ю. «Країна гострих ялин» не стільки зосереджена на сюжеті, скільки на місці дії — його ритмах, людях і мові. Вона передає ізольованість, єдність і занепад маленького містечка.",
+    "Його часто називають найкращим твором Джуїтт і одним із найвпливовіших творів американського літературного регіоналізму. Вілла Кетер вважала його одним із найтриваліших американських літературних творів усіх часів."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "samuel-r-delany-the-jewels-of-aptor",
    "version": 1,
@@ -43370,50 +43414,6 @@
     "Садиба Чімніз, що була місцем дії попереднього роману Крісті «Таємниця Чімнізів», здана в оренду лордом і леді Кут, які влаштовують вечірку на вихідні. Один із гостей, Джеррі Вейд, має звичку довго спати, тому друзі вирішують розіграти його, оточивши його ліжко вісьмома будильниками. Звісно, наступного ранку його знаходять убитим у ліжку, а одного з будильників бракує — у його спальні залишаються лише сім циферблатів.",
     "Ейлін «Бандел» Катергем, дочка власниці Чімнізів і одна з героїнь роману «Таємниця Чімнізів», приєднується до суперінтенданта Беттла в розслідуванні злочину. Її наполегливість приводить її до схеми масштабного промислового шпигунства — і таємничого таємного товариства.",
     "На відміну від «Таємниці Чімнізів», «Таємниця семи циферблатів» була зустрінута посередньо: сучасні критики скаржилися на брак тієї жвавості, яка робила «Таємницю» такою чарівною, майже нерозв’язну загадку та неймовірну кінцівку роману. Крісті написала його в те, що вона називала своєю «плутократичною епохою», коли вона віддавала перевагу легко та швидко написаним історіям, які можна було продати за дуже великі суми американським видавцям."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "agatha-christie-the-secret-adversary",
-   "version": 1,
-   "tag": "agatha-christie-the-secret-adversary-v1",
-   "fingerprint": "29099936af2b7f2c",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/agatha-christie-the-secret-adversary-v1",
-   "date": "2026-11-30T07:13:56Z",
-   "title": "Таємний ворог",
-   "author": "Аґата Крісті",
-   "original": "Agatha Christie. The Secret Adversary",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Детектив"
-   ],
-   "source": "https://standardebooks.org/ebooks/agatha-christie/the-secret-adversary",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-secret-adversary-v1/agatha-christie-the-secret-adversary.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "agatha-christie-the-secret-adversary.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-secret-adversary-v1/agatha-christie-the-secret-adversary.uk.epub",
-     "size": 748952
-    },
-    {
-     "ext": "md",
-     "name": "agatha-christie-the-secret-adversary.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-secret-adversary-v1/agatha-christie-the-secret-adversary.uk.md",
-     "size": 736036
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Таємничий супротивник, другий роман Агати Крісті, знайомить нас із Томмі та Таппенс, двома улюбленими читачами шукачами пригод і розгадувачами таємниць.",
-    "Роман обертається навколо таємничої молодої дівчини, яка страждає на амнезію та була присутня на борту «Лузитанії» під час її затоплення. Намагаючись розгадати цю таємницю, Томмі та Таппенс опиняються вплутаними в інтриги з таємничими мільйонерами та небезпечну політику держав.",
-    "Сучасні рецензії на «Таємничого супротивника» були позитивними, а успіх роману проклав шлях не лише для майбутніх пригод Томмі та Таппенс, а й для довгої та славної кар’єри Крісті як письменниці."
    ],
    "description_lang": "uk"
   }
