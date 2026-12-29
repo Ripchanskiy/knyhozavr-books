@@ -755,15 +755,6 @@
   "review": true,
   "tag": "arthur-b-reeve-craig-kennedy-stories-v1"
  },
- "arthur-machen-the-secret-glory": {
-  "bytes": 1227605,
-  "chapters": 7,
-  "date": "2026-11-28",
-  "fingerprint": "74e2d9ad9e798d4c",
-  "rel": "arthur-machen/the-secret-glory",
-  "review": true,
-  "tag": "arthur-machen-the-secret-glory-v1"
- },
  "arthur-machen-the-three-impostors": {
   "bytes": 1186189,
   "chapters": 9,
@@ -8710,6 +8701,15 @@
   "rel": "ring-lardner/my-four-weeks-in-france",
   "review": true,
   "tag": "ring-lardner-my-four-weeks-in-france-v1"
+ },
+ "ring-lardner-short-fiction": {
+  "bytes": 9856735,
+  "chapters": 76,
+  "date": "2026-12-29",
+  "fingerprint": "3e1b202de4417ede",
+  "rel": "ring-lardner/short-fiction",
+  "review": true,
+  "tag": "ring-lardner-short-fiction-v1"
  },
  "robert-derby-holmes-a-yankee-in-the-trenches": {
   "bytes": 1241832,
