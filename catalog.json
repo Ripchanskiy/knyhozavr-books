@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-28T23:02:00+00:00",
+ "generated_at": "2026-12-29T00:00:32+00:00",
  "books": [
+  {
+   "id": "romain-rolland-clerambault-katherine-miller",
+   "version": 1,
+   "tag": "romain-rolland-clerambault-katherine-miller-v1",
+   "fingerprint": "dcecbd5f7676ddc7",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/romain-rolland-clerambault-katherine-miller-v1",
+   "date": "2026-12-29T00:00:32Z",
+   "title": "Клерамбо",
+   "author": "Ромен Роллан",
+   "original": "Romain Rolland. Clerambault",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/romain-rolland/clerambault/katherine-miller",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/romain-rolland-clerambault-katherine-miller-v1/romain-rolland-clerambault-katherine-miller.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "romain-rolland-clerambault-katherine-miller.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/romain-rolland-clerambault-katherine-miller-v1/romain-rolland-clerambault-katherine-miller.uk.epub",
+     "size": 648459
+    },
+    {
+     "ext": "md",
+     "name": "romain-rolland-clerambault-katherine-miller.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/romain-rolland-clerambault-katherine-miller-v1/romain-rolland-clerambault-katherine-miller.uk.md",
+     "size": 777386
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Клерамбо — маловідомий поет у Франції перед Першою світовою війною, прихильник європейської інтеграції та неможливості війни. Але коли оголошують війну, його захоплює навколишній націоналізм і мілітаризм, хоча він і відчуває дискомфорт та усвідомлює, що його погляди змінилися. Лише коли його родину спіткає трагедія, він змушений нарешті визнати свою причетність до війни та руйнувань, які вона спричинила. Він вирішує виступати проти війни, але це не приносить йому друзів. Його засуджують як зрадника — навіть колишні друзі та колеги.",
+    "Попри публічні та приватні відмови, Клерамбо продовжує присвячувати свій час і літературний хист викриттю злочинів, що кояться. Зрештою він зустрічає потенційних революціонерів, які поділяють його погляди на війну та французьке суспільство, але прагнуть більш радикальних дій, ніж ті, які може схвалити Клерамбо.",
+    "Хоча формально роман присвячено війні, Роллан дає зрозуміти, що насправді він про важливість збереження свободи думки, навіть (або особливо) в часи майже одностайної думки. Роллана, який раніше отримав Нобелівську премію з літератури, Штефан Цвайґ назвав сумлінням Європи. Клерамбо надає чимало доказів цього твердження і є сильним захистом індивідуальності від гноблення масами, а також палким закликом до миру як між, так і всередині націй."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "robert-louis-stevenson-the-master-of-ballantrae",
    "version": 1,
@@ -43374,50 +43418,6 @@
    "description": [
     "Епічна поема «Ґудрун» (або «Кудрун») — це героїчний епос середньоверхньонімецькою мовою XIII століття, написаний невідомим поетом, який, ймовірно, був баварцем або австрійцем. Твір зберігся в єдиному рукописі й часто розглядається як антитеза до «Пісні про Нібелунгів»; там, де «Пісня про Нібелунгів» наголошує на трагічній помсті, «Ґудрун» підкреслює жіночу стійкість і примирення.",
     "Історія починається з викрадення матері Ґудрун, Гільди, воїном Гаґеном, який згодом стає її чоловіком. Їхня дочка Ґудрун заручена з Гервіком із Зеландії, але її викрадає Гартмут із Нормандії та тримає в полоні багато років, змушуючи її зазнавати злигоднів і відмовляючись одружитися з ним. Після тривалої боротьби її наречений Гервік і її родина на чолі з братом Ортвіном розпочинають війну, щоб її врятувати."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "anne-bronte-the-tenant-of-wildfell-hall",
-   "version": 1,
-   "tag": "anne-bronte-the-tenant-of-wildfell-hall-v1",
-   "fingerprint": "631a71f43fbb904e",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anne-bronte-the-tenant-of-wildfell-hall-v1",
-   "date": "2026-11-27T11:27:30Z",
-   "title": "Мешканка Вайлфел-Голу",
-   "author": "Анна Бронте",
-   "original": "Anne Brontë. The Tenant of Wildfell Hall",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Художня проза"
-   ],
-   "source": "https://standardebooks.org/ebooks/anne-bronte/the-tenant-of-wildfell-hall",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anne-bronte-the-tenant-of-wildfell-hall-v1/anne-bronte-the-tenant-of-wildfell-hall.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "anne-bronte-the-tenant-of-wildfell-hall.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anne-bronte-the-tenant-of-wildfell-hall-v1/anne-bronte-the-tenant-of-wildfell-hall.uk.epub",
-     "size": 996665
-    },
-    {
-     "ext": "md",
-     "name": "anne-bronte-the-tenant-of-wildfell-hall.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anne-bronte-the-tenant-of-wildfell-hall-v1/anne-bronte-the-tenant-of-wildfell-hall.uk.md",
-     "size": 1589518
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "«Мешканка Дикого Холу» був другим романом, написаним Енн Бронте, наймолодшою з сестер Бронте.",
-    "Роман починається з приїзду молодої вдови, місіс Ґрем, у сільську місцевість. Вона привозить із собою п’ятирічного сина Артура й оселяється в напівзруйнованому Дикому Холі. Невдовзі навколо неї починають кружляти плітки, які ставлять під сумнів її таємниче минуле та близькість її стосунків із домовласником.",
-    "Вперше опублікований у 1848 році під псевдонімом Ектон Белл, роман «Мешканка Дикого Холу» вважався шокуючим за тогочасними мірками через теми сімейної незлагоди, пияцтва та подружньої зради. Можливо, саме тому він швидко став успішним видавничим проєктом. Однак, коли Енн померла від туберкульозу, її сестра Шарлотта заборонила перевидання роману до 1854 року, можливо, побоюючись за репутацію сестри, хоча дехто приписував її дії заздрощам."
    ],
    "description_lang": "uk"
   }
