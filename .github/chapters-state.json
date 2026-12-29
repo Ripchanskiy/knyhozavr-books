@@ -8864,6 +8864,15 @@
   "review": true,
   "tag": "samuel-johnson-the-history-of-rasselas-prince-of-v1"
  },
+ "samuel-r-delany-the-jewels-of-aptor": {
+  "bytes": 1338499,
+  "chapters": 14,
+  "date": "2026-12-29",
+  "fingerprint": "58ecb083d4e9fdbc",
+  "rel": "samuel-r-delany/the-jewels-of-aptor",
+  "review": true,
+  "tag": "samuel-r-delany-the-jewels-of-aptor-v1"
+ },
  "walter-pater-marius-the-epicurean": {
   "bytes": 2665715,
   "chapters": 29,
@@ -8872,15 +8881,6 @@
   "rel": "walter-pater/marius-the-epicurean",
   "review": true,
   "tag": "walter-pater-marius-the-epicurean-v1"
- },
- "walter-white-the-fire-in-the-flint": {
-  "bytes": 1916660,
-  "chapters": 23,
-  "date": "2026-11-29",
-  "fingerprint": "75166207b723bf65",
-  "rel": "walter-white/the-fire-in-the-flint",
-  "review": true,
-  "tag": "walter-white-the-fire-in-the-flint-v1"
  },
  "william-hope-hodgson-the-night-land": {
   "bytes": 3241202,
