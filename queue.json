@@ -6,33 +6,28 @@
    "id": "saki-short-fiction",
    "title": "Short Fiction",
    "author": "Saki",
-   "percent": 52
-  },
-  {
-   "id": "samuel-butler-erewhon-revisited",
-   "title": "Erewhon Revisited",
-   "author": "Samuel Butler",
-   "percent": 69
+   "percent": 65
   },
   {
    "id": "samuel-pepys-the-diary",
    "title": "The Diary",
    "author": "Samuel Pepys",
-   "percent": 2
+   "percent": 6
   },
   {
    "id": "samuel-r-delany-the-jewels-of-aptor",
    "title": "The Jewels of Aptor",
    "author": "Samuel R. Delany",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 36
+  },
   {
    "id": "samuel-richardson-clarissa",
    "title": "Clarissa",
-   "author": "Samuel Richardson"
-  },
+   "author": "Samuel Richardson",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "sarah-orne-jewett-the-country-of-the-pointed-fir",
    "title": "The Country of the Pointed Firs",
@@ -177,8 +172,13 @@
    "id": "theodore-roosevelt-a-book-lovers-holidays-in-the",
    "title": "A Book-Lover’s Holidays in the Open",
    "author": "Theodore Roosevelt"
+  },
+  {
+   "id": "theodore-roosevelt-an-autobiography",
+   "title": "An Autobiography",
+   "author": "Theodore Roosevelt"
   }
  ],
- "waiting": 75,
- "generated_at": "2026-12-29T11:04:03+00:00"
+ "waiting": 123,
+ "generated_at": "2026-12-29T11:34:40+00:00"
 }
