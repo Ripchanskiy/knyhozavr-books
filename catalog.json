@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-29T10:33:07+00:00",
+ "generated_at": "2026-12-29T10:46:48+00:00",
  "books": [
+  {
+   "id": "samuel-butler-erewhon",
+   "version": 1,
+   "tag": "samuel-butler-erewhon-v1",
+   "fingerprint": "47cae803a8d40758",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/samuel-butler-erewhon-v1",
+   "date": "2026-12-29T10:46:48Z",
+   "title": "Еревон",
+   "author": "Семюел Батлер",
+   "original": "Samuel Butler. Erewhon",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Сатира"
+   ],
+   "source": "https://standardebooks.org/ebooks/samuel-butler/erewhon",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/samuel-butler-erewhon-v1/samuel-butler-erewhon.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "samuel-butler-erewhon.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/samuel-butler-erewhon-v1/samuel-butler-erewhon.uk.epub",
+     "size": 887656
+    },
+    {
+     "ext": "md",
+     "name": "samuel-butler-erewhon.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/samuel-butler-erewhon-v1/samuel-butler-erewhon.uk.md",
+     "size": 776292
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У прагненні знайти кращі землі для вівчарства в одній неназваній британській колонії, Гіґґс вирішує перетнути далекий гірський хребет. На іншому боці він відкриває не порожні хвилясті рівнини, які малював його розум, а цілком нову цивілізацію: землю Еревон. Посвячений у звичаї їхньої культури, він намагається якомога точніше переписати їхні думки про народження, смерть, машини, виробництво їжі, їхню фінансову систему та багато інших предметів, які на перший погляд здаються абсурдними оповідачеві, але часто виявляють абсурдність і в його власному мисленні.",
+    "«Еревон» мав надзвичайно теплий прийом після першої (і анонімної) публікації, а його сатиричний коментар щодо сучасних вікторіанських поглядів забезпечив йому комерційний успіх. Семюел Батлер втілив у романі свої філософські ідеї, зокрема розділи, засновані на його інтересі до теорії дарвінівської еволюції та потенційного піднесення штучної свідомості. Джордж Орвелл високо цінував цей роман, а еревонська філософія щодо небезпеки машин навіть знайшла своє відображення в серії «Дюна» Френка Герберта як «джихад Батлера»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "s-s-van-dine-the-greene-murder-case",
    "version": 1,
@@ -43328,48 +43371,6 @@
    "description": [
     "У праці «Душі чорношкірих людей» соціолог В. Е. Б. Дюбуа ввів поняття «завіси» — відокремлення внутрішнього світу чорношкірих американців від їхніх білих співвітчизників. «Темні води: голоси з-за завіси» — це збірка есе, віршів і короткої прози, яка намагається дати багатогранний погляд за завісу на життя чорношкірих американців і висловити їхні часто ігноровані проблеми.",
     "Написана після Першої світової війни, сімнадцять років по тому, як з’явилися «Душі чорношкірих людей», і в час, коли расова напруга була закріплена в сумнозвісних законах Джима Кроу, ця праця торкається широкого кола тем — від філософських до конкретних. Головний меседж Дюбуа — прагнення до рівності. Він рішуче виступає проти колоніалізму, надмірного матеріалізму та законів Джима Кроу, а також розмірковує про те, що лише належна освіта та загальне виборче право можуть закласти основу для більш справедливого суспільства. Унікальне поєднання різних стилів письма яскраво передає як його розчарування, так і віру в можливість майбутнього, в якому люди всіх кольорів шкіри житимуть на рівних."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "voltairine-de-cleyre-short-fiction",
-   "version": 1,
-   "tag": "voltairine-de-cleyre-short-fiction-v1",
-   "fingerprint": "bb80e84a657a8f9a",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/voltairine-de-cleyre-short-fiction-v1",
-   "date": "2026-11-29T06:55:52Z",
-   "title": "Коротка проза",
-   "author": "Волтарін де Клер",
-   "original": "Voltairine de Cleyre. Short Fiction",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Художня проза"
-   ],
-   "source": "https://standardebooks.org/ebooks/voltairine-de-cleyre/short-fiction",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/voltairine-de-cleyre-short-fiction-v1/voltairine-de-cleyre-short-fiction.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "voltairine-de-cleyre-short-fiction.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/voltairine-de-cleyre-short-fiction-v1/voltairine-de-cleyre-short-fiction.uk.epub",
-     "size": 521447
-    },
-    {
-     "ext": "md",
-     "name": "voltairine-de-cleyre-short-fiction.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/voltairine-de-cleyre-short-fiction-v1/voltairine-de-cleyre-short-fiction.uk.md",
-     "size": 253523
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Хоча більшість творів Вольтаріни де Клер була написана у формі поезії, вона також створила кілька коротких оповідань та нарисів у прозовій формі. Де Клер, чиє життя і кар’єра збіглися з розквітом Позолоченого віку в Сполучених Штатах, у своїх творах зобразила життя міської бідноти, особливо жінок, відображаючи свої соціальні занепокоєння та радикальні політичні погляди як анархо-феміністки."
    ],
    "description_lang": "uk"
   },
