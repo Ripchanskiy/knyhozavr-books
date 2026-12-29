@@ -1,13 +1,4 @@
 {
- "agatha-christie-partners-in-crime": {
-  "bytes": 1755459,
-  "chapters": 17,
-  "date": "2026-11-29",
-  "fingerprint": "8e790ac1ff05d7ff",
-  "rel": "agatha-christie/partners-in-crime",
-  "review": true,
-  "tag": "agatha-christie-partners-in-crime-v1"
- },
  "agatha-christie-poirot-investigates": {
   "bytes": 1260534,
   "chapters": 11,
@@ -8836,6 +8827,15 @@
   "rel": "roswitha-of-gandersheim/plays",
   "review": true,
   "tag": "roswitha-of-gandersheim-plays-christopher-st-joh-v1"
+ },
+ "rudyard-kipling-captains-courageous": {
+  "bytes": 1223674,
+  "chapters": 10,
+  "date": "2026-12-29",
+  "fingerprint": "faa574c37f4e515d",
+  "rel": "rudyard-kipling/captains-courageous",
+  "review": true,
+  "tag": "rudyard-kipling-captains-courageous-v1"
  },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
