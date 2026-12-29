@@ -881,15 +881,6 @@
   "review": true,
   "tag": "beatrix-potter-short-fiction-v1"
  },
- "benjamin-disraeli-sybil": {
-  "bytes": 4991482,
-  "chapters": 73,
-  "date": "2026-11-30",
-  "fingerprint": "910769d8b6adbc17",
-  "rel": "benjamin-disraeli/sybil",
-  "review": true,
-  "tag": "benjamin-disraeli-sybil-v1"
- },
  "bertrand-russell-roads-to-freedom": {
   "bytes": 1238120,
   "chapters": 11,
@@ -8872,6 +8863,15 @@
   "rel": "sax-rohmer/the-insidious-dr-fu-manchu",
   "review": true,
   "tag": "sax-rohmer-the-insidious-dr-fu-manchu-v1"
+ },
+ "selma-lagerlof-the-emperor-of-portugallia-velma": {
+  "bytes": 2524128,
+  "chapters": 46,
+  "date": "2026-12-29",
+  "fingerprint": "25a538dac23f5645",
+  "rel": "selma-lagerlof/the-emperor-of-portugallia",
+  "review": true,
+  "tag": "selma-lagerlof-the-emperor-of-portugallia-velma-v1"
  },
  "walter-pater-marius-the-epicurean": {
   "bytes": 2665715,
