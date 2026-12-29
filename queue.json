@@ -6,33 +6,28 @@
    "id": "saki-short-fiction",
    "title": "Short Fiction",
    "author": "Saki",
-   "percent": 65
+   "percent": 87
   },
   {
    "id": "samuel-pepys-the-diary",
    "title": "The Diary",
    "author": "Samuel Pepys",
-   "percent": 6
-  },
-  {
-   "id": "samuel-r-delany-the-jewels-of-aptor",
-   "title": "The Jewels of Aptor",
-   "author": "Samuel R. Delany",
-   "percent": 36
+   "percent": 13
   },
   {
    "id": "samuel-richardson-clarissa",
    "title": "Clarissa",
    "author": "Samuel Richardson",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 6
+  },
   {
    "id": "sarah-orne-jewett-the-country-of-the-pointed-fir",
    "title": "The Country of the Pointed Firs",
-   "author": "Sarah Orne Jewett"
-  },
+   "author": "Sarah Orne Jewett",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "sax-rohmer-brood-of-the-witch-queen",
    "title": "Brood of the Witch-Queen",
@@ -177,8 +172,13 @@
    "id": "theodore-roosevelt-an-autobiography",
    "title": "An Autobiography",
    "author": "Theodore Roosevelt"
+  },
+  {
+   "id": "theodore-roosevelt-the-rough-riders",
+   "title": "The Rough Riders",
+   "author": "Theodore Roosevelt"
   }
  ],
- "waiting": 123,
- "generated_at": "2026-12-29T11:34:40+00:00"
+ "waiting": 122,
+ "generated_at": "2026-12-29T12:31:12+00:00"
 }
