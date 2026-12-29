@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-29T13:01:23+00:00",
+ "generated_at": "2026-12-29T13:04:54+00:00",
  "books": [
+  {
+   "id": "saki-short-fiction",
+   "version": 1,
+   "tag": "saki-short-fiction-v1",
+   "fingerprint": "68356d2cdde85717",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/saki-short-fiction-v1",
+   "date": "2026-12-29T13:04:53Z",
+   "title": "Коротка проза",
+   "author": "Саки",
+   "original": "Saki. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор",
+    "Сатира",
+    "Оповідання"
+   ],
+   "source": "https://standardebooks.org/ebooks/saki/short-fiction",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/saki-short-fiction-v1/saki-short-fiction.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "saki-short-fiction.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/saki-short-fiction-v1/saki-short-fiction.uk.epub",
+     "size": 1440121
+    },
+    {
+     "ext": "md",
+     "name": "saki-short-fiction.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/saki-short-fiction-v1/saki-short-fiction.uk.md",
+     "size": 2197031
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Ім’я Сакі регулярно згадується поряд з О. Генрі та іншими як одне з імен у пантеоні майстрів короткої прози. Як і в О. Генрі, оповідання Сакі були написані в перші роки двадцятого століття, але Сакі відомий більше своїм гострим і часом уїдливим гумором («Нове вино в старих міхах»), ніж несподіваними кінцівками, хоча він був здатний і на це («Відчинене вікно»). Журналіст, а також автор художньої прози, Сакі висміював вищий світ свого часу у серії оповідань про «Реджинальда» та «Кловіса». Він міг бути й доволі макабричним, багато його оповідань демонструють небезпеку диких тварин («Ворогуючі сусіди») і, що дивно, дітей («Габріель-Ернест»). Йому вдалося висміяти роздрібну торгівлю в оповіданні, що супроводжувало рекламу Selfridges («Романтика бізнесу»), хоча, здається, у Selfridges не зрозуміли гумору.",
+    "Хоча він найвідоміший під псевдонімом, Сакі регулярно використовував і своє справжнє ім’я Г. Г. Монро у своїх публікаціях у газетах, які першими надрукували майже всі його оповідання.",
+    "Це видання Standard Ebooks містить усі короткі художні твори, які публікував Сакі."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "sarah-orne-jewett-the-country-of-the-pointed-fir",
    "version": 1,
