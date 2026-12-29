@@ -1,13 +1,4 @@
 {
- "alain-rene-lesage-gil-blas-tobias-smollett": {
-  "bytes": 9304067,
-  "chapters": 136,
-  "date": "2026-12-01",
-  "fingerprint": "9bab253a5fea6361",
-  "rel": "alain-rene-lesage/gil-blas",
-  "review": true,
-  "tag": "alain-rene-lesage-gil-blas-tobias-smollett-v1"
- },
  "alan-sullivan-the-jade-god": {
   "bytes": 1658159,
   "chapters": 14,
@@ -8881,6 +8872,15 @@
   "rel": "seneca/dialogues",
   "review": true,
   "tag": "seneca-dialogues-aubrey-stewart-v1"
+ },
+ "siegfried-sassoon-memoirs-of-a-foxhunting-man": {
+  "bytes": 1942091,
+  "chapters": 11,
+  "date": "2026-12-29",
+  "fingerprint": "5ad578502cf0276b",
+  "rel": "siegfried-sassoon/memoirs-of-a-foxhunting-man",
+  "review": true,
+  "tag": "siegfried-sassoon-memoirs-of-a-foxhunting-man-v1"
  },
  "walter-pater-marius-the-epicurean": {
   "bytes": 2665715,
