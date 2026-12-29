@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-29T16:21:39+00:00",
+ "generated_at": "2026-12-29T18:00:37+00:00",
  "books": [
+  {
+   "id": "seneca-dialogues-aubrey-stewart",
+   "version": 1,
+   "tag": "seneca-dialogues-aubrey-stewart-v1",
+   "fingerprint": "3b074af203f57b27",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/seneca-dialogues-aubrey-stewart-v1",
+   "date": "2026-12-29T18:00:37Z",
+   "title": "Діалоги",
+   "author": "Сенека",
+   "original": "Seneca. Dialogues",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [],
+   "source": "https://standardebooks.org/ebooks/seneca/dialogues/aubrey-stewart",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/seneca-dialogues-aubrey-stewart-v1/seneca-dialogues-aubrey-stewart.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "seneca-dialogues-aubrey-stewart.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/seneca-dialogues-aubrey-stewart-v1/seneca-dialogues-aubrey-stewart.uk.epub",
+     "size": 1243914
+    },
+    {
+     "ext": "md",
+     "name": "seneca-dialogues-aubrey-stewart.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/seneca-dialogues-aubrey-stewart-v1/seneca-dialogues-aubrey-stewart.uk.md",
+     "size": 2082540
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Сенека Молодший був державним діячем і філософом, який жив у Римі на зорі нашої ери. Хоча він написав чимало трагедій та інших творів, сьогодні його, мабуть, найбільше знають за праці зі стоїчної філософії та принципів.",
+    "Сенека не писав книжок про стоїцизм; натомість він складав есе та надсилав листи протягом свого життя, у яких викладав цю філософію. Оскільки ці есе та листи адресовані його друзям і сучасникам, вони написані в розмовному стилі, і тому їх називають його «Діалогами». Деякі були написані друзям з приводу смерті їхніх близьких, щоб утішити та розрадити їх. Інші були написані, щоб допомогти друзям із їхніми вадами характеру, наприклад, із гнівом. Один, «Про милосердя», був адресований імператору Нерону в спробі спрямувати його на шлях доброго державного управління.",
+    "Ця збірка містить усі його діалоги, зокрема й довший твір «Про блага»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "selma-lagerlof-the-emperor-of-portugallia-velma",
    "version": 1,
@@ -43373,50 +43415,6 @@
     "«Сучасний спосіб життя» Ентоні Троллопа — його найдовший роман, виданий у двох томах 1875 року після першої публікації в серійній формі.",
     "Після тривалого візиту до Австралії та Нової Зеландії 1872 року Троллоп був обурений, повернувшись до Англії, низкою фінансових скандалів, і вирішив викрити нечесність, корупцію та жадібність, які вони втілювали. «Сучасний спосіб життя» зосереджується навколо іноземного бізнесмена Августа Мельмотта, який здобув популярність у Лондоні, незважаючи на чутки про його минулі оборудки на континенті. Він надзвичайно багатий, і його дочка Марі вважається бажаною партією для кількох аристократичних юнаків, які шукають статків. Мельмотт здобуває значний вплив завдяки своєму багатству. Він піднімається в суспільстві і його навіть висувають кандидатом у парламент, незважаючи на загальне відчуття, що він має бути шахраєм і брехуном. Різноманітні побічні сюжети переплітаються навколо цієї центральної ідеї.",
     "«Сучасний спосіб життя» зазвичай вважається одним із найкращих романів Троллопа і часто входить до списків найкращих романів, написаних англійською мовою."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "william-james-the-varieties-of-religious-experie",
-   "version": 1,
-   "tag": "william-james-the-varieties-of-religious-experie-v1",
-   "fingerprint": "4ec4999444eef38d",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/william-james-the-varieties-of-religious-experie-v1",
-   "date": "2026-12-01T00:33:49Z",
-   "title": "Різновиди релігійного досвіду",
-   "author": "Вільям Джеймс",
-   "original": "William James. The Varieties of Religious Experience",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Філософія",
-    "Релігія"
-   ],
-   "source": "https://standardebooks.org/ebooks/william-james/the-varieties-of-religious-experience",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-james-the-varieties-of-religious-experie-v1/william-james-the-varieties-of-religious-experie.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "william-james-the-varieties-of-religious-experie.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-james-the-varieties-of-religious-experie-v1/william-james-the-varieties-of-religious-experie.uk.epub",
-     "size": 1056847
-    },
-    {
-     "ext": "md",
-     "name": "william-james-the-varieties-of-religious-experie.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-james-the-varieties-of-religious-experie-v1/william-james-the-varieties-of-religious-experie.uk.md",
-     "size": 1820538
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "«Різновиди релігійного досвіду» — це відредагований варіант Ґіффордових лекцій Вільяма Джеймса з природної теології, які він прочитав в Единбурзькому університеті, Шотландія, між 1901 і 1902 роками. Джеймс мав намір у цих лекціях повніше оцінити релігію через філософську призму, але проблеми зі здоров’ям змусили його відмовитися від цієї мети, залишивши лекції переважно описом багатьох різних способів, якими люди безпосередньо та миттєво переживають релігію. До них належать такі способи, як здоровий глузд, святість, навернення та містицизм.",
-    "Ця праця є одним із фундаментальних текстів у галузі психології релігії, яка розвивалася паралельно з сучасними підходами до експериментальної психології, що сягають 1890-х років. «Різновиди релігійного досвіду» не виходить з друку від часу публікації та має усталене місце в західному каноні."
    ],
    "description_lang": "uk"
   }
