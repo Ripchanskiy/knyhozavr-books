@@ -6,33 +6,28 @@
    "id": "saki-short-fiction",
    "title": "Short Fiction",
    "author": "Saki",
-   "percent": 46
+   "percent": 52
   },
   {
    "id": "samuel-butler-erewhon-revisited",
    "title": "Erewhon Revisited",
    "author": "Samuel Butler",
-   "percent": 46
-  },
-  {
-   "id": "samuel-johnson-the-history-of-rasselas-prince-of",
-   "title": "The History of Rasselas, Prince of Abyssinia",
-   "author": "Samuel Johnson",
-   "percent": 48
+   "percent": 69
   },
   {
    "id": "samuel-pepys-the-diary",
    "title": "The Diary",
    "author": "Samuel Pepys",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 2
+  },
   {
    "id": "samuel-r-delany-the-jewels-of-aptor",
    "title": "The Jewels of Aptor",
-   "author": "Samuel R. Delany"
-  },
+   "author": "Samuel R. Delany",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "samuel-richardson-clarissa",
    "title": "Clarissa",
@@ -177,8 +172,13 @@
    "id": "theodore-dreiser-the-financier",
    "title": "The Financier",
    "author": "Theodore Dreiser"
+  },
+  {
+   "id": "theodore-roosevelt-a-book-lovers-holidays-in-the",
+   "title": "A Book-Lover’s Holidays in the Open",
+   "author": "Theodore Roosevelt"
   }
  ],
- "waiting": 76,
- "generated_at": "2026-12-29T10:47:14+00:00"
+ "waiting": 75,
+ "generated_at": "2026-12-29T11:04:03+00:00"
 }
