@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-29T15:00:01+00:00",
+ "generated_at": "2026-12-29T15:08:01+00:00",
  "books": [
+  {
+   "id": "sax-rohmer-the-insidious-dr-fu-manchu",
+   "version": 1,
+   "tag": "sax-rohmer-the-insidious-dr-fu-manchu-v1",
+   "fingerprint": "1250b7e02c0c357c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/sax-rohmer-the-insidious-dr-fu-manchu-v1",
+   "date": "2026-12-29T15:08:01Z",
+   "title": "Підступний доктор Фу-Манчу",
+   "author": "Сакс Ромер",
+   "original": "Sax Rohmer. The Insidious Dr. Fu-Manchu",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/sax-rohmer/the-insidious-dr-fu-manchu",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/sax-rohmer-the-insidious-dr-fu-manchu-v1/sax-rohmer-the-insidious-dr-fu-manchu.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "sax-rohmer-the-insidious-dr-fu-manchu.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/sax-rohmer-the-insidious-dr-fu-manchu-v1/sax-rohmer-the-insidious-dr-fu-manchu.uk.epub",
+     "size": 769626
+    },
+    {
+     "ext": "md",
+     "name": "sax-rohmer-the-insidious-dr-fu-manchu.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/sax-rohmer-the-insidious-dr-fu-manchu-v1/sax-rohmer-the-insidious-dr-fu-manchu.uk.md",
+     "size": 718996
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Підступний доктор Фу-Манчу, вперше виданий у Великій Британії під назвою «Таємниця доктора Фу-Манчу», — це перший роман, який знайомить з неповторним Фу-Манчу, відомим не лише своїми вусами, а й тим, що він майже непереможний кримінальний геній і частина «Жовтої небезпеки». Цей роман є збіркою раніше опублікованих оповідань, які Ромер дещо переробив, щоб створити цілісну історію.",
+    "Оповідач, доктор Петрі, є своєрідним Вотсоном для Холмса Нейленда Сміта; але Сміт більше нагадує Джеймса Бонда, ніж Шерлока Холмса, коли двоє прориваються крізь сцени дії та ситуації, близькі до смерті, сплановані Фу-Манчу, майстром науки, хімії та отруйником.",
+    "Цей роман був одним із перших, що популяризував троп «загадкового китайця», елемент, який згодом став настільки клішованим, що Рональд Нокс, відомий автор детективних історій, заявив, що «жоден китаєць не повинен фігурувати» в хороших детективних історіях.",
+    "Неприхований расизм, помітний у персонажах і подіях, є симптомом ксенофобського клімату в Британії того часу, який був спричинений багатьма речами — Опіумними війнами, повстанням боксерів, китайською імміграцією та іншими страхами. Попри цей расизм, сюжет залишається стрімким і захопливим, а роль Фу-Манчу як раннього прототипу лиходія з бондіани надає йому сучасного забарвлення."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "sax-rohmer-brood-of-the-witch-queen",
    "version": 1,
@@ -43328,50 +43373,6 @@
    "description": [
     "«Різновиди релігійного досвіду» — це відредагований варіант Ґіффордових лекцій Вільяма Джеймса з природної теології, які він прочитав в Единбурзькому університеті, Шотландія, між 1901 і 1902 роками. Джеймс мав намір у цих лекціях повніше оцінити релігію через філософську призму, але проблеми зі здоров’ям змусили його відмовитися від цієї мети, залишивши лекції переважно описом багатьох різних способів, якими люди безпосередньо та миттєво переживають релігію. До них належать такі способи, як здоровий глузд, святість, навернення та містицизм.",
     "Ця праця є одним із фундаментальних текстів у галузі психології релігії, яка розвивалася паралельно з сучасними підходами до експериментальної психології, що сягають 1890-х років. «Різновиди релігійного досвіду» не виходить з друку від часу публікації та має усталене місце в західному каноні."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "ben-jonson-the-alchemist",
-   "version": 1,
-   "tag": "ben-jonson-the-alchemist-v1",
-   "fingerprint": "080155a5be051b88",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ben-jonson-the-alchemist-v1",
-   "date": "2026-11-30T16:33:07Z",
-   "title": "Алхімік",
-   "author": "Бен Джонсон",
-   "original": "Ben Jonson. The Alchemist",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Гумор",
-    "Драма"
-   ],
-   "source": "https://standardebooks.org/ebooks/ben-jonson/the-alchemist",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ben-jonson-the-alchemist-v1/ben-jonson-the-alchemist.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "ben-jonson-the-alchemist.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ben-jonson-the-alchemist-v1/ben-jonson-the-alchemist.uk.epub",
-     "size": 782124
-    },
-    {
-     "ext": "md",
-     "name": "ben-jonson-the-alchemist.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ben-jonson-the-alchemist-v1/ben-jonson-the-alchemist.uk.md",
-     "size": 308364
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Вперше поставлена 1610 року, «Алхімік» є однією з найвидатніших комедій Бена Джонсона. Написана для «Слуг короля» — акторської трупи, до якої належав Шекспір, — п’єса вперше була показана в Оксфорді, оскільки лондонські театри були закриті через чуму. Вона мала миттєвий успіх і відтоді залишається популярною.",
-    "П’єса зосереджується навколо шахрая, його жіночої спільниці та пройдисвітського дворецького, який використовує будинок свого господаря, щоб видурювати гроші та майно в цілої низки жертв. Джонсон використовує п’єсу, щоб висміяти якомога більше людей — пихатих лордів, жадібних простолюдинів і самовдоволених анабаптистів, — коли його троє шахраїв починають обдурювати кожного, хто приходить до їхніх дверей. Вони приміряють на себе різні ролі та плетуть хитромудрі історії, щоб скористатися жадібністю своїх жертв і нажити невеликий статок. Але все раптово й галасливо закінчується, коли господар несподівано повертається до Лондона, і всі жертви збираються, щоб спробувати повернути своє майно."
    ],
    "description_lang": "uk"
   },
