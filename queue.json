@@ -6,33 +6,28 @@
    "id": "romain-rolland-jean-christophe-gilbert-cannan",
    "title": "Jean-Christophe",
    "author": "Romain Rolland",
-   "percent": 74
-  },
-  {
-   "id": "rudolph-fisher-the-walls-of-jericho",
-   "title": "The Walls of Jericho",
-   "author": "Rudolph Fisher",
-   "percent": 95
+   "percent": 75
   },
   {
    "id": "rudyard-kipling-kim",
    "title": "Kim",
    "author": "Rudyard Kipling",
-   "percent": 31
+   "percent": 34
   },
   {
    "id": "rufus-king-murder-by-the-clock",
    "title": "Murder by the Clock",
    "author": "Rufus King",
+   "percent": 6
+  },
+  {
+   "id": "russell-thorndike-doctor-syn",
+   "title": "Doctor Syn",
+   "author": "Russell Thorndike",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "russell-thorndike-doctor-syn",
-   "title": "Doctor Syn",
-   "author": "Russell Thorndike"
-  },
   {
    "id": "s-fowler-wright-the-world-below",
    "title": "The World Below",
@@ -177,8 +172,13 @@
    "id": "solomon-northup-twelve-years-a-slave",
    "title": "Twelve Years a Slave",
    "author": "Solomon Northup"
+  },
+  {
+   "id": "stanley-g-weinbaum-short-fiction",
+   "title": "Short Fiction",
+   "author": "Stanley G. Weinbaum"
   }
  ],
- "waiting": 56,
- "generated_at": "2026-12-29T05:54:55+00:00"
+ "waiting": 55,
+ "generated_at": "2026-12-29T06:00:07+00:00"
 }
