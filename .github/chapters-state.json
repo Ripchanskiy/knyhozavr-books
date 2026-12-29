@@ -755,15 +755,6 @@
   "review": true,
   "tag": "arthur-b-reeve-craig-kennedy-stories-v1"
  },
- "arthur-conan-doyle-brigadier-gerard-stories": {
-  "bytes": 2704570,
-  "chapters": 17,
-  "date": "2026-11-27",
-  "fingerprint": "c5e5ea111723c9a2",
-  "rel": "arthur-conan-doyle/brigadier-gerard-stories",
-  "review": true,
-  "tag": "arthur-conan-doyle-brigadier-gerard-stories-v1"
- },
  "arthur-conan-doyle-sir-nigel": {
   "bytes": 2941138,
   "chapters": 28,
@@ -8827,6 +8818,15 @@
   "rel": "robert-sheckley/short-fiction",
   "review": true,
   "tag": "robert-sheckley-short-fiction-v1"
+ },
+ "rolf-boldrewood-robbery-under-arms": {
+  "bytes": 5477761,
+  "chapters": 58,
+  "date": "2026-12-29",
+  "fingerprint": "dd6c990cef12ba4a",
+  "rel": "rolf-boldrewood/robbery-under-arms",
+  "review": true,
+  "tag": "rolf-boldrewood-robbery-under-arms-v1"
  },
  "romain-rolland-clerambault-katherine-miller": {
   "bytes": 1545592,
