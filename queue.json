@@ -6,33 +6,28 @@
    "id": "saki-short-fiction",
    "title": "Short Fiction",
    "author": "Saki",
-   "percent": 87
+   "percent": 99
   },
   {
    "id": "samuel-pepys-the-diary",
    "title": "The Diary",
    "author": "Samuel Pepys",
-   "percent": 13
+   "percent": 16
   },
   {
    "id": "samuel-richardson-clarissa",
    "title": "Clarissa",
    "author": "Samuel Richardson",
-   "percent": 6
+   "percent": 9
   },
-  {
-   "id": "sarah-orne-jewett-the-country-of-the-pointed-fir",
-   "title": "The Country of the Pointed Firs",
-   "author": "Sarah Orne Jewett",
-   "percent": 3
-  }
- ],
- "next": [
   {
    "id": "sax-rohmer-brood-of-the-witch-queen",
    "title": "Brood of the Witch-Queen",
-   "author": "Sax Rohmer"
-  },
+   "author": "Sax Rohmer",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "sax-rohmer-the-insidious-dr-fu-manchu",
    "title": "The Insidious Dr. Fu-Manchu",
@@ -177,8 +172,13 @@
    "id": "theodore-roosevelt-the-rough-riders",
    "title": "The Rough Riders",
    "author": "Theodore Roosevelt"
+  },
+  {
+   "id": "theodore-roosevelt-through-the-brazilian-wildern",
+   "title": "Through the Brazilian Wilderness",
+   "author": "Theodore Roosevelt"
   }
  ],
- "waiting": 122,
- "generated_at": "2026-12-29T12:31:12+00:00"
+ "waiting": 121,
+ "generated_at": "2026-12-29T13:01:44+00:00"
 }
