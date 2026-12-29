@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "romain-rolland-jean-christophe-gilbert-cannan",
-   "title": "Jean-Christophe",
-   "author": "Romain Rolland",
-   "percent": 99
-  },
-  {
    "id": "s-fowler-wright-the-world-below",
    "title": "The World Below",
    "author": "S. Fowler Wright",
-   "percent": 42
+   "percent": 45
   },
   {
    "id": "s-s-van-dine-the-benson-murder-case",
    "title": "The Benson Murder Case",
    "author": "S. S. Van Dine",
-   "percent": 10
+   "percent": 12
   },
   {
    "id": "s-s-van-dine-the-canary-murder-case",
    "title": "The Canary Murder Case",
    "author": "S. S. Van Dine",
+   "percent": 2
+  },
+  {
+   "id": "s-s-van-dine-the-greene-murder-case",
+   "title": "The Greene Murder Case",
+   "author": "S. S. Van Dine",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "s-s-van-dine-the-greene-murder-case",
-   "title": "The Greene Murder Case",
-   "author": "S. S. Van Dine"
-  },
   {
    "id": "saki-short-fiction",
    "title": "Short Fiction",
@@ -177,8 +172,13 @@
    "id": "stephen-leacock-sunshine-sketches-of-a-little-to",
    "title": "Sunshine Sketches of a Little Town",
    "author": "Stephen Leacock"
+  },
+  {
+   "id": "suetonius-the-lives-of-the-caesars-j-c-rolfe",
+   "title": "The Lives of the Caesars",
+   "author": "Suetonius"
   }
  ],
- "waiting": 51,
- "generated_at": "2026-12-29T07:57:37+00:00"
+ "waiting": 50,
+ "generated_at": "2026-12-29T08:00:08+00:00"
 }
