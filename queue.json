@@ -6,33 +6,28 @@
    "id": "romain-rolland-jean-christophe-gilbert-cannan",
    "title": "Jean-Christophe",
    "author": "Romain Rolland",
-   "percent": 65
+   "percent": 74
   },
   {
    "id": "rudolph-fisher-the-walls-of-jericho",
    "title": "The Walls of Jericho",
    "author": "Rudolph Fisher",
-   "percent": 48
-  },
-  {
-   "id": "rudyard-kipling-captains-courageous",
-   "title": "Captains Courageous",
-   "author": "Rudyard Kipling",
-   "percent": 42
+   "percent": 95
   },
   {
    "id": "rudyard-kipling-kim",
    "title": "Kim",
    "author": "Rudyard Kipling",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 31
+  },
   {
    "id": "rufus-king-murder-by-the-clock",
    "title": "Murder by the Clock",
-   "author": "Rufus King"
-  },
+   "author": "Rufus King",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "russell-thorndike-doctor-syn",
    "title": "Doctor Syn",
@@ -177,8 +172,13 @@
    "id": "sinclair-lewis-main-street",
    "title": "Main Street",
    "author": "Sinclair Lewis"
+  },
+  {
+   "id": "solomon-northup-twelve-years-a-slave",
+   "title": "Twelve Years a Slave",
+   "author": "Solomon Northup"
   }
  ],
- "waiting": 57,
- "generated_at": "2026-12-29T05:11:47+00:00"
+ "waiting": 56,
+ "generated_at": "2026-12-29T05:54:55+00:00"
 }
