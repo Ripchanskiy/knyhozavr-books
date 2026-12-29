@@ -6,33 +6,28 @@
    "id": "ring-lardner-short-fiction",
    "title": "Short Fiction",
    "author": "Ring Lardner",
-   "percent": 54
+   "percent": 62
   },
   {
    "id": "robert-sheckley-short-fiction",
    "title": "Short Fiction",
    "author": "Robert Sheckley",
-   "percent": 37
+   "percent": 65
   },
   {
    "id": "rolf-boldrewood-robbery-under-arms",
    "title": "Robbery Under Arms",
    "author": "Rolf Boldrewood",
-   "percent": 24
+   "percent": 56
   },
-  {
-   "id": "romain-rolland-clerambault-katherine-miller",
-   "title": "Clerambault",
-   "author": "Romain Rolland",
-   "percent": 2
-  }
- ],
- "next": [
   {
    "id": "romain-rolland-jean-christophe-gilbert-cannan",
    "title": "Jean-Christophe",
-   "author": "Romain Rolland"
-  },
+   "author": "Romain Rolland",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "ronald-a-knox-the-footsteps-at-the-lock",
    "title": "The Footsteps at the Lock",
@@ -177,8 +172,13 @@
    "id": "seneca-dialogues-aubrey-stewart",
    "title": "Dialogues",
    "author": "Seneca"
+  },
+  {
+   "id": "siegfried-sassoon-memoirs-of-a-foxhunting-man",
+   "title": "Memoirs of a Foxhunting Man",
+   "author": "Siegfried Sassoon"
   }
  ],
- "waiting": 67,
- "generated_at": "2026-12-28T23:02:24+00:00"
+ "waiting": 66,
+ "generated_at": "2026-12-29T00:01:05+00:00"
 }
