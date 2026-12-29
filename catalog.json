@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-29T02:09:12+00:00",
+ "generated_at": "2026-12-29T02:24:12+00:00",
  "books": [
+  {
+   "id": "ronald-a-knox-the-three-taps",
+   "version": 1,
+   "tag": "ronald-a-knox-the-three-taps-v1",
+   "fingerprint": "56037950202dc140",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ronald-a-knox-the-three-taps-v1",
+   "date": "2026-12-29T02:24:12Z",
+   "title": "Три крани",
+   "author": "Рональд А. Нокс",
+   "original": "Ronald A. Knox. The Three Taps",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/ronald-a-knox/the-three-taps",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ronald-a-knox-the-three-taps-v1/ronald-a-knox-the-three-taps.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "ronald-a-knox-the-three-taps.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ronald-a-knox-the-three-taps-v1/ronald-a-knox-the-three-taps.uk.epub",
+     "size": 903023
+    },
+    {
+     "ext": "md",
+     "name": "ronald-a-knox-the-three-taps.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ronald-a-knox-the-three-taps-v1/ronald-a-knox-the-three-taps.uk.md",
+     "size": 627100
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Джефтах Моттрем — заможний бізнесмен, життя якого застраховане полісом, що передбачає виплату величезної суми його спадкоємцям у разі смерті до 65 років, а після цього — довічну ренту. Під час щорічного рибальського відпочинку в сільській та занедбаній корчмі в Мідлендсі він помирає однієї ночі від отруєння газом. Але є ускладнення. Що скажеш про його спробу домовитися з страховою компанією через діагноз, який він отримав перед відпусткою? І що можна сказати про положення трьох газових кранів у його спальні в цій заїжджій станції?",
+    "Звісно, смерть Моттрема потребує розслідування, не лише з боку поліції, а й з боку блискучого — хоч і лінивого — детектива страхової компанії Майлза Бредона. Бредона супроводжує його дружина — дуже кмітлива Вотсон для його Холмса, — а також поліцейський детектив, який служив разом із Бредоном під час Великої війни.",
+    "Рональд Нокс населяє цю детективну історію сильним складом другорядних персонажів, додаючи різноманітні погляди на сприйняття передчасної смерті Моттрема. Він також дав книзі підзаголовок «Детективна історія без моралі» — можливо, тонке запрошення автора своїм читачам зробити інший висновок?"
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "ronald-a-knox-the-footsteps-at-the-lock",
    "version": 1,
@@ -43376,51 +43420,6 @@
     "У розпалі Середньовіччя, і Столітня війна триває в Англії та Франції. Елейн Едріксон, син англійського землевласника, проходить навчання послушником в абатстві. Коли його навчання добігає кінця, його просять провести рік у зовнішньому світі, щоб вирішити, чи дійсно він хоче присвятити своє життя молитві та роздумам.",
     "Він швидко зустрічає Гордла Джона, іншого послушника, вигнаного за негідну поведінку, та Ейварда, французького лучника, який подорожує, щоб зустрітися зі знаменитим лицарем сером Найджелом Лорінгом і приєднатися до його загону лучників, так званої Білої роти. Троє вирішують подорожувати разом і вирушають у серію захопливих пригод Англією, Францією та Іспанією.",
     "Дойла надихнув написати про цей період відвідування лекції на цю тему. Він витратив роки на дослідження епохи, і його ретельне дослідження очевидне в деталях роману: слова та імена, що відповідають періоду, додають смак правдоподібності, і майже всі люди та місця в оповіді насправді існували — і до того ж зображені з великою історичною точністю."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "arthur-conan-doyle-the-maracot-deep",
-   "version": 1,
-   "tag": "arthur-conan-doyle-the-maracot-deep-v1",
-   "fingerprint": "9be7c4cf1f295147",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arthur-conan-doyle-the-maracot-deep-v1",
-   "date": "2026-11-27T19:47:45Z",
-   "title": "Безодня Маракота",
-   "author": "Артур Конан Дойл",
-   "original": "Arthur Conan Doyle. The Maracot Deep",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Пригоди",
-    "Наукова фантастика"
-   ],
-   "source": "https://standardebooks.org/ebooks/arthur-conan-doyle/the-maracot-deep",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-conan-doyle-the-maracot-deep-v1/arthur-conan-doyle-the-maracot-deep.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "arthur-conan-doyle-the-maracot-deep.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-conan-doyle-the-maracot-deep-v1/arthur-conan-doyle-the-maracot-deep.uk.epub",
-     "size": 558267
-    },
-    {
-     "ext": "md",
-     "name": "arthur-conan-doyle-the-maracot-deep.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-conan-doyle-the-maracot-deep-v1/arthur-conan-doyle-the-maracot-deep.uk.md",
-     "size": 387447
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Досліджуючи найглибшу частину Атлантичного океану, команда під керівництвом доктора Маракота втрачає зв’язок зі своїм кораблем і падає на дно океану. Там вони опиняються серед руїн стародавньої цивілізації Атлантиди.",
-    "Як і деякі інші пізніші твори Артура Конан Дойла, цей роман містить елементи спіритизму та надприродного, теми й ідеї, що цікавили його в пізніші роки життя.",
-    "«Безодня Маракота» вперше публікувалася частинами в журналах «The Saturday Evening Post» і «The Strand Magazine» у 1927–1928 роках, а згодом вийшла окремою книгою разом з іншими оповіданнями в 1929 році. Це видання Standard Ebooks базується на виданні 1929 року."
    ],
    "description_lang": "uk"
   }
