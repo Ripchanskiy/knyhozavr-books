@@ -6,33 +6,28 @@
    "id": "samuel-pepys-the-diary",
    "title": "The Diary",
    "author": "Samuel Pepys",
-   "percent": 45
+   "percent": 49
   },
   {
    "id": "samuel-richardson-clarissa",
    "title": "Clarissa",
    "author": "Samuel Richardson",
-   "percent": 37
+   "percent": 40
   },
   {
    "id": "selma-lagerlof-short-fiction-various-translators",
    "title": "Short Fiction",
    "author": "Selma Lagerlöf",
-   "percent": 53
+   "percent": 66
   },
-  {
-   "id": "seneca-dialogues-aubrey-stewart",
-   "title": "Dialogues",
-   "author": "Seneca",
-   "percent": 63
-  }
- ],
- "next": [
   {
    "id": "siegfried-sassoon-memoirs-of-a-foxhunting-man",
    "title": "Memoirs of a Foxhunting Man",
-   "author": "Siegfried Sassoon"
-  },
+   "author": "Siegfried Sassoon",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "siegfried-sassoon-memoirs-of-an-infantry-officer",
    "title": "Memoirs of an Infantry Officer",
@@ -177,8 +172,13 @@
    "id": "thomas-hardy-a-pair-of-blue-eyes",
    "title": "A Pair of Blue Eyes",
    "author": "Thomas Hardy"
+  },
+  {
+   "id": "thomas-hardy-far-from-the-madding-crowd",
+   "title": "Far from the Madding Crowd",
+   "author": "Thomas Hardy"
   }
  ],
- "waiting": 117,
- "generated_at": "2026-12-29T17:26:12+00:00"
+ "waiting": 116,
+ "generated_at": "2026-12-29T18:00:57+00:00"
 }
