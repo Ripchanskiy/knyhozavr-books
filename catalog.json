@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-29T04:42:24+00:00",
+ "generated_at": "2026-12-29T05:11:28+00:00",
  "books": [
+  {
+   "id": "roswitha-of-gandersheim-plays-christopher-st-joh",
+   "version": 1,
+   "tag": "roswitha-of-gandersheim-plays-christopher-st-joh-v1",
+   "fingerprint": "747b13ff2b03ceb7",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/roswitha-of-gandersheim-plays-christopher-st-joh-v1",
+   "date": "2026-12-29T05:11:27Z",
+   "title": "П'єси",
+   "author": "Росвіта Ґандерсгеймська",
+   "original": "Roswitha of Gandersheim. Plays",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Драма",
+    "Релігія"
+   ],
+   "source": "https://standardebooks.org/ebooks/roswitha-of-gandersheim/plays/christopher-st-john",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/roswitha-of-gandersheim-plays-christopher-st-joh-v1/roswitha-of-gandersheim-plays-christopher-st-joh.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "roswitha-of-gandersheim-plays-christopher-st-joh.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/roswitha-of-gandersheim-plays-christopher-st-joh-v1/roswitha-of-gandersheim-plays-christopher-st-joh.uk.epub",
+     "size": 544601
+    },
+    {
+     "ext": "md",
+     "name": "roswitha-of-gandersheim-plays-christopher-st-joh.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/roswitha-of-gandersheim-plays-christopher-st-joh-v1/roswitha-of-gandersheim-plays-christopher-st-joh.uk.md",
+     "size": 338801
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Росвіта, також відома як Гротсвіта з Ґандерсгайма, була німецькою черницею, драматургом і поетесою Х століття. Ця непересічна жінка вважається першою західною драматургом після античності, а також першою відомою жінкою-драматургом. Її надихнув римський комедіограф Теренцій, який писав шість фарсів, сповнених перевдягань, непорозумінь і язичницького розгулу. Росвіта була невдоволена аморальним змістом творів Теренція, але водночас натхненна його майстерно написаними п’єсами, тому вирішила «християнізувати» його творчість, написавши шість власних п’єс.",
+    "Росвіта написала шість драм латинською мовою. Дві з них присвячені наверненню невіруючих («Ґаллікан» і «Каллімах»), дві — покаянню грішників («Авраам» і «Пафнутій»), а дві — мучеництву дів. («Дулкіт» і «Сапієнція»).",
+    "Це видання, вперше опубліковане 1923 року, містить вступ кардинала Френсіса Ейдана Ґаскета (англійського бенедиктинського ченця та вченого), критичне передмову перекладача (Крістофера Сент-Джона) та передмови, написані самою Росвітою."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "rose-wilder-lane-diverging-roads",
    "version": 1,
@@ -43378,51 +43423,6 @@
     "У сонному сільському містечку Сент-Мері-Мід не відбувається майже нічого, але все змінюється, коли полковника Протероу, «зарозумілого старого бугая», вбивають, поки він чекає вікарія в його робочому кабінеті. Головна проблема не в тому, що підозрюваних мало — у цьому випадку їх, здається, забагато охочих зізнатися у злочині.",
     "Вікарій, який веде розповідь, робить усе можливе, щоб розплутати цю загадку самотужки, оскільки поліція, здається, не дуже добре з цим справляється. Незабаром його розслідування починає приносити плоди завдяки спостереженням його сусідки, балакучої старої діви на ім’я міс Марпл.",
     "Це не був перший вихід міс Марпл у літературі: вона з’явилася в оповіданні Агати Крісті за три роки до цього. Міс Марпл стала однією з найвідоміших і найулюбленіших героїнь Крісті, яку втілювали в численних екранізаціях для телебачення, сцени та кіно."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "benjamin-franklin-the-autobiography-of-benjamin",
-   "version": 1,
-   "tag": "benjamin-franklin-the-autobiography-of-benjamin-v1",
-   "fingerprint": "863df28b04bad3db",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/benjamin-franklin-the-autobiography-of-benjamin-v1",
-   "date": "2026-11-29T06:54:29Z",
-   "title": "Автобіографія Бенджаміна Франкліна",
-   "author": "Бенджамін Франклін",
-   "original": "Benjamin Franklin. The Autobiography of Benjamin Franklin",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Біографія"
-   ],
-   "source": "https://standardebooks.org/ebooks/benjamin-franklin/the-autobiography-of-benjamin-franklin",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/benjamin-franklin-the-autobiography-of-benjamin-v1/benjamin-franklin-the-autobiography-of-benjamin.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "benjamin-franklin-the-autobiography-of-benjamin.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/benjamin-franklin-the-autobiography-of-benjamin-v1/benjamin-franklin-the-autobiography-of-benjamin.uk.epub",
-     "size": 650404
-    },
-    {
-     "ext": "md",
-     "name": "benjamin-franklin-the-autobiography-of-benjamin.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/benjamin-franklin-the-autobiography-of-benjamin-v1/benjamin-franklin-the-autobiography-of-benjamin.uk.md",
-     "size": 673841
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Бенджаміну Франкліну не потрібне особливе представлення. Він носив багато капелюхів протягом свого захопливого життя: від друкаря до винахідника, від науковця до політика, батька-засновника і державного діяча, і навіть генерального поштмейстера. Він був відомий за всі ці речі за свого життя, але також славився своїм гострим розумінням людей і людської природи та своєю блискучою майстерністю співрозмовника.",
-    "Попри свої досягнення, Франклін, здавалося, зберігав приземлену вдачу, віддаючи перевагу народним висловам і простій, прямій, чесній прозі — такій, що сяє в цій автобіографії.",
-    "Сама автобіографія має довгу та складну історію публікацій. Франклін писав її з перервами між 1771 і 1790 роками, так і не встиг її завершити, не кажучи вже про те, щоб видати за життя. Вперше вона була опублікована як неякісний французький переклад непереглянутого видання рукопису, а потім як сильно зредаговане та неточне англійське видання, здійснене сином Франкліна, Вільямом Темплом Франкліном. У 1868 році Джон Біґелоу придбав оригінальну копію автобіографії та опублікував перше точне видання, на основі якого згодом було видано й це видання.",
-    "Попри свою незавершеність, ця автобіографія є надзвичайно цікавим і захопливим поглядом на легендарне життя людини, яку дехто називає «першим американцем»."
    ],
    "description_lang": "uk"
   }
