@@ -6,33 +6,28 @@
    "id": "samuel-pepys-the-diary",
    "title": "The Diary",
    "author": "Samuel Pepys",
-   "percent": 37
+   "percent": 38
   },
   {
    "id": "samuel-richardson-clarissa",
    "title": "Clarissa",
    "author": "Samuel Richardson",
-   "percent": 29
+   "percent": 30
   },
   {
    "id": "selma-lagerlof-short-fiction-various-translators",
    "title": "Short Fiction",
    "author": "Selma Lagerlöf",
-   "percent": 26
+   "percent": 30
   },
-  {
-   "id": "selma-lagerlof-the-emperor-of-portugallia-velma",
-   "title": "The Emperor of Portugallia",
-   "author": "Selma Lagerlöf",
-   "percent": 86
-  }
- ],
- "next": [
   {
    "id": "seneca-dialogues-aubrey-stewart",
    "title": "Dialogues",
-   "author": "Seneca"
-  },
+   "author": "Seneca",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "siegfried-sassoon-memoirs-of-a-foxhunting-man",
    "title": "Memoirs of a Foxhunting Man",
@@ -177,8 +172,13 @@
    "id": "thomas-de-quincey-suspiria-de-profundis",
    "title": "Suspiria de Profundis",
    "author": "Thomas De Quincey"
+  },
+  {
+   "id": "thomas-hardy-a-pair-of-blue-eyes",
+   "title": "A Pair of Blue Eyes",
+   "author": "Thomas Hardy"
   }
  ],
- "waiting": 118,
- "generated_at": "2026-12-29T16:11:09+00:00"
+ "waiting": 117,
+ "generated_at": "2026-12-29T16:22:01+00:00"
 }
