@@ -8873,6 +8873,15 @@
   "review": true,
   "tag": "selma-lagerlof-the-emperor-of-portugallia-velma-v1"
  },
+ "seneca-dialogues-aubrey-stewart": {
+  "bytes": 3851112,
+  "chapters": 13,
+  "date": "2026-12-29",
+  "fingerprint": "3b074af203f57b27",
+  "rel": "seneca/dialogues",
+  "review": true,
+  "tag": "seneca-dialogues-aubrey-stewart-v1"
+ },
  "walter-pater-marius-the-epicurean": {
   "bytes": 2665715,
   "chapters": 29,
@@ -8890,14 +8899,5 @@
   "rel": "william-hope-hodgson/the-night-land",
   "review": true,
   "tag": "william-hope-hodgson-the-night-land-v1"
- },
- "william-james-the-varieties-of-religious-experie": {
-  "bytes": 3543193,
-  "chapters": 17,
-  "date": "2026-12-01",
-  "fingerprint": "4ec4999444eef38d",
-  "rel": "william-james/the-varieties-of-religious-experience",
-  "review": true,
-  "tag": "william-james-the-varieties-of-religious-experie-v1"
  }
 }
