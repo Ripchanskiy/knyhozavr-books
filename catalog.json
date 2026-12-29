@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-29T11:03:37+00:00",
+ "generated_at": "2026-12-29T11:34:15+00:00",
  "books": [
+  {
+   "id": "samuel-butler-erewhon-revisited",
+   "version": 1,
+   "tag": "samuel-butler-erewhon-revisited-v1",
+   "fingerprint": "bf8a74cac4bdc6ba",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/samuel-butler-erewhon-revisited-v1",
+   "date": "2026-12-29T11:34:15Z",
+   "title": "Повернення в Еревон",
+   "author": "Семюел Батлер",
+   "original": "Samuel Butler. Erewhon Revisited",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Сатира"
+   ],
+   "source": "https://standardebooks.org/ebooks/samuel-butler/erewhon-revisited",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/samuel-butler-erewhon-revisited-v1/samuel-butler-erewhon-revisited.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "samuel-butler-erewhon-revisited.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/samuel-butler-erewhon-revisited-v1/samuel-butler-erewhon-revisited.uk.epub",
+     "size": 663473
+    },
+    {
+     "ext": "md",
+     "name": "samuel-butler-erewhon-revisited.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/samuel-butler-erewhon-revisited-v1/samuel-butler-erewhon-revisited.uk.md",
+     "size": 784266
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Гіґґс зробив статки на продажах свого оригінального дорожнього нарису «Еревон». Коли помирає його дружина, його давнє бажання повернутися до цієї країни охоплює його, і навіть друзі погоджуються, що зміна обстановки була б непоганою ідеєю. Незабаром після від’їзду він несподівано рано повертається додому, до Англії, глибоко хворий, і тому його синові Джону доводиться з’ясувати, що сталося під час його короткого візиту до Еревону.",
+    "Написаний майже через тридцять років після першої книги, «Еревон знову» — це спроба Семюела Батлера поміркувати про тривалий ефект, який перший візит Гіґґса — і його драматичний від’їзд — мали б на закрите суспільство Еревону. Грайлива сатира першої книги залишається, але цього разу вона зосереджена на новій цілі: релігії. Ця зосередженість не принесла книзі прихильності серед тогочасного істеблішменту, але після співпраці з видавництвом Джорджа Бернарда Шоу її нарешті було опубліковано в 1901 році. Хоча вона ніколи не мала такого ж критичного чи комерційного успіху, як перша книга, вона залишається захопливим читанням."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "samuel-johnson-the-history-of-rasselas-prince-of",
    "version": 1,
@@ -43328,49 +43371,6 @@
     "Таємничий супротивник, другий роман Агати Крісті, знайомить нас із Томмі та Таппенс, двома улюбленими читачами шукачами пригод і розгадувачами таємниць.",
     "Роман обертається навколо таємничої молодої дівчини, яка страждає на амнезію та була присутня на борту «Лузитанії» під час її затоплення. Намагаючись розгадати цю таємницю, Томмі та Таппенс опиняються вплутаними в інтриги з таємничими мільйонерами та небезпечну політику держав.",
     "Сучасні рецензії на «Таємничого супротивника» були позитивними, а успіх роману проклав шлях не лише для майбутніх пригод Томмі та Таппенс, а й для довгої та славної кар’єри Крісті як письменниці."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "wallace-thurman-the-blacker-the-berry",
-   "version": 1,
-   "tag": "wallace-thurman-the-blacker-the-berry-v1",
-   "fingerprint": "59b43d53494f8058",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/wallace-thurman-the-blacker-the-berry-v1",
-   "date": "2026-11-29T06:58:16Z",
-   "title": "Чим чорніша ягода",
-   "author": "Воллес Термен",
-   "original": "Wallace Thurman. The Blacker the Berry",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Художня проза"
-   ],
-   "source": "https://standardebooks.org/ebooks/wallace-thurman/the-blacker-the-berry",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/wallace-thurman-the-blacker-the-berry-v1/wallace-thurman-the-blacker-the-berry.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "wallace-thurman-the-blacker-the-berry.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/wallace-thurman-the-blacker-the-berry-v1/wallace-thurman-the-blacker-the-berry.uk.epub",
-     "size": 384898
-    },
-    {
-     "ext": "md",
-     "name": "wallace-thurman-the-blacker-the-berry.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/wallace-thurman-the-blacker-the-berry-v1/wallace-thurman-the-blacker-the-berry.uk.md",
-     "size": 536986
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Що чорніша ягода, дебютний роман Воллеса Термана, розповідає про життя Емми Лу, темношкірої дівчини з Бойсе, від закінчення школи до початку дорослого життя як студентки коледжу. Після того, як вона стає мішенню кольорового упередження з боку своїх темношкірих однокурсників в Університеті Південної Каліфорнії, Емма Лу вирішує кинути навчання та переїхати до Гарлема, де її захоплює пристрасний роман, який лише посилює її відчуття кольорової свідомості.",
-    "Написаний і розгортаючись у розпал Гарлемського ренесансу, роман «Що чорніша ягода» був одним із перших афроамериканських творів, що порушували теми кольорового упередження та гомосексуальності. Він і досі залишається одним із канонічних романів Гарлемського ренесансу."
    ],
    "description_lang": "uk"
   },
