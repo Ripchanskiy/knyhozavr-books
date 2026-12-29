@@ -8729,6 +8729,15 @@
   "review": true,
   "tag": "romain-rolland-clerambault-katherine-miller-v1"
  },
+ "romain-rolland-jean-christophe-gilbert-cannan": {
+  "bytes": 10200707,
+  "chapters": 30,
+  "date": "2026-12-29",
+  "fingerprint": "91a89ebe3ae60881",
+  "rel": "romain-rolland/jean-christophe",
+  "review": true,
+  "tag": "romain-rolland-jean-christophe-gilbert-cannan-v1"
+ },
  "ronald-a-knox-the-footsteps-at-the-lock": {
   "bytes": 1872776,
   "chapters": 25,
