@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-29T08:52:08+00:00",
+ "generated_at": "2026-12-29T10:05:21+00:00",
  "books": [
+  {
+   "id": "s-s-van-dine-the-benson-murder-case",
+   "version": 1,
+   "tag": "s-s-van-dine-the-benson-murder-case-v1",
+   "fingerprint": "4b88cf243285beae",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/s-s-van-dine-the-benson-murder-case-v1",
+   "date": "2026-12-29T10:05:21Z",
+   "title": "Справа про вбивство Бенсона.",
+   "author": "С. С. Ван Дайн",
+   "original": "S. S. Van Dine. The Benson Murder Case",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/s-s-van-dine/the-benson-murder-case",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/s-s-van-dine-the-benson-murder-case-v1/s-s-van-dine-the-benson-murder-case.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "s-s-van-dine-the-benson-murder-case.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/s-s-van-dine-the-benson-murder-case-v1/s-s-van-dine-the-benson-murder-case.uk.epub",
+     "size": 1436501
+    },
+    {
+     "ext": "md",
+     "name": "s-s-van-dine-the-benson-murder-case.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/s-s-van-dine-the-benson-murder-case-v1/s-s-van-dine-the-benson-murder-case.uk.md",
+     "size": 832597
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Філо Венс — зверхній колекціонер творів мистецтва, який, до того ж, є давнім другом Джона Маркхема, окружного прокурора Нью-Йорка. Коли заможного брокера з Волл-стріт знаходять застреленим у власному будинку, Венс опиняється втягнутим у цю справу. Побачивши, що Маркхем і поліція задоволені поверховими доказами з місця злочину, Венс мусить втрутитися та запропонувати цілком інший підхід до розгадки таємниці.",
+    "С. С. Ван Дайн був псевдонімом Вілларда Гантінгтона Райта, мистецтвознавця, який зацікавився детективними історіями після прочитання десятків таких творів під час тривалого періоду одужання. «Вбивство Бенсона» представило його персонажа Філо Венса, заможного дилетанта, який привносить погляд знавця мистецтва у своє нове покликання — аматора-детектива."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "s-fowler-wright-the-world-below",
    "version": 1,
@@ -43113,51 +43156,6 @@
     "Таємничий супротивник, другий роман Агати Крісті, знайомить нас із Томмі та Таппенс, двома улюбленими читачами шукачами пригод і розгадувачами таємниць.",
     "Роман обертається навколо таємничої молодої дівчини, яка страждає на амнезію та була присутня на борту «Лузитанії» під час її затоплення. Намагаючись розгадати цю таємницю, Томмі та Таппенс опиняються вплутаними в інтриги з таємничими мільйонерами та небезпечну політику держав.",
     "Сучасні рецензії на «Таємничого супротивника» були позитивними, а успіх роману проклав шлях не лише для майбутніх пригод Томмі та Таппенс, а й для довгої та славної кар’єри Крісті як письменниці."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "agatha-christie-the-mystery-of-the-blue-train",
-   "version": 1,
-   "tag": "agatha-christie-the-mystery-of-the-blue-train-v1",
-   "fingerprint": "ede495049e10ce79",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/agatha-christie-the-mystery-of-the-blue-train-v1",
-   "date": "2026-11-30T07:11:10Z",
-   "title": "Загадка «Блакитного експреса»",
-   "author": "Аґата Крісті",
-   "original": "Agatha Christie. The Mystery of the Blue Train",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Детектив",
-    "Подорожі"
-   ],
-   "source": "https://standardebooks.org/ebooks/agatha-christie/the-mystery-of-the-blue-train",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-mystery-of-the-blue-train-v1/agatha-christie-the-mystery-of-the-blue-train.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "agatha-christie-the-mystery-of-the-blue-train.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-mystery-of-the-blue-train-v1/agatha-christie-the-mystery-of-the-blue-train.uk.epub",
-     "size": 978988
-    },
-    {
-     "ext": "md",
-     "name": "agatha-christie-the-mystery-of-the-blue-train.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-mystery-of-the-blue-train-v1/agatha-christie-the-mystery-of-the-blue-train.uk.md",
-     "size": 673760
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Таємниця «Блакитного експреса» обертається навколо набору розкішних рубінів, які, за переказами, носила Катерина Велика, а тепер їх придбав американський мільйонер як подарунок для своєї доньки. Коли вона бере їх із собою на розкішному поїзді до Рив’єри, вона й не підозрює, що серед її попутників — її невірний чоловік, його не надто таємна коханка, спокійна англійка, яка вважає, що з нею ніколи нічого цікавого не трапляється, і знаменитий відставний детектив Еркюль Пуаро. І, можливо, вбивця.",
-    "Попри позитивне сприйняття цього твору в каноні Пуаро, Крісті назвала цей роман найменш улюбленим серед своїх власних. Однак це майже напевно пов’язано з подіями в її особистому житті в той час: смерть її матері, за якою невдовзі пішла звістка про зраду чоловіка та його прохання про розлучення. Страждаючи, вочевидь, від нервового зриву, Крісті прославилася тим, що зникла на понад тиждень у грудні 1926 року, спровокувавши загальнонаціональний пошук, перш ніж з’ясувалося, що вона зареєструвалася в готелі під вигаданим ім’ям. Цей роман був написаний частково під час тримісячного періоду відновлення після тих подій.",
-    "Книгу присвячено секретарці Крісті Шарлотті Фішер та її тер’єрові Пітеру, яких вона називає «видатними членами О.В.П.». «Орден вірних псів» — так Крісті називала своє найближче коло друзів."
    ],
    "description_lang": "uk"
   },
