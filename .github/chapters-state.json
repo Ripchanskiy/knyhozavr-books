@@ -1,22 +1,4 @@
 {
- "aldous-huxley-antic-hay": {
-  "bytes": 2201746,
-  "chapters": 22,
-  "date": "2026-12-01",
-  "fingerprint": "79844efd25979d9d",
-  "rel": "aldous-huxley/antic-hay",
-  "review": true,
-  "tag": "aldous-huxley-antic-hay-v1"
- },
- "aldous-huxley-point-counter-point": {
-  "bytes": 4115573,
-  "chapters": 37,
-  "date": "2026-12-02",
-  "fingerprint": "7a74a9026f62caa7",
-  "rel": "aldous-huxley/point-counter-point",
-  "review": true,
-  "tag": "aldous-huxley-point-counter-point-v1"
- },
  "aldous-huxley-those-barren-leaves": {
   "bytes": 3391052,
   "chapters": 42,
@@ -8890,6 +8872,15 @@
   "rel": "siegfried-sassoon/memoirs-of-an-infantry-officer",
   "review": true,
   "tag": "siegfried-sassoon-memoirs-of-an-infantry-officer-v1"
+ },
+ "sigrid-undset-jenny-w-emme": {
+  "bytes": 2610182,
+  "chapters": 33,
+  "date": "2026-12-29",
+  "fingerprint": "8f05c64606c7014b",
+  "rel": "sigrid-undset/jenny",
+  "review": true,
+  "tag": "sigrid-undset-jenny-w-emme-v1"
  },
  "walter-pater-marius-the-epicurean": {
   "bytes": 2665715,
