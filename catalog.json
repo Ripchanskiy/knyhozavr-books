@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-29T02:24:12+00:00",
+ "generated_at": "2026-12-29T03:14:39+00:00",
  "books": [
+  {
+   "id": "ronald-a-knox-the-viaduct-murder",
+   "version": 1,
+   "tag": "ronald-a-knox-the-viaduct-murder-v1",
+   "fingerprint": "05e34e92eb664fbd",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ronald-a-knox-the-viaduct-murder-v1",
+   "date": "2026-12-29T03:14:39Z",
+   "title": "Вбивство на віадуці",
+   "author": "Рональд А. Нокс",
+   "original": "Ronald A. Knox. The Viaduct Murder",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/ronald-a-knox/the-viaduct-murder",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ronald-a-knox-the-viaduct-murder-v1/ronald-a-knox-the-viaduct-murder.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "ronald-a-knox-the-viaduct-murder.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ronald-a-knox-the-viaduct-murder-v1/ronald-a-knox-the-viaduct-murder.uk.epub",
+     "size": 1120004
+    },
+    {
+     "ext": "md",
+     "name": "ronald-a-knox-the-viaduct-murder.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ronald-a-knox-the-viaduct-murder-v1/ronald-a-knox-the-viaduct-murder.uk.md",
+     "size": 556306
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Коли одного вівторкового пополудня в жовтні розсіюється туман і припиняється дощ, четверо членів сільського гольф-клубу вирішують зіграти партію, поки не настане вечір. Один із них не влучає м’ячем із третьої лунки. Пішовши за м’ячем до підніжжя сусіднього залізничного віадука, він натрапляє на тіло. Незабаром прибуває поліція, але вона, здається, ігнорує деякі дивні обставини, помічені друзями, і четверо вирішують провести власне розслідування.",
+    "Рональд А. Нокс був своєрідним ерудитом, який ще хлопчиком захоплювався Шерлоком Холмсом. Він так цікавився детективними історіями, що написав і оприлюднив «Десять заповідей» для детективної літератури; у «Вбивстві на віадуці», першому з його власних детективів, він застосовує ці принципи на практиці.",
+    "Нокс ретельно викладав факти перед своїми читачами сумлінно. Але як зауважує один із гольфістів на початку цієї історії, «Усе розповідає історію, якщо ви обережні й не будуєте теорій, що виходять за межі ваших даних». Складність дотримання цього правила призводить до непростої загадки, яка тримає читача в напрузі до самого кінця."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "ronald-a-knox-the-three-taps",
    "version": 1,
@@ -43376,50 +43420,6 @@
     "Стародавній римський форт на вершині пагорба виявляється непереборною принадою для Луціана Тейлора, але нагорі на нього чекає не лише вид на навколишній валлійський пейзаж, а й містичний досвід, до якого його юна душа не готова. Цей досвід визначає його подальший шлях, коли він намагається перенести свої дедалі вишуканіші видіння на сторінки ідеальної книги; книги, яка насправді матиме більше значення, ніж банальні романи, що їх, на його думку, видавництва просувають на ринок.",
     "«Пагорб мрій» — напівавтобіографічний твір, у якому Артур Мекен повторює подібну фізичну подорож, що й головний герой роману: дитинство в сільському Уельсі, за яким ідуть спроби стати письменником у Лондоні. Мекен надихнувся рецензією на «Трістрама Шенді», де його назвали «пікарескним романом розуму», і вирішив написати «Робінзона Крузо душі». Ізоляція головного героя від решти суспільства цілком відповідає цьому опису.",
     "Мекен написав цей твір за десять років до його першої публікації 1907 року, оскільки тогочасні видавці відхилили його. Хоча на момент виходу він здебільшого залишився непоміченим, з роками він здобув чимало прихильників і тепер вважається одним із найважливіших творів Мекенa."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "arthur-conan-doyle-the-white-company",
-   "version": 1,
-   "tag": "arthur-conan-doyle-the-white-company-v1",
-   "fingerprint": "a3d217c889bbe57d",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arthur-conan-doyle-the-white-company-v1",
-   "date": "2026-11-28T17:49:12Z",
-   "title": "Біла рота",
-   "author": "Артур Конан Дойл",
-   "original": "Arthur Conan Doyle. The White Company",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Історичний роман"
-   ],
-   "source": "https://standardebooks.org/ebooks/arthur-conan-doyle/the-white-company",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-conan-doyle-the-white-company-v1/arthur-conan-doyle-the-white-company.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "arthur-conan-doyle-the-white-company.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-conan-doyle-the-white-company-v1/arthur-conan-doyle-the-white-company.uk.epub",
-     "size": 881216
-    },
-    {
-     "ext": "md",
-     "name": "arthur-conan-doyle-the-white-company.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-conan-doyle-the-white-company-v1/arthur-conan-doyle-the-white-company.uk.md",
-     "size": 1372760
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "У розпалі Середньовіччя, і Столітня війна триває в Англії та Франції. Елейн Едріксон, син англійського землевласника, проходить навчання послушником в абатстві. Коли його навчання добігає кінця, його просять провести рік у зовнішньому світі, щоб вирішити, чи дійсно він хоче присвятити своє життя молитві та роздумам.",
-    "Він швидко зустрічає Гордла Джона, іншого послушника, вигнаного за негідну поведінку, та Ейварда, французького лучника, який подорожує, щоб зустрітися зі знаменитим лицарем сером Найджелом Лорінгом і приєднатися до його загону лучників, так званої Білої роти. Троє вирішують подорожувати разом і вирушають у серію захопливих пригод Англією, Францією та Іспанією.",
-    "Дойла надихнув написати про цей період відвідування лекції на цю тему. Він витратив роки на дослідження епохи, і його ретельне дослідження очевидне в деталях роману: слова та імена, що відповідають періоду, додають смак правдоподібності, і майже всі люди та місця в оповіді насправді існували — і до того ж зображені з великою історичною точністю."
    ],
    "description_lang": "uk"
   }
