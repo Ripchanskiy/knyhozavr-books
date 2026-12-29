@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-29T07:34:05+00:00",
+ "generated_at": "2026-12-29T07:43:16+00:00",
  "books": [
+  {
+   "id": "rufus-king-murder-by-the-clock",
+   "version": 1,
+   "tag": "rufus-king-murder-by-the-clock-v1",
+   "fingerprint": "a2a0b36e4afbbaae",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/rufus-king-murder-by-the-clock-v1",
+   "date": "2026-12-29T07:43:16Z",
+   "title": "Вбивство за годинником",
+   "author": "Руфус Кінг",
+   "original": "Rufus King. Murder by the Clock",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/rufus-king/murder-by-the-clock",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/rufus-king-murder-by-the-clock-v1/rufus-king-murder-by-the-clock.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "rufus-king-murder-by-the-clock.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/rufus-king-murder-by-the-clock-v1/rufus-king-murder-by-the-clock.uk.epub",
+     "size": 418476
+    },
+    {
+     "ext": "md",
+     "name": "rufus-king-murder-by-the-clock.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/rufus-king-murder-by-the-clock-v1/rufus-king-murder-by-the-clock.uk.md",
+     "size": 526572
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Коли місіс Ендікотт знаходить погрозливу записку на столі чоловіка, вона викликає лейтенанта Валькура для розслідування. З’явившись на місці, він виявляє неживе тіло Герберта Ендікотта, запхане в шафу. Вони кличуть сімейного лікаря, який робить останню відчайдушну спробу повернути його до життя: ін’єкція епінефрину в серце успішно витягує його з того світу. Але Герберт Ендікотт усе ще живе в борг. Хтось усе ще хоче його смерті, і лейтенантові Валькуру доведеться з’ясувати, хто саме, — перш ніж час вийде.",
+    "«Вбивство за годинником» — класичний детектив і перший з одинадцяти романів, у яких фігурує найвідоміший персонаж Кінга, франкоканадський детектив поліції Нью-Йорка лейтенант Валькур. У 1931 році за романом було знято однойменний фільм."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "rudyard-kipling-kim",
    "version": 1,
@@ -43377,50 +43420,6 @@
    "description": [
     "Події роману «Вогонь у кремені» розгортаються на Півдні США в період дії законів Джима Кроу після Першої світової війни. У центрі сюжету — молодий, часом наївний темношкірий лікар і ветеран війни Кеннет Гарпер. Закінчивши медичний університет на Півночі, він повертається до рідного міста Централ-Сіті, штат Джорджія, щоб відкрити власну практику. Він приїжджає з переконанням, що зможе уникнути дискримінації, просто не втручаючись у расові справи міста, але швидко переконується у протилежному й мусить зіткнутися з реальністю життя в місці, де панують системний расизм і Ку-клукс-клан.",
     "«Вогонь у кремені», опублікований 1924 року, є дебютним романом американського борця за громадянські права Волтера Вайта. Написаний у розпал Гарлемського ренесансу — періоду розквіту афроамериканської літератури — Вайт прагнув пропагувати антирасистські теми та показати утиски, з якими стикалися темношкірі люди на початку двадцятого століття."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "agatha-christie-the-murder-at-the-vicarage",
-   "version": 1,
-   "tag": "agatha-christie-the-murder-at-the-vicarage-v1",
-   "fingerprint": "bed8a25ac37361d2",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/agatha-christie-the-murder-at-the-vicarage-v1",
-   "date": "2026-11-29T06:54:57Z",
-   "title": "Вбивство у вікаріатстві",
-   "author": "Аґата Крісті",
-   "original": "Agatha Christie. The Murder at the Vicarage",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Детектив"
-   ],
-   "source": "https://standardebooks.org/ebooks/agatha-christie/the-murder-at-the-vicarage",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-murder-at-the-vicarage-v1/agatha-christie-the-murder-at-the-vicarage.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "agatha-christie-the-murder-at-the-vicarage.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-murder-at-the-vicarage-v1/agatha-christie-the-murder-at-the-vicarage.uk.epub",
-     "size": 972353
-    },
-    {
-     "ext": "md",
-     "name": "agatha-christie-the-murder-at-the-vicarage.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-murder-at-the-vicarage-v1/agatha-christie-the-murder-at-the-vicarage.uk.md",
-     "size": 673124
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "У сонному сільському містечку Сент-Мері-Мід не відбувається майже нічого, але все змінюється, коли полковника Протероу, «зарозумілого старого бугая», вбивають, поки він чекає вікарія в його робочому кабінеті. Головна проблема не в тому, що підозрюваних мало — у цьому випадку їх, здається, забагато охочих зізнатися у злочині.",
-    "Вікарій, який веде розповідь, робить усе можливе, щоб розплутати цю загадку самотужки, оскільки поліція, здається, не дуже добре з цим справляється. Незабаром його розслідування починає приносити плоди завдяки спостереженням його сусідки, балакучої старої діви на ім’я міс Марпл.",
-    "Це не був перший вихід міс Марпл у літературі: вона з’явилася в оповіданні Агати Крісті за три роки до цього. Міс Марпл стала однією з найвідоміших і найулюбленіших героїнь Крісті, яку втілювали в численних екранізаціях для телебачення, сцени та кіно."
    ],
    "description_lang": "uk"
   }
