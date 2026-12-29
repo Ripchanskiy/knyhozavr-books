@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-29T05:59:39+00:00",
+ "generated_at": "2026-12-29T07:17:26+00:00",
  "books": [
+  {
+   "id": "russell-thorndike-doctor-syn",
+   "version": 1,
+   "tag": "russell-thorndike-doctor-syn-v1",
+   "fingerprint": "7af646548ef6cee6",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/russell-thorndike-doctor-syn-v1",
+   "date": "2026-12-29T07:17:26Z",
+   "title": "Доктор Сін",
+   "author": "Рассел Торндайк",
+   "original": "Russell Thorndike. Doctor Syn",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/russell-thorndike/doctor-syn",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/russell-thorndike-doctor-syn-v1/russell-thorndike-doctor-syn.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "russell-thorndike-doctor-syn.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/russell-thorndike-doctor-syn-v1/russell-thorndike-doctor-syn.uk.epub",
+     "size": 714160
+    },
+    {
+     "ext": "md",
+     "name": "russell-thorndike-doctor-syn.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/russell-thorndike-doctor-syn-v1/russell-thorndike-doctor-syn.uk.md",
+     "size": 636200
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Доктор Сін — тихий і скромний вікарій у маленькому рибальському селі Даймчерч-під-стіною. Він, його паламар Міпс і привітні селяни живуть простим життям — аж поки до їхньої пристані не прибуває фрегат, посланий королем, і в село не сходить зарозумілий капітан, який шукає контрабандистів.",
+    "Поки капітан і його команда розслідують крихітне містечко Даймчерч, село вражає серія таємничих убивств, і королівські люди незабаром опиняються втягнутими в темну змову. Містечко та його дивакуваті мешканці можуть виявитися зовсім не такими, якими здаються.",
+    "Рассел Торндайк звернувся до написання художньої літератури після служби в Першій світовій війні. «Доктор Сін» — це перший у його серії з тринадцяти романів, головним героєм яких є титульний персонаж, хоча хронологічно події в цьому романі є епілогом до серії."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "rudolph-fisher-the-walls-of-jericho",
    "version": 1,
@@ -43074,93 +43118,6 @@
     "Маючи зачіпку, вона отримує завдання від газети, яка веде пошуки «чоловіка в коричневому костюмі», і її розслідування приводить її до того, що вона купує квиток на океанський лайнер, який прямує до Південної Африки. На борту вона зустрічає відому світську левицю, фальшивого місіонера, ймовірного агента секретної служби та члена парламенту, на чиєму маєтку сталося друге вбивство. Вона дізнається про таємничого кримінального генія, відомого лише як Полковник, і про викрадені діаманти, пов’язані з усім цим.",
     "Під час подорожі на неї намагаються скоїти замах, а в Південній Африці вона тікає від викрадачів і ледь виживає після чергової атаки на неї біля водоспаду Вікторія. Вона закохується, знаходить діаманти та дізнається правду про дві смерті в Лондоні, з яких усе почалося. Нарешті, вона протистоїть таємничому кримінальному генію, Полковнику.",
     "Опублікований у 1924 році видавництвом «Бодлі Гед», «Чоловік у коричневому костюмі» — четвертий роман Агати Крісті. На відміну від класичних детективів, які зробили її знаменитою, «Чоловік у коричневому костюмі», як і її другий роман «Таємний противник», є міжнародним кримінальним трилером."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "agatha-christie-the-big-four",
-   "version": 1,
-   "tag": "agatha-christie-the-big-four-v1",
-   "fingerprint": "216b34493c999d84",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/agatha-christie-the-big-four-v1",
-   "date": "2026-11-29T11:36:18Z",
-   "title": "Велика четвірка",
-   "author": "Аґата Крісті",
-   "original": "Agatha Christie. The Big Four",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Детектив"
-   ],
-   "source": "https://standardebooks.org/ebooks/agatha-christie/the-big-four",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-big-four-v1/agatha-christie-the-big-four.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "agatha-christie-the-big-four.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-big-four-v1/agatha-christie-the-big-four.uk.epub",
-     "size": 608782
-    },
-    {
-     "ext": "md",
-     "name": "agatha-christie-the-big-four.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-big-four-v1/agatha-christie-the-big-four.uk.md",
-     "size": 530395
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "«Американський король мила» запропонував Еркюлю Пуаро неймовірну суму грошей, щоб той розслідував якісь сумнівні справи в Південній Америці. Але якраз перед від’їздом із Лондона Пуаро виявляє, що до його квартири вдерся чоловік. Збентежений незнайомець, укритий пилом і багнюкою, ледь здатен повторити адресу Пуаро та знову й знову малювати цифру 4. Чи не стоїть за цими та іншими дивними подіями «Велика четвірка» — таємнича й, здається, всемогутня організація?",
-    "Щоб випередити надзвичайно небезпечних злочинців, Пуаро потребує відданості свого друга капітана Гастінгса майже так само, як і роботи його маленьких сірих клітинок. Незабаром вони мчать до заміських будинків, таємничої лабораторії, місця смертельної шахової партії та гірського сховку в Альпах.",
-    "За рік до виходу цієї книжки особисті потрясіння зробили неможливим для Агати Крісті писати, але її видавець наполягав на новому романі після надзвичайно успішного «Вбивства Роджера Екройда».",
-    "Її шурин допоміг їй переробити дванадцятисерійний роман, який вона написала кілька років тому, на «Велику четвірку», і саме це походження з окремих оповідань допомагає пояснити його часом рваний стиль. Цей роман, що є скоріше трилером, ніж детективним твором, ніколи не вважався ні читачами, ні самою Крісті її найкращою роботою, але він залишається захопливим прикладом Пуаро та Гастінгса в їхньому найшпигунському та найпригодницькому амплуа."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "agatha-christie-poirot-investigates",
-   "version": 1,
-   "tag": "agatha-christie-poirot-investigates-v1",
-   "fingerprint": "dee324eba5940ea1",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/agatha-christie-poirot-investigates-v1",
-   "date": "2026-11-29T08:37:10Z",
-   "title": "Пуаро розслідує",
-   "author": "Аґата Крісті",
-   "original": "Agatha Christie. Poirot Investigates",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Детектив"
-   ],
-   "source": "https://standardebooks.org/ebooks/agatha-christie/poirot-investigates",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-poirot-investigates-v1/agatha-christie-poirot-investigates.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "agatha-christie-poirot-investigates.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-poirot-investigates-v1/agatha-christie-poirot-investigates.uk.epub",
-     "size": 708716
-    },
-    {
-     "ext": "md",
-     "name": "agatha-christie-poirot-investigates.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-poirot-investigates-v1/agatha-christie-poirot-investigates.uk.md",
-     "size": 511965
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Розслідування Пуаро — це класична збірка оповідань Агати Крісті, вперше опублікована 1924 року. У ній ідеться про знаменитого бельгійського детектива Еркюля Пуаро та його супутника Артура Гастінгса, які розплутують серію загадок. Від погрозливих листів до єгипетських проклять і зниклих заповітів — маленькі сірі клітинки Пуаро ніколи не підводять. У той час як Гастінгс і читач губляться в дрібницях справи, Пуаро бачить усе — і з бездоганною увагою до деталей знаходить винуватця."
    ],
    "description_lang": "uk"
   },
