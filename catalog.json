@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-29T23:16:01+00:00",
+ "generated_at": "2026-12-29T23:40:47+00:00",
  "books": [
+  {
+   "id": "sigrid-undset-the-bridal-wreath-charles-archer-j",
+   "version": 1,
+   "tag": "sigrid-undset-the-bridal-wreath-charles-archer-j-v1",
+   "fingerprint": "10bee3223a58af10",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/sigrid-undset-the-bridal-wreath-charles-archer-j-v1",
+   "date": "2026-12-29T23:40:47Z",
+   "title": "Весільний вінок",
+   "author": "Сіґрід Унсет",
+   "original": "Sigrid Undset. The Bridal Wreath",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/sigrid-undset/the-bridal-wreath/charles-archer_j-s-scott",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/sigrid-undset-the-bridal-wreath-charles-archer-j-v1/sigrid-undset-the-bridal-wreath-charles-archer-j.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "sigrid-undset-the-bridal-wreath-charles-archer-j.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/sigrid-undset-the-bridal-wreath-charles-archer-j-v1/sigrid-undset-the-bridal-wreath-charles-archer-j.uk.epub",
+     "size": 1020107
+    },
+    {
+     "ext": "md",
+     "name": "sigrid-undset-the-bridal-wreath-charles-archer-j.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/sigrid-undset-the-bridal-wreath-charles-archer-j-v1/sigrid-undset-the-bridal-wreath-charles-archer-j.uk.md",
+     "size": 1002465
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Крістін — дочка норвезького шляхтича та фермера XIV століття, людини великої честі. Її батько, хоч і успішний, дещо не на своєму місці, адже створений для війни та командування людьми. Її мати давно нещаслива. Попри трагічні обставини, Крістін виростає щасливою, хоч і волелюбною, молодою жінкою. У п’ятнадцять років її заручають із благородним сином заможного сусіда, і вона бореться з пристрастю та обов’язком, шукаючи своє місце у світі.",
+    "«Вінець нареченої» — перша книга трилогії «Крістін, дочка Лавранса», найвідомішого твору Сігрід Унсет. Реалістичне зображення середньовічного світу, а також складна жіноча головна героїня, роблять цей твір знаковою віхою в літературі."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "samuel-pepys-the-diary",
    "version": 1,
@@ -43316,52 +43359,6 @@
     "Але, як зазначає історик Девід С. Браун, це «шарлатанство»: «найбільша іронія «Освіти» полягає в її твердженні про те, що вона розповідає історію невігластва, розгубленості та дезорієнтації її автора». Натомість Адамс використовує її «енергійну прозу та впевнені твердження», щоб атакувати «Захід після 1400 року». Наприклад, індустріалізація та технології змушують Адамса замислитися, «чи знає американський народ, куди він прямує». А в одній знаменитій главі, «Динамо і Діва», він протиставляє піднесення електрики та сили, яку вона приносить, силі та стійкості релігійних вірувань у Середньовіччі.",
     "Онук і правнук двох президентів, син політика та дипломата, який служив під керівництвом Лінкольна міністром у Великій Британії, Адамс народився в умовах величезних привілеїв, що він добре усвідомлював: «Мабуть, жодна дитина, народжена в тому році, не мала кращих карт, ніж він». Вирісши в бостонській еліті, він працював журналістом, істориком і професором, а в ранньому середньому віці переїхав до Вашингтона.",
     "Хоча Адамс поширив приватним друком сто примірників «Освіти» для друзів і родини в 1907 році, ширше вона була опублікована лише в 1918-му, в рік його смерті. Книга отримала Пулітцерівську премію за біографію в 1919 році, а в 1999-му експертна комісія Modern Library поставила її на перше місце у своєму списку найкращих нон-фікшн книг, виданих у двадцятому столітті."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "anthony-trollope-barchester-towers",
-   "version": 1,
-   "tag": "anthony-trollope-barchester-towers-v1",
-   "fingerprint": "b2e49f047d917641",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-barchester-towers-v1",
-   "date": "2026-12-01T08:47:57Z",
-   "title": "Вежі Барчестера",
-   "author": "Ентоні Троллоп",
-   "original": "Anthony Trollope. Barchester Towers",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Художня проза"
-   ],
-   "source": "https://standardebooks.org/ebooks/anthony-trollope/barchester-towers",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-barchester-towers-v1/anthony-trollope-barchester-towers.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "anthony-trollope-barchester-towers.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-barchester-towers-v1/anthony-trollope-barchester-towers.uk.epub",
-     "size": 1017203
-    },
-    {
-     "ext": "md",
-     "name": "anthony-trollope-barchester-towers.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-barchester-towers-v1/anthony-trollope-barchester-towers.uk.md",
-     "size": 1850907
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "«Баштові вежі Барчестера», опубліковані 1857 року, є продовженням «Вартового» Троллопа і продовжують історію про церковні справи у вигаданому соборному містечку Барчестері.",
-    "Коли починається ця повість, старий єпископ Барчестерський лежить при смерті, і є значні сумніви щодо того, хто його замінить. Син єпископа доктор Ґрентлі, архідиякон, плекає великі надії на цю посаду, але вони руйнуються, і призначають нового єпископа, доктора Прауді. Разом із доктором Прауді приїздить його владна дружина та їхній амбітний капелан преподобний містер Слоуп.",
-    "Стара церковна партія на чолі з доктором Ґрентлі та нова, яку очолюють місіс Прауді та містер Слоуп, невдовзі вступають у протистояння через церковні справи. Ці дві партії представляють тодішню значну боротьбу між різними євангельськими підходами в Церкві Англії. Особливо запекло точиться боротьба за одне місцеве питання — призначення нового Вартового для лікарні Гайрема, яка була в центрі уваги попередньої книги.",
-    "Місіс Елеонор Болд — дочка містера Гардінга, попереднього Вартового. Нещодавно вона овдовіла. Майно, яке вона успадкувала від покійного чоловіка, робить її привабливою партією, і її прихильність оскаржують кілька потенційних женихів, зокрема підлабузний містер Слоуп. Усе це додає чимало гумору та інтересу.",
-    "Хоча після першої публікації роман не здобув схвалення критиків, «Баштові вежі Барчестера» нині вважається одним із найпопулярніших творів Троллопа. Разом із «Вартовим» він був екранізований BBC у дуже успішному телесеріалі 1982 року."
    ],
    "description_lang": "uk"
   },
