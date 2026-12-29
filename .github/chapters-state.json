@@ -755,15 +755,6 @@
   "review": true,
   "tag": "arthur-b-reeve-craig-kennedy-stories-v1"
  },
- "arthur-conan-doyle-sir-nigel": {
-  "bytes": 2941138,
-  "chapters": 28,
-  "date": "2026-11-27",
-  "fingerprint": "9579a834dc9d58e4",
-  "rel": "arthur-conan-doyle/sir-nigel",
-  "review": true,
-  "tag": "arthur-conan-doyle-sir-nigel-v1"
- },
  "arthur-conan-doyle-the-maracot-deep": {
   "bytes": 858545,
   "chapters": 7,
@@ -8836,6 +8827,15 @@
   "rel": "romain-rolland/clerambault",
   "review": true,
   "tag": "romain-rolland-clerambault-katherine-miller-v1"
+ },
+ "ronald-a-knox-the-footsteps-at-the-lock": {
+  "bytes": 1872776,
+  "chapters": 25,
+  "date": "2026-12-29",
+  "fingerprint": "f50a8b9b7d9766fc",
+  "rel": "ronald-a-knox/the-footsteps-at-the-lock",
+  "review": true,
+  "tag": "ronald-a-knox-the-footsteps-at-the-lock-v1"
  },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
