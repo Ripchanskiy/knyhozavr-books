@@ -287,15 +287,6 @@
   "review": true,
   "tag": "anne-parrish-the-perennial-bachelor-v1"
  },
- "anonymous-the-nibelungenlied-alice-horton": {
-  "bytes": 3075177,
-  "chapters": 40,
-  "date": "2026-12-01",
-  "fingerprint": "52d26308e890ddd1",
-  "rel": "anonymous/the-nibelungenlied",
-  "review": true,
-  "tag": "anonymous-the-nibelungenlied-alice-horton-v1"
- },
  "anthony-berkeley-the-layton-court-mystery": {
   "bytes": 2190108,
   "chapters": 29,
@@ -8782,6 +8773,15 @@
   "rel": "samuel-johnson/the-history-of-rasselas-prince-of-abyssinia",
   "review": true,
   "tag": "samuel-johnson-the-history-of-rasselas-prince-of-v1"
+ },
+ "samuel-pepys-the-diary": {
+  "bytes": 24774618,
+  "chapters": 126,
+  "date": "2026-12-29",
+  "fingerprint": "5ac7a7c30c92f71f",
+  "rel": "samuel-pepys/the-diary",
+  "review": true,
+  "tag": "samuel-pepys-the-diary-v1"
  },
  "samuel-r-delany-the-jewels-of-aptor": {
   "bytes": 1338499,
