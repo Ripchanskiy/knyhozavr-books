@@ -1,13 +1,4 @@
 {
- "agatha-christie-the-mystery-of-the-blue-train": {
-  "bytes": 2428837,
-  "chapters": 36,
-  "date": "2026-11-30",
-  "fingerprint": "ede495049e10ce79",
-  "rel": "agatha-christie/the-mystery-of-the-blue-train",
-  "review": true,
-  "tag": "agatha-christie-the-mystery-of-the-blue-train-v1"
- },
  "agatha-christie-the-secret-adversary": {
   "bytes": 2273877,
   "chapters": 29,
@@ -8836,6 +8827,15 @@
   "rel": "s-m-mitra/hindu-tales-from-the-sanskrit",
   "review": true,
   "tag": "s-m-mitra-hindu-tales-from-the-sanskrit-v1"
+ },
+ "s-s-van-dine-the-benson-murder-case": {
+  "bytes": 2421098,
+  "chapters": 29,
+  "date": "2026-12-29",
+  "fingerprint": "4b88cf243285beae",
+  "rel": "s-s-van-dine/the-benson-murder-case",
+  "review": true,
+  "tag": "s-s-van-dine-the-benson-murder-case-v1"
  },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
