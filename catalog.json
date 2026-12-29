@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-29T10:05:21+00:00",
+ "generated_at": "2026-12-29T10:08:42+00:00",
  "books": [
+  {
+   "id": "s-s-van-dine-the-canary-murder-case",
+   "version": 1,
+   "tag": "s-s-van-dine-the-canary-murder-case-v1",
+   "fingerprint": "c325e54481e96d0d",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/s-s-van-dine-the-canary-murder-case-v1",
+   "date": "2026-12-29T10:08:42Z",
+   "title": "Справа про вбивство з канаркою",
+   "author": "С. С. Ван Дайн",
+   "original": "S. S. Van Dine. The Canary Murder Case",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/s-s-van-dine/the-canary-murder-case",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/s-s-van-dine-the-canary-murder-case-v1/s-s-van-dine-the-canary-murder-case.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "s-s-van-dine-the-canary-murder-case.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/s-s-van-dine-the-canary-murder-case-v1/s-s-van-dine-the-canary-murder-case.uk.epub",
+     "size": 1534244
+    },
+    {
+     "ext": "md",
+     "name": "s-s-van-dine-the-canary-murder-case.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/s-s-van-dine-the-canary-murder-case-v1/s-s-van-dine-the-canary-murder-case.uk.md",
+     "size": 837451
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Філо Венс, зарозумілий колекціонер мистецтва, який, до того ж, є давнім другом окружного прокурора Джона Маркхема, знову опиняється втягнутим у кримінальне розслідування. Маргарет Оделл, прекрасна й талановита театральна співачка на прізвисько «Канарейка», була задушена вночі, і з самого початку стає зрозуміло, що в цій справі не все так, як здається. У супроводі сержанта Гіта це малоймовірне тріо намагається розібратися в доказах.",
+    "С. С. Ван Дайн здобув ще більший успіх із цим романом, своїм другим досвідом як автора детективів. Кілька місяців він тримався у списках бестселерів, а також став першою його книгою, екранізованою у фільм, де головну роль Філо Венса зіграв Вільям Пауелл. У час, коли більшість успішних авторів детективів були англійцями, романи Ван Дайна створювали атмосферу, що була виразно американською, де витончений погляд Венса стикався з прагматичним світоглядом Маркхема та здоровим глуздом сержанта Гіта."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "s-s-van-dine-the-benson-murder-case",
    "version": 1,
