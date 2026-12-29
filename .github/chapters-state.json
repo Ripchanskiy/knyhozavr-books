@@ -80,15 +80,6 @@
   "review": true,
   "tag": "ambrose-bierce-can-such-things-be-v1"
  },
- "ambrose-bierce-the-devils-dictionary": {
-  "bytes": 2014486,
-  "chapters": 27,
-  "date": "2026-12-01",
-  "fingerprint": "2ba38fcbf7433f39",
-  "rel": "ambrose-bierce/the-devils-dictionary",
-  "review": true,
-  "tag": "ambrose-bierce-the-devils-dictionary-v1"
- },
  "ameen-rihani-the-book-of-khalid": {
   "bytes": 2525642,
   "chapters": 34,
@@ -8872,6 +8863,15 @@
   "rel": "siegfried-sassoon/memoirs-of-an-infantry-officer",
   "review": true,
   "tag": "siegfried-sassoon-memoirs-of-an-infantry-officer-v1"
+ },
+ "sigfrid-siwertz-downstream-e-classen": {
+  "bytes": 2756161,
+  "chapters": 22,
+  "date": "2026-12-29",
+  "fingerprint": "f00e8b3c5a4af26c",
+  "rel": "sigfrid-siwertz/downstream",
+  "review": true,
+  "tag": "sigfrid-siwertz-downstream-e-classen-v1"
  },
  "sigrid-undset-jenny-w-emme": {
   "bytes": 2610182,
