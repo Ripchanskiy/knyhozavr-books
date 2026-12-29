@@ -1,13 +1,4 @@
 {
- "agatha-christie-the-murder-of-roger-ackroyd": {
-  "bytes": 2101202,
-  "chapters": 27,
-  "date": "2026-11-29",
-  "fingerprint": "5b3466599cbf4947",
-  "rel": "agatha-christie/the-murder-of-roger-ackroyd",
-  "review": true,
-  "tag": "agatha-christie-the-murder-of-roger-ackroyd-v1"
- },
  "agatha-christie-the-murder-on-the-links": {
   "bytes": 2030104,
   "chapters": 28,
@@ -8836,6 +8827,15 @@
   "rel": "russell-thorndike/doctor-syn",
   "review": true,
   "tag": "russell-thorndike-doctor-syn-v1"
+ },
+ "s-m-mitra-hindu-tales-from-the-sanskrit": {
+  "bytes": 923452,
+  "chapters": 10,
+  "date": "2026-12-29",
+  "fingerprint": "2b74dc1faba70f68",
+  "rel": "s-m-mitra/hindu-tales-from-the-sanskrit",
+  "review": true,
+  "tag": "s-m-mitra-hindu-tales-from-the-sanskrit-v1"
  },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
