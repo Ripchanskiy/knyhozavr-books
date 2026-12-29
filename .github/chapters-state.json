@@ -1,13 +1,4 @@
 {
- "agatha-christie-the-murder-at-the-vicarage": {
-  "bytes": 2276728,
-  "chapters": 32,
-  "date": "2026-11-29",
-  "fingerprint": "bed8a25ac37361d2",
-  "rel": "agatha-christie/the-murder-at-the-vicarage",
-  "review": true,
-  "tag": "agatha-christie-the-murder-at-the-vicarage-v1"
- },
  "agatha-christie-the-murder-of-roger-ackroyd": {
   "bytes": 2101202,
   "chapters": 27,
@@ -8827,6 +8818,15 @@
   "rel": "rudyard-kipling/kim",
   "review": true,
   "tag": "rudyard-kipling-kim-v1"
+ },
+ "rufus-king-murder-by-the-clock": {
+  "bytes": 1985584,
+  "chapters": 31,
+  "date": "2026-12-29",
+  "fingerprint": "a2a0b36e4afbbaae",
+  "rel": "rufus-king/murder-by-the-clock",
+  "review": true,
+  "tag": "rufus-king-murder-by-the-clock-v1"
  },
  "russell-thorndike-doctor-syn": {
   "bytes": 2406630,
