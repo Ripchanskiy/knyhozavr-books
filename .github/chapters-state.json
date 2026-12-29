@@ -755,15 +755,6 @@
   "review": true,
   "tag": "arthur-b-reeve-craig-kennedy-stories-v1"
  },
- "arthur-machen-the-hill-of-dreams": {
-  "bytes": 1300637,
-  "chapters": 8,
-  "date": "2026-11-28",
-  "fingerprint": "82b244cabbbb776b",
-  "rel": "arthur-machen/the-hill-of-dreams",
-  "review": true,
-  "tag": "arthur-machen-the-hill-of-dreams-v1"
- },
  "arthur-machen-the-secret-glory": {
   "bytes": 1227605,
   "chapters": 7,
@@ -8836,6 +8827,15 @@
   "rel": "ronald-a-knox/the-viaduct-murder",
   "review": true,
   "tag": "ronald-a-knox-the-viaduct-murder-v1"
+ },
+ "rose-macaulay-dangerous-ages": {
+  "bytes": 1639173,
+  "chapters": 17,
+  "date": "2026-12-29",
+  "fingerprint": "e84913fd468f9642",
+  "rel": "rose-macaulay/dangerous-ages",
+  "review": true,
+  "tag": "rose-macaulay-dangerous-ages-v1"
  },
  "voltairine-de-cleyre-short-fiction": {
   "bytes": 838751,
