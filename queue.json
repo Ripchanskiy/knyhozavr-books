@@ -6,25 +6,25 @@
    "id": "samuel-pepys-the-diary",
    "title": "The Diary",
    "author": "Samuel Pepys",
-   "percent": 30
+   "percent": 37
   },
   {
    "id": "samuel-richardson-clarissa",
    "title": "Clarissa",
    "author": "Samuel Richardson",
-   "percent": 22
+   "percent": 29
   },
   {
    "id": "selma-lagerlof-short-fiction-various-translators",
    "title": "Short Fiction",
    "author": "Selma Lagerlöf",
-   "percent": 3
+   "percent": 26
   },
   {
    "id": "selma-lagerlof-the-emperor-of-portugallia-velma",
    "title": "The Emperor of Portugallia",
    "author": "Selma Lagerlöf",
-   "percent": 1
+   "percent": 86
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 118,
- "generated_at": "2026-12-29T15:08:23+00:00"
+ "generated_at": "2026-12-29T16:11:09+00:00"
 }
