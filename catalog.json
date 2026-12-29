@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-29T05:11:28+00:00",
+ "generated_at": "2026-12-29T05:54:23+00:00",
  "books": [
+  {
+   "id": "rudyard-kipling-captains-courageous",
+   "version": 1,
+   "tag": "rudyard-kipling-captains-courageous-v1",
+   "fingerprint": "faa574c37f4e515d",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/rudyard-kipling-captains-courageous-v1",
+   "date": "2026-12-29T05:54:23Z",
+   "title": "Відважні капітани",
+   "author": "Редьярд Кіплінг",
+   "original": "Rudyard Kipling. Captains Courageous",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди",
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/rudyard-kipling/captains-courageous",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/rudyard-kipling-captains-courageous-v1/rudyard-kipling-captains-courageous.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "rudyard-kipling-captains-courageous.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/rudyard-kipling-captains-courageous-v1/rudyard-kipling-captains-courageous.uk.epub",
+     "size": 634611
+    },
+    {
+     "ext": "md",
+     "name": "rudyard-kipling-captains-courageous.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/rudyard-kipling-captains-courageous-v1/rudyard-kipling-captains-courageous.uk.md",
+     "size": 528110
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "П’ятнадцятирічний Гарві Чейн — спадкоємець величезного статку. Він також розпещений, неприємний нахаба, який невдовзі стане розпещеним, неприємним дорослим. Але доля Гарві назавжди змінюється під час трансатлантичного плавання з батьками, коли він випадає за борт і, всупереч усім очікуванням, його рятує рибальський човен на Великій Ньюфаундлендській банці.",
+    "Капітан недвозначно повідомляє йому, що човен — «Ві’єр Гіа» з Ґлостера, штат Массачусетс, — повернеться на берег не раніше ніж за кілька місяців і що від нього очікують допомоги команді. Спочатку Гарві бунтує проти своєї долі, а потім починає нею насолоджуватися. Коли він нарешті повертається на сушу, він назавжди змінюється.",
+    "«Капітанські нащадки» — одна з найвидатніших пригодницьких історій про дорослішання в літературі, а також чудова розповідь про зниклу промисловість вилову тріски у XIX та на початку XX століть. За мотивами цієї історії було створено кілька фільмів і мюзиклів, найвідомішим з яких є однойменний фільм 1937 року, що був номінований на чотири премії «Оскар» і приніс Спенсеру Трейсі премію «Оскар» за найкращу чоловічу роль."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "roswitha-of-gandersheim-plays-christopher-st-joh",
    "version": 1,
@@ -43205,50 +43250,6 @@
    "description": [
     "У праці «Душі чорношкірих людей» соціолог В. Е. Б. Дюбуа ввів поняття «завіси» — відокремлення внутрішнього світу чорношкірих американців від їхніх білих співвітчизників. «Темні води: голоси з-за завіси» — це збірка есе, віршів і короткої прози, яка намагається дати багатогранний погляд за завісу на життя чорношкірих американців і висловити їхні часто ігноровані проблеми.",
     "Написана після Першої світової війни, сімнадцять років по тому, як з’явилися «Душі чорношкірих людей», і в час, коли расова напруга була закріплена в сумнозвісних законах Джима Кроу, ця праця торкається широкого кола тем — від філософських до конкретних. Головний меседж Дюбуа — прагнення до рівності. Він рішуче виступає проти колоніалізму, надмірного матеріалізму та законів Джима Кроу, а також розмірковує про те, що лише належна освіта та загальне виборче право можуть закласти основу для більш справедливого суспільства. Унікальне поєднання різних стилів письма яскраво передає як його розчарування, так і віру в можливість майбутнього, в якому люди всіх кольорів шкіри житимуть на рівних."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "agatha-christie-partners-in-crime",
-   "version": 1,
-   "tag": "agatha-christie-partners-in-crime-v1",
-   "fingerprint": "8e790ac1ff05d7ff",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/agatha-christie-partners-in-crime-v1",
-   "date": "2026-11-29T06:57:02Z",
-   "title": "Партнери у злочині",
-   "author": "Аґата Крісті",
-   "original": "Agatha Christie. Partners in Crime",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Детектив"
-   ],
-   "source": "https://standardebooks.org/ebooks/agatha-christie/partners-in-crime",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-partners-in-crime-v1/agatha-christie-partners-in-crime.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "agatha-christie-partners-in-crime.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-partners-in-crime-v1/agatha-christie-partners-in-crime.uk.epub",
-     "size": 577360
-    },
-    {
-     "ext": "md",
-     "name": "agatha-christie-partners-in-crime.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-partners-in-crime-v1/agatha-christie-partners-in-crime.uk.md",
-     "size": 670265
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Після їхнього вдалого першого виступу Томмі та Таппенс з’явилися в низці оповідань Агати Крісті. Письменниця зібрала їх докупи та трохи відредагувала, щоб створити другий роман серії. Попри те, що це збірка оповідань, у ній є обрамлювальна оповідь, яка надає збірці цілісності.",
-    "Коли Томмі та Таппенс освоюються у своїй ролі керівників Міжнародного детективного агентства Теодора Бланта, вони використовують бібліотеку «Класиків» — а під цим мається на увазі «класика» детективної літератури — щоб розслідувати свої справи. У міру розвитку епізодів подружжя моделює свої розслідування за манерою, зокрема, Шерлока Холмса, доктора Торндайка, інспектора Френча і навіть власного Еркюля Пуаро Агати Крісті.",
-    "Крісті розповідає про ці ранні пригоди Томмі та Таппенс з легкою іронією, не забуваючи про стосунки подружжя детективів."
    ],
    "description_lang": "uk"
   },
