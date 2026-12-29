@@ -1,7 +1,48 @@
 {
  "format": 1,
- "generated_at": "2026-12-29T07:43:16+00:00",
+ "generated_at": "2026-12-29T07:57:16+00:00",
  "books": [
+  {
+   "id": "s-m-mitra-hindu-tales-from-the-sanskrit",
+   "version": 1,
+   "tag": "s-m-mitra-hindu-tales-from-the-sanskrit-v1",
+   "fingerprint": "2b74dc1faba70f68",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/s-m-mitra-hindu-tales-from-the-sanskrit-v1",
+   "date": "2026-12-29T07:57:16Z",
+   "title": "Індійські казки з санскриту",
+   "author": "С. М. Мітра",
+   "original": "S. M. Mitra. Hindu Tales from the Sanskrit",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [],
+   "source": "https://standardebooks.org/ebooks/s-m-mitra/hindu-tales-from-the-sanskrit",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/s-m-mitra-hindu-tales-from-the-sanskrit-v1/s-m-mitra-hindu-tales-from-the-sanskrit.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "s-m-mitra-hindu-tales-from-the-sanskrit.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/s-m-mitra-hindu-tales-from-the-sanskrit-v1/s-m-mitra-hindu-tales-from-the-sanskrit.uk.epub",
+     "size": 594699
+    },
+    {
+     "ext": "md",
+     "name": "s-m-mitra-hindu-tales-from-the-sanskrit.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/s-m-mitra-hindu-tales-from-the-sanskrit-v1/s-m-mitra-hindu-tales-from-the-sanskrit.uk.md",
+     "size": 354828
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У збірці «Індійські казки з санскриту» С. М. Мітра зібрав і переклав англійською різноманітні байки та короткі історії з усієї санскритської традиції. Персонажі цих історій варіюються від царів до мишей, і вони потрапляють у всілякі ситуації — від буденних до магічних. Незалежно від обставин, крізь усю збірку проходить спільна нитка морального вибору, чи то особистого, чи то для родини та друзів.",
+    "Сіддха Мохана Мітра був індійським автором і політичним коментатором, який здобув найбільшу популярність за численні книжки та статті для британського ринку про колоніальне правління в Індії. Цю збірку, відредаговану авторкою та перекладачкою Ненсі Белл, було опубліковано 1919 року, і вона мала бути водночас привабливою як збірка казок та корисною як навчальний інструмент для морального сприйняття світу дітьми."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "rufus-king-murder-by-the-clock",
    "version": 1,
@@ -43116,49 +43157,6 @@
     "«Вбивство на полі для гольфу» — другий роман Агати Крісті про Пуаро, в якому фігурує блискучий бельгійський детектив та його помічник, капітан Гастінгс.",
     "У цій характерній детективній історії Пуаро викликають до приморського містечка на півночі Франції відчайдушним листом від багатого бізнесмена, який боїться, що за ним полюють. Пуаро прибуває, щоб виявити, що бізнесмен уже мертвий, його тіло лежить обличчям донизу у відкритій могилі на полі для гольфу, з ножем у спині — жертва таємничого вбивства. Протягом наступних днів Пуаро змагається в кмітливості з зарозумілим паризьким детективом Жиро, а Гастінгс відчуває тугу за вродливою, але загадковою американською емігранткою, відомою йому лише як «Попелюшка». Разом Пуаро та Гастінгс розплутують складну мережу таємниць і обману, що стоять за вбивством.",
     "Крісті заснувала цю таємницю на реальній французькій справі про вбивство, і вважається, що це перший детективний роман, який використав фразу «місце злочину»."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "agatha-christie-the-murder-of-roger-ackroyd",
-   "version": 1,
-   "tag": "agatha-christie-the-murder-of-roger-ackroyd-v1",
-   "fingerprint": "5b3466599cbf4947",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/agatha-christie-the-murder-of-roger-ackroyd-v1",
-   "date": "2026-11-29T15:38:57Z",
-   "title": "Вбивство Роджера Екройда",
-   "author": "Аґата Крісті",
-   "original": "Agatha Christie. The Murder of Roger Ackroyd",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Детектив"
-   ],
-   "source": "https://standardebooks.org/ebooks/agatha-christie/the-murder-of-roger-ackroyd",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-murder-of-roger-ackroyd-v1/agatha-christie-the-murder-of-roger-ackroyd.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "agatha-christie-the-murder-of-roger-ackroyd.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-murder-of-roger-ackroyd-v1/agatha-christie-the-murder-of-roger-ackroyd.uk.epub",
-     "size": 956831
-    },
-    {
-     "ext": "md",
-     "name": "agatha-christie-the-murder-of-roger-ackroyd.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/agatha-christie-the-murder-of-roger-ackroyd-v1/agatha-christie-the-murder-of-roger-ackroyd.uk.md",
-     "size": 672359
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Еркюль Пуаро вийшов на пенсію і оселився в англійському селі Кінґз-Еббот, сповнений рішучості задіяти свої сірі клітинки у вирощуванні кабачків. Але коли Роджера Екройда, місцевого бізнесмена та колишнього знайомого Пуаро, вбивають, племінниця загиблого благає Пуаро розслідувати справу, щоб виправдати її нареченого. Оскільки Гастінґс одружився і переїхав до Аргентини, Пуаро залучає до співпраці місцевого лікаря як свого помічника та писаря, і разом вони перебирають зачіпки, намагаючись визначити ті, що приведуть їх до вбивці.",
-    "Два попередні романи Крісті про Пуаро були сприйняті досить добре, але «Вбивство Роджера Екройда» зробило її ім’я відомим у кожному домі. Постійно входячи до числа найкращих творів Крісті, у 2013 році він був визнаний найкращим детективним романом, коли-небудь написаним, 600 членами Асоціації письменників-детективістів Великої Британії."
    ],
    "description_lang": "uk"
   },
