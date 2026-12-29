@@ -881,15 +881,6 @@
   "review": true,
   "tag": "beatrix-potter-short-fiction-v1"
  },
- "ben-jonson-the-alchemist": {
-  "bytes": 936351,
-  "chapters": 9,
-  "date": "2026-11-30",
-  "fingerprint": "080155a5be051b88",
-  "rel": "ben-jonson/the-alchemist",
-  "review": true,
-  "tag": "ben-jonson-the-alchemist-v1"
- },
  "benjamin-disraeli-sybil": {
   "bytes": 4991482,
   "chapters": 73,
@@ -8872,6 +8863,15 @@
   "rel": "sax-rohmer/brood-of-the-witch-queen",
   "review": true,
   "tag": "sax-rohmer-brood-of-the-witch-queen-v1"
+ },
+ "sax-rohmer-the-insidious-dr-fu-manchu": {
+  "bytes": 2259721,
+  "chapters": 30,
+  "date": "2026-12-29",
+  "fingerprint": "1250b7e02c0c357c",
+  "rel": "sax-rohmer/the-insidious-dr-fu-manchu",
+  "review": true,
+  "tag": "sax-rohmer-the-insidious-dr-fu-manchu-v1"
  },
  "walter-pater-marius-the-epicurean": {
   "bytes": 2665715,
