@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "ring-lardner-short-fiction",
-   "title": "Short Fiction",
-   "author": "Ring Lardner",
-   "percent": 93
-  },
-  {
    "id": "romain-rolland-jean-christophe-gilbert-cannan",
    "title": "Jean-Christophe",
    "author": "Romain Rolland",
-   "percent": 46
+   "percent": 56
   },
   {
    "id": "rose-wilder-lane-diverging-roads",
    "title": "Diverging Roads",
    "author": "Rose Wilder Lane",
-   "percent": 28
+   "percent": 85
   },
   {
    "id": "roswitha-of-gandersheim-plays-christopher-st-joh",
    "title": "Plays",
    "author": "Roswitha of Gandersheim",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 54
+  },
   {
    "id": "rudolph-fisher-the-walls-of-jericho",
    "title": "The Walls of Jericho",
-   "author": "Rudolph Fisher"
-  },
+   "author": "Rudolph Fisher",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "rudyard-kipling-captains-courageous",
    "title": "Captains Courageous",
@@ -177,8 +172,13 @@
    "id": "sinclair-lewis-babbitt",
    "title": "Babbitt",
    "author": "Sinclair Lewis"
+  },
+  {
+   "id": "sinclair-lewis-dodsworth",
+   "title": "Dodsworth",
+   "author": "Sinclair Lewis"
   }
  ],
- "waiting": 60,
- "generated_at": "2026-12-29T03:38:34+00:00"
+ "waiting": 59,
+ "generated_at": "2026-12-29T04:28:31+00:00"
 }
