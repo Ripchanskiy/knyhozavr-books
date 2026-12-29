@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "s-s-van-dine-the-greene-murder-case",
-   "title": "The Greene Murder Case",
-   "author": "S. S. Van Dine",
-   "percent": 85
-  },
-  {
    "id": "saki-short-fiction",
    "title": "Short Fiction",
    "author": "Saki",
-   "percent": 31
+   "percent": 40
   },
   {
    "id": "samuel-butler-erewhon",
    "title": "Erewhon",
    "author": "Samuel Butler",
-   "percent": 10
+   "percent": 68
   },
   {
    "id": "samuel-butler-erewhon-revisited",
    "title": "Erewhon Revisited",
    "author": "Samuel Butler",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 27
+  },
   {
    "id": "samuel-johnson-the-history-of-rasselas-prince-of",
    "title": "The History of Rasselas, Prince of Abyssinia",
-   "author": "Samuel Johnson"
-  },
+   "author": "Samuel Johnson",
+   "percent": 4
+  }
+ ],
+ "next": [
   {
    "id": "samuel-pepys-the-diary",
    "title": "The Diary",
@@ -177,8 +172,13 @@
    "id": "tanizaki-junichiro-short-fiction-various-transla",
    "title": "Short Fiction",
    "author": "Tanizaki Jun’ichirō"
+  },
+  {
+   "id": "thea-von-harbou-metropolis-the-readers-library",
+   "title": "Metropolis",
+   "author": "Thea von Harbou"
   }
  ],
- "waiting": 78,
- "generated_at": "2026-12-29T10:09:04+00:00"
+ "waiting": 77,
+ "generated_at": "2026-12-29T10:33:34+00:00"
 }
