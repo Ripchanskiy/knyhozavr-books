@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T18:38:30+00:00",
+ "generated_at": "2026-12-30T18:55:06+00:00",
  "books": [
+  {
+   "id": "thomas-mann-short-fiction-various-translators",
+   "version": 1,
+   "tag": "thomas-mann-short-fiction-various-translators-v1",
+   "fingerprint": "f819bb7845cb9048",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/thomas-mann-short-fiction-various-translators-v1",
+   "date": "2026-12-30T18:55:06Z",
+   "title": "Коротка проза",
+   "author": "Томас Манн",
+   "original": "Thomas Mann. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/thomas-mann/short-fiction/various-translators",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-mann-short-fiction-various-translators-v1/thomas-mann-short-fiction-various-translators.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "thomas-mann-short-fiction-various-translators.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-mann-short-fiction-various-translators-v1/thomas-mann-short-fiction-various-translators.uk.epub",
+     "size": 1164807
+    },
+    {
+     "ext": "md",
+     "name": "thomas-mann-short-fiction-various-translators.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-mann-short-fiction-various-translators-v1/thomas-mann-short-fiction-various-translators.uk.md",
+     "size": 1653789
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "До того часу, як довший твір Томаса Манна «Будденброки» нарешті закріпив за ним славу, він уже був автором опублікованих оповідань, переважно для сатиричного журналу «Симпліціссімус».",
+    "Типове оповідання Манна завжди містить елемент психологічного неспокою. Раніше в його творчості це часто виявлялося в поведінці, яка змушувала героїв терпіти глузування («Маленька Луїза», «Шлях на цвинтар»), але згодом це переросло в цілі образи персонажів, які поєднують позасуспільну поведінку з очевидною нездатністю зупинити своє падіння в хаос («Смерть у Венеції», «Маріо і чарівник»). Крізь усе це проходять спільні теми: таємний світ дітей, суспільні норми Вільгельмінської Німеччини та любов до собак.",
+    "Ця збірка містить багато з найвідоміших творів Манна. Особливо знаменита «Смерть у Венеції» — відверто автобіографічна історія про одержимість суворого автора вродливим хлопчиком, яку «Британська енциклопедія» включила до свого зібрання «Великі книги Заходу»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "thomas-hardy-short-fiction",
    "version": 1,
@@ -43448,50 +43492,6 @@
     "Відомий детектив-аматор Роджер Шерінгем створив власний приватний клуб «кримінологів». Як виклик для цієї поважної групи, він пропонує їм індивідуально спробувати розплутати вбивство, яке спантеличило Скотланд-Ярд: смерть дружини заможного бізнесмена Грема Бендікса після того, як він подарував їй коробку отруєних цукерок. Загадка полягає в тому, що Бендікс отримав ці цукерки випадково у своєму клубі від сера Юстеса Пеннефазера, відомого світського лева.",
     "Замість того, щоб шість членів «Кримінального кола» зійшлися на єдиному злочинцеві, кожен з них доходить до цілком іншого розв’язання одного й того ж убивства.",
     "Художній прийом Ентоні Берклі, який полягав у створенні клубу для своїх детективів-аматорів у цій таємниці, передбачив у реальному житті заснування наступного року знаменитого Детективного клубу, одним із засновників якого він був. «Справа з отруєними цукерками» вважається одним із класичних творів «золотого віку» детективної літератури."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "anthony-berkeley-the-layton-court-mystery",
-   "version": 1,
-   "tag": "anthony-berkeley-the-layton-court-mystery-v1",
-   "fingerprint": "a9eaa29d68970fde",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-berkeley-the-layton-court-mystery-v1",
-   "date": "2026-12-08T11:34:34Z",
-   "title": "Таємниця маєтку Лейтон-Корт",
-   "author": "Ентоні Берклі",
-   "original": "Anthony Berkeley. The Layton Court Mystery",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Детектив"
-   ],
-   "source": "https://standardebooks.org/ebooks/anthony-berkeley/the-layton-court-mystery",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-berkeley-the-layton-court-mystery-v1/anthony-berkeley-the-layton-court-mystery.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "anthony-berkeley-the-layton-court-mystery.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-berkeley-the-layton-court-mystery-v1/anthony-berkeley-the-layton-court-mystery.uk.epub",
-     "size": 635984
-    },
-    {
-     "ext": "md",
-     "name": "anthony-berkeley-the-layton-court-mystery.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-berkeley-the-layton-court-mystery-v1/anthony-berkeley-the-layton-court-mystery.uk.md",
-     "size": 688982
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Таємниця маєтку Лейтон-Корт знайомить нас із найкращими друзями Роджером Шерінгемом та Александром «Алеком» Ґрірсоном, які приєднуються до поважного товариства лондонських гостей у заміському маєтку заможного холостяка Віктора Стенворта. Відпочинок набуває похмурого забарвлення, коли Стенворта знаходять мертвим у своєму кабінеті з вогнепальним пораненням у голову. На перший погляд, сцена натякає на самогубство: кабінет замкнений зсередини, немає жодних ознак зламу, і нічого незвичайного не повідомлялося попередньої ночі. Проте Роджер, завжди підозрілий до простих пояснень, бачить невідповідності всюди, куди не гляне. Переконаний, що щось не так, він залучає Алека, щоб той допоміг йому шукати зачіпки.",
-    "Ентоні Берклі спочатку опублікував «Таємницю маєтку Лейтон-Корт» анонімно; її скромний успіх започаткував кар’єру Берклі. Важливіше те, що він представив Роджера Шерінгема, детектива-аматора, який став візитівкою Берклі.",
-    "Читачі, які вперше знайомляться з Берклі, можуть знайти «Таємницю маєтку Лейтон-Корт» приємно динамічною порівняно з багатьма її сучасниками. Місце дії слугує переважно тлом, швидко встановлюється, щоб сюжет міг вийти на перший план; діалоги рухаються жваво. Проте найприємнішою новацією Берклі є використання гумору. Замість того, щоб представляти Шерінгема як безпомилкового генія, він дозволяє своєму героєві помилятися — часто досить ефектно. Его Роджера та його надмірна самовпевненість нерідко збивають його зі шляху, а часом роздратування Алека через дивацтва Роджера забезпечує ідеальний баланс. Їхня грайлива звичка називати один одного «Роджером Голмсом» та «Алеком Вотсоном» підкреслює самоусвідомлену чарівність, яку рідко можна зустріти в інших детективах того часу."
    ],
    "description_lang": "uk"
   }
