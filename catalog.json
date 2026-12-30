@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T08:40:33+00:00",
+ "generated_at": "2026-12-30T08:49:46+00:00",
  "books": [
+  {
+   "id": "thomas-de-quincey-confessions-of-an-english-opiu",
+   "version": 1,
+   "tag": "thomas-de-quincey-confessions-of-an-english-opiu-v1",
+   "fingerprint": "09aad342aaf9d800",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/thomas-de-quincey-confessions-of-an-english-opiu-v1",
+   "date": "2026-12-30T08:49:45Z",
+   "title": "Спогади англійського опіоїдного наркомана",
+   "author": "Томас де Квінсі",
+   "original": "Thomas De Quincey. Confessions of an English Opium-Eater",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/thomas-de-quincey/confessions-of-an-english-opium-eater",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-de-quincey-confessions-of-an-english-opiu-v1/thomas-de-quincey-confessions-of-an-english-opiu.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "thomas-de-quincey-confessions-of-an-english-opiu.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-de-quincey-confessions-of-an-english-opiu-v1/thomas-de-quincey-confessions-of-an-english-opiu.uk.epub",
+     "size": 1061709
+    },
+    {
+     "ext": "md",
+     "name": "thomas-de-quincey-confessions-of-an-english-opiu.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-de-quincey-confessions-of-an-english-opiu-v1/thomas-de-quincey-confessions-of-an-english-opiu.uk.md",
+     "size": 374088
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Томас де Квінсі значну частину свого життя провів у залежності від потужного наркотику опіуму. Ця книга, вперше опублікована анонімно в лондонському журналі, є автобіографічним описом його залежності. Захоплива мова та відвертість де Квінсі дають читачеві змогу зазирнути і в дивні насолоди, і в жахливі муки цього відомого наркотику.",
+    "Оскільки наука про залежність у ті часи була нечуваною річчю, розповідь де Квінсі на десятиліття стала своєрідним авторитетним джерелом, і люди навіть засуджували книгу за те, що вона надто приємно зображує вживання опіуму. Його праця є захопливим вікном у життя наркозалежного в епоху Георга в одному з найжвавіших міст світу."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "theodore-dreiser-the-financier",
    "version": 1,
