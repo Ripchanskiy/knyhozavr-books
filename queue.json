@@ -6,33 +6,28 @@
    "id": "suetonius-the-lives-of-the-caesars-j-c-rolfe",
    "title": "The Lives of the Caesars",
    "author": "Suetonius",
-   "percent": 58
-  },
-  {
-   "id": "tanizaki-junichiro-short-fiction-various-transla",
-   "title": "Short Fiction",
-   "author": "Tanizaki Jun’ichirō",
-   "percent": 93
+   "percent": 61
   },
   {
    "id": "thea-von-harbou-metropolis-the-readers-library",
    "title": "Metropolis",
    "author": "Thea von Harbou",
-   "percent": 16
+   "percent": 18
   },
   {
    "id": "theodore-dreiser-the-financier",
    "title": "The Financier",
    "author": "Theodore Dreiser",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 3
+  },
   {
    "id": "theodore-roosevelt-a-book-lovers-holidays-in-the",
    "title": "A Book-Lover’s Holidays in the Open",
-   "author": "Theodore Roosevelt"
-  },
+   "author": "Theodore Roosevelt",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "theodore-roosevelt-an-autobiography",
    "title": "An Autobiography",
@@ -177,8 +172,13 @@
    "id": "thucydides-history-of-the-peloponnesian-war-rich",
    "title": "History of the Peloponnesian War",
    "author": "Thucydides"
+  },
+  {
+   "id": "tom-godwin-the-survivors",
+   "title": "The Survivors",
+   "author": "Tom Godwin"
   }
  ],
- "waiting": 95,
- "generated_at": "2026-12-30T06:11:56+00:00"
+ "waiting": 94,
+ "generated_at": "2026-12-30T06:15:08+00:00"
 }
