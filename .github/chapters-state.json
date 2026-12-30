@@ -17,15 +17,6 @@
   "review": true,
   "tag": "alexandre-dumas-twenty-years-after-estes-and-lau-v1"
  },
- "anne-parrish-the-perennial-bachelor": {
-  "bytes": 2316048,
-  "chapters": 33,
-  "date": "2026-12-08",
-  "fingerprint": "d942fa7e91e5db65",
-  "rel": "anne-parrish/the-perennial-bachelor",
-  "review": true,
-  "tag": "anne-parrish-the-perennial-bachelor-v1"
- },
  "anthony-berkeley-the-layton-court-mystery": {
   "bytes": 2190108,
   "chapters": 29,
@@ -8845,6 +8836,15 @@
   "rel": "thomas-hardy/jude-the-obscure",
   "review": true,
   "tag": "thomas-hardy-jude-the-obscure-v1"
+ },
+ "thomas-hardy-short-fiction": {
+  "bytes": 7508431,
+  "chapters": 43,
+  "date": "2026-12-30",
+  "fingerprint": "2f7b9d57e846ee67",
+  "rel": "thomas-hardy/short-fiction",
+  "review": true,
+  "tag": "thomas-hardy-short-fiction-v1"
  },
  "thomas-hardy-tess-of-the-durbervilles": {
   "bytes": 4457861,
