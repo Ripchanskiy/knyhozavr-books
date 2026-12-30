@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T05:36:23+00:00",
+ "generated_at": "2026-12-30T05:51:24+00:00",
  "books": [
+  {
+   "id": "susanna-haswell-rowson-charlotte-temple",
+   "version": 1,
+   "tag": "susanna-haswell-rowson-charlotte-temple-v1",
+   "fingerprint": "9f28bce5dd419d77",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/susanna-haswell-rowson-charlotte-temple-v1",
+   "date": "2026-12-30T05:51:24Z",
+   "title": "Шарлотта Темпль",
+   "author": "Сюзанна Гасвелл Ровсон",
+   "original": "Susanna Haswell Rowson. Charlotte Temple",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/susanna-haswell-rowson/charlotte-temple",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/susanna-haswell-rowson-charlotte-temple-v1/susanna-haswell-rowson-charlotte-temple.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "susanna-haswell-rowson-charlotte-temple.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/susanna-haswell-rowson-charlotte-temple-v1/susanna-haswell-rowson-charlotte-temple.uk.epub",
+     "size": 637128
+    },
+    {
+     "ext": "md",
+     "name": "susanna-haswell-rowson-charlotte-temple.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/susanna-haswell-rowson-charlotte-temple-v1/susanna-haswell-rowson-charlotte-temple.uk.md",
+     "size": 379800
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Шарлотта Темпл — це історія про юну дівчину, яка вплутується в любовний роман із лейтенантом британської армії. Заохочена своєю непутящою вчителькою, мадемуазель Ла Рю, Шарлотта покидає школу-інтернат і тікає до Америки разом зі своїм спокусником, лейтенантом Монтравелем, і його другом Белькуром. Далеко від свого дому в Англії, уявлення Шарлотти про чистоту, романтику та родинну відданість швидко стикаються з жорстокою реальністю, коли вона відчуває біль від зради та обману на незнайомих берегах Нью-Йорка.",
+    "Роман, який уперше було видано 1791 року, швидко став бестселером і залишався найпродаванішим романом в американській літературі аж до 1851 року, коли його витіснила «Хатина дядька Тома»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "stephen-leacock-sunshine-sketches-of-a-little-to",
    "version": 1,
