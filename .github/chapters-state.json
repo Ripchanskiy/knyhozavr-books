@@ -35,15 +35,6 @@
   "review": true,
   "tag": "anthony-trollope-doctor-thorne-v1"
  },
- "anthony-trollope-framley-parsonage": {
-  "bytes": 4817936,
-  "chapters": 48,
-  "date": "2026-12-08",
-  "fingerprint": "66f52ef04e7ac7f2",
-  "rel": "anthony-trollope/framley-parsonage",
-  "review": true,
-  "tag": "anthony-trollope-framley-parsonage-v1"
- },
  "anthony-trollope-harry-heathcote-of-gangoil": {
   "bytes": 1028971,
   "chapters": 12,
@@ -8917,5 +8908,14 @@
   "rel": "thomas-paine/the-rights-of-man",
   "review": true,
   "tag": "thomas-paine-the-rights-of-man-v1"
+ },
+ "thornton-wilder-the-bridge-of-san-luis-rey": {
+  "bytes": 671144,
+  "chapters": 5,
+  "date": "2026-12-30",
+  "fingerprint": "93ebe0fba02c1bf0",
+  "rel": "thornton-wilder/the-bridge-of-san-luis-rey",
+  "review": true,
+  "tag": "thornton-wilder-the-bridge-of-san-luis-rey-v1"
  }
 }
