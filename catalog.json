@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T06:11:32+00:00",
+ "generated_at": "2026-12-30T06:14:45+00:00",
  "books": [
+  {
+   "id": "tanizaki-junichiro-short-fiction-various-transla",
+   "version": 1,
+   "tag": "tanizaki-junichiro-short-fiction-various-transla-v1",
+   "fingerprint": "b18bffd5e2b51248",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/tanizaki-junichiro-short-fiction-various-transla-v1",
+   "date": "2026-12-30T06:14:45Z",
+   "title": "Коротка проза",
+   "author": "Танідзакі Дзюн'ічіро",
+   "original": "Tanizaki Jun’ichirō. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/tanizaki-junichiro/short-fiction/various-translators",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/tanizaki-junichiro-short-fiction-various-transla-v1/tanizaki-junichiro-short-fiction-various-transla.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "tanizaki-junichiro-short-fiction-various-transla.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/tanizaki-junichiro-short-fiction-various-transla-v1/tanizaki-junichiro-short-fiction-various-transla.uk.epub",
+     "size": 676997
+    },
+    {
+     "ext": "md",
+     "name": "tanizaki-junichiro-short-fiction-various-transla.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/tanizaki-junichiro-short-fiction-various-transla-v1/tanizaki-junichiro-short-fiction-various-transla.uk.md",
+     "size": 365890
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Танідзакі Дзюн’ічіро — один із найвідоміших японських письменників. Його слава, не затьмарена номінацією на Нобелівську премію 1964 року, лише зростала з часом, адже його витончені історії про приховані бажання та владу в японському суспільстві й сімейному житті були перекладені багатьма мовами. Танідзакі писав романи, п’єси та навіть сценарії для ранніх японських фільмів, але новели та оповідання були його хлібом насущним.",
+    "Танідзакі вивчав літературу в університеті на початку двадцятого століття, але фінансові труднощі змусили його зосередитися на письменництві як на засобі для існування. Його перші п’єси та оповідання здобули визнання публіки, але справжній успіх прийшов до нього у двадцяті та тридцяті роки, з низкою романів, що завершилися, можливо, його найвідомішим твором: «Сестри Макіока». Після війни і аж до смерті в 1965 році його слава зростала, і він став відомішим за межами Японії як одна з центральних літературних постатей свого покоління. Оповідання Танідзакі й досі зберігають свою силу, адже їхні теми прихованих одержимостей є беззаперечною частиною людської природи.",
+    "Справжня слава Танідзакі за межами Японії почалася лише в 1950-х роках, тому ранні переклади важко знайти та надійно підтвердити їхній статус суспільного надбання в США. Це видання містить лише ті твори, які ми наразі змогли перевірити, але буде оновлюватися в міру появи нових транскрипцій."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "sylvia-townsend-warner-lolly-willowes",
    "version": 1,
