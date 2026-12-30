@@ -1,13 +1,4 @@
 {
- "alexander-berkman-the-bolshevik-myth": {
-  "bytes": 2975906,
-  "chapters": 42,
-  "date": "2026-12-02",
-  "fingerprint": "3becf0ca577b673e",
-  "rel": "alexander-berkman/the-bolshevik-myth",
-  "review": true,
-  "tag": "alexander-berkman-the-bolshevik-myth-v1"
- },
  "alexander-hamilton-john-jay-james-madison-the-fe": {
   "bytes": 6183295,
   "chapters": 88,
@@ -8881,6 +8872,15 @@
   "rel": "sinclair-lewis/dodsworth",
   "review": true,
   "tag": "sinclair-lewis-dodsworth-v1"
+ },
+ "sinclair-lewis-elmer-gantry": {
+  "bytes": 3716482,
+  "chapters": 33,
+  "date": "2026-12-30",
+  "fingerprint": "ae19a8c5cb18d3a6",
+  "rel": "sinclair-lewis/elmer-gantry",
+  "review": true,
+  "tag": "sinclair-lewis-elmer-gantry-v1"
  },
  "solomon-northup-twelve-years-a-slave": {
   "bytes": 2111875,

@@ -6,7 +6,7 @@
 
 Free Ukrainian translations of public-domain classics: read online by chapter or download EPUB/Markdown.
 
-- Книжок: 989, авторів: 443; оновлено 2026-12-30.
+- Книжок: 989, авторів: 442; оновлено 2026-12-30.
 - Переклад машинний (MamayLM, модель для української від INSAIT). Біля кожної книжки сказано, чи її вже
   повністю вичитали люди; кожна нова версія містить схвалені правки.
 - Оригінали в суспільному надбанні; переклади вільні (CC0), їх можна читати, копіювати й поширювати.
@@ -1678,10 +1678,6 @@ Free Ukrainian translations of public-domain classics: read online by chapter or
 
 - [Останні й перші люди](https://knyhozavr.org/olaf-stapledon/last-and-first-men/): оригінал: Olaf Stapledon. Last and First Men; наукова фантастика; читати онлайн: 19 розд.; машинний переклад
 
-### [Олександр Беркман](https://knyhozavr.org/alexander-berkman/)
-
-- [Більшовицький міф](https://knyhozavr.org/alexander-berkman/the-bolshevik-myth/): оригінал: Alexander Berkman. The Bolshevik Myth; подорожі; читати онлайн: 42 розд.; машинний переклад
-
 ### [Олександр Дюма](https://knyhozavr.org/alexandre-dumas/)
 
 - [Ватажок вовків](https://knyhozavr.org/alexandre-dumas/the-wolf-leader/): оригінал: Alexandre Dumas. The Wolf-Leader; художня проза; читати онлайн: 25 розд.; машинний переклад
@@ -2050,6 +2046,7 @@ Free Ukrainian translations of public-domain classics: read online by chapter or
 
 - [Бебітт](https://knyhozavr.org/sinclair-lewis/babbitt/): оригінал: Sinclair Lewis. Babbitt; сатира; читати онлайн: 34 розд.; машинний переклад
 - [Додсворт](https://knyhozavr.org/sinclair-lewis/dodsworth/): оригінал: Sinclair Lewis. Dodsworth; художня проза; читати онлайн: 36 розд.; машинний переклад
+- [Елмер Ґентрі](https://knyhozavr.org/sinclair-lewis/elmer-gantry/): оригінал: Sinclair Lewis. Elmer Gantry; художня проза; читати онлайн: 33 розд.; машинний переклад
 - [Ерроусміт](https://knyhozavr.org/sinclair-lewis/arrowsmith/): оригінал: Sinclair Lewis. Arrowsmith; сатира; читати онлайн: 41 розд.; машинний переклад
 
 ### [Сіселі Гамільтон](https://knyhozavr.org/cicely-hamilton/)
