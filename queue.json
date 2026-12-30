@@ -6,33 +6,28 @@
    "id": "thomas-malory-le-morte-darthur",
    "title": "Le Morte d’Arthur",
    "author": "Thomas Malory",
-   "percent": 59
+   "percent": 73
   },
   {
    "id": "thomas-paine-the-age-of-reason",
    "title": "The Age of Reason",
    "author": "Thomas Paine",
-   "percent": 47
-  },
-  {
-   "id": "thomas-paine-the-american-crisis",
-   "title": "The American Crisis",
-   "author": "Thomas Paine",
-   "percent": 37
+   "percent": 96
   },
   {
    "id": "thomas-paine-the-rights-of-man",
    "title": "The Rights of Man",
    "author": "Thomas Paine",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 45
+  },
   {
    "id": "thomas-wolfe-look-homeward-angel",
    "title": "Look Homeward, Angel",
-   "author": "Thomas Wolfe"
-  },
+   "author": "Thomas Wolfe",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "thornton-w-burgess-green-forest-stories",
    "title": "Green Forest Stories",
@@ -177,8 +172,13 @@
    "id": "will-james-smoky-the-cowhorse",
    "title": "Smoky the Cowhorse",
    "author": "Will James"
+  },
+  {
+   "id": "willa-cather-death-comes-for-the-archbishop",
+   "title": "Death Comes for the Archbishop",
+   "author": "Willa Cather"
   }
  ],
- "waiting": 71,
- "generated_at": "2026-12-30T18:55:29+00:00"
+ "waiting": 70,
+ "generated_at": "2026-12-30T19:25:04+00:00"
 }
