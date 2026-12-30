@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T01:07:47+00:00",
+ "generated_at": "2026-12-30T01:30:29+00:00",
  "books": [
+  {
+   "id": "sinclair-lewis-babbitt",
+   "version": 1,
+   "tag": "sinclair-lewis-babbitt-v1",
+   "fingerprint": "ec4ec3d983aa5c4b",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/sinclair-lewis-babbitt-v1",
+   "date": "2026-12-30T01:30:29Z",
+   "title": "Бебітт",
+   "author": "Сінклер Льюїс",
+   "original": "Sinclair Lewis. Babbitt",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Сатира"
+   ],
+   "source": "https://standardebooks.org/ebooks/sinclair-lewis/babbitt",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/sinclair-lewis-babbitt-v1/sinclair-lewis-babbitt.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "sinclair-lewis-babbitt.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/sinclair-lewis-babbitt-v1/sinclair-lewis-babbitt.uk.epub",
+     "size": 948706
+    },
+    {
+     "ext": "md",
+     "name": "sinclair-lewis-babbitt.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/sinclair-lewis-babbitt-v1/sinclair-lewis-babbitt.uk.md",
+     "size": 1248998
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Джордж Ф. Беббіт — чоловік середнього віку, ріелтор, сім’янин і мешканець Зеніта, вигаданого міста на Середньому Заході. Його головна турбота — піднятися соціальними сходами, пристосовуючись до норм свого оточення. Роман змальовує його щоденні клопоти та випадкові пригоди в нетрадиційному стилі письма, де головний герой постає водночас дурнуватим, смішним і жалюгідним.",
+    "Цей твір був одночасно відзначений як гостра сатира на американську культуру та розкритикований як перебільшення, але зрештою вплинув на те, що Сінклер Льюїс отримав Нобелівську премію з літератури 1930 року."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "sinclair-lewis-arrowsmith",
    "version": 1,
@@ -43360,51 +43403,6 @@
     "Але, як зазначає історик Девід С. Браун, це «шарлатанство»: «найбільша іронія «Освіти» полягає в її твердженні про те, що вона розповідає історію невігластва, розгубленості та дезорієнтації її автора». Натомість Адамс використовує її «енергійну прозу та впевнені твердження», щоб атакувати «Захід після 1400 року». Наприклад, індустріалізація та технології змушують Адамса замислитися, «чи знає американський народ, куди він прямує». А в одній знаменитій главі, «Динамо і Діва», він протиставляє піднесення електрики та сили, яку вона приносить, силі та стійкості релігійних вірувань у Середньовіччі.",
     "Онук і правнук двох президентів, син політика та дипломата, який служив під керівництвом Лінкольна міністром у Великій Британії, Адамс народився в умовах величезних привілеїв, що він добре усвідомлював: «Мабуть, жодна дитина, народжена в тому році, не мала кращих карт, ніж він». Вирісши в бостонській еліті, він працював журналістом, істориком і професором, а в ранньому середньому віці переїхав до Вашингтона.",
     "Хоча Адамс поширив приватним друком сто примірників «Освіти» для друзів і родини в 1907 році, ширше вона була опублікована лише в 1918-му, в рік його смерті. Книга отримала Пулітцерівську премію за біографію в 1919 році, а в 1999-му експертна комісія Modern Library поставила її на перше місце у своєму списку найкращих нон-фікшн книг, виданих у двадцятому столітті."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "anthony-trollope-the-way-we-live-now",
-   "version": 1,
-   "tag": "anthony-trollope-the-way-we-live-now-v1",
-   "fingerprint": "aa35fd7b96e5aa53",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-the-way-we-live-now-v1",
-   "date": "2026-12-01T05:57:55Z",
-   "title": "Як ми живемо тепер",
-   "author": "Ентоні Троллоп",
-   "original": "Anthony Trollope. The Way We Live Now",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Детектив",
-    "Сатира"
-   ],
-   "source": "https://standardebooks.org/ebooks/anthony-trollope/the-way-we-live-now",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-way-we-live-now-v1/anthony-trollope-the-way-we-live-now.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "anthony-trollope-the-way-we-live-now.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-way-we-live-now-v1/anthony-trollope-the-way-we-live-now.uk.epub",
-     "size": 1331357
-    },
-    {
-     "ext": "md",
-     "name": "anthony-trollope-the-way-we-live-now.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-way-we-live-now-v1/anthony-trollope-the-way-we-live-now.uk.md",
-     "size": 3167331
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "«Сучасний спосіб життя» Ентоні Троллопа — його найдовший роман, виданий у двох томах 1875 року після першої публікації в серійній формі.",
-    "Після тривалого візиту до Австралії та Нової Зеландії 1872 року Троллоп був обурений, повернувшись до Англії, низкою фінансових скандалів, і вирішив викрити нечесність, корупцію та жадібність, які вони втілювали. «Сучасний спосіб життя» зосереджується навколо іноземного бізнесмена Августа Мельмотта, який здобув популярність у Лондоні, незважаючи на чутки про його минулі оборудки на континенті. Він надзвичайно багатий, і його дочка Марі вважається бажаною партією для кількох аристократичних юнаків, які шукають статків. Мельмотт здобуває значний вплив завдяки своєму багатству. Він піднімається в суспільстві і його навіть висувають кандидатом у парламент, незважаючи на загальне відчуття, що він має бути шахраєм і брехуном. Різноманітні побічні сюжети переплітаються навколо цієї центральної ідеї.",
-    "«Сучасний спосіб життя» зазвичай вважається одним із найкращих романів Троллопа і часто входить до списків найкращих романів, написаних англійською мовою."
    ],
    "description_lang": "uk"
   }
