@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T06:56:34+00:00",
+ "generated_at": "2026-12-30T07:33:17+00:00",
  "books": [
+  {
+   "id": "theodore-roosevelt-the-rough-riders",
+   "version": 1,
+   "tag": "theodore-roosevelt-the-rough-riders-v1",
+   "fingerprint": "85f5319ed486e54c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/theodore-roosevelt-the-rough-riders-v1",
+   "date": "2026-12-30T07:33:16Z",
+   "title": "Шорсткі вершники",
+   "author": "Теодор Рузвельт",
+   "original": "Theodore Roosevelt. The Rough Riders",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/theodore-roosevelt/the-rough-riders",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/theodore-roosevelt-the-rough-riders-v1/theodore-roosevelt-the-rough-riders.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "theodore-roosevelt-the-rough-riders.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/theodore-roosevelt-the-rough-riders-v1/theodore-roosevelt-the-rough-riders.uk.epub",
+     "size": 753574
+    },
+    {
+     "ext": "md",
+     "name": "theodore-roosevelt-the-rough-riders.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/theodore-roosevelt-the-rough-riders-v1/theodore-roosevelt-the-rough-riders.uk.md",
+     "size": 674441
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Зі знищенням «Мейна» та іншими подіями, що призвели до іспансько-американської війни, Теодор Рузвельт подав у відставку з посади помічника секретаря ВМС, щоб вирушити на фронт. Під командуванням полковника Леонарда Вуда Рузвельт сформував і вишколив Перший добровольчий кавалерійський полк США, який швидко отримав прізвисько «Шорсткі вершники». Полк отримав надлишок добровольців, серед яких були представники різних верств населення: від ковбоїв з Південного Заходу до випускників університетів Ліги плюща.",
+    "Логістичні труднощі спіткали полк майже одразу під час перевезення на Кубу. Перед відплиттям з Тампи їх змусили залишити чотири з дванадцяти рот і майже всіх коней. Як офіцер, Рузвельт зберіг свого коня, на якому він очолив атаку в битві за пагорб Сан-Хуан. Рузвельт згадував цю битву як «найвеличніший день мого життя» та «мою годину слави».",
+    "Після перемоги у війні, спалах жовтої гарячки, малярії та інших виснажливих хвороб зробив необхідним швидке повернення солдатів додому. Разом із дев’ятьма генералами Рузвельт склав і підписав «круговий лист», який також був опублікований по всій країні, щоб привернути увагу громадськості до повернення військ. Повернувшись додому, Рузвельт спочатку опублікував цю працю серійно в журналі Scribner’s Magazine у 1899 році, і її популярність сприяла його піднесенню як національної фігури."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "theodore-roosevelt-a-book-lovers-holidays-in-the",
    "version": 1,
@@ -43441,93 +43485,6 @@
    "description": [
     "Андре Нортон — американська письменниця, авторка фентезі та наукової фантастики. Вона досягла значного комерційного та критичного успіху зі своїми творами протягом понад сімдесятирічної літературної кар’єри, вплинувши на багатьох авторів і здобувши різні нагороди, а також премію, названу на її честь.",
     "Більшість її коротких творів досі перебувають під захистом авторського права; ця збірка містить небагато її оповідань, які, як вважається, є суспільним надбанням у США."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "andre-norton-ralestone-luck",
-   "version": 1,
-   "tag": "andre-norton-ralestone-luck-v1",
-   "fingerprint": "fe5f3d02239107c7",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/andre-norton-ralestone-luck-v1",
-   "date": "2026-12-02T20:55:28Z",
-   "title": "Ралестонська Доля",
-   "author": "Андре Нортон",
-   "original": "Andre Norton. Ralestone Luck",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Художня проза"
-   ],
-   "source": "https://standardebooks.org/ebooks/andre-norton/ralestone-luck",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-ralestone-luck-v1/andre-norton-ralestone-luck.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "andre-norton-ralestone-luck.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-ralestone-luck-v1/andre-norton-ralestone-luck.uk.epub",
-     "size": 674474
-    },
-    {
-     "ext": "md",
-     "name": "andre-norton-ralestone-luck.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-ralestone-luck-v1/andre-norton-ralestone-luck.uk.md",
-     "size": 573281
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Молодий брат і сестра повертаються до родинного маєтку разом зі старшим братом. Усі вони знають історію своєї родини: що їхні предки вдалися до піратства, аби вижити, — і за родинними переказами, десь у маєтку заховано піратський скарб і втрачену «удачу». Маючи ледь достатньо грошей, щоб звести кінці з кінцями, вони шукають родинну «удачу», не знаючи, що це таке і де її шукати.",
-    "Їхнє скрутне становище погіршується появою суперника, який заявляє законні права на майно. А ще є таємничий юнак, що живе в болотах і теж, здається, шукає щось на їхній землі. Але попри всі ці виклики, вони впевнені, що «удача» відновить їхні статки.",
-    "«Удача Ралстонів», написана приблизно 1930 року, — це перша книжка, яку написала Андре Нортон, але друга, яку вона фактично опублікувала. Вперше її було видано 1938 року."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "andre-norton-plague-ship",
-   "version": 1,
-   "tag": "andre-norton-plague-ship-v1",
-   "fingerprint": "a7d44ddcbf16626f",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/andre-norton-plague-ship-v1",
-   "date": "2026-12-02T19:15:41Z",
-   "title": "Корабель-моровиця",
-   "author": "Андре Нортон",
-   "original": "Andre Norton. Plague Ship",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Наукова фантастика"
-   ],
-   "source": "https://standardebooks.org/ebooks/andre-norton/plague-ship",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-plague-ship-v1/andre-norton-plague-ship.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "andre-norton-plague-ship.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-plague-ship-v1/andre-norton-plague-ship.uk.epub",
-     "size": 618679
-    },
-    {
-     "ext": "md",
-     "name": "andre-norton-plague-ship.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-plague-ship-v1/andre-norton-plague-ship.uk.md",
-     "size": 603317
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Після незвичайної місії з обміну котячою м’ятою на котячих салариків планети Саргол, Дейн Торсон та інші рядові члени екіпажу «Сонячної королеви» з жахом спостерігають, як решта їхніх товаришів таємниче захворює. Лише четверо чоловіків, що залишилися на ногах, — і, можливо, дивний вихованець капітана Губат, — можуть врятувати свій корабель від блукання в космосі назавжди, приреченого бути чумним судном.",
-    "Вперше опубліковано видавництвом Gnome Press у 1956 році під ім’ям Ендрю Норт, «Чумний корабель» — це друга частина серії науково-фантастичних романів «Сонячна королева» Андре Нортон, чоловічого псевдоніма Аліси Мері Нортон."
    ],
    "description_lang": "uk"
   }
