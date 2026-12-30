@@ -8899,5 +8899,14 @@
   "rel": "stephen-crane/the-red-badge-of-courage",
   "review": true,
   "tag": "stephen-crane-the-red-badge-of-courage-v1"
+ },
+ "stephen-leacock-sunshine-sketches-of-a-little-to": {
+  "bytes": 1374181,
+  "chapters": 13,
+  "date": "2026-12-30",
+  "fingerprint": "0b0d4d7e081eac18",
+  "rel": "stephen-leacock/sunshine-sketches-of-a-little-town",
+  "review": true,
+  "tag": "stephen-leacock-sunshine-sketches-of-a-little-to-v1"
  }
 }
