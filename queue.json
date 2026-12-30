@@ -12,19 +12,19 @@
    "id": "thomas-de-quincey-confessions-of-an-english-opiu",
    "title": "Confessions of an English Opium-Eater",
    "author": "Thomas De Quincey",
-   "percent": 44
+   "percent": 49
   },
   {
    "id": "thomas-de-quincey-suspiria-de-profundis",
    "title": "Suspiria de Profundis",
    "author": "Thomas De Quincey",
-   "percent": 8
+   "percent": 11
   },
   {
    "id": "thomas-hardy-a-pair-of-blue-eyes",
    "title": "A Pair of Blue Eyes",
    "author": "Thomas Hardy",
-   "percent": 0
+   "percent": 1
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 87,
- "generated_at": "2026-12-30T08:39:57+00:00"
+ "generated_at": "2026-12-30T08:40:59+00:00"
 }
