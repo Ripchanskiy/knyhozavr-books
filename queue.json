@@ -6,33 +6,28 @@
    "id": "thomas-bulfinch-bulfinchs-mythology",
    "title": "Bulfinch’s Mythology",
    "author": "Thomas Bulfinch",
-   "percent": 13
-  },
-  {
-   "id": "thomas-de-quincey-suspiria-de-profundis",
-   "title": "Suspiria de Profundis",
-   "author": "Thomas De Quincey",
-   "percent": 39
+   "percent": 19
   },
   {
    "id": "thomas-hardy-a-pair-of-blue-eyes",
    "title": "A Pair of Blue Eyes",
    "author": "Thomas Hardy",
-   "percent": 5
+   "percent": 15
   },
   {
    "id": "thomas-hardy-far-from-the-madding-crowd",
    "title": "Far from the Madding Crowd",
    "author": "Thomas Hardy",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 11
+  },
   {
    "id": "thomas-hardy-jude-the-obscure",
    "title": "Jude the Obscure",
-   "author": "Thomas Hardy"
-  },
+   "author": "Thomas Hardy",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "thomas-hardy-short-fiction",
    "title": "Short Fiction",
@@ -177,8 +172,13 @@
    "id": "virginia-woolf-the-voyage-out",
    "title": "The Voyage Out",
    "author": "Virginia Woolf"
+  },
+  {
+   "id": "w-e-b-du-bois-dark-princess",
+   "title": "Dark Princess",
+   "author": "W. E. B. Du Bois"
   }
  ],
- "waiting": 86,
- "generated_at": "2026-12-30T08:50:12+00:00"
+ "waiting": 85,
+ "generated_at": "2026-12-30T09:09:23+00:00"
 }
