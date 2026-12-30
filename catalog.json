@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T08:39:27+00:00",
+ "generated_at": "2026-12-30T08:40:33+00:00",
  "books": [
+  {
+   "id": "theodore-dreiser-the-financier",
+   "version": 1,
+   "tag": "theodore-dreiser-the-financier-v1",
+   "fingerprint": "17267b5fa9894501",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/theodore-dreiser-the-financier-v1",
+   "date": "2026-12-30T08:40:33Z",
+   "title": "Фінансист",
+   "author": "Теодор Драйзер",
+   "original": "Theodore Dreiser. The Financier",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/theodore-dreiser/the-financier",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/theodore-dreiser-the-financier-v1/theodore-dreiser-the-financier.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "theodore-dreiser-the-financier.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/theodore-dreiser-the-financier-v1/theodore-dreiser-the-financier.uk.epub",
+     "size": 988129
+    },
+    {
+     "ext": "md",
+     "name": "theodore-dreiser-the-financier.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/theodore-dreiser-the-financier-v1/theodore-dreiser-the-financier.uk.md",
+     "size": 1901605
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Френк Каупервуд — підліток, який живе у Філадельфії, коли натрапляє на лобстера, що тримають у акваріумі. Коли лобстер кидається на інших морських істот, безпорадно загнаних у пастку разом із ним, Френк вирішує, що цей безжальний приклад природи, червоної від зубів і кігтів, — найефективніший спосіб досягти багатства та успіху в людських справах.",
+    "Зробивши легкі гроші, виступаючи посередником для дистриб’ютора кастильського мила, Френк швидко починає накопичувати статки у бізнесі та інвестиціях, поки Громадянська війна роздирає Америку. Незабаром він добровільно вплутується в схему розтрати з нещасним міським скарбником, але все це жорстоко руйнується, коли Велика чиказька пожежа спричиняє крах фондового ринку.",
+    "Персонаж Френка Каупервуда та події, що оточують його життя, засновані на біографії реального магната трамвайних ліній Чарльза Єркеса, людини, яку так зневажали сучасники, що він намагався реабілітувати свій публічний імідж, побудувавши обсерваторію Єркеса, яка на той час мала стати найбільшим у світі телескопом. Френк, безжальний і розважливий чоловік, одержимий накопиченням, є класичним прикладом спотвореного та жадібного розбійного барона, який став популярним штампом у літературі тієї епохи, і який фігурував в інших віхових творах, як-от «Сага про Форсайтів», що критикують духовну гниль, яку неймовірні багатства можуть породити в гіперкапіталістичному суспільстві."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "theodore-roosevelt-an-autobiography",
    "version": 1,
