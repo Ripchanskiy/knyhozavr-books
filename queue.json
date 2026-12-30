@@ -6,33 +6,28 @@
    "id": "thea-von-harbou-metropolis-the-readers-library",
    "title": "Metropolis",
    "author": "Thea von Harbou",
-   "percent": 47
+   "percent": 50
   },
   {
    "id": "theodore-dreiser-the-financier",
    "title": "The Financier",
    "author": "Theodore Dreiser",
-   "percent": 29
-  },
-  {
-   "id": "theodore-roosevelt-a-book-lovers-holidays-in-the",
-   "title": "A Book-Lover’s Holidays in the Open",
-   "author": "Theodore Roosevelt",
-   "percent": 94
+   "percent": 31
   },
   {
    "id": "theodore-roosevelt-an-autobiography",
    "title": "An Autobiography",
    "author": "Theodore Roosevelt",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 4
+  },
   {
    "id": "theodore-roosevelt-the-rough-riders",
    "title": "The Rough Riders",
-   "author": "Theodore Roosevelt"
-  },
+   "author": "Theodore Roosevelt",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "theodore-roosevelt-through-the-brazilian-wildern",
    "title": "Through the Brazilian Wilderness",
@@ -177,8 +172,13 @@
    "id": "tom-taylor-our-american-cousin",
    "title": "Our American Cousin",
    "author": "Tom Taylor"
+  },
+  {
+   "id": "ulysses-s-grant-personal-memoirs-of-ulysses-s-gr",
+   "title": "Personal Memoirs of Ulysses S. Grant",
+   "author": "Ulysses S. Grant"
   }
  ],
- "waiting": 93,
- "generated_at": "2026-12-30T06:54:02+00:00"
+ "waiting": 92,
+ "generated_at": "2026-12-30T06:56:56+00:00"
 }
