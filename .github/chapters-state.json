@@ -26,15 +26,6 @@
   "review": true,
   "tag": "alexandre-dumas-twenty-years-after-estes-and-lau-v1"
  },
- "andre-norton-star-born": {
-  "bytes": 1588351,
-  "chapters": 18,
-  "date": "2026-12-02",
-  "fingerprint": "ab412fff8fa06475",
-  "rel": "andre-norton/star-born",
-  "review": true,
-  "tag": "andre-norton-star-born-v1"
- },
  "andre-norton-star-hunter": {
   "bytes": 989621,
   "chapters": 13,
@@ -8917,5 +8908,14 @@
   "rel": "theodore-roosevelt/the-rough-riders",
   "review": true,
   "tag": "theodore-roosevelt-the-rough-riders-v1"
+ },
+ "theodore-roosevelt-through-the-brazilian-wildern": {
+  "bytes": 2362382,
+  "chapters": 16,
+  "date": "2026-12-30",
+  "fingerprint": "692799769762bcde",
+  "rel": "theodore-roosevelt/through-the-brazilian-wilderness",
+  "review": true,
+  "tag": "theodore-roosevelt-through-the-brazilian-wildern-v1"
  }
 }
