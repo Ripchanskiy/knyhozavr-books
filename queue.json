@@ -6,33 +6,28 @@
    "id": "samuel-richardson-clarissa",
    "title": "Clarissa",
    "author": "Samuel Richardson",
-   "percent": 88
-  },
-  {
-   "id": "sinclair-lewis-dodsworth",
-   "title": "Dodsworth",
-   "author": "Sinclair Lewis",
-   "percent": 75
+   "percent": 92
   },
   {
    "id": "sinclair-lewis-elmer-gantry",
    "title": "Elmer Gantry",
    "author": "Sinclair Lewis",
-   "percent": 12
+   "percent": 31
   },
   {
    "id": "sinclair-lewis-main-street",
    "title": "Main Street",
    "author": "Sinclair Lewis",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 19
+  },
   {
    "id": "solomon-northup-twelve-years-a-slave",
    "title": "Twelve Years a Slave",
-   "author": "Solomon Northup"
-  },
+   "author": "Solomon Northup",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "stanley-g-weinbaum-short-fiction",
    "title": "Short Fiction",
@@ -177,8 +172,13 @@
    "id": "thomas-love-peacock-nightmare-abbey",
    "title": "Nightmare Abbey",
    "author": "Thomas Love Peacock"
+  },
+  {
+   "id": "thomas-malory-le-morte-darthur",
+   "title": "Le Morte d’Arthur",
+   "author": "Thomas Malory"
   }
  ],
- "waiting": 107,
- "generated_at": "2026-12-30T01:30:51+00:00"
+ "waiting": 106,
+ "generated_at": "2026-12-30T02:07:19+00:00"
 }
