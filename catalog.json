@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T05:06:54+00:00",
+ "generated_at": "2026-12-30T05:13:20+00:00",
  "books": [
+  {
+   "id": "stephen-crane-the-red-badge-of-courage",
+   "version": 1,
+   "tag": "stephen-crane-the-red-badge-of-courage-v1",
+   "fingerprint": "6847ad5ba5f6b1e9",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/stephen-crane-the-red-badge-of-courage-v1",
+   "date": "2026-12-30T05:13:20Z",
+   "title": "Червоний значок відваги",
+   "author": "Стівен Крейн",
+   "original": "Stephen Crane. The Red Badge of Courage",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/stephen-crane/the-red-badge-of-courage",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/stephen-crane-the-red-badge-of-courage-v1/stephen-crane-the-red-badge-of-courage.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "stephen-crane-the-red-badge-of-courage.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/stephen-crane-the-red-badge-of-courage-v1/stephen-crane-the-red-badge-of-courage.uk.epub",
+     "size": 788980
+    },
+    {
+     "ext": "md",
+     "name": "stephen-crane-the-red-badge-of-courage.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/stephen-crane-the-red-badge-of-courage-v1/stephen-crane-the-red-badge-of-courage.uk.md",
+     "size": 439374
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Генрі Флемінґ приєднався до армії Союзу через свої романтичні уявлення про військове життя, але невдовзі опиняється в епіцентрі битви проти полку солдатів Конфедерації. Наляканий, Генрі дезертирує з-поміж своїх товаришів. Повернувшись до свого полку, він бореться зі своїм соромом, намагаючись спокутувати провину та довести свою хоробрість.",
+    "«Червоний знак відваги» — друга книга Стівена Крейна, відома своїм реалізмом і тим фактом, що сам Крейн ніколи не брав участі в боях. Крейн черпав натхнення з журналу Century Magazine, періодичного видання, відомого своїми статтями про Громадянську війну в Америці. Проте він критикував статті за брак емоційної глибини та вирішив написати власний роман про війну. Рукопис уперше було опубліковано частинами в грудні 1894 року газетою The Philadelphia Press і він швидко приніс Крейну міжнародне визнання, перш ніж той помер у червні 1900 року у віці 28 років."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "stanley-g-weinbaum-the-dark-other",
    "version": 1,
