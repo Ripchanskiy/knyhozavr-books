@@ -26,24 +26,6 @@
   "review": true,
   "tag": "alexandre-dumas-twenty-years-after-estes-and-lau-v1"
  },
- "angela-brazil-a-popular-schoolgirl": {
-  "bytes": 1755587,
-  "chapters": 21,
-  "date": "2026-12-03",
-  "fingerprint": "ceec9a737351e7f3",
-  "rel": "angela-brazil/a-popular-schoolgirl",
-  "review": true,
-  "tag": "angela-brazil-a-popular-schoolgirl-v1"
- },
- "anita-loos-gentlemen-prefer-blondes": {
-  "bytes": 736294,
-  "chapters": 6,
-  "date": "2026-12-03",
-  "fingerprint": "15df6f429d3c51f1",
-  "rel": "anita-loos/gentlemen-prefer-blondes",
-  "review": true,
-  "tag": "anita-loos-gentlemen-prefer-blondes-v1"
- },
  "ann-radcliffe-a-sicilian-romance": {
   "bytes": 1633188,
   "chapters": 17,
@@ -8909,6 +8891,15 @@
   "review": true,
   "tag": "thomas-de-quincey-suspiria-de-profundis-v1"
  },
+ "thomas-hardy-a-pair-of-blue-eyes": {
+  "bytes": 3577244,
+  "chapters": 42,
+  "date": "2026-12-30",
+  "fingerprint": "310102ad057214d7",
+  "rel": "thomas-hardy/a-pair-of-blue-eyes",
+  "review": true,
+  "tag": "thomas-hardy-a-pair-of-blue-eyes-v1"
+ },
  "thomas-hardy-far-from-the-madding-crowd": {
   "bytes": 4257805,
   "chapters": 58,
@@ -8917,5 +8908,14 @@
   "rel": "thomas-hardy/far-from-the-madding-crowd",
   "review": true,
   "tag": "thomas-hardy-far-from-the-madding-crowd-v1"
+ },
+ "thomas-hardy-jude-the-obscure": {
+  "bytes": 4188610,
+  "chapters": 54,
+  "date": "2026-12-30",
+  "fingerprint": "e351b29d4e8872d3",
+  "rel": "thomas-hardy/jude-the-obscure",
+  "review": true,
+  "tag": "thomas-hardy-jude-the-obscure-v1"
  }
 }
