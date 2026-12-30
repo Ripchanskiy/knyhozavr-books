@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T08:33:45+00:00",
+ "generated_at": "2026-12-30T08:39:27+00:00",
  "books": [
+  {
+   "id": "theodore-roosevelt-an-autobiography",
+   "version": 1,
+   "tag": "theodore-roosevelt-an-autobiography-v1",
+   "fingerprint": "bb6b8e3e2c688072",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/theodore-roosevelt-an-autobiography-v1",
+   "date": "2026-12-30T08:39:27Z",
+   "title": "Автобіографія",
+   "author": "Теодор Рузвельт",
+   "original": "Theodore Roosevelt. An Autobiography",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/theodore-roosevelt/an-autobiography",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/theodore-roosevelt-an-autobiography-v1/theodore-roosevelt-an-autobiography.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "theodore-roosevelt-an-autobiography.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/theodore-roosevelt-an-autobiography-v1/theodore-roosevelt-an-autobiography.uk.epub",
+     "size": 5879016
+    },
+    {
+     "ext": "md",
+     "name": "theodore-roosevelt-an-autobiography.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/theodore-roosevelt-an-autobiography-v1/theodore-roosevelt-an-autobiography.uk.md",
+     "size": 2158305
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Теодора Рузвельта часто називають одним із найвидатніших президентів в історії Америки. Серед його досягнень на посаді президента – «боротьба з трестами» багатьох монополістичних корпорацій, які домінували в економіці та зловживали правами працівників, урегулювання трудового спору, щоб запобігти національній енергетичній кризі, заснування Лісової служби США та п’яти національних парків, укладення договору, що дозволив будівництво Панамського каналу, і посередництво у припиненні російсько-японської війни, за що він отримав Нобелівську премію миру.",
+    "Проте президентство було лише однією з багатьох посад, які він обіймав протягом життя. Він також був скотарем у Північній Дакоті, полковником армії Сполучених Штатів, лідером меншості в Асамблеї штату Нью-Йорк, комісаром поліції Нью-Йорка, помічником міністра військово-морських сил, губернатором Нью-Йорка та віцепрезидентом Сполучених Штатів.",
+    "Ця автобіографія дає уявлення про непохитні переконання та моральні принципи, які сформували людину, що й досі залишається одним із найвідоміших американців в історії."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "theodore-roosevelt-through-the-brazilian-wildern",
    "version": 1,
