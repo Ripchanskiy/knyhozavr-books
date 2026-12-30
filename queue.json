@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "thomas-bulfinch-bulfinchs-mythology",
-   "title": "Bulfinch’s Mythology",
-   "author": "Thomas Bulfinch",
-   "percent": 93
-  },
-  {
    "id": "thomas-hardy-short-fiction",
    "title": "Short Fiction",
    "author": "Thomas Hardy",
-   "percent": 21
+   "percent": 26
   },
   {
    "id": "thomas-hardy-tess-of-the-durbervilles",
    "title": "Tess of the d’Urbervilles",
    "author": "Thomas Hardy",
-   "percent": 48
+   "percent": 62
   },
   {
    "id": "thomas-hardy-the-mayor-of-casterbridge",
    "title": "The Mayor of Casterbridge",
    "author": "Thomas Hardy",
-   "percent": 48
-  }
- ],
- "next": [
+   "percent": 67
+  },
   {
    "id": "thomas-hardy-the-return-of-the-native",
    "title": "The Return of the Native",
-   "author": "Thomas Hardy"
-  },
+   "author": "Thomas Hardy",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "thomas-hardy-the-woodlanders",
    "title": "The Woodlanders",
@@ -177,8 +172,13 @@
    "id": "w-h-davies-the-autobiography-of-a-super-tramp",
    "title": "The Autobiography of a Super-Tramp",
    "author": "W. H. Davies"
+  },
+  {
+   "id": "w-h-hudson-the-purple-land",
+   "title": "The Purple Land",
+   "author": "W. H. Hudson"
   }
  ],
- "waiting": 82,
- "generated_at": "2026-12-30T13:16:47+00:00"
+ "waiting": 81,
+ "generated_at": "2026-12-30T13:40:23+00:00"
 }
