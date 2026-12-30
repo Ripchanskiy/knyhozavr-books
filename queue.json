@@ -6,38 +6,28 @@
    "id": "thomas-bulfinch-bulfinchs-mythology",
    "title": "Bulfinch’s Mythology",
    "author": "Thomas Bulfinch",
-   "percent": 54
-  },
-  {
-   "id": "thomas-hardy-a-pair-of-blue-eyes",
-   "title": "A Pair of Blue Eyes",
-   "author": "Thomas Hardy",
-   "percent": 78
-  },
-  {
-   "id": "thomas-hardy-far-from-the-madding-crowd",
-   "title": "Far from the Madding Crowd",
-   "author": "Thomas Hardy",
-   "percent": 77
+   "percent": 67
   },
   {
    "id": "thomas-hardy-jude-the-obscure",
    "title": "Jude the Obscure",
    "author": "Thomas Hardy",
-   "percent": 66
-  }
- ],
- "next": [
+   "percent": 89
+  },
   {
    "id": "thomas-hardy-short-fiction",
    "title": "Short Fiction",
-   "author": "Thomas Hardy"
+   "author": "Thomas Hardy",
+   "percent": 0
   },
   {
    "id": "thomas-hardy-tess-of-the-durbervilles",
    "title": "Tess of the d’Urbervilles",
-   "author": "Thomas Hardy"
-  },
+   "author": "Thomas Hardy",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "thomas-hardy-the-mayor-of-casterbridge",
    "title": "The Mayor of Casterbridge",
@@ -177,8 +167,18 @@
    "id": "w-e-b-du-bois-dark-princess",
    "title": "Dark Princess",
    "author": "W. E. B. Du Bois"
+  },
+  {
+   "id": "w-e-b-du-bois-the-quest-of-the-silver-fleece",
+   "title": "The Quest of the Silver Fleece",
+   "author": "W. E. B. Du Bois"
+  },
+  {
+   "id": "w-e-b-du-bois-the-souls-of-black-folk",
+   "title": "The Souls of Black Folk",
+   "author": "W. E. B. Du Bois"
   }
  ],
- "waiting": 85,
- "generated_at": "2026-12-30T11:11:43+00:00"
+ "waiting": 83,
+ "generated_at": "2026-12-30T11:54:38+00:00"
 }
