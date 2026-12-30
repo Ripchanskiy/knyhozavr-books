@@ -26,42 +26,6 @@
   "review": true,
   "tag": "alexandre-dumas-twenty-years-after-estes-and-lau-v1"
  },
- "andre-norton-star-hunter": {
-  "bytes": 989621,
-  "chapters": 13,
-  "date": "2026-12-02",
-  "fingerprint": "df858095af8c06ac",
-  "rel": "andre-norton/star-hunter",
-  "review": true,
-  "tag": "andre-norton-star-hunter-v1"
- },
- "andre-norton-storm-over-warlock": {
-  "bytes": 1604575,
-  "chapters": 18,
-  "date": "2026-12-03",
-  "fingerprint": "e9143e59848bef86",
-  "rel": "andre-norton/storm-over-warlock",
-  "review": true,
-  "tag": "andre-norton-storm-over-warlock-v1"
- },
- "andre-norton-the-defiant-agents": {
-  "bytes": 1535183,
-  "chapters": 18,
-  "date": "2026-12-03",
-  "fingerprint": "fc609207c7c1052f",
-  "rel": "andre-norton/the-defiant-agents",
-  "review": true,
-  "tag": "andre-norton-the-defiant-agents-v1"
- },
- "andre-norton-the-time-traders": {
-  "bytes": 1606866,
-  "chapters": 18,
-  "date": "2026-12-03",
-  "fingerprint": "1181901a7e1d9471",
-  "rel": "andre-norton/the-time-traders",
-  "review": true,
-  "tag": "andre-norton-the-time-traders-v1"
- },
  "andre-norton-voodoo-planet": {
   "bytes": 651088,
   "chapters": 8,
@@ -8944,5 +8908,14 @@
   "rel": "thomas-de-quincey/confessions-of-an-english-opium-eater",
   "review": true,
   "tag": "thomas-de-quincey-confessions-of-an-english-opiu-v1"
+ },
+ "thomas-de-quincey-suspiria-de-profundis": {
+  "bytes": 1521435,
+  "chapters": 16,
+  "date": "2026-12-30",
+  "fingerprint": "a746c86d698a564f",
+  "rel": "thomas-de-quincey/suspiria-de-profundis",
+  "review": true,
+  "tag": "thomas-de-quincey-suspiria-de-profundis-v1"
  }
 }
