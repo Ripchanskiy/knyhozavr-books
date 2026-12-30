@@ -6,25 +6,25 @@
    "id": "samuel-richardson-clarissa",
    "title": "Clarissa",
    "author": "Samuel Richardson",
-   "percent": 76
+   "percent": 82
   },
   {
    "id": "sinclair-lewis-arrowsmith",
    "title": "Arrowsmith",
    "author": "Sinclair Lewis",
-   "percent": 53
+   "percent": 86
   },
   {
    "id": "sinclair-lewis-babbitt",
    "title": "Babbitt",
    "author": "Sinclair Lewis",
-   "percent": 20
+   "percent": 64
   },
   {
    "id": "sinclair-lewis-dodsworth",
    "title": "Dodsworth",
    "author": "Sinclair Lewis",
-   "percent": 1
+   "percent": 42
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 109,
- "generated_at": "2026-12-29T23:41:12+00:00"
+ "generated_at": "2026-12-30T00:41:27+00:00"
 }
