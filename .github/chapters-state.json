@@ -485,15 +485,6 @@
   "review": true,
   "tag": "anthony-trollope-the-vicar-of-bullhampton-v1"
  },
- "anthony-trollope-the-way-we-live-now": {
-  "bytes": 8707059,
-  "chapters": 100,
-  "date": "2026-12-01",
-  "fingerprint": "aa35fd7b96e5aa53",
-  "rel": "anthony-trollope/the-way-we-live-now",
-  "review": true,
-  "tag": "anthony-trollope-the-way-we-live-now-v1"
- },
  "apollonius-of-rhodes-the-argonautica-arthur-s-wa": {
   "bytes": 1250124,
   "chapters": 5,
@@ -8881,6 +8872,15 @@
   "rel": "sinclair-lewis/arrowsmith",
   "review": true,
   "tag": "sinclair-lewis-arrowsmith-v1"
+ },
+ "sinclair-lewis-babbitt": {
+  "bytes": 3217981,
+  "chapters": 34,
+  "date": "2026-12-30",
+  "fingerprint": "ec4ec3d983aa5c4b",
+  "rel": "sinclair-lewis/babbitt",
+  "review": true,
+  "tag": "sinclair-lewis-babbitt-v1"
  },
  "walter-pater-marius-the-epicurean": {
   "bytes": 2665715,
