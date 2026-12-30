@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T19:27:55+00:00",
+ "generated_at": "2026-12-30T19:59:45+00:00",
  "books": [
+  {
+   "id": "thomas-paine-the-rights-of-man",
+   "version": 1,
+   "tag": "thomas-paine-the-rights-of-man-v1",
+   "fingerprint": "1289cce9ed52b012",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/thomas-paine-the-rights-of-man-v1",
+   "date": "2026-12-30T19:59:44Z",
+   "title": "Права людини",
+   "author": "Томас Пейн",
+   "original": "Thomas Paine. The Rights of Man",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [],
+   "source": "https://standardebooks.org/ebooks/thomas-paine/the-rights-of-man",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-paine-the-rights-of-man-v1/thomas-paine-the-rights-of-man.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "thomas-paine-the-rights-of-man.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-paine-the-rights-of-man-v1/thomas-paine-the-rights-of-man.uk.epub",
+     "size": 733214
+    },
+    {
+     "ext": "md",
+     "name": "thomas-paine-the-rights-of-man.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-paine-the-rights-of-man-v1/thomas-paine-the-rights-of-man.uk.md",
+     "size": 914800
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Томас Пейн написав першу частину «Прав людини» у 1791 році як відповідь на лютий випад британського парламентаря Едмунда Берка проти Французької революції у його памфлеті «Роздуми про революцію у Франції», виданому попереднього року. Пейн ретельно розбирає та спростовує аргументи Берка й подає точніший опис подій, що супроводжували революцію 1789 року. Потім він відтворює та коментує «Декларацію прав людини і громадянина», проголошену Національними зборами Франції.",
+    "Рукопис «Прав людини» було передано видавцеві Джозефу Джонсону, але британський уряд погрожував йому судовим переслідуванням. Тоді Пейн віддав твір іншому видавцеві, Дж. С. Джордану, і за порадою Вільяма Блейка виїхав до Франції, щоб уникнути можливого арешту в Британії. «Права людини» було видано в березні 1791 року і відразу ж здобуло шалений успіх у британської публіки, розійшовшись накладом майже в мільйон примірників.",
+    "Друга частина книги, підзаголовком якої є «Поєднання принципу і практики», була видана в лютому 1792 року. У ній викладено практичні пропозиції щодо встановлення республіканського правління в таких країнах, як Британія.",
+    "«Права людини» мали величезний вплив, що призвело до створення низки реформістських товариств. Після публікації другої частини книги Пейна та його видавця звинуватили в підбурюванні до заколоту, і зрештою Пейн був змушений покинути Британію та втекти до Франції. Сьогодні «Права людини» вважаються класикою політичної літератури та філософії."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "thomas-paine-the-age-of-reason",
    "version": 1,
@@ -43449,94 +43492,6 @@
    "description": [
     "Доктор Вортл, сільський пастор і директор школи, потребує поважної подружньої пари на посади помічника вчителя та виховательки в школі, якою він керує. Пан і пані Пікок здаються ідеальними кандидатами й незабаром облаштовуються в тихому містечку Бовік. Але в суспільстві, де репутація — це все, чутки про їхнє минуле спричиняють скандал, що загрожує зруйнувати спокійне життя доктора.",
     "У цьому романі 1879 року, написаному лише за три роки до смерті Троллопа, автор використовує скрутне становище доктора, щоб дослідити важкий вибір, який доводиться робити, коли суворі соціальні та моральні кодекси вступають у конфлікт з особистою чесністю та звичайною людською добротою."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "anthony-trollope-cousin-henry",
-   "version": 1,
-   "tag": "anthony-trollope-cousin-henry-v1",
-   "fingerprint": "85eea7e53e1c3bb9",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-cousin-henry-v1",
-   "date": "2026-12-08T14:35:38Z",
-   "title": "Кузен Генрі",
-   "author": "Ентоні Троллоп",
-   "original": "Anthony Trollope. Cousin Henry",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Художня проза"
-   ],
-   "source": "https://standardebooks.org/ebooks/anthony-trollope/cousin-henry",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-cousin-henry-v1/anthony-trollope-cousin-henry.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "anthony-trollope-cousin-henry.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-cousin-henry-v1/anthony-trollope-cousin-henry.uk.epub",
-     "size": 648733
-    },
-    {
-     "ext": "md",
-     "name": "anthony-trollope-cousin-henry.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-cousin-henry-v1/anthony-trollope-cousin-henry.uk.md",
-     "size": 624661
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Коли старий сквайр наближається до смерті, він вагається, як розпорядитися своїм чималим майном: віддати його племінниці, яку любить, чи племіннику, якого зневажає? Заповіт складається на користь племінника, згідно з почуттям обов’язку сквайра. Але під час візиту молодого чоловіка до маєтку, відраза сквайра змушує його скласти новий заповіт на користь племінниці. Після похорону серед його паперів знаходять перший заповіт, але не другий. Кузен Генрі займає місце нового сквайра під підозрою, та ще гірше — виявляється, що, невідомо нікому іншому, лише він знає, де заховано другий заповіт. Заслабкий, щоб знищити заповіт, і занадто жадібний, щоб розкрити його існування, він поринає в нещастя, коли адвокати починають його переслідувати.",
-    "Пізніша проза Ентоні Троллопа позначена його пильним інтересом до психології своїх персонажів, тим, що Майкл Седлер назвав його «романами розуму». У «Кузені Генрі» сюжет простий, але психологічний аспект є найважливішим. Внутрішнє життя кожного з головних героїв розкривається під пером Троллопа: не лише нещасного кузена Генрі, але й його гордої та владної суперниці Ізабель, і невсипущого адвоката містера Епджона."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "anthony-hope-the-prisoner-of-zenda",
-   "version": 1,
-   "tag": "anthony-hope-the-prisoner-of-zenda-v1",
-   "fingerprint": "049c2e3659f341db",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-hope-the-prisoner-of-zenda-v1",
-   "date": "2026-12-08T13:24:40Z",
-   "title": "В’язень Зенди",
-   "author": "Ентоні Гоуп",
-   "original": "Anthony Hope. The Prisoner of Zenda",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Пригоди"
-   ],
-   "source": "https://standardebooks.org/ebooks/anthony-hope/the-prisoner-of-zenda",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-hope-the-prisoner-of-zenda-v1/anthony-hope-the-prisoner-of-zenda.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "anthony-hope-the-prisoner-of-zenda.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-hope-the-prisoner-of-zenda-v1/anthony-hope-the-prisoner-of-zenda.uk.epub",
-     "size": 645032
-    },
-    {
-     "ext": "md",
-     "name": "anthony-hope-the-prisoner-of-zenda.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-hope-the-prisoner-of-zenda-v1/anthony-hope-the-prisoner-of-zenda.uk.md",
-     "size": 510811
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "«В’язень Зенди» Ентоні Гоупа — пригодницький роман, уперше опублікований 1894 року, дія якого відбувається у вигаданому королівстві Руританія.",
-    "У романі йдеться про Рудольфа Расенділла, який через колишні родинні витівки та без його відома є майже повною копією короля Рудольфа V Руританії. Названий неробою своєю зовицею, молодий Рудольф вирішує втекти з родини та таємно вирушити до Руританії на коронацію свого далекого родича. Але коли короля накачують наркотиками та викрадають напередодні цієї церемонії, молодого Расенділла переконують зайняти його місце, щоб спробувати врятувати ситуацію.",
-    "Проте все йде не за планом, адже змовники не врахували короля брата, підступного герцога Стрельзау, та його наречену, прекрасну принцесу Флавію. Далі розгортається історія про мужність, самопожертву та кохання, сповнена романтики й героїчних вчинків, яка досі витримує випробування часом.",
-    "«В’язень Зенди» став найвідомішим романом Гоупа та здобув миттєвий успіх. Настільки великим був вплив цього твору, що Руританія стала знаменитою сама по собі як загальний термін, що позначає романтичні історії, дія яких відбувається у вигаданих центральноєвропейських країнах. Згодом з’явилася безліч екранізацій, переказів та пародій. Ентоні Гоуп написав продовження у 1898 році під назвою «Руперт із Генцау», але воно так і не досягло успіху оригіналу."
    ],
    "description_lang": "uk"
   }
