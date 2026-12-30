@@ -35,15 +35,6 @@
   "review": true,
   "tag": "anthony-trollope-doctor-thorne-v1"
  },
- "anthony-trollope-phineas-redux": {
-  "bytes": 6657356,
-  "chapters": 80,
-  "date": "2026-12-09",
-  "fingerprint": "878793512d1a0874",
-  "rel": "anthony-trollope/phineas-redux",
-  "review": true,
-  "tag": "anthony-trollope-phineas-redux-v1"
- },
  "anthony-trollope-short-fiction": {
   "bytes": 8693942,
   "chapters": 41,
@@ -8917,5 +8908,14 @@
   "rel": "thucydides/history-of-the-peloponnesian-war",
   "review": true,
   "tag": "thucydides-history-of-the-peloponnesian-war-rich-v1"
+ },
+ "tom-taylor-our-american-cousin": {
+  "bytes": 466969,
+  "chapters": 3,
+  "date": "2026-12-30",
+  "fingerprint": "134c6795f056e5b7",
+  "rel": "tom-taylor/our-american-cousin",
+  "review": true,
+  "tag": "tom-taylor-our-american-cousin-v1"
  }
 }
