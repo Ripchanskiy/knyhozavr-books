@@ -6,33 +6,28 @@
    "id": "thomas-wolfe-look-homeward-angel",
    "title": "Look Homeward, Angel",
    "author": "Thomas Wolfe",
-   "percent": 44
-  },
-  {
-   "id": "thucydides-history-of-the-peloponnesian-war-rich",
-   "title": "History of the Peloponnesian War",
-   "author": "Thucydides",
-   "percent": 48
+   "percent": 60
   },
   {
    "id": "tom-godwin-the-survivors",
    "title": "The Survivors",
    "author": "Tom Godwin",
-   "percent": 7
+   "percent": 68
   },
   {
    "id": "tom-taylor-our-american-cousin",
    "title": "Our American Cousin",
    "author": "Tom Taylor",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 81
+  },
   {
    "id": "ulysses-s-grant-personal-memoirs-of-ulysses-s-gr",
    "title": "Personal Memoirs of Ulysses S. Grant",
-   "author": "Ulysses S. Grant"
-  },
+   "author": "Ulysses S. Grant",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "upton-sinclair-king-coal",
    "title": "King Coal",
@@ -177,8 +172,13 @@
    "id": "william-congreve-the-way-of-the-world",
    "title": "The Way of the World",
    "author": "William Congreve"
+  },
+  {
+   "id": "william-craft-ellen-craft-running-a-thousand-mil",
+   "title": "Running a Thousand Miles for Freedom",
+   "author": "William Craft, Ellen Craft"
   }
  ],
- "waiting": 63,
- "generated_at": "2026-12-30T21:29:57+00:00"
+ "waiting": 62,
+ "generated_at": "2026-12-30T22:16:17+00:00"
 }
