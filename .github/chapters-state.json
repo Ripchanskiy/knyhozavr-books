@@ -17,15 +17,6 @@
   "review": true,
   "tag": "alexandre-dumas-twenty-years-after-estes-and-lau-v1"
  },
- "anthony-berkeley-the-layton-court-mystery": {
-  "bytes": 2190108,
-  "chapters": 29,
-  "date": "2026-12-08",
-  "fingerprint": "a9eaa29d68970fde",
-  "rel": "anthony-berkeley/the-layton-court-mystery",
-  "review": true,
-  "tag": "anthony-berkeley-the-layton-court-mystery-v1"
- },
  "anthony-berkeley-the-poisoned-chocolates-case": {
   "bytes": 1696765,
   "chapters": 18,
@@ -8908,6 +8899,15 @@
   "rel": "thomas-love-peacock/nightmare-abbey",
   "review": true,
   "tag": "thomas-love-peacock-nightmare-abbey-v1"
+ },
+ "thomas-mann-short-fiction-various-translators": {
+  "bytes": 3238047,
+  "chapters": 15,
+  "date": "2026-12-30",
+  "fingerprint": "f819bb7845cb9048",
+  "rel": "thomas-mann/short-fiction",
+  "review": true,
+  "tag": "thomas-mann-short-fiction-various-translators-v1"
  },
  "thomas-paine-essays": {
   "bytes": 1096335,
