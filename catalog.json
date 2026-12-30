@@ -1,7 +1,47 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T18:55:06+00:00",
+ "generated_at": "2026-12-30T19:24:40+00:00",
  "books": [
+  {
+   "id": "thomas-paine-the-american-crisis",
+   "version": 1,
+   "tag": "thomas-paine-the-american-crisis-v1",
+   "fingerprint": "e7330dad92f22cf7",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/thomas-paine-the-american-crisis-v1",
+   "date": "2026-12-30T19:24:39Z",
+   "title": "Американська криза",
+   "author": "Томас Пейн",
+   "original": "Thomas Paine. The American Crisis",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [],
+   "source": "https://standardebooks.org/ebooks/thomas-paine/the-american-crisis",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-paine-the-american-crisis-v1/thomas-paine-the-american-crisis.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "thomas-paine-the-american-crisis.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-paine-the-american-crisis-v1/thomas-paine-the-american-crisis.uk.epub",
+     "size": 842803
+    },
+    {
+     "ext": "md",
+     "name": "thomas-paine-the-american-crisis.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-paine-the-american-crisis-v1/thomas-paine-the-american-crisis.uk.md",
+     "size": 771013
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Американська криза — це збірка статей Томаса Пейна, що вперше публікувалися з грудня 1776 до грудня 1783 року і були присвячені піднесенню духу американців у найважчі роки Революційної війни. Пейн використовував свої деїстичні переконання, щоб мобілізувати революціонерів, наприклад, стверджуючи, що британці намагаються привласнити собі повноваження Бога і що Бог підтримає американських колоністів. Ці статті мали такий великий вплив, що інші почали переймати деякі з їхніх найбільш хвилюючих фраз, підносячи їх до рівня культурної свідомості; наприклад, початковий рядок першої «Кризи», який звучить: «Це часи, що випробовують людські душі»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "thomas-mann-short-fiction-various-translators",
    "version": 1,
@@ -43448,50 +43488,6 @@
     "У романі йдеться про Рудольфа Расенділла, який через колишні родинні витівки та без його відома є майже повною копією короля Рудольфа V Руританії. Названий неробою своєю зовицею, молодий Рудольф вирішує втекти з родини та таємно вирушити до Руританії на коронацію свого далекого родича. Але коли короля накачують наркотиками та викрадають напередодні цієї церемонії, молодого Расенділла переконують зайняти його місце, щоб спробувати врятувати ситуацію.",
     "Проте все йде не за планом, адже змовники не врахували короля брата, підступного герцога Стрельзау, та його наречену, прекрасну принцесу Флавію. Далі розгортається історія про мужність, самопожертву та кохання, сповнена романтики й героїчних вчинків, яка досі витримує випробування часом.",
     "«В’язень Зенди» став найвідомішим романом Гоупа та здобув миттєвий успіх. Настільки великим був вплив цього твору, що Руританія стала знаменитою сама по собі як загальний термін, що позначає романтичні історії, дія яких відбувається у вигаданих центральноєвропейських країнах. Згодом з’явилася безліч екранізацій, переказів та пародій. Ентоні Гоуп написав продовження у 1898 році під назвою «Руперт із Генцау», але воно так і не досягло успіху оригіналу."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "anthony-berkeley-the-poisoned-chocolates-case",
-   "version": 1,
-   "tag": "anthony-berkeley-the-poisoned-chocolates-case-v1",
-   "fingerprint": "200892ef6e295d22",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-berkeley-the-poisoned-chocolates-case-v1",
-   "date": "2026-12-08T12:49:10Z",
-   "title": "Справа отруєних шоколадок",
-   "author": "Ентоні Берклі",
-   "original": "Anthony Berkeley. The Poisoned Chocolates Case",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Детектив"
-   ],
-   "source": "https://standardebooks.org/ebooks/anthony-berkeley/the-poisoned-chocolates-case",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-berkeley-the-poisoned-chocolates-case-v1/anthony-berkeley-the-poisoned-chocolates-case.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "anthony-berkeley-the-poisoned-chocolates-case.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-berkeley-the-poisoned-chocolates-case-v1/anthony-berkeley-the-poisoned-chocolates-case.uk.epub",
-     "size": 858911
-    },
-    {
-     "ext": "md",
-     "name": "anthony-berkeley-the-poisoned-chocolates-case.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-berkeley-the-poisoned-chocolates-case-v1/anthony-berkeley-the-poisoned-chocolates-case.uk.md",
-     "size": 656498
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Відомий детектив-аматор Роджер Шерінгем створив власний приватний клуб «кримінологів». Як виклик для цієї поважної групи, він пропонує їм індивідуально спробувати розплутати вбивство, яке спантеличило Скотланд-Ярд: смерть дружини заможного бізнесмена Грема Бендікса після того, як він подарував їй коробку отруєних цукерок. Загадка полягає в тому, що Бендікс отримав ці цукерки випадково у своєму клубі від сера Юстеса Пеннефазера, відомого світського лева.",
-    "Замість того, щоб шість членів «Кримінального кола» зійшлися на єдиному злочинцеві, кожен з них доходить до цілком іншого розв’язання одного й того ж убивства.",
-    "Художній прийом Ентоні Берклі, який полягав у створенні клубу для своїх детективів-аматорів у цій таємниці, передбачив у реальному житті заснування наступного року знаменитого Детективного клубу, одним із засновників якого він був. «Справа з отруєними цукерками» вважається одним із класичних творів «золотого віку» детективної літератури."
    ],
    "description_lang": "uk"
   }
