@@ -26,15 +26,6 @@
   "review": true,
   "tag": "alexandre-dumas-twenty-years-after-estes-and-lau-v1"
  },
- "ann-radcliffe-the-mysteries-of-udolpho": {
-  "bytes": 6508195,
-  "chapters": 57,
-  "date": "2026-12-03",
-  "fingerprint": "a2576f171ceb7728",
-  "rel": "ann-radcliffe/the-mysteries-of-udolpho",
-  "review": true,
-  "tag": "ann-radcliffe-the-mysteries-of-udolpho-v1"
- },
  "anna-katharine-green-a-strange-disappearance": {
   "bytes": 1466505,
   "chapters": 20,
@@ -8917,5 +8908,14 @@
   "rel": "thomas-hardy/jude-the-obscure",
   "review": true,
   "tag": "thomas-hardy-jude-the-obscure-v1"
+ },
+ "thomas-hardy-the-mayor-of-casterbridge": {
+  "bytes": 3419503,
+  "chapters": 45,
+  "date": "2026-12-30",
+  "fingerprint": "09c1eb0af36ae8b6",
+  "rel": "thomas-hardy/the-mayor-of-casterbridge",
+  "review": true,
+  "tag": "thomas-hardy-the-mayor-of-casterbridge-v1"
  }
 }
