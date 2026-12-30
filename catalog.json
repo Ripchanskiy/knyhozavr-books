@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T13:40:01+00:00",
+ "generated_at": "2026-12-30T14:23:27+00:00",
  "books": [
+  {
+   "id": "thomas-hardy-the-mayor-of-casterbridge",
+   "version": 1,
+   "tag": "thomas-hardy-the-mayor-of-casterbridge-v1",
+   "fingerprint": "09c1eb0af36ae8b6",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/thomas-hardy-the-mayor-of-casterbridge-v1",
+   "date": "2026-12-30T14:23:27Z",
+   "title": "Мер Кейстербриджа",
+   "author": "Томас Гарді",
+   "original": "Thomas Hardy. The Mayor of Casterbridge",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/thomas-hardy/the-mayor-of-casterbridge",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-hardy-the-mayor-of-casterbridge-v1/thomas-hardy-the-mayor-of-casterbridge.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "thomas-hardy-the-mayor-of-casterbridge.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-hardy-the-mayor-of-casterbridge-v1/thomas-hardy-the-mayor-of-casterbridge.uk.epub",
+     "size": 861645
+    },
+    {
+     "ext": "md",
+     "name": "thomas-hardy-the-mayor-of-casterbridge.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-hardy-the-mayor-of-casterbridge-v1/thomas-hardy-the-mayor-of-casterbridge.uk.md",
+     "size": 1120580
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Як і багато романів Гарді, «Мер Кенстербріджа» розгортається у вигаданому графстві Вессекс у середині 1800-х років. Усе починається з Майкла Генчарда, молодого в’язальника сіна, який, сп’янівши від рому, продає з аукціону свою дружину та доньку на сільському ярмарку. Наступного дня, охоплений каяттям, Генчард вирішує змінити своє життя. Коли ми зустрічаємо Генчарда через вісімнадцять років, помірність і наполеглива праця зробили його багатим і шанованим. Однак він не може втекти від свого минулого. Його таємна провина, гордість і запальний характер усі разом слугують для того, щоб підірвати його добре ім’я.",
+    "«Мер Кенстербріджа» був опублікований у 1886 році спочатку як журнална серія, а пізніше того ж року як книга. Він, мабуть, найбільш примітний завдяки психологічному портрету Майкла Генчарда, трагічного персонажа, який залишається симпатичним, водночас будучи глибоко недосконалим. Як і інші романи Гарді, він також яскраво змальовує життя в сільській місцевості того часу."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "thomas-bulfinch-bulfinchs-mythology",
    "version": 1,
@@ -43443,50 +43486,6 @@
    "description": [
     "Коли економка нью-йоркського магната повідомляє, що зникла молода жінка з її штату, і зникнення, і поведінка економки здаються поліції дивними. Старший детектив, містер Ґрайс, помічає кілька вирішальних зачіпок, які вислизають від його молодшого колеги, якому доручено розслідування, К’ю.",
     "«Дивне зникнення» — друга справа містера Ґрайса. Як і в попередньому романі «Справа Лівенворта», він не часто опиняється в центрі уваги, але його втручання є вирішальним у розплутуванні таємниці."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "ann-radcliffe-the-mysteries-of-udolpho",
-   "version": 1,
-   "tag": "ann-radcliffe-the-mysteries-of-udolpho-v1",
-   "fingerprint": "a2576f171ceb7728",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ann-radcliffe-the-mysteries-of-udolpho-v1",
-   "date": "2026-12-03T08:47:29Z",
-   "title": "Таємниці Удольфо",
-   "author": "Енн Редкліф",
-   "original": "Ann Radcliffe. The Mysteries of Udolpho",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Жахи"
-   ],
-   "source": "https://standardebooks.org/ebooks/ann-radcliffe/the-mysteries-of-udolpho",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ann-radcliffe-the-mysteries-of-udolpho-v1/ann-radcliffe-the-mysteries-of-udolpho.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "ann-radcliffe-the-mysteries-of-udolpho.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ann-radcliffe-the-mysteries-of-udolpho-v1/ann-radcliffe-the-mysteries-of-udolpho.uk.epub",
-     "size": 1386057
-    },
-    {
-     "ext": "md",
-     "name": "ann-radcliffe-the-mysteries-of-udolpho.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ann-radcliffe-the-mysteries-of-udolpho-v1/ann-radcliffe-the-mysteries-of-udolpho.uk.md",
-     "size": 2771492
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "«Таємниці Удольфо» — четвертий роман Анни Редкліф, уперше опублікований у чотирьох томах 1794 року. Це типовий готичний роман: дія відбувається у великому замку, де нібито відбуваються надприродні події, жорстокий і хитрий лиходій протистоїть молодій, доброчесній героїні, яка зазнає великого жаху в руках свого супротивника.",
-    "Емілі Сент-Обер, головна героїня роману, втрачає батьків і потрапляє під опіку тітки, яка несвідомо наражає її на велику небезпеку. Емілі мусить перехитрити графа Монтоні, чоловіка її покійного опікуна, жорстокого і маніпулятивного чоловіка, який намагається обманом і примусом змусити її підкоритися. Надія повернутися додому у Францію та возз’єднатися зі своїм коханим Валанкуром дає їй сили протистояти підступам графа.",
-    "Роман був пародійований Джейн Остін у «Нортенґерському абатстві», де головна героїня цього твору проводить паралелі між «Удольфо» та людьми, які її оточують."
    ],
    "description_lang": "uk"
   }
