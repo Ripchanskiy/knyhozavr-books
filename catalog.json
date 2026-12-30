@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T11:54:57+00:00",
+ "generated_at": "2026-12-30T12:15:14+00:00",
  "books": [
+  {
+   "id": "thomas-hardy-jude-the-obscure",
+   "version": 1,
+   "tag": "thomas-hardy-jude-the-obscure-v1",
+   "fingerprint": "e351b29d4e8872d3",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/thomas-hardy-jude-the-obscure-v1",
+   "date": "2026-12-30T12:15:14Z",
+   "title": "Джуд Непомітний",
+   "author": "Томас Гарді",
+   "original": "Thomas Hardy. Jude the Obscure",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман",
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/thomas-hardy/jude-the-obscure",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-hardy-jude-the-obscure-v1/thomas-hardy-jude-the-obscure.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "thomas-hardy-jude-the-obscure.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-hardy-jude-the-obscure-v1/thomas-hardy-jude-the-obscure.uk.epub",
+     "size": 854135
+    },
+    {
+     "ext": "md",
+     "name": "thomas-hardy-jude-the-obscure.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-hardy-jude-the-obscure-v1/thomas-hardy-jude-the-obscure.uk.md",
+     "size": 1387604
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Невидимець» уперше вийшов друком у повному обсязі 1895 року, одразу після завершення його публікації частинами в журналі «Harper’s Magazine». На той час його нетрадиційні та дещо скандальні теми викликали широку критику й осуд. У «Вессекському виданні» 1912 року Гарді додав постскриптум до передмови книги, в якому зазначив, що обурення зрештою вщухло, не залишивши жодного тривалого наслідку, окрім «цілковитого зцілення мене від будь-якого подальшого інтересу до написання романів». Справді, «Невидимець» мав стати останнім романом Гарді.",
+    "Повість розповідає про життя Джуда Фоулі, хлопчика-сироти без значного походження чи статків, який зростає в невеликому сільськогосподарському селі Мерігрін у вигаданій Гарді версії Вессексу, Англії. Змалку Джуд вирішує керувати своїм життям за зірками знань і науки, але дуже швидко розуміє, як мало цікавить суспільство його часу високі прагнення юнака такого скромного походження. Без належного керівництва та обмежених ресурсів його прогрес повільний і важкий. А коли він дізнається про існування своєї кузини, чарівної Сью Брайтгед, він майже зовсім відмовляється від своїх планів на користь майже одержимого прагнення.",
+    "Роман простежує життя Джуда й Сью, які опиняються у боротьбі як із самими собою, так і з умовностями свого часу. Високі ідеали стикаються з суворою дійсністю; великі прагнення стають здобиччю темних аспектів людської природи. Персонажі складні: часом злостиві, егоїстичні чи схильні до саморуйнування. Проте Гарді залишається дуже стриманим у зображенні цих трагічних постатей та їхніх вад. Ефект полягає в тому, щоб зробити їх переконливо людськими. Зрештою, «Невидимець» — це сумна історія про нездійснені обіцянки, яка рідко розповідається, і рідко розповідається так майстерно."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "thomas-hardy-a-pair-of-blue-eyes",
    "version": 1,
@@ -43441,93 +43486,6 @@
    "description": [
     "Сицилійський роман починається, коли туристка зустрічає місцевого ченця біля похилених руїн замку Мацціні. Чернець запрошує її до монастиря, щоб показати рукопис, який розповідає про таємничі події, що відбувалися сотні років тому в колись величному замку. Рукопис оповідає про долю двох сестер, Юлії та Емілії Мацціні, які після повернення їхнього тиранічного батька стають свідками надприродних явищ навколо занедбаного південного крила замку.",
     "Незважаючи на те, що Горас Волпол, здавалося, «винайшов» цей жанр у «Замку Отранто», Редкліф вважалася найвидатнішим автором готичного літературного стилю більшістю критиків і літературних істориків початку XIX століття. «Сицилійський роман» було вперше опубліковано анонімно в 1790 році, ставши її другою виданою працею."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "anita-loos-gentlemen-prefer-blondes",
-   "version": 1,
-   "tag": "anita-loos-gentlemen-prefer-blondes-v1",
-   "fingerprint": "15df6f429d3c51f1",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anita-loos-gentlemen-prefer-blondes-v1",
-   "date": "2026-12-03T04:53:06Z",
-   "title": "Джентльмени віддають перевагу блондинкам",
-   "author": "Аніта Лус",
-   "original": "Anita Loos. Gentlemen Prefer Blondes",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Гумор"
-   ],
-   "source": "https://standardebooks.org/ebooks/anita-loos/gentlemen-prefer-blondes",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anita-loos-gentlemen-prefer-blondes-v1/anita-loos-gentlemen-prefer-blondes.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "anita-loos-gentlemen-prefer-blondes.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anita-loos-gentlemen-prefer-blondes-v1/anita-loos-gentlemen-prefer-blondes.uk.epub",
-     "size": 686619
-    },
-    {
-     "ext": "md",
-     "name": "anita-loos-gentlemen-prefer-blondes.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anita-loos-gentlemen-prefer-blondes-v1/anita-loos-gentlemen-prefer-blondes.uk.md",
-     "size": 338619
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Це ревучі двадцяті, і молода флепперка на ім’я Лорелей вирішує вести щоденник після того, як отримала порожній записник від «друга-джентльмена». Вона має квартиру в Нью-Йорку, оплачену чиказьким бізнесменом на ім’я Ґас Айзман; коли він у місті, містер Айзман проводить час, «навчаючи» Лорелей, ходячи з нею на вечерю, відвідуючи вистави, а потім проводжаючи її до квартири, щоб «говорити на теми дня допізна». Коли його немає, Лорелей робить те саме з іншими чоловіками, яких вона зачарувала.",
-    "Разом зі своєю найкращою подругою Дороті Лорелей вирушає в круїз до Європи, щоб зустрітися з містером Айзманом у Парижі та продовжити свою освіту. У міру того, як розгортається щоденник, ми дізнаємося більше про минуле Лорелей та її цинічний, доволі меркантильний підхід до романтики, усе це подано в легкій, кумедній і дуже чарівній атмосфері.",
-    "Спочатку опублікована як серія нарисів, відомих як «історії про Лорелей», у Harper’s Bazaar, «Джентльмени віддають перевагу блондинкам» вийшла окремою книгою в 1925 році. Незважаючи на спочатку стримані відгуки, вона швидко стала успішною, ставши другим бестселером 1926 року. Відтоді вона стала міжнародним бестселером, видана понад вісімдесят п’ять разів і кілька разів екранізована — найвідоміше у фільмі 1953 року з Мерилін Монро та Джейн Рассел у головних ролях. Едіт Вортон назвала її «великим американським романом», і вона отримала схвальні відгуки від багатьох авторів, зокрема Джеймса Джойса та Френсіса Скотта Фіцджеральда."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "angela-brazil-a-popular-schoolgirl",
-   "version": 1,
-   "tag": "angela-brazil-a-popular-schoolgirl-v1",
-   "fingerprint": "ceec9a737351e7f3",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/angela-brazil-a-popular-schoolgirl-v1",
-   "date": "2026-12-03T04:33:26Z",
-   "title": "Популярна школярка",
-   "author": "Анджела Бразіл",
-   "original": "Angela Brazil. A Popular Schoolgirl",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Художня проза"
-   ],
-   "source": "https://standardebooks.org/ebooks/angela-brazil/a-popular-schoolgirl",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/angela-brazil-a-popular-schoolgirl-v1/angela-brazil-a-popular-schoolgirl.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "angela-brazil-a-popular-schoolgirl.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/angela-brazil-a-popular-schoolgirl-v1/angela-brazil-a-popular-schoolgirl.uk.epub",
-     "size": 595560
-    },
-    {
-     "ext": "md",
-     "name": "angela-brazil-a-popular-schoolgirl.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/angela-brazil-a-popular-schoolgirl-v1/angela-brazil-a-popular-schoolgirl.uk.md",
-     "size": 630075
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Інгред Саксон виросла в розкоші в Ротервуді, великому будинку на півдні Англії, і з нетерпінням чекає, коли зможе повернутися туди після його використання як шпиталю Червоного Хреста під час війни. На жаль для неї, її родина переживає непередбачені фінансові труднощі й змушена була здати будинок в оренду іншій сім’ї, поки сама тісниться в їхній значно меншій хатині. Ще гірше те, що найпопулярніша нова дівчина в коледжі Ґровбері виявляється новою квартиранткою, і Інгред доводиться відновлювати колишні зв’язки, які вона сприймала як належне.",
-    "«Популярна школярка» — лише одна з майже п’ятдесяти книжок «шкільної прози», написаних Анджелою Бразіл, які разом розійшлися накладом понад три мільйони примірників. Сама вона в юності була пансіонеркою в школі для дівчат, і успішно використовувала цей багатий досвід, видаючи по два романи та кілька оповідань на рік. Її героїні — зрештою правдоподібні молоді жінки, зображені так, що розкриваються їхні надії та страхи в час, коли можливості для жінок стрімко розширювалися."
    ],
    "description_lang": "uk"
   }
