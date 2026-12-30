@@ -6,33 +6,28 @@
    "id": "sinclair-lewis-elmer-gantry",
    "title": "Elmer Gantry",
    "author": "Sinclair Lewis",
-   "percent": 70
+   "percent": 89
   },
   {
    "id": "sinclair-lewis-main-street",
    "title": "Main Street",
    "author": "Sinclair Lewis",
-   "percent": 59
-  },
-  {
-   "id": "stanley-g-weinbaum-short-fiction",
-   "title": "Short Fiction",
-   "author": "Stanley G. Weinbaum",
-   "percent": 40
+   "percent": 78
   },
   {
    "id": "stanley-g-weinbaum-the-dark-other",
    "title": "The Dark Other",
    "author": "Stanley G. Weinbaum",
-   "percent": 3
-  }
- ],
- "next": [
+   "percent": 37
+  },
   {
    "id": "stella-benson-the-faraway-bride",
    "title": "The Faraway Bride",
-   "author": "Stella Benson"
-  },
+   "author": "Stella Benson",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "stephen-crane-the-red-badge-of-courage",
    "title": "The Red Badge of Courage",
@@ -177,8 +172,13 @@
    "id": "thomas-paine-essays",
    "title": "Essays",
    "author": "Thomas Paine"
+  },
+  {
+   "id": "thomas-paine-the-age-of-reason",
+   "title": "The Age of Reason",
+   "author": "Thomas Paine"
   }
  ],
- "waiting": 104,
- "generated_at": "2026-12-30T03:24:26+00:00"
+ "waiting": 103,
+ "generated_at": "2026-12-30T04:00:41+00:00"
 }
