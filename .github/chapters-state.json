@@ -26,24 +26,6 @@
   "review": true,
   "tag": "alexandre-dumas-twenty-years-after-estes-and-lau-v1"
  },
- "anatole-france-penguin-island-a-w-evans": {
-  "bytes": 3425066,
-  "chapters": 62,
-  "date": "2026-12-02",
-  "fingerprint": "364feeafa9ca6725",
-  "rel": "anatole-france/penguin-island",
-  "review": true,
-  "tag": "anatole-france-penguin-island-a-w-evans-v1"
- },
- "andre-norton-key-out-of-time": {
-  "bytes": 1526111,
-  "chapters": 18,
-  "date": "2026-12-02",
-  "fingerprint": "996d40b588fb0d9d",
-  "rel": "andre-norton/key-out-of-time",
-  "review": true,
-  "tag": "andre-norton-key-out-of-time-v1"
- },
  "andre-norton-plague-ship": {
   "bytes": 1592025,
   "chapters": 18,
@@ -8899,6 +8881,15 @@
   "rel": "stephen-leacock/sunshine-sketches-of-a-little-town",
   "review": true,
   "tag": "stephen-leacock-sunshine-sketches-of-a-little-to-v1"
+ },
+ "suetonius-the-lives-of-the-caesars-j-c-rolfe": {
+  "bytes": 2526710,
+  "chapters": 10,
+  "date": "2026-12-30",
+  "fingerprint": "f441de404a848f74",
+  "rel": "suetonius/the-lives-of-the-caesars",
+  "review": true,
+  "tag": "suetonius-the-lives-of-the-caesars-j-c-rolfe-v1"
  },
  "susanna-haswell-rowson-charlotte-temple": {
   "bytes": 1894339,
