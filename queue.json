@@ -6,33 +6,28 @@
    "id": "suetonius-the-lives-of-the-caesars-j-c-rolfe",
    "title": "The Lives of the Caesars",
    "author": "Suetonius",
-   "percent": 26
-  },
-  {
-   "id": "susanna-haswell-rowson-charlotte-temple",
-   "title": "Charlotte Temple",
-   "author": "Susanna Haswell Rowson",
-   "percent": 63
+   "percent": 39
   },
   {
    "id": "sylvia-townsend-warner-lolly-willowes",
    "title": "Lolly Willowes",
    "author": "Sylvia Townsend Warner",
-   "percent": 10
+   "percent": 50
   },
   {
    "id": "tanizaki-junichiro-short-fiction-various-transla",
    "title": "Short Fiction",
    "author": "Tanizaki Jun’ichirō",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 40
+  },
   {
    "id": "thea-von-harbou-metropolis-the-readers-library",
    "title": "Metropolis",
-   "author": "Thea von Harbou"
-  },
+   "author": "Thea von Harbou",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "theodore-dreiser-the-financier",
    "title": "The Financier",
@@ -177,8 +172,13 @@
    "id": "thornton-wilder-the-bridge-of-san-luis-rey",
    "title": "The Bridge of San Luis Rey",
    "author": "Thornton Wilder"
+  },
+  {
+   "id": "thorstein-veblen-the-theory-of-the-leisure-class",
+   "title": "The Theory of the Leisure Class",
+   "author": "Thorstein Veblen"
   }
  ],
- "waiting": 97,
- "generated_at": "2026-12-30T05:36:42+00:00"
+ "waiting": 96,
+ "generated_at": "2026-12-30T05:51:47+00:00"
 }
