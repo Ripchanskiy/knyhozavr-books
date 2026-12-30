@@ -6,33 +6,28 @@
    "id": "thea-von-harbou-metropolis-the-readers-library",
    "title": "Metropolis",
    "author": "Thea von Harbou",
-   "percent": 50
+   "percent": 78
   },
   {
    "id": "theodore-dreiser-the-financier",
    "title": "The Financier",
    "author": "Theodore Dreiser",
-   "percent": 31
+   "percent": 56
   },
   {
    "id": "theodore-roosevelt-an-autobiography",
    "title": "An Autobiography",
    "author": "Theodore Roosevelt",
-   "percent": 4
+   "percent": 36
   },
-  {
-   "id": "theodore-roosevelt-the-rough-riders",
-   "title": "The Rough Riders",
-   "author": "Theodore Roosevelt",
-   "percent": 3
-  }
- ],
- "next": [
   {
    "id": "theodore-roosevelt-through-the-brazilian-wildern",
    "title": "Through the Brazilian Wilderness",
-   "author": "Theodore Roosevelt"
-  },
+   "author": "Theodore Roosevelt",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "thomas-bulfinch-bulfinchs-mythology",
    "title": "Bulfinch’s Mythology",
@@ -177,8 +172,13 @@
    "id": "ulysses-s-grant-personal-memoirs-of-ulysses-s-gr",
    "title": "Personal Memoirs of Ulysses S. Grant",
    "author": "Ulysses S. Grant"
+  },
+  {
+   "id": "upton-sinclair-king-coal",
+   "title": "King Coal",
+   "author": "Upton Sinclair"
   }
  ],
- "waiting": 92,
- "generated_at": "2026-12-30T06:56:56+00:00"
+ "waiting": 91,
+ "generated_at": "2026-12-30T07:33:40+00:00"
 }
