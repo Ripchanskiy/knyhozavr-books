@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "thomas-malory-le-morte-darthur",
-   "title": "Le Morte d’Arthur",
-   "author": "Thomas Malory",
-   "percent": 90
-  },
-  {
    "id": "thomas-wolfe-look-homeward-angel",
    "title": "Look Homeward, Angel",
    "author": "Thomas Wolfe",
-   "percent": 12
+   "percent": 20
   },
   {
    "id": "thornton-w-burgess-green-forest-stories",
    "title": "Green Forest Stories",
    "author": "Thornton W. Burgess",
-   "percent": 39
+   "percent": 68
   },
   {
    "id": "thornton-w-burgess-green-meadow-stories",
    "title": "Green Meadow Stories",
    "author": "Thornton W. Burgess",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 25
+  },
   {
    "id": "thornton-wilder-the-bridge-of-san-luis-rey",
    "title": "The Bridge of San Luis Rey",
-   "author": "Thornton Wilder"
-  },
+   "author": "Thornton Wilder",
+   "percent": 6
+  }
+ ],
+ "next": [
   {
    "id": "thorstein-veblen-the-theory-of-the-leisure-class",
    "title": "The Theory of the Leisure Class",
@@ -177,8 +172,13 @@
    "id": "willa-cather-o-pioneers",
    "title": "O Pioneers!",
    "author": "Willa Cather"
+  },
+  {
+   "id": "willa-cather-one-of-ours",
+   "title": "One of Ours",
+   "author": "Willa Cather"
   }
  ],
- "waiting": 68,
- "generated_at": "2026-12-30T20:00:07+00:00"
+ "waiting": 67,
+ "generated_at": "2026-12-30T20:21:52+00:00"
 }
