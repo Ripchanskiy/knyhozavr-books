@@ -6,25 +6,25 @@
    "id": "thomas-hardy-short-fiction",
    "title": "Short Fiction",
    "author": "Thomas Hardy",
-   "percent": 43
+   "percent": 58
   },
   {
    "id": "thomas-hardy-the-return-of-the-native",
    "title": "The Return of the Native",
    "author": "Thomas Hardy",
-   "percent": 37
+   "percent": 70
   },
   {
    "id": "thomas-hardy-the-woodlanders",
    "title": "The Woodlanders",
    "author": "Thomas Hardy",
-   "percent": 17
+   "percent": 60
   },
   {
    "id": "thomas-hobbes-leviathan",
    "title": "Leviathan",
    "author": "Thomas Hobbes",
-   "percent": 1
+   "percent": 64
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 79,
- "generated_at": "2026-12-30T14:46:41+00:00"
+ "generated_at": "2026-12-30T15:46:51+00:00"
 }
