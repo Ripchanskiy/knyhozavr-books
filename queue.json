@@ -6,33 +6,28 @@
    "id": "thomas-hardy-short-fiction",
    "title": "Short Fiction",
    "author": "Thomas Hardy",
-   "percent": 68
-  },
-  {
-   "id": "thomas-hardy-the-return-of-the-native",
-   "title": "The Return of the Native",
-   "author": "Thomas Hardy",
-   "percent": 93
+   "percent": 71
   },
   {
    "id": "thomas-hardy-the-woodlanders",
    "title": "The Woodlanders",
    "author": "Thomas Hardy",
-   "percent": 89
+   "percent": 99
   },
   {
    "id": "thomas-hughes-tom-browns-school-days",
    "title": "Tom Brown’s School Days",
    "author": "Thomas Hughes",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 18
+  },
   {
    "id": "thomas-love-peacock-nightmare-abbey",
    "title": "Nightmare Abbey",
-   "author": "Thomas Love Peacock"
-  },
+   "author": "Thomas Love Peacock",
+   "percent": 4
+  }
+ ],
+ "next": [
   {
    "id": "thomas-malory-le-morte-darthur",
    "title": "Le Morte d’Arthur",
@@ -177,8 +172,13 @@
    "id": "washington-irving-the-sketchbook-of-geoffrey-cra",
    "title": "The Sketchbook of Geoffrey Crayon, Gent.",
    "author": "Washington Irving"
+  },
+  {
+   "id": "wilkie-collins-basil",
+   "title": "Basil",
+   "author": "Wilkie Collins"
   }
  ],
- "waiting": 78,
- "generated_at": "2026-12-30T16:27:21+00:00"
+ "waiting": 77,
+ "generated_at": "2026-12-30T16:41:55+00:00"
 }
