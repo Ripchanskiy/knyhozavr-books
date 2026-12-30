@@ -26,15 +26,6 @@
   "review": true,
   "tag": "alexandre-dumas-twenty-years-after-estes-and-lau-v1"
  },
- "anna-katharine-green-hand-and-ring": {
-  "bytes": 3827592,
-  "chapters": 45,
-  "date": "2026-12-03",
-  "fingerprint": "21ab302ba2cd7e81",
-  "rel": "anna-katharine-green/hand-and-ring",
-  "review": true,
-  "tag": "anna-katharine-green-hand-and-ring-v1"
- },
  "anna-katharine-green-that-affair-next-door": {
   "bytes": 3105587,
   "chapters": 43,
@@ -8917,5 +8908,14 @@
   "rel": "thomas-hardy/the-mayor-of-casterbridge",
   "review": true,
   "tag": "thomas-hardy-the-mayor-of-casterbridge-v1"
+ },
+ "thomas-hobbes-leviathan": {
+  "bytes": 4875300,
+  "chapters": 50,
+  "date": "2026-12-30",
+  "fingerprint": "20c89d04d3969aa5",
+  "rel": "thomas-hobbes/leviathan",
+  "review": true,
+  "tag": "thomas-hobbes-leviathan-v1"
  }
 }
