@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T19:59:45+00:00",
+ "generated_at": "2026-12-30T20:21:30+00:00",
  "books": [
+  {
+   "id": "thomas-malory-le-morte-darthur",
+   "version": 1,
+   "tag": "thomas-malory-le-morte-darthur-v1",
+   "fingerprint": "f6825f3ab04af3f6",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/thomas-malory-le-morte-darthur-v1",
+   "date": "2026-12-30T20:21:30Z",
+   "title": "Смерть Артура",
+   "author": "Томас Мелорі",
+   "original": "Thomas Malory. Le Morte d’Arthur",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/thomas-malory/le-morte-darthur",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-malory-le-morte-darthur-v1/thomas-malory-le-morte-darthur.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "thomas-malory-le-morte-darthur.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-malory-le-morte-darthur-v1/thomas-malory-le-morte-darthur.uk.epub",
+     "size": 2021277
+    },
+    {
+     "ext": "md",
+     "name": "thomas-malory-le-morte-darthur.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-malory-le-morte-darthur-v1/thomas-malory-le-morte-darthur.uk.md",
+     "size": 3112913
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Томас Мелорі не вигадав історії про Артура, короля Британії, але справедливо сказати, що він їх переосмислив. Хоча легенди вже були кількасот років давніми до п’ятнадцятого століття, сучасні історії про Артура в часи Мелорі були переважно французькими. Французи додали багато елементів, знайомих сучасним читачам, серед них Ланселота та пошуки Святого Грааля. Мелорі поєднав, відредагував і додав до доступних йому історій дещо власне, і в процесі створив унікальний британський твір. (Саме його друкар Кекстон дав йому французьку назву.) «Смерть Артура» є джерелом матеріалу для майже всіх сучасних переказів про короля Артура та його лицарів, від голлівудських фільмів і мюзиклів до письменників-лауреатів Нобелівської премії.",
+    "Особа Мелорі досі викликає суперечки, адже є кілька чоловіків з різними варіантами написання цього імені. Сер Томас Мелорі з Ньюболд Ревел у Ворвікширі — найпопулярніший вибір, але його життя, сповнене злочинів — він був щонайменше ґвалтівником і серійним злодієм — здається несумісним з лицарськими вчинками та моральним кодексом, присутніми в цій книзі. Відомо з нотаток самого автора, що він писав книгу, перебуваючи у в’язниці; можливо, він намагався спокутувати свої злочини. Незалежно від цього, результатом стало нове життя короля Артура та його лицарів Круглого столу."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "thomas-paine-the-rights-of-man",
    "version": 1,
@@ -43449,49 +43492,6 @@
     "Гаррі Гіткот — молодий іммігрант, «сквотер», який обробляє тисячі акрів у Квінсленді, Австралія. Його сильна особистість завойовує відданість друзів і родини. Але та сама владна вдача наживає йому й ворогів, які нічого більше не бажають, ніж його розорення. З наближенням Різдва умови для його краху природно виникають у спекотній, палючій спеці південно-австралійського літа. Проте його вороги вбачають можливість допомогти природі. Їхній гострий конфлікт контрастує з приглушеним романтичним підсюжетом, але навіть тут тон і темперамент Гіткота ускладнюють шлях до справжнього кохання.",
     "Запрошення написати «різдвяну історію» надійшло, коли Ентоні Троллоп працював над романом «Так ми живемо». Гаррі Гіткот став результатом, виконавши завдання, але без того «лицемірства», яке, на думку Троллопа, псувало надто багато творів цього жанру.",
     "«Гаррі Гіткот» — один із коротших романів Троллопа, але він усе одно демонструє його гострий психологічний погляд на головних героїв і його вміння створювати природний діалог. Він також спирається на його особистий досвід, отриманий від сина, який займався фермерством в Австралії, що Троллоп спостерігав під час свого тривалого турне Антиподами у 1871 році."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "anthony-trollope-dr-wortles-school",
-   "version": 1,
-   "tag": "anthony-trollope-dr-wortles-school-v1",
-   "fingerprint": "f99fbe44401eec7a",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-dr-wortles-school-v1",
-   "date": "2026-12-08T14:49:55Z",
-   "title": "Школа доктора Вортла",
-   "author": "Ентоні Троллоп",
-   "original": "Anthony Trollope. Dr. Wortle’s School",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Художня проза"
-   ],
-   "source": "https://standardebooks.org/ebooks/anthony-trollope/dr-wortles-school",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-dr-wortles-school-v1/anthony-trollope-dr-wortles-school.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "anthony-trollope-dr-wortles-school.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-dr-wortles-school-v1/anthony-trollope-dr-wortles-school.uk.epub",
-     "size": 751261
-    },
-    {
-     "ext": "md",
-     "name": "anthony-trollope-dr-wortles-school.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-dr-wortles-school-v1/anthony-trollope-dr-wortles-school.uk.md",
-     "size": 678044
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Доктор Вортл, сільський пастор і директор школи, потребує поважної подружньої пари на посади помічника вчителя та виховательки в школі, якою він керує. Пан і пані Пікок здаються ідеальними кандидатами й незабаром облаштовуються в тихому містечку Бовік. Але в суспільстві, де репутація — це все, чутки про їхнє минуле спричиняють скандал, що загрожує зруйнувати спокійне життя доктора.",
-    "У цьому романі 1879 року, написаному лише за три роки до смерті Троллопа, автор використовує скрутне становище доктора, щоб дослідити важкий вибір, який доводиться робити, коли суворі соціальні та моральні кодекси вступають у конфлікт з особистою чесністю та звичайною людською добротою."
    ],
    "description_lang": "uk"
   }
