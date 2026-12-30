@@ -8917,5 +8917,14 @@
   "rel": "sylvia-townsend-warner/lolly-willowes",
   "review": true,
   "tag": "sylvia-townsend-warner-lolly-willowes-v1"
+ },
+ "tanizaki-junichiro-short-fiction-various-transla": {
+  "bytes": 749131,
+  "chapters": 4,
+  "date": "2026-12-30",
+  "fingerprint": "b18bffd5e2b51248",
+  "rel": "tanizaki-junichiro/short-fiction",
+  "review": true,
+  "tag": "tanizaki-junichiro-short-fiction-various-transla-v1"
  }
 }
