@@ -6,33 +6,28 @@
    "id": "thomas-hardy-short-fiction",
    "title": "Short Fiction",
    "author": "Thomas Hardy",
-   "percent": 71
-  },
-  {
-   "id": "thomas-hardy-the-woodlanders",
-   "title": "The Woodlanders",
-   "author": "Thomas Hardy",
-   "percent": 99
+   "percent": 72
   },
   {
    "id": "thomas-hughes-tom-browns-school-days",
    "title": "Tom Brown’s School Days",
    "author": "Thomas Hughes",
-   "percent": 18
+   "percent": 19
   },
   {
    "id": "thomas-love-peacock-nightmare-abbey",
    "title": "Nightmare Abbey",
    "author": "Thomas Love Peacock",
-   "percent": 4
-  }
- ],
- "next": [
+   "percent": 7
+  },
   {
    "id": "thomas-malory-le-morte-darthur",
    "title": "Le Morte d’Arthur",
-   "author": "Thomas Malory"
-  },
+   "author": "Thomas Malory",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "thomas-mann-short-fiction-various-translators",
    "title": "Short Fiction",
@@ -177,8 +172,13 @@
    "id": "wilkie-collins-basil",
    "title": "Basil",
    "author": "Wilkie Collins"
+  },
+  {
+   "id": "wilkie-collins-man-and-wife",
+   "title": "Man and Wife",
+   "author": "Wilkie Collins"
   }
  ],
- "waiting": 77,
- "generated_at": "2026-12-30T16:41:55+00:00"
+ "waiting": 76,
+ "generated_at": "2026-12-30T16:43:10+00:00"
 }
