@@ -8899,5 +8899,14 @@
   "rel": "stanley-g-weinbaum/the-dark-other",
   "review": true,
   "tag": "stanley-g-weinbaum-the-dark-other-v1"
+ },
+ "stephen-crane-the-red-badge-of-courage": {
+  "bytes": 1556918,
+  "chapters": 24,
+  "date": "2026-12-30",
+  "fingerprint": "6847ad5ba5f6b1e9",
+  "rel": "stephen-crane/the-red-badge-of-courage",
+  "review": true,
+  "tag": "stephen-crane-the-red-badge-of-courage-v1"
  }
 }
