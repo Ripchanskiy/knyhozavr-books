@@ -6,33 +6,28 @@
    "id": "thomas-hardy-short-fiction",
    "title": "Short Fiction",
    "author": "Thomas Hardy",
-   "percent": 26
+   "percent": 37
   },
   {
    "id": "thomas-hardy-tess-of-the-durbervilles",
    "title": "Tess of the d’Urbervilles",
    "author": "Thomas Hardy",
-   "percent": 62
-  },
-  {
-   "id": "thomas-hardy-the-mayor-of-casterbridge",
-   "title": "The Mayor of Casterbridge",
-   "author": "Thomas Hardy",
-   "percent": 67
+   "percent": 87
   },
   {
    "id": "thomas-hardy-the-return-of-the-native",
    "title": "The Return of the Native",
    "author": "Thomas Hardy",
+   "percent": 24
+  },
+  {
+   "id": "thomas-hardy-the-woodlanders",
+   "title": "The Woodlanders",
+   "author": "Thomas Hardy",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "thomas-hardy-the-woodlanders",
-   "title": "The Woodlanders",
-   "author": "Thomas Hardy"
-  },
   {
    "id": "thomas-hobbes-leviathan",
    "title": "Leviathan",
@@ -177,8 +172,13 @@
    "id": "w-h-hudson-the-purple-land",
    "title": "The Purple Land",
    "author": "W. H. Hudson"
+  },
+  {
+   "id": "w-n-p-barbellion-the-journal-of-a-disappointed-m",
+   "title": "The Journal of a Disappointed Man",
+   "author": "W. N. P. Barbellion"
   }
  ],
- "waiting": 81,
- "generated_at": "2026-12-30T13:40:23+00:00"
+ "waiting": 80,
+ "generated_at": "2026-12-30T14:23:55+00:00"
 }
