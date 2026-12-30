@@ -6,33 +6,28 @@
    "id": "thomas-hardy-short-fiction",
    "title": "Short Fiction",
    "author": "Thomas Hardy",
-   "percent": 79
-  },
-  {
-   "id": "thomas-hughes-tom-browns-school-days",
-   "title": "Tom Brown’s School Days",
-   "author": "Thomas Hughes",
-   "percent": 52
+   "percent": 89
   },
   {
    "id": "thomas-malory-le-morte-darthur",
    "title": "Le Morte d’Arthur",
    "author": "Thomas Malory",
-   "percent": 13
+   "percent": 31
   },
   {
    "id": "thomas-mann-short-fiction-various-translators",
    "title": "Short Fiction",
    "author": "Thomas Mann",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 43
+  },
   {
    "id": "thomas-paine-essays",
    "title": "Essays",
-   "author": "Thomas Paine"
-  },
+   "author": "Thomas Paine",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "thomas-paine-the-age-of-reason",
    "title": "The Age of Reason",
@@ -177,8 +172,13 @@
    "id": "wilkie-collins-no-name",
    "title": "No Name",
    "author": "Wilkie Collins"
+  },
+  {
+   "id": "wilkie-collins-the-dead-secret",
+   "title": "The Dead Secret",
+   "author": "Wilkie Collins"
   }
  ],
- "waiting": 75,
- "generated_at": "2026-12-30T17:11:05+00:00"
+ "waiting": 74,
+ "generated_at": "2026-12-30T17:51:40+00:00"
 }
