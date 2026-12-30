@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "stanley-g-weinbaum-the-dark-other",
-   "title": "The Dark Other",
-   "author": "Stanley G. Weinbaum",
-   "percent": 80
-  },
-  {
    "id": "stella-benson-the-faraway-bride",
    "title": "The Faraway Bride",
    "author": "Stella Benson",
-   "percent": 49
+   "percent": 72
   },
   {
    "id": "stephen-crane-the-red-badge-of-courage",
    "title": "The Red Badge of Courage",
    "author": "Stephen Crane",
-   "percent": 47
+   "percent": 89
   },
   {
    "id": "stephen-leacock-sunshine-sketches-of-a-little-to",
    "title": "Sunshine Sketches of a Little Town",
    "author": "Stephen Leacock",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 45
+  },
   {
    "id": "suetonius-the-lives-of-the-caesars-j-c-rolfe",
    "title": "The Lives of the Caesars",
-   "author": "Suetonius"
-  },
+   "author": "Suetonius",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "susanna-haswell-rowson-charlotte-temple",
    "title": "Charlotte Temple",
@@ -177,8 +172,13 @@
    "id": "thomas-paine-the-rights-of-man",
    "title": "The Rights of Man",
    "author": "Thomas Paine"
+  },
+  {
+   "id": "thomas-wolfe-look-homeward-angel",
+   "title": "Look Homeward, Angel",
+   "author": "Thomas Wolfe"
   }
  ],
- "waiting": 101,
- "generated_at": "2026-12-30T04:45:06+00:00"
+ "waiting": 100,
+ "generated_at": "2026-12-30T05:07:13+00:00"
 }
