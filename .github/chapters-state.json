@@ -26,15 +26,6 @@
   "review": true,
   "tag": "alexandre-dumas-twenty-years-after-estes-and-lau-v1"
  },
- "ameen-rihani-the-book-of-khalid": {
-  "bytes": 2525642,
-  "chapters": 34,
-  "date": "2026-12-02",
-  "fingerprint": "117e7ceace9b89ea",
-  "rel": "ameen-rihani/the-book-of-khalid",
-  "review": true,
-  "tag": "ameen-rihani-the-book-of-khalid-v1"
- },
  "anatole-france-penguin-island-a-w-evans": {
   "bytes": 3425066,
   "chapters": 62,
@@ -8917,5 +8908,14 @@
   "rel": "susanna-haswell-rowson/charlotte-temple",
   "review": true,
   "tag": "susanna-haswell-rowson-charlotte-temple-v1"
+ },
+ "sylvia-townsend-warner-lolly-willowes": {
+  "bytes": 918418,
+  "chapters": 3,
+  "date": "2026-12-30",
+  "fingerprint": "27c6c2f4d4941803",
+  "rel": "sylvia-townsend-warner/lolly-willowes",
+  "review": true,
+  "tag": "sylvia-townsend-warner-lolly-willowes-v1"
  }
 }
