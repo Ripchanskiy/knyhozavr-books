@@ -6,33 +6,28 @@
    "id": "samuel-richardson-clarissa",
    "title": "Clarissa",
    "author": "Samuel Richardson",
-   "percent": 82
-  },
-  {
-   "id": "sinclair-lewis-arrowsmith",
-   "title": "Arrowsmith",
-   "author": "Sinclair Lewis",
-   "percent": 86
+   "percent": 85
   },
   {
    "id": "sinclair-lewis-babbitt",
    "title": "Babbitt",
    "author": "Sinclair Lewis",
-   "percent": 64
+   "percent": 84
   },
   {
    "id": "sinclair-lewis-dodsworth",
    "title": "Dodsworth",
    "author": "Sinclair Lewis",
-   "percent": 42
-  }
- ],
- "next": [
+   "percent": 60
+  },
   {
    "id": "sinclair-lewis-elmer-gantry",
    "title": "Elmer Gantry",
-   "author": "Sinclair Lewis"
-  },
+   "author": "Sinclair Lewis",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "sinclair-lewis-main-street",
    "title": "Main Street",
@@ -177,8 +172,13 @@
    "id": "thomas-hobbes-leviathan",
    "title": "Leviathan",
    "author": "Thomas Hobbes"
+  },
+  {
+   "id": "thomas-hughes-tom-browns-school-days",
+   "title": "Tom Brown’s School Days",
+   "author": "Thomas Hughes"
   }
  ],
- "waiting": 109,
- "generated_at": "2026-12-30T00:41:27+00:00"
+ "waiting": 108,
+ "generated_at": "2026-12-30T01:08:10+00:00"
 }
