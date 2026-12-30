@@ -17,15 +17,6 @@
   "review": true,
   "tag": "alexandre-dumas-twenty-years-after-estes-and-lau-v1"
  },
- "anna-katharine-green-that-affair-next-door": {
-  "bytes": 3105587,
-  "chapters": 43,
-  "date": "2026-12-07",
-  "fingerprint": "c7d96eaf9f5681de",
-  "rel": "anna-katharine-green/that-affair-next-door",
-  "review": true,
-  "tag": "anna-katharine-green-that-affair-next-door-v1"
- },
  "anna-katharine-green-the-leavenworth-case": {
   "bytes": 3126802,
   "chapters": 40,
@@ -34,15 +25,6 @@
   "rel": "anna-katharine-green/the-leavenworth-case",
   "review": true,
   "tag": "anna-katharine-green-the-leavenworth-case-v1"
- },
- "anna-katharine-green-the-sword-of-damocles": {
-  "bytes": 3754415,
-  "chapters": 47,
-  "date": "2026-12-08",
-  "fingerprint": "b8a84119273db976",
-  "rel": "anna-katharine-green/the-sword-of-damocles",
-  "review": true,
-  "tag": "anna-katharine-green-the-sword-of-damocles-v1"
  },
  "anne-bronte-agnes-grey": {
   "bytes": 1897651,
@@ -8909,6 +8891,15 @@
   "review": true,
   "tag": "thomas-hardy-the-return-of-the-native-v1"
  },
+ "thomas-hardy-the-woodlanders": {
+  "bytes": 3790496,
+  "chapters": 48,
+  "date": "2026-12-30",
+  "fingerprint": "a56968b708db95de",
+  "rel": "thomas-hardy/the-woodlanders",
+  "review": true,
+  "tag": "thomas-hardy-the-woodlanders-v1"
+ },
  "thomas-hobbes-leviathan": {
   "bytes": 4875300,
   "chapters": 50,
@@ -8917,5 +8908,14 @@
   "rel": "thomas-hobbes/leviathan",
   "review": true,
   "tag": "thomas-hobbes-leviathan-v1"
+ },
+ "thomas-love-peacock-nightmare-abbey": {
+  "bytes": 1023580,
+  "chapters": 17,
+  "date": "2026-12-30",
+  "fingerprint": "f37a393a1e1fd1f9",
+  "rel": "thomas-love-peacock/nightmare-abbey",
+  "review": true,
+  "tag": "thomas-love-peacock-nightmare-abbey-v1"
  }
 }
