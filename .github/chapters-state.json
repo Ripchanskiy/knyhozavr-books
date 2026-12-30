@@ -26,15 +26,6 @@
   "review": true,
   "tag": "alexandre-dumas-twenty-years-after-estes-and-lau-v1"
  },
- "ann-radcliffe-a-sicilian-romance": {
-  "bytes": 1633188,
-  "chapters": 17,
-  "date": "2026-12-03",
-  "fingerprint": "321ebab8ffa89400",
-  "rel": "ann-radcliffe/a-sicilian-romance",
-  "review": true,
-  "tag": "ann-radcliffe-a-sicilian-romance-v1"
- },
  "ann-radcliffe-the-mysteries-of-udolpho": {
   "bytes": 6508195,
   "chapters": 57,
@@ -8872,6 +8863,15 @@
   "rel": "theodore-roosevelt/through-the-brazilian-wilderness",
   "review": true,
   "tag": "theodore-roosevelt-through-the-brazilian-wildern-v1"
+ },
+ "thomas-bulfinch-bulfinchs-mythology": {
+  "bytes": 9102706,
+  "chapters": 112,
+  "date": "2026-12-30",
+  "fingerprint": "996773d53252335e",
+  "rel": "thomas-bulfinch/bulfinchs-mythology",
+  "review": true,
+  "tag": "thomas-bulfinch-bulfinchs-mythology-v1"
  },
  "thomas-de-quincey-confessions-of-an-english-opiu": {
   "bytes": 765223,
