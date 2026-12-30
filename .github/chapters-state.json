@@ -4544,15 +4544,6 @@
   "review": true,
   "tag": "henry-adams-democracy-v1"
  },
- "henry-adams-the-education-of-henry-adams": {
-  "bytes": 4137880,
-  "chapters": 37,
-  "date": "2026-12-01",
-  "fingerprint": "1c764ff496eb2da9",
-  "rel": "henry-adams/the-education-of-henry-adams",
-  "review": true,
-  "tag": "henry-adams-the-education-of-henry-adams-v1"
- },
  "henry-blake-fuller-bertram-copes-year": {
   "bytes": 2351390,
   "chapters": 33,
@@ -8881,6 +8872,15 @@
   "rel": "sinclair-lewis/babbitt",
   "review": true,
   "tag": "sinclair-lewis-babbitt-v1"
+ },
+ "sinclair-lewis-dodsworth": {
+  "bytes": 3493016,
+  "chapters": 36,
+  "date": "2026-12-30",
+  "fingerprint": "46097129235d858d",
+  "rel": "sinclair-lewis/dodsworth",
+  "review": true,
+  "tag": "sinclair-lewis-dodsworth-v1"
  },
  "walter-pater-marius-the-epicurean": {
   "bytes": 2665715,
