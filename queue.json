@@ -6,33 +6,28 @@
    "id": "thomas-hardy-short-fiction",
    "title": "Short Fiction",
    "author": "Thomas Hardy",
-   "percent": 37
-  },
-  {
-   "id": "thomas-hardy-tess-of-the-durbervilles",
-   "title": "Tess of the d’Urbervilles",
-   "author": "Thomas Hardy",
-   "percent": 87
+   "percent": 43
   },
   {
    "id": "thomas-hardy-the-return-of-the-native",
    "title": "The Return of the Native",
    "author": "Thomas Hardy",
-   "percent": 24
+   "percent": 37
   },
   {
    "id": "thomas-hardy-the-woodlanders",
    "title": "The Woodlanders",
    "author": "Thomas Hardy",
+   "percent": 17
+  },
+  {
+   "id": "thomas-hobbes-leviathan",
+   "title": "Leviathan",
+   "author": "Thomas Hobbes",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "thomas-hobbes-leviathan",
-   "title": "Leviathan",
-   "author": "Thomas Hobbes"
-  },
   {
    "id": "thomas-hughes-tom-browns-school-days",
    "title": "Tom Brown’s School Days",
@@ -177,8 +172,13 @@
    "id": "w-n-p-barbellion-the-journal-of-a-disappointed-m",
    "title": "The Journal of a Disappointed Man",
    "author": "W. N. P. Barbellion"
+  },
+  {
+   "id": "w-r-burnett-little-caesar",
+   "title": "Little Caesar",
+   "author": "W. R. Burnett"
   }
  ],
- "waiting": 80,
- "generated_at": "2026-12-30T14:23:55+00:00"
+ "waiting": 79,
+ "generated_at": "2026-12-30T14:46:41+00:00"
 }
