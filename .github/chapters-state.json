@@ -26,24 +26,6 @@
   "review": true,
   "tag": "alexandre-dumas-twenty-years-after-estes-and-lau-v1"
  },
- "algis-budrys-short-fiction": {
-  "bytes": 1443426,
-  "chapters": 10,
-  "date": "2026-12-02",
-  "fingerprint": "b5bf7be075287022",
-  "rel": "algis-budrys/short-fiction",
-  "review": true,
-  "tag": "algis-budrys-short-fiction-v1"
- },
- "ambrose-bierce-can-such-things-be": {
-  "bytes": 2954764,
-  "chapters": 50,
-  "date": "2026-12-02",
-  "fingerprint": "1e294f6d76d98b2c",
-  "rel": "ambrose-bierce/can-such-things-be",
-  "review": true,
-  "tag": "ambrose-bierce-can-such-things-be-v1"
- },
  "ameen-rihani-the-book-of-khalid": {
   "bytes": 2525642,
   "chapters": 34,
@@ -8899,6 +8881,15 @@
   "rel": "stanley-g-weinbaum/the-dark-other",
   "review": true,
   "tag": "stanley-g-weinbaum-the-dark-other-v1"
+ },
+ "stella-benson-the-faraway-bride": {
+  "bytes": 2385353,
+  "chapters": 16,
+  "date": "2026-12-30",
+  "fingerprint": "f5c1721a4d0282ae",
+  "rel": "stella-benson/the-faraway-bride",
+  "review": true,
+  "tag": "stella-benson-the-faraway-bride-v1"
  },
  "stephen-crane-the-red-badge-of-courage": {
   "bytes": 1556918,
