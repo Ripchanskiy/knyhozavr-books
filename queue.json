@@ -6,33 +6,28 @@
    "id": "thomas-wolfe-look-homeward-angel",
    "title": "Look Homeward, Angel",
    "author": "Thomas Wolfe",
-   "percent": 29
-  },
-  {
-   "id": "thornton-w-burgess-green-meadow-stories",
-   "title": "Green Meadow Stories",
-   "author": "Thornton W. Burgess",
-   "percent": 55
+   "percent": 42
   },
   {
    "id": "thorstein-veblen-the-theory-of-the-leisure-class",
    "title": "The Theory of the Leisure Class",
    "author": "Thorstein Veblen",
-   "percent": 5
+   "percent": 92
   },
   {
    "id": "thucydides-history-of-the-peloponnesian-war-rich",
    "title": "History of the Peloponnesian War",
    "author": "Thucydides",
+   "percent": 43
+  },
+  {
+   "id": "tom-godwin-the-survivors",
+   "title": "The Survivors",
+   "author": "Tom Godwin",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "tom-godwin-the-survivors",
-   "title": "The Survivors",
-   "author": "Tom Godwin"
-  },
   {
    "id": "tom-taylor-our-american-cousin",
    "title": "Our American Cousin",
@@ -177,8 +172,13 @@
    "id": "willa-cather-the-song-of-the-lark",
    "title": "The Song of the Lark",
    "author": "Willa Cather"
+  },
+  {
+   "id": "william-beckford-vathek-samuel-henley",
+   "title": "Vathek",
+   "author": "William Beckford"
   }
  ],
- "waiting": 65,
- "generated_at": "2026-12-30T20:47:24+00:00"
+ "waiting": 64,
+ "generated_at": "2026-12-30T21:25:43+00:00"
 }
