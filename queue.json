@@ -6,33 +6,28 @@
    "id": "thomas-hardy-short-fiction",
    "title": "Short Fiction",
    "author": "Thomas Hardy",
-   "percent": 89
+   "percent": 97
   },
   {
    "id": "thomas-malory-le-morte-darthur",
    "title": "Le Morte d’Arthur",
    "author": "Thomas Malory",
-   "percent": 31
+   "percent": 45
   },
   {
    "id": "thomas-mann-short-fiction-various-translators",
    "title": "Short Fiction",
    "author": "Thomas Mann",
-   "percent": 43
+   "percent": 74
   },
-  {
-   "id": "thomas-paine-essays",
-   "title": "Essays",
-   "author": "Thomas Paine",
-   "percent": 3
-  }
- ],
- "next": [
   {
    "id": "thomas-paine-the-age-of-reason",
    "title": "The Age of Reason",
-   "author": "Thomas Paine"
-  },
+   "author": "Thomas Paine",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "thomas-paine-the-american-crisis",
    "title": "The American Crisis",
@@ -177,8 +172,13 @@
    "id": "wilkie-collins-the-dead-secret",
    "title": "The Dead Secret",
    "author": "Wilkie Collins"
+  },
+  {
+   "id": "wilkie-collins-the-haunted-hotel",
+   "title": "The Haunted Hotel",
+   "author": "Wilkie Collins"
   }
  ],
- "waiting": 74,
- "generated_at": "2026-12-30T17:51:40+00:00"
+ "waiting": 73,
+ "generated_at": "2026-12-30T18:25:31+00:00"
 }
