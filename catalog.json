@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T05:51:24+00:00",
+ "generated_at": "2026-12-30T06:11:32+00:00",
  "books": [
+  {
+   "id": "sylvia-townsend-warner-lolly-willowes",
+   "version": 1,
+   "tag": "sylvia-townsend-warner-lolly-willowes-v1",
+   "fingerprint": "27c6c2f4d4941803",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/sylvia-townsend-warner-lolly-willowes-v1",
+   "date": "2026-12-30T06:11:31Z",
+   "title": "Лоллі Віллоуз",
+   "author": "Сільвія Таунсенд Ворнер",
+   "original": "Sylvia Townsend Warner. Lolly Willowes",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі",
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/sylvia-townsend-warner/lolly-willowes",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/sylvia-townsend-warner-lolly-willowes-v1/sylvia-townsend-warner-lolly-willowes.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "sylvia-townsend-warner-lolly-willowes.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/sylvia-townsend-warner-lolly-willowes-v1/sylvia-townsend-warner-lolly-willowes.uk.epub",
+     "size": 680460
+    },
+    {
+     "ext": "md",
+     "name": "sylvia-townsend-warner-lolly-willowes.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/sylvia-townsend-warner-lolly-willowes-v1/sylvia-townsend-warner-lolly-willowes.uk.md",
+     "size": 505606
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Лаура Віллоус переживає самотнє та переважно ізольоване дитинство в родинному маєтку в Сомерсеті. Її мати помирає, коли вона підліток. На розчарування родичів, вона не виявляє інтересу до шлюбу, наближаючись до повноліття, натомість віддаючи перевагу читанню з батьківської бібліотеки та заняттям рослинами. Коли помирає і її батько, вона переїжджає до лондонського будинку брата та його родини, де має допомагати з хатніми справами та доглядом за племінниками й племінницями. Так минають роки її життя, перервані лише Першою світовою війною.",
+    "Одного дня після війни середнього віку Лаура раптово надихається переїхати жити самостійно, купує путівник і зупиняє свій вибір на невеликому селі в Чилтернських пагорбах під назвою Ґрейт Моп. Її рішення шокує та обурює більшість родичів, особливо брата, який до цього моменту контролював щорічний прибутковий спадок Лаури. У Ґрейт Моп Лаура нарешті відчуває свободу та незалежність, яких ніколи не могла знайти серед родини, але вона також швидко розуміє, що не все так, як здається, у тихому селі. Більше того, втеча від зверхнього ставлення родичів та їхнього вузького уявлення про неї як про «тітку Лоллі» виявиться не такою простою, як вона сподівалася.",
+    "«Лолі Віллоус» була добре сприйнята після публікації в 1926 році, особливо у Франції та Північній Америці. Зображуючи самотню та бездітну жінку, яка прагне незалежності в середньому віці, вона була незвичною для свого часу й передбачила феміністичні проблеми пізніших десятиліть, добре виражені в палко заявленому прагненні Лаури «мати власне життя, а не існування, відміряне іншими». Уявлення про те, що самотня жінка середнього віку, яка відмовляється від життя в служінні, ймовірно, є відьмою, відданою Сатані, може здатися сучасним читачам злим жартом. Проте сатиру Таунсенд Ворнер також можна інтерпретувати як порушення серйозних питань щодо стереотипів і соціальних норм, можливо, особливо тих, на які вплинула релігія, що обмежують свободу жінок."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "susanna-haswell-rowson-charlotte-temple",
    "version": 1,
@@ -43439,49 +43484,6 @@
    "description": [
     "Острів пінгвінів, опублікований Анатолем Франсом 1908 року, — це комічний роман, який висміює історію Франції, від її доісторичних часів до бачення автором далекого майбутнього.",
     "Відпливши у буремну подорож для поширення віри, короткозорий святий Маель опиняється на острові, населеному пінгвінами. Помилково прийнявши їх за людей, Маель хрестить їх, що спричиняє суперечку на Небі та вводить пінгвінячу націю в історію."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "ameen-rihani-the-book-of-khalid",
-   "version": 1,
-   "tag": "ameen-rihani-the-book-of-khalid-v1",
-   "fingerprint": "117e7ceace9b89ea",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ameen-rihani-the-book-of-khalid-v1",
-   "date": "2026-12-02T14:21:08Z",
-   "title": "Книга Халіда",
-   "author": "Амін Ріхані",
-   "original": "Ameen Rihani. The Book of Khalid",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Художня проза"
-   ],
-   "source": "https://standardebooks.org/ebooks/ameen-rihani/the-book-of-khalid",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ameen-rihani-the-book-of-khalid-v1/ameen-rihani-the-book-of-khalid.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "ameen-rihani-the-book-of-khalid.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ameen-rihani-the-book-of-khalid-v1/ameen-rihani-the-book-of-khalid.uk.epub",
-     "size": 695915
-    },
-    {
-     "ext": "md",
-     "name": "ameen-rihani-the-book-of-khalid.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ameen-rihani-the-book-of-khalid-v1/ameen-rihani-the-book-of-khalid.uk.md",
-     "size": 858593
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Вигнаний з дому батьками за непослух, підліток-мароніт на ім’я Халід збирає гроші, щоб емігрувати до Сполучених Штатів Америки, працюючи погоничем мулів. Перепливши Атлантику разом зі своїм другом Шакібом, Халід оселяється в Нью-Йорку та починає торгувати підробленими дрібничками «зробленими у Святій Землі». Він швидко втрачає інтерес до торгівлі та розвиває ексцентричні філософські погляди, занурюючись у різні субкультури кінця століття, зокрема рух вільнодумства, богему та Теммі-Гол. Підштовхуваний любов’ю до своєї кузини Наджми, Халід повертається до свого ліванського рідного міста Баальбека, де його іконоборча філософія викликає ворожість як релігійних, так і світських властей. Ставши вигнанцем на своїй батьківщині, Халід бере на себе роль пророка та розробляє еклектичну арабо-націоналістичну філософію, що поєднує східні та західні ідеали.",
-    "Хоча «Книга Халіда» була написана в Лівані, її вважають першим арабо-американським романом. Відображаючи власний арабський націоналізм Аміна Ріхані, роман став літературною точкою дотику між арабським та американським світами. Столітній ювілей публікації роману збігся з початком протестів «Арабської весни» 2011 року, що спонукало деяких коментаторів пов’язати антиавторитарні арабські протести з революційним баченням Халіда."
    ],
    "description_lang": "uk"
   }
