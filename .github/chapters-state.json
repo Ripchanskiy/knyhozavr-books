@@ -26,15 +26,6 @@
   "review": true,
   "tag": "alexandre-dumas-twenty-years-after-estes-and-lau-v1"
  },
- "andre-norton-short-fiction": {
-  "bytes": 486447,
-  "chapters": 3,
-  "date": "2026-12-02",
-  "fingerprint": "9133a76d8dfb7573",
-  "rel": "andre-norton/short-fiction",
-  "review": true,
-  "tag": "andre-norton-short-fiction-v1"
- },
  "andre-norton-star-born": {
   "bytes": 1588351,
   "chapters": 18,
@@ -8899,6 +8890,15 @@
   "rel": "tanizaki-junichiro/short-fiction",
   "review": true,
   "tag": "tanizaki-junichiro-short-fiction-various-transla-v1"
+ },
+ "thea-von-harbou-metropolis-the-readers-library": {
+  "bytes": 2026375,
+  "chapters": 25,
+  "date": "2026-12-30",
+  "fingerprint": "a04c7444ba3cdf74",
+  "rel": "thea-von-harbou/metropolis",
+  "review": true,
+  "tag": "thea-von-harbou-metropolis-the-readers-library-v1"
  },
  "theodore-roosevelt-a-book-lovers-holidays-in-the": {
   "bytes": 1821273,
