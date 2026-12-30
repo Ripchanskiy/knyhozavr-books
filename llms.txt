@@ -6,7 +6,7 @@
 
 Free Ukrainian translations of public-domain classics: read online by chapter or download EPUB/Markdown.
 
-- Книжок: 991, авторів: 448; оновлено 2026-12-30.
+- Книжок: 991, авторів: 447; оновлено 2026-12-30.
 - Переклад машинний (MamayLM, модель для української від INSAIT). Біля кожної книжки сказано, чи її вже
   повністю вичитали люди; кожна нова версія містить схвалені правки.
 - Оригінали в суспільному надбанні; переклади вільні (CC0), їх можна читати, копіювати й поширювати.
@@ -1033,10 +1033,6 @@ Free Ukrainian translations of public-domain classics: read online by chapter or
 - [Справа Леружа](https://knyhozavr.org/emile-gaboriau/the-lerouge-case/): оригінал: Émile Gaboriau. The Lerouge Case; детектив; читати онлайн: 20 розд.; машинний переклад
 - [Справа № 113](https://knyhozavr.org/emile-gaboriau/file-no-113/): оригінал: Émile Gaboriau. File No. 113; детектив; читати онлайн: 25 розд.; машинний переклад
 - [Таємниця Орсіваля](https://knyhozavr.org/emile-gaboriau/the-mystery-of-orcival/): оригінал: Émile Gaboriau. The Mystery of Orcival; детектив; читати онлайн: 28 розд.; машинний переклад
-
-### [Ентоні Берклі](https://knyhozavr.org/anthony-berkeley/)
-
-- [Справа отруєних шоколадок](https://knyhozavr.org/anthony-berkeley/the-poisoned-chocolates-case/): оригінал: Anthony Berkeley. The Poisoned Chocolates Case; детектив; читати онлайн: 18 розд.; машинний переклад
 
 ### [Ентоні Гоуп](https://knyhozavr.org/anthony-hope/)
 
@@ -2082,6 +2078,7 @@ Free Ukrainian translations of public-domain classics: read online by chapter or
 
 ### [Томас Пейн](https://knyhozavr.org/thomas-paine/)
 
+- [Американська криза](https://knyhozavr.org/thomas-paine/the-american-crisis/): оригінал: Thomas Paine. The American Crisis; читати онлайн: 18 розд.; машинний переклад
 - [Есеї](https://knyhozavr.org/thomas-paine/essays/): оригінал: Thomas Paine. Essays; читати онлайн: 8 розд.; машинний переклад
 
 ### [Ф. Меріон Кроуфорд](https://knyhozavr.org/f-marion-crawford/)

@@ -17,15 +17,6 @@
   "review": true,
   "tag": "alexandre-dumas-twenty-years-after-estes-and-lau-v1"
  },
- "anthony-berkeley-the-poisoned-chocolates-case": {
-  "bytes": 1696765,
-  "chapters": 18,
-  "date": "2026-12-08",
-  "fingerprint": "200892ef6e295d22",
-  "rel": "anthony-berkeley/the-poisoned-chocolates-case",
-  "review": true,
-  "tag": "anthony-berkeley-the-poisoned-chocolates-case-v1"
- },
  "anthony-hope-the-prisoner-of-zenda": {
   "bytes": 1607205,
   "chapters": 22,
@@ -8917,5 +8908,14 @@
   "rel": "thomas-paine/essays",
   "review": true,
   "tag": "thomas-paine-essays-v1"
+ },
+ "thomas-paine-the-american-crisis": {
+  "bytes": 1865647,
+  "chapters": 18,
+  "date": "2026-12-30",
+  "fingerprint": "e7330dad92f22cf7",
+  "rel": "thomas-paine/the-american-crisis",
+  "review": true,
+  "tag": "thomas-paine-the-american-crisis-v1"
  }
 }
