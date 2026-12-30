@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T05:33:09+00:00",
+ "generated_at": "2026-12-30T05:36:23+00:00",
  "books": [
+  {
+   "id": "stephen-leacock-sunshine-sketches-of-a-little-to",
+   "version": 1,
+   "tag": "stephen-leacock-sunshine-sketches-of-a-little-to-v1",
+   "fingerprint": "0b0d4d7e081eac18",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/stephen-leacock-sunshine-sketches-of-a-little-to-v1",
+   "date": "2026-12-30T05:36:23Z",
+   "title": "Сонячні замальовки з маленького містечка",
+   "author": "Стівен Лікок",
+   "original": "Stephen Leacock. Sunshine Sketches of a Little Town",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/stephen-leacock/sunshine-sketches-of-a-little-town",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/stephen-leacock-sunshine-sketches-of-a-little-to-v1/stephen-leacock-sunshine-sketches-of-a-little-to.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "stephen-leacock-sunshine-sketches-of-a-little-to.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/stephen-leacock-sunshine-sketches-of-a-little-to-v1/stephen-leacock-sunshine-sketches-of-a-little-to.uk.epub",
+     "size": 650091
+    },
+    {
+     "ext": "md",
+     "name": "stephen-leacock-sunshine-sketches-of-a-little-to.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/stephen-leacock-sunshine-sketches-of-a-little-to-v1/stephen-leacock-sunshine-sketches-of-a-little-to.uk.md",
+     "size": 557547
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Сонячні замальовки з життя маленького містечка» — гумористична та сповнена любові розповідь Стівена Лікока про життя в маленькому містечку Маріпоза, вигаданому ним. Написана 1912 року, вона заснована на його досвіді життя в Оріллі, провінція Онтаріо.",
+    "Книга складається з низки кумедних і сатиричних анекдотів, які ілюструють внутрішні механізми життя в Маріпозі — від бізнесу до політики й катастроф на пароплавах. Містечко населене багатьма типовими персонажами, зокрема хитрим бізнесменом містером Смітом, закоханим касиром банку містером Папкіним і математично нетямущим преподобним містером Дроном.",
+    "За життя Стівен Лікок був дуже популярним у більшості англомовного світу як письменник і гуморист. «Сонячні замальовки» вважаються одним з його найвідоміших і найтриваліших творів. У Канаді медаль Стівена Лікока за гумор названа на його честь. Медаль є щорічною нагородою за найкращу канадську книжку літературного гумору, видану в попередньому році."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "stella-benson-the-faraway-bride",
    "version": 1,
