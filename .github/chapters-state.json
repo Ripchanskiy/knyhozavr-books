@@ -35,15 +35,6 @@
   "review": true,
   "tag": "anthony-trollope-doctor-thorne-v1"
  },
- "anthony-trollope-phineas-finn": {
-  "bytes": 6536079,
-  "chapters": 76,
-  "date": "2026-12-08",
-  "fingerprint": "84c4daf05d503fbd",
-  "rel": "anthony-trollope/phineas-finn",
-  "review": true,
-  "tag": "anthony-trollope-phineas-finn-v1"
- },
  "anthony-trollope-phineas-redux": {
   "bytes": 6657356,
   "chapters": 80,
@@ -52,15 +43,6 @@
   "rel": "anthony-trollope/phineas-redux",
   "review": true,
   "tag": "anthony-trollope-phineas-redux-v1"
- },
- "anthony-trollope-rachel-ray": {
-  "bytes": 3172850,
-  "chapters": 30,
-  "date": "2026-12-09",
-  "fingerprint": "8fa1af57361c912c",
-  "rel": "anthony-trollope/rachel-ray",
-  "review": true,
-  "tag": "anthony-trollope-rachel-ray-v1"
  },
  "anthony-trollope-short-fiction": {
   "bytes": 8693942,
@@ -8926,5 +8908,14 @@
   "rel": "thorstein-veblen/the-theory-of-the-leisure-class",
   "review": true,
   "tag": "thorstein-veblen-the-theory-of-the-leisure-class-v1"
+ },
+ "thucydides-history-of-the-peloponnesian-war-rich": {
+  "bytes": 4052956,
+  "chapters": 26,
+  "date": "2026-12-30",
+  "fingerprint": "777a5b291dc9d1a8",
+  "rel": "thucydides/history-of-the-peloponnesian-war",
+  "review": true,
+  "tag": "thucydides-history-of-the-peloponnesian-war-rich-v1"
  }
 }
