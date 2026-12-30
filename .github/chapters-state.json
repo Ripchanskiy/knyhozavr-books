@@ -1,13 +1,4 @@
 {
- "alexander-hamilton-john-jay-james-madison-the-fe": {
-  "bytes": 6183295,
-  "chapters": 88,
-  "date": "2026-12-02",
-  "fingerprint": "bf819e9d837859d6",
-  "rel": "book/alexander-hamilton-john-jay-james-madison-the-fe",
-  "review": true,
-  "tag": "alexander-hamilton-john-jay-james-madison-the-fe-v1"
- },
  "alexander-mackenzie-journals": {
   "bytes": 2583098,
   "chapters": 23,
@@ -8881,6 +8872,15 @@
   "rel": "sinclair-lewis/elmer-gantry",
   "review": true,
   "tag": "sinclair-lewis-elmer-gantry-v1"
+ },
+ "sinclair-lewis-main-street": {
+  "bytes": 4170643,
+  "chapters": 40,
+  "date": "2026-12-30",
+  "fingerprint": "8b4dd27eb8dcfc12",
+  "rel": "sinclair-lewis/main-street",
+  "review": true,
+  "tag": "sinclair-lewis-main-street-v1"
  },
  "solomon-northup-twelve-years-a-slave": {
   "bytes": 2111875,
