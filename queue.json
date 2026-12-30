@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "thea-von-harbou-metropolis-the-readers-library",
-   "title": "Metropolis",
-   "author": "Thea von Harbou",
-   "percent": 78
-  },
-  {
    "id": "theodore-dreiser-the-financier",
    "title": "The Financier",
    "author": "Theodore Dreiser",
-   "percent": 56
+   "percent": 75
   },
   {
    "id": "theodore-roosevelt-an-autobiography",
    "title": "An Autobiography",
    "author": "Theodore Roosevelt",
-   "percent": 36
+   "percent": 65
   },
   {
    "id": "theodore-roosevelt-through-the-brazilian-wildern",
    "title": "Through the Brazilian Wilderness",
    "author": "Theodore Roosevelt",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 47
+  },
   {
    "id": "thomas-bulfinch-bulfinchs-mythology",
    "title": "Bulfinch’s Mythology",
-   "author": "Thomas Bulfinch"
-  },
+   "author": "Thomas Bulfinch",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "thomas-de-quincey-confessions-of-an-english-opiu",
    "title": "Confessions of an English Opium-Eater",
@@ -177,8 +172,13 @@
    "id": "upton-sinclair-king-coal",
    "title": "King Coal",
    "author": "Upton Sinclair"
+  },
+  {
+   "id": "upton-sinclair-oil",
+   "title": "Oil!",
+   "author": "Upton Sinclair"
   }
  ],
- "waiting": 91,
- "generated_at": "2026-12-30T07:33:40+00:00"
+ "waiting": 90,
+ "generated_at": "2026-12-30T08:02:48+00:00"
 }
