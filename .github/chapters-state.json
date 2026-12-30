@@ -8882,14 +8882,14 @@
   "review": true,
   "tag": "sinclair-lewis-dodsworth-v1"
  },
- "walter-pater-marius-the-epicurean": {
-  "bytes": 2665715,
-  "chapters": 29,
-  "date": "2026-12-01",
-  "fingerprint": "ec6f7e4c90d3b8bc",
-  "rel": "walter-pater/marius-the-epicurean",
+ "solomon-northup-twelve-years-a-slave": {
+  "bytes": 2111875,
+  "chapters": 25,
+  "date": "2026-12-30",
+  "fingerprint": "8db9c0115f707dfb",
+  "rel": "solomon-northup/twelve-years-a-slave",
   "review": true,
-  "tag": "walter-pater-marius-the-epicurean-v1"
+  "tag": "solomon-northup-twelve-years-a-slave-v1"
  },
  "william-hope-hodgson-the-night-land": {
   "bytes": 3241202,
