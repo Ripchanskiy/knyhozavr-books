@@ -8909,6 +8909,15 @@
   "review": true,
   "tag": "thomas-paine-essays-v1"
  },
+ "thomas-paine-the-age-of-reason": {
+  "bytes": 2461753,
+  "chapters": 29,
+  "date": "2026-12-30",
+  "fingerprint": "ac168f4fe891cf9f",
+  "rel": "thomas-paine/the-age-of-reason",
+  "review": true,
+  "tag": "thomas-paine-the-age-of-reason-v1"
+ },
  "thomas-paine-the-american-crisis": {
   "bytes": 1865647,
   "chapters": 18,
