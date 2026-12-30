@@ -6,33 +6,28 @@
    "id": "thomas-hardy-short-fiction",
    "title": "Short Fiction",
    "author": "Thomas Hardy",
-   "percent": 72
+   "percent": 79
   },
   {
    "id": "thomas-hughes-tom-browns-school-days",
    "title": "Tom Brown’s School Days",
    "author": "Thomas Hughes",
-   "percent": 19
-  },
-  {
-   "id": "thomas-love-peacock-nightmare-abbey",
-   "title": "Nightmare Abbey",
-   "author": "Thomas Love Peacock",
-   "percent": 7
+   "percent": 52
   },
   {
    "id": "thomas-malory-le-morte-darthur",
    "title": "Le Morte d’Arthur",
    "author": "Thomas Malory",
+   "percent": 13
+  },
+  {
+   "id": "thomas-mann-short-fiction-various-translators",
+   "title": "Short Fiction",
+   "author": "Thomas Mann",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "thomas-mann-short-fiction-various-translators",
-   "title": "Short Fiction",
-   "author": "Thomas Mann"
-  },
   {
    "id": "thomas-paine-essays",
    "title": "Essays",
@@ -177,8 +172,13 @@
    "id": "wilkie-collins-man-and-wife",
    "title": "Man and Wife",
    "author": "Wilkie Collins"
+  },
+  {
+   "id": "wilkie-collins-no-name",
+   "title": "No Name",
+   "author": "Wilkie Collins"
   }
  ],
- "waiting": 76,
- "generated_at": "2026-12-30T16:43:10+00:00"
+ "waiting": 75,
+ "generated_at": "2026-12-30T17:11:05+00:00"
 }
