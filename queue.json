@@ -6,33 +6,28 @@
    "id": "suetonius-the-lives-of-the-caesars-j-c-rolfe",
    "title": "The Lives of the Caesars",
    "author": "Suetonius",
-   "percent": 39
-  },
-  {
-   "id": "sylvia-townsend-warner-lolly-willowes",
-   "title": "Lolly Willowes",
-   "author": "Sylvia Townsend Warner",
-   "percent": 50
+   "percent": 58
   },
   {
    "id": "tanizaki-junichiro-short-fiction-various-transla",
    "title": "Short Fiction",
    "author": "Tanizaki Jun’ichirō",
-   "percent": 40
+   "percent": 93
   },
   {
    "id": "thea-von-harbou-metropolis-the-readers-library",
    "title": "Metropolis",
    "author": "Thea von Harbou",
+   "percent": 16
+  },
+  {
+   "id": "theodore-dreiser-the-financier",
+   "title": "The Financier",
+   "author": "Theodore Dreiser",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "theodore-dreiser-the-financier",
-   "title": "The Financier",
-   "author": "Theodore Dreiser"
-  },
   {
    "id": "theodore-roosevelt-a-book-lovers-holidays-in-the",
    "title": "A Book-Lover’s Holidays in the Open",
@@ -177,8 +172,13 @@
    "id": "thorstein-veblen-the-theory-of-the-leisure-class",
    "title": "The Theory of the Leisure Class",
    "author": "Thorstein Veblen"
+  },
+  {
+   "id": "thucydides-history-of-the-peloponnesian-war-rich",
+   "title": "History of the Peloponnesian War",
+   "author": "Thucydides"
   }
  ],
- "waiting": 96,
- "generated_at": "2026-12-30T05:51:47+00:00"
+ "waiting": 95,
+ "generated_at": "2026-12-30T06:11:56+00:00"
 }
