@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T16:42:44+00:00",
+ "generated_at": "2026-12-30T17:10:37+00:00",
  "books": [
+  {
+   "id": "thomas-love-peacock-nightmare-abbey",
+   "version": 1,
+   "tag": "thomas-love-peacock-nightmare-abbey-v1",
+   "fingerprint": "f37a393a1e1fd1f9",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/thomas-love-peacock-nightmare-abbey-v1",
+   "date": "2026-12-30T17:10:37Z",
+   "title": "Жахіття в абатстві",
+   "author": "Томас Лав Пікок",
+   "original": "Thomas Love Peacock. Nightmare Abbey",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор"
+   ],
+   "source": "https://standardebooks.org/ebooks/thomas-love-peacock/nightmare-abbey",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-love-peacock-nightmare-abbey-v1/thomas-love-peacock-nightmare-abbey.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "thomas-love-peacock-nightmare-abbey.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-love-peacock-nightmare-abbey-v1/thomas-love-peacock-nightmare-abbey.uk.epub",
+     "size": 460596
+    },
+    {
+     "ext": "md",
+     "name": "thomas-love-peacock-nightmare-abbey.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-love-peacock-nightmare-abbey-v1/thomas-love-peacock-nightmare-abbey.uk.md",
+     "size": 267606
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Опублікована у 1818 році новела Пікока «Кошмарне абатство» — це м’яка сатира на тоді популярний готичний рух у літературі. Він висміює одержимості цього жанру, і більшість персонажів книги є карикатурами на відомих осіб того часу.",
+    "Молодий Сайтроп — єдиний син містера Ґлоурі, який живе в напівзруйнованому Кошмарному абатстві на його маєтку в Лінкольнширі. Містер Ґлоурі, що пережив нещасливий шлюб, схильний до депресії та похмурих думок, оточуючи себе слугами, чиї імена, як-от Рейвен, Ґрейвз і Скелет, відображають його одержимості. Його друзі також обрані з тих, хто найкраще відображає його людиноненависницькі погляди.",
+    "Сам Сайтроп вважає себе філософом з унікальним поглядом на світ, і з цією метою написав трактат під назвою «Філософський газ; або, Проєкт загального просвітлення людського розуму». Лише сім примірників цього трактату було продано, і Сайтроп мріє зустрітися з одним із покупців. Проте його пристрасті стають більш земними, коли він закохується спочатку у свою кузину Маріонетту, а потім і в таємничу жінку, яка з’являється в його квартирі та благає його про притулок, створюючи ситуацію романтичної комедії, оскільки він намагається вирішити, кого обрати.",
+    "Ці події перемежовуються з цікавими дискусіями між різноманітними гостями Кошмарного абатства, сповненими гумору, алюзій та цитат.",
+    "«Кошмарне абатство», ймовірно, найуспішніший художній твір Пікока, який допоміг йому утвердитися як важливому сатирику свого часу. Проте його сатира є легковажною, а не жорстокою, і спрямована більше на безглузді думки, ніж на висміювання конкретних осіб."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "thomas-hardy-the-woodlanders",
    "version": 1,
@@ -43447,92 +43493,6 @@
    "description": [
     "«Еґнес Ґрей», опублікований у грудні 1847 року, є дебютним романом Енн Бронте, яка писала під псевдонімом Ектон Белл. Здебільшого заснований на особистому досвіді Енн як гувернантки, роман намагається висвітлити, що передбачала робота гувернантки у 1800-х роках і які наслідки вона мала для головної героїні.",
     "Еґнес, молода й енергійна жінка, стомлена тим, що до неї ставляться як до найменшої, сповнена нестримних амбіцій, береться за роботу гувернантки в заможній і жорстокій родині Блумфілдів. Безпрецедентна й жахлива зневага, з якою до неї ставляться, робить її самотньою та ізольованою, вона сумує за родиною, хоче повернутися додому."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "anna-katharine-green-the-sword-of-damocles",
-   "version": 1,
-   "tag": "anna-katharine-green-the-sword-of-damocles-v1",
-   "fingerprint": "b8a84119273db976",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anna-katharine-green-the-sword-of-damocles-v1",
-   "date": "2026-12-08T03:52:17Z",
-   "title": "Меч Дамоклів",
-   "author": "Анна Кетрін Грін",
-   "original": "Anna Katharine Green. The Sword of Damocles",
-   "models": "MamayLM 12B, MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Детектив"
-   ],
-   "source": "https://standardebooks.org/ebooks/anna-katharine-green/the-sword-of-damocles",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-katharine-green-the-sword-of-damocles-v1/anna-katharine-green-the-sword-of-damocles.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "anna-katharine-green-the-sword-of-damocles.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-katharine-green-the-sword-of-damocles-v1/anna-katharine-green-the-sword-of-damocles.uk.epub",
-     "size": 1095550
-    },
-    {
-     "ext": "md",
-     "name": "anna-katharine-green-the-sword-of-damocles.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-katharine-green-the-sword-of-damocles-v1/anna-katharine-green-the-sword-of-damocles.uk.md",
-     "size": 1316257
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Едвард — успішний бізнесмен і президент банку, але його успіх ґрунтується на таємниці, яка переслідує його та мучить почуттям провини. Коли розкриття цієї таємниці загрожує зруйнувати життя його племінника Бертрама, він бореться з тим, як зберегти свою честь, водночас приймаючи наслідки своїх минулих рішень.",
-    "Це третя книга в серії про детектива Ґрайса Анни Кетрін Ґрін, але в цій історії детектив Ґрайс відіграє другорядну роль і не бере участі в центральній таємниці. Натомість, роман зосереджується на темах провини, каяття, спокути, милосердя і, звісно, на любовних інтересах головних героїв."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "anna-katharine-green-that-affair-next-door",
-   "version": 1,
-   "tag": "anna-katharine-green-that-affair-next-door-v1",
-   "fingerprint": "c7d96eaf9f5681de",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anna-katharine-green-that-affair-next-door-v1",
-   "date": "2026-12-07T16:01:40Z",
-   "title": "Та справа по сусідству",
-   "author": "Анна Кетрін Грін",
-   "original": "Anna Katharine Green. That Affair Next Door",
-   "models": "MamayLM 12B, MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Детектив"
-   ],
-   "source": "https://standardebooks.org/ebooks/anna-katharine-green/that-affair-next-door",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-katharine-green-that-affair-next-door-v1/anna-katharine-green-that-affair-next-door.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "anna-katharine-green-that-affair-next-door.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-katharine-green-that-affair-next-door-v1/anna-katharine-green-that-affair-next-door.uk.epub",
-     "size": 807626
-    },
-    {
-     "ext": "md",
-     "name": "anna-katharine-green-that-affair-next-door.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-katharine-green-that-affair-next-door-v1/anna-katharine-green-that-affair-next-door.uk.md",
-     "size": 970032
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Коли міс Амелія Баттерворт помічає, як пара заходить у сусідній особняк Ван Бернем, її інстинкт підказує, що щось не так. Розслідуючи, вона знаходить тіло жінки й розуміє, що натрапила на вбивство і що вона — надзвичайно важливий свідок. Але міс Баттерворт прагне бути не просто свідком, хоч і важливим, — вона вирішує розкрити злочин. Спочатку вона працює в суперництві з відомим нью-йоркським детективом Ебінізером Ґрайсом, але з поглибленням таємниці лише їхня співпраця приведе до істини.",
-    "Створивши персонажку міс Баттерворт, Анна Катерина Ґрін на тридцять років випередила появу більш відомої літньої самотньої жінки та детективки-аматорки, міс Марпл, від Агати Крісті."
    ],
    "description_lang": "uk"
   }
