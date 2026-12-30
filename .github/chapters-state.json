@@ -35,24 +35,6 @@
   "review": true,
   "tag": "anthony-trollope-doctor-thorne-v1"
  },
- "anthony-trollope-harry-heathcote-of-gangoil": {
-  "bytes": 1028971,
-  "chapters": 12,
-  "date": "2026-12-08",
-  "fingerprint": "6f5bcbe9075cc037",
-  "rel": "anthony-trollope/harry-heathcote-of-gangoil",
-  "review": true,
-  "tag": "anthony-trollope-harry-heathcote-of-gangoil-v1"
- },
- "anthony-trollope-orley-farm": {
-  "bytes": 7362278,
-  "chapters": 80,
-  "date": "2026-12-08",
-  "fingerprint": "8cd8302ca19bd3ab",
-  "rel": "anthony-trollope/orley-farm",
-  "review": true,
-  "tag": "anthony-trollope-orley-farm-v1"
- },
  "anthony-trollope-phineas-finn": {
   "bytes": 6536079,
   "chapters": 76,
@@ -8908,6 +8890,24 @@
   "rel": "thomas-paine/the-rights-of-man",
   "review": true,
   "tag": "thomas-paine-the-rights-of-man-v1"
+ },
+ "thornton-w-burgess-green-forest-stories": {
+  "bytes": 1411847,
+  "chapters": 4,
+  "date": "2026-12-30",
+  "fingerprint": "a5adbd777e948717",
+  "rel": "thornton-w-burgess/green-forest-stories",
+  "review": true,
+  "tag": "thornton-w-burgess-green-forest-stories-v1"
+ },
+ "thornton-w-burgess-green-meadow-stories": {
+  "bytes": 1465908,
+  "chapters": 4,
+  "date": "2026-12-30",
+  "fingerprint": "26965e474fc6d705",
+  "rel": "thornton-w-burgess/green-meadow-stories",
+  "review": true,
+  "tag": "thornton-w-burgess-green-meadow-stories-v1"
  },
  "thornton-wilder-the-bridge-of-san-luis-rey": {
   "bytes": 671144,
