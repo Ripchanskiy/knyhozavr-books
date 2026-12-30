@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T16:26:50+00:00",
+ "generated_at": "2026-12-30T16:41:14+00:00",
  "books": [
+  {
+   "id": "thomas-hardy-the-return-of-the-native",
+   "version": 1,
+   "tag": "thomas-hardy-the-return-of-the-native-v1",
+   "fingerprint": "c9fb4b7bef3349f8",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/thomas-hardy-the-return-of-the-native-v1",
+   "date": "2026-12-30T16:41:14Z",
+   "title": "Повернення на батьківщину",
+   "author": "Томас Гарді",
+   "original": "Thomas Hardy. The Return of the Native",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/thomas-hardy/the-return-of-the-native",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-hardy-the-return-of-the-native-v1/thomas-hardy-the-return-of-the-native.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "thomas-hardy-the-return-of-the-native.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-hardy-the-return-of-the-native-v1/thomas-hardy-the-return-of-the-native.uk.epub",
+     "size": 1279953
+    },
+    {
+     "ext": "md",
+     "name": "thomas-hardy-the-return-of-the-native.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-hardy-the-return-of-the-native-v1/thomas-hardy-the-return-of-the-native.uk.md",
+     "size": 1329629
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Повернення уродженця починається з того, що Томасін Єбрейт повертається з власного весілля, яке було зірвано через помилку в шлюбному свідоцтві. Вона мала вийти заміж за Деймона Вайлдіва, який, здається, байдужий до шлюбу і досі таємно сумує за Евстакією Вай, колишньою коханою.",
+    "Евстакія мріє про краще життя, ніж життя самотньої дівчини, яка мешкає з дідусем у сільській місцевості на південному заході Англії. Коли кузен Томасін Клайм повертається з ділової поїздки до Парижа, вона бачить у ньому людину, яка може забрати її до міста, сповненого чарівності та краси, настільки несхожого на пустку, яку вона ненавидить. Але Єбрейт має інші плани.",
+    "Спочатку Гарді задумав «Повернення уродженця» як класичну трагедію в п’яти частинах, але під час публікації в періодиці він додав шосту частину, зважаючи на публіку, яка вимагала більш задовільної кінцівки. Роман був контроверсійним на той час, оскільки порушував питання подружньої незадоволеності та невірності."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "thomas-hobbes-leviathan",
    "version": 1,
@@ -43446,49 +43490,6 @@
    "description": [
     "Коли міс Амелія Баттерворт помічає, як пара заходить у сусідній особняк Ван Бернем, її інстинкт підказує, що щось не так. Розслідуючи, вона знаходить тіло жінки й розуміє, що натрапила на вбивство і що вона — надзвичайно важливий свідок. Але міс Баттерворт прагне бути не просто свідком, хоч і важливим, — вона вирішує розкрити злочин. Спочатку вона працює в суперництві з відомим нью-йоркським детективом Ебінізером Ґрайсом, але з поглибленням таємниці лише їхня співпраця приведе до істини.",
     "Створивши персонажку міс Баттерворт, Анна Катерина Ґрін на тридцять років випередила появу більш відомої літньої самотньої жінки та детективки-аматорки, міс Марпл, від Агати Крісті."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "alexandre-dumas-the-wolf-leader-alfred-allinson",
-   "version": 2,
-   "tag": "alexandre-dumas-the-wolf-leader-alfred-allinson-v2",
-   "fingerprint": "68b0935abb139a55",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/alexandre-dumas-the-wolf-leader-alfred-allinson-v2",
-   "date": "2026-12-04T19:43:50Z",
-   "title": "Ватажок вовків",
-   "author": "Александр Дюма",
-   "original": "Alexandre Dumas. The Wolf-Leader",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Художня проза"
-   ],
-   "source": "https://standardebooks.org/ebooks/alexandre-dumas/the-wolf-leader/alfred-allinson",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexandre-dumas-the-wolf-leader-alfred-allinson-v2/alexandre-dumas-the-wolf-leader-alfred-allinson.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "alexandre-dumas-the-wolf-leader-alfred-allinson.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexandre-dumas-the-wolf-leader-alfred-allinson-v2/alexandre-dumas-the-wolf-leader-alfred-allinson.uk.epub",
-     "size": 726400
-    },
-    {
-     "ext": "md",
-     "name": "alexandre-dumas-the-wolf-leader-alfred-allinson.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/alexandre-dumas-the-wolf-leader-alfred-allinson-v2/alexandre-dumas-the-wolf-leader-alfred-allinson.uk.md",
-     "size": 781277
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Тібо, французький швець років двадцяти п’яти, має своє ремесло та можливість одружитися з Аньєлет, але він не задоволений своїм становищем у суспільстві й прагне піднятися соціальними сходами. Конфлікт із бароном де Везом призводить до невдалої спроби Тібо вполювати оленя на землях барона, але бажання Тібо несподівано здійснюються, коли чорний вовк, який ходить на задніх лапах і говорить, приносить йому оленя. Вовк пояснює, що Тібо може отримати все, чого забажає, в обмін на лише кілька волосин. Бажання, здійснені завдяки цій угоді, стають реальністю, але не зовсім так, як очікував Тібо.",
-    "«Вожак-вовк», написаний 1857 року, не вважається одним із класичних творів Дюма, але він залишається цікавим як ранній приклад літератури про перевертнів. Багато з тих тропів про перевертнів, з якими знайомі сучасні читачі, тут відсутні: радше перевертень є насамперед посланцем диявола, відправленим, щоб спокусити християн від морального життя. Зображення Дюма спирається на французьку легенду XV століття про лю-ґару: перевертня, який є водночас чаклуном і мінливим, і який володіє магічними здібностями, як-от невразливість і здатність зникати за бажанням."
    ],
    "description_lang": "uk"
   }
