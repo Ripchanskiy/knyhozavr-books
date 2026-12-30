@@ -8,15 +8,6 @@
   "review": true,
   "tag": "alexandre-dumas-the-vicomte-de-bragelonne-george-v1"
  },
- "alexandre-dumas-the-wolf-leader-alfred-allinson": {
-  "bytes": 2187492,
-  "chapters": 25,
-  "date": "2026-12-04",
-  "fingerprint": "68b0935abb139a55",
-  "rel": "alexandre-dumas/the-wolf-leader",
-  "review": true,
-  "tag": "alexandre-dumas-the-wolf-leader-alfred-allinson-v2"
- },
  "alexandre-dumas-twenty-years-after-estes-and-lau": {
   "bytes": 7176985,
   "chapters": 91,
@@ -8908,6 +8899,15 @@
   "rel": "thomas-hardy/the-mayor-of-casterbridge",
   "review": true,
   "tag": "thomas-hardy-the-mayor-of-casterbridge-v1"
+ },
+ "thomas-hardy-the-return-of-the-native": {
+  "bytes": 4005139,
+  "chapters": 50,
+  "date": "2026-12-30",
+  "fingerprint": "c9fb4b7bef3349f8",
+  "rel": "thomas-hardy/the-return-of-the-native",
+  "review": true,
+  "tag": "thomas-hardy-the-return-of-the-native-v1"
  },
  "thomas-hobbes-leviathan": {
   "bytes": 4875300,
