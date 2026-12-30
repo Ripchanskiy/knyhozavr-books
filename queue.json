@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "thomas-hardy-short-fiction",
-   "title": "Short Fiction",
-   "author": "Thomas Hardy",
-   "percent": 97
-  },
-  {
    "id": "thomas-malory-le-morte-darthur",
    "title": "Le Morte d’Arthur",
    "author": "Thomas Malory",
-   "percent": 45
+   "percent": 51
   },
   {
    "id": "thomas-mann-short-fiction-various-translators",
    "title": "Short Fiction",
    "author": "Thomas Mann",
-   "percent": 74
+   "percent": 86
   },
   {
    "id": "thomas-paine-the-age-of-reason",
    "title": "The Age of Reason",
    "author": "Thomas Paine",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 21
+  },
   {
    "id": "thomas-paine-the-american-crisis",
    "title": "The American Crisis",
-   "author": "Thomas Paine"
-  },
+   "author": "Thomas Paine",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "thomas-paine-the-rights-of-man",
    "title": "The Rights of Man",
@@ -177,8 +172,13 @@
    "id": "wilkie-collins-the-haunted-hotel",
    "title": "The Haunted Hotel",
    "author": "Wilkie Collins"
+  },
+  {
+   "id": "wilkie-collins-the-law-and-the-lady",
+   "title": "The Law and the Lady",
+   "author": "Wilkie Collins"
   }
  ],
- "waiting": 73,
- "generated_at": "2026-12-30T18:25:31+00:00"
+ "waiting": 72,
+ "generated_at": "2026-12-30T18:38:53+00:00"
 }
