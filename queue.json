@@ -6,33 +6,28 @@
    "id": "thomas-hardy-short-fiction",
    "title": "Short Fiction",
    "author": "Thomas Hardy",
-   "percent": 58
+   "percent": 68
   },
   {
    "id": "thomas-hardy-the-return-of-the-native",
    "title": "The Return of the Native",
    "author": "Thomas Hardy",
-   "percent": 70
+   "percent": 93
   },
   {
    "id": "thomas-hardy-the-woodlanders",
    "title": "The Woodlanders",
    "author": "Thomas Hardy",
-   "percent": 60
+   "percent": 89
   },
-  {
-   "id": "thomas-hobbes-leviathan",
-   "title": "Leviathan",
-   "author": "Thomas Hobbes",
-   "percent": 64
-  }
- ],
- "next": [
   {
    "id": "thomas-hughes-tom-browns-school-days",
    "title": "Tom Brown’s School Days",
-   "author": "Thomas Hughes"
-  },
+   "author": "Thomas Hughes",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "thomas-love-peacock-nightmare-abbey",
    "title": "Nightmare Abbey",
@@ -177,8 +172,13 @@
    "id": "w-r-burnett-little-caesar",
    "title": "Little Caesar",
    "author": "W. R. Burnett"
+  },
+  {
+   "id": "washington-irving-the-sketchbook-of-geoffrey-cra",
+   "title": "The Sketchbook of Geoffrey Crayon, Gent.",
+   "author": "Washington Irving"
   }
  ],
- "waiting": 79,
- "generated_at": "2026-12-30T15:46:51+00:00"
+ "waiting": 78,
+ "generated_at": "2026-12-30T16:27:21+00:00"
 }
