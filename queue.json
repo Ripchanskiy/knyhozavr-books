@@ -6,33 +6,28 @@
    "id": "theodore-dreiser-the-financier",
    "title": "The Financier",
    "author": "Theodore Dreiser",
-   "percent": 75
+   "percent": 96
   },
   {
    "id": "theodore-roosevelt-an-autobiography",
    "title": "An Autobiography",
    "author": "Theodore Roosevelt",
-   "percent": 65
-  },
-  {
-   "id": "theodore-roosevelt-through-the-brazilian-wildern",
-   "title": "Through the Brazilian Wilderness",
-   "author": "Theodore Roosevelt",
-   "percent": 47
+   "percent": 95
   },
   {
    "id": "thomas-bulfinch-bulfinchs-mythology",
    "title": "Bulfinch’s Mythology",
    "author": "Thomas Bulfinch",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 9
+  },
   {
    "id": "thomas-de-quincey-confessions-of-an-english-opiu",
    "title": "Confessions of an English Opium-Eater",
-   "author": "Thomas De Quincey"
-  },
+   "author": "Thomas De Quincey",
+   "percent": 18
+  }
+ ],
+ "next": [
   {
    "id": "thomas-de-quincey-suspiria-de-profundis",
    "title": "Suspiria de Profundis",
@@ -177,8 +172,13 @@
    "id": "upton-sinclair-oil",
    "title": "Oil!",
    "author": "Upton Sinclair"
+  },
+  {
+   "id": "upton-sinclair-the-jungle",
+   "title": "The Jungle",
+   "author": "Upton Sinclair"
   }
  ],
- "waiting": 90,
- "generated_at": "2026-12-30T08:02:48+00:00"
+ "waiting": 89,
+ "generated_at": "2026-12-30T08:34:08+00:00"
 }
