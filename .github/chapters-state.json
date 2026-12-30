@@ -1,13 +1,4 @@
 {
- "alexander-mackenzie-journals": {
-  "bytes": 2583098,
-  "chapters": 23,
-  "date": "2026-12-02",
-  "fingerprint": "b45866f4e0575b28",
-  "rel": "alexander-mackenzie/journals",
-  "review": true,
-  "tag": "alexander-mackenzie-journals-v1"
- },
  "alexandre-dumas-the-vicomte-de-bragelonne-george": {
   "bytes": 21057745,
   "chapters": 272,
@@ -8899,5 +8890,14 @@
   "rel": "stanley-g-weinbaum/short-fiction",
   "review": true,
   "tag": "stanley-g-weinbaum-short-fiction-v1"
+ },
+ "stanley-g-weinbaum-the-dark-other": {
+  "bytes": 1987983,
+  "chapters": 32,
+  "date": "2026-12-30",
+  "fingerprint": "6a351349c1f58fca",
+  "rel": "stanley-g-weinbaum/the-dark-other",
+  "review": true,
+  "tag": "stanley-g-weinbaum-the-dark-other-v1"
  }
 }
