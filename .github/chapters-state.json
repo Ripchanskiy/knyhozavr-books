@@ -17,15 +17,6 @@
   "review": true,
   "tag": "alexandre-dumas-twenty-years-after-estes-and-lau-v1"
  },
- "anne-bronte-agnes-grey": {
-  "bytes": 1897651,
-  "chapters": 25,
-  "date": "2026-12-08",
-  "fingerprint": "99c086cfa3626405",
-  "rel": "anne-bronte/agnes-grey",
-  "review": true,
-  "tag": "anne-bronte-agnes-grey-v1"
- },
  "anne-parrish-the-perennial-bachelor": {
   "bytes": 2316048,
   "chapters": 33,
@@ -8917,5 +8908,14 @@
   "rel": "thomas-love-peacock/nightmare-abbey",
   "review": true,
   "tag": "thomas-love-peacock-nightmare-abbey-v1"
+ },
+ "thomas-paine-essays": {
+  "bytes": 1096335,
+  "chapters": 8,
+  "date": "2026-12-30",
+  "fingerprint": "671d108cfca45bc0",
+  "rel": "thomas-paine/essays",
+  "review": true,
+  "tag": "thomas-paine-essays-v1"
  }
 }
