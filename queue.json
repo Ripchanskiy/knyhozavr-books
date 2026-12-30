@@ -6,33 +6,28 @@
    "id": "samuel-richardson-clarissa",
    "title": "Clarissa",
    "author": "Samuel Richardson",
-   "percent": 85
-  },
-  {
-   "id": "sinclair-lewis-babbitt",
-   "title": "Babbitt",
-   "author": "Sinclair Lewis",
-   "percent": 84
+   "percent": 88
   },
   {
    "id": "sinclair-lewis-dodsworth",
    "title": "Dodsworth",
    "author": "Sinclair Lewis",
-   "percent": 60
+   "percent": 75
   },
   {
    "id": "sinclair-lewis-elmer-gantry",
    "title": "Elmer Gantry",
    "author": "Sinclair Lewis",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 12
+  },
   {
    "id": "sinclair-lewis-main-street",
    "title": "Main Street",
-   "author": "Sinclair Lewis"
-  },
+   "author": "Sinclair Lewis",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "solomon-northup-twelve-years-a-slave",
    "title": "Twelve Years a Slave",
@@ -177,8 +172,13 @@
    "id": "thomas-hughes-tom-browns-school-days",
    "title": "Tom Brown’s School Days",
    "author": "Thomas Hughes"
+  },
+  {
+   "id": "thomas-love-peacock-nightmare-abbey",
+   "title": "Nightmare Abbey",
+   "author": "Thomas Love Peacock"
   }
  ],
- "waiting": 108,
- "generated_at": "2026-12-30T01:08:10+00:00"
+ "waiting": 107,
+ "generated_at": "2026-12-30T01:30:51+00:00"
 }
