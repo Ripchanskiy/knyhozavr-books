@@ -17,15 +17,6 @@
   "review": true,
   "tag": "alexandre-dumas-twenty-years-after-estes-and-lau-v1"
  },
- "anna-katharine-green-the-leavenworth-case": {
-  "bytes": 3126802,
-  "chapters": 40,
-  "date": "2026-12-08",
-  "fingerprint": "2e1826730aa8d577",
-  "rel": "anna-katharine-green/the-leavenworth-case",
-  "review": true,
-  "tag": "anna-katharine-green-the-leavenworth-case-v1"
- },
  "anne-bronte-agnes-grey": {
   "bytes": 1897651,
   "chapters": 25,
@@ -8908,6 +8899,15 @@
   "rel": "thomas-hobbes/leviathan",
   "review": true,
   "tag": "thomas-hobbes-leviathan-v1"
+ },
+ "thomas-hughes-tom-browns-school-days": {
+  "bytes": 2284687,
+  "chapters": 19,
+  "date": "2026-12-30",
+  "fingerprint": "3f66a06007eea5ef",
+  "rel": "thomas-hughes/tom-browns-school-days",
+  "review": true,
+  "tag": "thomas-hughes-tom-browns-school-days-v1"
  },
  "thomas-love-peacock-nightmare-abbey": {
   "bytes": 1023580,
