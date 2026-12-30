@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://knyhozavr.org/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://knyhozavr.org/join/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://knyhozavr.org/progress/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://knyhozavr.org/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://knyhozavr.org/join/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://knyhozavr.org/progress/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://knyhozavr.org/dorothy-l-sayers/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://knyhozavr.org/sinclair-lewis/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://knyhozavr.org/sigrid-undset/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://knyhozavr.org/samuel-pepys/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://knyhozavr.org/sigfrid-siwertz/</loc><lastmod>2026-12-29</lastmod></url>
@@ -446,6 +447,7 @@
   <url><loc>https://knyhozavr.org/anne-parrish/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://knyhozavr.org/anne-bronte/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://knyhozavr.org/dorothy-l-sayers/clouds-of-witness/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://knyhozavr.org/sinclair-lewis/arrowsmith/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://knyhozavr.org/sigrid-undset/the-bridal-wreath/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://knyhozavr.org/samuel-pepys/the-diary/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://knyhozavr.org/sigfrid-siwertz/downstream/</loc><lastmod>2026-12-29</lastmod></url>
@@ -1425,7 +1427,6 @@
   <url><loc>https://knyhozavr.org/aldous-huxley/those-barren-leaves/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://knyhozavr.org/william-hope-hodgson/the-night-land/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://knyhozavr.org/walter-pater/marius-the-epicurean/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://knyhozavr.org/anthony-trollope/the-warden/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://knyhozavr.org/henry-adams/the-education-of-henry-adams/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://knyhozavr.org/anthony-trollope/the-way-we-live-now/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://knyhozavr.org/earl-derr-biggers/the-house-without-a-key/</loc><lastmod>2026-12-14</lastmod></url>

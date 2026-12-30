@@ -485,15 +485,6 @@
   "review": true,
   "tag": "anthony-trollope-the-vicar-of-bullhampton-v1"
  },
- "anthony-trollope-the-warden": {
-  "bytes": 1828745,
-  "chapters": 21,
-  "date": "2026-12-01",
-  "fingerprint": "d027bff465f44f91",
-  "rel": "anthony-trollope/the-warden",
-  "review": true,
-  "tag": "anthony-trollope-the-warden-v1"
- },
  "anthony-trollope-the-way-we-live-now": {
   "bytes": 8707059,
   "chapters": 100,
@@ -8881,6 +8872,15 @@
   "rel": "sigrid-undset/the-bridal-wreath",
   "review": true,
   "tag": "sigrid-undset-the-bridal-wreath-charles-archer-j-v1"
+ },
+ "sinclair-lewis-arrowsmith": {
+  "bytes": 4169855,
+  "chapters": 41,
+  "date": "2026-12-30",
+  "fingerprint": "101876bacfa6f704",
+  "rel": "sinclair-lewis/arrowsmith",
+  "review": true,
+  "tag": "sinclair-lewis-arrowsmith-v1"
  },
  "walter-pater-marius-the-epicurean": {
   "bytes": 2665715,
