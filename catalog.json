@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T06:14:45+00:00",
+ "generated_at": "2026-12-30T06:53:38+00:00",
  "books": [
+  {
+   "id": "suetonius-the-lives-of-the-caesars-j-c-rolfe",
+   "version": 1,
+   "tag": "suetonius-the-lives-of-the-caesars-j-c-rolfe-v1",
+   "fingerprint": "f441de404a848f74",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/suetonius-the-lives-of-the-caesars-j-c-rolfe-v1",
+   "date": "2026-12-30T06:53:38Z",
+   "title": "Життя дванадцяти цезарів",
+   "author": "Светоній",
+   "original": "Suetonius. The Lives of the Caesars",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/suetonius/the-lives-of-the-caesars/j-c-rolfe",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/suetonius-the-lives-of-the-caesars-j-c-rolfe-v1/suetonius-the-lives-of-the-caesars-j-c-rolfe.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "suetonius-the-lives-of-the-caesars-j-c-rolfe.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/suetonius-the-lives-of-the-caesars-j-c-rolfe-v1/suetonius-the-lives-of-the-caesars-j-c-rolfe.uk.epub",
+     "size": 975303
+    },
+    {
+     "ext": "md",
+     "name": "suetonius-the-lives-of-the-caesars-j-c-rolfe.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/suetonius-the-lives-of-the-caesars-j-c-rolfe-v1/suetonius-the-lives-of-the-caesars-j-c-rolfe.uk.md",
+     "size": 1319321
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Светоній був римським істориком, що народився близько 69 року н. е., незабаром після смерті імператора Нерона. Ця книга, яка розповідає про життя дванадцяти римських імператорів, відомих як «Цезарі» — деяких через родинний зв’язок із Юлієм Цезарем, а інших просто як титул, — вважається найважливішою працею Светонія.",
+    "«Життя дванадцяти цезарів» — це детальний опис часто драматичного життя цих імператорів, чиї здібності та моральні якості надзвичайно різнилися: від компетентного, стабільного Августа до божевільного Калігули. Кілька з цих чоловіків загинули насильницькою смертю або від власної руки, або від убивць. Проте Светоній ретельно віддає належне там, де це потрібно, описуючи кращі вчинки та закони кожного поряд з розповіддю про злочини та аморальність, яких вони також припустилися.",
+    "Цей бурхливий період римської історії часто зображувався у художній літературі та засобах масової інформації, спираючись на праці Светонія та інших сучасних істориків. Наприклад, роман Роберта Ґрейвза «Я, Клавдій» (1934), який був екранізований BBC у 1976 році у вельми контроверсійному телесеріалі."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "tanizaki-junichiro-short-fiction-various-transla",
    "version": 1,
@@ -43441,93 +43485,6 @@
    "description": [
     "Після незвичайної місії з обміну котячою м’ятою на котячих салариків планети Саргол, Дейн Торсон та інші рядові члени екіпажу «Сонячної королеви» з жахом спостерігають, як решта їхніх товаришів таємниче захворює. Лише четверо чоловіків, що залишилися на ногах, — і, можливо, дивний вихованець капітана Губат, — можуть врятувати свій корабель від блукання в космосі назавжди, приреченого бути чумним судном.",
     "Вперше опубліковано видавництвом Gnome Press у 1956 році під ім’ям Ендрю Норт, «Чумний корабель» — це друга частина серії науково-фантастичних романів «Сонячна королева» Андре Нортон, чоловічого псевдоніма Аліси Мері Нортон."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "andre-norton-key-out-of-time",
-   "version": 1,
-   "tag": "andre-norton-key-out-of-time-v1",
-   "fingerprint": "996d40b588fb0d9d",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/andre-norton-key-out-of-time-v1",
-   "date": "2026-12-02T18:05:07Z",
-   "title": "Ключ поза часом",
-   "author": "Андре Нортон",
-   "original": "Andre Norton. Key Out of Time",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Наукова фантастика",
-    "Подорожі"
-   ],
-   "source": "https://standardebooks.org/ebooks/andre-norton/key-out-of-time",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-key-out-of-time-v1/andre-norton-key-out-of-time.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "andre-norton-key-out-of-time.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-key-out-of-time-v1/andre-norton-key-out-of-time.uk.epub",
-     "size": 669998
-    },
-    {
-     "ext": "md",
-     "name": "andre-norton-key-out-of-time.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-key-out-of-time-v1/andre-norton-key-out-of-time.uk.md",
-     "size": 557752
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Четвертий роман із серії «Торговці часом» Андре Нортон «Ключ поза часом» розповідає про Росса Мердока, Гордона Еша, Карару Трехерн та решту команди поселенців з Землі, які шукають на планеті Гаваїка сліди галактичної цивілізації.",
-    "Усі знання, які вони мали про Гаваїку перед початком дослідницької місії, були отримані зі стародавнього космічного навігаційного довідника. Проте світ, який він описував, ніде не було видно. Оточені з усіх боків мілководними морями та архіпелагами замість великих суходолів, які вони сподівалися знайти, земляни тепер повинні спробувати узгодити минуле планети з її сьогоденням. Що могло так драматично змінити планету і що сталося з розумними істотами, які колись її колонізували? Ключ до цієї таємниці десь у часі."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "anatole-france-penguin-island-a-w-evans",
-   "version": 1,
-   "tag": "anatole-france-penguin-island-a-w-evans-v1",
-   "fingerprint": "364feeafa9ca6725",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anatole-france-penguin-island-a-w-evans-v1",
-   "date": "2026-12-02T15:47:18Z",
-   "title": "Острів Пінгвінів",
-   "author": "Анатоль Франс",
-   "original": "Anatole France. Penguin Island",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Сатира"
-   ],
-   "source": "https://standardebooks.org/ebooks/anatole-france/penguin-island/a-w-evans",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anatole-france-penguin-island-a-w-evans-v1/anatole-france-penguin-island-a-w-evans.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "anatole-france-penguin-island-a-w-evans.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anatole-france-penguin-island-a-w-evans-v1/anatole-france-penguin-island-a-w-evans.uk.epub",
-     "size": 780754
-    },
-    {
-     "ext": "md",
-     "name": "anatole-france-penguin-island-a-w-evans.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anatole-france-penguin-island-a-w-evans-v1/anatole-france-penguin-island-a-w-evans.uk.md",
-     "size": 807655
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Острів пінгвінів, опублікований Анатолем Франсом 1908 року, — це комічний роман, який висміює історію Франції, від її доісторичних часів до бачення автором далекого майбутнього.",
-    "Відпливши у буремну подорож для поширення віри, короткозорий святий Маель опиняється на острові, населеному пінгвінами. Помилково прийнявши їх за людей, Маель хрестить їх, що спричиняє суперечку на Небі та вводить пінгвінячу націю в історію."
    ],
    "description_lang": "uk"
   }
