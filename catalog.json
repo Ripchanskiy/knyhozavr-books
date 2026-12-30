@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T17:10:37+00:00",
+ "generated_at": "2026-12-30T17:51:13+00:00",
  "books": [
+  {
+   "id": "thomas-hughes-tom-browns-school-days",
+   "version": 1,
+   "tag": "thomas-hughes-tom-browns-school-days-v1",
+   "fingerprint": "3f66a06007eea5ef",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/thomas-hughes-tom-browns-school-days-v1",
+   "date": "2026-12-30T17:51:12Z",
+   "title": "Шкільні дні Тома Брауна",
+   "author": "Томас Г’юз",
+   "original": "Thomas Hughes. Tom Brown’s School Days",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/thomas-hughes/tom-browns-school-days",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-hughes-tom-browns-school-days-v1/thomas-hughes-tom-browns-school-days.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "thomas-hughes-tom-browns-school-days.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-hughes-tom-browns-school-days-v1/thomas-hughes-tom-browns-school-days.uk.epub",
+     "size": 1835827
+    },
+    {
+     "ext": "md",
+     "name": "thomas-hughes-tom-browns-school-days.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-hughes-tom-browns-school-days-v1/thomas-hughes-tom-browns-school-days.uk.md",
+     "size": 996114
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Шкільні дні Тома Брауна — знакова книга вікторіанської літератури, яка занурює читачів у бурхливий світ англійських приватних шкіл-інтернатів ХІХ століття. Роман розповідає про Тома Брауна, запального та щирого хлопчика з села, який знайомиться з життям у Рагбі-скул — закладі, відомому своїми суворими традиціями та акцентом на формуванні характеру. Через призму погляду Тома історія досліджує виклики підліткового віку — знущання, вірність і моральне зростання — на тлі шкільної культури, визначеної реформаторським впливом її реального директора, доктора Томаса Арнольда.",
+    "Томас Г’юз, юрист і суспільний реформатор, черпав натхнення з власного досвіду навчання в Рагбі під керівництвом доктора Арнольда, чиї прогресивні методи були спрямовані на виховання в учнів як інтелектуальної суворості, так і моральної стійкості. Зображення шкільного життя в романі — з його крикетними матчами, богослужіннями в каплиці та сутичками між задираками й слабшими — полонило уяву вікторіанської епохи.",
+    "Твір Г’юза одразу став класикою, відзначеною за свою автентичність і моральну щирість. Окрім літературної спадщини, роман відображає ідеали епохи щодо мужності, обов’язку та соціальних реформ, пропонуючи розуміння того, як вікторіанське суспільство прагнуло підготувати молодих чоловіків до лідерства в імперії, що розширювалася."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "thomas-love-peacock-nightmare-abbey",
    "version": 1,
@@ -43406,50 +43450,6 @@
    "description": [
     "Родина Кемпіонів із Делаверу живе заможно, навіть після раптової, несподіваної смерті патріарха. Коли в родині народжується первісток, Віктор, його обожнює мати та три сестри. Але з плином днів, що перетворюються на десятиліття, відданість родини Вікторові та їхні сподівання, що він стане ключем до їхнього входження у вище товариство Золотої доби, позбавляють їх самих шансу на щастя. Віктор виростає в чоловіка, сповненого чарівності та соціальних перспектив, але без справжньої наполегливості, марнуючи можливості та стосунки, залишаючись незаперечним центром родини. Зрештою, Кемпіони змушені зіткнутися з наслідками життя, організованого навколо можливостей, а не здійснення.",
     "«Вічний холостяк» — найвідоміший роман Енн Перріш. У 1925 році він отримав премію Harper Novel Prize і ввійшов до десятки найпопулярніших книг року."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "anna-katharine-green-the-leavenworth-case",
-   "version": 1,
-   "tag": "anna-katharine-green-the-leavenworth-case-v1",
-   "fingerprint": "2e1826730aa8d577",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anna-katharine-green-the-leavenworth-case-v1",
-   "date": "2026-12-08T08:36:04Z",
-   "title": "Справа Лівенворта",
-   "author": "Анна Кетрін Грін",
-   "original": "Anna Katharine Green. The Leavenworth Case",
-   "models": "MamayLM 12B, MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Детектив"
-   ],
-   "source": "https://standardebooks.org/ebooks/anna-katharine-green/the-leavenworth-case",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-katharine-green-the-leavenworth-case-v1/anna-katharine-green-the-leavenworth-case.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "anna-katharine-green-the-leavenworth-case.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-katharine-green-the-leavenworth-case-v1/anna-katharine-green-the-leavenworth-case.uk.epub",
-     "size": 870230
-    },
-    {
-     "ext": "md",
-     "name": "anna-katharine-green-the-leavenworth-case.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anna-katharine-green-the-leavenworth-case-v1/anna-katharine-green-the-leavenworth-case.uk.md",
-     "size": 1043312
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Гораціо Лівенворт, заможний і овдовілий філантроп, виховує двох своїх прекрасних племінниць-сиріт, Мері та Елеонору. Одна з кузин, Мері, є його призначеною спадкоємицею. Коли містера Лівенворта вбивають за таємничих обставин, молодого адвоката викликають, щоб підтримати засмучених кузин. На судовому розслідуванні стає зрозуміло, що злочинець може бути лише членом родини, але не знаходять жодних доказів, які б викрили когось. У міру того, як детектив, що веде розслідування, копає глибше, адвокат, містер Реймонд, дедалі більше втягується в цю справу.",
-    "«Справа Лівенворта» — перший роман Анни Кетрін Ґрін, який швидко став бестселером. Серед перших жінок, які почали писати детективні романи, Ґрін здобула репутацію завдяки майстерному володінню юридичними деталями, що сприяло широкому визнанню цього твору. «Чи я читав «Справу Лівенворта»?» — написав Вілкі Коллінз американському видавцеві Ґрін. — «Я прочитав її на одному подиху».",
-    "«Справа Лівенворта» також примітна тим, що започаткувала кар’єру персонажа Ебенезера Ґрайса, одного з перших детективів, які з’являються в серії романів, за кілька років до його більш відомого англійського колеги Шерлока Холмса. Він з’являється у дюжині пізніших детективних романів Ґрін."
    ],
    "description_lang": "uk"
   },
