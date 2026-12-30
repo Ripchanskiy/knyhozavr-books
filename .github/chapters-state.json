@@ -35,15 +35,6 @@
   "review": true,
   "tag": "anthony-trollope-doctor-thorne-v1"
  },
- "anthony-trollope-dr-wortles-school": {
-  "bytes": 1951875,
-  "chapters": 24,
-  "date": "2026-12-08",
-  "fingerprint": "f99fbe44401eec7a",
-  "rel": "anthony-trollope/dr-wortles-school",
-  "review": true,
-  "tag": "anthony-trollope-dr-wortles-school-v1"
- },
  "anthony-trollope-framley-parsonage": {
   "bytes": 4817936,
   "chapters": 48,
@@ -8872,6 +8863,15 @@
   "rel": "thomas-love-peacock/nightmare-abbey",
   "review": true,
   "tag": "thomas-love-peacock-nightmare-abbey-v1"
+ },
+ "thomas-malory-le-morte-darthur": {
+  "bytes": 22248461,
+  "chapters": 508,
+  "date": "2026-12-30",
+  "fingerprint": "f6825f3ab04af3f6",
+  "rel": "thomas-malory/le-morte-darthur",
+  "review": true,
+  "tag": "thomas-malory-le-morte-darthur-v1"
  },
  "thomas-mann-short-fiction-various-translators": {
   "bytes": 3238047,
