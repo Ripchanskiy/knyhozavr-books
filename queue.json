@@ -6,25 +6,25 @@
    "id": "thomas-bulfinch-bulfinchs-mythology",
    "title": "Bulfinch’s Mythology",
    "author": "Thomas Bulfinch",
-   "percent": 74
+   "percent": 93
   },
   {
    "id": "thomas-hardy-short-fiction",
    "title": "Short Fiction",
    "author": "Thomas Hardy",
-   "percent": 5
+   "percent": 21
   },
   {
    "id": "thomas-hardy-tess-of-the-durbervilles",
    "title": "Tess of the d’Urbervilles",
    "author": "Thomas Hardy",
-   "percent": 13
+   "percent": 48
   },
   {
    "id": "thomas-hardy-the-mayor-of-casterbridge",
    "title": "The Mayor of Casterbridge",
    "author": "Thomas Hardy",
-   "percent": 1
+   "percent": 48
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 82,
- "generated_at": "2026-12-30T12:15:47+00:00"
+ "generated_at": "2026-12-30T13:16:47+00:00"
 }
