@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T16:41:14+00:00",
+ "generated_at": "2026-12-30T16:42:44+00:00",
  "books": [
+  {
+   "id": "thomas-hardy-the-woodlanders",
+   "version": 1,
+   "tag": "thomas-hardy-the-woodlanders-v1",
+   "fingerprint": "a56968b708db95de",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/thomas-hardy-the-woodlanders-v1",
+   "date": "2026-12-30T16:42:44Z",
+   "title": "Лісовики",
+   "author": "Томас Гарді",
+   "original": "Thomas Hardy. The Woodlanders",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/thomas-hardy/the-woodlanders",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-hardy-the-woodlanders-v1/thomas-hardy-the-woodlanders.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "thomas-hardy-the-woodlanders.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-hardy-the-woodlanders-v1/thomas-hardy-the-woodlanders.uk.epub",
+     "size": 979333
+    },
+    {
+     "ext": "md",
+     "name": "thomas-hardy-the-woodlanders.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-hardy-the-woodlanders-v1/thomas-hardy-the-woodlanders.uk.md",
+     "size": 1289010
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Грейс Мелбері, дочка заможного місцевого торговця деревиною, завдяки багаторічній дорогій освіті піднялася над своєю родиною. Повернувшись додому, вона опиняється між любов’ю до свого друга дитинства Джайлза Вінтерборна та чарівністю загадкового доктора Фітцпірса. Джайлз та Едгар також мають своїх прихильниць, а тлом для їхньої історії слугують ідилічні пасовища та ліси імпресіоністичного південного заходу Англії.",
+    "Роман «Лісоруби» було замовлено журналом Macmillan’s Magazine у 1884 році, він публікувався частинами, а згодом вийшов окремою книгою в 1887-му. Теми невірності та не зовсім щасливого шлюбу були незвичними для того часу й викликали обурення з боку активістів, але після виходу роман одразу здобув визнання критиків. Томас Гарді пізніше вважав його своїм найулюбленішим твором, і він залишається популярним як роман, так і в численних театральних, оперних та кіноадаптаціях."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "thomas-hardy-the-return-of-the-native",
    "version": 1,
