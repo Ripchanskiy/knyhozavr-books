@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T08:02:25+00:00",
+ "generated_at": "2026-12-30T08:33:45+00:00",
  "books": [
+  {
+   "id": "theodore-roosevelt-through-the-brazilian-wildern",
+   "version": 1,
+   "tag": "theodore-roosevelt-through-the-brazilian-wildern-v1",
+   "fingerprint": "692799769762bcde",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/theodore-roosevelt-through-the-brazilian-wildern-v1",
+   "date": "2026-12-30T08:33:45Z",
+   "title": "Крізь бразильські хащі",
+   "author": "Теодор Рузвельт",
+   "original": "Theodore Roosevelt. Through the Brazilian Wilderness",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/theodore-roosevelt/through-the-brazilian-wilderness",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/theodore-roosevelt-through-the-brazilian-wildern-v1/theodore-roosevelt-through-the-brazilian-wildern.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "theodore-roosevelt-through-the-brazilian-wildern.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/theodore-roosevelt-through-the-brazilian-wildern-v1/theodore-roosevelt-through-the-brazilian-wildern.uk.epub",
+     "size": 15937782
+    },
+    {
+     "ext": "md",
+     "name": "theodore-roosevelt-through-the-brazilian-wildern.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/theodore-roosevelt-through-the-brazilian-wildern-v1/theodore-roosevelt-through-the-brazilian-wildern.uk.md",
+     "size": 1152718
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Після того, як йому не вдалося виграти третій термін на виборах 1912 року, колишній президент США Теодор Рузвельт запланував поїздку з лекціями до Аргентини та Бразилії, а також круїз вгору по Амазонці. Уряд Бразилії запропонував Рузвельту приєднатися до знаменитого бразильського дослідника Кандіду Рондона в експедиції вниз по нещодавно відкритій Річці Сумнівів. Рузвельт прийняв запрошення і разом зі своїм сином Кермітом прибув до річки з Рондоном 27 лютого 1914 року. З самого початку експедиція була сповнена труднощів, зокрема хвороб, нестачі провізії та ворожості з боку місцевих племен. Рузвельт ледь не помер від зараненої рани.",
+    "Ця книга — його розповідь про експедицію, яка, попри всі проблеми, зуміла нанести на карту частини річки та відкрити кілька раніше невідомих видів тварин і рослин. Річка Сумнівів тепер називається Ріо-Рузвельт."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "thea-von-harbou-metropolis-the-readers-library",
    "version": 1,
@@ -43441,50 +43484,6 @@
    "description": [
     "На недослідженому джунглевому світі Джумала колишній пілот, а нині гід сафарі Рас Г’юм замишляє отримати винагороду за пошук зниклого спадкоємця величезного статку. Офіціанта з місцевого забігайлівки обробляють, щоб він повірив, ніби він і є той зниклий спадкоємець, але невдовзі він починає сумніватися у власних спогадах.",
     "Це самостійна історія, яка вперше була опублікована 1961 року як частина подвійного видання у м’якій обкладинці від Ace Books разом зі скороченою версією «Володаря звірів», а згодом 1968 року — у парі з коротким романом «Планета вуду», обидва твори Андре Нортон."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "andre-norton-star-born",
-   "version": 1,
-   "tag": "andre-norton-star-born-v1",
-   "fingerprint": "ab412fff8fa06475",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/andre-norton-star-born-v1",
-   "date": "2026-12-02T22:34:22Z",
-   "title": "Зірконароджені",
-   "author": "Андре Нортон",
-   "original": "Andre Norton. Star Born",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Наукова фантастика"
-   ],
-   "source": "https://standardebooks.org/ebooks/andre-norton/star-born",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-star-born-v1/andre-norton-star-born.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "andre-norton-star-born.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-star-born-v1/andre-norton-star-born.uk.epub",
-     "size": 717380
-    },
-    {
-     "ext": "md",
-     "name": "andre-norton-star-born.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-star-born-v1/andre-norton-star-born.uk.md",
-     "size": 603249
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Це продовження роману «Зорі наші!» вперше було опубліковане 1957 року видавництвом World Publishing Company. Воно продовжує історію людей, які втекли з антиінтелектуальної Землі та заснували колонію на Астрі, планеті на іншому кінці галактики. На Астрі є яскрава, розумна раса, а також руїни набагато давнішої цивілізації.",
-    "Нортон переплітає дві історії, чергуючи точки зору з кожним розділом. Ми стежимо за колоністом у четвертому поколінні, а також за механіком-пілотом, який нещодавно прибув на Астру як член дослідницької місії з Землі, що знову відродилася.",
-    "Кожен з них вирушає у подорож відкриттів і опиняється в союзі з протилежними сторонами триваючої війни між двома розумними корінними видами."
    ],
    "description_lang": "uk"
   }
