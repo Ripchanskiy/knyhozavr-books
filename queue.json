@@ -6,7 +6,7 @@
    "id": "thomas-bulfinch-bulfinchs-mythology",
    "title": "Bulfinch’s Mythology",
    "author": "Thomas Bulfinch",
-   "percent": 67
+   "percent": 68
   },
   {
    "id": "thomas-hardy-jude-the-obscure",
@@ -24,7 +24,7 @@
    "id": "thomas-hardy-tess-of-the-durbervilles",
    "title": "Tess of the d’Urbervilles",
    "author": "Thomas Hardy",
-   "percent": 0
+   "percent": 1
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 83,
- "generated_at": "2026-12-30T11:54:38+00:00"
+ "generated_at": "2026-12-30T11:55:22+00:00"
 }
