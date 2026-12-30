@@ -6,33 +6,28 @@
    "id": "thomas-bulfinch-bulfinchs-mythology",
    "title": "Bulfinch’s Mythology",
    "author": "Thomas Bulfinch",
-   "percent": 68
-  },
-  {
-   "id": "thomas-hardy-jude-the-obscure",
-   "title": "Jude the Obscure",
-   "author": "Thomas Hardy",
-   "percent": 89
+   "percent": 74
   },
   {
    "id": "thomas-hardy-short-fiction",
    "title": "Short Fiction",
    "author": "Thomas Hardy",
-   "percent": 0
+   "percent": 5
   },
   {
    "id": "thomas-hardy-tess-of-the-durbervilles",
    "title": "Tess of the d’Urbervilles",
    "author": "Thomas Hardy",
+   "percent": 13
+  },
+  {
+   "id": "thomas-hardy-the-mayor-of-casterbridge",
+   "title": "The Mayor of Casterbridge",
+   "author": "Thomas Hardy",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "thomas-hardy-the-mayor-of-casterbridge",
-   "title": "The Mayor of Casterbridge",
-   "author": "Thomas Hardy"
-  },
   {
    "id": "thomas-hardy-the-return-of-the-native",
    "title": "The Return of the Native",
@@ -177,8 +172,13 @@
    "id": "w-e-b-du-bois-the-souls-of-black-folk",
    "title": "The Souls of Black Folk",
    "author": "W. E. B. Du Bois"
+  },
+  {
+   "id": "w-h-davies-the-autobiography-of-a-super-tramp",
+   "title": "The Autobiography of a Super-Tramp",
+   "author": "W. H. Davies"
   }
  ],
- "waiting": 83,
- "generated_at": "2026-12-30T11:55:22+00:00"
+ "waiting": 82,
+ "generated_at": "2026-12-30T12:15:47+00:00"
 }
