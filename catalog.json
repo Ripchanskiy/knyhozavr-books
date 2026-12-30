@@ -1,7 +1,48 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T17:51:13+00:00",
+ "generated_at": "2026-12-30T18:25:06+00:00",
  "books": [
+  {
+   "id": "thomas-paine-essays",
+   "version": 1,
+   "tag": "thomas-paine-essays-v1",
+   "fingerprint": "671d108cfca45bc0",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/thomas-paine-essays-v1",
+   "date": "2026-12-30T18:25:06Z",
+   "title": "Есеї",
+   "author": "Томас Пейн",
+   "original": "Thomas Paine. Essays",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [],
+   "source": "https://standardebooks.org/ebooks/thomas-paine/essays",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-paine-essays-v1/thomas-paine-essays.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "thomas-paine-essays.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-paine-essays-v1/thomas-paine-essays.uk.epub",
+     "size": 449350
+    },
+    {
+     "ext": "md",
+     "name": "thomas-paine-essays.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-paine-essays-v1/thomas-paine-essays.uk.md",
+     "size": 510586
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Томас Пейн був американським політичним коментатором та активістом в останній чверті вісімнадцятого століття. Його твори охоплювали широкий спектр тем, але були зосереджені на його основних переконаннях у республіканізмі та невід’ємних правах людей. Рання його брошура «Здоровий глузд» була написана невдовзі після його прибуття до Америки з Великої Британії; з акцентом на лиха колоніалізму та коливання короля між раціональною дискусією й праведним обуренням, її вважають одним із головних каталізаторів Американської революції. Пізніші роботи намагалися виправити помилки, які він бачив у французькому уряді після революції, — написані з досвіду після його обрання до Французького Національного конвенту, — і навіть запропонували розрахований план універсального базового доходу, що фінансувався б за рахунок податку на спадщину.",
+    "У цій збірці представлені його есе та памфлети, написані між 1776 і 1797 роками, зокрема згаданий вище «Здоровий глузд» та інші впливові твори, як-от «Республіканська прокламація» і «Декларація прав»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "thomas-hughes-tom-browns-school-days",
    "version": 1,
@@ -43450,49 +43491,6 @@
    "description": [
     "Родина Кемпіонів із Делаверу живе заможно, навіть після раптової, несподіваної смерті патріарха. Коли в родині народжується первісток, Віктор, його обожнює мати та три сестри. Але з плином днів, що перетворюються на десятиліття, відданість родини Вікторові та їхні сподівання, що він стане ключем до їхнього входження у вище товариство Золотої доби, позбавляють їх самих шансу на щастя. Віктор виростає в чоловіка, сповненого чарівності та соціальних перспектив, але без справжньої наполегливості, марнуючи можливості та стосунки, залишаючись незаперечним центром родини. Зрештою, Кемпіони змушені зіткнутися з наслідками життя, організованого навколо можливостей, а не здійснення.",
     "«Вічний холостяк» — найвідоміший роман Енн Перріш. У 1925 році він отримав премію Harper Novel Prize і ввійшов до десятки найпопулярніших книг року."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "anne-bronte-agnes-grey",
-   "version": 1,
-   "tag": "anne-bronte-agnes-grey-v1",
-   "fingerprint": "99c086cfa3626405",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anne-bronte-agnes-grey-v1",
-   "date": "2026-12-08T06:58:39Z",
-   "title": "Аґнес Ґрей",
-   "author": "Енн Бронте",
-   "original": "Anne Brontë. Agnes Grey",
-   "models": "MamayLM 12B, MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Мемуари"
-   ],
-   "source": "https://standardebooks.org/ebooks/anne-bronte/agnes-grey",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anne-bronte-agnes-grey-v1/anne-bronte-agnes-grey.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "anne-bronte-agnes-grey.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anne-bronte-agnes-grey-v1/anne-bronte-agnes-grey.uk.epub",
-     "size": 698798
-    },
-    {
-     "ext": "md",
-     "name": "anne-bronte-agnes-grey.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anne-bronte-agnes-grey-v1/anne-bronte-agnes-grey.uk.md",
-     "size": 652107
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "«Еґнес Ґрей», опублікований у грудні 1847 року, є дебютним романом Енн Бронте, яка писала під псевдонімом Ектон Белл. Здебільшого заснований на особистому досвіді Енн як гувернантки, роман намагається висвітлити, що передбачала робота гувернантки у 1800-х роках і які наслідки вона мала для головної героїні.",
-    "Еґнес, молода й енергійна жінка, стомлена тим, що до неї ставляться як до найменшої, сповнена нестримних амбіцій, береться за роботу гувернантки в заможній і жорстокій родині Блумфілдів. Безпрецедентна й жахлива зневага, з якою до неї ставляться, робить її самотньою та ізольованою, вона сумує за родиною, хоче повернутися додому."
    ],
    "description_lang": "uk"
   }
