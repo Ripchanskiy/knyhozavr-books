@@ -8891,6 +8891,15 @@
   "review": true,
   "tag": "thea-von-harbou-metropolis-the-readers-library-v1"
  },
+ "theodore-dreiser-the-financier": {
+  "bytes": 5183344,
+  "chapters": 61,
+  "date": "2026-12-30",
+  "fingerprint": "17267b5fa9894501",
+  "rel": "theodore-dreiser/the-financier",
+  "review": true,
+  "tag": "theodore-dreiser-the-financier-v1"
+ },
  "theodore-roosevelt-a-book-lovers-holidays-in-the": {
   "bytes": 1821273,
   "chapters": 15,
@@ -8926,5 +8935,14 @@
   "rel": "theodore-roosevelt/through-the-brazilian-wilderness",
   "review": true,
   "tag": "theodore-roosevelt-through-the-brazilian-wildern-v1"
+ },
+ "thomas-de-quincey-confessions-of-an-english-opiu": {
+  "bytes": 765223,
+  "chapters": 5,
+  "date": "2026-12-30",
+  "fingerprint": "09aad342aaf9d800",
+  "rel": "thomas-de-quincey/confessions-of-an-english-opium-eater",
+  "review": true,
+  "tag": "thomas-de-quincey-confessions-of-an-english-opiu-v1"
  }
 }
