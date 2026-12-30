@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "samuel-richardson-clarissa",
-   "title": "Clarissa",
-   "author": "Samuel Richardson",
-   "percent": 97
-  },
-  {
    "id": "sinclair-lewis-elmer-gantry",
    "title": "Elmer Gantry",
    "author": "Sinclair Lewis",
-   "percent": 58
+   "percent": 70
   },
   {
    "id": "sinclair-lewis-main-street",
    "title": "Main Street",
    "author": "Sinclair Lewis",
-   "percent": 47
+   "percent": 59
   },
   {
    "id": "stanley-g-weinbaum-short-fiction",
    "title": "Short Fiction",
    "author": "Stanley G. Weinbaum",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 40
+  },
   {
    "id": "stanley-g-weinbaum-the-dark-other",
    "title": "The Dark Other",
-   "author": "Stanley G. Weinbaum"
-  },
+   "author": "Stanley G. Weinbaum",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "stella-benson-the-faraway-bride",
    "title": "The Faraway Bride",
@@ -177,8 +172,13 @@
    "id": "thomas-mann-short-fiction-various-translators",
    "title": "Short Fiction",
    "author": "Thomas Mann"
+  },
+  {
+   "id": "thomas-paine-essays",
+   "title": "Essays",
+   "author": "Thomas Paine"
   }
  ],
- "waiting": 105,
- "generated_at": "2026-12-30T03:01:08+00:00"
+ "waiting": 104,
+ "generated_at": "2026-12-30T03:24:26+00:00"
 }
