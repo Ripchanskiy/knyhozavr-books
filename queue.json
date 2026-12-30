@@ -6,33 +6,28 @@
    "id": "thomas-wolfe-look-homeward-angel",
    "title": "Look Homeward, Angel",
    "author": "Thomas Wolfe",
-   "percent": 64
-  },
-  {
-   "id": "tom-godwin-the-survivors",
-   "title": "The Survivors",
-   "author": "Tom Godwin",
-   "percent": 83
+   "percent": 87
   },
   {
    "id": "ulysses-s-grant-personal-memoirs-of-ulysses-s-gr",
    "title": "Personal Memoirs of Ulysses S. Grant",
    "author": "Ulysses S. Grant",
-   "percent": 6
+   "percent": 39
   },
   {
    "id": "upton-sinclair-king-coal",
    "title": "King Coal",
    "author": "Upton Sinclair",
-   "percent": 0
-  }
- ],
- "next": [
+   "percent": 42
+  },
   {
    "id": "upton-sinclair-oil",
    "title": "Oil!",
-   "author": "Upton Sinclair"
-  },
+   "author": "Upton Sinclair",
+   "percent": 35
+  }
+ ],
+ "next": [
   {
    "id": "upton-sinclair-the-jungle",
    "title": "The Jungle",
@@ -177,8 +172,13 @@
    "id": "william-dean-howells-a-hazard-of-new-fortunes",
    "title": "A Hazard of New Fortunes",
    "author": "William Dean Howells"
+  },
+  {
+   "id": "william-dean-howells-indian-summer",
+   "title": "Indian Summer",
+   "author": "William Dean Howells"
   }
  ],
- "waiting": 61,
- "generated_at": "2026-12-30T22:27:39+00:00"
+ "waiting": 60,
+ "generated_at": "2026-12-30T23:32:02+00:00"
 }
