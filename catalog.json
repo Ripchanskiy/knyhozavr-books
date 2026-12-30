@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T12:15:14+00:00",
+ "generated_at": "2026-12-30T13:40:01+00:00",
  "books": [
+  {
+   "id": "thomas-bulfinch-bulfinchs-mythology",
+   "version": 1,
+   "tag": "thomas-bulfinch-bulfinchs-mythology-v1",
+   "fingerprint": "996773d53252335e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/thomas-bulfinch-bulfinchs-mythology-v1",
+   "date": "2026-12-30T13:40:00Z",
+   "title": "Міфологія Булфінча",
+   "author": "Томас Булфінч",
+   "original": "Thomas Bulfinch. Bulfinch’s Mythology",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/thomas-bulfinch/bulfinchs-mythology",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-bulfinch-bulfinchs-mythology-v1/thomas-bulfinch-bulfinchs-mythology.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "thomas-bulfinch-bulfinchs-mythology.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-bulfinch-bulfinchs-mythology-v1/thomas-bulfinch-bulfinchs-mythology.uk.epub",
+     "size": 1843165
+    },
+    {
+     "ext": "md",
+     "name": "thomas-bulfinch-bulfinchs-mythology.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thomas-bulfinch-bulfinchs-mythology-v1/thomas-bulfinch-bulfinchs-mythology.uk.md",
+     "size": 3101672
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Томас Булфінч був американським банкіром і знавцем латини. «Міфологія» Булфінча — це посмертна компіляція трьох томів, виданих Булфінчем за його життя, які мали на меті познайомити широкого читача з міфами та легендами західної цивілізації, представляючи їх простою прозою з випадковими коментарями автора. Булфінч також включає багато цитат, що показують, як ці історії обробляли поети та драматурги пізніших років.",
+    "Три оригінальні томи — «Епоха байки» (1855), що переважно стосується грецької та римської міфології, але також торкається міфології інших культур, таких як індійська, єгипетська та скандинавська; «Епоха лицарства» (1858), що розповідає про легенди про короля Артура, Святий Грааль та «Мабіногіон»; і «Легенди про Карла Великого» (1863), що розповідають про фантастичні легенди навколо Карла Великого та його «паладинів», таких як Роланд, Олівер і Рожеро.",
+    "Зібраний том під назвою «Міфологія» Булфінча швидко здобув велику популярність, і, за деякими даними, є однією з найпопулярніших книг, коли-небудь виданих у Сполучених Штатах."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "thomas-hardy-jude-the-obscure",
    "version": 1,
@@ -43443,49 +43487,6 @@
     "«Таємниці Удольфо» — четвертий роман Анни Редкліф, уперше опублікований у чотирьох томах 1794 року. Це типовий готичний роман: дія відбувається у великому замку, де нібито відбуваються надприродні події, жорстокий і хитрий лиходій протистоїть молодій, доброчесній героїні, яка зазнає великого жаху в руках свого супротивника.",
     "Емілі Сент-Обер, головна героїня роману, втрачає батьків і потрапляє під опіку тітки, яка несвідомо наражає її на велику небезпеку. Емілі мусить перехитрити графа Монтоні, чоловіка її покійного опікуна, жорстокого і маніпулятивного чоловіка, який намагається обманом і примусом змусити її підкоритися. Надія повернутися додому у Францію та возз’єднатися зі своїм коханим Валанкуром дає їй сили протистояти підступам графа.",
     "Роман був пародійований Джейн Остін у «Нортенґерському абатстві», де головна героїня цього твору проводить паралелі між «Удольфо» та людьми, які її оточують."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "ann-radcliffe-a-sicilian-romance",
-   "version": 1,
-   "tag": "ann-radcliffe-a-sicilian-romance-v1",
-   "fingerprint": "321ebab8ffa89400",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ann-radcliffe-a-sicilian-romance-v1",
-   "date": "2026-12-03T05:28:50Z",
-   "title": "Сицилійський роман",
-   "author": "Енн Редкліф",
-   "original": "Ann Radcliffe. A Sicilian Romance",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Художня проза"
-   ],
-   "source": "https://standardebooks.org/ebooks/ann-radcliffe/a-sicilian-romance",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ann-radcliffe-a-sicilian-romance-v1/ann-radcliffe-a-sicilian-romance.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "ann-radcliffe-a-sicilian-romance.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ann-radcliffe-a-sicilian-romance-v1/ann-radcliffe-a-sicilian-romance.uk.epub",
-     "size": 638943
-    },
-    {
-     "ext": "md",
-     "name": "ann-radcliffe-a-sicilian-romance.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ann-radcliffe-a-sicilian-romance-v1/ann-radcliffe-a-sicilian-romance.uk.md",
-     "size": 654077
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Сицилійський роман починається, коли туристка зустрічає місцевого ченця біля похилених руїн замку Мацціні. Чернець запрошує її до монастиря, щоб показати рукопис, який розповідає про таємничі події, що відбувалися сотні років тому в колись величному замку. Рукопис оповідає про долю двох сестер, Юлії та Емілії Мацціні, які після повернення їхнього тиранічного батька стають свідками надприродних явищ навколо занедбаного південного крила замку.",
-    "Незважаючи на те, що Горас Волпол, здавалося, «винайшов» цей жанр у «Замку Отранто», Редкліф вважалася найвидатнішим автором готичного літературного стилю більшістю критиків і літературних істориків початку XIX століття. «Сицилійський роман» було вперше опубліковано анонімно в 1790 році, ставши її другою виданою працею."
    ],
    "description_lang": "uk"
   }
