@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T06:53:38+00:00",
+ "generated_at": "2026-12-30T06:56:34+00:00",
  "books": [
+  {
+   "id": "theodore-roosevelt-a-book-lovers-holidays-in-the",
+   "version": 1,
+   "tag": "theodore-roosevelt-a-book-lovers-holidays-in-the-v1",
+   "fingerprint": "0ca91c8658de21b7",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/theodore-roosevelt-a-book-lovers-holidays-in-the-v1",
+   "date": "2026-12-30T06:56:33Z",
+   "title": "Книголюбські канікули на природі",
+   "author": "Теодор Рузвельт",
+   "original": "Theodore Roosevelt. A Book-Lover’s Holidays in the Open",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/theodore-roosevelt/a-book-lovers-holidays-in-the-open",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/theodore-roosevelt-a-book-lovers-holidays-in-the-v1/theodore-roosevelt-a-book-lovers-holidays-in-the.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "theodore-roosevelt-a-book-lovers-holidays-in-the.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/theodore-roosevelt-a-book-lovers-holidays-in-the-v1/theodore-roosevelt-a-book-lovers-holidays-in-the.uk.epub",
+     "size": 1996612
+    },
+    {
+     "ext": "md",
+     "name": "theodore-roosevelt-a-book-lovers-holidays-in-the.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/theodore-roosevelt-a-book-lovers-holidays-in-the-v1/theodore-roosevelt-a-book-lovers-holidays-in-the.uk.md",
+     "size": 815991
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Відпустка книголюба на природі — це дорожній нарис, написаний колишнім президентом США Теодором Рузвельтом про його експедиції Америкою після завершення президентського терміну на початку двадцятого століття. У ньому Рузвельт запрошує читачів на полювання на пуму в Гранд-Каньйоні, через Анди та Північну Патагонію, до заповідника птахів на річці Міссісіпі та на танець змій у племені хопі, а також до інших екзотичних і прекрасних місць.",
+    "Рузвельт поєднує свою любов до читання та літератури з цими пригодами, даючи читачам змогу зазирнути в ті книжки, які він узяв би з собою в подорожі на природі."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "suetonius-the-lives-of-the-caesars-j-c-rolfe",
    "version": 1,
