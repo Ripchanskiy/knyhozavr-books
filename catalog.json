@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T05:13:20+00:00",
+ "generated_at": "2026-12-30T05:33:09+00:00",
  "books": [
+  {
+   "id": "stella-benson-the-faraway-bride",
+   "version": 1,
+   "tag": "stella-benson-the-faraway-bride-v1",
+   "fingerprint": "f5c1721a4d0282ae",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/stella-benson-the-faraway-bride-v1",
+   "date": "2026-12-30T05:33:09Z",
+   "title": "Далека наречена",
+   "author": "Стелла Бенсон",
+   "original": "Stella Benson. The Faraway Bride",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Релігія"
+   ],
+   "source": "https://standardebooks.org/ebooks/stella-benson/the-faraway-bride",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/stella-benson-the-faraway-bride-v1/stella-benson-the-faraway-bride.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "stella-benson-the-faraway-bride.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/stella-benson-the-faraway-bride-v1/stella-benson-the-faraway-bride.uk.epub",
+     "size": 771363
+    },
+    {
+     "ext": "md",
+     "name": "stella-benson-the-faraway-bride.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/stella-benson-the-faraway-bride-v1/stella-benson-the-faraway-bride.uk.md",
+     "size": 1126783
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Через непереконливі причини старий Сергій Малінін осліп; родинні негаразди посилилися, коли їхню крамницю в Цітаокоу, Маньчжурія, пограбувала Червона армія. Вони залишилися покладатися на ті невеликі гроші, які можна було зібрати з пошиття одягу їхньою донькою Анною та столярних робіт їхнього сина Серьожі. На щастя, старий Сергій, завжди ділок, згадав, що десять років тому він позичив своєму старому другу Гаврилу Іллічу Ісаєву двісті єн, суму, яка з відсотками тепер була б надзвичайно цінною для Малініних. Гроші в Сеулі, але тритижнева прогулянка корейськими горами до міста звучить як ідеальна пригода для Серьожі, а несподівана поява китайського юриста, який володіє англійською і знає дорогу, виявилася достатньою, щоб переконати Анну погодитися з планом.",
+    "«Далека наречена» (також відома під назвою «Тобіт пересаджений» для британського ринку) — найвідоміший твір Стелли Бенсон. Сюжет, щедро запозичений з історії про Тобіта з Апокрифів, перенесено в пізні 1920-ті роки в Маньчжурію, місцевість, що характеризується політичною нестабільністю та еміграцією. В результаті змішання мов і культур виникає, можливо, дивно комічний погляд на тему, але сповнений великої емпатії до головних героїв."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "stephen-crane-the-red-badge-of-courage",
    "version": 1,
@@ -43352,95 +43395,6 @@
    "description": [
     "Вигнаний з дому батьками за непослух, підліток-мароніт на ім’я Халід збирає гроші, щоб емігрувати до Сполучених Штатів Америки, працюючи погоничем мулів. Перепливши Атлантику разом зі своїм другом Шакібом, Халід оселяється в Нью-Йорку та починає торгувати підробленими дрібничками «зробленими у Святій Землі». Він швидко втрачає інтерес до торгівлі та розвиває ексцентричні філософські погляди, занурюючись у різні субкультури кінця століття, зокрема рух вільнодумства, богему та Теммі-Гол. Підштовхуваний любов’ю до своєї кузини Наджми, Халід повертається до свого ліванського рідного міста Баальбека, де його іконоборча філософія викликає ворожість як релігійних, так і світських властей. Ставши вигнанцем на своїй батьківщині, Халід бере на себе роль пророка та розробляє еклектичну арабо-націоналістичну філософію, що поєднує східні та західні ідеали.",
     "Хоча «Книга Халіда» була написана в Лівані, її вважають першим арабо-американським романом. Відображаючи власний арабський націоналізм Аміна Ріхані, роман став літературною точкою дотику між арабським та американським світами. Столітній ювілей публікації роману збігся з початком протестів «Арабської весни» 2011 року, що спонукало деяких коментаторів пов’язати антиавторитарні арабські протести з революційним баченням Халіда."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "ambrose-bierce-can-such-things-be",
-   "version": 1,
-   "tag": "ambrose-bierce-can-such-things-be-v1",
-   "fingerprint": "1e294f6d76d98b2c",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ambrose-bierce-can-such-things-be-v1",
-   "date": "2026-12-02T09:39:42Z",
-   "title": "Чи може таке бути?",
-   "author": "Емброз Бірс",
-   "original": "Ambrose Bierce. Can Such Things Be?",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Оповідання"
-   ],
-   "source": "https://standardebooks.org/ebooks/ambrose-bierce/can-such-things-be",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ambrose-bierce-can-such-things-be-v1/ambrose-bierce-can-such-things-be.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "ambrose-bierce-can-such-things-be.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ambrose-bierce-can-such-things-be-v1/ambrose-bierce-can-such-things-be.uk.epub",
-     "size": 647328
-    },
-    {
-     "ext": "md",
-     "name": "ambrose-bierce-can-such-things-be.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ambrose-bierce-can-such-things-be-v1/ambrose-bierce-can-such-things-be.uk.md",
-     "size": 775002
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Друга велика збірка оповідань Амброза Бірса «Чи може таке бути?» зібрала майже всі його історії жахів про надприродне.",
-    "Сам Бірс був скептиком щодо надприродного, колись написавши сатиричний нарис «Одяг привидів», у якому він наполягав, що «матеріалізований привид, який звертається до наших відчуттів, щоб ми впізнали його примарну сутність, повинен підтвердити свою справжність не звичним і знайомим одягом. Він має бути акредитований наготою — і це незалежно від температури чи того, хто може бути присутнім».",
-    "Попри особистий скептицизм, Бірсу вдалося передати суть історії жахів про надприродне. «Осяяна місяцем дорога» — яскравий приклад, що подає три різні погляди на одні й ті самі події, а «Смерть Галпіна Фрейзера» та «Проклята річ» часто включають до антологій як піонерські твори жанру. Не всі історії в збірці є суто «історіями про привидів» — «Господар Моксона» є одним із перших прикладів у англійській літературі, що описує робота-мислячу машину (і долю її господаря), а «Гайта-пастух» — це розповідь про пошуки молодою людиною сенсу життя. Бірс також грається з ідеєю дір у реальності в різних історіях про «Загадкові зникнення», порталами до жахливих місць у «Будинку з привидами» та паралельними вимірами чи зміненими станами у «Психологічній корабельній аварії» та «Царстві нереального».",
-    "Г. Ф. Лавкрафт обговорює Бірса у своєму есе «Надприродний жах у літературі», цитуючи Семюела Лавмена: «У Бірса викликання жаху стає вперше не стільки наслідуванням чи збоченням По та Мопассана, скільки чіткою й моторошно точною атмосферою. Слова, такі прості, що їх легко було б приписати обмеженням літературного ремісника, набувають нечестивого жаху, нової й незвіданої трансформації».",
-    "Як і в іншій його великій опублікованій збірці оповідань, Бірс оновлював і змінював свої історії для кожного нового видання. Ця збірка містить усі історії в редакції, опублікованій у його «Зібранні творів» 1910 року, том III: «Чи може таке бути?», а також кілька оповідань із розділу «Тіла мертвих» у ранішому виданні 1903 року, які не були включені до його «Зібрання творів»."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "algis-budrys-short-fiction",
-   "version": 1,
-   "tag": "algis-budrys-short-fiction-v1",
-   "fingerprint": "b5bf7be075287022",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/algis-budrys-short-fiction-v1",
-   "date": "2026-12-02T08:31:12Z",
-   "title": "Коротка проза",
-   "author": "Алгіс Будриc",
-   "original": "Algis Budrys. Short Fiction",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Наукова фантастика",
-    "Оповідання"
-   ],
-   "source": "https://standardebooks.org/ebooks/algis-budrys/short-fiction",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/algis-budrys-short-fiction-v1/algis-budrys-short-fiction.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "algis-budrys-short-fiction.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/algis-budrys-short-fiction-v1/algis-budrys-short-fiction.uk.epub",
-     "size": 710948
-    },
-    {
-     "ext": "md",
-     "name": "algis-budrys-short-fiction.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/algis-budrys-short-fiction-v1/algis-budrys-short-fiction.uk.md",
-     "size": 652453
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Науково-фантастична кар’єра Алгіса Будриса довга й сповнена історій. Ця збірка його ранніх оповідань, опублікованих у науково-фантастичних журналах, — це вікно в його уяву та стиль."
    ],
    "description_lang": "uk"
   }
