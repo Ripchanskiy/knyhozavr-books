@@ -26,24 +26,6 @@
   "review": true,
   "tag": "alexandre-dumas-twenty-years-after-estes-and-lau-v1"
  },
- "andre-norton-plague-ship": {
-  "bytes": 1592025,
-  "chapters": 18,
-  "date": "2026-12-02",
-  "fingerprint": "a7d44ddcbf16626f",
-  "rel": "andre-norton/plague-ship",
-  "review": true,
-  "tag": "andre-norton-plague-ship-v1"
- },
- "andre-norton-ralestone-luck": {
-  "bytes": 1584551,
-  "chapters": 18,
-  "date": "2026-12-02",
-  "fingerprint": "fe5f3d02239107c7",
-  "rel": "andre-norton/ralestone-luck",
-  "review": true,
-  "tag": "andre-norton-ralestone-luck-v1"
- },
  "andre-norton-short-fiction": {
   "bytes": 486447,
   "chapters": 3,
@@ -8926,5 +8908,14 @@
   "rel": "theodore-roosevelt/a-book-lovers-holidays-in-the-open",
   "review": true,
   "tag": "theodore-roosevelt-a-book-lovers-holidays-in-the-v1"
+ },
+ "theodore-roosevelt-the-rough-riders": {
+  "bytes": 1555993,
+  "chapters": 14,
+  "date": "2026-12-30",
+  "fingerprint": "85f5319ed486e54c",
+  "rel": "theodore-roosevelt/the-rough-riders",
+  "review": true,
+  "tag": "theodore-roosevelt-the-rough-riders-v1"
  }
 }
