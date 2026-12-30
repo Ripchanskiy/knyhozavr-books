@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "stephen-leacock-sunshine-sketches-of-a-little-to",
-   "title": "Sunshine Sketches of a Little Town",
-   "author": "Stephen Leacock",
-   "percent": 95
-  },
-  {
    "id": "suetonius-the-lives-of-the-caesars-j-c-rolfe",
    "title": "The Lives of the Caesars",
    "author": "Suetonius",
-   "percent": 24
+   "percent": 26
   },
   {
    "id": "susanna-haswell-rowson-charlotte-temple",
    "title": "Charlotte Temple",
    "author": "Susanna Haswell Rowson",
-   "percent": 55
+   "percent": 63
   },
   {
    "id": "sylvia-townsend-warner-lolly-willowes",
    "title": "Lolly Willowes",
    "author": "Sylvia Townsend Warner",
-   "percent": 3
-  }
- ],
- "next": [
+   "percent": 10
+  },
   {
    "id": "tanizaki-junichiro-short-fiction-various-transla",
    "title": "Short Fiction",
-   "author": "Tanizaki Jun’ichirō"
-  },
+   "author": "Tanizaki Jun’ichirō",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "thea-von-harbou-metropolis-the-readers-library",
    "title": "Metropolis",
@@ -177,8 +172,13 @@
    "id": "thornton-w-burgess-green-meadow-stories",
    "title": "Green Meadow Stories",
    "author": "Thornton W. Burgess"
+  },
+  {
+   "id": "thornton-wilder-the-bridge-of-san-luis-rey",
+   "title": "The Bridge of San Luis Rey",
+   "author": "Thornton Wilder"
   }
  ],
- "waiting": 98,
- "generated_at": "2026-12-30T05:33:31+00:00"
+ "waiting": 97,
+ "generated_at": "2026-12-30T05:36:42+00:00"
 }
