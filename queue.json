@@ -6,33 +6,28 @@
    "id": "thomas-bulfinch-bulfinchs-mythology",
    "title": "Bulfinch’s Mythology",
    "author": "Thomas Bulfinch",
-   "percent": 11
-  },
-  {
-   "id": "thomas-de-quincey-confessions-of-an-english-opiu",
-   "title": "Confessions of an English Opium-Eater",
-   "author": "Thomas De Quincey",
-   "percent": 49
+   "percent": 13
   },
   {
    "id": "thomas-de-quincey-suspiria-de-profundis",
    "title": "Suspiria de Profundis",
    "author": "Thomas De Quincey",
-   "percent": 11
+   "percent": 39
   },
   {
    "id": "thomas-hardy-a-pair-of-blue-eyes",
    "title": "A Pair of Blue Eyes",
    "author": "Thomas Hardy",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 5
+  },
   {
    "id": "thomas-hardy-far-from-the-madding-crowd",
    "title": "Far from the Madding Crowd",
-   "author": "Thomas Hardy"
-  },
+   "author": "Thomas Hardy",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "thomas-hardy-jude-the-obscure",
    "title": "Jude the Obscure",
@@ -177,8 +172,13 @@
    "id": "virginia-woolf-night-and-day",
    "title": "Night and Day",
    "author": "Virginia Woolf"
+  },
+  {
+   "id": "virginia-woolf-the-voyage-out",
+   "title": "The Voyage Out",
+   "author": "Virginia Woolf"
   }
  ],
- "waiting": 87,
- "generated_at": "2026-12-30T08:40:59+00:00"
+ "waiting": 86,
+ "generated_at": "2026-12-30T08:50:12+00:00"
 }
