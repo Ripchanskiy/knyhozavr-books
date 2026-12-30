@@ -8756,6 +8756,15 @@
   "review": true,
   "tag": "samuel-r-delany-the-jewels-of-aptor-v1"
  },
+ "samuel-richardson-clarissa": {
+  "bytes": 32886985,
+  "chapters": 539,
+  "date": "2026-12-30",
+  "fingerprint": "aad2ecdf023e8bb6",
+  "rel": "samuel-richardson/clarissa",
+  "review": true,
+  "tag": "samuel-richardson-clarissa-v1"
+ },
  "sarah-orne-jewett-the-country-of-the-pointed-fir": {
   "bytes": 1370913,
   "chapters": 21,
@@ -8890,14 +8899,5 @@
   "rel": "solomon-northup/twelve-years-a-slave",
   "review": true,
   "tag": "solomon-northup-twelve-years-a-slave-v1"
- },
- "william-hope-hodgson-the-night-land": {
-  "bytes": 3241202,
-  "chapters": 18,
-  "date": "2026-12-01",
-  "fingerprint": "fb5e4afe0f07e343",
-  "rel": "william-hope-hodgson/the-night-land",
-  "review": true,
-  "tag": "william-hope-hodgson-the-night-land-v1"
  }
 }
