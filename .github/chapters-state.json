@@ -8917,5 +8917,14 @@
   "rel": "thornton-wilder/the-bridge-of-san-luis-rey",
   "review": true,
   "tag": "thornton-wilder-the-bridge-of-san-luis-rey-v1"
+ },
+ "thorstein-veblen-the-theory-of-the-leisure-class": {
+  "bytes": 2258212,
+  "chapters": 15,
+  "date": "2026-12-30",
+  "fingerprint": "111b61a50d4aac50",
+  "rel": "thorstein-veblen/the-theory-of-the-leisure-class",
+  "review": true,
+  "tag": "thorstein-veblen-the-theory-of-the-leisure-class-v1"
  }
 }
