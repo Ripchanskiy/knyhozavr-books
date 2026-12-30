@@ -8900,6 +8900,15 @@
   "review": true,
   "tag": "theodore-roosevelt-a-book-lovers-holidays-in-the-v1"
  },
+ "theodore-roosevelt-an-autobiography": {
+  "bytes": 4341349,
+  "chapters": 26,
+  "date": "2026-12-30",
+  "fingerprint": "bb6b8e3e2c688072",
+  "rel": "theodore-roosevelt/an-autobiography",
+  "review": true,
+  "tag": "theodore-roosevelt-an-autobiography-v1"
+ },
  "theodore-roosevelt-the-rough-riders": {
   "bytes": 1555993,
   "chapters": 14,
