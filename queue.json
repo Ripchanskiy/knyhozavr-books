@@ -9,30 +9,25 @@
    "percent": 29
   },
   {
-   "id": "thornton-w-burgess-green-forest-stories",
-   "title": "Green Forest Stories",
-   "author": "Thornton W. Burgess",
-   "percent": 99
-  },
-  {
    "id": "thornton-w-burgess-green-meadow-stories",
    "title": "Green Meadow Stories",
    "author": "Thornton W. Burgess",
-   "percent": 54
+   "percent": 55
   },
   {
    "id": "thorstein-veblen-the-theory-of-the-leisure-class",
    "title": "The Theory of the Leisure Class",
    "author": "Thorstein Veblen",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 5
+  },
   {
    "id": "thucydides-history-of-the-peloponnesian-war-rich",
    "title": "History of the Peloponnesian War",
-   "author": "Thucydides"
-  },
+   "author": "Thucydides",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "tom-godwin-the-survivors",
    "title": "The Survivors",
@@ -177,8 +172,13 @@
    "id": "willa-cather-the-professors-house",
    "title": "The Professor’s House",
    "author": "Willa Cather"
+  },
+  {
+   "id": "willa-cather-the-song-of-the-lark",
+   "title": "The Song of the Lark",
+   "author": "Willa Cather"
   }
  ],
- "waiting": 66,
- "generated_at": "2026-12-30T20:46:14+00:00"
+ "waiting": 65,
+ "generated_at": "2026-12-30T20:47:24+00:00"
 }
