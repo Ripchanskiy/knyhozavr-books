@@ -8917,5 +8917,14 @@
   "rel": "tanizaki-junichiro/short-fiction",
   "review": true,
   "tag": "tanizaki-junichiro-short-fiction-various-transla-v1"
+ },
+ "theodore-roosevelt-a-book-lovers-holidays-in-the": {
+  "bytes": 1821273,
+  "chapters": 15,
+  "date": "2026-12-30",
+  "fingerprint": "0ca91c8658de21b7",
+  "rel": "theodore-roosevelt/a-book-lovers-holidays-in-the-open",
+  "review": true,
+  "tag": "theodore-roosevelt-a-book-lovers-holidays-in-the-v1"
  }
 }
