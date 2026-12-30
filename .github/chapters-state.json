@@ -1,13 +1,4 @@
 {
- "aldous-huxley-those-barren-leaves": {
-  "bytes": 3391052,
-  "chapters": 42,
-  "date": "2026-12-02",
-  "fingerprint": "11c6a959d79bc5a8",
-  "rel": "aldous-huxley/those-barren-leaves",
-  "review": true,
-  "tag": "aldous-huxley-those-barren-leaves-v1"
- },
  "alexander-berkman-the-bolshevik-myth": {
   "bytes": 2975906,
   "chapters": 42,
@@ -8899,5 +8890,14 @@
   "rel": "solomon-northup/twelve-years-a-slave",
   "review": true,
   "tag": "solomon-northup-twelve-years-a-slave-v1"
+ },
+ "stanley-g-weinbaum-short-fiction": {
+  "bytes": 995843,
+  "chapters": 6,
+  "date": "2026-12-30",
+  "fingerprint": "f8969d69f17c7b32",
+  "rel": "stanley-g-weinbaum/short-fiction",
+  "review": true,
+  "tag": "stanley-g-weinbaum-short-fiction-v1"
  }
 }
