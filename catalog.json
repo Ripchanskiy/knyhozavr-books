@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-30T07:33:17+00:00",
+ "generated_at": "2026-12-30T08:02:25+00:00",
  "books": [
+  {
+   "id": "thea-von-harbou-metropolis-the-readers-library",
+   "version": 1,
+   "tag": "thea-von-harbou-metropolis-the-readers-library-v1",
+   "fingerprint": "a04c7444ba3cdf74",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/thea-von-harbou-metropolis-the-readers-library-v1",
+   "date": "2026-12-30T08:02:24Z",
+   "title": "Метрополіс",
+   "author": "Теа фон Гарбоу",
+   "original": "Thea von Harbou. Metropolis",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/thea-von-harbou/metropolis/the-readers-library",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thea-von-harbou-metropolis-the-readers-library-v1/thea-von-harbou-metropolis-the-readers-library.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "thea-von-harbou-metropolis-the-readers-library.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thea-von-harbou-metropolis-the-readers-library-v1/thea-von-harbou-metropolis-the-readers-library.uk.epub",
+     "size": 633253
+    },
+    {
+     "ext": "md",
+     "name": "thea-von-harbou-metropolis-the-readers-library.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/thea-von-harbou-metropolis-the-readers-library-v1/thea-von-harbou-metropolis-the-readers-library.uk.md",
+     "size": 666914
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Дія розгортається у футуристичному антиутопічному місті Метрополіс, де існує разючий поділ між заможним правлячим класом, що мешкає в розкішних хмарочосах над землею, та пригнобленим робітничим класом, який працює в жалюгідних умовах під землею. Містом править могутній Йоган Фредерсен, який керує величезним індустріальним комплексом, що забезпечує життєдіяльність міста. Сюжет робить драматичний поворот, коли син Йогана Фредерсена, Фредер, дізнається про сувору реальність становища робітників і вирішує подолати прірву між двома класами.",
+    "Заглиблюючись у таємниці міста, Фредер зустрічає Марію, співчутливу жінку, яка виступає за права робітників. Сюжет ускладнюється, коли місту загрожує повстання пригноблених робітників. Йоган Фредерсен, керований бажанням зберегти контроль, звертається по допомогу до геніального вченого Ротванга, щоб той створив людиноподібного робота, схожого на Марію. Робот має маніпулювати та контролювати робітників, посилюючи напругу та призводячи до драматичної розв’язки, яка досліджує теми класової боротьби, технологій і наслідків неконтрольованої індустріалізації.",
+    "«Метрополіс» вперше публікувався частинами в німецькому журналі Das illustrierte Blatt у 1926 році, а того ж року вийшов окремою книгою у видавництві August Scherl Verlag. Теа фон Гарбоу також написала сценарій до новаторського фільму з такою ж назвою, режисером якого був її чоловік Фріц Ланг. І роман, і фільм розроблялися одночасно, причому сценарій тісно слідував сюжету роману."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "theodore-roosevelt-the-rough-riders",
    "version": 1,
@@ -43441,50 +43485,6 @@
     "Це продовження роману «Зорі наші!» вперше було опубліковане 1957 року видавництвом World Publishing Company. Воно продовжує історію людей, які втекли з антиінтелектуальної Землі та заснували колонію на Астрі, планеті на іншому кінці галактики. На Астрі є яскрава, розумна раса, а також руїни набагато давнішої цивілізації.",
     "Нортон переплітає дві історії, чергуючи точки зору з кожним розділом. Ми стежимо за колоністом у четвертому поколінні, а також за механіком-пілотом, який нещодавно прибув на Астру як член дослідницької місії з Землі, що знову відродилася.",
     "Кожен з них вирушає у подорож відкриттів і опиняється в союзі з протилежними сторонами триваючої війни між двома розумними корінними видами."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "andre-norton-short-fiction",
-   "version": 1,
-   "tag": "andre-norton-short-fiction-v1",
-   "fingerprint": "9133a76d8dfb7573",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/andre-norton-short-fiction-v1",
-   "date": "2026-12-02T21:31:29Z",
-   "title": "Коротка проза",
-   "author": "Андре Нортон",
-   "original": "Andre Norton. Short Fiction",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Наукова фантастика",
-    "Оповідання"
-   ],
-   "source": "https://standardebooks.org/ebooks/andre-norton/short-fiction",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-short-fiction-v1/andre-norton-short-fiction.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "andre-norton-short-fiction.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-short-fiction-v1/andre-norton-short-fiction.uk.epub",
-     "size": 646170
-    },
-    {
-     "ext": "md",
-     "name": "andre-norton-short-fiction.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/andre-norton-short-fiction-v1/andre-norton-short-fiction.uk.md",
-     "size": 234200
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Андре Нортон — американська письменниця, авторка фентезі та наукової фантастики. Вона досягла значного комерційного та критичного успіху зі своїми творами протягом понад сімдесятирічної літературної кар’єри, вплинувши на багатьох авторів і здобувши різні нагороди, а також премію, названу на її честь.",
-    "Більшість її коротких творів досі перебувають під захистом авторського права; ця збірка містить небагато її оповідань, які, як вважається, є суспільним надбанням у США."
    ],
    "description_lang": "uk"
   }
