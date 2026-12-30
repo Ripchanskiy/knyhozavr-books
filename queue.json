@@ -6,25 +6,25 @@
    "id": "thomas-bulfinch-bulfinchs-mythology",
    "title": "Bulfinch’s Mythology",
    "author": "Thomas Bulfinch",
-   "percent": 37
+   "percent": 54
   },
   {
    "id": "thomas-hardy-a-pair-of-blue-eyes",
    "title": "A Pair of Blue Eyes",
    "author": "Thomas Hardy",
-   "percent": 47
+   "percent": 78
   },
   {
    "id": "thomas-hardy-far-from-the-madding-crowd",
    "title": "Far from the Madding Crowd",
    "author": "Thomas Hardy",
-   "percent": 45
+   "percent": 77
   },
   {
    "id": "thomas-hardy-jude-the-obscure",
    "title": "Jude the Obscure",
    "author": "Thomas Hardy",
-   "percent": 34
+   "percent": 66
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 85,
- "generated_at": "2026-12-30T10:11:40+00:00"
+ "generated_at": "2026-12-30T11:11:43+00:00"
 }
