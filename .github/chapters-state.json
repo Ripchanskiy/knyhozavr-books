@@ -17,15 +17,6 @@
   "review": true,
   "tag": "alexandre-dumas-twenty-years-after-estes-and-lau-v1"
  },
- "anthony-hope-the-prisoner-of-zenda": {
-  "bytes": 1607205,
-  "chapters": 22,
-  "date": "2026-12-08",
-  "fingerprint": "049c2e3659f341db",
-  "rel": "anthony-hope/the-prisoner-of-zenda",
-  "review": true,
-  "tag": "anthony-hope-the-prisoner-of-zenda-v1"
- },
  "anthony-trollope-can-you-forgive-her": {
   "bytes": 7491867,
   "chapters": 80,
@@ -34,15 +25,6 @@
   "rel": "anthony-trollope/can-you-forgive-her",
   "review": true,
   "tag": "anthony-trollope-can-you-forgive-her-v1"
- },
- "anthony-trollope-cousin-henry": {
-  "bytes": 1848889,
-  "chapters": 24,
-  "date": "2026-12-08",
-  "fingerprint": "85eea7e53e1c3bb9",
-  "rel": "anthony-trollope/cousin-henry",
-  "review": true,
-  "tag": "anthony-trollope-cousin-henry-v1"
  },
  "anthony-trollope-doctor-thorne": {
   "bytes": 4932797,
@@ -8926,5 +8908,14 @@
   "rel": "thomas-paine/the-american-crisis",
   "review": true,
   "tag": "thomas-paine-the-american-crisis-v1"
+ },
+ "thomas-paine-the-rights-of-man": {
+  "bytes": 2190902,
+  "chapters": 20,
+  "date": "2026-12-30",
+  "fingerprint": "1289cce9ed52b012",
+  "rel": "thomas-paine/the-rights-of-man",
+  "review": true,
+  "tag": "thomas-paine-the-rights-of-man-v1"
  }
 }
