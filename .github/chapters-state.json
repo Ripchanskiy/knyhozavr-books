@@ -8908,5 +8908,14 @@
   "rel": "stephen-leacock/sunshine-sketches-of-a-little-town",
   "review": true,
   "tag": "stephen-leacock-sunshine-sketches-of-a-little-to-v1"
+ },
+ "susanna-haswell-rowson-charlotte-temple": {
+  "bytes": 1894339,
+  "chapters": 37,
+  "date": "2026-12-30",
+  "fingerprint": "9f28bce5dd419d77",
+  "rel": "susanna-haswell-rowson/charlotte-temple",
+  "review": true,
+  "tag": "susanna-haswell-rowson-charlotte-temple-v1"
  }
 }
