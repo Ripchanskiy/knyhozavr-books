@@ -6,7 +6,7 @@
    "id": "willa-cather-my-antonia",
    "title": "My Ántonia",
    "author": "Willa Cather",
-   "percent": 83
+   "percent": 84
   },
   {
    "id": "willa-cather-one-of-ours",
@@ -18,7 +18,7 @@
    "id": "willa-cather-the-professors-house",
    "title": "The Professor’s House",
    "author": "Willa Cather",
-   "percent": 2
+   "percent": 3
   },
   {
    "id": "willa-cather-the-song-of-the-lark",
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 35,
- "generated_at": "2026-12-31T11:09:51+00:00"
+ "generated_at": "2026-12-31T11:10:16+00:00"
 }
