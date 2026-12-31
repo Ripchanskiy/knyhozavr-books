@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T06:24:40+00:00",
+ "generated_at": "2026-12-31T06:40:07+00:00",
  "books": [
+  {
+   "id": "w-r-burnett-little-caesar",
+   "version": 1,
+   "tag": "w-r-burnett-little-caesar-v1",
+   "fingerprint": "3440794e19db828d",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/w-r-burnett-little-caesar-v1",
+   "date": "2026-12-31T06:40:06Z",
+   "title": "Маленький Цезар",
+   "author": "В. Р. Бернетт",
+   "original": "W. R. Burnett. Little Caesar",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/w-r-burnett/little-caesar",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/w-r-burnett-little-caesar-v1/w-r-burnett-little-caesar.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "w-r-burnett-little-caesar.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/w-r-burnett-little-caesar-v1/w-r-burnett-little-caesar.uk.epub",
+     "size": 555357
+    },
+    {
+     "ext": "md",
+     "name": "w-r-burnett-little-caesar.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/w-r-burnett-little-caesar-v1/w-r-burnett-little-caesar.uk.md",
+     "size": 457566
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Цезар Ріко — дрібний гангстер у Чикаго часів Сухого закону, один із лейтенантів кримінального боса Сема Ветторі. Йому наказано взяти банду та пограбувати клуб під час новорічної вечірки, але пограбування йде шкереберть, коли Ріко застрелює та вбиває популярного капітана поліції.",
+    "Використовуючи цей відверто небажаний результат як важіль впливу, Ріко починає підійматися на вершину злочинної імперії Ветторі, але швидко з’ясовує, що на вершині дуже слизько.",
+    "«Маленький Цезар» часто називають першим гангстерським романом, і він цілком виправдовує це звання реалістичним зображенням злочинності, людей із соціальних прошарків, яких вона стосується, та їхньої унікальної говірки того періоду. Роман став надзвичайно популярним бестселером саме тому, що одним із перших зафіксував, яким було життя в злочинних угрупованнях, що тримали в лещатах американське міське життя.",
+    "Згодом роман було екранізовано у фільмі 1931 року з тією ж назвою, який, як і його літературний оригінал, уславився тим, що став першим «гангстерським фільмом», який встановив багато кліше, що ми сьогодні сприймаємо як належне в гангстерських стрічках."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "washington-irving-the-sketchbook-of-geoffrey-cra",
    "version": 1,
@@ -43443,49 +43488,6 @@
    "description": [
     "Оповідач «Пекла» — нібито сам Авґуст Стріндберґ — не мав легкого минулого, і переїзд до Парижа не допоміг. Коли його манія перемагає здатність функціонувати в товаристві митців, письменників, науковців і філософів, частиною якого він хотів би бути, він вдається до нетрадиційних методів, щоб спробувати розібратися у своєму світі.",
     "Написане у формі щоденника, «Пекло» — це напівавтобіографічний твір, що поєднує самоіронічний гумор із виром неврозу та спробами раціоналізації. Роман, з певною мірою перебільшення задля літературного ефекту, відстежує два роки життя Стріндберґа у 1890-х. Тут представлено переклад Клода Філда 1913 року з оригінального французького тексту."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "arthur-quiller-couch-the-splendid-spur",
-   "version": 1,
-   "tag": "arthur-quiller-couch-the-splendid-spur-v1",
-   "fingerprint": "dc64b2cc6b93e79b",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arthur-quiller-couch-the-splendid-spur-v1",
-   "date": "2026-12-09T16:35:57Z",
-   "title": "Чудовий шпорець",
-   "author": "Артур Квіллер-Кауч",
-   "original": "Arthur Quiller-Couch. The Splendid Spur",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Художня проза"
-   ],
-   "source": "https://standardebooks.org/ebooks/arthur-quiller-couch/the-splendid-spur",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-quiller-couch-the-splendid-spur-v1/arthur-quiller-couch-the-splendid-spur.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "arthur-quiller-couch-the-splendid-spur.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-quiller-couch-the-splendid-spur-v1/arthur-quiller-couch-the-splendid-spur.uk.epub",
-     "size": 756108
-    },
-    {
-     "ext": "md",
-     "name": "arthur-quiller-couch-the-splendid-spur.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-quiller-couch-the-splendid-spur-v1/arthur-quiller-couch-the-splendid-spur.uk.md",
-     "size": 652479
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Джек Марвел — студент в Оксфорді наприкінці 1642 року, коли напруга між роялістами та парламентаріями зростає. Йому випадково стає свідком таємної зустрічі, і те, що він підслуховує, невдовзі повідомляє Ентоні Кілліґрю, оскільки це стосується замаху на його життя. Виявляється, Кілліґрю везе листа для короля. Але Кілліґрю гине, і Джек бере на себе його місію, доставивши листа замість друга. Його дорога до Корнуолу сповнена небезпек, і, незважаючи на те, що він зустрічає сестру Кілліґрю — прекрасну Делію, — доручення Джека постійно під загрозою.",
-    "У цій драматичній розповіді від першої особи відчувається відтінок пікарески, адже Марвел ніколи не буває далеко від небезпеки і ледь-ледь виплутується з багатьох халеп. Це був помітний елемент популярної історичної прози кінця ХІХ століття. Артур Квіллер-Куч свідомо продовжував традицію, що пролягала від сера Вальтера Скотта до Роберта Льюїса Стівенсона. У випадку «Чудового шпори» це привносить не лише історичну достовірність, а й сцени драматичної та романтичної напруги, що розігруються на мальовничо відтвореному краєвиді."
    ],
    "description_lang": "uk"
   }
