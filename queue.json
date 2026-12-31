@@ -6,33 +6,28 @@
    "id": "willa-cather-the-song-of-the-lark",
    "title": "The Song of the Lark",
    "author": "Willa Cather",
-   "percent": 61
-  },
-  {
-   "id": "william-congreve-the-way-of-the-world",
-   "title": "The Way of the World",
-   "author": "William Congreve",
-   "percent": 52
+   "percent": 87
   },
   {
    "id": "william-dean-howells-a-hazard-of-new-fortunes",
    "title": "A Hazard of New Fortunes",
    "author": "William Dean Howells",
-   "percent": 2
+   "percent": 20
   },
   {
    "id": "william-dean-howells-indian-summer",
    "title": "Indian Summer",
    "author": "William Dean Howells",
+   "percent": 23
+  },
+  {
+   "id": "william-dean-howells-the-rise-of-silas-lapham",
+   "title": "The Rise of Silas Lapham",
+   "author": "William Dean Howells",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "william-dean-howells-the-rise-of-silas-lapham",
-   "title": "The Rise of Silas Lapham",
-   "author": "William Dean Howells"
-  },
   {
    "id": "william-f-cody-the-life-of-buffalo-bill",
    "title": "The Life of Buffalo Bill",
@@ -179,6 +174,6 @@
    "author": "Zofia Nałkowska"
   }
  ],
- "waiting": 30,
- "generated_at": "2026-12-31T12:22:31+00:00"
+ "waiting": 29,
+ "generated_at": "2026-12-31T12:53:24+00:00"
 }
