@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T05:26:14+00:00",
+ "generated_at": "2026-12-31T06:07:07+00:00",
  "books": [
+  {
+   "id": "w-n-p-barbellion-the-journal-of-a-disappointed-m",
+   "version": 1,
+   "tag": "w-n-p-barbellion-the-journal-of-a-disappointed-m-v1",
+   "fingerprint": "fd23fd43741f1292",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/w-n-p-barbellion-the-journal-of-a-disappointed-m-v1",
+   "date": "2026-12-31T06:07:07Z",
+   "title": "Щоденник розчарованого чоловіка",
+   "author": "В. Н. П. Барбіллон",
+   "original": "W. N. P. Barbellion. The Journal of a Disappointed Man",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Мемуари"
+   ],
+   "source": "https://standardebooks.org/ebooks/w-n-p-barbellion/the-journal-of-a-disappointed-man",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/w-n-p-barbellion-the-journal-of-a-disappointed-m-v1/w-n-p-barbellion-the-journal-of-a-disappointed-m.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "w-n-p-barbellion-the-journal-of-a-disappointed-m.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/w-n-p-barbellion-the-journal-of-a-disappointed-m-v1/w-n-p-barbellion-the-journal-of-a-disappointed-m.uk.epub",
+     "size": 907350
+    },
+    {
+     "ext": "md",
+     "name": "w-n-p-barbellion-the-journal-of-a-disappointed-m.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/w-n-p-barbellion-the-journal-of-a-disappointed-m-v1/w-n-p-barbellion-the-journal-of-a-disappointed-m.uk.md",
+     "size": 958782
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Тринадцятирічний природознавець-початківець В. Н. П. Барбеліон починає вести щоденник. Допитливий, захоплений і кмітливий, він живе щасливим життям, позначеним періодами проблем зі здоров’ям. Зростаючи, він здобуває визнання як перспективний природознавець, але його напади страху за здоров’я стають дедалі частішими й серйознішими. Зрештою йому діагностують смертельну хворобу, назву якої не повідомляють, яку сьогодні ми знаємо як розсіяний склероз.",
+    "Ці щоденники вмираючого чоловіка передають його розчарування від того, що життя, сповнене обіцянок, обривається, — але вони також містять багато од життя, прожитого гідно. Його філософські роздуми про смерть, кохання, красу та природу малюють портрет чутливого юнака, який встиг прожити повноцінне життя за свої недовгі роки.",
+    "Барбеліон — це насправді псевдонім Брюса Фредеріка Каммінгса, який помер через два роки після публікації цих щоденників. Коли ця книга була видана, його справжня особа була невідома, і перші рецензенти вважали її художнім твором, написаним Г. Дж. Веллсом, який написав передмову до першого видання.",
+    "Хоча сьогодні вона не має широкої читацької аудиторії, вона одразу здобула схвальні відгуки та забезпечила значні продажі. З того часу вона отримала ще більше критичних похвал, один з останніх рецензентів порівняв її зі щоденниками Франца Кафки, а інший назвав її просто «найвеличнішим щоденником, який написав чоловік»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "w-h-hudson-the-purple-land",
    "version": 1,
@@ -43441,51 +43486,6 @@
     "Його основна порада полягає в тому, що ефективний письменник пише точно, виразно, переконливо та доречно. Він благає письменників уникати жаргону, а заразом кидає ту знамениту фразу, яку сучасні письменники так люблять цитувати: «Вбийте своїх улюбленців».",
     "Хоча ці лекції нібито зосереджені на майстерності письма, вони охоплюють значно більше, ніж просто це; адже Квіллер-Кауч наполягає на тому, що великі письменники повинні спочатку читати гігантів англійської літератури, він приділяє чимало часу висвітленню історії англійської прози та літератури, сягаючи аж до греків і «Беовульфа», перш ніж скористатися нагодою, щоб розкритикувати спосіб викладання англійської мови в школах та університетах.",
     "«Мистецтво письма» — це скоріше огляд деяких найкращих — і деяких найгірших — зразків англійської прози, ніж навчальний посібник, і його досі часто цитують."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "arthur-quiller-couch-on-the-art-of-reading",
-   "version": 1,
-   "tag": "arthur-quiller-couch-on-the-art-of-reading-v1",
-   "fingerprint": "713e02a8bacf7e5a",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arthur-quiller-couch-on-the-art-of-reading-v1",
-   "date": "2026-12-09T15:36:47Z",
-   "title": "Про мистецтво читання",
-   "author": "Артур Квіллер-Кауч",
-   "original": "Arthur Quiller-Couch. On the Art of Reading",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Нон-фікшн"
-   ],
-   "source": "https://standardebooks.org/ebooks/arthur-quiller-couch/on-the-art-of-reading",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-quiller-couch-on-the-art-of-reading-v1/arthur-quiller-couch-on-the-art-of-reading.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "arthur-quiller-couch-on-the-art-of-reading.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-quiller-couch-on-the-art-of-reading-v1/arthur-quiller-couch-on-the-art-of-reading.uk.epub",
-     "size": 527558
-    },
-    {
-     "ext": "md",
-     "name": "arthur-quiller-couch-on-the-art-of-reading.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-quiller-couch-on-the-art-of-reading-v1/arthur-quiller-couch-on-the-art-of-reading.uk.md",
-     "size": 624009
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "«Про мистецтво читання» — це збірка лекцій, прочитаних Артуром Квіллер-Кучем, літературним критиком і професором Кембриджського університету, між 1916 і 1918 роками.",
-    "У цих лекціях Квіллер-Куч обстоює вивчення шедеврів англійської літератури — Шекспіра, Мільтона та інших. Він висловлює думку, що найефективніший спосіб оцінити літературу — це пережити її як «Те, що є», тобто відчути, ніби ти став частиною історії. Значну частину лекцій присвячено вивченню способів, за допомогою яких учителі можуть викликати це відчуття в учнів, — Квіллер-Куч навіть стверджує, що навіть маленьких дітей можна навчити цінувати, здавалося б, складну літературу, як-от «Буря», або класичну поезію, як-от Гомера.",
-    "Квіллер-Куч також приділяє час обговоренню своєї тодішньої контроверсійної думки про те, що англійський переклад Біблії, а також багато грецьких класиків, є шедеврами англійської літератури, які заслуговують на ретельне вивчення не лише через їхнє релігійне чи філософське значення, а й через їхній прекрасний прозовий стиль.",
-    "Ці лекції є доповненням до його попередньої збірки лекцій «Про мистецтво писати», в якій досліджуються схожі теми щодо місця письма та літератури в інтелектуальному просторі."
    ],
    "description_lang": "uk"
   }
