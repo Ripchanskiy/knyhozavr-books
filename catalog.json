@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T18:53:01+00:00",
+ "generated_at": "2026-12-31T19:27:26+00:00",
  "books": [
+  {
+   "id": "william-morris-the-water-of-the-wondrous-isles",
+   "version": 1,
+   "tag": "william-morris-the-water-of-the-wondrous-isles-v1",
+   "fingerprint": "4e8065b8ac3ef97b",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/william-morris-the-water-of-the-wondrous-isles-v1",
+   "date": "2026-12-31T19:27:26Z",
+   "title": "Вода Чудесних Островів",
+   "author": "Вільям Морріс",
+   "original": "William Morris. The Water of the Wondrous Isles",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/william-morris/the-water-of-the-wondrous-isles",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-morris-the-water-of-the-wondrous-isles-v1/william-morris-the-water-of-the-wondrous-isles.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "william-morris-the-water-of-the-wondrous-isles.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-morris-the-water-of-the-wondrous-isles-v1/william-morris-the-water-of-the-wondrous-isles.uk.epub",
+     "size": 1028703
+    },
+    {
+     "ext": "md",
+     "name": "william-morris-the-water-of-the-wondrous-isles.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-morris-the-water-of-the-wondrous-isles-v1/william-morris-the-water-of-the-wondrous-isles.uk.md",
+     "size": 1273836
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Вода Дивовижних Островів — віха у фантастичній літературі. Вперше опублікований роком після смерті Морріса у 1897-му видавництвом Kelmscott Press — власною друкарнею Морріса — роман розповідає про Бердалоун, юну дівчинку, яку викрадають немовлям відьма, що забирає її служити в лісах Злошаву.",
+    "Після зустрічі з лісовою феєю, яка допомагає їй вирватися з лабет відьми, Бердалоун вирушає в серію пригод Дивовижними Островами. Морріс використовує ці острови і як притчі про сучасну Британію, і як засіб для дослідження своїх радикальних соціалістичних переконань. Подорожуючи островами, Бердалоун поступово перетворюється на втілення вікторіанської «нової жінки», приймаючи важку фізичну працю, здоровий спосіб життя, вищу освіту, соціалістичні цінності та фінансову незалежність, водночас відкидаючи сексуальну експлуатацію, фізичне насильство над жінками та дітьми, а також обмежувальні сексуальні норми епохи. Це робить її унікальною у фантастичній літературі того часу як один із перших прикладів сильної героїні в жанрі.",
+    "Ця соціалістично-феміністична алегорія подана у фантастичному світі в стилі артурівських легенд, повному магії, відьом, фей, лицарів як шляхетних, так і злих, і замків (справді, будь-кому, хто сумнівається в алегоричній природі твору, варто лише поглянути на назву головного оплоту повісті: «Замок Пошуку»). Мова навмисно архаїчна, насолоджуючись лексикою, запозиченою з англосаксонських коренів мови; а прозі надано гіпнотичної якості завдяки відсутності лапок для виділення діалогів і коротким розділам, що характеризуються казковою наративною манерою."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "william-morris-the-sundering-flood",
    "version": 1,
@@ -43440,50 +43484,6 @@
     "Після війни Чорний Яструб підписав мирний договір з американцями, але низка непорозумінь знову загострила напруженість між соками та американцями. Коли група погано навчених ополченців Іллінойсу помилково відкрила вогонь по соках, Чорний Яструб розпочав те, що відомо як війна Чорного Яструба, очолюючи рейди проти американських фортів і поселень у спробі повернути їхню давню землю.",
     "Хоча Чорному Яструбу вдалося переконати інші племена приєднатися до його справи, війна швидко була програна, і Чорний Яструб потрапив у полон. Його повезли в турне великими містами Східного узбережжя, щоб вразити його всемогутністю Америки. Незважаючи на свій статус колишнього ворога, його полонителі ставилися до нього з гідністю та повагою, перш ніж надати йому невеликий будинок і ділянку землі в Айові, де він мав дожити решту днів.",
     "Його автобіографія була продиктована перекладачеві Антуану Ле Клеру та записана його писарем і видавцем Дж. Б. Паттерсоном. Історія, яку розповідає Чорний Яструб, — це яскрава розповідь про життя на преріях, сповнена традицій і сенсу, але водночас розірвана війною та кровопролиттям. Згадуючи буколічне життя, яким він і його предки колись жили, і порівнюючи його з труднощами, з якими стикається його народ, його смуток стає відчутним; і коли його дні добігають кінця, читач бачить, що навіть для Чорного Яструба доля його народу здається неминучою."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "bertrand-russell-the-problems-of-philosophy",
-   "version": 1,
-   "tag": "bertrand-russell-the-problems-of-philosophy-v1",
-   "fingerprint": "45d70fded3c06c9c",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/bertrand-russell-the-problems-of-philosophy-v1",
-   "date": "2026-12-10T12:38:44Z",
-   "title": "Проблеми філософії",
-   "author": "Бертран Рассел",
-   "original": "Bertrand Russell. The Problems of Philosophy",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Філософія"
-   ],
-   "source": "https://standardebooks.org/ebooks/bertrand-russell/the-problems-of-philosophy",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/bertrand-russell-the-problems-of-philosophy-v1/bertrand-russell-the-problems-of-philosophy.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "bertrand-russell-the-problems-of-philosophy.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/bertrand-russell-the-problems-of-philosophy-v1/bertrand-russell-the-problems-of-philosophy.uk.epub",
-     "size": 608316
-    },
-    {
-     "ext": "md",
-     "name": "bertrand-russell-the-problems-of-philosophy.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/bertrand-russell-the-problems-of-philosophy-v1/bertrand-russell-the-problems-of-philosophy.uk.md",
-     "size": 428492
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Проблеми філософії, опублікована 1912 року, є вступною книгою для початківця у філософських студіях. У цій книзі автор намагається спровокувати дискусію, порушуючи різні проблеми.",
-    "Книга охоплює широкий спектр теорій, запропонованих філософами, як-от Платон, Декарт, Г’юм, Арістотель та інші. З огляду на ці теорії, Рассел порушує питання про природу реальності та наше сприйняття її.",
-    "Хоча книга утримується від надання абсолютних рішень проблем, які вона описує, вона чудово допомагає читачам розвинути власний спосіб мислення."
    ],
    "description_lang": "uk"
   }
