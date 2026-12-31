@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T19:33:38+00:00",
+ "generated_at": "2026-12-31T20:06:32+00:00",
  "books": [
+  {
+   "id": "william-morris-the-roots-of-the-mountains",
+   "version": 1,
+   "tag": "william-morris-the-roots-of-the-mountains-v1",
+   "fingerprint": "bb523aacd5ae9f54",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/william-morris-the-roots-of-the-mountains-v1",
+   "date": "2026-12-31T20:06:32Z",
+   "title": "Коріння гір",
+   "author": "Вільям Морріс",
+   "original": "William Morris. The Roots of the Mountains",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/william-morris/the-roots-of-the-mountains",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-morris-the-roots-of-the-mountains-v1/william-morris-the-roots-of-the-mountains.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "william-morris-the-roots-of-the-mountains.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-morris-the-roots-of-the-mountains-v1/william-morris-the-roots-of-the-mountains.uk.epub",
+     "size": 1015485
+    },
+    {
+     "ext": "md",
+     "name": "william-morris-the-roots-of-the-mountains.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-morris-the-roots-of-the-mountains-v1/william-morris-the-roots-of-the-mountains.uk.md",
+     "size": 1348148
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Відразу після виходу «Дому Вольфінгів» у 1889 році Вільям Морріс узявся до роботи над його продовженням. Ця історія мала б відбуватися пізніше за попередню, і мати дещо інший стиль: менш поетичний і не такий відверто германський, але зберігати приблизно середньовічне тло та героїчний, сагоподібний тон. Результатом став «Корінь гір».",
+    "«Корінь гір» розповідає історію мешканців Бургдейлу, які тепер відокремлені від інших племен людей, що живуть у лісах і розсіяні по долинах біля підніжжя великих гір. Один із провідних синів Бургдейлу мандрує в гори та дізнається, що «Сумні люди» — попередники орків Толкіна — загрожують свободі мешканців долин. Водночас він вражений і закоханий в одну з дочок Дому Вольфа. Разом ці зустрічі призводять до героїчного роману про об’єднання мешканців долин і перемогу над їхніми ворогами.",
+    "Біограф Морріса, Дж. В. Макел, записав, що «Корінь гір» з усіх його книжок була тією, «яка принесла йому найбільше задоволення під час написання». Сам Макел вважав, що хоча їй бракує «сили попередниці, «Дому Вольфінгів», [і] чарівності наступниці, «Лісу за світом», [все ж] у поєднанні суворості саги з витонченим і пишним оздобленням роману вона, можливо, посідає перше місце серед трьох як витвір мистецтва»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "william-morris-the-wood-beyond-the-world",
    "version": 1,
@@ -43437,96 +43481,6 @@
    "description": [
     "Аліса Адамс — другий роман Бута Таркінгтона, що здобув Пулітцерівську премію, лише через три роки після того, як її отримав його роман «Прекрасні Емберсони». У романі йдеться про Алісу, дівчину з Середнього Заходу, яка виростає в родині нижчого середнього класу одразу після Першої світової війни. Аліса знайомиться з багатим молодиком і намагається завоювати його прихильність, попри своє скромне походження.",
     "За романом «Аліса Адамс» було створено дві екранізації, друга з яких за участі Кетрін Гепберн і номінації на премію «Оскар» за найкращий фільм."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "booker-t-washington-up-from-slavery",
-   "version": 1,
-   "tag": "booker-t-washington-up-from-slavery-v1",
-   "fingerprint": "de6d7999722dd764",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/booker-t-washington-up-from-slavery-v1",
-   "date": "2026-12-10T13:34:37Z",
-   "title": "Від рабства до свободи",
-   "author": "Букер Т. Вашингтон",
-   "original": "Booker T. Washington. Up from Slavery",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Біографія"
-   ],
-   "source": "https://standardebooks.org/ebooks/booker-t-washington/up-from-slavery",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booker-t-washington-up-from-slavery-v1/booker-t-washington-up-from-slavery.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "booker-t-washington-up-from-slavery.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booker-t-washington-up-from-slavery-v1/booker-t-washington-up-from-slavery.uk.epub",
-     "size": 699931
-    },
-    {
-     "ext": "md",
-     "name": "booker-t-washington-up-from-slavery.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booker-t-washington-up-from-slavery-v1/booker-t-washington-up-from-slavery.uk.md",
-     "size": 704797
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Букер Таліаферро Вашингтон розпочав життя як раб у Вірджинії незадовго до емансипації, але піднявся до того, щоб стати одним із найвідоміших лідерів, яких коли-небудь мала афроамериканська громада. Його основною діяльністю була посада президента Інституту Таскіґі, який він заснував у 1881 році, але національну славу він здобув як оратор, письменник і політичний радник. Його виступ на Атлантській виставці став поворотним моментом у расових відносинах в Америці.",
-    "Вашингтон глибоко вірив у гідність фізичної праці, а також у те, що заслуги й талант зрештою винагороджуються незалежно від раси чи класу. Інститут Таскіґі був передусім технічним коледжем, і мав на меті навчати промисловим навичкам на додаток до академічної підготовки. Студенти збудували багато будівель на території кампусу, вирощували їжу, яку там споживали, і навіть виготовляли меблі, інструменти та транспортні засоби, що використовувалися в школі.",
-    "«Від рабства до свободи» спочатку було опубліковано як серіалізований твір у журналі «The Outlook» — християнському виданні, що базувалося в Нью-Йорку, а вже згодом вийшло окремою книгою в 1901 році. Це видання містить вступ Волтера Г. Пейджа, майбутнього посла США у Великій Британії."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "black-hawk-the-autobiography-of-ma-ka-tai-me-she",
-   "version": 1,
-   "tag": "black-hawk-the-autobiography-of-ma-ka-tai-me-she-v1",
-   "fingerprint": "0af648c25d9f9758",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/black-hawk-the-autobiography-of-ma-ka-tai-me-she-v1",
-   "date": "2026-12-10T13:20:06Z",
-   "title": "Автобіографія Ма-Ка-Та-Ме-Ше-Кіа-Кіака, або Чорного Яструба",
-   "author": "Чорний Яструб",
-   "original": "Black Hawk. The Autobiography of Ma-Ka-Tai-Me-She-Kia-Kiak, or Black Hawk",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Біографія"
-   ],
-   "source": "https://standardebooks.org/ebooks/black-hawk/the-autobiography-of-ma-ka-tai-me-she-kia-kiak-or-black-hawk",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/black-hawk-the-autobiography-of-ma-ka-tai-me-she-v1/black-hawk-the-autobiography-of-ma-ka-tai-me-she.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "black-hawk-the-autobiography-of-ma-ka-tai-me-she.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/black-hawk-the-autobiography-of-ma-ka-tai-me-she-v1/black-hawk-the-autobiography-of-ma-ka-tai-me-she.uk.epub",
-     "size": 744608
-    },
-    {
-     "ext": "md",
-     "name": "black-hawk-the-autobiography-of-ma-ka-tai-me-she.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/black-hawk-the-autobiography-of-ma-ka-tai-me-she-v1/black-hawk-the-autobiography-of-ma-ka-tai-me-she.uk.md",
-     "size": 615568
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Чорний Яструб, так його назвали на честь священної торби з ліками, яку він завжди носив із собою, був воїном і лідером племені соків, корінних американців Середнього Заходу приблизно 1800 року. Він став лідером у буремний час для свого народу, коли його звідусіль тіснили войовничі британці, безжально експансіоністські американці та образи й заздрощі сусідніх племен.",
-    "Він жив як воїн більшу частину свого раннього життя, коли війна 1812 року між британцями та американцями змусила соків зайняти чиюсь сторону та вступити в бій. Обурені вимогами американців підписати сумнівні договори про передачу їхніх земель, плем’я воювало на боці британців, поки тягар війни не змусив їх відступити.",
-    "Після війни Чорний Яструб підписав мирний договір з американцями, але низка непорозумінь знову загострила напруженість між соками та американцями. Коли група погано навчених ополченців Іллінойсу помилково відкрила вогонь по соках, Чорний Яструб розпочав те, що відомо як війна Чорного Яструба, очолюючи рейди проти американських фортів і поселень у спробі повернути їхню давню землю.",
-    "Хоча Чорному Яструбу вдалося переконати інші племена приєднатися до його справи, війна швидко була програна, і Чорний Яструб потрапив у полон. Його повезли в турне великими містами Східного узбережжя, щоб вразити його всемогутністю Америки. Незважаючи на свій статус колишнього ворога, його полонителі ставилися до нього з гідністю та повагою, перш ніж надати йому невеликий будинок і ділянку землі в Айові, де він мав дожити решту днів.",
-    "Його автобіографія була продиктована перекладачеві Антуану Ле Клеру та записана його писарем і видавцем Дж. Б. Паттерсоном. Історія, яку розповідає Чорний Яструб, — це яскрава розповідь про життя на преріях, сповнена традицій і сенсу, але водночас розірвана війною та кровопролиттям. Згадуючи буколічне життя, яким він і його предки колись жили, і порівнюючи його з труднощами, з якими стикається його народ, його смуток стає відчутним; і коли його дні добігають кінця, читач бачить, що навіть для Чорного Яструба доля його народу здається неминучою."
    ],
    "description_lang": "uk"
   }
