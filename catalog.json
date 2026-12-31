@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T11:09:52+00:00",
+ "generated_at": "2026-12-31T11:20:16+00:00",
  "books": [
+  {
+   "id": "willa-cather-my-antonia",
+   "version": 1,
+   "tag": "willa-cather-my-antonia-v1",
+   "fingerprint": "a13cd4be8b4a5a5c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/willa-cather-my-antonia-v1",
+   "date": "2026-12-31T11:20:15Z",
+   "title": "Моя Антонія",
+   "author": "Вілла Кетер",
+   "original": "Willa Cather. My Ántonia",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/willa-cather/my-antonia",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/willa-cather-my-antonia-v1/willa-cather-my-antonia.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "willa-cather-my-antonia.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/willa-cather-my-antonia-v1/willa-cather-my-antonia.uk.epub",
+     "size": 1122567
+    },
+    {
+     "ext": "md",
+     "name": "willa-cather-my-antonia.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/willa-cather-my-antonia-v1/willa-cather-my-antonia.uk.md",
+     "size": 768812
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Написана у формі мемуарів, «Моя Антонія» розповідає про дружбу Джима Бердена з дочкою чеської родини іммігрантів. Нещодавно осиротілий, він переїжджає на захід, до Небраски, щоб жити з дідусем і бабусею. Тією ж потягом їде родина Шимердів, яка також прямує, щоб оселитися в цій місцевості. Життя Шимердів як піонерів сповнене труднощів: вони живуть у земляній хатині, працюють на полях і взимку закінчується їжа. Джим невдовзі закохується в Антонію, старшу дочку, і вони разом ростуть та досліджують навколишній ландшафт. Його очима ми бачимо, як вона формує землю навколо себе і як сама формується під тягарем злиднів.",
+    "Подібно до Джима, Вілла Кетер провела ранні роки в Небрасці, але більшу частину дорослого життя — у східних містах. Вона віддає шану своїй батьківщині своєю «Трилогією прерій» — романами «О, піонери!», «Пісня жайворонка» та «Моя Антонія». Вони просякнуті її характерною простою мовою, шанобливим ставленням до природи та ностальгією, навіть коли вона визнає труднощі минулого.",
+    "Видана 1918 року з великим ентузіазмом, «Моя Антонія» вважається одним із найкращих творів Кетер і визначальним моментом у становленні її як письменниці."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "wilkie-collins-man-and-wife",
    "version": 1,
@@ -43406,49 +43450,6 @@
    "description_lang": "uk"
   },
   {
-   "id": "baroness-orczy-pimpernel-and-rosemary",
-   "version": 1,
-   "tag": "baroness-orczy-pimpernel-and-rosemary-v1",
-   "fingerprint": "d8be4a8aa3d45e14",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/baroness-orczy-pimpernel-and-rosemary-v1",
-   "date": "2026-12-09T21:20:10Z",
-   "title": "Пімпернель і розмарин",
-   "author": "Баронеса Орці",
-   "original": "Baroness Orczy. Pimpernel and Rosemary",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Пригоди"
-   ],
-   "source": "https://standardebooks.org/ebooks/baroness-orczy/pimpernel-and-rosemary",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-pimpernel-and-rosemary-v1/baroness-orczy-pimpernel-and-rosemary.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "baroness-orczy-pimpernel-and-rosemary.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-pimpernel-and-rosemary-v1/baroness-orczy-pimpernel-and-rosemary.uk.epub",
-     "size": 840298
-    },
-    {
-     "ext": "md",
-     "name": "baroness-orczy-pimpernel-and-rosemary.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-pimpernel-and-rosemary-v1/baroness-orczy-pimpernel-and-rosemary.uk.md",
-     "size": 1016698
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Розмарі, колишнє кохання Пітера Блейкені, ось-ось має вийти заміж за одного з його друзів. Відома журналістка, її просять поїхати до Трансильванії та висвітлити румунську окупацію після Першої світової війни, адже вона багато разів бувала там у дитинстві з матір’ю Пітера. Вона погоджується перенести весілля, щоб її наречений міг поїхати з нею. Невдовзі після приїзду племінника та дівчини Пітера заарештовують за зраду, і Розмарі постає перед жахливим вибором, — тим часом Пітер прибуває до країни, ніби працюючи проти власної родини.",
-    "Як і в попередніх книгах серії, де вона заглиблювалася в історію кількох поколінь, цього разу баронеса Орці переносить дію на кілька десятиліть уперед, у роки, що настали одразу після Першої світової війни. Вирісши в Угорщині, вона обирає для своєї розповіді регіон, який добре знає, вплітаючи своїх вигаданих персонажів у реальну історію того часу."
-   ],
-   "description_lang": "uk"
-  },
-  {
    "id": "baroness-orczy-sir-percy-hits-back",
    "version": 1,
    "tag": "baroness-orczy-sir-percy-hits-back-v1",
@@ -43488,51 +43489,6 @@
    "review": true,
    "description": [
     "У французькій провінції Дофіне солдати прийшли заарештувати місцевих аристократів у рамках гніву та помсти Французької революції на всіх, хто має гроші. Молода жінка рятує родинні папери та гроші з їхнього будинку після арештів і переконує друга дитинства сховати цінності. Друга незабаром заарештовують за крадіжку, тож молода жінка вирушає туди, де його утримують, щоб захистити його. Її також згодом викривають і заарештовують, і Багряний Пурпур незабаром бере участь у плані порятунку. Але хто її батько, яка його роль в усіх цих подіях, і чи не потрапить він також під дію «Закону про підозрілих», який відправив стільки людей на гільйотину?"
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "baroness-orczy-lord-tonys-wife",
-   "version": 1,
-   "tag": "baroness-orczy-lord-tonys-wife-v1",
-   "fingerprint": "e5ba6a2f6e71dcfa",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/baroness-orczy-lord-tonys-wife-v1",
-   "date": "2026-12-09T19:42:07Z",
-   "title": "Дружина лорда Тоні",
-   "author": "Баронеса Орці",
-   "original": "Baroness Orczy. Lord Tony’s Wife",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Пригоди",
-    "Історичний роман"
-   ],
-   "source": "https://standardebooks.org/ebooks/baroness-orczy/lord-tonys-wife",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-lord-tonys-wife-v1/baroness-orczy-lord-tonys-wife.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "baroness-orczy-lord-tonys-wife.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-lord-tonys-wife-v1/baroness-orczy-lord-tonys-wife.uk.epub",
-     "size": 711501
-    },
-    {
-     "ext": "md",
-     "name": "baroness-orczy-lord-tonys-wife.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-lord-tonys-wife-v1/baroness-orczy-lord-tonys-wife.uk.md",
-     "size": 845062
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "У розпал Французької революції П’єр, молодий запальний хлопець, переконує юрбу повстати проти місцевого герцога. Натрапивши на карету дочки герцога під час їхнього походу, П’єр нападає на неї, його переїжджає карета, і він зникає. Прагнучи покарати когось за повстання, герцог наказує повісити батька П’єра.",
-    "Через багато років П’єр змінив ім’я, нажив багатство і втерся в довіру до герцога (який його не впізнає). П’єр має намір помститися за смерть батька і герцогу, і його дочці, і заручився допомогою Шовелена, непримиренного ворога Багряного Пімпернела. Пімпернелу доведеться нелегко, якщо він хоче зірвати плани П’єра.",
-    "Хоча ця шоста опублікована книга серії вийшла друком через кілька років після «Ельдорадо», за часовою лінією вона передує йому."
    ],
    "description_lang": "uk"
   }
