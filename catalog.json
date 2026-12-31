@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T21:26:41+00:00",
+ "generated_at": "2026-12-31T21:30:15+00:00",
  "books": [
+  {
+   "id": "winnifred-eaton-reeve-his-royal-nibs",
+   "version": 1,
+   "tag": "winnifred-eaton-reeve-his-royal-nibs-v1",
+   "fingerprint": "f674da347415f4f7",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/winnifred-eaton-reeve-his-royal-nibs-v1",
+   "date": "2026-12-31T21:30:14Z",
+   "title": "Його королівська величність",
+   "author": "Вінніфред Ітон Рів",
+   "original": "Winnifred Eaton Reeve. His Royal Nibs",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/winnifred-eaton-reeve/his-royal-nibs",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/winnifred-eaton-reeve-his-royal-nibs-v1/winnifred-eaton-reeve-his-royal-nibs.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "winnifred-eaton-reeve-his-royal-nibs.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/winnifred-eaton-reeve-his-royal-nibs-v1/winnifred-eaton-reeve-his-royal-nibs.uk.epub",
+     "size": 693827
+    },
+    {
+     "ext": "md",
+     "name": "winnifred-eaton-reeve-his-royal-nibs.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/winnifred-eaton-reeve-his-royal-nibs-v1/winnifred-eaton-reeve-his-royal-nibs.uk.md",
+     "size": 488741
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Молодого чоловіка, прозваного «Чіріо» за його англійське походження, охайний вигляд і випрасуваний костюм, несподівано приводить до вельми шанованого ранчо «О Бар О» єдина мета: запропонувати свої послуги найманцем і таким чином знайти новий початок у житті в чужій країні. Бригадир ранчо, Буллі Білл, здивований і роздратований непроханим гостем, вирішує дати Чіріо роботу, побачивши його холоднокровність у присутності переляканого стада, що врятувало сина власника ранчо від травми.",
+    "Чіріо доводить свою цінність за кожної нагоди й завойовує повагу, як щиру, так і неохочу, і вершників, і ковбоїв. Його щоденна наполеглива праця врівноважується розвитком дружби з хлопчиком, якого він урятував, Сенді Макферсоном, і сестрою хлопчика, Гільдою, до якої Чіріо відчуває симпатію і яка стала об’єктом його мистецьких пошуків.",
+    "Все йде добре для Чіріо, аж поки інцидент у загоні для таврування не повертає неприємні спогади про його минуле життя. Будучи визнаним боягузом і слабкою людиною своїм начальником і колегами, Чіріо хапається за останній шанс спокутувати свою провину й здійснити свою мрію: зіграти ввечері партію в шахи з канадським чемпіоном і відомим ранчером П. Д. Макферсоном.",
+    "«Його королівська милість» — це історія про стійкість, нове кохання та свіжі починання, натхненна бажанням Вінніфред Ітон Рів писати художню літературу, дія якої відбувається в Альберті, Канада, після кар’єри, присвяченої написанню творів на японську тематику під різними псевдонімами, найвідомішим з яких був «Оното Ватанна». «Його королівська милість» виявилася її останнім опублікованим романом."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "woodrow-wilson-the-new-freedom",
    "version": 1,
