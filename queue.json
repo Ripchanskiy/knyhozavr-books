@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "w-n-p-barbellion-the-journal-of-a-disappointed-m",
-   "title": "The Journal of a Disappointed Man",
-   "author": "W. N. P. Barbellion",
-   "percent": 65
-  },
-  {
    "id": "w-r-burnett-little-caesar",
    "title": "Little Caesar",
    "author": "W. R. Burnett",
-   "percent": 45
+   "percent": 76
   },
   {
    "id": "washington-irving-the-sketchbook-of-geoffrey-cra",
    "title": "The Sketchbook of Geoffrey Crayon, Gent.",
    "author": "Washington Irving",
-   "percent": 19
+   "percent": 76
   },
   {
    "id": "wilkie-collins-basil",
    "title": "Basil",
    "author": "Wilkie Collins",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 51
+  },
   {
    "id": "wilkie-collins-man-and-wife",
    "title": "Man and Wife",
-   "author": "Wilkie Collins"
-  },
+   "author": "Wilkie Collins",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "wilkie-collins-no-name",
    "title": "No Name",
@@ -177,8 +172,13 @@
    "id": "william-morris-the-roots-of-the-mountains",
    "title": "The Roots of the Mountains",
    "author": "William Morris"
+  },
+  {
+   "id": "william-morris-the-sundering-flood",
+   "title": "The Sundering Flood",
+   "author": "William Morris"
   }
  ],
- "waiting": 47,
- "generated_at": "2026-12-31T05:26:41+00:00"
+ "waiting": 46,
+ "generated_at": "2026-12-31T06:07:35+00:00"
 }
