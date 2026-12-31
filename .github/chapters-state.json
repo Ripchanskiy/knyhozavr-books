@@ -35,15 +35,6 @@
   "review": true,
   "tag": "apsley-cherry-garrard-the-worst-journey-in-the-w-v1"
  },
- "augustine-of-hippo-the-city-of-god-marcus-dods-g": {
-  "bytes": 7662545,
-  "chapters": 27,
-  "date": "2026-12-10",
-  "fingerprint": "659c47582b2daccd",
-  "rel": "augustine-of-hippo/the-city-of-god",
-  "review": true,
-  "tag": "augustine-of-hippo-the-city-of-god-marcus-dods-g-v1"
- },
  "baroness-orczy-el-dorado": {
   "bytes": 3626703,
   "chapters": 50,
@@ -8908,6 +8899,15 @@
   "rel": "william-gerhardie/futility",
   "review": true,
   "tag": "william-gerhardie-futility-v1"
+ },
+ "william-hazlitt-table-talk": {
+  "bytes": 3632838,
+  "chapters": 34,
+  "date": "2026-12-31",
+  "fingerprint": "0df67d780453be5a",
+  "rel": "william-hazlitt/table-talk",
+  "review": true,
+  "tag": "william-hazlitt-table-talk-v1"
  },
  "william-hope-hodgson-the-house-on-the-borderland": {
   "bytes": 1843615,
