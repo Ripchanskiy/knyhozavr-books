@@ -98,15 +98,6 @@
   "review": true,
   "tag": "arthur-ransome-swallows-and-amazons-v1"
  },
- "arthur-w-pinero-the-second-mrs-tanqueray": {
-  "bytes": 593067,
-  "chapters": 5,
-  "date": "2026-12-09",
-  "fingerprint": "93d80abc296e32b7",
-  "rel": "arthur-w-pinero/the-second-mrs-tanqueray",
-  "review": true,
-  "tag": "arthur-w-pinero-the-second-mrs-tanqueray-v1"
- },
  "august-strindberg-the-inferno-claud-field": {
   "bytes": 1303760,
   "chapters": 18,
@@ -8917,5 +8908,14 @@
   "rel": "wilkie-collins/basil",
   "review": true,
   "tag": "wilkie-collins-basil-v1"
+ },
+ "wilkie-collins-the-haunted-hotel": {
+  "bytes": 1979948,
+  "chapters": 29,
+  "date": "2026-12-31",
+  "fingerprint": "219fde2910388bae",
+  "rel": "wilkie-collins/the-haunted-hotel",
+  "review": true,
+  "tag": "wilkie-collins-the-haunted-hotel-v1"
  }
 }
