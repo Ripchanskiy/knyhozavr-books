@@ -3,41 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "wilkie-collins-man-and-wife",
-   "title": "Man and Wife",
-   "author": "Wilkie Collins",
-   "percent": 87
-  },
-  {
    "id": "willa-cather-my-antonia",
    "title": "My Ántonia",
    "author": "Willa Cather",
-   "percent": 16
-  },
-  {
-   "id": "willa-cather-o-pioneers",
-   "title": "O Pioneers!",
-   "author": "Willa Cather",
-   "percent": 13
+   "percent": 83
   },
   {
    "id": "willa-cather-one-of-ours",
    "title": "One of Ours",
    "author": "Willa Cather",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 37
+  },
   {
    "id": "willa-cather-the-professors-house",
    "title": "The Professor’s House",
-   "author": "Willa Cather"
+   "author": "Willa Cather",
+   "percent": 2
   },
   {
    "id": "willa-cather-the-song-of-the-lark",
    "title": "The Song of the Lark",
-   "author": "Willa Cather"
-  },
+   "author": "Willa Cather",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "william-beckford-vathek-samuel-henley",
    "title": "Vathek",
@@ -177,8 +167,18 @@
    "id": "woodrow-wilson-the-new-freedom",
    "title": "The New Freedom",
    "author": "Woodrow Wilson"
+  },
+  {
+   "id": "xavier-de-maistre-short-fiction-various-translat",
+   "title": "Short Fiction",
+   "author": "Xavier de Maistre"
+  },
+  {
+   "id": "yung-wing-my-life-in-china-and-america",
+   "title": "My Life in China and America",
+   "author": "Yung Wing"
   }
  ],
- "waiting": 37,
- "generated_at": "2026-12-31T10:28:50+00:00"
+ "waiting": 35,
+ "generated_at": "2026-12-31T11:09:51+00:00"
 }
