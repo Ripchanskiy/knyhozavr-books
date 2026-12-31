@@ -17,15 +17,6 @@
   "review": true,
   "tag": "alexandre-dumas-twenty-years-after-estes-and-lau-v1"
  },
- "anthony-trollope-the-small-house-at-allington": {
-  "bytes": 5917277,
-  "chapters": 60,
-  "date": "2026-12-11",
-  "fingerprint": "f3ec0dac2e29508e",
-  "rel": "anthony-trollope/the-small-house-at-allington",
-  "review": true,
-  "tag": "anthony-trollope-the-small-house-at-allington-v1"
- },
  "anthony-trollope-the-vicar-of-bullhampton": {
   "bytes": 5606481,
   "chapters": 74,
@@ -8908,6 +8899,15 @@
   "rel": "william-dean-howells/indian-summer",
   "review": true,
   "tag": "william-dean-howells-indian-summer-v1"
+ },
+ "william-dean-howells-the-rise-of-silas-lapham": {
+  "bytes": 2968354,
+  "chapters": 27,
+  "date": "2026-12-31",
+  "fingerprint": "7aeeb0134a5ab7b5",
+  "rel": "william-dean-howells/the-rise-of-silas-lapham",
+  "review": true,
+  "tag": "william-dean-howells-the-rise-of-silas-lapham-v1"
  },
  "william-f-cody-the-life-of-buffalo-bill": {
   "bytes": 2675205,
