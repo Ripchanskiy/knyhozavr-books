@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T10:19:46+00:00",
+ "generated_at": "2026-12-31T10:22:43+00:00",
  "books": [
+  {
+   "id": "willa-cather-death-comes-for-the-archbishop",
+   "version": 1,
+   "tag": "willa-cather-death-comes-for-the-archbishop-v1",
+   "fingerprint": "a7224e4e580db8a4",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/willa-cather-death-comes-for-the-archbishop-v1",
+   "date": "2026-12-31T10:22:43Z",
+   "title": "Смерть приходить до архієпископа",
+   "author": "Вілла Кетер",
+   "original": "Willa Cather. Death Comes for the Archbishop",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/willa-cather/death-comes-for-the-archbishop",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/willa-cather-death-comes-for-the-archbishop-v1/willa-cather-death-comes-for-the-archbishop.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "willa-cather-death-comes-for-the-archbishop.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/willa-cather-death-comes-for-the-archbishop-v1/willa-cather-death-comes-for-the-archbishop.uk.epub",
+     "size": 773374
+    },
+    {
+     "ext": "md",
+     "name": "willa-cather-death-comes-for-the-archbishop.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/willa-cather-death-comes-for-the-archbishop-v1/willa-cather-death-comes-for-the-archbishop.uk.md",
+     "size": 674272
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Події цього короткого роману розгортаються у 1850-х роках і розповідають про боротьбу та перемоги єпископа Жана Марі Латура та його вірного друга і вікарія, отця Жозефа Вайяна. Їх відправили відродити та поширити римсько-католицьку віру в місцевості, де вона занепала: у Нью-Мексико, нещодавно анексованому Сполученими Штатами. Ця пустельна та віддалена територія є домом для багатьох різноманітних груп: мексиканців, зокрема тих, що живуть на ранчо, заснованих сотні років тому; індіанців, які живуть там набагато довше і які поділені мовою та звичаями на тридцять націй; і новоприбулих — мисливців, торговців хутром та тих, хто шукає золото. Ця книга так само їхня історія, як і історія священників та величезних змін, яких зазнала сама земля в ті роки.",
+    "«Смерть приходить за архієпископом» став відходом від звичного для Вілли Кетер, яка вже опублікувала вісім романів до виходу цього твору в 1927 році. Цей роман не намагається дотримуватися єдиної цілісної історії, як це роблять багато історичних романів; натомість його дев’ять розділів є епізодичними, наповненими історіями, легендами, історичними фактами та описами Південного Заходу, який Кетер відвідувала протягом багатьох років до початку написання книги.",
+    "Багато головних персонажів, зокрема єпископ та його вікарій, є завуальованими версіями реальних історичних постатей, тоді як інші відомі мешканці Нью-Мексико того часу, зокрема фронтирмен Кіт Карсон та «могутній старий священник» Антоніо Хосе Мартінес, постають під своїми справжніми іменами."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "wilkie-collins-no-name",
    "version": 1,
