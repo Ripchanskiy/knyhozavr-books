@@ -6,25 +6,25 @@
    "id": "william-dean-howells-a-hazard-of-new-fortunes",
    "title": "A Hazard of New Fortunes",
    "author": "William Dean Howells",
-   "percent": 30
+   "percent": 67
   },
   {
    "id": "william-dean-howells-indian-summer",
    "title": "Indian Summer",
    "author": "William Dean Howells",
-   "percent": 36
+   "percent": 83
   },
   {
    "id": "william-dean-howells-the-rise-of-silas-lapham",
    "title": "The Rise of Silas Lapham",
    "author": "William Dean Howells",
-   "percent": 10
+   "percent": 48
   },
   {
    "id": "william-f-cody-the-life-of-buffalo-bill",
    "title": "The Life of Buffalo Bill",
    "author": "William F. Cody",
-   "percent": 2
+   "percent": 87
   }
  ],
  "next": [
@@ -170,5 +170,5 @@
   }
  ],
  "waiting": 28,
- "generated_at": "2026-12-31T13:09:57+00:00"
+ "generated_at": "2026-12-31T14:12:26+00:00"
 }
