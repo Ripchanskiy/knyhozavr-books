@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T04:08:10+00:00",
+ "generated_at": "2026-12-31T04:08:35+00:00",
  "books": [
+  {
+   "id": "w-e-b-du-bois-the-souls-of-black-folk",
+   "version": 1,
+   "tag": "w-e-b-du-bois-the-souls-of-black-folk-v1",
+   "fingerprint": "c575e67514587c0e",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/w-e-b-du-bois-the-souls-of-black-folk-v1",
+   "date": "2026-12-31T04:08:34Z",
+   "title": "Душі чорного народу",
+   "author": "В. Е. Б. Дюбуа",
+   "original": "W. E. B. Du Bois. The Souls of Black Folk",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/w-e-b-du-bois/the-souls-of-black-folk",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/w-e-b-du-bois-the-souls-of-black-folk-v1/w-e-b-du-bois-the-souls-of-black-folk.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "w-e-b-du-bois-the-souls-of-black-folk.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/w-e-b-du-bois-the-souls-of-black-folk-v1/w-e-b-du-bois-the-souls-of-black-folk.uk.epub",
+     "size": 1361645
+    },
+    {
+     "ext": "md",
+     "name": "w-e-b-du-bois-the-souls-of-black-folk.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/w-e-b-du-bois-the-souls-of-black-folk-v1/w-e-b-du-bois-the-souls-of-black-folk.uk.md",
+     "size": 712188
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Коли в 1903 році вперше було опубліковано «Душі чорних людей» В. Е. Б. Дю Буа, ця праця стала поворотним моментом в обговоренні раси в Сполучених Штатах. Раніше афроамериканські автори прокладали шлях мемуарами та автобіографічними романами — наративними творами, що зображували афроамериканський досвід через історії окремих людей. Дю Буа уявляв собі працю, яка б зобразила досвід афроамериканців як народу.",
+    "Як професор соціології, Дю Буа природно схилявся до наукового та академічного підходу. Але він також, на свій подив, ставав політичним активістом і дедалі більше розчаровувався в суто інтелектуальних аргументах, коли його співвітчизників-афроамериканців лінчували, морили голодом і виганяли з їхньої землі. З цієї напруги між науковою строгістю та праведним гнівом виникла книга, яка стала основоположним текстом як для соціології, так і для руху за громадянські права.",
+    "Чотирнадцять есе цієї книги переплітають історичні дослідження, соціологічний аналіз, репортажі з перших рук, політичні аргументи та незгасну, сповнену надії віру в можливість Америки. Багато ідей, які Дю Буа представив у книзі, стали наріжними каменями сучасного дискурсу, зокрема «завіса раси» та концепція подвійної свідомості. Ці ідеї, що спочатку були вкорінені в расових питаннях, виявилися співзвучними для широкого кола інших маргіналізованих груп і надали корисну основу для розуміння природи гноблення та шляху до визволення."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "w-e-b-du-bois-dark-princess",
    "version": 1,
