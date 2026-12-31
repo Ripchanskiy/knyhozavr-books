@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T15:58:12+00:00",
+ "generated_at": "2026-12-31T16:21:30+00:00",
  "books": [
+  {
+   "id": "william-hope-hodgson-the-house-on-the-borderland",
+   "version": 1,
+   "tag": "william-hope-hodgson-the-house-on-the-borderland-v1",
+   "fingerprint": "4572a407a7dca6df",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/william-hope-hodgson-the-house-on-the-borderland-v1",
+   "date": "2026-12-31T16:21:30Z",
+   "title": "Дім на межі",
+   "author": "Вільям Гоуп Годжсон",
+   "original": "William Hope Hodgson. The House on the Borderland",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/william-hope-hodgson/the-house-on-the-borderland",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-hope-hodgson-the-house-on-the-borderland-v1/william-hope-hodgson-the-house-on-the-borderland.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "william-hope-hodgson-the-house-on-the-borderland.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-hope-hodgson-the-house-on-the-borderland-v1/william-hope-hodgson-the-house-on-the-borderland.uk.epub",
+     "size": 805785
+    },
+    {
+     "ext": "md",
+     "name": "william-hope-hodgson-the-house-on-the-borderland.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-hope-hodgson-the-house-on-the-borderland-v1/william-hope-hodgson-the-house-on-the-borderland.uk.md",
+     "size": 469047
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Дім на межі» є унікальним у кількох аспектах. Сам наратив є подвійною обрамленою розповіддю: редактор тому представляє рукопис, який він знайшов за загадкових обставин, описуючи розповідь двох рибалок, які, своєю чергою, виявили написаний від руки опис космічного переслідування відлюдного дому, що стоїть у глушині.",
+    "Крім того, цей роман є одним із перших прикладів відходу жахливої літератури від готичного стилю надприродних, психологічних переслідувань до більш реалістичних, науково-фантастичних/космічних жахливих тем. Відлюдника, серед інших подій, переносять у таємничу над-універсальну площину, населену монстрами та прадавніми богами; а його дім витримує напади легіонів монстрів, коли він подорожує крізь час і сонячну систему.",
+    "Книга мала великий вплив на Г. Ф. Лавкрафта, який сам прославився космічними жахливими темами у своїх творах. Концепція байдужого, а навіть злого, всесвіту, яка так турбувала Лавкрафта, є центральною в цьому надзвичайно дивному романі."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "william-gerhardie-futility",
    "version": 1,
@@ -43261,51 +43305,6 @@
     "У першій частині, що складається з десяти книг, Августин критикує язичницьку релігію та філософію. Використовуючи джерела з праць шанованих римських істориків і філософів, він намагається показати, що римські боги не врятували Рим від попередніх лих чи морального занепаду, і що поклоніння римським богам не може принести ні тимчасового, ні вічного щастя. Він також відповідає на критику християнства з боку язичницьких філософів, намагаючись розвінчати їхні заперечення проти християнської філософії, водночас підтверджуючи багато з того, що вважає істинним, особливо в платонізмі.",
     "У другій частині Августин простежує походження та остаточну долю світу, представляючи цю історію як заснування, розвиток і кінець двох «градів»: Граду Божого (яким править Бог) і Земного граду (яким править диявол). Він досліджує створення світу, розглядає походження зла, гріха та смерті, а потім аналізує паралельні історії обох градів, використовуючи як біблійні, так і світські історичні джерела. Далі він звертається до Страшного суду, обґрунтовуючи, чому мешканці Земного граду зрештою прагнуть вічного нещастя, тоді як прагнення до Бога принесло б вічне блаженство.",
     "«Град Божий» — це широка за обсягом праця з історії, апологетики, політичної та моральної філософії. Вона також охоплює багато важливих тем у теології, таких як проблема зла, питання щодо вільної волі, а також божественного всезнання й всемогутності. Це одна з найвпливовіших книг в історії Заходу, і вона продовжує впливати на сучасність."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "arthur-ransome-swallows-and-amazons",
-   "version": 1,
-   "tag": "arthur-ransome-swallows-and-amazons-v1",
-   "fingerprint": "fa0ac6ab04b9d7cb",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arthur-ransome-swallows-and-amazons-v1",
-   "date": "2026-12-10T07:42:18Z",
-   "title": "Ластівки та Амазонки",
-   "author": "Артур Ренсом",
-   "original": "Arthur Ransome. Swallows and Amazons",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Пригоди",
-    "Дитяча література"
-   ],
-   "source": "https://standardebooks.org/ebooks/arthur-ransome/swallows-and-amazons",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-ransome-swallows-and-amazons-v1/arthur-ransome-swallows-and-amazons.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "arthur-ransome-swallows-and-amazons.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-ransome-swallows-and-amazons-v1/arthur-ransome-swallows-and-amazons.uk.epub",
-     "size": 1260558
-    },
-    {
-     "ext": "md",
-     "name": "arthur-ransome-swallows-and-amazons.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-ransome-swallows-and-amazons-v1/arthur-ransome-swallows-and-amazons.uk.md",
-     "size": 923647
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Четверо дітей Вокерів — Джон, Сюзан, Тітті та Роджер — проводять літо з матір’ю в Озерному краї, поки їхній батько служить на флоті. Отримавши дозвіл користуватися човном-дінґі, що належить їхньому помешканню, «Ластівкою», вони також благають дозволу самостійно розбити табір на сусідньому острові.",
-    "З дозволу їхньої розуміючої (і довірливої) матері їхні пригоди починаються. По-перше, вони не перші, хто розбив табір на острові. Незабаром вони зустрічають попередніх мешканців: капітана Ненсі та її сестру Пеґґі, які плавають на «Амазонці». Хоча спочатку між ними оголошено війну, вони незабаром стають союзниками проти спільного ворога — дядька Амазонок, капітана Флінта.",
-    "«Ластівки та Амазонки» стали першим із серії з дюжини романів, відомих загалом під цією назвою. Хоча мода на таку дитячу літературу минула, роман Ренсома набув статусу класичного. Його неодноразово екранізували для телебачення, кіно та радіо, а в 2003 році він посів 57-ме місце в «Великому читанні» BBC, пошуку «найулюбленішого роману нації». Як зауважила Кейт Гаас у своєму есе для Washington Post, «оспівування дружби, уяви, чесної гри та досліджень» допомагає пояснити його незмінну привабливість."
    ],
    "description_lang": "uk"
   },
