@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "william-makepeace-thackeray-the-history-of-henry",
-   "title": "The History of Henry Esmond",
-   "author": "William Makepeace Thackeray",
-   "percent": 78
-  },
-  {
    "id": "william-morris-the-roots-of-the-mountains",
    "title": "The Roots of the Mountains",
    "author": "William Morris",
-   "percent": 6
+   "percent": 27
   },
   {
    "id": "william-morris-the-sundering-flood",
    "title": "The Sundering Flood",
    "author": "William Morris",
-   "percent": 10
+   "percent": 60
   },
   {
    "id": "william-morris-the-water-of-the-wondrous-isles",
    "title": "The Water of the Wondrous Isles",
    "author": "William Morris",
+   "percent": 33
+  },
+  {
+   "id": "william-morris-the-well-at-the-worlds-end",
+   "title": "The Well at the World’s End",
+   "author": "William Morris",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "william-morris-the-well-at-the-worlds-end",
-   "title": "The Well at the World’s End",
-   "author": "William Morris"
-  },
   {
    "id": "william-morris-the-wood-beyond-the-world",
    "title": "The Wood Beyond the World",
@@ -104,6 +99,6 @@
    "author": "Zofia Nałkowska"
   }
  ],
- "waiting": 15,
- "generated_at": "2026-12-31T18:02:33+00:00"
+ "waiting": 14,
+ "generated_at": "2026-12-31T18:30:07+00:00"
 }
