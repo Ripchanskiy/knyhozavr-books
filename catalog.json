@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T08:35:29+00:00",
+ "generated_at": "2026-12-31T09:32:55+00:00",
  "books": [
+  {
+   "id": "will-james-smoky-the-cowhorse",
+   "version": 1,
+   "tag": "will-james-smoky-the-cowhorse-v1",
+   "fingerprint": "be05b6acec50d305",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/will-james-smoky-the-cowhorse-v1",
+   "date": "2026-12-31T09:32:55Z",
+   "title": "Смокі — коник-вояк",
+   "author": "Вілл Джеймс",
+   "original": "Will James. Smoky the Cowhorse",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/will-james/smoky-the-cowhorse",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/will-james-smoky-the-cowhorse-v1/will-james-smoky-the-cowhorse.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "will-james-smoky-the-cowhorse.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/will-james-smoky-the-cowhorse-v1/will-james-smoky-the-cowhorse.uk.epub",
+     "size": 802718
+    },
+    {
+     "ext": "md",
+     "name": "will-james-smoky-the-cowhorse.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/will-james-smoky-the-cowhorse-v1/will-james-smoky-the-cowhorse.uk.md",
+     "size": 705277
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "На віддаленому гірському хребті на американському Заході народжується і зростає молоде лоша на ім’я Смокі. Перші кілька років життя йому дозволяють вільно бігати, але згодом його ловить і приручає ковбой на ім’я Клінт. Клінт бачить у Смокі щось особливе і швидко закохується в цього розумного, дикого молодого коня. З плином років Смокі доводиться долати безліч випробувань: від гірських левів і зимових буревіїв до конокрадів і найбільшого виклику, з яким стикається дика природа: сучасному суспільству.",
+    "«Смокі, ковбойський кінь», лауреат медалі Ньюбері 1927 року, є найвідомішою книгою Вілла Джеймса. Отримавши нагороду, Джеймс висловив здивування, адже мав намір написати цю книгу для дорослих."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "wilkie-collins-the-dead-secret",
    "version": 1,
@@ -43314,49 +43357,6 @@
     "У розпал Французької революції П’єр, молодий запальний хлопець, переконує юрбу повстати проти місцевого герцога. Натрапивши на карету дочки герцога під час їхнього походу, П’єр нападає на неї, його переїжджає карета, і він зникає. Прагнучи покарати когось за повстання, герцог наказує повісити батька П’єра.",
     "Через багато років П’єр змінив ім’я, нажив багатство і втерся в довіру до герцога (який його не впізнає). П’єр має намір помститися за смерть батька і герцогу, і його дочці, і заручився допомогою Шовелена, непримиренного ворога Багряного Пімпернела. Пімпернелу доведеться нелегко, якщо він хоче зірвати плани П’єра.",
     "Хоча ця шоста опублікована книга серії вийшла друком через кілька років після «Ельдорадо», за часовою лінією вона передує йому."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "august-strindberg-the-red-room-ellie-schleussner",
-   "version": 1,
-   "tag": "august-strindberg-the-red-room-ellie-schleussner-v1",
-   "fingerprint": "4abff51dbb6a5779",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/august-strindberg-the-red-room-ellie-schleussner-v1",
-   "date": "2026-12-09T19:11:28Z",
-   "title": "Червона кімната",
-   "author": "Серпень Стріндберг",
-   "original": "August Strindberg. The Red Room",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Художня проза"
-   ],
-   "source": "https://standardebooks.org/ebooks/august-strindberg/the-red-room/ellie-schleussner",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/august-strindberg-the-red-room-ellie-schleussner-v1/august-strindberg-the-red-room-ellie-schleussner.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "august-strindberg-the-red-room-ellie-schleussner.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/august-strindberg-the-red-room-ellie-schleussner-v1/august-strindberg-the-red-room-ellie-schleussner.uk.epub",
-     "size": 804033
-    },
-    {
-     "ext": "md",
-     "name": "august-strindberg-the-red-room-ellie-schleussner.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/august-strindberg-the-red-room-ellie-schleussner-v1/august-strindberg-the-red-room-ellie-schleussner.uk.md",
-     "size": 934785
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Роман Августа Стріндберга «Червона кімната» зосереджується на службовці Арвіді Фальку, який намагається знайти сенс життя через прагнення до письменництва. Його супроводжує гурт художників, скульпторів і філософів, кожен зі своєю подорожжю до істини, які зустрічаються в «Червоній кімнаті» місцевого ресторану.",
-    "«Червона кімната» значною мірою спирається на власний досвід Августа. Вона була опублікована у Швеції в 1879 році. Її сприйняли не надто прихильно на батьківщині — одна з великих газет назвала її «брудом», але в решті Скандинавії роман мав більший успіх і невдовзі був визнаний і в Швеції. Відтоді його переклали багатьма мовами, зокрема англійською в перекладі Еллі Шлойсснер 1913 року, який і представлено тут."
    ],
    "description_lang": "uk"
   },
