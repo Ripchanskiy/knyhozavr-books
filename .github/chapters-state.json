@@ -98,15 +98,6 @@
   "review": true,
   "tag": "arthur-ransome-swallows-and-amazons-v1"
  },
- "august-strindberg-the-inferno-claud-field": {
-  "bytes": 1303760,
-  "chapters": 18,
-  "date": "2026-12-09",
-  "fingerprint": "433886d82bd78614",
-  "rel": "august-strindberg/the-inferno",
-  "review": true,
-  "tag": "august-strindberg-the-inferno-claud-field-v1"
- },
  "august-strindberg-the-red-room-ellie-schleussner": {
   "bytes": 2626916,
   "chapters": 30,
@@ -8908,6 +8899,15 @@
   "rel": "wilkie-collins/basil",
   "review": true,
   "tag": "wilkie-collins-basil-v1"
+ },
+ "wilkie-collins-the-dead-secret": {
+  "bytes": 3157019,
+  "chapters": 29,
+  "date": "2026-12-31",
+  "fingerprint": "04933c783e41ee78",
+  "rel": "wilkie-collins/the-dead-secret",
+  "review": true,
+  "tag": "wilkie-collins-the-dead-secret-v1"
  },
  "wilkie-collins-the-haunted-hotel": {
   "bytes": 1979948,
