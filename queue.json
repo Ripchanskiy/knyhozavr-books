@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "virginia-woolf-jacobs-room",
-   "title": "Jacob’s Room",
-   "author": "Virginia Woolf",
-   "percent": 76
-  },
-  {
    "id": "virginia-woolf-night-and-day",
    "title": "Night and Day",
    "author": "Virginia Woolf",
-   "percent": 29
+   "percent": 38
   },
   {
    "id": "virginia-woolf-the-voyage-out",
    "title": "The Voyage Out",
    "author": "Virginia Woolf",
-   "percent": 30
+   "percent": 41
   },
   {
    "id": "w-e-b-du-bois-dark-princess",
    "title": "Dark Princess",
    "author": "W. E. B. Du Bois",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 12
+  },
   {
    "id": "w-e-b-du-bois-the-quest-of-the-silver-fleece",
    "title": "The Quest of the Silver Fleece",
-   "author": "W. E. B. Du Bois"
-  },
+   "author": "W. E. B. Du Bois",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "w-e-b-du-bois-the-souls-of-black-folk",
    "title": "The Souls of Black Folk",
@@ -177,8 +172,13 @@
    "id": "william-hazlitt-table-talk",
    "title": "Table-Talk",
    "author": "William Hazlitt"
+  },
+  {
+   "id": "william-hope-hodgson-the-house-on-the-borderland",
+   "title": "The House on the Borderland",
+   "author": "William Hope Hodgson"
   }
  ],
- "waiting": 55,
- "generated_at": "2026-12-31T01:49:21+00:00"
+ "waiting": 54,
+ "generated_at": "2026-12-31T02:05:32+00:00"
 }
