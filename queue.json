@@ -6,38 +6,28 @@
    "id": "william-makepeace-thackeray-the-history-of-henry",
    "title": "The History of Henry Esmond",
    "author": "William Makepeace Thackeray",
-   "percent": 70
-  },
-  {
-   "id": "william-makepeace-thackeray-the-luck-of-barry-ly",
-   "title": "The Luck of Barry Lyndon",
-   "author": "William Makepeace Thackeray",
-   "percent": 98
-  },
-  {
-   "id": "william-morris-news-from-nowhere",
-   "title": "News from Nowhere",
-   "author": "William Morris",
-   "percent": 93
+   "percent": 74
   },
   {
    "id": "william-morris-the-house-of-the-wolfings",
    "title": "The House of the Wolfings",
    "author": "William Morris",
-   "percent": 85
-  }
- ],
- "next": [
+   "percent": 94
+  },
   {
    "id": "william-morris-the-roots-of-the-mountains",
    "title": "The Roots of the Mountains",
-   "author": "William Morris"
+   "author": "William Morris",
+   "percent": 3
   },
   {
    "id": "william-morris-the-sundering-flood",
    "title": "The Sundering Flood",
-   "author": "William Morris"
-  },
+   "author": "William Morris",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "william-morris-the-water-of-the-wondrous-isles",
    "title": "The Water of the Wondrous Isles",
@@ -119,6 +109,6 @@
    "author": "Zofia Nałkowska"
   }
  ],
- "waiting": 18,
- "generated_at": "2026-12-31T17:52:35+00:00"
+ "waiting": 16,
+ "generated_at": "2026-12-31T17:57:57+00:00"
 }
