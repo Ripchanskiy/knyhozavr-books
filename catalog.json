@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T06:49:15+00:00",
+ "generated_at": "2026-12-31T07:52:17+00:00",
  "books": [
+  {
+   "id": "wilkie-collins-the-haunted-hotel",
+   "version": 1,
+   "tag": "wilkie-collins-the-haunted-hotel-v1",
+   "fingerprint": "219fde2910388bae",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/wilkie-collins-the-haunted-hotel-v1",
+   "date": "2026-12-31T07:52:17Z",
+   "title": "Зачарований готель",
+   "author": "Вілкі Коллінз",
+   "original": "Wilkie Collins. The Haunted Hotel",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/wilkie-collins/the-haunted-hotel",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/wilkie-collins-the-haunted-hotel-v1/wilkie-collins-the-haunted-hotel.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "wilkie-collins-the-haunted-hotel.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/wilkie-collins-the-haunted-hotel-v1/wilkie-collins-the-haunted-hotel.uk.epub",
+     "size": 787741
+    },
+    {
+     "ext": "md",
+     "name": "wilkie-collins-the-haunted-hotel.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/wilkie-collins-the-haunted-hotel-v1/wilkie-collins-the-haunted-hotel.uk.md",
+     "size": 597557
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Один із коротших романів Вілкі Коллінза «Зачарований готель» був опублікований 1878 року як щомісячний серіал у шести частинах у журналі «Белґравія». Більшість драматичних і сенсаційних частин роману розгортаються у Венеції та містять більше наголосу на надприродному, ніж зазвичай у творах Коллінза.",
+    "У центрі сюжету — смерть заможного барона Монбаррі в готелі у Венеції. Цьому передує його незрозуміле розірвання попередніх заручин із вродливою молодою жінкою та його наступний шлюб із таємничою графинею, нездоровою на вигляд вдовою. Молодший брат Монбаррі та дівчина, яку він відкинув, вирушають, щоб дізнатися більше про його смерть.",
+    "Принаймні один біограф вважає цей роман своєрідним халтурним твором, написаним тому, що Коллінз відчайдушно потребував грошей. Він був настільки відчайдушним, що згодом продав переклад і міжнародні права на роман, через що потрапив у юридичні проблеми з оригінальним видавцем, зробивши це без їхнього дозволу."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "wilkie-collins-basil",
    "version": 1,
@@ -43400,50 +43444,6 @@
     "Сам позитивізм є поєднанням філософії та способу життя. Тут Конт викладає різні засади цієї філософії, описуючи те, що він вважає шістьма основними характеристиками системи. Конт вдається до дивовижних деталей, доходячи до опису дрібниць, як-от те, як слід навчати дітей, структура єдиного глобального комітету націй, нові прапори, календарі, роль мистецтва тощо. Він завершує книгу тим, що називає «Релігією Людства» — світською релігією, покликаною замінити традиційні релігії, якими люди того часу дедалі більше розчаровувалися.",
     "Книга і теорія є цілком продуктами свого часу. Конт народився наприкінці Французької революції та жив у Парижі в той час, коли республіканські ідеї, повага до науки, революційний і прогресивний дух створили сприятливий ґрунт для змін. Він розглядав позитивізм як єдине вирішення більшості проблем того часу, зокрема комунізму, становища робітничого класу, відходу від традиційної релігії та постійних війн і чвар, які переслідували людство.",
     "Теорії Конта здобули величезну кількість прихильників: ви, можливо, навіть упізнаєте позитивістський девіз «Порядок і прогрес», викарбуваний на національному прапорі Бразилії. Хоча позитивізм і його виконавчий орган, Церква Людства, сьогодні, здається, виживають у значній кількості лише в Бразилії — і навіть там у значно занепалому стані — його теорії мали величезний вплив на виникнення багатьох «етичних товариств» і світських церковних рухів у всьому світі."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "arthur-w-pinero-the-second-mrs-tanqueray",
-   "version": 1,
-   "tag": "arthur-w-pinero-the-second-mrs-tanqueray-v1",
-   "fingerprint": "93d80abc296e32b7",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arthur-w-pinero-the-second-mrs-tanqueray-v1",
-   "date": "2026-12-09T16:50:14Z",
-   "title": "Друга місіс Тенкерей",
-   "author": "Артур В. Пінеро",
-   "original": "Arthur W. Pinero. The Second Mrs. Tanqueray",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Драма"
-   ],
-   "source": "https://standardebooks.org/ebooks/arthur-w-pinero/the-second-mrs-tanqueray",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-w-pinero-the-second-mrs-tanqueray-v1/arthur-w-pinero-the-second-mrs-tanqueray.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "arthur-w-pinero-the-second-mrs-tanqueray.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-w-pinero-the-second-mrs-tanqueray-v1/arthur-w-pinero-the-second-mrs-tanqueray.uk.epub",
-     "size": 756000
-    },
-    {
-     "ext": "md",
-     "name": "arthur-w-pinero-the-second-mrs-tanqueray.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-w-pinero-the-second-mrs-tanqueray-v1/arthur-w-pinero-the-second-mrs-tanqueray.uk.md",
-     "size": 236420
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Артур Пінеро написав п’єсу «Друга місіс Тенкерей» 1893 року після створення кількох успішних фарсів. Граючи на популярному в мелодрамах сюжеті про «жінку з минулим», Пінеро спрямував його в більш серйозне русло, зосередивши п’єсу навколо соціальних наслідків, що виникають, коли Обрі Тенкерей одружується вдруге, намагаючись спокутувати жінку з сумнівним минулим.",
-    "Структура п’єси базується на принципах «добре зробленої п’єси», популярної протягом усього XIX століття. Але так само, як Вальд маніпулював конвенціями «добре зробленої п’єси», щоб створити нову форму комедії, так і Артур Пінеро маніпулював нею, відмовившись від щасливого кінця, щоб створити піднесену форму трагедії.",
-    "П’єсу «Друга місіс Тенкерей» уперше поставили 1893 року в театрі «Сент-Джеймс» у Лондоні в час, коли Англія все ще опиралася зростаючому в Європі руху до реалізму та зображення реальних соціальних проблем і людської аморальності. Але хоча її вважали шокуючою, вона мала успіх і принесла значний прибуток. Історик театру Дж. П. Веарінг висловився так: «хоча й не така авангардна, як п’єси Ібсена, «Тенкерей» зіштовхнула своїх модних глядачів із «Сент-Джеймса» з такою соціальною проблемою, яку вони могли витримати»."
    ],
    "description_lang": "uk"
   },
