@@ -116,15 +116,6 @@
   "review": true,
   "tag": "baroness-orczy-el-dorado-v1"
  },
- "baroness-orczy-the-first-sir-percy": {
-  "bytes": 2054314,
-  "chapters": 17,
-  "date": "2026-12-09",
-  "fingerprint": "c0797c90813ca1da",
-  "rel": "baroness-orczy/the-first-sir-percy",
-  "review": true,
-  "tag": "baroness-orczy-the-first-sir-percy-v1"
- },
  "baroness-orczy-the-laughing-cavalier": {
   "bytes": 3620886,
   "chapters": 47,
@@ -8917,5 +8908,14 @@
   "rel": "william-beckford/vathek",
   "review": true,
   "tag": "william-beckford-vathek-samuel-henley-v1"
+ },
+ "william-craft-ellen-craft-running-a-thousand-mil": {
+  "bytes": 527752,
+  "chapters": 4,
+  "date": "2026-12-31",
+  "fingerprint": "9231faad35e20a37",
+  "rel": "book/william-craft-ellen-craft-running-a-thousand-mil",
+  "review": true,
+  "tag": "william-craft-ellen-craft-running-a-thousand-mil-v1"
  }
 }
