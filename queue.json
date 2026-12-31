@@ -3,41 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "w-e-b-du-bois-dark-princess",
-   "title": "Dark Princess",
-   "author": "W. E. B. Du Bois",
-   "percent": 86
-  },
-  {
    "id": "w-e-b-du-bois-the-quest-of-the-silver-fleece",
    "title": "The Quest of the Silver Fleece",
    "author": "W. E. B. Du Bois",
-   "percent": 55
-  },
-  {
-   "id": "w-e-b-du-bois-the-souls-of-black-folk",
-   "title": "The Souls of Black Folk",
-   "author": "W. E. B. Du Bois",
-   "percent": 45
+   "percent": 65
   },
   {
    "id": "w-h-davies-the-autobiography-of-a-super-tramp",
    "title": "The Autobiography of a Super-Tramp",
    "author": "W. H. Davies",
-   "percent": 3
-  }
- ],
- "next": [
+   "percent": 54
+  },
   {
    "id": "w-h-hudson-the-purple-land",
    "title": "The Purple Land",
-   "author": "W. H. Hudson"
+   "author": "W. H. Hudson",
+   "percent": 1
   },
   {
    "id": "w-n-p-barbellion-the-journal-of-a-disappointed-m",
    "title": "The Journal of a Disappointed Man",
-   "author": "W. N. P. Barbellion"
-  },
+   "author": "W. N. P. Barbellion",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "w-r-burnett-little-caesar",
    "title": "Little Caesar",
@@ -177,8 +167,18 @@
    "id": "william-james-pragmatism",
    "title": "Pragmatism",
    "author": "William James"
+  },
+  {
+   "id": "william-makepeace-thackeray-the-history-of-henry",
+   "title": "The History of Henry Esmond",
+   "author": "William Makepeace Thackeray"
+  },
+  {
+   "id": "william-makepeace-thackeray-the-luck-of-barry-ly",
+   "title": "The Luck of Barry Lyndon",
+   "author": "William Makepeace Thackeray"
   }
  ],
- "waiting": 52,
- "generated_at": "2026-12-31T03:48:12+00:00"
+ "waiting": 50,
+ "generated_at": "2026-12-31T04:08:33+00:00"
 }
