@@ -1,4 +1,346 @@
 {
+ "a-a-milne-the-red-house-mystery": {
+  "bytes": 1756291,
+  "chapters": 22,
+  "date": "2026-11-26",
+  "fingerprint": "e1cde1688154540b",
+  "rel": "a-a-milne/the-red-house-mystery",
+  "review": true,
+  "tag": "a-a-milne-the-red-house-mystery-v1"
+ },
+ "a-e-w-mason-at-the-villa-rose": {
+  "bytes": 1876409,
+  "chapters": 21,
+  "date": "2026-11-26",
+  "fingerprint": "3ba0a1a5509733e7",
+  "rel": "a-e-w-mason/at-the-villa-rose",
+  "review": true,
+  "tag": "a-e-w-mason-at-the-villa-rose-v1"
+ },
+ "a-e-w-mason-the-four-feathers": {
+  "bytes": 2817745,
+  "chapters": 34,
+  "date": "2026-11-26",
+  "fingerprint": "6493e89217bb67d6",
+  "rel": "a-e-w-mason/the-four-feathers",
+  "review": true,
+  "tag": "a-e-w-mason-the-four-feathers-v1"
+ },
+ "a-e-w-mason-the-house-of-the-arrow": {
+  "bytes": 2420557,
+  "chapters": 26,
+  "date": "2026-11-26",
+  "fingerprint": "ef21df328d3c7c0b",
+  "rel": "a-e-w-mason/the-house-of-the-arrow",
+  "review": true,
+  "tag": "a-e-w-mason-the-house-of-the-arrow-v1"
+ },
+ "a-e-w-mason-the-prisoner-in-the-opal": {
+  "bytes": 2621064,
+  "chapters": 29,
+  "date": "2026-11-26",
+  "fingerprint": "0149a27109c24224",
+  "rel": "a-e-w-mason/the-prisoner-in-the-opal",
+  "review": true,
+  "tag": "a-e-w-mason-the-prisoner-in-the-opal-v1"
+ },
+ "a-merritt-the-moon-pool": {
+  "bytes": 2908843,
+  "chapters": 37,
+  "date": "2026-11-26",
+  "fingerprint": "59f3c0c1bf4945db",
+  "rel": "a-merritt/the-moon-pool",
+  "review": true,
+  "tag": "a-merritt-the-moon-pool-v1"
+ },
+ "a-p-herbert-the-house-by-the-river": {
+  "bytes": 1622518,
+  "chapters": 18,
+  "date": "2026-11-26",
+  "fingerprint": "c333573b7e2b3366",
+  "rel": "a-p-herbert/the-house-by-the-river",
+  "review": true,
+  "tag": "a-p-herbert-the-house-by-the-river-v1"
+ },
+ "a-w-tozer-the-pursuit-of-god": {
+  "bytes": 848942,
+  "chapters": 12,
+  "date": "2026-11-26",
+  "fingerprint": "cc26930ab0f8b59c",
+  "rel": "a-w-tozer/the-pursuit-of-god",
+  "review": true,
+  "tag": "a-w-tozer-the-pursuit-of-god-v1"
+ },
+ "ada-elizabeth-chesterton-in-darkest-london": {
+  "bytes": 1502502,
+  "chapters": 18,
+  "date": "2026-11-26",
+  "fingerprint": "3ee6c241eb766dba",
+  "rel": "ada-elizabeth-chesterton/in-darkest-london",
+  "review": true,
+  "tag": "ada-elizabeth-chesterton-in-darkest-london-v1"
+ },
+ "adam-smith-the-theory-of-moral-sentiments": {
+  "bytes": 4577577,
+  "chapters": 58,
+  "date": "2026-11-26",
+  "fingerprint": "a58ba7ca3041cbb3",
+  "rel": "adam-smith/the-theory-of-moral-sentiments",
+  "review": true,
+  "tag": "adam-smith-the-theory-of-moral-sentiments-v1"
+ },
+ "adam-smith-the-wealth-of-nations": {
+  "bytes": 8310650,
+  "chapters": 41,
+  "date": "2026-11-27",
+  "fingerprint": "5b6cc9880c812441",
+  "rel": "adam-smith/the-wealth-of-nations",
+  "review": true,
+  "tag": "adam-smith-the-wealth-of-nations-v1"
+ },
+ "aeschylus-agamemnon-gilbert-murray": {
+  "bytes": 491970,
+  "chapters": 4,
+  "date": "2026-11-26",
+  "fingerprint": "5e6bdffaa1769417",
+  "rel": "aeschylus/agamemnon",
+  "review": true,
+  "tag": "aeschylus-agamemnon-gilbert-murray-v1"
+ },
+ "aeschylus-the-eumenides-gilbert-murray": {
+  "bytes": 353322,
+  "chapters": 3,
+  "date": "2026-11-26",
+  "fingerprint": "4757b1eaf58d7f18",
+  "rel": "aeschylus/the-eumenides",
+  "review": true,
+  "tag": "aeschylus-the-eumenides-gilbert-murray-v1"
+ },
+ "aeschylus-the-libation-bearers-gilbert-murray": {
+  "bytes": 358260,
+  "chapters": 3,
+  "date": "2026-11-26",
+  "fingerprint": "5889be69451acaae",
+  "rel": "aeschylus/the-libation-bearers",
+  "review": true,
+  "tag": "aeschylus-the-libation-bearers-gilbert-murray-v1"
+ },
+ "aesop-fables-v-s-vernon-jones": {
+  "bytes": 618062,
+  "chapters": 2,
+  "date": "2026-11-26",
+  "fingerprint": "4c23991233ddd809",
+  "rel": "aesop/fables",
+  "review": true,
+  "tag": "aesop-fables-v-s-vernon-jones-v1"
+ },
+ "agatha-christie-giants-bread": {
+  "bytes": 2725758,
+  "chapters": 29,
+  "date": "2026-11-27",
+  "fingerprint": "530903956c7a4c35",
+  "rel": "agatha-christie/giants-bread",
+  "review": true,
+  "tag": "agatha-christie-giants-bread-v1"
+ },
+ "agatha-christie-partners-in-crime": {
+  "bytes": 1769654,
+  "chapters": 17,
+  "date": "2026-11-29",
+  "fingerprint": "8e790ac1ff05d7ff",
+  "rel": "agatha-christie/partners-in-crime",
+  "review": true,
+  "tag": "agatha-christie-partners-in-crime-v1"
+ },
+ "agatha-christie-poirot-investigates": {
+  "bytes": 1269719,
+  "chapters": 11,
+  "date": "2026-11-29",
+  "fingerprint": "dee324eba5940ea1",
+  "rel": "agatha-christie/poirot-investigates",
+  "review": true,
+  "tag": "agatha-christie-poirot-investigates-v1"
+ },
+ "agatha-christie-the-big-four": {
+  "bytes": 1540421,
+  "chapters": 18,
+  "date": "2026-11-29",
+  "fingerprint": "216b34493c999d84",
+  "rel": "agatha-christie/the-big-four",
+  "review": true,
+  "tag": "agatha-christie-the-big-four-v1"
+ },
+ "agatha-christie-the-man-in-the-brown-suit": {
+  "bytes": 2512773,
+  "chapters": 37,
+  "date": "2026-11-29",
+  "fingerprint": "d8dc73995ffd88c7",
+  "rel": "agatha-christie/the-man-in-the-brown-suit",
+  "review": true,
+  "tag": "agatha-christie-the-man-in-the-brown-suit-v1"
+ },
+ "agatha-christie-the-murder-at-the-vicarage": {
+  "bytes": 2303448,
+  "chapters": 32,
+  "date": "2026-11-29",
+  "fingerprint": "bed8a25ac37361d2",
+  "rel": "agatha-christie/the-murder-at-the-vicarage",
+  "review": true,
+  "tag": "agatha-christie-the-murder-at-the-vicarage-v1"
+ },
+ "agatha-christie-the-murder-of-roger-ackroyd": {
+  "bytes": 2123747,
+  "chapters": 27,
+  "date": "2026-11-29",
+  "fingerprint": "5b3466599cbf4947",
+  "rel": "agatha-christie/the-murder-of-roger-ackroyd",
+  "review": true,
+  "tag": "agatha-christie-the-murder-of-roger-ackroyd-v1"
+ },
+ "agatha-christie-the-murder-on-the-links": {
+  "bytes": 2053484,
+  "chapters": 28,
+  "date": "2026-11-29",
+  "fingerprint": "015bedc12089d385",
+  "rel": "agatha-christie/the-murder-on-the-links",
+  "review": true,
+  "tag": "agatha-christie-the-murder-on-the-links-v1"
+ },
+ "agatha-christie-the-mysterious-affair-at-styles": {
+  "bytes": 1466023,
+  "chapters": 14,
+  "date": "2026-11-29",
+  "fingerprint": "4fb9cf20e1e2ac7b",
+  "rel": "agatha-christie/the-mysterious-affair-at-styles",
+  "review": true,
+  "tag": "agatha-christie-the-mysterious-affair-at-styles-v1"
+ },
+ "agatha-christie-the-mystery-of-the-blue-train": {
+  "bytes": 2458897,
+  "chapters": 36,
+  "date": "2026-11-30",
+  "fingerprint": "ede495049e10ce79",
+  "rel": "agatha-christie/the-mystery-of-the-blue-train",
+  "review": true,
+  "tag": "agatha-christie-the-mystery-of-the-blue-train-v1"
+ },
+ "agatha-christie-the-secret-adversary": {
+  "bytes": 2298092,
+  "chapters": 29,
+  "date": "2026-11-30",
+  "fingerprint": "29099936af2b7f2c",
+  "rel": "agatha-christie/the-secret-adversary",
+  "review": true,
+  "tag": "agatha-christie-the-secret-adversary-v1"
+ },
+ "agatha-christie-the-secret-of-chimneys": {
+  "bytes": 2379157,
+  "chapters": 31,
+  "date": "2026-11-30",
+  "fingerprint": "b914d085d0f41955",
+  "rel": "agatha-christie/the-secret-of-chimneys",
+  "review": true,
+  "tag": "agatha-christie-the-secret-of-chimneys-v1"
+ },
+ "agatha-christie-the-seven-dials-mystery": {
+  "bytes": 2342702,
+  "chapters": 34,
+  "date": "2026-11-30",
+  "fingerprint": "8a38cd924a15a9e6",
+  "rel": "agatha-christie/the-seven-dials-mystery",
+  "review": true,
+  "tag": "agatha-christie-the-seven-dials-mystery-v1"
+ },
+ "akutagawa-ryunosuke-short-fiction-various-transl": {
+  "bytes": 1130703,
+  "chapters": 15,
+  "date": "2026-11-27",
+  "fingerprint": "5f1b3ed190070867",
+  "rel": "akutagawa-ryunosuke/short-fiction",
+  "review": true,
+  "tag": "akutagawa-ryunosuke-short-fiction-various-transl-v1"
+ },
+ "alain-rene-lesage-gil-blas-tobias-smollett": {
+  "bytes": 9417627,
+  "chapters": 136,
+  "date": "2026-12-01",
+  "fingerprint": "9bab253a5fea6361",
+  "rel": "alain-rene-lesage/gil-blas",
+  "review": true,
+  "tag": "alain-rene-lesage-gil-blas-tobias-smollett-v1"
+ },
+ "alan-sullivan-the-jade-god": {
+  "bytes": 1669849,
+  "chapters": 14,
+  "date": "2026-12-01",
+  "fingerprint": "5d6001a4a444c3dc",
+  "rel": "alan-sullivan/the-jade-god",
+  "review": true,
+  "tag": "alan-sullivan-the-jade-god-v1"
+ },
+ "aldous-huxley-antic-hay": {
+  "bytes": 2220116,
+  "chapters": 22,
+  "date": "2026-12-01",
+  "fingerprint": "79844efd25979d9d",
+  "rel": "aldous-huxley/antic-hay",
+  "review": true,
+  "tag": "aldous-huxley-antic-hay-v1"
+ },
+ "aldous-huxley-point-counter-point": {
+  "bytes": 4146468,
+  "chapters": 37,
+  "date": "2026-12-02",
+  "fingerprint": "7a74a9026f62caa7",
+  "rel": "aldous-huxley/point-counter-point",
+  "review": true,
+  "tag": "aldous-huxley-point-counter-point-v1"
+ },
+ "aldous-huxley-those-barren-leaves": {
+  "bytes": 3426122,
+  "chapters": 42,
+  "date": "2026-12-02",
+  "fingerprint": "11c6a959d79bc5a8",
+  "rel": "aldous-huxley/those-barren-leaves",
+  "review": true,
+  "tag": "aldous-huxley-those-barren-leaves-v1"
+ },
+ "alexander-berkman-the-bolshevik-myth": {
+  "bytes": 3010976,
+  "chapters": 42,
+  "date": "2026-12-02",
+  "fingerprint": "3becf0ca577b673e",
+  "rel": "alexander-berkman/the-bolshevik-myth",
+  "review": true,
+  "tag": "alexander-berkman-the-bolshevik-myth-v1"
+ },
+ "alexander-hamilton-john-jay-james-madison-the-fe": {
+  "bytes": 6256775,
+  "chapters": 88,
+  "date": "2026-12-02",
+  "fingerprint": "bf819e9d837859d6",
+  "rel": "book/alexander-hamilton-john-jay-james-madison-the-fe",
+  "review": true,
+  "tag": "alexander-hamilton-john-jay-james-madison-the-fe-v1"
+ },
+ "alexander-mackenzie-journals": {
+  "bytes": 2602303,
+  "chapters": 23,
+  "date": "2026-12-02",
+  "fingerprint": "b45866f4e0575b28",
+  "rel": "alexander-mackenzie/journals",
+  "review": true,
+  "tag": "alexander-mackenzie-journals-v1"
+ },
+ "alexandre-dumas-the-black-tulip-p-f-collier-and": {
+  "bytes": 2334975,
+  "chapters": 33,
+  "date": "2026-11-27",
+  "fingerprint": "d54bb1291a9d15bd",
+  "rel": "alexandre-dumas/the-black-tulip",
+  "review": true,
+  "tag": "alexandre-dumas-the-black-tulip-p-f-collier-and-v1"
+ },
  "alexandre-dumas-the-vicomte-de-bragelonne-george": {
   "bytes": 21057745,
   "chapters": 272,
@@ -7,6 +349,15 @@
   "rel": "alexandre-dumas/the-vicomte-de-bragelonne",
   "review": true,
   "tag": "alexandre-dumas-the-vicomte-de-bragelonne-george-v1"
+ },
+ "alexandre-dumas-the-wolf-leader-alfred-allinson": {
+  "bytes": 2208367,
+  "chapters": 25,
+  "date": "2026-12-04",
+  "fingerprint": "68b0935abb139a55",
+  "rel": "alexandre-dumas/the-wolf-leader",
+  "review": true,
+  "tag": "alexandre-dumas-the-wolf-leader-alfred-allinson-v2"
  },
  "alexandre-dumas-twenty-years-after-estes-and-lau": {
   "bytes": 7176985,
@@ -17,6 +368,537 @@
   "review": true,
   "tag": "alexandre-dumas-twenty-years-after-estes-and-lau-v1"
  },
+ "alfred-lord-tennyson-idylls-of-the-king": {
+  "bytes": 1835638,
+  "chapters": 14,
+  "date": "2026-11-27",
+  "fingerprint": "c1af641e931cc1e5",
+  "rel": "alfred-lord-tennyson/idylls-of-the-king",
+  "review": true,
+  "tag": "alfred-lord-tennyson-idylls-of-the-king-v1"
+ },
+ "algernon-blackwood-john-silence-stories": {
+  "bytes": 2033874,
+  "chapters": 6,
+  "date": "2026-11-27",
+  "fingerprint": "4d761b7444113622",
+  "rel": "algernon-blackwood/john-silence-stories",
+  "review": true,
+  "tag": "algernon-blackwood-john-silence-stories-v1"
+ },
+ "algis-budrys-short-fiction": {
+  "bytes": 1451776,
+  "chapters": 10,
+  "date": "2026-12-02",
+  "fingerprint": "b5bf7be075287022",
+  "rel": "algis-budrys/short-fiction",
+  "review": true,
+  "tag": "algis-budrys-short-fiction-v1"
+ },
+ "ambrose-bierce-can-such-things-be": {
+  "bytes": 2996514,
+  "chapters": 50,
+  "date": "2026-12-02",
+  "fingerprint": "1e294f6d76d98b2c",
+  "rel": "ambrose-bierce/can-such-things-be",
+  "review": true,
+  "tag": "ambrose-bierce-can-such-things-be-v1"
+ },
+ "ambrose-bierce-the-devils-dictionary": {
+  "bytes": 2037031,
+  "chapters": 27,
+  "date": "2026-12-01",
+  "fingerprint": "2ba38fcbf7433f39",
+  "rel": "ambrose-bierce/the-devils-dictionary",
+  "review": true,
+  "tag": "ambrose-bierce-the-devils-dictionary-v1"
+ },
+ "ameen-rihani-the-book-of-khalid": {
+  "bytes": 2554032,
+  "chapters": 34,
+  "date": "2026-12-02",
+  "fingerprint": "117e7ceace9b89ea",
+  "rel": "ameen-rihani/the-book-of-khalid",
+  "review": true,
+  "tag": "ameen-rihani-the-book-of-khalid-v1"
+ },
+ "anatole-france-penguin-island-a-w-evans": {
+  "bytes": 3476836,
+  "chapters": 62,
+  "date": "2026-12-02",
+  "fingerprint": "364feeafa9ca6725",
+  "rel": "anatole-france/penguin-island",
+  "review": true,
+  "tag": "anatole-france-penguin-island-a-w-evans-v1"
+ },
+ "andre-norton-key-out-of-time": {
+  "bytes": 1541141,
+  "chapters": 18,
+  "date": "2026-12-02",
+  "fingerprint": "996d40b588fb0d9d",
+  "rel": "andre-norton/key-out-of-time",
+  "review": true,
+  "tag": "andre-norton-key-out-of-time-v1"
+ },
+ "andre-norton-plague-ship": {
+  "bytes": 1607055,
+  "chapters": 18,
+  "date": "2026-12-02",
+  "fingerprint": "a7d44ddcbf16626f",
+  "rel": "andre-norton/plague-ship",
+  "review": true,
+  "tag": "andre-norton-plague-ship-v1"
+ },
+ "andre-norton-ralestone-luck": {
+  "bytes": 1599581,
+  "chapters": 18,
+  "date": "2026-12-02",
+  "fingerprint": "fe5f3d02239107c7",
+  "rel": "andre-norton/ralestone-luck",
+  "review": true,
+  "tag": "andre-norton-ralestone-luck-v1"
+ },
+ "andre-norton-short-fiction": {
+  "bytes": 488952,
+  "chapters": 3,
+  "date": "2026-12-02",
+  "fingerprint": "9133a76d8dfb7573",
+  "rel": "andre-norton/short-fiction",
+  "review": true,
+  "tag": "andre-norton-short-fiction-v1"
+ },
+ "andre-norton-star-born": {
+  "bytes": 1603381,
+  "chapters": 18,
+  "date": "2026-12-02",
+  "fingerprint": "ab412fff8fa06475",
+  "rel": "andre-norton/star-born",
+  "review": true,
+  "tag": "andre-norton-star-born-v1"
+ },
+ "andre-norton-star-hunter": {
+  "bytes": 1000476,
+  "chapters": 13,
+  "date": "2026-12-02",
+  "fingerprint": "df858095af8c06ac",
+  "rel": "andre-norton/star-hunter",
+  "review": true,
+  "tag": "andre-norton-star-hunter-v1"
+ },
+ "andre-norton-storm-over-warlock": {
+  "bytes": 1619605,
+  "chapters": 18,
+  "date": "2026-12-03",
+  "fingerprint": "e9143e59848bef86",
+  "rel": "andre-norton/storm-over-warlock",
+  "review": true,
+  "tag": "andre-norton-storm-over-warlock-v1"
+ },
+ "andre-norton-the-defiant-agents": {
+  "bytes": 1550213,
+  "chapters": 18,
+  "date": "2026-12-03",
+  "fingerprint": "fc609207c7c1052f",
+  "rel": "andre-norton/the-defiant-agents",
+  "review": true,
+  "tag": "andre-norton-the-defiant-agents-v1"
+ },
+ "andre-norton-the-time-traders": {
+  "bytes": 1621896,
+  "chapters": 18,
+  "date": "2026-12-03",
+  "fingerprint": "1181901a7e1d9471",
+  "rel": "andre-norton/the-time-traders",
+  "review": true,
+  "tag": "andre-norton-the-time-traders-v1"
+ },
+ "andre-norton-voodoo-planet": {
+  "bytes": 657768,
+  "chapters": 8,
+  "date": "2026-12-03",
+  "fingerprint": "c565714a09f8129f",
+  "rel": "andre-norton/voodoo-planet",
+  "review": true,
+  "tag": "andre-norton-voodoo-planet-v1"
+ },
+ "angela-brazil-a-popular-schoolgirl": {
+  "bytes": 1773122,
+  "chapters": 21,
+  "date": "2026-12-03",
+  "fingerprint": "ceec9a737351e7f3",
+  "rel": "angela-brazil/a-popular-schoolgirl",
+  "review": true,
+  "tag": "angela-brazil-a-popular-schoolgirl-v1"
+ },
+ "anita-loos-gentlemen-prefer-blondes": {
+  "bytes": 741304,
+  "chapters": 6,
+  "date": "2026-12-03",
+  "fingerprint": "15df6f429d3c51f1",
+  "rel": "anita-loos/gentlemen-prefer-blondes",
+  "review": true,
+  "tag": "anita-loos-gentlemen-prefer-blondes-v1"
+ },
+ "ann-radcliffe-a-sicilian-romance": {
+  "bytes": 1647383,
+  "chapters": 17,
+  "date": "2026-12-03",
+  "fingerprint": "321ebab8ffa89400",
+  "rel": "ann-radcliffe/a-sicilian-romance",
+  "review": true,
+  "tag": "ann-radcliffe-a-sicilian-romance-v1"
+ },
+ "ann-radcliffe-the-mysteries-of-udolpho": {
+  "bytes": 6555790,
+  "chapters": 57,
+  "date": "2026-12-03",
+  "fingerprint": "a2576f171ceb7728",
+  "rel": "ann-radcliffe/the-mysteries-of-udolpho",
+  "review": true,
+  "tag": "ann-radcliffe-the-mysteries-of-udolpho-v1"
+ },
+ "anna-julia-cooper-a-voice-from-the-south": {
+  "bytes": 1402645,
+  "chapters": 12,
+  "date": "2026-11-26",
+  "fingerprint": "7fcb1221f2a317dd",
+  "rel": "anna-julia-cooper/a-voice-from-the-south",
+  "review": true,
+  "tag": "anna-julia-cooper-a-voice-from-the-south-v1"
+ },
+ "anna-katharine-green-a-strange-disappearance": {
+  "bytes": 1483205,
+  "chapters": 20,
+  "date": "2026-12-03",
+  "fingerprint": "69203ab02542c38f",
+  "rel": "anna-katharine-green/a-strange-disappearance",
+  "review": true,
+  "tag": "anna-katharine-green-a-strange-disappearance-v1"
+ },
+ "anna-katharine-green-hand-and-ring": {
+  "bytes": 3865167,
+  "chapters": 45,
+  "date": "2026-12-03",
+  "fingerprint": "21ab302ba2cd7e81",
+  "rel": "anna-katharine-green/hand-and-ring",
+  "review": true,
+  "tag": "anna-katharine-green-hand-and-ring-v1"
+ },
+ "anna-katharine-green-that-affair-next-door": {
+  "bytes": 3141836,
+  "chapters": 43,
+  "date": "2026-12-07",
+  "fingerprint": "c7d96eaf9f5681de",
+  "rel": "anna-katharine-green/that-affair-next-door",
+  "review": true,
+  "tag": "anna-katharine-green-that-affair-next-door-v1"
+ },
+ "anna-katharine-green-the-leavenworth-case": {
+  "bytes": 3159242,
+  "chapters": 40,
+  "date": "2026-12-08",
+  "fingerprint": "2e1826730aa8d577",
+  "rel": "anna-katharine-green/the-leavenworth-case",
+  "review": true,
+  "tag": "anna-katharine-green-the-leavenworth-case-v1"
+ },
+ "anna-katharine-green-the-sword-of-damocles": {
+  "bytes": 3793660,
+  "chapters": 47,
+  "date": "2026-12-08",
+  "fingerprint": "b8a84119273db976",
+  "rel": "anna-katharine-green/the-sword-of-damocles",
+  "review": true,
+  "tag": "anna-katharine-green-the-sword-of-damocles-v1"
+ },
+ "anne-bronte-agnes-grey": {
+  "bytes": 1918526,
+  "chapters": 25,
+  "date": "2026-12-08",
+  "fingerprint": "99c086cfa3626405",
+  "rel": "anne-bronte/agnes-grey",
+  "review": true,
+  "tag": "anne-bronte-agnes-grey-v1"
+ },
+ "anne-bronte-the-tenant-of-wildfell-hall": {
+  "bytes": 4497433,
+  "chapters": 54,
+  "date": "2026-11-27",
+  "fingerprint": "631a71f43fbb904e",
+  "rel": "anne-bronte/the-tenant-of-wildfell-hall",
+  "review": true,
+  "tag": "anne-bronte-the-tenant-of-wildfell-hall-v1"
+ },
+ "anne-parrish-the-perennial-bachelor": {
+  "bytes": 2343603,
+  "chapters": 33,
+  "date": "2026-12-08",
+  "fingerprint": "d942fa7e91e5db65",
+  "rel": "anne-parrish/the-perennial-bachelor",
+  "review": true,
+  "tag": "anne-parrish-the-perennial-bachelor-v1"
+ },
+ "anonymous-barlaam-and-ioasaph-george-ratcliffe-w": {
+  "bytes": 2704981,
+  "chapters": 43,
+  "date": "2026-11-26",
+  "fingerprint": "52e01c114b00a3da",
+  "rel": "anonymous/barlaam-and-ioasaph",
+  "review": true,
+  "tag": "anonymous-barlaam-and-ioasaph-george-ratcliffe-w-v1"
+ },
+ "anonymous-beowulf-john-lesslie-hall": {
+  "bytes": 2024467,
+  "chapters": 46,
+  "date": "2026-11-26",
+  "fingerprint": "da8628f012e4d584",
+  "rel": "anonymous/beowulf",
+  "review": true,
+  "tag": "anonymous-beowulf-john-lesslie-hall-v1"
+ },
+ "anonymous-gudrun-mary-pickering-nichols": {
+  "bytes": 2521386,
+  "chapters": 35,
+  "date": "2026-11-27",
+  "fingerprint": "8ae16af8a0cd869d",
+  "rel": "anonymous/gudrun",
+  "review": true,
+  "tag": "anonymous-gudrun-mary-pickering-nichols-v1"
+ },
+ "anonymous-sir-gawain-and-the-green-knight-s-o-an": {
+  "bytes": 847252,
+  "chapters": 8,
+  "date": "2026-11-26",
+  "fingerprint": "9ecfe26ba8984bc2",
+  "rel": "anonymous/sir-gawain-and-the-green-knight",
+  "review": true,
+  "tag": "anonymous-sir-gawain-and-the-green-knight-s-o-an-v1"
+ },
+ "anonymous-the-life-of-lazarillo-de-tormes-clemen": {
+  "bytes": 710452,
+  "chapters": 11,
+  "date": "2026-11-26",
+  "fingerprint": "0a0dd64c44422684",
+  "rel": "anonymous/the-life-of-lazarillo-de-tormes",
+  "review": true,
+  "tag": "anonymous-the-life-of-lazarillo-de-tormes-clemen-v1"
+ },
+ "anonymous-the-nibelungenlied-alice-horton": {
+  "bytes": 3108577,
+  "chapters": 40,
+  "date": "2026-12-01",
+  "fingerprint": "52d26308e890ddd1",
+  "rel": "anonymous/the-nibelungenlied",
+  "review": true,
+  "tag": "anonymous-the-nibelungenlied-alice-horton-v1"
+ },
+ "anonymous-the-pearl-sophie-jewett": {
+  "bytes": 877971,
+  "chapters": 21,
+  "date": "2026-11-26",
+  "fingerprint": "b5ea5fc7c89482b3",
+  "rel": "anonymous/the-pearl",
+  "review": true,
+  "tag": "anonymous-the-pearl-sophie-jewett-v1"
+ },
+ "anthony-berkeley-the-layton-court-mystery": {
+  "bytes": 2214323,
+  "chapters": 29,
+  "date": "2026-12-08",
+  "fingerprint": "a9eaa29d68970fde",
+  "rel": "anthony-berkeley/the-layton-court-mystery",
+  "review": true,
+  "tag": "anthony-berkeley-the-layton-court-mystery-v1"
+ },
+ "anthony-berkeley-the-poisoned-chocolates-case": {
+  "bytes": 1711795,
+  "chapters": 18,
+  "date": "2026-12-08",
+  "fingerprint": "200892ef6e295d22",
+  "rel": "anthony-berkeley/the-poisoned-chocolates-case",
+  "review": true,
+  "tag": "anthony-berkeley-the-poisoned-chocolates-case-v1"
+ },
+ "anthony-hope-the-prisoner-of-zenda": {
+  "bytes": 1625575,
+  "chapters": 22,
+  "date": "2026-12-08",
+  "fingerprint": "049c2e3659f341db",
+  "rel": "anthony-hope/the-prisoner-of-zenda",
+  "review": true,
+  "tag": "anthony-hope-the-prisoner-of-zenda-v1"
+ },
+ "anthony-trollope-barchester-towers": {
+  "bytes": 4914444,
+  "chapters": 53,
+  "date": "2026-12-01",
+  "fingerprint": "b2e49f047d917641",
+  "rel": "anthony-trollope/barchester-towers",
+  "review": true,
+  "tag": "anthony-trollope-barchester-towers-v1"
+ },
+ "anthony-trollope-can-you-forgive-her": {
+  "bytes": 7558667,
+  "chapters": 80,
+  "date": "2026-12-10",
+  "fingerprint": "01c70481dd5b5616",
+  "rel": "anthony-trollope/can-you-forgive-her",
+  "review": true,
+  "tag": "anthony-trollope-can-you-forgive-her-v1"
+ },
+ "anthony-trollope-cousin-henry": {
+  "bytes": 1868929,
+  "chapters": 24,
+  "date": "2026-12-08",
+  "fingerprint": "85eea7e53e1c3bb9",
+  "rel": "anthony-trollope/cousin-henry",
+  "review": true,
+  "tag": "anthony-trollope-cousin-henry-v1"
+ },
+ "anthony-trollope-doctor-thorne": {
+  "bytes": 4972042,
+  "chapters": 47,
+  "date": "2026-12-10",
+  "fingerprint": "fa8df9655aff8d46",
+  "rel": "anthony-trollope/doctor-thorne",
+  "review": true,
+  "tag": "anthony-trollope-doctor-thorne-v1"
+ },
+ "anthony-trollope-dr-wortles-school": {
+  "bytes": 1971915,
+  "chapters": 24,
+  "date": "2026-12-08",
+  "fingerprint": "f99fbe44401eec7a",
+  "rel": "anthony-trollope/dr-wortles-school",
+  "review": true,
+  "tag": "anthony-trollope-dr-wortles-school-v1"
+ },
+ "anthony-trollope-framley-parsonage": {
+  "bytes": 4858016,
+  "chapters": 48,
+  "date": "2026-12-08",
+  "fingerprint": "66f52ef04e7ac7f2",
+  "rel": "anthony-trollope/framley-parsonage",
+  "review": true,
+  "tag": "anthony-trollope-framley-parsonage-v1"
+ },
+ "anthony-trollope-harry-heathcote-of-gangoil": {
+  "bytes": 1038991,
+  "chapters": 12,
+  "date": "2026-12-08",
+  "fingerprint": "6f5bcbe9075cc037",
+  "rel": "anthony-trollope/harry-heathcote-of-gangoil",
+  "review": true,
+  "tag": "anthony-trollope-harry-heathcote-of-gangoil-v1"
+ },
+ "anthony-trollope-orley-farm": {
+  "bytes": 7429078,
+  "chapters": 80,
+  "date": "2026-12-08",
+  "fingerprint": "8cd8302ca19bd3ab",
+  "rel": "anthony-trollope/orley-farm",
+  "review": true,
+  "tag": "anthony-trollope-orley-farm-v1"
+ },
+ "anthony-trollope-phineas-finn": {
+  "bytes": 6599539,
+  "chapters": 76,
+  "date": "2026-12-08",
+  "fingerprint": "84c4daf05d503fbd",
+  "rel": "anthony-trollope/phineas-finn",
+  "review": true,
+  "tag": "anthony-trollope-phineas-finn-v1"
+ },
+ "anthony-trollope-phineas-redux": {
+  "bytes": 6724156,
+  "chapters": 80,
+  "date": "2026-12-09",
+  "fingerprint": "878793512d1a0874",
+  "rel": "anthony-trollope/phineas-redux",
+  "review": true,
+  "tag": "anthony-trollope-phineas-redux-v1"
+ },
+ "anthony-trollope-rachel-ray": {
+  "bytes": 3197900,
+  "chapters": 30,
+  "date": "2026-12-09",
+  "fingerprint": "8fa1af57361c912c",
+  "rel": "anthony-trollope/rachel-ray",
+  "review": true,
+  "tag": "anthony-trollope-rachel-ray-v1"
+ },
+ "anthony-trollope-short-fiction": {
+  "bytes": 8728177,
+  "chapters": 41,
+  "date": "2026-12-09",
+  "fingerprint": "116a82317f1eb0fd",
+  "rel": "anthony-trollope/short-fiction",
+  "review": true,
+  "tag": "anthony-trollope-short-fiction-v1"
+ },
+ "anthony-trollope-the-american-senator": {
+  "bytes": 5917510,
+  "chapters": 80,
+  "date": "2026-12-09",
+  "fingerprint": "5fb74fa23304e81f",
+  "rel": "anthony-trollope/the-american-senator",
+  "review": true,
+  "tag": "anthony-trollope-the-american-senator-v1"
+ },
+ "anthony-trollope-the-claverings": {
+  "bytes": 4744977,
+  "chapters": 48,
+  "date": "2026-12-09",
+  "fingerprint": "8cc337719a464930",
+  "rel": "anthony-trollope/the-claverings",
+  "review": true,
+  "tag": "anthony-trollope-the-claverings-v1"
+ },
+ "anthony-trollope-the-dukes-children": {
+  "bytes": 6167496,
+  "chapters": 80,
+  "date": "2026-12-09",
+  "fingerprint": "ec33064be7d8e22c",
+  "rel": "anthony-trollope/the-dukes-children",
+  "review": true,
+  "tag": "anthony-trollope-the-dukes-children-v1"
+ },
+ "anthony-trollope-the-eustace-diamonds": {
+  "bytes": 6878248,
+  "chapters": 80,
+  "date": "2026-12-09",
+  "fingerprint": "3b84dab72d0b96e2",
+  "rel": "anthony-trollope/the-eustace-diamonds",
+  "review": true,
+  "tag": "anthony-trollope-the-eustace-diamonds-v1"
+ },
+ "anthony-trollope-the-last-chronicle-of-barset": {
+  "bytes": 8123120,
+  "chapters": 84,
+  "date": "2026-12-10",
+  "fingerprint": "b80af802cce0decc",
+  "rel": "anthony-trollope/the-last-chronicle-of-barset",
+  "review": true,
+  "tag": "anthony-trollope-the-last-chronicle-of-barset-v1"
+ },
+ "anthony-trollope-the-prime-minister": {
+  "bytes": 7053611,
+  "chapters": 80,
+  "date": "2026-12-10",
+  "fingerprint": "136be4152939dc20",
+  "rel": "anthony-trollope/the-prime-minister",
+  "review": true,
+  "tag": "anthony-trollope-the-prime-minister-v1"
+ },
+ "anthony-trollope-the-small-house-at-allington": {
+  "bytes": 5967377,
+  "chapters": 60,
+  "date": "2026-12-11",
+  "fingerprint": "f3ec0dac2e29508e",
+  "rel": "anthony-trollope/the-small-house-at-allington",
+  "review": true,
+  "tag": "anthony-trollope-the-small-house-at-allington-v1"
+ },
  "anthony-trollope-the-vicar-of-bullhampton": {
   "bytes": 5606481,
   "chapters": 74,
@@ -25,6 +907,33 @@
   "rel": "anthony-trollope/the-vicar-of-bullhampton",
   "review": true,
   "tag": "anthony-trollope-the-vicar-of-bullhampton-v1"
+ },
+ "anthony-trollope-the-warden": {
+  "bytes": 1846280,
+  "chapters": 21,
+  "date": "2026-12-01",
+  "fingerprint": "d027bff465f44f91",
+  "rel": "anthony-trollope/the-warden",
+  "review": true,
+  "tag": "anthony-trollope-the-warden-v1"
+ },
+ "anthony-trollope-the-way-we-live-now": {
+  "bytes": 8790559,
+  "chapters": 100,
+  "date": "2026-12-01",
+  "fingerprint": "aa35fd7b96e5aa53",
+  "rel": "anthony-trollope/the-way-we-live-now",
+  "review": true,
+  "tag": "anthony-trollope-the-way-we-live-now-v1"
+ },
+ "apollonius-of-rhodes-the-argonautica-arthur-s-wa": {
+  "bytes": 1254299,
+  "chapters": 5,
+  "date": "2026-12-09",
+  "fingerprint": "9402f14efecce71f",
+  "rel": "apollonius-of-rhodes/the-argonautica",
+  "review": true,
+  "tag": "apollonius-of-rhodes-the-argonautica-arthur-s-wa-v1"
  },
  "apsley-cherry-garrard-the-worst-journey-in-the-w": {
   "bytes": 4540228,
@@ -35,6 +944,474 @@
   "review": true,
   "tag": "apsley-cherry-garrard-the-worst-journey-in-the-w-v1"
  },
+ "archibald-alexander-a-day-at-a-time": {
+  "bytes": 1606840,
+  "chapters": 30,
+  "date": "2026-12-09",
+  "fingerprint": "ed7079128ebd93e6",
+  "rel": "archibald-alexander/a-day-at-a-time",
+  "review": true,
+  "tag": "archibald-alexander-a-day-at-a-time-v1"
+ },
+ "aristophanes-the-birds-the-athenian-society": {
+  "bytes": 461891,
+  "chapters": 3,
+  "date": "2026-12-09",
+  "fingerprint": "4b7bdc8727969069",
+  "rel": "aristophanes/the-birds",
+  "review": true,
+  "tag": "aristophanes-the-birds-the-athenian-society-v1"
+ },
+ "arnold-bennett-anna-of-the-five-towns": {
+  "bytes": 1753288,
+  "chapters": 15,
+  "date": "2026-12-09",
+  "fingerprint": "ec9e625f048a2fa7",
+  "rel": "arnold-bennett/anna-of-the-five-towns",
+  "review": true,
+  "tag": "arnold-bennett-anna-of-the-five-towns-v1"
+ },
+ "arnold-bennett-riceyman-steps": {
+  "bytes": 3232498,
+  "chapters": 49,
+  "date": "2026-12-09",
+  "fingerprint": "50f0ecc93c65a1ff",
+  "rel": "arnold-bennett/riceyman-steps",
+  "review": true,
+  "tag": "arnold-bennett-riceyman-steps-v1"
+ },
+ "arnold-bennett-the-grand-babylon-hotel": {
+  "bytes": 2157137,
+  "chapters": 30,
+  "date": "2026-12-09",
+  "fingerprint": "93fb5c4579736cb2",
+  "rel": "arnold-bennett/the-grand-babylon-hotel",
+  "review": true,
+  "tag": "arnold-bennett-the-grand-babylon-hotel-v1"
+ },
+ "arnold-bennett-the-old-wives-tale": {
+  "bytes": 4533498,
+  "chapters": 28,
+  "date": "2026-12-10",
+  "fingerprint": "b6e579dd237eb2af",
+  "rel": "arnold-bennett/the-old-wives-tale",
+  "review": true,
+  "tag": "arnold-bennett-the-old-wives-tale-v1"
+ },
+ "arthur-b-reeve-craig-kennedy-stories": {
+  "bytes": 1895660,
+  "chapters": 13,
+  "date": "2026-12-09",
+  "fingerprint": "d872ac10327800cf",
+  "rel": "arthur-b-reeve/craig-kennedy-stories",
+  "review": true,
+  "tag": "arthur-b-reeve-craig-kennedy-stories-v1"
+ },
+ "arthur-conan-doyle-brigadier-gerard-stories": {
+  "bytes": 2718765,
+  "chapters": 17,
+  "date": "2026-11-27",
+  "fingerprint": "c5e5ea111723c9a2",
+  "rel": "arthur-conan-doyle/brigadier-gerard-stories",
+  "review": true,
+  "tag": "arthur-conan-doyle-brigadier-gerard-stories-v1"
+ },
+ "arthur-conan-doyle-sir-nigel": {
+  "bytes": 2964518,
+  "chapters": 28,
+  "date": "2026-11-27",
+  "fingerprint": "9579a834dc9d58e4",
+  "rel": "arthur-conan-doyle/sir-nigel",
+  "review": true,
+  "tag": "arthur-conan-doyle-sir-nigel-v1"
+ },
+ "arthur-conan-doyle-the-maracot-deep": {
+  "bytes": 864390,
+  "chapters": 7,
+  "date": "2026-11-27",
+  "fingerprint": "9be7c4cf1f295147",
+  "rel": "arthur-conan-doyle/the-maracot-deep",
+  "review": true,
+  "tag": "arthur-conan-doyle-the-maracot-deep-v1"
+ },
+ "arthur-conan-doyle-the-white-company": {
+  "bytes": 3607286,
+  "chapters": 38,
+  "date": "2026-11-28",
+  "fingerprint": "a3d217c889bbe57d",
+  "rel": "arthur-conan-doyle/the-white-company",
+  "review": true,
+  "tag": "arthur-conan-doyle-the-white-company-v1"
+ },
+ "arthur-machen-the-hill-of-dreams": {
+  "bytes": 1307317,
+  "chapters": 8,
+  "date": "2026-11-28",
+  "fingerprint": "82b244cabbbb776b",
+  "rel": "arthur-machen/the-hill-of-dreams",
+  "review": true,
+  "tag": "arthur-machen-the-hill-of-dreams-v1"
+ },
+ "arthur-machen-the-secret-glory": {
+  "bytes": 1233450,
+  "chapters": 7,
+  "date": "2026-11-28",
+  "fingerprint": "74e2d9ad9e798d4c",
+  "rel": "arthur-machen/the-secret-glory",
+  "review": true,
+  "tag": "arthur-machen-the-secret-glory-v1"
+ },
+ "arthur-machen-the-three-impostors": {
+  "bytes": 1193704,
+  "chapters": 9,
+  "date": "2026-12-09",
+  "fingerprint": "1415e628aea6af52",
+  "rel": "arthur-machen/the-three-impostors",
+  "review": true,
+  "tag": "arthur-machen-the-three-impostors-v1"
+ },
+ "arthur-quiller-couch-on-the-art-of-reading": {
+  "bytes": 1503989,
+  "chapters": 14,
+  "date": "2026-12-09",
+  "fingerprint": "713e02a8bacf7e5a",
+  "rel": "arthur-quiller-couch/on-the-art-of-reading",
+  "review": true,
+  "tag": "arthur-quiller-couch-on-the-art-of-reading-v1"
+ },
+ "arthur-quiller-couch-on-the-art-of-writing": {
+  "bytes": 1524071,
+  "chapters": 14,
+  "date": "2026-12-09",
+  "fingerprint": "884d4d56ac461f1e",
+  "rel": "arthur-quiller-couch/on-the-art-of-writing",
+  "review": true,
+  "tag": "arthur-quiller-couch-on-the-art-of-writing-v1"
+ },
+ "arthur-quiller-couch-the-splendid-spur": {
+  "bytes": 1835022,
+  "chapters": 21,
+  "date": "2026-12-09",
+  "fingerprint": "dc64b2cc6b93e79b",
+  "rel": "arthur-quiller-couch/the-splendid-spur",
+  "review": true,
+  "tag": "arthur-quiller-couch-the-splendid-spur-v1"
+ },
+ "arthur-ransome-racundras-first-cruise": {
+  "bytes": 1824937,
+  "chapters": 29,
+  "date": "2026-12-09",
+  "fingerprint": "7002a0c5d0a8aac1",
+  "rel": "arthur-ransome/racundras-first-cruise",
+  "review": true,
+  "tag": "arthur-ransome-racundras-first-cruise-v1"
+ },
+ "arthur-ransome-swallows-and-amazons": {
+  "bytes": 2685414,
+  "chapters": 31,
+  "date": "2026-12-10",
+  "fingerprint": "fa0ac6ab04b9d7cb",
+  "rel": "arthur-ransome/swallows-and-amazons",
+  "review": true,
+  "tag": "arthur-ransome-swallows-and-amazons-v1"
+ },
+ "arthur-w-pinero-the-second-mrs-tanqueray": {
+  "bytes": 597242,
+  "chapters": 5,
+  "date": "2026-12-09",
+  "fingerprint": "93d80abc296e32b7",
+  "rel": "arthur-w-pinero/the-second-mrs-tanqueray",
+  "review": true,
+  "tag": "arthur-w-pinero-the-second-mrs-tanqueray-v1"
+ },
+ "august-strindberg-the-inferno-claud-field": {
+  "bytes": 1318790,
+  "chapters": 18,
+  "date": "2026-12-09",
+  "fingerprint": "433886d82bd78614",
+  "rel": "august-strindberg/the-inferno",
+  "review": true,
+  "tag": "august-strindberg-the-inferno-claud-field-v1"
+ },
+ "august-strindberg-the-red-room-ellie-schleussner": {
+  "bytes": 2651966,
+  "chapters": 30,
+  "date": "2026-12-09",
+  "fingerprint": "4abff51dbb6a5779",
+  "rel": "august-strindberg/the-red-room",
+  "review": true,
+  "tag": "august-strindberg-the-red-room-ellie-schleussner-v1"
+ },
+ "auguste-comte-a-general-view-of-positivism-j-h-b": {
+  "bytes": 2492653,
+  "chapters": 9,
+  "date": "2026-12-09",
+  "fingerprint": "e390e7e69df2514e",
+  "rel": "auguste-comte/a-general-view-of-positivism",
+  "review": true,
+  "tag": "auguste-comte-a-general-view-of-positivism-j-h-b-v1"
+ },
+ "augustine-of-hippo-the-city-of-god-marcus-dods-g": {
+  "bytes": 7685090,
+  "chapters": 27,
+  "date": "2026-12-10",
+  "fingerprint": "659c47582b2daccd",
+  "rel": "augustine-of-hippo/the-city-of-god",
+  "review": true,
+  "tag": "augustine-of-hippo-the-city-of-god-marcus-dods-g-v1"
+ },
+ "banjo-paterson-an-outback-marriage": {
+  "bytes": 2066168,
+  "chapters": 29,
+  "date": "2026-12-09",
+  "fingerprint": "b42861403727770f",
+  "rel": "banjo-paterson/an-outback-marriage",
+  "review": true,
+  "tag": "banjo-paterson-an-outback-marriage-v1"
+ },
+ "barbara-newhall-follett-the-house-without-window": {
+  "bytes": 683511,
+  "chapters": 4,
+  "date": "2026-12-09",
+  "fingerprint": "4223f1c3a86b199b",
+  "rel": "barbara-newhall-follett/the-house-without-windows",
+  "review": true,
+  "tag": "barbara-newhall-follett-the-house-without-window-v1"
+ },
+ "baroness-orczy-el-dorado": {
+  "bytes": 3668453,
+  "chapters": 50,
+  "date": "2026-12-10",
+  "fingerprint": "bb2f3ac8d1913dd7",
+  "rel": "baroness-orczy/el-dorado",
+  "review": true,
+  "tag": "baroness-orczy-el-dorado-v1"
+ },
+ "baroness-orczy-i-will-repay": {
+  "bytes": 2113705,
+  "chapters": 31,
+  "date": "2026-12-09",
+  "fingerprint": "9ca10b51db942787",
+  "rel": "baroness-orczy/i-will-repay",
+  "review": true,
+  "tag": "baroness-orczy-i-will-repay-v1"
+ },
+ "baroness-orczy-lord-tonys-wife": {
+  "bytes": 2110190,
+  "chapters": 20,
+  "date": "2026-12-09",
+  "fingerprint": "e5ba6a2f6e71dcfa",
+  "rel": "baroness-orczy/lord-tonys-wife",
+  "review": true,
+  "tag": "baroness-orczy-lord-tonys-wife-v1"
+ },
+ "baroness-orczy-pimpernel-and-rosemary": {
+  "bytes": 3395703,
+  "chapters": 49,
+  "date": "2026-12-09",
+  "fingerprint": "d8be4a8aa3d45e14",
+  "rel": "baroness-orczy/pimpernel-and-rosemary",
+  "review": true,
+  "tag": "baroness-orczy-pimpernel-and-rosemary-v1"
+ },
+ "baroness-orczy-sir-percy-hits-back": {
+  "bytes": 2748623,
+  "chapters": 39,
+  "date": "2026-12-09",
+  "fingerprint": "4581fb1a8e559cfa",
+  "rel": "baroness-orczy/sir-percy-hits-back",
+  "review": true,
+  "tag": "baroness-orczy-sir-percy-hits-back-v1"
+ },
+ "baroness-orczy-the-elusive-pimpernel": {
+  "bytes": 2578416,
+  "chapters": 35,
+  "date": "2026-12-09",
+  "fingerprint": "1e32c2a3c4d0dc95",
+  "rel": "baroness-orczy/the-elusive-pimpernel",
+  "review": true,
+  "tag": "baroness-orczy-the-elusive-pimpernel-v1"
+ },
+ "baroness-orczy-the-first-sir-percy": {
+  "bytes": 2068509,
+  "chapters": 17,
+  "date": "2026-12-09",
+  "fingerprint": "c0797c90813ca1da",
+  "rel": "baroness-orczy/the-first-sir-percy",
+  "review": true,
+  "tag": "baroness-orczy-the-first-sir-percy-v1"
+ },
+ "baroness-orczy-the-laughing-cavalier": {
+  "bytes": 3660131,
+  "chapters": 47,
+  "date": "2026-12-10",
+  "fingerprint": "214a5a1eaaae4b6a",
+  "rel": "baroness-orczy/the-laughing-cavalier",
+  "review": true,
+  "tag": "baroness-orczy-the-laughing-cavalier-v1"
+ },
+ "baroness-orczy-the-league-of-the-scarlet-pimpern": {
+  "bytes": 1588365,
+  "chapters": 11,
+  "date": "2026-12-09",
+  "fingerprint": "57d717baf3d5e462",
+  "rel": "baroness-orczy/the-league-of-the-scarlet-pimpernel",
+  "review": true,
+  "tag": "baroness-orczy-the-league-of-the-scarlet-pimpern-v1"
+ },
+ "baroness-orczy-the-old-man-in-the-corner": {
+  "bytes": 2374486,
+  "chapters": 36,
+  "date": "2026-12-10",
+  "fingerprint": "8bbabc1b7f0ac053",
+  "rel": "baroness-orczy/the-old-man-in-the-corner",
+  "review": true,
+  "tag": "baroness-orczy-the-old-man-in-the-corner-v1"
+ },
+ "baroness-orczy-the-scarlet-pimpernel": {
+  "bytes": 2460684,
+  "chapters": 31,
+  "date": "2026-12-10",
+  "fingerprint": "cf0ee0f9586fe322",
+  "rel": "baroness-orczy/the-scarlet-pimpernel",
+  "review": true,
+  "tag": "baroness-orczy-the-scarlet-pimpernel-v1"
+ },
+ "baroness-orczy-the-triumph-of-the-scarlet-pimper": {
+  "bytes": 2672123,
+  "chapters": 34,
+  "date": "2026-12-10",
+  "fingerprint": "ea163b61218d014c",
+  "rel": "baroness-orczy/the-triumph-of-the-scarlet-pimpernel",
+  "review": true,
+  "tag": "baroness-orczy-the-triumph-of-the-scarlet-pimper-v1"
+ },
+ "beatrix-potter-short-fiction": {
+  "bytes": 1214360,
+  "chapters": 20,
+  "date": "2026-12-10",
+  "fingerprint": "e48064628dc4e420",
+  "rel": "beatrix-potter/short-fiction",
+  "review": true,
+  "tag": "beatrix-potter-short-fiction-v1"
+ },
+ "ben-jonson-the-alchemist": {
+  "bytes": 943866,
+  "chapters": 9,
+  "date": "2026-11-30",
+  "fingerprint": "080155a5be051b88",
+  "rel": "ben-jonson/the-alchemist",
+  "review": true,
+  "tag": "ben-jonson-the-alchemist-v1"
+ },
+ "benito-perez-galdos-saragossa-minna-caroline-smi": {
+  "bytes": 2133282,
+  "chapters": 31,
+  "date": "2026-11-28",
+  "fingerprint": "fca9dc41666dab73",
+  "rel": "benito-perez-galdos/saragossa",
+  "review": true,
+  "tag": "benito-perez-galdos-saragossa-minna-caroline-smi-v1"
+ },
+ "benito-perez-galdos-trafalgar-clara-bell": {
+  "bytes": 1425216,
+  "chapters": 17,
+  "date": "2026-11-29",
+  "fingerprint": "b57e627d3d24447e",
+  "rel": "benito-perez-galdos/trafalgar",
+  "review": true,
+  "tag": "benito-perez-galdos-trafalgar-clara-bell-v1"
+ },
+ "benjamin-disraeli-sybil": {
+  "bytes": 5052437,
+  "chapters": 73,
+  "date": "2026-11-30",
+  "fingerprint": "910769d8b6adbc17",
+  "rel": "benjamin-disraeli/sybil",
+  "review": true,
+  "tag": "benjamin-disraeli-sybil-v1"
+ },
+ "benjamin-franklin-the-autobiography-of-benjamin": {
+  "bytes": 1815907,
+  "chapters": 21,
+  "date": "2026-11-29",
+  "fingerprint": "863df28b04bad3db",
+  "rel": "benjamin-franklin/the-autobiography-of-benjamin-franklin",
+  "review": true,
+  "tag": "benjamin-franklin-the-autobiography-of-benjamin-v1"
+ },
+ "bertrand-russell-roads-to-freedom": {
+  "bytes": 1247305,
+  "chapters": 11,
+  "date": "2026-12-10",
+  "fingerprint": "29e37f0e78b5c87b",
+  "rel": "bertrand-russell/roads-to-freedom",
+  "review": true,
+  "tag": "bertrand-russell-roads-to-freedom-v1"
+ },
+ "bertrand-russell-the-practice-and-theory-of-bols": {
+  "bytes": 1250092,
+  "chapters": 18,
+  "date": "2026-12-10",
+  "fingerprint": "4ea7b3dedd1464fc",
+  "rel": "bertrand-russell/the-practice-and-theory-of-bolshevism",
+  "review": true,
+  "tag": "bertrand-russell-the-practice-and-theory-of-bols-v1"
+ },
+ "bertrand-russell-the-problems-of-philosophy": {
+  "bytes": 1302455,
+  "chapters": 18,
+  "date": "2026-12-10",
+  "fingerprint": "45d70fded3c06c9c",
+  "rel": "bertrand-russell/the-problems-of-philosophy",
+  "review": true,
+  "tag": "bertrand-russell-the-problems-of-philosophy-v1"
+ },
+ "black-hawk-the-autobiography-of-ma-ka-tai-me-she": {
+  "bytes": 1483354,
+  "chapters": 14,
+  "date": "2026-12-10",
+  "fingerprint": "0af648c25d9f9758",
+  "rel": "black-hawk/the-autobiography-of-ma-ka-tai-me-she-kia-kiak-or-black-hawk",
+  "review": true,
+  "tag": "black-hawk-the-autobiography-of-ma-ka-tai-me-she-v1"
+ },
+ "booker-t-washington-up-from-slavery": {
+  "bytes": 1800785,
+  "chapters": 19,
+  "date": "2026-12-10",
+  "fingerprint": "de6d7999722dd764",
+  "rel": "booker-t-washington/up-from-slavery",
+  "review": true,
+  "tag": "booker-t-washington-up-from-slavery-v1"
+ },
+ "booth-tarkington-alice-adams": {
+  "bytes": 2254204,
+  "chapters": 25,
+  "date": "2026-12-10",
+  "fingerprint": "c89fc1442b13dc8d",
+  "rel": "booth-tarkington/alice-adams",
+  "review": true,
+  "tag": "booth-tarkington-alice-adams-v1"
+ },
+ "booth-tarkington-national-avenue": {
+  "bytes": 2677256,
+  "chapters": 31,
+  "date": "2026-12-10",
+  "fingerprint": "0e8b00bb8db375e7",
+  "rel": "booth-tarkington/national-avenue",
+  "review": true,
+  "tag": "booth-tarkington-national-avenue-v1"
+ },
+ "booth-tarkington-the-magnificent-ambersons": {
+  "bytes": 2857411,
+  "chapters": 35,
+  "date": "2026-12-10",
+  "fingerprint": "4b94468d69428c9f",
+  "rel": "booth-tarkington/the-magnificent-ambersons",
+  "review": true,
+  "tag": "booth-tarkington-the-magnificent-ambersons-v2"
+ },
  "booth-tarkington-the-turmoil": {
   "bytes": 2405309,
   "chapters": 33,
@@ -44,6 +1421,24 @@
   "review": true,
   "tag": "booth-tarkington-the-turmoil-v1"
  },
+ "c-e-montague-disenchantment": {
+  "bytes": 1495147,
+  "chapters": 16,
+  "date": "2026-12-10",
+  "fingerprint": "f3e1f41391e86b14",
+  "rel": "c-e-montague/disenchantment",
+  "review": true,
+  "tag": "c-e-montague-disenchantment-v1"
+ },
+ "c-h-spurgeon-the-art-of-illustration": {
+  "bytes": 897180,
+  "chapters": 6,
+  "date": "2026-12-10",
+  "fingerprint": "7da439cbb73b85ee",
+  "rel": "c-h-spurgeon/the-art-of-illustration",
+  "review": true,
+  "tag": "c-h-spurgeon-the-art-of-illustration-v1"
+ },
  "c-j-cutcliffe-hyne-the-lost-continent": {
   "bytes": 2199201,
   "chapters": 22,
@@ -52,6 +1447,33 @@
   "rel": "c-j-cutcliffe-hyne/the-lost-continent",
   "review": true,
   "tag": "c-j-cutcliffe-hyne-the-lost-continent-v1"
+ },
+ "c-kay-scott-blind-mice": {
+  "bytes": 2947865,
+  "chapters": 36,
+  "date": "2026-12-10",
+  "fingerprint": "7bcf224731b1d2d0",
+  "rel": "c-kay-scott/blind-mice",
+  "review": true,
+  "tag": "c-kay-scott-blind-mice-v1"
+ },
+ "c-s-forester-brown-on-resolution": {
+  "bytes": 1510453,
+  "chapters": 21,
+  "date": "2026-12-10",
+  "fingerprint": "2d4ccaf5b8ca21f2",
+  "rel": "c-s-forester/brown-on-resolution",
+  "review": true,
+  "tag": "c-s-forester-brown-on-resolution-v1"
+ },
+ "c-s-forester-payment-deferred": {
+  "bytes": 1480043,
+  "chapters": 16,
+  "date": "2026-12-10",
+  "fingerprint": "1904cefcb9ac738d",
+  "rel": "c-s-forester/payment-deferred",
+  "review": true,
+  "tag": "c-s-forester-payment-deferred-v1"
  },
  "calvin-coolidge-the-autobiography-of-calvin-cool": {
   "bytes": 944745,
@@ -70,6 +1492,15 @@
   "rel": "camille-flammarion/omega",
   "review": true,
   "tag": "camille-flammarion-omega-j-b-walker-v1"
+ },
+ "captain-charles-johnson-a-general-history-of-the": {
+  "bytes": 2758909,
+  "chapters": 22,
+  "date": "2026-11-29",
+  "fingerprint": "333a68aacc0493b7",
+  "rel": "captain-charles-johnson/a-general-history-of-the-pirates",
+  "review": true,
+  "tag": "captain-charles-johnson-a-general-history-of-the-v1"
  },
  "carey-rockwell-stand-by-for-mars": {
   "bytes": 1727232,
@@ -3661,6 +5092,15 @@
   "rel": "henry-adams/democracy",
   "review": true,
   "tag": "henry-adams-democracy-v1"
+ },
+ "henry-adams-the-education-of-henry-adams": {
+  "bytes": 4168775,
+  "chapters": 37,
+  "date": "2026-12-01",
+  "fingerprint": "1c764ff496eb2da9",
+  "rel": "henry-adams/the-education-of-henry-adams",
+  "review": true,
+  "tag": "henry-adams-the-education-of-henry-adams-v1"
  },
  "henry-blake-fuller-bertram-copes-year": {
   "bytes": 2351390,
@@ -8477,6 +9917,15 @@
   "review": true,
   "tag": "virginia-woolf-the-voyage-out-v1"
  },
+ "voltairine-de-cleyre-short-fiction": {
+  "bytes": 849606,
+  "chapters": 13,
+  "date": "2026-11-29",
+  "fingerprint": "bb80e84a657a8f9a",
+  "rel": "voltairine-de-cleyre/short-fiction",
+  "review": true,
+  "tag": "voltairine-de-cleyre-short-fiction-v1"
+ },
  "w-e-b-du-bois-dark-princess": {
   "bytes": 2112661,
   "chapters": 5,
@@ -8485,6 +9934,15 @@
   "rel": "w-e-b-du-bois/dark-princess",
   "review": true,
   "tag": "w-e-b-du-bois-dark-princess-v1"
+ },
+ "w-e-b-du-bois-darkwater": {
+  "bytes": 1526568,
+  "chapters": 12,
+  "date": "2026-11-29",
+  "fingerprint": "665f5aa0d3e13c6a",
+  "rel": "w-e-b-du-bois/darkwater",
+  "review": true,
+  "tag": "w-e-b-du-bois-darkwater-v1"
  },
  "w-e-b-du-bois-the-quest-of-the-silver-fleece": {
   "bytes": 3246388,
@@ -8539,6 +9997,33 @@
   "rel": "w-r-burnett/little-caesar",
   "review": true,
   "tag": "w-r-burnett-little-caesar-v1"
+ },
+ "wallace-thurman-the-blacker-the-berry": {
+  "bytes": 1047388,
+  "chapters": 5,
+  "date": "2026-11-29",
+  "fingerprint": "59b43d53494f8058",
+  "rel": "wallace-thurman/the-blacker-the-berry",
+  "review": true,
+  "tag": "wallace-thurman-the-blacker-the-berry-v1"
+ },
+ "walter-pater-marius-the-epicurean": {
+  "bytes": 2689930,
+  "chapters": 29,
+  "date": "2026-12-01",
+  "fingerprint": "ec6f7e4c90d3b8bc",
+  "rel": "walter-pater/marius-the-epicurean",
+  "review": true,
+  "tag": "walter-pater-marius-the-epicurean-v1"
+ },
+ "walter-white-the-fire-in-the-flint": {
+  "bytes": 1935865,
+  "chapters": 23,
+  "date": "2026-11-29",
+  "fingerprint": "75166207b723bf65",
+  "rel": "walter-white/the-fire-in-the-flint",
+  "review": true,
+  "tag": "walter-white-the-fire-in-the-flint-v1"
  },
  "washington-irving-the-sketchbook-of-geoffrey-cra": {
   "bytes": 3284826,
@@ -8756,6 +10241,15 @@
   "review": true,
   "tag": "william-hope-hodgson-the-house-on-the-borderland-v1"
  },
+ "william-hope-hodgson-the-night-land": {
+  "bytes": 3256232,
+  "chapters": 18,
+  "date": "2026-12-01",
+  "fingerprint": "fb5e4afe0f07e343",
+  "rel": "william-hope-hodgson/the-night-land",
+  "review": true,
+  "tag": "william-hope-hodgson-the-night-land-v1"
+ },
  "william-james-a-pluralistic-universe": {
   "bytes": 1622767,
   "chapters": 12,
@@ -8773,6 +10267,15 @@
   "rel": "william-james/pragmatism",
   "review": true,
   "tag": "william-james-pragmatism-v1"
+ },
+ "william-james-the-varieties-of-religious-experie": {
+  "bytes": 3557388,
+  "chapters": 17,
+  "date": "2026-12-01",
+  "fingerprint": "4ec4999444eef38d",
+  "rel": "william-james/the-varieties-of-religious-experience",
+  "review": true,
+  "tag": "william-james-the-varieties-of-religious-experie-v1"
  },
  "william-makepeace-thackeray-the-history-of-henry": {
   "bytes": 4550546,
