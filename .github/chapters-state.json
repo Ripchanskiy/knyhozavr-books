@@ -89,15 +89,6 @@
   "review": true,
   "tag": "arnold-bennett-the-old-wives-tale-v1"
  },
- "arthur-ransome-racundras-first-cruise": {
-  "bytes": 1800722,
-  "chapters": 29,
-  "date": "2026-12-09",
-  "fingerprint": "7002a0c5d0a8aac1",
-  "rel": "arthur-ransome/racundras-first-cruise",
-  "review": true,
-  "tag": "arthur-ransome-racundras-first-cruise-v1"
- },
  "arthur-ransome-swallows-and-amazons": {
   "bytes": 2659529,
   "chapters": 31,
@@ -8917,5 +8908,14 @@
   "rel": "washington-irving/the-sketchbook-of-geoffrey-crayon-gent",
   "review": true,
   "tag": "washington-irving-the-sketchbook-of-geoffrey-cra-v1"
+ },
+ "wilkie-collins-basil": {
+  "bytes": 2810678,
+  "chapters": 30,
+  "date": "2026-12-31",
+  "fingerprint": "d976ebdb4681d5d3",
+  "rel": "wilkie-collins/basil",
+  "review": true,
+  "tag": "wilkie-collins-basil-v1"
  }
 }
