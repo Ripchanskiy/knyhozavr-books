@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T20:06:32+00:00",
+ "generated_at": "2026-12-31T20:22:38+00:00",
  "books": [
+  {
+   "id": "william-wells-brown-clotel",
+   "version": 1,
+   "tag": "william-wells-brown-clotel-v1",
+   "fingerprint": "9dd77ebe79fc90a6",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/william-wells-brown-clotel-v1",
+   "date": "2026-12-31T20:22:38Z",
+   "title": "Клотель",
+   "author": "Вільям Веллс Браун",
+   "original": "William Wells Brown. Clotel",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/william-wells-brown/clotel",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-wells-brown-clotel-v1/william-wells-brown-clotel.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "william-wells-brown-clotel.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-wells-brown-clotel-v1/william-wells-brown-clotel.uk.epub",
+     "size": 763190
+    },
+    {
+     "ext": "md",
+     "name": "william-wells-brown-clotel.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-wells-brown-clotel-v1/william-wells-brown-clotel.uk.md",
+     "size": 672684
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Перший опублікований роман афроамериканського автора поєднує реальні історії, зокрема власну розповідь про втечу з рабства та спогади, почуті під час допомоги іншим втікачам, з агітаційною пропагандою аболіціоністів, викривальними ефемерними матеріалами з тогочасних газет і співчутливими (хоч і дещо мелодраматичними) персонажами. З цієї мозаїки постає звинувачення рабства та американського лицемірства щодо свободи, яке знайшло захоплену й обурену аудиторію, коли було опубліковане 1853 року.",
+    "«Клотель» має складну історію публікацій, адже між 1853 та 1867 роками вийшло чотири окремі видання. Ці видання містять величезні відмінності в персонажах і сюжеті, настільки великі, що кожне з них можна вважати окремим романом. Це видання ґрунтується на першому виданні 1853 року."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "william-morris-the-roots-of-the-mountains",
    "version": 1,
@@ -43438,49 +43481,6 @@
     "Ден Оліфант і його брат Гарлан — діти заможного ділка з маленького містечка. Гарлан — типовий представник вищого класу: він маніриться, говорить з вишуканим акцентом, одягається до вечері та розмірковує про красу й культуру, тоді як Ден запальний і життєрадісний, сповнений бажання зробити щось велике. Ден бачить у розвитку промисловості на сході Америки передвісника для свого містечка на Середньому Заході й вирішує збудувати промисловий район, Орнабі Еддішн, поруч із центром міста.",
     "Ідею Дена зустрічають із презирством і глузуванням не лише його рідні, а й мешканці містечка. Та Ден не здається, і незабаром місту доводиться змиритися з тим, що його мрія стає реальністю: галасливі автомобілі, задимлені фабрики, величезні, непривабливі будівлі та руйнування природи й довкілля стають новою нормою, коли промислова мрія Дена втілюється в життя.",
     "Якщо «Вир» зосереджується на впливі індустріалізації на мистецтво й культуру, а «Магніфіки Амберсонів» — на руйнуванні сім’ї та життя в маленькому містечку, то «Національний проспект» розповідає про чоловіків і жінок, які насправді спричиняють ці зміни. Дена зображено з симпатією, але Таркінгтон дає зрозуміти, що його мрії та вибір призводять до глибоко нещасливого сімейного життя та руйнування навколишньої землі. Проте чи можна справді звинувачувати Дена в його мрії, чи індустріалізація неминуча, а отже, й неминуче руйнівна?"
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "booth-tarkington-alice-adams",
-   "version": 1,
-   "tag": "booth-tarkington-alice-adams-v1",
-   "fingerprint": "c89fc1442b13dc8d",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/booth-tarkington-alice-adams-v1",
-   "date": "2026-12-10T15:20:48Z",
-   "title": "Аліса Адамс",
-   "author": "Бут Таркінгтон",
-   "original": "Booth Tarkington. Alice Adams",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Художня проза"
-   ],
-   "source": "https://standardebooks.org/ebooks/booth-tarkington/alice-adams",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booth-tarkington-alice-adams-v1/booth-tarkington-alice-adams.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "booth-tarkington-alice-adams.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booth-tarkington-alice-adams-v1/booth-tarkington-alice-adams.uk.epub",
-     "size": 887613
-    },
-    {
-     "ext": "md",
-     "name": "booth-tarkington-alice-adams.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booth-tarkington-alice-adams-v1/booth-tarkington-alice-adams.uk.md",
-     "size": 824703
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Аліса Адамс — другий роман Бута Таркінгтона, що здобув Пулітцерівську премію, лише через три роки після того, як її отримав його роман «Прекрасні Емберсони». У романі йдеться про Алісу, дівчину з Середнього Заходу, яка виростає в родині нижчого середнього класу одразу після Першої світової війни. Аліса знайомиться з багатим молодиком і намагається завоювати його прихильність, попри своє скромне походження.",
-    "За романом «Аліса Адамс» було створено дві екранізації, друга з яких за участі Кетрін Гепберн і номінації на премію «Оскар» за найкращий фільм."
    ],
    "description_lang": "uk"
   }
