@@ -53,15 +53,6 @@
   "review": true,
   "tag": "c-j-cutcliffe-hyne-the-lost-continent-v1"
  },
- "c-s-forester-payment-deferred": {
-  "bytes": 1466683,
-  "chapters": 16,
-  "date": "2026-12-10",
-  "fingerprint": "1904cefcb9ac738d",
-  "rel": "c-s-forester/payment-deferred",
-  "review": true,
-  "tag": "c-s-forester-payment-deferred-v1"
- },
  "calvin-coolidge-the-autobiography-of-calvin-cool": {
   "bytes": 944745,
   "chapters": 7,
@@ -8918,6 +8909,15 @@
   "review": true,
   "tag": "woodrow-wilson-the-new-freedom-v1"
  },
+ "xavier-de-maistre-short-fiction-various-translat": {
+  "bytes": 1333454,
+  "chapters": 6,
+  "date": "2026-12-31",
+  "fingerprint": "607d4ace4156d54c",
+  "rel": "xavier-de-maistre/short-fiction",
+  "review": true,
+  "tag": "xavier-de-maistre-short-fiction-various-translat-v1"
+ },
  "yung-wing-my-life-in-china-and-america": {
   "bytes": 1738418,
   "chapters": 25,
@@ -8926,5 +8926,23 @@
   "rel": "yung-wing/my-life-in-china-and-america",
   "review": true,
   "tag": "yung-wing-my-life-in-china-and-america-v1"
+ },
+ "zitkala-sa-american-indian-stories": {
+  "bytes": 890072,
+  "chapters": 11,
+  "date": "2026-12-31",
+  "fingerprint": "4190c539a884ec68",
+  "rel": "zitkala-sa/american-indian-stories",
+  "review": true,
+  "tag": "zitkala-sa-american-indian-stories-v1"
+ },
+ "zitkala-sa-old-indian-legends": {
+  "bytes": 810683,
+  "chapters": 15,
+  "date": "2026-12-31",
+  "fingerprint": "e7136a0c49c2c67f",
+  "rel": "zitkala-sa/old-indian-legends",
+  "review": true,
+  "tag": "zitkala-sa-old-indian-legends-v1"
  }
 }
