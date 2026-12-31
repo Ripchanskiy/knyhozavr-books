@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T14:35:25+00:00",
+ "generated_at": "2026-12-31T15:08:37+00:00",
  "books": [
+  {
+   "id": "william-dean-howells-a-hazard-of-new-fortunes",
+   "version": 1,
+   "tag": "william-dean-howells-a-hazard-of-new-fortunes-v1",
+   "fingerprint": "96437f8c57a27961",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/william-dean-howells-a-hazard-of-new-fortunes-v1",
+   "date": "2026-12-31T15:08:37Z",
+   "title": "Випробування новою фортуною",
+   "author": "Вільям Дін Говеллс",
+   "original": "William Dean Howells. A Hazard of New Fortunes",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/william-dean-howells/a-hazard-of-new-fortunes",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-dean-howells-a-hazard-of-new-fortunes-v1/william-dean-howells-a-hazard-of-new-fortunes.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "william-dean-howells-a-hazard-of-new-fortunes.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-dean-howells-a-hazard-of-new-fortunes-v1/william-dean-howells-a-hazard-of-new-fortunes.uk.epub",
+     "size": 1122671
+    },
+    {
+     "ext": "md",
+     "name": "william-dean-howells-a-hazard-of-new-fortunes.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-dean-howells-a-hazard-of-new-fortunes-v1/william-dean-howells-a-hazard-of-new-fortunes.uk.md",
+     "size": 1570936
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Базиль Марч хапається за шанс покинути свою нудну роботу, щоб стати головним редактором нового журналу. Але це також означає, що йому доведеться покинути затишний Бостон і переїхати в хаос і сум’яття Нью-Йорка 1890-х років. Поки Марч і його дружина намагаються знайти пристойне житло, він також бореться за пошук дописувачів і читачів. Марчі швидко втягуються в заплутане життя своїх співвітчизників-ньюйоркців: гіркого німецького соціаліста, який втратив руку, воюючи за Союз у Громадянській війні, полковника, що ностальгує за рабством, богемних митців, дедалі більш відчайдушних робітників, які страйкують, спритного піарника, манірної родини з вищого світу та заможного фермера, який став спекулянтом і завдає болю тим, кого любить найбільше.",
+    "Вільям Дін Говеллс, уродженець Огайо, був надзвичайно успішним редактором журналу, перш ніж стати професійним письменником. Він вважав, що цей роман середини життя, який спирається на досвід його власної родини під час переїзду з Бостона до Нью-Йорка, є його «найбільш життєво важливим твором». Марк Твен, якому Говеллс допоміг на початку кар’єри, назвав «Небезпеку нових статків» «найточнішим і найправдивішим зображенням Нью-Йорка та нью-йоркського життя, коли-небудь написаним… великою книгою»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "william-dean-howells-indian-summer",
    "version": 1,
@@ -42866,51 +42909,6 @@
    "description": [
     "Аліса Адамс — другий роман Бута Таркінгтона, що здобув Пулітцерівську премію, лише через три роки після того, як її отримав його роман «Прекрасні Емберсони». У романі йдеться про Алісу, дівчину з Середнього Заходу, яка виростає в родині нижчого середнього класу одразу після Першої світової війни. Аліса знайомиться з багатим молодиком і намагається завоювати його прихильність, попри своє скромне походження.",
     "За романом «Аліса Адамс» було створено дві екранізації, друга з яких за участі Кетрін Гепберн і номінації на премію «Оскар» за найкращий фільм."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "anthony-trollope-the-prime-minister",
-   "version": 1,
-   "tag": "anthony-trollope-the-prime-minister-v1",
-   "fingerprint": "136be4152939dc20",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-the-prime-minister-v1",
-   "date": "2026-12-10T13:58:43Z",
-   "title": "Прем'єр-міністр",
-   "author": "Ентоні Троллоп",
-   "original": "Anthony Trollope. The Prime Minister",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Художня проза"
-   ],
-   "source": "https://standardebooks.org/ebooks/anthony-trollope/the-prime-minister",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-prime-minister-v1/anthony-trollope-the-prime-minister.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "anthony-trollope-the-prime-minister.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-prime-minister-v1/anthony-trollope-the-prime-minister.uk.epub",
-     "size": 1434881
-    },
-    {
-     "ext": "md",
-     "name": "anthony-trollope-the-prime-minister.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-prime-minister-v1/anthony-trollope-the-prime-minister.uk.md",
-     "size": 2537664
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Плантенет Паллісер, нині герцог О́мніум, добре знайомий читачам серій «Барчестер» і «Паллісер», але лише тепер, у момент політичної кризи, він виходить на перший план. Ані ліберали, ані консерватори не можуть розраховувати на більшість у парламенті; герцога закликають як єдину фігуру, здатну сформувати коаліційний уряд. Він це робить, але лише з глибокими сумнівами щодо того, чи пасує йому роль прем’єр-міністра. Коли він береться до справи, непосидюча герцогиня, яку друзі та вороги досі називають леді Ґленкорою, сама виношує амбіції підтримати його адміністрацію пишними соціальними заходами, на велике невдоволення чоловіка.",
-    "Антиподом чеснотливого герцога є Фердинанд Лопес, чия історія — разом з історіями його дружини та суперника — обрамляє та переплітається з історією коаліційного уряду прем’єр-міністра. Якщо герцог прямодушний, але вразливий, то Лопес має найтовстішу шкіру, але не має жодної моралі. Його нестримна амбітність також контрастує з виснажливими сумнівами герцога.",
-    "Троллоп розпочав писати «Прем’єр-міністра» лише через кілька тижнів після завершення свого шедевра «Так ми живемо зараз». Його їдка критика сучасного англійського суспільства з попереднього роману переливається в загрозу, яку становить Лопес у цьому.",
-    "Хоча сучасні критики не були вражені «Прем’єр-міністром», С. П. Сноу у своїй біографії Троллопа повідомляє, що інші були. Лев Толстой, наприклад, читав його з вдячністю, працюючи над «Анною Кареніною», а його секретар зафіксував захоплення Толстого: «Троллоп убиває мене, вбиває своєю досконалістю». Тим часом Гарольд Макміллан, прем’єр-міністр з 1957 по 1963 рік, сказав Сноу, що дослідження Троллопом політичного процесу були «правильними як за тоном, так і за деталями»."
    ],
    "description_lang": "uk"
   },
