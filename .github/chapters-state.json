@@ -35,15 +35,6 @@
   "review": true,
   "tag": "anthony-trollope-doctor-thorne-v1"
  },
- "anthony-trollope-the-american-senator": {
-  "bytes": 5850710,
-  "chapters": 80,
-  "date": "2026-12-09",
-  "fingerprint": "5fb74fa23304e81f",
-  "rel": "anthony-trollope/the-american-senator",
-  "review": true,
-  "tag": "anthony-trollope-the-american-senator-v1"
- },
  "anthony-trollope-the-claverings": {
   "bytes": 4704897,
   "chapters": 48,
@@ -8917,5 +8908,14 @@
   "rel": "tom-taylor/our-american-cousin",
   "review": true,
   "tag": "tom-taylor-our-american-cousin-v1"
+ },
+ "upton-sinclair-oil": {
+  "bytes": 4119615,
+  "chapters": 22,
+  "date": "2026-12-31",
+  "fingerprint": "2951fc0e3a92bcca",
+  "rel": "upton-sinclair/oil",
+  "review": true,
+  "tag": "upton-sinclair-oil-v1"
  }
 }
