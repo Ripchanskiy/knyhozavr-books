@@ -8917,5 +8917,14 @@
   "rel": "will-james/smoky-the-cowhorse",
   "review": true,
   "tag": "will-james-smoky-the-cowhorse-v1"
+ },
+ "willa-cather-death-comes-for-the-archbishop": {
+  "bytes": 1436659,
+  "chapters": 10,
+  "date": "2026-12-31",
+  "fingerprint": "a7224e4e580db8a4",
+  "rel": "willa-cather/death-comes-for-the-archbishop",
+  "review": true,
+  "tag": "willa-cather-death-comes-for-the-archbishop-v1"
  }
 }
