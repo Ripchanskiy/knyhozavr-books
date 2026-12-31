@@ -35,15 +35,6 @@
   "review": true,
   "tag": "apsley-cherry-garrard-the-worst-journey-in-the-w-v1"
  },
- "bertrand-russell-the-practice-and-theory-of-bols": {
-  "bytes": 1235062,
-  "chapters": 18,
-  "date": "2026-12-10",
-  "fingerprint": "4ea7b3dedd1464fc",
-  "rel": "bertrand-russell/the-practice-and-theory-of-bolshevism",
-  "review": true,
-  "tag": "bertrand-russell-the-practice-and-theory-of-bols-v1"
- },
  "bertrand-russell-the-problems-of-philosophy": {
   "bytes": 1287425,
   "chapters": 18,
@@ -8917,5 +8908,14 @@
   "rel": "william-morris/the-house-of-the-wolfings",
   "review": true,
   "tag": "william-morris-the-house-of-the-wolfings-v1"
+ },
+ "william-morris-the-sundering-flood": {
+  "bytes": 3716669,
+  "chapters": 68,
+  "date": "2026-12-31",
+  "fingerprint": "9db84c81f72f6696",
+  "rel": "william-morris/the-sundering-flood",
+  "review": true,
+  "tag": "william-morris-the-sundering-flood-v1"
  }
 }
