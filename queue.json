@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "winston-churchill-savrola",
-   "title": "Savrola",
-   "author": "Winston Churchill",
-   "percent": 92
-  },
-  {
    "id": "xavier-de-maistre-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Xavier de Maistre",
-   "percent": 71
+   "percent": 82
   },
   {
    "id": "zane-grey-betty-zane",
    "title": "Betty Zane",
    "author": "Zane Grey",
-   "percent": 21
+   "percent": 27
   },
   {
    "id": "zane-grey-riders-of-the-purple-sage",
    "title": "Riders of the Purple Sage",
    "author": "Zane Grey",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 6
+  },
   {
    "id": "zitkala-sa-american-indian-stories",
    "title": "American Indian Stories",
-   "author": "Zitkála-Šá"
-  },
+   "author": "Zitkála-Šá",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "zitkala-sa-old-indian-legends",
    "title": "Old Indian Legends",
@@ -44,6 +39,6 @@
    "author": "Zofia Nałkowska"
   }
  ],
- "waiting": 3,
- "generated_at": "2026-12-31T22:00:27+00:00"
+ "waiting": 2,
+ "generated_at": "2026-12-31T22:06:48+00:00"
 }
