@@ -6,33 +6,28 @@
    "id": "william-dean-howells-a-hazard-of-new-fortunes",
    "title": "A Hazard of New Fortunes",
    "author": "William Dean Howells",
-   "percent": 67
+   "percent": 73
   },
   {
    "id": "william-dean-howells-indian-summer",
    "title": "Indian Summer",
    "author": "William Dean Howells",
-   "percent": 83
+   "percent": 91
   },
   {
    "id": "william-dean-howells-the-rise-of-silas-lapham",
    "title": "The Rise of Silas Lapham",
    "author": "William Dean Howells",
-   "percent": 48
+   "percent": 54
   },
-  {
-   "id": "william-f-cody-the-life-of-buffalo-bill",
-   "title": "The Life of Buffalo Bill",
-   "author": "William F. Cody",
-   "percent": 87
-  }
- ],
- "next": [
   {
    "id": "william-faulkner-soldiers-pay",
    "title": "Soldiers’ Pay",
-   "author": "William Faulkner"
-  },
+   "author": "William Faulkner",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "william-gerhardie-futility",
    "title": "Futility",
@@ -169,6 +164,6 @@
    "author": "Zofia Nałkowska"
   }
  ],
- "waiting": 28,
- "generated_at": "2026-12-31T14:12:26+00:00"
+ "waiting": 27,
+ "generated_at": "2026-12-31T14:22:32+00:00"
 }
