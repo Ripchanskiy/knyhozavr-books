@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "william-faulkner-soldiers-pay",
-   "title": "Soldiers’ Pay",
-   "author": "William Faulkner",
-   "percent": 94
-  },
-  {
    "id": "william-makepeace-thackeray-the-history-of-henry",
    "title": "The History of Henry Esmond",
    "author": "William Makepeace Thackeray",
-   "percent": 21
+   "percent": 70
   },
   {
    "id": "william-makepeace-thackeray-the-luck-of-barry-ly",
    "title": "The Luck of Barry Lyndon",
    "author": "William Makepeace Thackeray",
-   "percent": 20
+   "percent": 98
   },
   {
    "id": "william-morris-news-from-nowhere",
    "title": "News from Nowhere",
    "author": "William Morris",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 93
+  },
   {
    "id": "william-morris-the-house-of-the-wolfings",
    "title": "The House of the Wolfings",
-   "author": "William Morris"
-  },
+   "author": "William Morris",
+   "percent": 85
+  }
+ ],
+ "next": [
   {
    "id": "william-morris-the-roots-of-the-mountains",
    "title": "The Roots of the Mountains",
@@ -124,6 +119,6 @@
    "author": "Zofia Nałkowska"
   }
  ],
- "waiting": 19,
- "generated_at": "2026-12-31T16:51:37+00:00"
+ "waiting": 18,
+ "generated_at": "2026-12-31T17:52:35+00:00"
 }
