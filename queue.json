@@ -6,33 +6,28 @@
    "id": "wilkie-collins-man-and-wife",
    "title": "Man and Wife",
    "author": "Wilkie Collins",
-   "percent": 35
+   "percent": 49
   },
   {
    "id": "wilkie-collins-no-name",
    "title": "No Name",
    "author": "Wilkie Collins",
-   "percent": 36
-  },
-  {
-   "id": "wilkie-collins-the-dead-secret",
-   "title": "The Dead Secret",
-   "author": "Wilkie Collins",
-   "percent": 63
+   "percent": 54
   },
   {
    "id": "wilkie-collins-the-law-and-the-lady",
    "title": "The Law and the Lady",
    "author": "Wilkie Collins",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 29
+  },
   {
    "id": "will-james-smoky-the-cowhorse",
    "title": "Smoky the Cowhorse",
-   "author": "Will James"
-  },
+   "author": "Will James",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "willa-cather-death-comes-for-the-archbishop",
    "title": "Death Comes for the Archbishop",
@@ -177,8 +172,13 @@
    "id": "william-wells-brown-clotel",
    "title": "Clotel",
    "author": "William Wells Brown"
+  },
+  {
+   "id": "william-wollaston-the-religion-of-nature-delinea",
+   "title": "The Religion of Nature Delineated",
+   "author": "William Wollaston"
   }
  ],
- "waiting": 42,
- "generated_at": "2026-12-31T07:52:37+00:00"
+ "waiting": 41,
+ "generated_at": "2026-12-31T08:35:53+00:00"
 }
