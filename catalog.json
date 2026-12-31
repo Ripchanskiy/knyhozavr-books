@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T22:00:06+00:00",
+ "generated_at": "2026-12-31T22:06:25+00:00",
  "books": [
+  {
+   "id": "winston-churchill-savrola",
+   "version": 1,
+   "tag": "winston-churchill-savrola-v1",
+   "fingerprint": "89d3be9f809a03d2",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/winston-churchill-savrola-v1",
+   "date": "2026-12-31T22:06:24Z",
+   "title": "Саврола",
+   "author": "Вінстон Черчилль",
+   "original": "Winston Churchill. Savrola",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/winston-churchill/savrola",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/winston-churchill-savrola-v1/winston-churchill-savrola.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "winston-churchill-savrola.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/winston-churchill-savrola-v1/winston-churchill-savrola.uk.epub",
+     "size": 669932
+    },
+    {
+     "ext": "md",
+     "name": "winston-churchill-savrola.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/winston-churchill-savrola-v1/winston-churchill-savrola.uk.md",
+     "size": 565103
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Події розгортаються у вигаданій європейській республіці Лауранія. «Саврола» розповідає про популярного лідера опозиції, який вступає в конфлікт з непопулярним президентом, що посилює свою владу. Після суперечливого урядового рішення, яке позбавляє політичних опонентів виборчих прав, спалахують заворушення, що переростають у насильство. Лідеру доводиться балансувати на межі: чи зможе він утримати своїх прихильників від свавілля, водночас усунувши президента від влади? Його зусилля ускладнює близький друг — дружина президента, яка розривається між вірністю чоловікові та симпатією до опозиції.",
+    "«Саврола» публікувалася частинами в 1898 році, а в 1900-му вийшла окремою книгою. Черчилль почав писати її у двадцять два роки, перебуваючи в Індії у складі британської армії. Це його єдиний художній твір і одна з перших опублікованих робіт, що передувала як його Нобелівській премії з літератури, так і його легендарній політичній кар’єрі."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "yung-wing-my-life-in-china-and-america",
    "version": 1,
@@ -43485,49 +43528,6 @@
    "description": [
     "Вільям Марбл — марнотратний банкір, який живе в передмісті Лондона з дружиною та дітьми. Він ледь зводить кінці з кінцями, адже його дружина бездумно витрачає гроші, він дедалі більше захоплюється віскі, а незабаром треба буде платити за оренду. Але одного вечора до них завітав гість: Джеймс Медленд, племінник Вільяма з Австралії, приїхав повідомити про смерть у родині. Медленд дуже багатий і самотній тут, на іншому кінці світу, — і Марбл, відчайдушно потребуючи грошей, швидко вирішує, що мусить зробити неймовірне, аби покласти руку на товстий гаманець Медленда.",
     "«Відстрочена оплата» — незвичний детективний роман у тому сенсі, що вбивство відбувається на самому початку, і немає жодної таємниці щодо того, хто його скоїв і чому. Натомість, наслідуючи «Серце-викривач», роман зосереджується на стані душі винного злочинця. Дедалі витонченіші спроби Марбла приховати свій злочин як від родини, так і від правоохоронних органів стають дослідженням того, якої шкоди може завдати провина людській психіці. Незабаром Марбл стає багатим понад необхідність, але його зацикленість на грошових проблемах швидко змінюється всепоглинаючою одержимістю значно, значно темнішою проблемою."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "c-s-forester-brown-on-resolution",
-   "version": 1,
-   "tag": "c-s-forester-brown-on-resolution-v1",
-   "fingerprint": "2d4ccaf5b8ca21f2",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/c-s-forester-brown-on-resolution-v1",
-   "date": "2026-12-10T17:37:12Z",
-   "title": "Браун про рішучість",
-   "author": "С. Форестер",
-   "original": "C. S. Forester. Brown on Resolution",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Пригоди"
-   ],
-   "source": "https://standardebooks.org/ebooks/c-s-forester/brown-on-resolution",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-s-forester-brown-on-resolution-v1/c-s-forester-brown-on-resolution.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "c-s-forester-brown-on-resolution.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-s-forester-brown-on-resolution-v1/c-s-forester-brown-on-resolution.uk.epub",
-     "size": 608818
-    },
-    {
-     "ext": "md",
-     "name": "c-s-forester-brown-on-resolution.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-s-forester-brown-on-resolution-v1/c-s-forester-brown-on-resolution.uk.md",
-     "size": 498454
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Альберт Браун був приречений служити у британському флоті, його доля була визначена незвичайним народженням і вихованням. Під час операцій у Тихому океані під час Першої світової війни його корабель було потоплено, але він вижив і потрапив на борт німецького крейсера, який їх потопив. Той теж зазнав пошкоджень і попрямував до Галапагоських островів для ремонту. У цьому малоймовірному та ворожому середовищі Браун, сам-один, протистоїть німецькому кораблю та його екіпажу, намагаючись затримати його просування, поки британські військово-морські підкріплення не прибудуть у цей регіон.",
-    "Сесіл Скотт Форестер здобув славу завдяки серії про Гораціо Горнблауера, але «Браун на «Резолюшені» належить до перших його творів морської прози. У ньому він поєднує суворі соціальні теми своїх ранніх робіт із ретельними описами морських пригод."
    ],
    "description_lang": "uk"
   }
