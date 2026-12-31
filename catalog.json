@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T20:56:04+00:00",
+ "generated_at": "2026-12-31T21:26:41+00:00",
  "books": [
+  {
+   "id": "woodrow-wilson-the-new-freedom",
+   "version": 1,
+   "tag": "woodrow-wilson-the-new-freedom-v1",
+   "fingerprint": "c126134317ecfc5a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/woodrow-wilson-the-new-freedom-v1",
+   "date": "2026-12-31T21:26:39Z",
+   "title": "Нова свобода",
+   "author": "Вудро Вільсон",
+   "original": "Woodrow Wilson. The New Freedom",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/woodrow-wilson/the-new-freedom",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/woodrow-wilson-the-new-freedom-v1/woodrow-wilson-the-new-freedom.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "woodrow-wilson-the-new-freedom.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/woodrow-wilson-the-new-freedom-v1/woodrow-wilson-the-new-freedom.uk.epub",
+     "size": 495956
+    },
+    {
+     "ext": "md",
+     "name": "woodrow-wilson-the-new-freedom.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/woodrow-wilson-the-new-freedom-v1/woodrow-wilson-the-new-freedom.uk.md",
+     "size": 515069
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Вудро Вільсон був 28-м президентом Сполучених Штатів. «Нова свобода», збірка промов, які він виголосив під час своєї успішної президентської кампанії 1912 року, бере свою назву від цієї передвиборчої платформи. У ній Вільсон описує умови, необхідні для свободи в суспільстві, що швидко змінюється, і підкреслює небезпеку від монополій та політиків, яких або купили, або які надто близькі до бізнес-інтересів. Щоб протистояти цим регресивним впливам, Вільсон наголошує на необхідності відкритої та учасницької демократії, а також позитивного втручання уряду для сприяння свободі особистості, а не бізнесу.",
+    "Упродовж цих промов Вільсон демонструє непохитну віру в демократію та мудрість народу. Він визнає, що не має всіх відповідей, і засуджує тих, хто робить такі заяви про себе.",
+    "За словами Вільсона, політики всіх партій повільно визнають зміну в динаміці влади. Якщо колись робітники були знайомі зі своїми начальниками, то тепер вони працюють на безликі корпорації, які мають майже необмежену владу над ними і не несуть жодної практичної соціальної відповідальності. Вільсон наголошує, що влада над іншими не є ознакою мудрості чи чесноти, і що уряд має бути спонуканий розбивати таку владу, щоб забезпечити рівні умови. Він зауважує, що ігнорування цих нових економічних відносин влади ризикує розчарувати виборців, відкриваючи двері для недобросовісних політиків, які обіцяють легкі відповіді, що ведуть до руїни."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "william-wollaston-the-religion-of-nature-delinea",
    "version": 1,
@@ -43086,50 +43130,6 @@
    "description": [
     "Коли шістнадцятирічна Ненсі Дрю ховається від бурі, вона знайомиться з родиною заможного чоловіка, який нещодавно помер. Хоча чоловік запевняв свою сім’ю, що заповіт про них подбає, заповіт, який зрештою з’явився, залишає все заможній — і нелюбимій — родичці. Усі очікують, що десь заховано другий заповіт, але чи зможе Ненсі його знайти?",
     "Ця книжка, видана 1930 року, є першою в серії романів «Таємниці Ненсі Дрю». Пізніше роман було повністю перероблено 1959 року Гаррієт Стратемеєр Адамс; це видання Standard Ebooks відповідає тексту першого видання."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "booth-tarkington-the-magnificent-ambersons",
-   "version": 2,
-   "tag": "booth-tarkington-the-magnificent-ambersons-v2",
-   "fingerprint": "4b94468d69428c9f",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/booth-tarkington-the-magnificent-ambersons-v2",
-   "date": "2026-12-10T20:51:30Z",
-   "title": "Чудові Емберсони",
-   "author": "Бут Таркінгтон",
-   "original": "Booth Tarkington. The Magnificent Ambersons",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Драма"
-   ],
-   "source": "https://standardebooks.org/ebooks/booth-tarkington/the-magnificent-ambersons",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booth-tarkington-the-magnificent-ambersons-v2/booth-tarkington-the-magnificent-ambersons.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "booth-tarkington-the-magnificent-ambersons.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booth-tarkington-the-magnificent-ambersons-v2/booth-tarkington-the-magnificent-ambersons.uk.epub",
-     "size": 787431
-    },
-    {
-     "ext": "md",
-     "name": "booth-tarkington-the-magnificent-ambersons.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/booth-tarkington-the-magnificent-ambersons-v2/booth-tarkington-the-magnificent-ambersons.uk.md",
-     "size": 986783
-    }
-   ],
-   "versions": 2,
-   "review": true,
-   "description": [
-    "«Чудові Емберсони», лауреат Пулітцерівської премії 1919 року, вважається багатьма найкращим романом Бута Таркінгтона та американською класикою. Дія відбувається на Середньому Заході, де Джордж, розпещений і нетямущий нащадок старої багатої родини, мусить змиритися з їхнім згасанням статків і піднесенням промислових баронів в автомобільну епоху.",
-    "Антигероїчна боротьба Джорджа з модерністю втілює більшу тему змін і оновлення — зокрема, суто американську ідею про те, як маленька громада миттєво перетворюється на темне й брудне місто завдяки промисловому «прогресу». Нюансоване зображення Таркінгтоном часто неприємної родини Емберсонів і його парадоксальне трактування прогресу як руйнівника сім’ї, громади та довкілля роблять «Чудових Емберсонів» захопливим і далекоглядним романом — безумовно, твором, який назавжди увійшов до американського соціального канону. Попри часто важкі теми, проза Таркінгтона залишається унікально дотепною, чарівною та жвавою.",
-    "Роман є другим у трилогії «Зростання» Таркінгтона і був кілька разів адаптований для радіо, кіно та телебачення, зокрема у фільмі 1942 року, знятому Орсоном Веллсом, який багато хто вважає одним із найкращих американських фільмів, що будь-коли були створені."
    ],
    "description_lang": "uk"
   },
