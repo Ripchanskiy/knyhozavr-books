@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T05:14:17+00:00",
+ "generated_at": "2026-12-31T05:26:14+00:00",
  "books": [
+  {
+   "id": "w-h-hudson-the-purple-land",
+   "version": 1,
+   "tag": "w-h-hudson-the-purple-land-v1",
+   "fingerprint": "87883f0b490abb3c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/w-h-hudson-the-purple-land-v1",
+   "date": "2026-12-31T05:26:14Z",
+   "title": "Фіолетова країна",
+   "author": "В. Г. Гудзон",
+   "original": "W. H. Hudson. The Purple Land",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Пригоди"
+   ],
+   "source": "https://standardebooks.org/ebooks/w-h-hudson/the-purple-land",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/w-h-hudson-the-purple-land-v1/w-h-hudson-the-purple-land.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "w-h-hudson-the-purple-land.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/w-h-hudson-the-purple-land-v1/w-h-hudson-the-purple-land.uk.epub",
+     "size": 681805
+    },
+    {
+     "ext": "md",
+     "name": "w-h-hudson-the-purple-land.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/w-h-hudson-the-purple-land-v1/w-h-hudson-the-purple-land.uk.md",
+     "size": 905898
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Англієць Річард Ламб змушений тікати до Монтевідео, Уругвай, після того, як одружується з аргентинською дівчиною без дозволу її батька. Коли він не може знайти роботу в місті, він проклинає країну та її мешканців, бажаючи, щоб нею знову правила Англія. Шукаючи роботу в сільській місцевості, він знаходить пригоди та романтику, водночас переглядаючи свої погляди на свободу та цивілізацію.",
+    "«Фіолетова земля» — перший роман В. Г. Гудзона. Спочатку він був погано сприйнятий і критиками, і публікою, але згодом його переоцінили, і Хорхе Луїс Борхес сказав, що він «можливо, не має собі рівних серед творів гаучоської літератури».",
+    "Гудзон виріс в аргентинських пампасах, де провів юність, вивчаючи місцеву флору та фауну. У 1874 році він переїхав до Англії і був шокований екологічними змінами, спричиненими індустріалізацією; цей контраст допоміг сформувати тло роману «Фіолетова земля»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "w-e-b-du-bois-the-quest-of-the-silver-fleece",
    "version": 1,
@@ -43442,49 +43486,6 @@
     "У цих лекціях Квіллер-Куч обстоює вивчення шедеврів англійської літератури — Шекспіра, Мільтона та інших. Він висловлює думку, що найефективніший спосіб оцінити літературу — це пережити її як «Те, що є», тобто відчути, ніби ти став частиною історії. Значну частину лекцій присвячено вивченню способів, за допомогою яких учителі можуть викликати це відчуття в учнів, — Квіллер-Куч навіть стверджує, що навіть маленьких дітей можна навчити цінувати, здавалося б, складну літературу, як-от «Буря», або класичну поезію, як-от Гомера.",
     "Квіллер-Куч також приділяє час обговоренню своєї тодішньої контроверсійної думки про те, що англійський переклад Біблії, а також багато грецьких класиків, є шедеврами англійської літератури, які заслуговують на ретельне вивчення не лише через їхнє релігійне чи філософське значення, а й через їхній прекрасний прозовий стиль.",
     "Ці лекції є доповненням до його попередньої збірки лекцій «Про мистецтво писати», в якій досліджуються схожі теми щодо місця письма та літератури в інтелектуальному просторі."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "arthur-machen-the-three-impostors",
-   "version": 1,
-   "tag": "arthur-machen-the-three-impostors-v1",
-   "fingerprint": "1415e628aea6af52",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arthur-machen-the-three-impostors-v1",
-   "date": "2026-12-09T14:57:15Z",
-   "title": "Три самозванці",
-   "author": "Артур Мекен",
-   "original": "Arthur Machen. The Three Impostors",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Жахи"
-   ],
-   "source": "https://standardebooks.org/ebooks/arthur-machen/the-three-impostors",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-machen-the-three-impostors-v1/arthur-machen-the-three-impostors.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "arthur-machen-the-three-impostors.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-machen-the-three-impostors-v1/arthur-machen-the-three-impostors.uk.epub",
-     "size": 608019
-    },
-    {
-     "ext": "md",
-     "name": "arthur-machen-the-three-impostors.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-machen-the-three-impostors-v1/arthur-machen-the-three-impostors.uk.md",
-     "size": 541685
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Двоє ледарів у Лондоні тиняються вулицями, коли підбирають монету, яку впустив чоловік, що втікає. Вони постійно зустрічають трьох осіб, щоразу в іншому вигляді, які розповідають жахливі історії. Здається, вони шукають чоловіка в окулярах, який шкодує, що працював із ними, і втік із цінною монетою…",
-    "Цей роман є класикою готичного жаху і має форму епізодичного роману, де кожен розділ містить історію, розказану одним із трьох самозванців. Він містить «Роман про чорну печатку» та «Роман про білий порошок» — популярні історії, які широко публікувалися в антологіях."
    ],
    "description_lang": "uk"
   }
