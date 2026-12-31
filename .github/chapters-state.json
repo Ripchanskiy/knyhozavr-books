@@ -53,15 +53,6 @@
   "review": true,
   "tag": "c-j-cutcliffe-hyne-the-lost-continent-v1"
  },
- "c-s-forester-brown-on-resolution": {
-  "bytes": 1492918,
-  "chapters": 21,
-  "date": "2026-12-10",
-  "fingerprint": "2d4ccaf5b8ca21f2",
-  "rel": "c-s-forester/brown-on-resolution",
-  "review": true,
-  "tag": "c-s-forester-brown-on-resolution-v1"
- },
  "c-s-forester-payment-deferred": {
   "bytes": 1466683,
   "chapters": 16,
@@ -8908,6 +8899,15 @@
   "rel": "winnifred-eaton-reeve/his-royal-nibs",
   "review": true,
   "tag": "winnifred-eaton-reeve-his-royal-nibs-v1"
+ },
+ "winston-churchill-savrola": {
+  "bytes": 1689508,
+  "chapters": 22,
+  "date": "2026-12-31",
+  "fingerprint": "89d3be9f809a03d2",
+  "rel": "winston-churchill/savrola",
+  "review": true,
+  "tag": "winston-churchill-savrola-v1"
  },
  "woodrow-wilson-the-new-freedom": {
   "bytes": 1270420,
