@@ -89,15 +89,6 @@
   "review": true,
   "tag": "arnold-bennett-the-old-wives-tale-v1"
  },
- "arthur-machen-the-three-impostors": {
-  "bytes": 1186189,
-  "chapters": 9,
-  "date": "2026-12-09",
-  "fingerprint": "1415e628aea6af52",
-  "rel": "arthur-machen/the-three-impostors",
-  "review": true,
-  "tag": "arthur-machen-the-three-impostors-v1"
- },
  "arthur-quiller-couch-on-the-art-of-reading": {
   "bytes": 1492299,
   "chapters": 14,
@@ -8917,5 +8908,14 @@
   "rel": "w-h-davies/the-autobiography-of-a-super-tramp",
   "review": true,
   "tag": "w-h-davies-the-autobiography-of-a-super-tramp-v1"
+ },
+ "w-h-hudson-the-purple-land": {
+  "bytes": 2543607,
+  "chapters": 31,
+  "date": "2026-12-31",
+  "fingerprint": "87883f0b490abb3c",
+  "rel": "w-h-hudson/the-purple-land",
+  "review": true,
+  "tag": "w-h-hudson-the-purple-land-v1"
  }
 }
