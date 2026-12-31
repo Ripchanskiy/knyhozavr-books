@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T16:21:30+00:00",
+ "generated_at": "2026-12-31T16:27:28+00:00",
  "books": [
+  {
+   "id": "william-hazlitt-table-talk",
+   "version": 1,
+   "tag": "william-hazlitt-table-talk-v1",
+   "fingerprint": "0df67d780453be5a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/william-hazlitt-table-talk-v1",
+   "date": "2026-12-31T16:27:27Z",
+   "title": "Розмови за столом",
+   "author": "Вільям Ге́злітт",
+   "original": "William Hazlitt. Table-Talk",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Нон-фікшн"
+   ],
+   "source": "https://standardebooks.org/ebooks/william-hazlitt/table-talk",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-hazlitt-table-talk-v1/william-hazlitt-table-talk.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "william-hazlitt-table-talk.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-hazlitt-table-talk-v1/william-hazlitt-table-talk.uk.epub",
+     "size": 1012526
+    },
+    {
+     "ext": "md",
+     "name": "william-hazlitt-table-talk.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-hazlitt-table-talk-v1/william-hazlitt-table-talk.uk.md",
+     "size": 1535770
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Вільям Газлітт за свого життя був шанованим критиком та есеїстом, а «Бесіди за столом», збірка деяких його найпопулярніших коротких есе, є, мабуть, його найвідомішим твором.",
+    "Самі есе охоплюють найрізноманітніші теми: від філософії до мистецтва, літератури, культури, суспільства та політики, з такими назвами, як «Про насолоди живопису» та «Про корпоративні тіла». Інтимний стиль Газлітта та глибоке знання багатьох аспектів художньої культури (він був не лише успішним літератором, а й навчався у Джошуа Рейнольдса, щоб стати портретистом) роблять його есе захопливим міждисциплінарним читанням.",
+    "«Бесіди за столом» спочатку були видані у двох окремих томах і, значною мірою через політичну активність Газлітта, були прохолодно зустрінуті його сучасниками. Сьогодні ж їх вважають одним із його шедеврів."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "william-hope-hodgson-the-house-on-the-borderland",
    "version": 1,
@@ -43260,51 +43304,6 @@
    "review": true,
    "description": [
     "У праці «Шляхи до свободи», написаній наприкінці Першої світової війни 1918 року, британський філософ Бертран Рассел порівнює та протиставляє три тенденції соціалістичної думки: марксизм (який Рассел називає «державним соціалізмом» або просто «соціалізмом»), анархізм і синдикалізм. Після історичного нарису кожної ідеології Рассел розглядає, чи ідеальні суспільства, запропоновані цими ідеологіями, були б практичними в реальності, і як такі питання, як заробітна плата, злочинність, міжнародні відносини, мистецтво та наука, вирішувалися б у цих суспільствах. Він доходить висновку, що найкращим практичним суспільством є форма гільдійського соціалізму, яка включає деякі пропозиції анархізму, наприклад, загальне забезпечення базових потреб."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "augustine-of-hippo-the-city-of-god-marcus-dods-g",
-   "version": 1,
-   "tag": "augustine-of-hippo-the-city-of-god-marcus-dods-g-v1",
-   "fingerprint": "659c47582b2daccd",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/augustine-of-hippo-the-city-of-god-marcus-dods-g-v1",
-   "date": "2026-12-10T09:13:47Z",
-   "title": "Місто Боже",
-   "author": "Августин Блаженний",
-   "original": "Augustine of Hippo. The City of God",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Релігія"
-   ],
-   "source": "https://standardebooks.org/ebooks/augustine-of-hippo/the-city-of-god/marcus-dods_george-wilson_j-j-smith",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/augustine-of-hippo-the-city-of-god-marcus-dods-g-v1/augustine-of-hippo-the-city-of-god-marcus-dods-g.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "augustine-of-hippo-the-city-of-god-marcus-dods-g.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/augustine-of-hippo-the-city-of-god-marcus-dods-g-v1/augustine-of-hippo-the-city-of-god-marcus-dods-g.uk.epub",
-     "size": 1771669
-    },
-    {
-     "ext": "md",
-     "name": "augustine-of-hippo-the-city-of-god-marcus-dods-g.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/augustine-of-hippo-the-city-of-god-marcus-dods-g-v1/augustine-of-hippo-the-city-of-god-marcus-dods-g.uk.md",
-     "size": 4077178
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "У 410 році нашої ери Рим був розграбований вестготами, що призвело мешканців Римської імперії у стан глибокого шоку. Дехто з римлян почав висувати теорію, що лихо сталося тому, що багато хто в імперії обрав християнство замість участі в традиційній римській релігії. У відповідь християнський єпископ Августин Блаженний протягом тринадцяти років написав працю «Про Град Божий».",
-    "У першій частині, що складається з десяти книг, Августин критикує язичницьку релігію та філософію. Використовуючи джерела з праць шанованих римських істориків і філософів, він намагається показати, що римські боги не врятували Рим від попередніх лих чи морального занепаду, і що поклоніння римським богам не може принести ні тимчасового, ні вічного щастя. Він також відповідає на критику християнства з боку язичницьких філософів, намагаючись розвінчати їхні заперечення проти християнської філософії, водночас підтверджуючи багато з того, що вважає істинним, особливо в платонізмі.",
-    "У другій частині Августин простежує походження та остаточну долю світу, представляючи цю історію як заснування, розвиток і кінець двох «градів»: Граду Божого (яким править Бог) і Земного граду (яким править диявол). Він досліджує створення світу, розглядає походження зла, гріха та смерті, а потім аналізує паралельні історії обох градів, використовуючи як біблійні, так і світські історичні джерела. Далі він звертається до Страшного суду, обґрунтовуючи, чому мешканці Земного граду зрештою прагнуть вічного нещастя, тоді як прагнення до Бога принесло б вічне блаженство.",
-    "«Град Божий» — це широка за обсягом праця з історії, апологетики, політичної та моральної філософії. Вона також охоплює багато важливих тем у теології, таких як проблема зла, питання щодо вільної волі, а також божественного всезнання й всемогутності. Це одна з найвпливовіших книг в історії Заходу, і вона продовжує впливати на сучасність."
    ],
    "description_lang": "uk"
   },
