@@ -6,33 +6,28 @@
    "id": "william-morris-the-roots-of-the-mountains",
    "title": "The Roots of the Mountains",
    "author": "William Morris",
-   "percent": 27
-  },
-  {
-   "id": "william-morris-the-sundering-flood",
-   "title": "The Sundering Flood",
-   "author": "William Morris",
-   "percent": 60
+   "percent": 45
   },
   {
    "id": "william-morris-the-water-of-the-wondrous-isles",
    "title": "The Water of the Wondrous Isles",
    "author": "William Morris",
-   "percent": 33
+   "percent": 61
   },
   {
    "id": "william-morris-the-well-at-the-worlds-end",
    "title": "The Well at the World’s End",
    "author": "William Morris",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 17
+  },
   {
    "id": "william-morris-the-wood-beyond-the-world",
    "title": "The Wood Beyond the World",
-   "author": "William Morris"
-  },
+   "author": "William Morris",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "william-wells-brown-clotel",
    "title": "Clotel",
@@ -99,6 +94,6 @@
    "author": "Zofia Nałkowska"
   }
  ],
- "waiting": 14,
- "generated_at": "2026-12-31T18:30:07+00:00"
+ "waiting": 13,
+ "generated_at": "2026-12-31T18:53:31+00:00"
 }
