@@ -17,15 +17,6 @@
   "review": true,
   "tag": "alexandre-dumas-twenty-years-after-estes-and-lau-v1"
  },
- "anthony-trollope-doctor-thorne": {
-  "bytes": 4932797,
-  "chapters": 47,
-  "date": "2026-12-10",
-  "fingerprint": "fa8df9655aff8d46",
-  "rel": "anthony-trollope/doctor-thorne",
-  "review": true,
-  "tag": "anthony-trollope-doctor-thorne-v1"
- },
  "anthony-trollope-the-last-chronicle-of-barset": {
   "bytes": 8052980,
   "chapters": 84,
@@ -8917,5 +8908,14 @@
   "rel": "book/william-craft-ellen-craft-running-a-thousand-mil",
   "review": true,
   "tag": "william-craft-ellen-craft-running-a-thousand-mil-v1"
+ },
+ "william-f-cody-the-life-of-buffalo-bill": {
+  "bytes": 2675205,
+  "chapters": 34,
+  "date": "2026-12-31",
+  "fingerprint": "9f1166255c382e86",
+  "rel": "william-f-cody/the-life-of-buffalo-bill",
+  "review": true,
+  "tag": "william-f-cody-the-life-of-buffalo-bill-v1"
  }
 }
