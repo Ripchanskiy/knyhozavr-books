@@ -6,7 +6,7 @@
 
 Free Ukrainian translations of public-domain classics: read online by chapter or download EPUB/Markdown.
 
-- Книжок: 994, авторів: 455; оновлено 2026-12-31.
+- Книжок: 991, авторів: 455; оновлено 2026-12-31.
 - Переклад машинний (MamayLM, модель для української від INSAIT). Біля кожної книжки сказано, чи її вже
   повністю вичитали люди; кожна нова версія містить схвалені правки.
 - Оригінали в суспільному надбанні; переклади вільні (CC0), їх можна читати, копіювати й поширювати.
@@ -32,10 +32,6 @@ Free Ukrainian translations of public-domain classics: read online by chapter or
 ### [Айзек Азімов](https://knyhozavr.org/isaac-asimov/)
 
 - [Коротка наукова фантастика](https://knyhozavr.org/isaac-asimov/short-science-fiction/): оригінал: Isaac Asimov. Short Science Fiction; наукова фантастика, оповідання; читати онлайн: 5 розд.; машинний переклад
-
-### [Аполлоній Родоський](https://knyhozavr.org/apollonius-of-rhodes/)
-
-- [Аргонавтика](https://knyhozavr.org/apollonius-of-rhodes/the-argonautica/): оригінал: Apollonius of Rhodes. The Argonautica; поезія; читати онлайн: 5 розд.; машинний переклад
 
 ### [Аптон Сінклер](https://knyhozavr.org/upton-sinclair/)
 
@@ -124,6 +120,10 @@ Free Ukrainian translations of public-domain classics: read online by chapter or
 - [Заворушення](https://knyhozavr.org/booth-tarkington/the-turmoil/): оригінал: Booth Tarkington. The Turmoil; дитяча література; читати онлайн: 33 розд.; машинний переклад
 - [Національний проспект](https://knyhozavr.org/booth-tarkington/national-avenue/): оригінал: Booth Tarkington. National Avenue; художня проза; читати онлайн: 31 розд.; машинний переклад
 - [Чудові Емберсони](https://knyhozavr.org/booth-tarkington/the-magnificent-ambersons/): оригінал: Booth Tarkington. The Magnificent Ambersons; драма; читати онлайн: 35 розд.; машинний переклад
+
+### [Вірджинія Вулф](https://knyhozavr.org/virginia-woolf/)
+
+- [Кімната Якова](https://knyhozavr.org/virginia-woolf/jacobs-room/): оригінал: Virginia Woolf. Jacob’s Room; художня проза; читати онлайн: 14 розд.; машинний переклад
 
 ### [Г. Бім Пайпер](https://knyhozavr.org/h-beam-piper/)
 
@@ -1044,9 +1044,6 @@ Free Ukrainian translations of public-domain classics: read online by chapter or
 
 - [Вікарій із Булгемптона](https://knyhozavr.org/anthony-trollope/the-vicar-of-bullhampton/): оригінал: Anthony Trollope. The Vicar of Bullhampton; художня проза; читати онлайн: 74 розд.; машинний переклад
 - [Доктор Торн](https://knyhozavr.org/anthony-trollope/doctor-thorne/): оригінал: Anthony Trollope. Doctor Thorne; любовний роман; читати онлайн: 47 розд.; машинний переклад
-- [Діаманти Юстаса](https://knyhozavr.org/anthony-trollope/the-eustace-diamonds/): оригінал: Anthony Trollope. The Eustace Diamonds; сатира; читати онлайн: 80 розд.; машинний переклад
-- [Діти герцога](https://knyhozavr.org/anthony-trollope/the-dukes-children/): оригінал: Anthony Trollope. The Duke’s Children; художня проза; читати онлайн: 80 розд.; машинний переклад
-- [Клаверінги](https://knyhozavr.org/anthony-trollope/the-claverings/): оригінал: Anthony Trollope. The Claverings; любовний роман; читати онлайн: 48 розд.; машинний переклад
 - [Маленький будинок в Олінгтоні](https://knyhozavr.org/anthony-trollope/the-small-house-at-allington/): оригінал: Anthony Trollope. The Small House at Allington; художня проза; читати онлайн: 60 розд.; машинний переклад
 - [Останній літопис Барсета](https://knyhozavr.org/anthony-trollope/the-last-chronicle-of-barset/): оригінал: Anthony Trollope. The Last Chronicle of Barset; любовний роман; читати онлайн: 84 розд.; машинний переклад
 - [Прем'єр-міністр](https://knyhozavr.org/anthony-trollope/the-prime-minister/): оригінал: Anthony Trollope. The Prime Minister; художня проза; читати онлайн: 80 розд.; машинний переклад
