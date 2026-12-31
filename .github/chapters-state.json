@@ -44,24 +44,6 @@
   "review": true,
   "tag": "booth-tarkington-the-turmoil-v1"
  },
- "c-e-montague-disenchantment": {
-  "bytes": 1481787,
-  "chapters": 16,
-  "date": "2026-12-10",
-  "fingerprint": "f3e1f41391e86b14",
-  "rel": "c-e-montague/disenchantment",
-  "review": true,
-  "tag": "c-e-montague-disenchantment-v1"
- },
- "c-h-spurgeon-the-art-of-illustration": {
-  "bytes": 892170,
-  "chapters": 6,
-  "date": "2026-12-10",
-  "fingerprint": "7da439cbb73b85ee",
-  "rel": "c-h-spurgeon/the-art-of-illustration",
-  "review": true,
-  "tag": "c-h-spurgeon-the-art-of-illustration-v1"
- },
  "c-j-cutcliffe-hyne-the-lost-continent": {
   "bytes": 2199201,
   "chapters": 22,
@@ -70,15 +52,6 @@
   "rel": "c-j-cutcliffe-hyne/the-lost-continent",
   "review": true,
   "tag": "c-j-cutcliffe-hyne-the-lost-continent-v1"
- },
- "c-kay-scott-blind-mice": {
-  "bytes": 2917805,
-  "chapters": 36,
-  "date": "2026-12-10",
-  "fingerprint": "7bcf224731b1d2d0",
-  "rel": "c-kay-scott/blind-mice",
-  "review": true,
-  "tag": "c-kay-scott-blind-mice-v1"
  },
  "c-s-forester-brown-on-resolution": {
   "bytes": 1492918,
@@ -8944,5 +8917,14 @@
   "rel": "woodrow-wilson/the-new-freedom",
   "review": true,
   "tag": "woodrow-wilson-the-new-freedom-v1"
+ },
+ "yung-wing-my-life-in-china-and-america": {
+  "bytes": 1738418,
+  "chapters": 25,
+  "date": "2026-12-31",
+  "fingerprint": "50ec066b7e50a8b0",
+  "rel": "yung-wing/my-life-in-china-and-america",
+  "review": true,
+  "tag": "yung-wing-my-life-in-china-and-america-v1"
  }
 }
