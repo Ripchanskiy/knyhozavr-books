@@ -6,33 +6,28 @@
    "id": "william-faulkner-soldiers-pay",
    "title": "Soldiers’ Pay",
    "author": "William Faulkner",
-   "percent": 85
-  },
-  {
-   "id": "william-james-pragmatism",
-   "title": "Pragmatism",
-   "author": "William James",
-   "percent": 54
+   "percent": 94
   },
   {
    "id": "william-makepeace-thackeray-the-history-of-henry",
    "title": "The History of Henry Esmond",
    "author": "William Makepeace Thackeray",
-   "percent": 9
+   "percent": 21
   },
   {
    "id": "william-makepeace-thackeray-the-luck-of-barry-ly",
    "title": "The Luck of Barry Lyndon",
    "author": "William Makepeace Thackeray",
+   "percent": 20
+  },
+  {
+   "id": "william-morris-news-from-nowhere",
+   "title": "News from Nowhere",
+   "author": "William Morris",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "william-morris-news-from-nowhere",
-   "title": "News from Nowhere",
-   "author": "William Morris"
-  },
   {
    "id": "william-morris-the-house-of-the-wolfings",
    "title": "The House of the Wolfings",
@@ -129,6 +124,6 @@
    "author": "Zofia Nałkowska"
   }
  ],
- "waiting": 20,
- "generated_at": "2026-12-31T16:37:48+00:00"
+ "waiting": 19,
+ "generated_at": "2026-12-31T16:51:37+00:00"
 }
