@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T17:57:32+00:00",
+ "generated_at": "2026-12-31T18:02:02+00:00",
  "books": [
+  {
+   "id": "william-morris-the-house-of-the-wolfings",
+   "version": 1,
+   "tag": "william-morris-the-house-of-the-wolfings-v1",
+   "fingerprint": "4c7210d23ef5fc89",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/william-morris-the-house-of-the-wolfings-v1",
+   "date": "2026-12-31T18:02:01Z",
+   "title": "Дім Вольфінгів",
+   "author": "Вільям Морріс",
+   "original": "William Morris. The House of the Wolfings",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/william-morris/the-house-of-the-wolfings",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-morris-the-house-of-the-wolfings-v1/william-morris-the-house-of-the-wolfings.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "william-morris-the-house-of-the-wolfings.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-morris-the-house-of-the-wolfings-v1/william-morris-the-house-of-the-wolfings.uk.epub",
+     "size": 773634
+    },
+    {
+     "ext": "md",
+     "name": "william-morris-the-house-of-the-wolfings.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-morris-the-house-of-the-wolfings-v1/william-morris-the-house-of-the-wolfings.uk.md",
+     "size": 733183
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Дім Вольфінгів» розповідає історію загону німецьких готів, що живуть у лісі, який вони називають Марк. Їхнє життя ідилічне, поки довга тінь Римської імперії не загрожує миру в їхній землі. Тіодольф, ватажок Вольфінгів і нащадок давніх богів, мусить згуртувати навколишні племена, щоб захистити свій дім і спосіб життя.",
+    "Як і багато творів Морріса, «Дім Вольфінгів» написаний навмисно архаїчним стилем прози, причому значна частина діалогів подана у віршах. Його метою було дослідити мову та атмосферу середньовіччя, яке його так захоплювало, і результатом став унікально багатий та емоційний наратив.",
+    "Морріс також використовує протиставлення між простими та аграрними готами і жорстокими та хижими римлянами, що живуть у містах, щоб викликати одну зі своїх улюблених тем: соціалізм. Наші герої щасливі жити в егалітарному суспільстві, де чоловіки й жінки цінуються однаково, і в гармонії із землею та традиціями. Тим часом римські загарбники, нещасні у своєму сучасному способі життя, прагнуть особистої слави та все більшої здобичі, що призводить лише до руйнування.",
+    "Роман, як твір, що ґрунтується на реальності, але має елементи магічного чи надприродного, є одним із прабатьків сучасної фантастичної літератури. Справді, «Дім Вольфінгів» безпосередньо надихнув Дж. Р. Р. Толкіна, який у листі 1960-х років визнав це і запозичив звідти такі різноманітні концепції, як таємничі гноми, що є талановитими зброярами, племена готів, які нагадують Толкінівський Роган, і глибокий ліс на ім’я Мірквуд."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "william-morris-news-from-nowhere",
    "version": 1,
