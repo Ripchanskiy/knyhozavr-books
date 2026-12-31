@@ -35,24 +35,6 @@
   "review": true,
   "tag": "apsley-cherry-garrard-the-worst-journey-in-the-w-v1"
  },
- "beatrix-potter-short-fiction": {
-  "bytes": 1197660,
-  "chapters": 20,
-  "date": "2026-12-10",
-  "fingerprint": "e48064628dc4e420",
-  "rel": "beatrix-potter/short-fiction",
-  "review": true,
-  "tag": "beatrix-potter-short-fiction-v1"
- },
- "bertrand-russell-roads-to-freedom": {
-  "bytes": 1238120,
-  "chapters": 11,
-  "date": "2026-12-10",
-  "fingerprint": "29e37f0e78b5c87b",
-  "rel": "bertrand-russell/roads-to-freedom",
-  "review": true,
-  "tag": "bertrand-russell-roads-to-freedom-v1"
- },
  "bertrand-russell-the-practice-and-theory-of-bols": {
   "bytes": 1235062,
   "chapters": 18,
@@ -8899,6 +8881,15 @@
   "rel": "william-james/pragmatism",
   "review": true,
   "tag": "william-james-pragmatism-v1"
+ },
+ "william-makepeace-thackeray-the-history-of-henry": {
+  "bytes": 4550546,
+  "chapters": 46,
+  "date": "2026-12-31",
+  "fingerprint": "69e8500c907a082d",
+  "rel": "william-makepeace-thackeray/the-history-of-henry-esmond",
+  "review": true,
+  "tag": "william-makepeace-thackeray-the-history-of-henry-v1"
  },
  "william-makepeace-thackeray-the-luck-of-barry-ly": {
   "bytes": 2673479,
