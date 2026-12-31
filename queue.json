@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "upton-sinclair-the-jungle",
-   "title": "The Jungle",
-   "author": "Upton Sinclair",
-   "percent": 64
-  },
-  {
    "id": "virginia-woolf-jacobs-room",
    "title": "Jacob’s Room",
    "author": "Virginia Woolf",
-   "percent": 20
+   "percent": 76
   },
   {
    "id": "virginia-woolf-night-and-day",
    "title": "Night and Day",
    "author": "Virginia Woolf",
-   "percent": 6
+   "percent": 29
   },
   {
    "id": "virginia-woolf-the-voyage-out",
    "title": "The Voyage Out",
    "author": "Virginia Woolf",
-   "percent": 4
-  }
- ],
- "next": [
+   "percent": 30
+  },
   {
    "id": "w-e-b-du-bois-dark-princess",
    "title": "Dark Princess",
-   "author": "W. E. B. Du Bois"
-  },
+   "author": "W. E. B. Du Bois",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "w-e-b-du-bois-the-quest-of-the-silver-fleece",
    "title": "The Quest of the Silver Fleece",
@@ -177,8 +172,13 @@
    "id": "william-gerhardie-futility",
    "title": "Futility",
    "author": "William Gerhardie"
+  },
+  {
+   "id": "william-hazlitt-table-talk",
+   "title": "Table-Talk",
+   "author": "William Hazlitt"
   }
  ],
- "waiting": 56,
- "generated_at": "2026-12-31T01:12:33+00:00"
+ "waiting": 55,
+ "generated_at": "2026-12-31T01:49:21+00:00"
 }
