@@ -116,24 +116,6 @@
   "review": true,
   "tag": "baroness-orczy-el-dorado-v1"
  },
- "baroness-orczy-lord-tonys-wife": {
-  "bytes": 2093490,
-  "chapters": 20,
-  "date": "2026-12-09",
-  "fingerprint": "e5ba6a2f6e71dcfa",
-  "rel": "baroness-orczy/lord-tonys-wife",
-  "review": true,
-  "tag": "baroness-orczy-lord-tonys-wife-v1"
- },
- "baroness-orczy-pimpernel-and-rosemary": {
-  "bytes": 3354788,
-  "chapters": 49,
-  "date": "2026-12-09",
-  "fingerprint": "d8be4a8aa3d45e14",
-  "rel": "baroness-orczy/pimpernel-and-rosemary",
-  "review": true,
-  "tag": "baroness-orczy-pimpernel-and-rosemary-v1"
- },
  "baroness-orczy-sir-percy-hits-back": {
   "bytes": 2716058,
   "chapters": 39,
@@ -8855,6 +8837,15 @@
   "review": true,
   "tag": "wilkie-collins-basil-v1"
  },
+ "wilkie-collins-man-and-wife": {
+  "bytes": 5766692,
+  "chapters": 61,
+  "date": "2026-12-31",
+  "fingerprint": "fb3ef6fcc942e34b",
+  "rel": "wilkie-collins/man-and-wife",
+  "review": true,
+  "tag": "wilkie-collins-man-and-wife-v1"
+ },
  "wilkie-collins-no-name": {
   "bytes": 6140918,
   "chapters": 57,
@@ -8908,6 +8899,15 @@
   "rel": "willa-cather/death-comes-for-the-archbishop",
   "review": true,
   "tag": "willa-cather-death-comes-for-the-archbishop-v1"
+ },
+ "willa-cather-my-antonia": {
+  "bytes": 2806200,
+  "chapters": 46,
+  "date": "2026-12-31",
+  "fingerprint": "a13cd4be8b4a5a5c",
+  "rel": "willa-cather/my-antonia",
+  "review": true,
+  "tag": "willa-cather-my-antonia-v1"
  },
  "willa-cather-o-pioneers": {
   "bytes": 1864735,
