@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "thomas-wolfe-look-homeward-angel",
-   "title": "Look Homeward, Angel",
-   "author": "Thomas Wolfe",
-   "percent": 87
-  },
-  {
    "id": "ulysses-s-grant-personal-memoirs-of-ulysses-s-gr",
    "title": "Personal Memoirs of Ulysses S. Grant",
    "author": "Ulysses S. Grant",
-   "percent": 39
+   "percent": 62
   },
   {
    "id": "upton-sinclair-king-coal",
    "title": "King Coal",
    "author": "Upton Sinclair",
-   "percent": 42
+   "percent": 66
   },
   {
    "id": "upton-sinclair-oil",
    "title": "Oil!",
    "author": "Upton Sinclair",
-   "percent": 35
-  }
- ],
- "next": [
+   "percent": 64
+  },
   {
    "id": "upton-sinclair-the-jungle",
    "title": "The Jungle",
-   "author": "Upton Sinclair"
-  },
+   "author": "Upton Sinclair",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "virginia-woolf-jacobs-room",
    "title": "Jacob’s Room",
@@ -177,8 +172,13 @@
    "id": "william-dean-howells-indian-summer",
    "title": "Indian Summer",
    "author": "William Dean Howells"
+  },
+  {
+   "id": "william-dean-howells-the-rise-of-silas-lapham",
+   "title": "The Rise of Silas Lapham",
+   "author": "William Dean Howells"
   }
  ],
- "waiting": 60,
- "generated_at": "2026-12-30T23:32:02+00:00"
+ "waiting": 59,
+ "generated_at": "2026-12-31T00:10:06+00:00"
 }
