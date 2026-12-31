@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T07:52:17+00:00",
+ "generated_at": "2026-12-31T08:35:29+00:00",
  "books": [
+  {
+   "id": "wilkie-collins-the-dead-secret",
+   "version": 1,
+   "tag": "wilkie-collins-the-dead-secret-v1",
+   "fingerprint": "04933c783e41ee78",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/wilkie-collins-the-dead-secret-v1",
+   "date": "2026-12-31T08:35:28Z",
+   "title": "Мертва таємниця",
+   "author": "Вілкі Коллінз",
+   "original": "Wilkie Collins. The Dead Secret",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Дитяча література"
+   ],
+   "source": "https://standardebooks.org/ebooks/wilkie-collins/the-dead-secret",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/wilkie-collins-the-dead-secret-v1/wilkie-collins-the-dead-secret.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "wilkie-collins-the-dead-secret.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/wilkie-collins-the-dead-secret-v1/wilkie-collins-the-dead-secret.uk.epub",
+     "size": 747339
+    },
+    {
+     "ext": "md",
+     "name": "wilkie-collins-the-dead-secret.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/wilkie-collins-the-dead-secret-v1/wilkie-collins-the-dead-secret.uk.md",
+     "size": 1298717
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Мертва таємниця» – четвертий роман Вілкі Коллінза. Вперше він з’явився у вигляді серії в журналі Чарльза Дікенса «Домашні слова» 1856 року. Як і багато інших книг Коллінза, він містить події та теми, які вважалися сенсаційними на той час; у цьому випадку – секс до шлюбу, позашлюбне народження та шахрайство.",
+    "Роман починається зі сцени в башті Портгенна, маєтку в Корнуоллі, де господиня, місіс Тревертон, помирає. На смертному одрі вона намагається змусити свою покоївку Сару Лісон присягнути, що та передасть написаний нею лист її чоловікові, капітану Тревертону, як тільки вона помре. У листі розкривається важлива сімейна таємниця, в яку Сара глибоко втягнута і яку вона, відповідно, відчайдушно не хоче передавати. Місіс Тревертон вдається змусити Сару присягнути не знищувати лист і не виносити його з дому, але вона помирає, не змусивши молоду жінку присягнути передати його капітанові. Сара тому знаходить місце, щоб заховати його в будинку.",
+    "Решта роману розповідає про Розамонду, дочку Тревертонів, яка дорослішає і виходить заміж за Леонарда Франкліна, молодого чоловіка із заможної родини, який страждає на сліпоту. Франклін купує башту Портгенна після смерті капітана, і пара планує переїхати до маєтку та відремонтувати його. Однак це означає, що вони, ймовірно, знайдуть прихований лист, який приховує сімейну таємницю.",
+    "Хоча критики не вважають «Мертву таємницю» одним із найкращих романів Коллінза, він містить ті самі елементи таємниці та напруги, що й «Жінка в білому» та «Місячний камінь», а також значну частину його фірмового іронічного гумору."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "wilkie-collins-the-haunted-hotel",
    "version": 1,
@@ -43444,50 +43489,6 @@
     "Сам позитивізм є поєднанням філософії та способу життя. Тут Конт викладає різні засади цієї філософії, описуючи те, що він вважає шістьма основними характеристиками системи. Конт вдається до дивовижних деталей, доходячи до опису дрібниць, як-от те, як слід навчати дітей, структура єдиного глобального комітету націй, нові прапори, календарі, роль мистецтва тощо. Він завершує книгу тим, що називає «Релігією Людства» — світською релігією, покликаною замінити традиційні релігії, якими люди того часу дедалі більше розчаровувалися.",
     "Книга і теорія є цілком продуктами свого часу. Конт народився наприкінці Французької революції та жив у Парижі в той час, коли республіканські ідеї, повага до науки, революційний і прогресивний дух створили сприятливий ґрунт для змін. Він розглядав позитивізм як єдине вирішення більшості проблем того часу, зокрема комунізму, становища робітничого класу, відходу від традиційної релігії та постійних війн і чвар, які переслідували людство.",
     "Теорії Конта здобули величезну кількість прихильників: ви, можливо, навіть упізнаєте позитивістський девіз «Порядок і прогрес», викарбуваний на національному прапорі Бразилії. Хоча позитивізм і його виконавчий орган, Церква Людства, сьогодні, здається, виживають у значній кількості лише в Бразилії — і навіть там у значно занепалому стані — його теорії мали величезний вплив на виникнення багатьох «етичних товариств» і світських церковних рухів у всьому світі."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "august-strindberg-the-inferno-claud-field",
-   "version": 1,
-   "tag": "august-strindberg-the-inferno-claud-field-v1",
-   "fingerprint": "433886d82bd78614",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/august-strindberg-the-inferno-claud-field-v1",
-   "date": "2026-12-09T16:41:30Z",
-   "title": "Пекло",
-   "author": "Серпень Стріндберг",
-   "original": "August Strindberg. The Inferno",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Біографія",
-    "Мемуари"
-   ],
-   "source": "https://standardebooks.org/ebooks/august-strindberg/the-inferno/claud-field",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/august-strindberg-the-inferno-claud-field-v1/august-strindberg-the-inferno-claud-field.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "august-strindberg-the-inferno-claud-field.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/august-strindberg-the-inferno-claud-field-v1/august-strindberg-the-inferno-claud-field.uk.epub",
-     "size": 524164
-    },
-    {
-     "ext": "md",
-     "name": "august-strindberg-the-inferno-claud-field.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/august-strindberg-the-inferno-claud-field-v1/august-strindberg-the-inferno-claud-field.uk.md",
-     "size": 429044
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Оповідач «Пекла» — нібито сам Авґуст Стріндберґ — не мав легкого минулого, і переїзд до Парижа не допоміг. Коли його манія перемагає здатність функціонувати в товаристві митців, письменників, науковців і філософів, частиною якого він хотів би бути, він вдається до нетрадиційних методів, щоб спробувати розібратися у своєму світі.",
-    "Написане у формі щоденника, «Пекло» — це напівавтобіографічний твір, що поєднує самоіронічний гумор із виром неврозу та спробами раціоналізації. Роман, з певною мірою перебільшення задля літературного ефекту, відстежує два роки життя Стріндберґа у 1890-х. Тут представлено переклад Клода Філда 1913 року з оригінального французького тексту."
    ],
    "description_lang": "uk"
   }
