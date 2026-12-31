@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T06:40:07+00:00",
+ "generated_at": "2026-12-31T06:49:15+00:00",
  "books": [
+  {
+   "id": "wilkie-collins-basil",
+   "version": 1,
+   "tag": "wilkie-collins-basil-v1",
+   "fingerprint": "d976ebdb4681d5d3",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/wilkie-collins-basil-v1",
+   "date": "2026-12-31T06:49:15Z",
+   "title": "Безіл",
+   "author": "Вілкі Коллінз",
+   "original": "Wilkie Collins. Basil",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/wilkie-collins/basil",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/wilkie-collins-basil-v1/wilkie-collins-basil.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "wilkie-collins-basil.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/wilkie-collins-basil-v1/wilkie-collins-basil.uk.epub",
+     "size": 717346
+    },
+    {
+     "ext": "md",
+     "name": "wilkie-collins-basil.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/wilkie-collins-basil-v1/wilkie-collins-basil.uk.md",
+     "size": 1097801
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Базиль», виданий 1852 року, є другим романом Вілкі Коллінза. Пишучи його, Коллінз обрав зовсім інший підхід, ніж у своєму першому романі, історичній любові: «Базиль» — його перша спроба у жанрі «сенсаційної прози». У ньому порушено теми подружньої зради, шахрайства, зради та помсти; теми, безумовно, сенсаційні за мірками ранньої вікторіанської епохи, в якій він був написаний.",
+    "Роман починається з Базиля, молодого аристократа, який побачив прекрасну дівчину в омнібусі й миттєво закохався в неї. На жаль для Базиля, вона — дочка простого торговця полотном, і тому набагато нижча за нього за соціальним статусом. Проте Базиль домагається її прихильності та вступає в необачну угоду з її батьком, що зрештою призводить до катастрофічних наслідків.",
+    "Після публікації роман викликав осуд деяких читачів, і Коллінз захищає себе у переглянутому вступі до книги від «хтивого перетлумачення певних цілком невинних уривків». Попри (а можливо, й завдяки) такому осуду, популярність твору неухильно зростала."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "w-r-burnett-little-caesar",
    "version": 1,
@@ -43400,50 +43444,6 @@
     "Артур Пінеро написав п’єсу «Друга місіс Тенкерей» 1893 року після створення кількох успішних фарсів. Граючи на популярному в мелодрамах сюжеті про «жінку з минулим», Пінеро спрямував його в більш серйозне русло, зосередивши п’єсу навколо соціальних наслідків, що виникають, коли Обрі Тенкерей одружується вдруге, намагаючись спокутувати жінку з сумнівним минулим.",
     "Структура п’єси базується на принципах «добре зробленої п’єси», популярної протягом усього XIX століття. Але так само, як Вальд маніпулював конвенціями «добре зробленої п’єси», щоб створити нову форму комедії, так і Артур Пінеро маніпулював нею, відмовившись від щасливого кінця, щоб створити піднесену форму трагедії.",
     "П’єсу «Друга місіс Тенкерей» уперше поставили 1893 року в театрі «Сент-Джеймс» у Лондоні в час, коли Англія все ще опиралася зростаючому в Європі руху до реалізму та зображення реальних соціальних проблем і людської аморальності. Але хоча її вважали шокуючою, вона мала успіх і принесла значний прибуток. Історик театру Дж. П. Веарінг висловився так: «хоча й не така авангардна, як п’єси Ібсена, «Тенкерей» зіштовхнула своїх модних глядачів із «Сент-Джеймса» з такою соціальною проблемою, яку вони могли витримати»."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "arthur-ransome-racundras-first-cruise",
-   "version": 1,
-   "tag": "arthur-ransome-racundras-first-cruise-v1",
-   "fingerprint": "7002a0c5d0a8aac1",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arthur-ransome-racundras-first-cruise-v1",
-   "date": "2026-12-09T16:48:53Z",
-   "title": "Перший круїз «Ракундри»",
-   "author": "Артур Ренсом",
-   "original": "Arthur Ransome. Racundra’s First Cruise",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Подорожі"
-   ],
-   "source": "https://standardebooks.org/ebooks/arthur-ransome/racundras-first-cruise",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-ransome-racundras-first-cruise-v1/arthur-ransome-racundras-first-cruise.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "arthur-ransome-racundras-first-cruise.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-ransome-racundras-first-cruise-v1/arthur-ransome-racundras-first-cruise.uk.epub",
-     "size": 20160951
-    },
-    {
-     "ext": "md",
-     "name": "arthur-ransome-racundras-first-cruise.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-ransome-racundras-first-cruise-v1/arthur-ransome-racundras-first-cruise.uk.md",
-     "size": 522323
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Артур Ренсом працював журналістом у Росії під час Першої світової війни, коли йому спала на думку ідея збудувати вітрильник. Він попросив свого друга, конструктора човнів, розробити проєкт, і в 1922 році його нарешті завершили в Естонії. Але в Ренсома не було достатньо часу, щоб перегнати яхту до Англії до настання зими, тому він найняв двох неназваних супутників, Кухаря та Старого Моряка, щоб ті склали йому компанію в першому плаванні «Ракундри» Балтійським морем, з Риги до Гельсінкі й назад.",
-    "Перший круїз «Ракундри» — це дорожній нарис Ренсома про цю шеститижневу подорож. Між приємним плаванням і небезпечною погодою він та його крихітна команда переживають різні затишні епізоди на узбережжях і в портах Естонії, знайомляться з місцевим колоритом, торгуються з чиновниками та пізнають свій новий вітрильник, і все це — в дусі легкої пригоди.",
-    "Хоча їхні імена не згадуються, Кухар — це колишня особиста секретарка Лева Троцького, коханка Ренсома, а згодом його дружина Євгенія Петрівна Шелепіна, а Старий Моряк — капітан Карл Земмель, який також фігурує як персонаж у серії «Ластівки та Амазонки» Ренсома, у книгах «Пітер Дак» і «Клуб Чайок»."
    ],
    "description_lang": "uk"
   },
