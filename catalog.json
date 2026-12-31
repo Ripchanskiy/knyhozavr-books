@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T12:19:36+00:00",
+ "generated_at": "2026-12-31T12:21:59+00:00",
  "books": [
+  {
+   "id": "willa-cather-one-of-ours",
+   "version": 1,
+   "tag": "willa-cather-one-of-ours-v1",
+   "fingerprint": "8013b689c7647798",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/willa-cather-one-of-ours-v1",
+   "date": "2026-12-31T12:21:59Z",
+   "title": "Один із нас",
+   "author": "Вілла Кетер",
+   "original": "Willa Cather. One of Ours",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/willa-cather/one-of-ours",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/willa-cather-one-of-ours-v1/willa-cather-one-of-ours.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "willa-cather-one-of-ours.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/willa-cather-one-of-ours-v1/willa-cather-one-of-ours.uk.epub",
+     "size": 702127
+    },
+    {
+     "ext": "md",
+     "name": "willa-cather-one-of-ours.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/willa-cather-one-of-ours-v1/willa-cather-one-of-ours.uk.md",
+     "size": 1193236
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Клод Вілер — син успішного фермера з Небраски та дуже побожної матері. Його відправляють до приватного релігійного коледжу, бо мати вважає, що там безпечніше, але він прагне до державного коледжу, де зможе розширити свої знання про реальний світ. Клод не почувається комфортно в жодній ситуації, і майже кожен його крок — хибний. Борючись із пошуком себе в сумнівному шлюбі, США вирішують вступити в Першу світову війну, і Клод вступає до армії. Його призначають лейтенантом, і його підрозділ відправляють до Франції в останні місяці війни. Там Клод знаходить ту мету, якої йому бракувало все життя.",
+    "«Один з нас» — перший роман Кезер після завершення її «Прерійної трилогії», яку вона закінчила ще до вступу США у війну. Її кузен Ґросвенор виріс на фермі поруч із її власною, мав багато рис, які вона надала Клоду, і, як і її герой, пішов з армією до Франції наприкінці війни. Після закінчення війни вона відчула потребу написати щось відмінне від романів, якими стала відомою, сказавши, що цей «стояв між мною і будь-чим іншим». Хоча сьогодні його не вважають її найкращим твором, роман отримав Пулітцерівську премію за художню літературу в 1923 році."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "william-craft-ellen-craft-running-a-thousand-mil",
    "version": 1,
