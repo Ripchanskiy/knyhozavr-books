@@ -9845,6 +9845,15 @@
   "review": true,
   "tag": "thucydides-history-of-the-peloponnesian-war-rich-v1"
  },
+ "tom-godwin-the-survivors": {
+  "bytes": 1014554,
+  "chapters": 4,
+  "date": "2026-12-31",
+  "fingerprint": "02bad7e8d1fe21d3",
+  "rel": "tom-godwin/the-survivors",
+  "review": true,
+  "tag": "tom-godwin-the-survivors-v1"
+ },
  "tom-taylor-our-american-cousin": {
   "bytes": 466969,
   "chapters": 3,
@@ -10214,6 +10223,15 @@
   "review": true,
   "tag": "william-f-cody-the-life-of-buffalo-bill-v1"
  },
+ "william-faulkner-soldiers-pay": {
+  "bytes": 1851573,
+  "chapters": 9,
+  "date": "2026-12-31",
+  "fingerprint": "6c061e37ad32f42a",
+  "rel": "william-faulkner/soldiers-pay",
+  "review": true,
+  "tag": "william-faulkner-soldiers-pay-v1"
+ },
  "william-gerhardie-futility": {
   "bytes": 2110209,
   "chapters": 34,
@@ -10429,6 +10447,15 @@
   "rel": "yung-wing/my-life-in-china-and-america",
   "review": true,
   "tag": "yung-wing-my-life-in-china-and-america-v1"
+ },
+ "zane-grey-betty-zane": {
+  "bytes": 2199993,
+  "chapters": 18,
+  "date": "2026-12-31",
+  "fingerprint": "aeef2884b9cb8f56",
+  "rel": "zane-grey/betty-zane",
+  "review": true,
+  "tag": "zane-grey-betty-zane-v1"
  },
  "zitkala-sa-american-indian-stories": {
   "bytes": 890072,
