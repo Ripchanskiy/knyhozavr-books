@@ -35,15 +35,6 @@
   "review": true,
   "tag": "apsley-cherry-garrard-the-worst-journey-in-the-w-v1"
  },
- "booth-tarkington-the-magnificent-ambersons": {
-  "bytes": 2828186,
-  "chapters": 35,
-  "date": "2026-12-10",
-  "fingerprint": "4b94468d69428c9f",
-  "rel": "booth-tarkington/the-magnificent-ambersons",
-  "review": true,
-  "tag": "booth-tarkington-the-magnificent-ambersons-v2"
- },
  "booth-tarkington-the-turmoil": {
   "bytes": 2405309,
   "chapters": 33,
@@ -8926,5 +8917,14 @@
   "rel": "william-wollaston/the-religion-of-nature-delineated",
   "review": true,
   "tag": "william-wollaston-the-religion-of-nature-delinea-v1"
+ },
+ "woodrow-wilson-the-new-freedom": {
+  "bytes": 1270420,
+  "chapters": 13,
+  "date": "2026-12-31",
+  "fingerprint": "c126134317ecfc5a",
+  "rel": "woodrow-wilson/the-new-freedom",
+  "review": true,
+  "tag": "woodrow-wilson-the-new-freedom-v1"
  }
 }
