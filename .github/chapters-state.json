@@ -17,15 +17,6 @@
   "review": true,
   "tag": "alexandre-dumas-twenty-years-after-estes-and-lau-v1"
  },
- "anthony-trollope-the-last-chronicle-of-barset": {
-  "bytes": 8052980,
-  "chapters": 84,
-  "date": "2026-12-10",
-  "fingerprint": "b80af802cce0decc",
-  "rel": "anthony-trollope/the-last-chronicle-of-barset",
-  "review": true,
-  "tag": "anthony-trollope-the-last-chronicle-of-barset-v1"
- },
  "anthony-trollope-the-prime-minister": {
   "bytes": 6986811,
   "chapters": 80,
@@ -8908,6 +8899,15 @@
   "rel": "book/william-craft-ellen-craft-running-a-thousand-mil",
   "review": true,
   "tag": "william-craft-ellen-craft-running-a-thousand-mil-v1"
+ },
+ "william-dean-howells-indian-summer": {
+  "bytes": 2379423,
+  "chapters": 24,
+  "date": "2026-12-31",
+  "fingerprint": "e0bad19131d5b4a0",
+  "rel": "william-dean-howells/indian-summer",
+  "review": true,
+  "tag": "william-dean-howells-indian-summer-v1"
  },
  "william-f-cody-the-life-of-buffalo-bill": {
   "bytes": 2675205,
