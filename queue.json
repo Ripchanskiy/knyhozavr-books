@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "william-morris-the-roots-of-the-mountains",
-   "title": "The Roots of the Mountains",
-   "author": "William Morris",
-   "percent": 76
-  },
-  {
    "id": "william-morris-the-well-at-the-worlds-end",
    "title": "The Well at the World’s End",
    "author": "William Morris",
-   "percent": 45
+   "percent": 67
   },
   {
    "id": "william-wells-brown-clotel",
    "title": "Clotel",
    "author": "William Wells Brown",
-   "percent": 13
+   "percent": 73
   },
   {
    "id": "william-wollaston-the-religion-of-nature-delinea",
    "title": "The Religion of Nature Delineated",
    "author": "William Wollaston",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 40
+  },
   {
    "id": "william-wycherley-the-country-wife",
    "title": "The Country Wife",
-   "author": "William Wycherley"
-  },
+   "author": "William Wycherley",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "winnifred-eaton-reeve-his-royal-nibs",
    "title": "His Royal Nibs",
@@ -84,6 +79,6 @@
    "author": "Zofia Nałkowska"
   }
  ],
- "waiting": 11,
- "generated_at": "2026-12-31T19:34:20+00:00"
+ "waiting": 10,
+ "generated_at": "2026-12-31T20:07:01+00:00"
 }
