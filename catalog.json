@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T18:02:02+00:00",
+ "generated_at": "2026-12-31T18:29:37+00:00",
  "books": [
+  {
+   "id": "william-makepeace-thackeray-the-history-of-henry",
+   "version": 1,
+   "tag": "william-makepeace-thackeray-the-history-of-henry-v1",
+   "fingerprint": "69e8500c907a082d",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/william-makepeace-thackeray-the-history-of-henry-v1",
+   "date": "2026-12-31T18:29:37Z",
+   "title": "Історія Генрі Есмонда",
+   "author": "Вільям Мейкпіс Теккерей",
+   "original": "William Makepeace Thackeray. The History of Henry Esmond",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/william-makepeace-thackeray/the-history-of-henry-esmond",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-makepeace-thackeray-the-history-of-henry-v1/william-makepeace-thackeray-the-history-of-henry.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "william-makepeace-thackeray-the-history-of-henry.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-makepeace-thackeray-the-history-of-henry-v1/william-makepeace-thackeray-the-history-of-henry.uk.epub",
+     "size": 1089788
+    },
+    {
+     "ext": "md",
+     "name": "william-makepeace-thackeray-the-history-of-henry.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-makepeace-thackeray-the-history-of-henry-v1/william-makepeace-thackeray-the-history-of-henry.uk.md",
+     "size": 1806098
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Генрі Есмонд — скромний, але привабливий герой власної історії. Події розгортаються переважно на початку XVIII століття. Есмонда вважають незаконнонародженим членом його шляхетної родини. Він набуває певних навичок у військовій справі, застосовує свій гострий розум і з’ясовує, що бурхливі події тих років дають йому достатньо можливостей зробити кар’єру військового. Проте, коли в гру вступають політичні інтриги та любовні захоплення, Есмонд відкриває, що його минуле не таке просте, як здавалося.",
+    "«Історія Генрі Есмонда» отримала неоднозначну оцінку. Джордж Еліот була розчарована, вважаючи деякі аспекти сюжету «неприємними». Натомість Ентоні Троллоп захоплювався твором і вважав його «найвеличнішим романом мовою» — так само, як і місіс Троллоп, яка настільки зносила свій примірник частими перечитуваннями, що його довелося замінити.",
+    "Сучасні оцінки визнають блискуче технічне досягнення Теккерея у створенні переконливого голосу оповідача від першої особи, а також його вправне володіння складним сюжетом, який, за словами одного сучасного літературного критика, «приніс «Історії Генрі Есмонда» славу найкращого твору Теккерея»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "william-morris-the-house-of-the-wolfings",
    "version": 1,
@@ -43399,51 +43443,6 @@
    "description_lang": "uk"
   },
   {
-   "id": "beatrix-potter-short-fiction",
-   "version": 1,
-   "tag": "beatrix-potter-short-fiction-v1",
-   "fingerprint": "e48064628dc4e420",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/beatrix-potter-short-fiction-v1",
-   "date": "2026-12-10T12:41:10Z",
-   "title": "Коротка проза",
-   "author": "Беатрікс Поттер",
-   "original": "Beatrix Potter. Short Fiction",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Дитяча література"
-   ],
-   "source": "https://standardebooks.org/ebooks/beatrix-potter/short-fiction",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/beatrix-potter-short-fiction-v1/beatrix-potter-short-fiction.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "beatrix-potter-short-fiction.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/beatrix-potter-short-fiction-v1/beatrix-potter-short-fiction.uk.epub",
-     "size": 50670051
-    },
-    {
-     "ext": "md",
-     "name": "beatrix-potter-short-fiction.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/beatrix-potter-short-fiction-v1/beatrix-potter-short-fiction.uk.md",
-     "size": 474022
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Казки Беатрікс Поттер про тварин, які населяють сільську місцевість Озерного краю, де вона жила, почалися з простої історії про неслухняного кролика, написаної для молодого друга. Зрештою вона була опублікована через дев’ять років, у 1902-му, як «Казка про Пітера Кролика», у супроводі її акварельних ілюстрацій. Успіх цієї книжки призвів до видання ще двадцяти двох книжок цієї серії протягом наступних трьох десятиліть.",
-    "Зображені істоти ведуть життя, відповідне до своєї епохи, багато з них мають професії в тваринному суспільстві, що віддзеркалюють суспільство, в якому жила Беатрікс. Її історії рідко уникають показу небезпек навколишнього світу, в якому опиняються її герої, і так само рідко закінчуються цілковито щасливо. Але попри це — або, можливо, саме завдяки цьому — вони залишаються популярними в усьому світі вже понад століття як серед дітей, так і серед батьків. Ці історії багато разів перекладалися й досі з’являються в нових форматах, зокрема на телебаченні, у кіно, театрі та навіть у балеті.",
-    "Успіх її книжок і пов’язаних із ними ліцензійних угод дозволив Беатрікс Поттер придбати великі ділянки землі в Озерному краї, які згодом стали частиною нової британської системи національних парків. Її любов до природи та місцевості спонукала її займатися фермерством і підтримувати інші місцеві традиції, і вона навіть змогла використати свої навички акварельного живопису для наукового документування грибів цього регіону.",
-    "Ця збірка містить двадцять дві «Казки», які перебувають у суспільному надбанні в США."
-   ],
-   "description_lang": "uk"
-  },
-  {
    "id": "bertrand-russell-the-problems-of-philosophy",
    "version": 1,
    "tag": "bertrand-russell-the-problems-of-philosophy-v1",
@@ -43484,48 +43483,6 @@
     "Проблеми філософії, опублікована 1912 року, є вступною книгою для початківця у філософських студіях. У цій книзі автор намагається спровокувати дискусію, порушуючи різні проблеми.",
     "Книга охоплює широкий спектр теорій, запропонованих філософами, як-от Платон, Декарт, Г’юм, Арістотель та інші. З огляду на ці теорії, Рассел порушує питання про природу реальності та наше сприйняття її.",
     "Хоча книга утримується від надання абсолютних рішень проблем, які вона описує, вона чудово допомагає читачам розвинути власний спосіб мислення."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "bertrand-russell-roads-to-freedom",
-   "version": 1,
-   "tag": "bertrand-russell-roads-to-freedom-v1",
-   "fingerprint": "29e37f0e78b5c87b",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/bertrand-russell-roads-to-freedom-v1",
-   "date": "2026-12-10T12:18:15Z",
-   "title": "Шляхи до свободи",
-   "author": "Бертран Рассел",
-   "original": "Bertrand Russell. Roads to Freedom",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Нон-фікшн"
-   ],
-   "source": "https://standardebooks.org/ebooks/bertrand-russell/roads-to-freedom",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/bertrand-russell-roads-to-freedom-v1/bertrand-russell-roads-to-freedom.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "bertrand-russell-roads-to-freedom.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/bertrand-russell-roads-to-freedom-v1/bertrand-russell-roads-to-freedom.uk.epub",
-     "size": 750131
-    },
-    {
-     "ext": "md",
-     "name": "bertrand-russell-roads-to-freedom.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/bertrand-russell-roads-to-freedom-v1/bertrand-russell-roads-to-freedom.uk.md",
-     "size": 546772
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "У праці «Шляхи до свободи», написаній наприкінці Першої світової війни 1918 року, британський філософ Бертран Рассел порівнює та протиставляє три тенденції соціалістичної думки: марксизм (який Рассел називає «державним соціалізмом» або просто «соціалізмом»), анархізм і синдикалізм. Після історичного нарису кожної ідеології Рассел розглядає, чи ідеальні суспільства, запропоновані цими ідеологіями, були б практичними в реальності, і як такі питання, як заробітна плата, злочинність, міжнародні відносини, мистецтво та наука, вирішувалися б у цих суспільствах. Він доходить висновку, що найкращим практичним суспільством є форма гільдійського соціалізму, яка включає деякі пропозиції анархізму, наприклад, загальне забезпечення базових потреб."
    ],
    "description_lang": "uk"
   }
