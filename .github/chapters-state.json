@@ -17,15 +17,6 @@
   "review": true,
   "tag": "alexandre-dumas-twenty-years-after-estes-and-lau-v1"
  },
- "anthony-trollope-can-you-forgive-her": {
-  "bytes": 7491867,
-  "chapters": 80,
-  "date": "2026-12-10",
-  "fingerprint": "01c70481dd5b5616",
-  "rel": "anthony-trollope/can-you-forgive-her",
-  "review": true,
-  "tag": "anthony-trollope-can-you-forgive-her-v1"
- },
  "anthony-trollope-doctor-thorne": {
   "bytes": 4932797,
   "chapters": 47,
@@ -8890,6 +8881,15 @@
   "rel": "willa-cather/the-professors-house",
   "review": true,
   "tag": "willa-cather-the-professors-house-v1"
+ },
+ "willa-cather-the-song-of-the-lark": {
+  "bytes": 4477290,
+  "chapters": 62,
+  "date": "2026-12-31",
+  "fingerprint": "674661afe98ea9b8",
+  "rel": "willa-cather/the-song-of-the-lark",
+  "review": true,
+  "tag": "willa-cather-the-song-of-the-lark-v1"
  },
  "william-beckford-vathek-samuel-henley": {
   "bytes": 692285,
