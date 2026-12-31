@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "virginia-woolf-night-and-day",
-   "title": "Night and Day",
-   "author": "Virginia Woolf",
-   "percent": 91
-  },
-  {
    "id": "w-e-b-du-bois-dark-princess",
    "title": "Dark Princess",
    "author": "W. E. B. Du Bois",
-   "percent": 75
+   "percent": 86
   },
   {
    "id": "w-e-b-du-bois-the-quest-of-the-silver-fleece",
    "title": "The Quest of the Silver Fleece",
    "author": "W. E. B. Du Bois",
-   "percent": 46
+   "percent": 55
   },
   {
    "id": "w-e-b-du-bois-the-souls-of-black-folk",
    "title": "The Souls of Black Folk",
    "author": "W. E. B. Du Bois",
+   "percent": 45
+  },
+  {
+   "id": "w-h-davies-the-autobiography-of-a-super-tramp",
+   "title": "The Autobiography of a Super-Tramp",
+   "author": "W. H. Davies",
    "percent": 3
   }
  ],
  "next": [
-  {
-   "id": "w-h-davies-the-autobiography-of-a-super-tramp",
-   "title": "The Autobiography of a Super-Tramp",
-   "author": "W. H. Davies"
-  },
   {
    "id": "w-h-hudson-the-purple-land",
    "title": "The Purple Land",
@@ -177,8 +172,13 @@
    "id": "william-james-a-pluralistic-universe",
    "title": "A Pluralistic Universe",
    "author": "William James"
+  },
+  {
+   "id": "william-james-pragmatism",
+   "title": "Pragmatism",
+   "author": "William James"
   }
  ],
- "waiting": 53,
- "generated_at": "2026-12-31T03:32:29+00:00"
+ "waiting": 52,
+ "generated_at": "2026-12-31T03:48:12+00:00"
 }
