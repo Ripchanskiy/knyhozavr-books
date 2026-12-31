@@ -8891,6 +8891,15 @@
   "review": true,
   "tag": "willa-cather-o-pioneers-v1"
  },
+ "willa-cather-one-of-ours": {
+  "bytes": 4412241,
+  "chapters": 72,
+  "date": "2026-12-31",
+  "fingerprint": "8013b689c7647798",
+  "rel": "willa-cather/one-of-ours",
+  "review": true,
+  "tag": "willa-cather-one-of-ours-v1"
+ },
  "willa-cather-the-professors-house": {
   "bytes": 1933541,
   "chapters": 29,
