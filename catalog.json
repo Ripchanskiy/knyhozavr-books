@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T18:29:37+00:00",
+ "generated_at": "2026-12-31T18:53:01+00:00",
  "books": [
+  {
+   "id": "william-morris-the-sundering-flood",
+   "version": 1,
+   "tag": "william-morris-the-sundering-flood-v1",
+   "fingerprint": "9db84c81f72f6696",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/william-morris-the-sundering-flood-v1",
+   "date": "2026-12-31T18:53:01Z",
+   "title": "Потоп, що роз’єднав",
+   "author": "Вільям Морріс",
+   "original": "William Morris. The Sundering Flood",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/william-morris/the-sundering-flood",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-morris-the-sundering-flood-v1/william-morris-the-sundering-flood.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "william-morris-the-sundering-flood.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-morris-the-sundering-flood-v1/william-morris-the-sundering-flood.uk.epub",
+     "size": 1179901
+    },
+    {
+     "ext": "md",
+     "name": "william-morris-the-sundering-flood.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-morris-the-sundering-flood-v1/william-morris-the-sundering-flood.uk.md",
+     "size": 831043
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Юний Осберн, здається, приречений на велич. Хлопчиком він виявляє сміливість і готовність до бою. У ключові моменти життя йому допомагає таємничий друг, який з’являється ненадовго, щоб надати допомогу або подарувати магічний дарунок. Одного дня Осберн знаходить дівчину, Ельфгільд, яка живе на іншому боці Розділової Повені, сильної та широкої річки, яку неможливо перейти. Ці двоє постійно знаходять способи таємно зустрічатися, хоча можуть спілкуватися лише через нездоланну прірву. Зростаючи, їхнє кохання міцнішає. Коли насильницькі події розлучають їх із домівок, одне з одним і втягують у пригоди, вони сподіваються, що доля все ж таки возз’єднає їх.",
+    "«Розділова Повінь» — останній роман Вільяма Морріса, що залишився у вигляді рукопису після його смерті. Рукопис вважається незавершеним: є кілька ранніх сюжетних елементів, які так і не були розгорнуті, а також деякі незначні сюжетні помилки, які залишилися без виправлення. Його дочка Мей зредагувала рукопис і контролювала його публікацію в 1897 році, додавши власні необхідні зміни, щоб завершити ці незавершені лінії. У пізніших виданнях вона включила редакційні дужки, щоб позначити місця, де були зроблені такі зміни та вставки; ці дужки не збережені в цьому виданні.",
+    "«Розділова Повінь» — один із перших романів, що накладає надприродні елементи на вигаданий світ, і, ймовірно, перший роман цього жанру, який містить карту свого світу як фронтиспіс, що робить його основоположним текстом сучасного жанру фентезі, яким ми його знаємо сьогодні."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "william-makepeace-thackeray-the-history-of-henry",
    "version": 1,
@@ -43396,49 +43440,6 @@
     "Після війни Чорний Яструб підписав мирний договір з американцями, але низка непорозумінь знову загострила напруженість між соками та американцями. Коли група погано навчених ополченців Іллінойсу помилково відкрила вогонь по соках, Чорний Яструб розпочав те, що відомо як війна Чорного Яструба, очолюючи рейди проти американських фортів і поселень у спробі повернути їхню давню землю.",
     "Хоча Чорному Яструбу вдалося переконати інші племена приєднатися до його справи, війна швидко була програна, і Чорний Яструб потрапив у полон. Його повезли в турне великими містами Східного узбережжя, щоб вразити його всемогутністю Америки. Незважаючи на свій статус колишнього ворога, його полонителі ставилися до нього з гідністю та повагою, перш ніж надати йому невеликий будинок і ділянку землі в Айові, де він мав дожити решту днів.",
     "Його автобіографія була продиктована перекладачеві Антуану Ле Клеру та записана його писарем і видавцем Дж. Б. Паттерсоном. Історія, яку розповідає Чорний Яструб, — це яскрава розповідь про життя на преріях, сповнена традицій і сенсу, але водночас розірвана війною та кровопролиттям. Згадуючи буколічне життя, яким він і його предки колись жили, і порівнюючи його з труднощами, з якими стикається його народ, його смуток стає відчутним; і коли його дні добігають кінця, читач бачить, що навіть для Чорного Яструба доля його народу здається неминучою."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "bertrand-russell-the-practice-and-theory-of-bols",
-   "version": 1,
-   "tag": "bertrand-russell-the-practice-and-theory-of-bols-v1",
-   "fingerprint": "4ea7b3dedd1464fc",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/bertrand-russell-the-practice-and-theory-of-bols-v1",
-   "date": "2026-12-10T12:55:44Z",
-   "title": "Практика і теорія більшовизму",
-   "author": "Бертран Рассел",
-   "original": "Bertrand Russell. The Practice and Theory of Bolshevism",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Нон-фікшн"
-   ],
-   "source": "https://standardebooks.org/ebooks/bertrand-russell/the-practice-and-theory-of-bolshevism",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/bertrand-russell-the-practice-and-theory-of-bols-v1/bertrand-russell-the-practice-and-theory-of-bols.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "bertrand-russell-the-practice-and-theory-of-bols.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/bertrand-russell-the-practice-and-theory-of-bols-v1/bertrand-russell-the-practice-and-theory-of-bols.uk.epub",
-     "size": 633804
-    },
-    {
-     "ext": "md",
-     "name": "bertrand-russell-the-practice-and-theory-of-bols.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/bertrand-russell-the-practice-and-theory-of-bols-v1/bertrand-russell-the-practice-and-theory-of-bols.uk.md",
-     "size": 392600
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "У 1920 році британський філософ Бертран Рассел разом із британською робітничою делегацією вирушив до Росії, щоб оцінити наслідки Російської революції та розвиток зароджуваної соціалістичної республіки. Росія, знесилена громадянською війною та гнітючою торговельною блокадою, скотилася до голоду, промислового занепаду та громадянських заворушень. У відповідь більшовики вдалися до суворих методів, щоб підтримувати соціальний порядок і придушувати будь-яку діяльність, яку вважали контрреволюційною.",
-    "Раніше Рассел виклав свої думки щодо соціалізму у праці «Шляхи до свободи» та висловив занепокоєння, що марксизм надасть державі надто велику владу. У книзі «Практика і теорія більшовизму» Рассел детально описує свою подорож Петроградом, Москвою та російською провінцією, а також свої зустрічі з Леніним та іншими видатними радянськими лідерами. У другій половині книги Рассел висловлює критику більшовицького фанатизму та умови, які, на його думку, необхідні для успіху комунізму. Альтернативний погляд на британську робітничу делегацію з російської перспективи можна знайти в книзі Олександра Беркмана «Більшовицький міф»."
    ],
    "description_lang": "uk"
   },
