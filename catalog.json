@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T19:27:26+00:00",
+ "generated_at": "2026-12-31T19:33:38+00:00",
  "books": [
+  {
+   "id": "william-morris-the-wood-beyond-the-world",
+   "version": 1,
+   "tag": "william-morris-the-wood-beyond-the-world-v1",
+   "fingerprint": "a42e93d2b6c98e50",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/william-morris-the-wood-beyond-the-world-v1",
+   "date": "2026-12-31T19:33:38Z",
+   "title": "За деревами — світ",
+   "author": "Вільям Морріс",
+   "original": "William Morris. The Wood Beyond the World",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/william-morris/the-wood-beyond-the-world",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-morris-the-wood-beyond-the-world-v1/william-morris-the-wood-beyond-the-world.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "william-morris-the-wood-beyond-the-world.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-morris-the-wood-beyond-the-world-v1/william-morris-the-wood-beyond-the-world.uk.epub",
+     "size": 744381
+    },
+    {
+     "ext": "md",
+     "name": "william-morris-the-wood-beyond-the-world.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-morris-the-wood-beyond-the-world-v1/william-morris-the-wood-beyond-the-world.uk.md",
+     "size": 433252
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Вільям Морріс відомий не в останню чергу своїм внеском у визначення жанру сучасної фентезійної літератури, і «Ліс за межами світу» є класичним прикладом цього впливу. Написаний у навмисно архаїчному прозовому стилі, що нагадує сера Томаса Мелорі чи інші старовинні казки, «Ліс за межами світу» може бути складним для деяких читачів; але ті, хто витримає, насолодяться чарівною та впливовою серією пікарескних пригод.",
+    "Книга розповідає про Золотого Вальтера, чоловіка, який покидає дім і опиняється в зачарованій країні. Він зустрічає прекрасну дівчину, ув’язнену чаклункою та її супутником. Вальтер, як і належить усім добрим героям, мусить врятувати дівчину та з’ясувати, чи зможуть вони жити довго та щасливо."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "william-morris-the-water-of-the-wondrous-isles",
    "version": 1,
