@@ -8917,5 +8917,14 @@
   "rel": "william-morris/news-from-nowhere",
   "review": true,
   "tag": "william-morris-news-from-nowhere-v1"
+ },
+ "william-morris-the-house-of-the-wolfings": {
+  "bytes": 2329025,
+  "chapters": 32,
+  "date": "2026-12-31",
+  "fingerprint": "4c7210d23ef5fc89",
+  "rel": "william-morris/the-house-of-the-wolfings",
+  "review": true,
+  "tag": "william-morris-the-house-of-the-wolfings-v1"
  }
 }
