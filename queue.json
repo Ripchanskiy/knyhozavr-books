@@ -6,33 +6,28 @@
    "id": "william-morris-the-roots-of-the-mountains",
    "title": "The Roots of the Mountains",
    "author": "William Morris",
-   "percent": 45
-  },
-  {
-   "id": "william-morris-the-water-of-the-wondrous-isles",
-   "title": "The Water of the Wondrous Isles",
-   "author": "William Morris",
-   "percent": 61
+   "percent": 71
   },
   {
    "id": "william-morris-the-well-at-the-worlds-end",
    "title": "The Well at the World’s End",
    "author": "William Morris",
-   "percent": 17
+   "percent": 40
   },
   {
    "id": "william-morris-the-wood-beyond-the-world",
    "title": "The Wood Beyond the World",
    "author": "William Morris",
-   "percent": 3
-  }
- ],
- "next": [
+   "percent": 87
+  },
   {
    "id": "william-wells-brown-clotel",
    "title": "Clotel",
-   "author": "William Wells Brown"
-  },
+   "author": "William Wells Brown",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "william-wollaston-the-religion-of-nature-delinea",
    "title": "The Religion of Nature Delineated",
@@ -94,6 +89,6 @@
    "author": "Zofia Nałkowska"
   }
  ],
- "waiting": 13,
- "generated_at": "2026-12-31T18:53:31+00:00"
+ "waiting": 12,
+ "generated_at": "2026-12-31T19:27:53+00:00"
 }
