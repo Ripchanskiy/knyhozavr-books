@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T03:47:50+00:00",
+ "generated_at": "2026-12-31T04:08:10+00:00",
  "books": [
+  {
+   "id": "w-e-b-du-bois-dark-princess",
+   "version": 1,
+   "tag": "w-e-b-du-bois-dark-princess-v1",
+   "fingerprint": "3e1424005466891f",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/w-e-b-du-bois-dark-princess-v1",
+   "date": "2026-12-31T04:08:10Z",
+   "title": "Темна Принцеса",
+   "author": "В. Е. Б. Дюбуа",
+   "original": "W. E. B. Du Bois. Dark Princess",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/w-e-b-du-bois/dark-princess",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/w-e-b-du-bois-dark-princess-v1/w-e-b-du-bois-dark-princess.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "w-e-b-du-bois-dark-princess.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/w-e-b-du-bois-dark-princess-v1/w-e-b-du-bois-dark-princess.uk.epub",
+     "size": 991934
+    },
+    {
+     "ext": "md",
+     "name": "w-e-b-du-bois-dark-princess.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/w-e-b-du-bois-dark-princess-v1/w-e-b-du-bois-dark-princess.uk.md",
+     "size": 1172123
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Молодий талановитий чорношкірий американський студент-медик натрапляє на расовий бар’єр, який не дозволяє йому закінчити навчання. Він іде у добровільне вигнання до Європи, де відкриває для себе всесвітню групу кольорових людей, які прагнуть повалити уряди, де домінують білі. Він закохується в індійську принцесу, яка є однією з лідерок організації. Після повернення до Америки та кількох неспокійних років, пов’язаних із чиказькою політикою та невдалим шлюбом за розрахунком, він одружується з принцесою та працює з організацією над розробкою довгострокових планів для подолання білого домінування.",
+    "Ця книжка була улюбленою серед творів самого Дюбуа, поєднуючи теми романтики, міжнародної расової солідарності та корумпованості як чорних, так і білих політичних машин у Чикаго."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "virginia-woolf-night-and-day",
    "version": 1,
@@ -43443,49 +43486,6 @@
     "Вулиця Райсмана, вперше опублікована 1923 року, розгортається в «похмурому й брудному» Клеркенвеллі, в центрі Лондона, де «існування було небезпечною і важкою пригодою в майже шалених пошуках їжі, питва та притулку». Саме там Генрі Ерлфорвард тримає похмуру, запорошену крамницю, повну старих книжок. Він їсть дедалі менше з кожним днем, змушує свою молоду служницю Елсі працювати довгі години за мінімальну платню і ніколи не запалює свічку, коли можна обійтися темрявою. Одного дня він звертає увагу на Віолет, середніх років вдову, яка володіє кондитерською крамницею неподалік, і невдовзі вони стають чоловіком і дружиною.",
     "Незабаром стає очевидно, що його скнарість, його «велика пристрасть і вада», передалася Віолет, загрожуючи її шансам на щастя так само, як і йому. Його одержимість також ставить під загрозу здатність Елсі допомогти своєму коханому Джо, який повернувся з Першої світової війни з контузією і відчайдушно потребує її.",
     "У рік публікації «Вулиця Райсмана» отримала премію імені Джеймса Тейта Блека за художню літературу. Її трагічний тон є відходом від багатьох романів та оповідань Арнольда Беннета, дія яких відбувається у «П’яти Містах», вигаданому місці, натхненному його дитинством у Стаффордширі. Натомість, вона відображає біль і розчарування років, що настали одразу після Великої війни. Як Ерлфорвард каже покупцеві на початку: «Ми тут ще не зовсім оговталися. Справа в тому, що ми не оговталися з 1914 року»."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "arnold-bennett-anna-of-the-five-towns",
-   "version": 1,
-   "tag": "arnold-bennett-anna-of-the-five-towns-v1",
-   "fingerprint": "ec9e625f048a2fa7",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arnold-bennett-anna-of-the-five-towns-v1",
-   "date": "2026-12-09T13:07:04Z",
-   "title": "Анна з П’яти Містечок",
-   "author": "Арнольд Беннет",
-   "original": "Arnold Bennett. Anna of the Five Towns",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Художня проза"
-   ],
-   "source": "https://standardebooks.org/ebooks/arnold-bennett/anna-of-the-five-towns",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arnold-bennett-anna-of-the-five-towns-v1/arnold-bennett-anna-of-the-five-towns.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "arnold-bennett-anna-of-the-five-towns.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arnold-bennett-anna-of-the-five-towns-v1/arnold-bennett-anna-of-the-five-towns.uk.epub",
-     "size": 674490
-    },
-    {
-     "ext": "md",
-     "name": "arnold-bennett-anna-of-the-five-towns.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arnold-bennett-anna-of-the-five-towns-v1/arnold-bennett-anna-of-the-five-towns.uk.md",
-     "size": 741004
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Анна з П’яти Містечок, вперше опублікована 1902 року, є одним із найперших творів Арнольда Беннетта. Це його перший роман, дія якого відбувається у П’яти Містечках — вигаданому районі в Середній Англії, що базується на реальному Сток-он-Тренті, і місці дії багатьох його пізніших книжок.",
-    "Події розгортаються в індустріальному районі Англії наприкінці дев’ятнадцятого століття, де суворі соціальні структури та мораль методистської церкви визначають спосіб життя місцевих мешканців. Роман розповідає про Анну Теллрайт, молоду жінку, яка живе зі своєю молодшою сестрою та авторитарним батьком. Її життя кардинально змінюється, коли одного дня вона несподівано успадковує статки своєї давно померлої бабусі. У романі досліджуються теми особистої автономії, кохання та соціальних очікувань, особливо в тому, як вони впливають на жінок в індустріальному суспільстві."
    ],
    "description_lang": "uk"
   }
