@@ -6,33 +6,28 @@
    "id": "william-morris-the-well-at-the-worlds-end",
    "title": "The Well at the World’s End",
    "author": "William Morris",
-   "percent": 67
-  },
-  {
-   "id": "william-wells-brown-clotel",
-   "title": "Clotel",
-   "author": "William Wells Brown",
-   "percent": 73
+   "percent": 79
   },
   {
    "id": "william-wollaston-the-religion-of-nature-delinea",
    "title": "The Religion of Nature Delineated",
    "author": "William Wollaston",
-   "percent": 40
+   "percent": 59
   },
   {
    "id": "william-wycherley-the-country-wife",
    "title": "The Country Wife",
    "author": "William Wycherley",
+   "percent": 19
+  },
+  {
+   "id": "winnifred-eaton-reeve-his-royal-nibs",
+   "title": "His Royal Nibs",
+   "author": "Winnifred Eaton Reeve",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "winnifred-eaton-reeve-his-royal-nibs",
-   "title": "His Royal Nibs",
-   "author": "Winnifred Eaton Reeve"
-  },
   {
    "id": "winston-churchill-savrola",
    "title": "Savrola",
@@ -79,6 +74,6 @@
    "author": "Zofia Nałkowska"
   }
  ],
- "waiting": 10,
- "generated_at": "2026-12-31T20:07:01+00:00"
+ "waiting": 9,
+ "generated_at": "2026-12-31T20:23:01+00:00"
 }
