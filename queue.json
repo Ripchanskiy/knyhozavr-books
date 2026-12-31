@@ -6,33 +6,28 @@
    "id": "wilkie-collins-man-and-wife",
    "title": "Man and Wife",
    "author": "Wilkie Collins",
-   "percent": 49
+   "percent": 68
   },
   {
    "id": "wilkie-collins-no-name",
    "title": "No Name",
    "author": "Wilkie Collins",
-   "percent": 54
+   "percent": 80
   },
   {
    "id": "wilkie-collins-the-law-and-the-lady",
    "title": "The Law and the Lady",
    "author": "Wilkie Collins",
-   "percent": 29
+   "percent": 65
   },
-  {
-   "id": "will-james-smoky-the-cowhorse",
-   "title": "Smoky the Cowhorse",
-   "author": "Will James",
-   "percent": 2
-  }
- ],
- "next": [
   {
    "id": "willa-cather-death-comes-for-the-archbishop",
    "title": "Death Comes for the Archbishop",
-   "author": "Willa Cather"
-  },
+   "author": "Willa Cather",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "willa-cather-my-antonia",
    "title": "My Ántonia",
@@ -177,8 +172,13 @@
    "id": "william-wollaston-the-religion-of-nature-delinea",
    "title": "The Religion of Nature Delineated",
    "author": "William Wollaston"
+  },
+  {
+   "id": "william-wycherley-the-country-wife",
+   "title": "The Country Wife",
+   "author": "William Wycherley"
   }
  ],
- "waiting": 41,
- "generated_at": "2026-12-31T08:35:53+00:00"
+ "waiting": 40,
+ "generated_at": "2026-12-31T09:33:15+00:00"
 }
