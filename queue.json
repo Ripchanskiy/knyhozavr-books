@@ -6,33 +6,28 @@
    "id": "william-wycherley-the-country-wife",
    "title": "The Country Wife",
    "author": "William Wycherley",
-   "percent": 87
-  },
-  {
-   "id": "winnifred-eaton-reeve-his-royal-nibs",
-   "title": "His Royal Nibs",
-   "author": "Winnifred Eaton Reeve",
-   "percent": 95
+   "percent": 92
   },
   {
    "id": "winston-churchill-savrola",
    "title": "Savrola",
    "author": "Winston Churchill",
-   "percent": 42
+   "percent": 47
   },
   {
    "id": "xavier-de-maistre-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Xavier de Maistre",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 8
+  },
   {
    "id": "yung-wing-my-life-in-china-and-america",
    "title": "My Life in China and America",
-   "author": "Yung Wing"
-  },
+   "author": "Yung Wing",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "zane-grey-betty-zane",
    "title": "Betty Zane",
@@ -59,6 +54,6 @@
    "author": "Zofia Nałkowska"
   }
  ],
- "waiting": 6,
- "generated_at": "2026-12-31T21:27:02+00:00"
+ "waiting": 5,
+ "generated_at": "2026-12-31T21:30:41+00:00"
 }
