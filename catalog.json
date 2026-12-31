@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T16:27:28+00:00",
+ "generated_at": "2026-12-31T16:37:19+00:00",
  "books": [
+  {
+   "id": "william-james-a-pluralistic-universe",
+   "version": 1,
+   "tag": "william-james-a-pluralistic-universe-v1",
+   "fingerprint": "34c888e02177c520",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/william-james-a-pluralistic-universe-v1",
+   "date": "2026-12-31T16:37:18Z",
+   "title": "Множинний всесвіт",
+   "author": "Вільям Джеймс",
+   "original": "William James. A Pluralistic Universe",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Філософія"
+   ],
+   "source": "https://standardebooks.org/ebooks/william-james/a-pluralistic-universe",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-james-a-pluralistic-universe-v1/william-james-a-pluralistic-universe.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "william-james-a-pluralistic-universe.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-james-a-pluralistic-universe-v1/william-james-a-pluralistic-universe.uk.epub",
+     "size": 722899
+    },
+    {
+     "ext": "md",
+     "name": "william-james-a-pluralistic-universe.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-james-a-pluralistic-universe-v1/william-james-a-pluralistic-universe.uk.md",
+     "size": 764127
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Спочатку виголошені як Гібертівські лекції 1908 року, «Плюралістичний всесвіт» дає пояснення філософії, відомій як «радикальний емпіризм». Ця теорія відкидає певність «абсолюту», академічної теорії, яка стверджує, що все існування є лише спостережуваною частиною всеосяжної сутності, яка керує кожною деталлю у всесвіті. На противагу цьому, радикальний емпіризм стверджує, що хоча такий абсолют може бути можливим, його неможливо довести в межах досвіду нашого скінченного життя, і тому він має невелику практичну цінність.",
+    "Багато в чому схожий на теорії, які Джеймс описує у своїй знаковій праці «Прагматизм», радикальний емпіризм оцінює істинність твердження, ґрунтуючись на досвіді та спостереженнях, які ми можемо мати насправді. Цей погляд не виключає релігію, оскільки релігію можна безпосередньо пережити, навіть якщо люди можуть розходитися в думках щодо того, що саме являє собою цей досвід. Усе, що можна пережити, за визначенням, має існувати, і тому може бути проаналізовано за допомогою радикального емпіризму.",
+    "Коли ці лекції були виголошені, академічний консенсус був на боці тієї чи іншої версії абсолюту. Джеймс значну частину лекцій присвячує обговоренню та критиці ідей інших філософів, зокрема Геґеля, Фехнера та Берґсона. Він знаходить багато чого, що йому подобається, в кожному з обговорюваних творів, але вважає їх усі неповними."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "william-hazlitt-table-talk",
    "version": 1,
