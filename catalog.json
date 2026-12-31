@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T15:38:40+00:00",
+ "generated_at": "2026-12-31T15:58:12+00:00",
  "books": [
+  {
+   "id": "william-gerhardie-futility",
+   "version": 1,
+   "tag": "william-gerhardie-futility-v1",
+   "fingerprint": "97bc6fbef64c2109",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/william-gerhardie-futility-v1",
+   "date": "2026-12-31T15:58:12Z",
+   "title": "Марність",
+   "author": "Вільям Ґергарді",
+   "original": "William Gerhardie. Futility",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/william-gerhardie/futility",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-gerhardie-futility-v1/william-gerhardie-futility.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "william-gerhardie-futility.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-gerhardie-futility-v1/william-gerhardie-futility.uk.epub",
+     "size": 710950
+    },
+    {
+     "ext": "md",
+     "name": "william-gerhardie-futility.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-gerhardie-futility-v1/william-gerhardie-futility.uk.md",
+     "size": 566874
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Андрій Андрійович, молодий росіянин-англієць, опиняється в товаристві трьох чарівних дочок родини Бурсанових. Їхній батько, Микола Васильович, — чоловік із потенційними статками, але, крім великого будинку, більшість його багатства вкладено в низку непродуктивних сибірських золотих копалень. Утім, можливості майбутнього прибутку вистачає, щоб тримати його на плаву, разом із дочками, коханкою, колишньою дружиною та цілою низкою родичів і прилипал. І Микола, і його оточення, здається, застрягли в стані очікування, їхнє життя не може зрушити з місця без якоїсь переломної точки, яка ніяк не настає.",
+    "«Марність» — перший роман Вільяма Ґергарді, опублікований, коли він навчався в Оксфорді після служби в британській армії. Як і його герой, він народився і виріс у Росії, а потім вступив до англійської армії офіцером, але він ретельно зазначав, що «я» в цій книзі — це не я». Книга отримала схвальні відгуки: і Івлін Во, і Герберт Веллс виступали на його підтримку, а Едіт Вортон написала передмову до цього видання. Її називають однією з перших появ теми, яка стане повторюваною в літературі двадцятого століття: теми «очікування» (тема, яку найбільше прославив Бекет у «Чекаючи на Ґодо»)."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "william-dean-howells-the-rise-of-silas-lapham",
    "version": 1,
@@ -43173,50 +43216,6 @@
    "review": true,
    "description": [
     "У праці «Шляхи до свободи», написаній наприкінці Першої світової війни 1918 року, британський філософ Бертран Рассел порівнює та протиставляє три тенденції соціалістичної думки: марксизм (який Рассел називає «державним соціалізмом» або просто «соціалізмом»), анархізм і синдикалізм. Після історичного нарису кожної ідеології Рассел розглядає, чи ідеальні суспільства, запропоновані цими ідеологіями, були б практичними в реальності, і як такі питання, як заробітна плата, злочинність, міжнародні відносини, мистецтво та наука, вирішувалися б у цих суспільствах. Він доходить висновку, що найкращим практичним суспільством є форма гільдійського соціалізму, яка включає деякі пропозиції анархізму, наприклад, загальне забезпечення базових потреб."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "arnold-bennett-the-old-wives-tale",
-   "version": 1,
-   "tag": "arnold-bennett-the-old-wives-tale-v1",
-   "fingerprint": "b6e579dd237eb2af",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arnold-bennett-the-old-wives-tale-v1",
-   "date": "2026-12-10T11:50:37Z",
-   "title": "Оповідь старих дружин",
-   "author": "Арнольд Беннет",
-   "original": "Arnold Bennett. The Old Wives’ Tale",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Художня проза"
-   ],
-   "source": "https://standardebooks.org/ebooks/arnold-bennett/the-old-wives-tale",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arnold-bennett-the-old-wives-tale-v1/arnold-bennett-the-old-wives-tale.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "arnold-bennett-the-old-wives-tale.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arnold-bennett-the-old-wives-tale-v1/arnold-bennett-the-old-wives-tale.uk.epub",
-     "size": 1161425
-    },
-    {
-     "ext": "md",
-     "name": "arnold-bennett-the-old-wives-tale.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arnold-bennett-the-old-wives-tale-v1/arnold-bennett-the-old-wives-tale.uk.md",
-     "size": 2124950
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "«Стара дружина», що вважається одним із найкращих творів Беннета, починається в 1860-х роках в індустріальних «П’яти Містах» англійського Мідлендсу, де він розмістив багато своїх частково автобіографічних оповідань.",
-    "Роман розповідає про заможну родину Бейнсів, яка мешкає над успішним магазином одягу, що належить їм у містечку Берслі (заснованому на Берслемі у Стаффордширі). Навіть коли дві доньки Бейнсів ще були молодими, їхні характери вже сформувалися. Софія має «молодість, красу та високе походження на своєму боці», тоді як Констанс «дурнувато добродушна», з добротою, яка «вічно піднімається і перемагає її розум».",
-    "Їхні шляхи швидко розходяться. Ще в підлітковому віці вперта Софія тікає з мандрівним комівояжером, покидаючи провінцію Англії заради Парижа. Констанс, яка пізніше виходить заміж за головного працівника магазину, майже ніколи не покидає їхнє містечко — чи навіть площу, де розташована їхня крамниця. Як зауважив романіст Дж. Б. Прістлі, цей лагідно іронічний і розлогий роман протиставляє його «двох стражденних героїнь» «трьом героям-завойовникам, Часу, Змінності та Смерті»."
    ],
    "description_lang": "uk"
   },
