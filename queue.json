@@ -3,42 +3,25 @@
  "every": 60,
  "running": [
   {
-   "id": "xavier-de-maistre-short-fiction-various-translat",
-   "title": "Short Fiction",
-   "author": "Xavier de Maistre",
-   "percent": 82
-  },
-  {
    "id": "zane-grey-betty-zane",
    "title": "Betty Zane",
    "author": "Zane Grey",
-   "percent": 27
+   "percent": 60
   },
   {
    "id": "zane-grey-riders-of-the-purple-sage",
    "title": "Riders of the Purple Sage",
    "author": "Zane Grey",
-   "percent": 6
-  },
-  {
-   "id": "zitkala-sa-american-indian-stories",
-   "title": "American Indian Stories",
-   "author": "Zitkála-Šá",
-   "percent": 2
-  }
- ],
- "next": [
-  {
-   "id": "zitkala-sa-old-indian-legends",
-   "title": "Old Indian Legends",
-   "author": "Zitkála-Šá"
+   "percent": 35
   },
   {
    "id": "zofia-nalkowska-women-michael-henry-dziewicki",
    "title": "Women",
-   "author": "Zofia Nałkowska"
+   "author": "Zofia Nałkowska",
+   "percent": 7
   }
  ],
- "waiting": 2,
- "generated_at": "2026-12-31T22:06:48+00:00"
+ "next": [],
+ "waiting": 0,
+ "generated_at": "2026-12-31T22:43:18+00:00"
 }
