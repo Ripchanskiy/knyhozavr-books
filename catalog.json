@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T12:00:51+00:00",
+ "generated_at": "2026-12-31T12:19:36+00:00",
  "books": [
+  {
+   "id": "william-craft-ellen-craft-running-a-thousand-mil",
+   "version": 1,
+   "tag": "william-craft-ellen-craft-running-a-thousand-mil-v1",
+   "fingerprint": "9231faad35e20a37",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/william-craft-ellen-craft-running-a-thousand-mil-v1",
+   "date": "2026-12-31T12:19:35Z",
+   "title": "Тисяча миль до волі",
+   "author": "Вільям Крафт, Елен Крафт",
+   "original": "William Craft, Ellen Craft. Running a Thousand Miles for Freedom",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/william-craft_ellen-craft/running-a-thousand-miles-for-freedom",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-craft-ellen-craft-running-a-thousand-mil-v1/william-craft-ellen-craft-running-a-thousand-mil.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "william-craft-ellen-craft-running-a-thousand-mil.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-craft-ellen-craft-running-a-thousand-mil-v1/william-craft-ellen-craft-running-a-thousand-mil.uk.epub",
+     "size": 694964
+    },
+    {
+     "ext": "md",
+     "name": "william-craft-ellen-craft-running-a-thousand-mil.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-craft-ellen-craft-running-a-thousand-mil-v1/william-craft-ellen-craft-running-a-thousand-mil.uk.md",
+     "size": 245825
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Еллен Крафт, дочка свого поневолювача, видає себе за власницю свого чоловіка Вільяма, коли вони прямують на північ до свободи. Вони зустрічають і долають багато перешкод і небезпек, перш ніж дістаються Філадельфії. Там, попри допомогу багатьох, вони з’ясовують, що упередження й далі перешкоджає свободі, якої вони прагнуть. Коли вони вирушають до своєї кінцевої мети в Англії, вони продовжують стикатися з расизмом і суспільними викликами.",
+    "Вперше опубліковані в Англії 1860 року, ці короткі мемуари є відвертим зображенням страхів і небезпек, з якими стикалися поневолені люди, коли вирішували втекти й заявити про свою свободу."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "willa-cather-the-professors-house",
    "version": 1,
@@ -43446,50 +43489,6 @@
    "review": true,
    "description": [
     "На місці смерті Марата, у сумнозвісному кабаре в старому кварталі Парижа, у старому покинутому замку на околиці міста, у в’язниці під час вересневих розправ — Багряний Перстень та його Ліга можуть бути в усіх цих місцях, а можуть і не бути в жодному з них. В одинадцяти цих історіях Шовелен, Робесп’єр та ще декілька посадовців кожен робить спроби спіймати Персня, коли той втручається на боці невинних і беззахисних. Питання в цих історіях не в тому, чи вдасться їм його схопити, а в тому, як він вибереться — і в деяких випадках, чи взагалі він там."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "baroness-orczy-the-first-sir-percy",
-   "version": 1,
-   "tag": "baroness-orczy-the-first-sir-percy-v1",
-   "fingerprint": "c0797c90813ca1da",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/baroness-orczy-the-first-sir-percy-v1",
-   "date": "2026-12-09T22:54:38Z",
-   "title": "Перший сер Персі",
-   "author": "Баронеса Орці",
-   "original": "Baroness Orczy. The First Sir Percy",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Пригоди",
-    "Історичний роман"
-   ],
-   "source": "https://standardebooks.org/ebooks/baroness-orczy/the-first-sir-percy",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-first-sir-percy-v1/baroness-orczy-the-first-sir-percy.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "baroness-orczy-the-first-sir-percy.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-first-sir-percy-v1/baroness-orczy-the-first-sir-percy.uk.epub",
-     "size": 718405
-    },
-    {
-     "ext": "md",
-     "name": "baroness-orczy-the-first-sir-percy.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-first-sir-percy-v1/baroness-orczy-the-first-sir-percy.uk.md",
-     "size": 881738
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Дія розгортається лише через три місяці після «Сміхотливого кавалера», і головний герой, перший сер Персі, має одружитися зі своєю коханою Гільдою на подвійному весіллі з її братом та його нареченою. Серед гостей — багато багатих і знаменитих, зокрема й штатгальтер особисто. Але відразу після церемонії приходить погана звістка, і Персі, він же Діоген, отримує завдання терміново доставити повідомлення двом дивізіям штатгальтера, яким загрожує ворог. Проте, окрім відомих ворогів, навколо чигають і невідомі, і Діогену незабаром доведеться зіткнутися з найтемнішими годинами та найстрашнішими загрозами у своєму молодому житті.",
-    "У сьомому опублікованому романі серії баронеса Орці знову повертається до Нідерландів початку сімнадцятого століття, але з похмурішим тоном, ніж у «Сміхотливому кавалері». Цього разу вона зосереджується на антагоністові та його поплічниках і знову ставить свого героя в безвихідне становище. Цього разу на кону життя всієї нації, а також його власне."
    ],
    "description_lang": "uk"
   }
