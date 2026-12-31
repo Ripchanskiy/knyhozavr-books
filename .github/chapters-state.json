@@ -80,24 +80,6 @@
   "review": true,
   "tag": "apsley-cherry-garrard-the-worst-journey-in-the-w-v1"
  },
- "arnold-bennett-riceyman-steps": {
-  "bytes": 3191583,
-  "chapters": 49,
-  "date": "2026-12-09",
-  "fingerprint": "50f0ecc93c65a1ff",
-  "rel": "arnold-bennett/riceyman-steps",
-  "review": true,
-  "tag": "arnold-bennett-riceyman-steps-v1"
- },
- "arnold-bennett-the-grand-babylon-hotel": {
-  "bytes": 2132087,
-  "chapters": 30,
-  "date": "2026-12-09",
-  "fingerprint": "93fb5c4579736cb2",
-  "rel": "arnold-bennett/the-grand-babylon-hotel",
-  "review": true,
-  "tag": "arnold-bennett-the-grand-babylon-hotel-v1"
- },
  "arnold-bennett-the-old-wives-tale": {
   "bytes": 4510118,
   "chapters": 28,
@@ -8917,5 +8899,23 @@
   "rel": "w-e-b-du-bois/dark-princess",
   "review": true,
   "tag": "w-e-b-du-bois-dark-princess-v1"
+ },
+ "w-e-b-du-bois-the-souls-of-black-folk": {
+  "bytes": 1674485,
+  "chapters": 16,
+  "date": "2026-12-31",
+  "fingerprint": "c575e67514587c0e",
+  "rel": "w-e-b-du-bois/the-souls-of-black-folk",
+  "review": true,
+  "tag": "w-e-b-du-bois-the-souls-of-black-folk-v1"
+ },
+ "w-h-davies-the-autobiography-of-a-super-tramp": {
+  "bytes": 2509003,
+  "chapters": 35,
+  "date": "2026-12-31",
+  "fingerprint": "3d91fef5621e7dd3",
+  "rel": "w-h-davies/the-autobiography-of-a-super-tramp",
+  "review": true,
+  "tag": "w-h-davies-the-autobiography-of-a-super-tramp-v1"
  }
 }
