@@ -35,15 +35,6 @@
   "review": true,
   "tag": "apsley-cherry-garrard-the-worst-journey-in-the-w-v1"
  },
- "booth-tarkington-national-avenue": {
-  "bytes": 2651371,
-  "chapters": 31,
-  "date": "2026-12-10",
-  "fingerprint": "0e8b00bb8db375e7",
-  "rel": "booth-tarkington/national-avenue",
-  "review": true,
-  "tag": "booth-tarkington-national-avenue-v1"
- },
  "booth-tarkington-the-magnificent-ambersons": {
   "bytes": 2828186,
   "chapters": 35,
@@ -8899,6 +8890,15 @@
   "rel": "william-morris/the-water-of-the-wondrous-isles",
   "review": true,
   "tag": "william-morris-the-water-of-the-wondrous-isles-v1"
+ },
+ "william-morris-the-well-at-the-worlds-end": {
+  "bytes": 7349202,
+  "chapters": 119,
+  "date": "2026-12-31",
+  "fingerprint": "199c86a61cdf405d",
+  "rel": "william-morris/the-well-at-the-worlds-end",
+  "review": true,
+  "tag": "william-morris-the-well-at-the-worlds-end-v1"
  },
  "william-morris-the-wood-beyond-the-world": {
   "bytes": 1964235,
