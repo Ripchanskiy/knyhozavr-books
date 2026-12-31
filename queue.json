@@ -6,25 +6,25 @@
    "id": "w-e-b-du-bois-the-quest-of-the-silver-fleece",
    "title": "The Quest of the Silver Fleece",
    "author": "W. E. B. Du Bois",
-   "percent": 65
+   "percent": 66
   },
   {
    "id": "w-h-davies-the-autobiography-of-a-super-tramp",
    "title": "The Autobiography of a Super-Tramp",
    "author": "W. H. Davies",
-   "percent": 54
+   "percent": 56
   },
   {
    "id": "w-h-hudson-the-purple-land",
    "title": "The Purple Land",
    "author": "W. H. Hudson",
-   "percent": 1
+   "percent": 2
   },
   {
    "id": "w-n-p-barbellion-the-journal-of-a-disappointed-m",
    "title": "The Journal of a Disappointed Man",
    "author": "W. N. P. Barbellion",
-   "percent": 0
+   "percent": 1
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 50,
- "generated_at": "2026-12-31T04:08:33+00:00"
+ "generated_at": "2026-12-31T04:08:59+00:00"
 }
