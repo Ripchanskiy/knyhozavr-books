@@ -8926,5 +8926,14 @@
   "rel": "william-james/a-pluralistic-universe",
   "review": true,
   "tag": "william-james-a-pluralistic-universe-v1"
+ },
+ "william-james-pragmatism": {
+  "bytes": 1195214,
+  "chapters": 10,
+  "date": "2026-12-31",
+  "fingerprint": "a85efbe87b664116",
+  "rel": "william-james/pragmatism",
+  "review": true,
+  "tag": "william-james-pragmatism-v1"
  }
 }
