@@ -17,15 +17,6 @@
   "review": true,
   "tag": "alexandre-dumas-twenty-years-after-estes-and-lau-v1"
  },
- "anthony-trollope-the-prime-minister": {
-  "bytes": 6986811,
-  "chapters": 80,
-  "date": "2026-12-10",
-  "fingerprint": "136be4152939dc20",
-  "rel": "anthony-trollope/the-prime-minister",
-  "review": true,
-  "tag": "anthony-trollope-the-prime-minister-v1"
- },
  "anthony-trollope-the-small-house-at-allington": {
   "bytes": 5917277,
   "chapters": 60,
@@ -8899,6 +8890,15 @@
   "rel": "book/william-craft-ellen-craft-running-a-thousand-mil",
   "review": true,
   "tag": "william-craft-ellen-craft-running-a-thousand-mil-v1"
+ },
+ "william-dean-howells-a-hazard-of-new-fortunes": {
+  "bytes": 4829894,
+  "chapters": 64,
+  "date": "2026-12-31",
+  "fingerprint": "96437f8c57a27961",
+  "rel": "william-dean-howells/a-hazard-of-new-fortunes",
+  "review": true,
+  "tag": "william-dean-howells-a-hazard-of-new-fortunes-v1"
  },
  "william-dean-howells-indian-summer": {
   "bytes": 2379423,
