@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T01:00:19+00:00",
+ "generated_at": "2026-12-31T01:02:21+00:00",
  "books": [
+  {
+   "id": "upton-sinclair-king-coal",
+   "version": 1,
+   "tag": "upton-sinclair-king-coal-v1",
+   "fingerprint": "bd0271972989b48b",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/upton-sinclair-king-coal-v1",
+   "date": "2026-12-31T01:02:21Z",
+   "title": "Король вугілля",
+   "author": "Аптон Сінклер",
+   "original": "Upton Sinclair. King Coal",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/upton-sinclair/king-coal",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/upton-sinclair-king-coal-v1/upton-sinclair-king-coal.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "upton-sinclair-king-coal.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/upton-sinclair-king-coal-v1/upton-sinclair-king-coal.uk.epub",
+     "size": 780723
+    },
+    {
+     "ext": "md",
+     "name": "upton-sinclair-king-coal.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/upton-sinclair-king-coal-v1/upton-sinclair-king-coal.uk.md",
+     "size": 1168572
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Король вугілля» розповідає про життя шахтарів в Америці початку XX століття. Історія йде за привілейованим студентом, який влаштовується на роботу шахтарем, щоб на власному досвіді відчути суворі умови та зневажливе ставлення до робітників. Герой шокований тим, що дізнається, і стає захисником шахтарів, очолюючи їхню боротьбу проти власників шахт і політичної системи, яка їх підтримує.",
+    "Письмовий стиль Сінклера відомий своїми яскравими описами та здатністю оживляти персонажів і їхні проблеми. Як і багато його творів, «Король вугілля» є вигаданим викладом реальних проблем. Роман базується на дослідженнях автора в Колорадо під час страйків шахтарів 1913–14 років і вважається класикою жанру «мук-рейк», що викривав соціальні та економічні проблеми того часу."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "upton-sinclair-oil",
    "version": 1,
