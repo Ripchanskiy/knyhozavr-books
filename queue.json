@@ -24,7 +24,7 @@
    "id": "wilkie-collins-the-law-and-the-lady",
    "title": "The Law and the Lady",
    "author": "Wilkie Collins",
-   "percent": 0
+   "percent": 1
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 42,
- "generated_at": "2026-12-31T07:52:18+00:00"
+ "generated_at": "2026-12-31T07:52:37+00:00"
 }
