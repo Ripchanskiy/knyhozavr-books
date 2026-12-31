@@ -6,33 +6,28 @@
    "id": "william-dean-howells-a-hazard-of-new-fortunes",
    "title": "A Hazard of New Fortunes",
    "author": "William Dean Howells",
-   "percent": 73
-  },
-  {
-   "id": "william-dean-howells-indian-summer",
-   "title": "Indian Summer",
-   "author": "William Dean Howells",
-   "percent": 91
+   "percent": 81
   },
   {
    "id": "william-dean-howells-the-rise-of-silas-lapham",
    "title": "The Rise of Silas Lapham",
    "author": "William Dean Howells",
-   "percent": 54
+   "percent": 62
   },
   {
    "id": "william-faulkner-soldiers-pay",
    "title": "Soldiers’ Pay",
    "author": "William Faulkner",
+   "percent": 9
+  },
+  {
+   "id": "william-gerhardie-futility",
+   "title": "Futility",
+   "author": "William Gerhardie",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "william-gerhardie-futility",
-   "title": "Futility",
-   "author": "William Gerhardie"
-  },
   {
    "id": "william-hazlitt-table-talk",
    "title": "Table-Talk",
@@ -164,6 +159,6 @@
    "author": "Zofia Nałkowska"
   }
  ],
- "waiting": 27,
- "generated_at": "2026-12-31T14:22:32+00:00"
+ "waiting": 26,
+ "generated_at": "2026-12-31T14:35:50+00:00"
 }
