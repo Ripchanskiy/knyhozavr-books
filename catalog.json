@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T14:22:08+00:00",
+ "generated_at": "2026-12-31T14:35:25+00:00",
  "books": [
+  {
+   "id": "william-dean-howells-indian-summer",
+   "version": 1,
+   "tag": "william-dean-howells-indian-summer-v1",
+   "fingerprint": "e0bad19131d5b4a0",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/william-dean-howells-indian-summer-v1",
+   "date": "2026-12-31T14:35:25Z",
+   "title": "Індійське літо",
+   "author": "Вільям Дін Говеллс",
+   "original": "William Dean Howells. Indian Summer",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/william-dean-howells/indian-summer",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-dean-howells-indian-summer-v1/william-dean-howells-indian-summer.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "william-dean-howells-indian-summer.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-dean-howells-indian-summer-v1/william-dean-howells-indian-summer.uk.epub",
+     "size": 843766
+    },
+    {
+     "ext": "md",
+     "name": "william-dean-howells-indian-summer.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-dean-howells-indian-summer-v1/william-dean-howells-indian-summer.uk.md",
+     "size": 919931
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У сорок років, і все ще холостяк, Теодор Колвіль почувається розгубленим після продажу своєї газети в Індіані. Він вирішує повернутися до Флоренції, Італія, де два десятиліття тому його любовний роман закінчився погано. Невдовзі після повернення він зустрічає стару знайому, Еваліну Бовен, яка знала дівчину, що його покинула, і яка тепер є компаньйонкою Імоджен Ґрем, дівчини років двадцяти. Імоджен захоплива, свіжа й дуже щира, і незабаром Колвіль та вона починають бачитися частіше. Але незрозуміло, чи зможуть вони подолати різницю у віці та досвіді, що означають їхні стосунки і що вони насправді означають одне для одного.",
+    "Вільям Дін Говеллс написав «Індійське літо», коли сам був у сорокових роках, після подорожі до Італії, яку він здійснив із родиною. Завдяки своїй теплоті та щасливому фіналу, цей роман залишається одним із найулюбленіших його творів. Як сказав Джон Апдайк: «Кризу середнього віку рідко зображували у художній літературі з кращим гумором, ніжнішою комедією та більш вдячним прийняттям незворотності життя»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "william-f-cody-the-life-of-buffalo-bill",
    "version": 1,
@@ -43176,50 +43219,6 @@
     "«Стара дружина», що вважається одним із найкращих творів Беннета, починається в 1860-х роках в індустріальних «П’яти Містах» англійського Мідлендсу, де він розмістив багато своїх частково автобіографічних оповідань.",
     "Роман розповідає про заможну родину Бейнсів, яка мешкає над успішним магазином одягу, що належить їм у містечку Берслі (заснованому на Берслемі у Стаффордширі). Навіть коли дві доньки Бейнсів ще були молодими, їхні характери вже сформувалися. Софія має «молодість, красу та високе походження на своєму боці», тоді як Констанс «дурнувато добродушна», з добротою, яка «вічно піднімається і перемагає її розум».",
     "Їхні шляхи швидко розходяться. Ще в підлітковому віці вперта Софія тікає з мандрівним комівояжером, покидаючи провінцію Англії заради Парижа. Констанс, яка пізніше виходить заміж за головного працівника магазину, майже ніколи не покидає їхнє містечко — чи навіть площу, де розташована їхня крамниця. Як зауважив романіст Дж. Б. Прістлі, цей лагідно іронічний і розлогий роман протиставляє його «двох стражденних героїнь» «трьом героям-завойовникам, Часу, Змінності та Смерті»."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "anthony-trollope-the-last-chronicle-of-barset",
-   "version": 1,
-   "tag": "anthony-trollope-the-last-chronicle-of-barset-v1",
-   "fingerprint": "b80af802cce0decc",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-the-last-chronicle-of-barset-v1",
-   "date": "2026-12-10T10:51:50Z",
-   "title": "Останній літопис Барсета",
-   "author": "Ентоні Троллоп",
-   "original": "Anthony Trollope. The Last Chronicle of Barset",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Любовний роман"
-   ],
-   "source": "https://standardebooks.org/ebooks/anthony-trollope/the-last-chronicle-of-barset",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-last-chronicle-of-barset-v1/anthony-trollope-the-last-chronicle-of-barset.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "anthony-trollope-the-last-chronicle-of-barset.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-last-chronicle-of-barset-v1/anthony-trollope-the-last-chronicle-of-barset.uk.epub",
-     "size": 1430442
-    },
-    {
-     "ext": "md",
-     "name": "anthony-trollope-the-last-chronicle-of-barset.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-last-chronicle-of-barset-v1/anthony-trollope-the-last-chronicle-of-barset.uk.md",
-     "size": 3050107
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Останній літопис Барсета — шостий, і, як свідчить його назва, останній роман у «Хроніках Барсетшира» Ентоні Троллопа. Як і попередні книги, він публікувався частинами в журналі «Корнгілл», а окреме видання вийшло 1867 року. У ньому знову зустрічаються багато персонажів, які з’являлися в попередніх романах серії, і завершуються чимало сюжетних ліній, розпочатих у тих книгах.",
-    "Основна сюжетна лінія зосереджена на преподобному Джозаї Кроулі, якого, коли починається книга, звинувачено у використанні чека на двадцять фунтів стерлінгів, чека, виписаного не на його ім’я, і походження якого він не може пояснити. Це звинувачення має значні наслідки для багатьох інших персонажів.",
-    "За романом «Останній літопис Барсета» 1959 року було знято телесеріал, випущений BBC. Разом з іншими романами серії, його було адаптовано для радіовистави, яка вийшла в ефір на радіостанції BBC Radio 4 у Великій Британії в 1990-х роках."
    ],
    "description_lang": "uk"
   },
