@@ -6,33 +6,28 @@
    "id": "wilkie-collins-man-and-wife",
    "title": "Man and Wife",
    "author": "Wilkie Collins",
-   "percent": 14
+   "percent": 35
   },
   {
    "id": "wilkie-collins-no-name",
    "title": "No Name",
    "author": "Wilkie Collins",
-   "percent": 10
+   "percent": 36
   },
   {
    "id": "wilkie-collins-the-dead-secret",
    "title": "The Dead Secret",
    "author": "Wilkie Collins",
-   "percent": 9
+   "percent": 63
   },
-  {
-   "id": "wilkie-collins-the-haunted-hotel",
-   "title": "The Haunted Hotel",
-   "author": "Wilkie Collins",
-   "percent": 1
-  }
- ],
- "next": [
   {
    "id": "wilkie-collins-the-law-and-the-lady",
    "title": "The Law and the Lady",
-   "author": "Wilkie Collins"
-  },
+   "author": "Wilkie Collins",
+   "percent": 0
+  }
+ ],
+ "next": [
   {
    "id": "will-james-smoky-the-cowhorse",
    "title": "Smoky the Cowhorse",
@@ -177,8 +172,13 @@
    "id": "william-morris-the-wood-beyond-the-world",
    "title": "The Wood Beyond the World",
    "author": "William Morris"
+  },
+  {
+   "id": "william-wells-brown-clotel",
+   "title": "Clotel",
+   "author": "William Wells Brown"
   }
  ],
- "waiting": 43,
- "generated_at": "2026-12-31T06:49:34+00:00"
+ "waiting": 42,
+ "generated_at": "2026-12-31T07:52:18+00:00"
 }
