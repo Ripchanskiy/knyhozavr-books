@@ -6,33 +6,28 @@
    "id": "virginia-woolf-night-and-day",
    "title": "Night and Day",
    "author": "Virginia Woolf",
-   "percent": 75
-  },
-  {
-   "id": "virginia-woolf-the-voyage-out",
-   "title": "The Voyage Out",
-   "author": "Virginia Woolf",
-   "percent": 83
+   "percent": 91
   },
   {
    "id": "w-e-b-du-bois-dark-princess",
    "title": "Dark Princess",
    "author": "W. E. B. Du Bois",
-   "percent": 57
+   "percent": 75
   },
   {
    "id": "w-e-b-du-bois-the-quest-of-the-silver-fleece",
    "title": "The Quest of the Silver Fleece",
    "author": "W. E. B. Du Bois",
-   "percent": 33
-  }
- ],
- "next": [
+   "percent": 46
+  },
   {
    "id": "w-e-b-du-bois-the-souls-of-black-folk",
    "title": "The Souls of Black Folk",
-   "author": "W. E. B. Du Bois"
-  },
+   "author": "W. E. B. Du Bois",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "w-h-davies-the-autobiography-of-a-super-tramp",
    "title": "The Autobiography of a Super-Tramp",
@@ -177,8 +172,13 @@
    "id": "william-hope-hodgson-the-house-on-the-borderland",
    "title": "The House on the Borderland",
    "author": "William Hope Hodgson"
+  },
+  {
+   "id": "william-james-a-pluralistic-universe",
+   "title": "A Pluralistic Universe",
+   "author": "William James"
   }
  ],
- "waiting": 54,
- "generated_at": "2026-12-31T03:07:10+00:00"
+ "waiting": 53,
+ "generated_at": "2026-12-31T03:32:29+00:00"
 }
