@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T10:28:28+00:00",
+ "generated_at": "2026-12-31T11:09:27+00:00",
  "books": [
+  {
+   "id": "willa-cather-o-pioneers",
+   "version": 1,
+   "tag": "willa-cather-o-pioneers-v1",
+   "fingerprint": "1c73ff6bfd14fbef",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/willa-cather-o-pioneers-v1",
+   "date": "2026-12-31T11:09:26Z",
+   "title": "О піонери!",
+   "author": "Вілла Кетер",
+   "original": "Willa Cather. O Pioneers!",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/willa-cather/o-pioneers",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/willa-cather-o-pioneers-v1/willa-cather-o-pioneers.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "willa-cather-o-pioneers.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/willa-cather-o-pioneers-v1/willa-cather-o-pioneers.uk.epub",
+     "size": 656181
+    },
+    {
+     "ext": "md",
+     "name": "willa-cather-o-pioneers.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/willa-cather-o-pioneers-v1/willa-cather-o-pioneers.uk.md",
+     "size": 520439
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«О піонери!» Вілли Кете́р було вперше опубліковано в червні 1913 року видавництвом Houghton Mifflin і отримало високу оцінку. Кете́р надзвичайно пишалася цією роботою і вважала її своїм першим «справжнім» романом, адже в ньому вона знайшла власну форму та тему.",
+    "«О піонери!», розказане в п’яти частинах, розповідає про родину Берґсонів, шведсько-американських іммігрантів, які обробляють прерії Небраски на зламі ХХ століття. Після смерті батька героїня Александра Берґсон успадковує родинну ферму, використовуючи свій розум, щоб перетворити її з непевного підприємства на процвітаюче протягом наступного десятиліття. З розвитком фермерської громади Небраски та тим, як її старші брати будують сім’ї й забезпечують собі комфортне життя, Александра залишається незалежною, прив’язаною лише до землі, свого молодшого брата Еміля та сусідки Марії Шабати. Ці троє центральних персонажів долають обов’язок, сімейний тиск, трагедію та непевне кохання.",
+    "Зі своєю незалежною, підприємливою головною героїнею «О піонери!» можна читати як глибоко феміністичний роман, який водночас підтримує американські ідеали національної долі через освоєння пасторальних земель."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "wilkie-collins-the-law-and-the-lady",
    "version": 1,
@@ -43399,49 +43443,6 @@
    "review": true,
    "description": [
     "У французькій провінції Дофіне солдати прийшли заарештувати місцевих аристократів у рамках гніву та помсти Французької революції на всіх, хто має гроші. Молода жінка рятує родинні папери та гроші з їхнього будинку після арештів і переконує друга дитинства сховати цінності. Друга незабаром заарештовують за крадіжку, тож молода жінка вирушає туди, де його утримують, щоб захистити його. Її також згодом викривають і заарештовують, і Багряний Пурпур незабаром бере участь у плані порятунку. Але хто її батько, яка його роль в усіх цих подіях, і чи не потрапить він також під дію «Закону про підозрілих», який відправив стільки людей на гільйотину?"
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "baroness-orczy-i-will-repay",
-   "version": 1,
-   "tag": "baroness-orczy-i-will-repay-v1",
-   "fingerprint": "9ca10b51db942787",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/baroness-orczy-i-will-repay-v1",
-   "date": "2026-12-09T19:44:58Z",
-   "title": "Я відплачу",
-   "author": "Баронеса Орці",
-   "original": "Baroness Orczy. I Will Repay",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Художня проза"
-   ],
-   "source": "https://standardebooks.org/ebooks/baroness-orczy/i-will-repay",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-i-will-repay-v1/baroness-orczy-i-will-repay.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "baroness-orczy-i-will-repay.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-i-will-repay-v1/baroness-orczy-i-will-repay.uk.epub",
-     "size": 603806
-    },
-    {
-     "ext": "md",
-     "name": "baroness-orczy-i-will-repay.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-i-will-repay-v1/baroness-orczy-i-will-repay.uk.md",
-     "size": 621063
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Молодий віконт де Марні зухвало викликає французького чиновника на дуель і гине внаслідок цього. Батько віконта, старий герцог де Марні, наполягає, щоб його дочка Жюльєтта присягнула перед Богом помститися за вбивцю її брата. Через роки, коли вирує Французька революція, Жюльєтта впроваджується в дім чиновника й швидко знаходить спосіб анонімно звинуватити його перед Національним конвентом. Усі хитрощі Червоної Пімпернелі знадобляться, щоб урятувати свого друга від гільйотини.",
-    "«Я відплачу» — це перше з багатьох продовжень, які баронеса Орці написала після феноменального успіху книжкової та театральної версій «Червоної Пімпернелі». У цьому першому продовженні вона залишає його переважно в тіні до розв’язки, коли Пімпернель знову мусить застосувати всю свою майстерність перевдягання та хитрощів, щоб урятувати друга та його родину."
    ],
    "description_lang": "uk"
   },
