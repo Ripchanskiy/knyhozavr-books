@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "william-wycherley-the-country-wife",
-   "title": "The Country Wife",
-   "author": "William Wycherley",
-   "percent": 92
-  },
-  {
    "id": "winston-churchill-savrola",
    "title": "Savrola",
    "author": "Winston Churchill",
-   "percent": 47
+   "percent": 59
   },
   {
    "id": "xavier-de-maistre-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Xavier de Maistre",
-   "percent": 8
+   "percent": 23
   },
   {
    "id": "yung-wing-my-life-in-china-and-america",
    "title": "My Life in China and America",
    "author": "Yung Wing",
-   "percent": 3
-  }
- ],
- "next": [
+   "percent": 30
+  },
   {
    "id": "zane-grey-betty-zane",
    "title": "Betty Zane",
-   "author": "Zane Grey"
-  },
+   "author": "Zane Grey",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "zane-grey-riders-of-the-purple-sage",
    "title": "Riders of the Purple Sage",
@@ -54,6 +49,6 @@
    "author": "Zofia Nałkowska"
   }
  ],
- "waiting": 5,
- "generated_at": "2026-12-31T21:30:41+00:00"
+ "waiting": 4,
+ "generated_at": "2026-12-31T21:38:50+00:00"
 }
