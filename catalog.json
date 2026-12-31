@@ -1,7 +1,49 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T03:32:08+00:00",
+ "generated_at": "2026-12-31T03:47:50+00:00",
  "books": [
+  {
+   "id": "virginia-woolf-night-and-day",
+   "version": 1,
+   "tag": "virginia-woolf-night-and-day-v1",
+   "fingerprint": "d4253a40d218c8d0",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/virginia-woolf-night-and-day-v1",
+   "date": "2026-12-31T03:47:49Z",
+   "title": "Ніч і день",
+   "author": "Вірджинія Вулф",
+   "original": "Virginia Woolf. Night and Day",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/virginia-woolf/night-and-day",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/virginia-woolf-night-and-day-v1/virginia-woolf-night-and-day.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "virginia-woolf-night-and-day.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/virginia-woolf-night-and-day-v1/virginia-woolf-night-and-day.uk.epub",
+     "size": 984073
+    },
+    {
+     "ext": "md",
+     "name": "virginia-woolf-night-and-day.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/virginia-woolf-night-and-day-v1/virginia-woolf-night-and-day.uk.md",
+     "size": 1607247
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Хоча Вірджинія Вулф відома своїми пізнішими експериментами зі стилем і структурою, у своїх ранніх романах вона прагнула опанувати традиційну форму. Її другий роман «Ніч і день» постає як начебто звичайний сюжет про одруження, з любовними трикутниками, розірваними заручинами та нерозділеним коханням. Проте під цими традиційними шатами глибинні проблеми книги є рішуче підривними. Головні герої — квартет друзів і потенційних коханців — сходяться, розходяться та намагаються примирити соціально приписані норми любові й шлюбу з власними переконаннями й амбіціями."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "virginia-woolf-the-voyage-out",
    "version": 1,
@@ -43444,52 +43486,6 @@
    "description": [
     "Анна з П’яти Містечок, вперше опублікована 1902 року, є одним із найперших творів Арнольда Беннетта. Це його перший роман, дія якого відбувається у П’яти Містечках — вигаданому районі в Середній Англії, що базується на реальному Сток-он-Тренті, і місці дії багатьох його пізніших книжок.",
     "Події розгортаються в індустріальному районі Англії наприкінці дев’ятнадцятого століття, де суворі соціальні структури та мораль методистської церкви визначають спосіб життя місцевих мешканців. Роман розповідає про Анну Теллрайт, молоду жінку, яка живе зі своєю молодшою сестрою та авторитарним батьком. Її життя кардинально змінюється, коли одного дня вона несподівано успадковує статки своєї давно померлої бабусі. У романі досліджуються теми особистої автономії, кохання та соціальних очікувань, особливо в тому, як вони впливають на жінок в індустріальному суспільстві."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "aristophanes-the-birds-the-athenian-society",
-   "version": 1,
-   "tag": "aristophanes-the-birds-the-athenian-society-v1",
-   "fingerprint": "4b7bdc8727969069",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/aristophanes-the-birds-the-athenian-society-v1",
-   "date": "2026-12-09T11:34:23Z",
-   "title": "Птахи",
-   "author": "Арістофан",
-   "original": "Aristophanes. The Birds",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Гумор",
-    "Драма",
-    "Релігія"
-   ],
-   "source": "https://standardebooks.org/ebooks/aristophanes/the-birds/the-athenian-society",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aristophanes-the-birds-the-athenian-society-v1/aristophanes-the-birds-the-athenian-society.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "aristophanes-the-birds-the-athenian-society.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aristophanes-the-birds-the-athenian-society-v1/aristophanes-the-birds-the-athenian-society.uk.epub",
-     "size": 621814
-    },
-    {
-     "ext": "md",
-     "name": "aristophanes-the-birds-the-athenian-society.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/aristophanes-the-birds-the-athenian-society-v1/aristophanes-the-birds-the-athenian-society.uk.md",
-     "size": 204106
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Двоє афінян, ведені круком і сойкою, яких їм продали як провідників, пройшли довгий шлях від своєї батьківщини, бо їм набридли її постійні судові процеси. Знайшовши шляхетного Епопса, балакучого одуда, вони вигадують план приєднатися до птахів у будівництві нового міста в хмарах, де суспільство буде кращим. Однак місто, що пливе в небі, перешкоджає диму жертовних вогнищ на землі досягати богів на небесах, і накликає їхній гнів.",
-    "«Птахи», написані 414 року до н. е., містять більшість звичних тропів Арістофана: сатиру на відомих діячів Афін, каламбури та гру слів, а також неймовірний сценарій. Її й досі регулярно ставлять, але, мабуть, найбільший вплив у сучасні часи вона мала завдяки внеску в англійську мову фрази «cloud cuckoo land» — прямого перекладу назви, яку птахи дають своєму плавучому місту.",
-    "Це видання «Птахів» ґрунтується на перекладі без зазначення імені перекладача та численних примітках, уперше опублікованих Афінським товариством у 1912 році."
    ],
    "description_lang": "uk"
   }
