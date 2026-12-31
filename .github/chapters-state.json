@@ -35,42 +35,6 @@
   "review": true,
   "tag": "apsley-cherry-garrard-the-worst-journey-in-the-w-v1"
  },
- "baroness-orczy-el-dorado": {
-  "bytes": 3626703,
-  "chapters": 50,
-  "date": "2026-12-10",
-  "fingerprint": "bb2f3ac8d1913dd7",
-  "rel": "baroness-orczy/el-dorado",
-  "review": true,
-  "tag": "baroness-orczy-el-dorado-v1"
- },
- "baroness-orczy-the-old-man-in-the-corner": {
-  "bytes": 2344426,
-  "chapters": 36,
-  "date": "2026-12-10",
-  "fingerprint": "8bbabc1b7f0ac053",
-  "rel": "baroness-orczy/the-old-man-in-the-corner",
-  "review": true,
-  "tag": "baroness-orczy-the-old-man-in-the-corner-v1"
- },
- "baroness-orczy-the-scarlet-pimpernel": {
-  "bytes": 2434799,
-  "chapters": 31,
-  "date": "2026-12-10",
-  "fingerprint": "cf0ee0f9586fe322",
-  "rel": "baroness-orczy/the-scarlet-pimpernel",
-  "review": true,
-  "tag": "baroness-orczy-the-scarlet-pimpernel-v1"
- },
- "baroness-orczy-the-triumph-of-the-scarlet-pimper": {
-  "bytes": 2643733,
-  "chapters": 34,
-  "date": "2026-12-10",
-  "fingerprint": "ea163b61218d014c",
-  "rel": "baroness-orczy/the-triumph-of-the-scarlet-pimpernel",
-  "review": true,
-  "tag": "baroness-orczy-the-triumph-of-the-scarlet-pimper-v1"
- },
  "beatrix-potter-short-fiction": {
   "bytes": 1197660,
   "chapters": 20,
@@ -8935,5 +8899,23 @@
   "rel": "william-james/pragmatism",
   "review": true,
   "tag": "william-james-pragmatism-v1"
+ },
+ "william-makepeace-thackeray-the-luck-of-barry-ly": {
+  "bytes": 2673479,
+  "chapters": 21,
+  "date": "2026-12-31",
+  "fingerprint": "25e1016a0a1cfde5",
+  "rel": "william-makepeace-thackeray/the-luck-of-barry-lyndon",
+  "review": true,
+  "tag": "william-makepeace-thackeray-the-luck-of-barry-ly-v1"
+ },
+ "william-morris-news-from-nowhere": {
+  "bytes": 2318302,
+  "chapters": 33,
+  "date": "2026-12-31",
+  "fingerprint": "26974a6b6a3bc684",
+  "rel": "william-morris/news-from-nowhere",
+  "review": true,
+  "tag": "william-morris-news-from-nowhere-v1"
  }
 }
