@@ -3,25 +3,19 @@
  "every": 60,
  "running": [
   {
-   "id": "zane-grey-betty-zane",
-   "title": "Betty Zane",
-   "author": "Zane Grey",
-   "percent": 97
-  },
-  {
    "id": "zane-grey-riders-of-the-purple-sage",
    "title": "Riders of the Purple Sage",
    "author": "Zane Grey",
-   "percent": 0
+   "percent": 70
   },
   {
    "id": "zofia-nalkowska-women-michael-henry-dziewicki",
    "title": "Women",
    "author": "Zofia Nałkowska",
-   "percent": 52
+   "percent": 57
   }
  ],
  "next": [],
  "waiting": 0,
- "generated_at": "2026-12-31T23:22:17+00:00"
+ "generated_at": "2026-12-31T23:26:45+00:00"
 }
