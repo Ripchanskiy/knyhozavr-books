@@ -35,15 +35,6 @@
   "review": true,
   "tag": "apsley-cherry-garrard-the-worst-journey-in-the-w-v1"
  },
- "bertrand-russell-the-problems-of-philosophy": {
-  "bytes": 1287425,
-  "chapters": 18,
-  "date": "2026-12-10",
-  "fingerprint": "45d70fded3c06c9c",
-  "rel": "bertrand-russell/the-problems-of-philosophy",
-  "review": true,
-  "tag": "bertrand-russell-the-problems-of-philosophy-v1"
- },
  "black-hawk-the-autobiography-of-ma-ka-tai-me-she": {
   "bytes": 1471664,
   "chapters": 14,
@@ -8917,5 +8908,14 @@
   "rel": "william-morris/the-sundering-flood",
   "review": true,
   "tag": "william-morris-the-sundering-flood-v1"
+ },
+ "william-morris-the-water-of-the-wondrous-isles": {
+  "bytes": 5907059,
+  "chapters": 109,
+  "date": "2026-12-31",
+  "fingerprint": "4e8065b8ac3ef97b",
+  "rel": "william-morris/the-water-of-the-wondrous-isles",
+  "review": true,
+  "tag": "william-morris-the-water-of-the-wondrous-isles-v1"
  }
 }
