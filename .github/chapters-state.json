@@ -98,15 +98,6 @@
   "review": true,
   "tag": "arthur-ransome-swallows-and-amazons-v1"
  },
- "august-strindberg-the-red-room-ellie-schleussner": {
-  "bytes": 2626916,
-  "chapters": 30,
-  "date": "2026-12-09",
-  "fingerprint": "4abff51dbb6a5779",
-  "rel": "august-strindberg/the-red-room",
-  "review": true,
-  "tag": "august-strindberg-the-red-room-ellie-schleussner-v1"
- },
  "auguste-comte-a-general-view-of-positivism-j-h-b": {
   "bytes": 2485138,
   "chapters": 9,
@@ -8917,5 +8908,14 @@
   "rel": "wilkie-collins/the-haunted-hotel",
   "review": true,
   "tag": "wilkie-collins-the-haunted-hotel-v1"
+ },
+ "will-james-smoky-the-cowhorse": {
+  "bytes": 1673530,
+  "chapters": 15,
+  "date": "2026-12-31",
+  "fingerprint": "be05b6acec50d305",
+  "rel": "will-james/smoky-the-cowhorse",
+  "review": true,
+  "tag": "will-james-smoky-the-cowhorse-v1"
  }
 }
