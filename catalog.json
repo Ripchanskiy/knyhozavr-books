@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T01:12:09+00:00",
+ "generated_at": "2026-12-31T01:48:39+00:00",
  "books": [
+  {
+   "id": "upton-sinclair-the-jungle",
+   "version": 1,
+   "tag": "upton-sinclair-the-jungle-v1",
+   "fingerprint": "24cf005fde7086e5",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/upton-sinclair-the-jungle-v1",
+   "date": "2026-12-31T01:48:38Z",
+   "title": "Джунглі",
+   "author": "Аптон Сінклер",
+   "original": "Upton Sinclair. The Jungle",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/upton-sinclair/the-jungle",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/upton-sinclair-the-jungle-v1/upton-sinclair-the-jungle.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "upton-sinclair-the-jungle.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/upton-sinclair-the-jungle-v1/upton-sinclair-the-jungle.uk.epub",
+     "size": 789662
+    },
+    {
+     "ext": "md",
+     "name": "upton-sinclair-the-jungle.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/upton-sinclair-the-jungle-v1/upton-sinclair-the-jungle.uk.md",
+     "size": 1369013
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Джунглі» — один із найвідоміших романів-викриттів у сучасній історії. Дія відбувається в Чикаго на зорі XX століття, і в ньому розповідається про литовську сім’ю іммігрантів, яка намагається вижити в новому світі, водночас жорстокому й сповненому можливостей. Їхні злигодні частково слугують для Сінклера засобом, щоб привернути увагу до жахливих умов м’ясопереробної промисловості, викрити жорстоку експлуатацію іммігрантів і робітників, а також висловити свої соціалістичні погляди.",
+    "Роман частково сприяв ухваленню революційного закону про перевірку м’яса та закону про чисті харчові продукти й ліки, а отже, й створенню сучасної Адміністрації з контролю за якістю харчових продуктів і лікарських засобів у США. Його вплив значною мірою зумовлений прямою та сильною прозою, яку використовує Сінклер: жахи комерційного виробництва м’яса представлені в усій своїй блискучій деталізації, а трагедії та нещастя родини Рудкусів є прямими та близькими навіть сьогодні."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "ulysses-s-grant-personal-memoirs-of-ulysses-s-gr",
    "version": 1,
