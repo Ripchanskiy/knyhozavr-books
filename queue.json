@@ -6,33 +6,28 @@
    "id": "william-makepeace-thackeray-the-history-of-henry",
    "title": "The History of Henry Esmond",
    "author": "William Makepeace Thackeray",
-   "percent": 74
-  },
-  {
-   "id": "william-morris-the-house-of-the-wolfings",
-   "title": "The House of the Wolfings",
-   "author": "William Morris",
-   "percent": 94
+   "percent": 78
   },
   {
    "id": "william-morris-the-roots-of-the-mountains",
    "title": "The Roots of the Mountains",
    "author": "William Morris",
-   "percent": 3
+   "percent": 6
   },
   {
    "id": "william-morris-the-sundering-flood",
    "title": "The Sundering Flood",
    "author": "William Morris",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 10
+  },
   {
    "id": "william-morris-the-water-of-the-wondrous-isles",
    "title": "The Water of the Wondrous Isles",
-   "author": "William Morris"
-  },
+   "author": "William Morris",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "william-morris-the-well-at-the-worlds-end",
    "title": "The Well at the World’s End",
@@ -109,6 +104,6 @@
    "author": "Zofia Nałkowska"
   }
  ],
- "waiting": 16,
- "generated_at": "2026-12-31T17:57:57+00:00"
+ "waiting": 15,
+ "generated_at": "2026-12-31T18:02:33+00:00"
 }
