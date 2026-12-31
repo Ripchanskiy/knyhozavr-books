@@ -6,33 +6,28 @@
    "id": "w-r-burnett-little-caesar",
    "title": "Little Caesar",
    "author": "W. R. Burnett",
-   "percent": 76
-  },
-  {
-   "id": "washington-irving-the-sketchbook-of-geoffrey-cra",
-   "title": "The Sketchbook of Geoffrey Crayon, Gent.",
-   "author": "Washington Irving",
-   "percent": 76
+   "percent": 89
   },
   {
    "id": "wilkie-collins-basil",
    "title": "Basil",
    "author": "Wilkie Collins",
-   "percent": 51
+   "percent": 71
   },
   {
    "id": "wilkie-collins-man-and-wife",
    "title": "Man and Wife",
    "author": "Wilkie Collins",
+   "percent": 6
+  },
+  {
+   "id": "wilkie-collins-no-name",
+   "title": "No Name",
+   "author": "Wilkie Collins",
    "percent": 0
   }
  ],
  "next": [
-  {
-   "id": "wilkie-collins-no-name",
-   "title": "No Name",
-   "author": "Wilkie Collins"
-  },
   {
    "id": "wilkie-collins-the-dead-secret",
    "title": "The Dead Secret",
@@ -177,8 +172,13 @@
    "id": "william-morris-the-sundering-flood",
    "title": "The Sundering Flood",
    "author": "William Morris"
+  },
+  {
+   "id": "william-morris-the-water-of-the-wondrous-isles",
+   "title": "The Water of the Wondrous Isles",
+   "author": "William Morris"
   }
  ],
- "waiting": 46,
- "generated_at": "2026-12-31T06:07:35+00:00"
+ "waiting": 45,
+ "generated_at": "2026-12-31T06:25:02+00:00"
 }
