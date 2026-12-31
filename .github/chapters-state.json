@@ -8917,5 +8917,14 @@
   "rel": "william-wells-brown/clotel",
   "review": true,
   "tag": "william-wells-brown-clotel-v1"
+ },
+ "william-wollaston-the-religion-of-nature-delinea": {
+  "bytes": 2526234,
+  "chapters": 14,
+  "date": "2026-12-31",
+  "fingerprint": "3353fcc71b2b5c13",
+  "rel": "william-wollaston/the-religion-of-nature-delineated",
+  "review": true,
+  "tag": "william-wollaston-the-religion-of-nature-delinea-v1"
  }
 }
