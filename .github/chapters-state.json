@@ -107,24 +107,6 @@
   "review": true,
   "tag": "augustine-of-hippo-the-city-of-god-marcus-dods-g-v1"
  },
- "banjo-paterson-an-outback-marriage": {
-  "bytes": 2041953,
-  "chapters": 29,
-  "date": "2026-12-09",
-  "fingerprint": "b42861403727770f",
-  "rel": "banjo-paterson/an-outback-marriage",
-  "review": true,
-  "tag": "banjo-paterson-an-outback-marriage-v1"
- },
- "barbara-newhall-follett-the-house-without-window": {
-  "bytes": 680171,
-  "chapters": 4,
-  "date": "2026-12-09",
-  "fingerprint": "4223f1c3a86b199b",
-  "rel": "barbara-newhall-follett/the-house-without-windows",
-  "review": true,
-  "tag": "barbara-newhall-follett-the-house-without-window-v1"
- },
  "baroness-orczy-el-dorado": {
   "bytes": 3626703,
   "chapters": 50,
@@ -8908,6 +8890,15 @@
   "rel": "wilkie-collins/the-haunted-hotel",
   "review": true,
   "tag": "wilkie-collins-the-haunted-hotel-v1"
+ },
+ "wilkie-collins-the-law-and-the-lady": {
+  "bytes": 3992065,
+  "chapters": 52,
+  "date": "2026-12-31",
+  "fingerprint": "c03f83ee5b5bd858",
+  "rel": "wilkie-collins/the-law-and-the-lady",
+  "review": true,
+  "tag": "wilkie-collins-the-law-and-the-lady-v1"
  },
  "will-james-smoky-the-cowhorse": {
   "bytes": 1673530,
