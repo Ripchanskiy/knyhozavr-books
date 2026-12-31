@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "william-morris-the-well-at-the-worlds-end",
-   "title": "The Well at the World’s End",
-   "author": "William Morris",
-   "percent": 79
-  },
-  {
    "id": "william-wollaston-the-religion-of-nature-delinea",
    "title": "The Religion of Nature Delineated",
    "author": "William Wollaston",
-   "percent": 59
+   "percent": 99
   },
   {
    "id": "william-wycherley-the-country-wife",
    "title": "The Country Wife",
    "author": "William Wycherley",
-   "percent": 19
+   "percent": 56
   },
   {
    "id": "winnifred-eaton-reeve-his-royal-nibs",
    "title": "His Royal Nibs",
    "author": "Winnifred Eaton Reeve",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 52
+  },
   {
    "id": "winston-churchill-savrola",
    "title": "Savrola",
-   "author": "Winston Churchill"
-  },
+   "author": "Winston Churchill",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "woodrow-wilson-the-new-freedom",
    "title": "The New Freedom",
@@ -74,6 +69,6 @@
    "author": "Zofia Nałkowska"
   }
  ],
- "waiting": 9,
- "generated_at": "2026-12-31T20:23:01+00:00"
+ "waiting": 8,
+ "generated_at": "2026-12-31T20:54:41+00:00"
 }
