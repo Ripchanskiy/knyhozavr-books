@@ -8909,6 +8909,15 @@
   "review": true,
   "tag": "tom-taylor-our-american-cousin-v1"
  },
+ "upton-sinclair-king-coal": {
+  "bytes": 6086111,
+  "chapters": 121,
+  "date": "2026-12-31",
+  "fingerprint": "bd0271972989b48b",
+  "rel": "upton-sinclair/king-coal",
+  "review": true,
+  "tag": "upton-sinclair-king-coal-v1"
+ },
  "upton-sinclair-oil": {
   "bytes": 4119615,
   "chapters": 22,
