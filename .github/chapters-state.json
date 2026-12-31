@@ -89,15 +89,6 @@
   "review": true,
   "tag": "arnold-bennett-the-old-wives-tale-v1"
  },
- "arthur-quiller-couch-the-splendid-spur": {
-  "bytes": 1817487,
-  "chapters": 21,
-  "date": "2026-12-09",
-  "fingerprint": "dc64b2cc6b93e79b",
-  "rel": "arthur-quiller-couch/the-splendid-spur",
-  "review": true,
-  "tag": "arthur-quiller-couch-the-splendid-spur-v1"
- },
  "arthur-ransome-racundras-first-cruise": {
   "bytes": 1800722,
   "chapters": 29,
@@ -8908,6 +8899,15 @@
   "rel": "w-n-p-barbellion/the-journal-of-a-disappointed-man",
   "review": true,
   "tag": "w-n-p-barbellion-the-journal-of-a-disappointed-m-v1"
+ },
+ "w-r-burnett-little-caesar": {
+  "bytes": 2280838,
+  "chapters": 43,
+  "date": "2026-12-31",
+  "fingerprint": "3440794e19db828d",
+  "rel": "w-r-burnett/little-caesar",
+  "review": true,
+  "tag": "w-r-burnett-little-caesar-v1"
  },
  "washington-irving-the-sketchbook-of-geoffrey-cra": {
   "bytes": 3284826,
