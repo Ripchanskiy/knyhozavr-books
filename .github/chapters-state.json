@@ -35,15 +35,6 @@
   "review": true,
   "tag": "anthony-trollope-doctor-thorne-v1"
  },
- "anthony-trollope-short-fiction": {
-  "bytes": 8693942,
-  "chapters": 41,
-  "date": "2026-12-09",
-  "fingerprint": "116a82317f1eb0fd",
-  "rel": "anthony-trollope/short-fiction",
-  "review": true,
-  "tag": "anthony-trollope-short-fiction-v1"
- },
  "anthony-trollope-the-american-senator": {
   "bytes": 5850710,
   "chapters": 80,
@@ -8863,6 +8854,15 @@
   "rel": "thomas-paine/the-rights-of-man",
   "review": true,
   "tag": "thomas-paine-the-rights-of-man-v1"
+ },
+ "thomas-wolfe-look-homeward-angel": {
+  "bytes": 5119673,
+  "chapters": 42,
+  "date": "2026-12-31",
+  "fingerprint": "05adf6aecf648681",
+  "rel": "thomas-wolfe/look-homeward-angel",
+  "review": true,
+  "tag": "thomas-wolfe-look-homeward-angel-v1"
  },
  "thornton-w-burgess-green-forest-stories": {
   "bytes": 1411847,
