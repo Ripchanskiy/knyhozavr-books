@@ -116,15 +116,6 @@
   "review": true,
   "tag": "baroness-orczy-el-dorado-v1"
  },
- "baroness-orczy-sir-percy-hits-back": {
-  "bytes": 2716058,
-  "chapters": 39,
-  "date": "2026-12-09",
-  "fingerprint": "4581fb1a8e559cfa",
-  "rel": "baroness-orczy/sir-percy-hits-back",
-  "review": true,
-  "tag": "baroness-orczy-sir-percy-hits-back-v1"
- },
  "baroness-orczy-the-elusive-pimpernel": {
   "bytes": 2549191,
   "chapters": 35,
@@ -8917,5 +8908,14 @@
   "rel": "willa-cather/o-pioneers",
   "review": true,
   "tag": "willa-cather-o-pioneers-v1"
+ },
+ "william-beckford-vathek-samuel-henley": {
+  "bytes": 692285,
+  "chapters": 3,
+  "date": "2026-12-31",
+  "fingerprint": "c675b186903ffb01",
+  "rel": "william-beckford/vathek",
+  "review": true,
+  "tag": "william-beckford-vathek-samuel-henley-v1"
  }
 }
