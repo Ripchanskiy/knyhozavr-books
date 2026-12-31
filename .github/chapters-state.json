@@ -8917,5 +8917,14 @@
   "rel": "william-morris/the-water-of-the-wondrous-isles",
   "review": true,
   "tag": "william-morris-the-water-of-the-wondrous-isles-v1"
+ },
+ "william-morris-the-wood-beyond-the-world": {
+  "bytes": 1964235,
+  "chapters": 36,
+  "date": "2026-12-31",
+  "fingerprint": "a42e93d2b6c98e50",
+  "rel": "william-morris/the-wood-beyond-the-world",
+  "review": true,
+  "tag": "william-morris-the-wood-beyond-the-world-v1"
  }
 }
