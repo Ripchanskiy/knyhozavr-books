@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T11:20:16+00:00",
+ "generated_at": "2026-12-31T11:49:21+00:00",
  "books": [
+  {
+   "id": "william-beckford-vathek-samuel-henley",
+   "version": 1,
+   "tag": "william-beckford-vathek-samuel-henley-v1",
+   "fingerprint": "c675b186903ffb01",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/william-beckford-vathek-samuel-henley-v1",
+   "date": "2026-12-31T11:49:21Z",
+   "title": "Ватек",
+   "author": "Вільям Бекфорд",
+   "original": "William Beckford. Vathek",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі"
+   ],
+   "source": "https://standardebooks.org/ebooks/william-beckford/vathek/samuel-henley",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-beckford-vathek-samuel-henley-v1/william-beckford-vathek-samuel-henley.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "william-beckford-vathek-samuel-henley.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-beckford-vathek-samuel-henley-v1/william-beckford-vathek-samuel-henley.uk.epub",
+     "size": 672624
+    },
+    {
+     "ext": "md",
+     "name": "william-beckford-vathek-samuel-henley.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-beckford-vathek-samuel-henley-v1/william-beckford-vathek-samuel-henley.uk.md",
+     "size": 357587
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Номінальний Ватек – могутній каліф, який, попри свій розум і здібності, схильний до чуттєвих насолод. У його царство прибуває таємничий подорожній і заворожує Ватека обіцянкою темних сил і незбагненного гедонізму. Ватек стає одержимим надприродними можливостями і, підбурюваний своєю жадібною до влади матір’ю, вирушає в подорож блюзнірства та розпусти.",
+    "«Ватек» – один із найвідоміших готичних романів, на який часто посилаються в літературі тієї епохи та пізніших часів. Англійський романіст Бекфорд написав його французькою мовою всього за кілька днів у двадцятиоднорічному віці, після того, як влаштував триденну вечірку в розкішному орієнталістському стилі. Європейська культура того часу захоплювалася орієнталізмом, і Бекфорд скористався цим, поєднавши модний готичний наратив із пишним орієнталістським антуражем. Акцент роману на надприродному та жаху привидів, гулів, іфритів і джинів був чимось новим для багатьох сучасних читачів; а викладення знайомої моральної історії в декораціях екзотичного середовища зробило оповідь водночас доступною та свіжою, що значною мірою сприяло її популярності.",
+    "Ця історія надихнула письменників-романтиків, зокрема лорда Байрона, Сауті, Мура та Кітса; Едґар Аллан По, Говард Філіпс Лавкрафт і Кларк Ештон Сміт також зазнали впливу декадентського та фантастичного стилю «Ватека»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "willa-cather-my-antonia",
    "version": 1,
@@ -43446,49 +43490,6 @@
    "review": true,
    "description": [
     "У третьому опублікованому романі зі серії про Червону Пімпернель баронеса Орці повертає до життя Шовелена, французького чиновника, який не зміг спіймати Пімпернеля в першому романі. Цього разу він більш рішучий, безжальний і підступний. Він планує захопити як Пімпернеля, так і його дружину, погрожуючи всьому місту. Він продумав кожну можливість, закрив кожну шпарину, передбачив кожен хід свого заклятого ворога. Здається, нарешті Пімпернель зустрів гідного суперника."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "baroness-orczy-sir-percy-hits-back",
-   "version": 1,
-   "tag": "baroness-orczy-sir-percy-hits-back-v1",
-   "fingerprint": "4581fb1a8e559cfa",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/baroness-orczy-sir-percy-hits-back-v1",
-   "date": "2026-12-09T21:12:22Z",
-   "title": "Сер Персі завдає удару у відповідь",
-   "author": "Баронеса Орці",
-   "original": "Baroness Orczy. Sir Percy Hits Back",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Пригоди",
-    "Історичний роман"
-   ],
-   "source": "https://standardebooks.org/ebooks/baroness-orczy/sir-percy-hits-back",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-sir-percy-hits-back-v1/baroness-orczy-sir-percy-hits-back.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "baroness-orczy-sir-percy-hits-back.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-sir-percy-hits-back-v1/baroness-orczy-sir-percy-hits-back.uk.epub",
-     "size": 728506
-    },
-    {
-     "ext": "md",
-     "name": "baroness-orczy-sir-percy-hits-back.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-sir-percy-hits-back-v1/baroness-orczy-sir-percy-hits-back.uk.md",
-     "size": 836989
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "У французькій провінції Дофіне солдати прийшли заарештувати місцевих аристократів у рамках гніву та помсти Французької революції на всіх, хто має гроші. Молода жінка рятує родинні папери та гроші з їхнього будинку після арештів і переконує друга дитинства сховати цінності. Друга незабаром заарештовують за крадіжку, тож молода жінка вирушає туди, де його утримують, щоб захистити його. Її також згодом викривають і заарештовують, і Багряний Пурпур незабаром бере участь у плані порятунку. Але хто її батько, яка його роль в усіх цих подіях, і чи не потрапить він також під дію «Закону про підозрілих», який відправив стільки людей на гільйотину?"
    ],
    "description_lang": "uk"
   }
