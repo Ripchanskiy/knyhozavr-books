@@ -116,15 +116,6 @@
   "review": true,
   "tag": "baroness-orczy-el-dorado-v1"
  },
- "baroness-orczy-i-will-repay": {
-  "bytes": 2087820,
-  "chapters": 31,
-  "date": "2026-12-09",
-  "fingerprint": "9ca10b51db942787",
-  "rel": "baroness-orczy/i-will-repay",
-  "review": true,
-  "tag": "baroness-orczy-i-will-repay-v1"
- },
  "baroness-orczy-lord-tonys-wife": {
   "bytes": 2093490,
   "chapters": 20,
@@ -8917,5 +8908,14 @@
   "rel": "willa-cather/death-comes-for-the-archbishop",
   "review": true,
   "tag": "willa-cather-death-comes-for-the-archbishop-v1"
+ },
+ "willa-cather-o-pioneers": {
+  "bytes": 1864735,
+  "chapters": 30,
+  "date": "2026-12-31",
+  "fingerprint": "1c73ff6bfd14fbef",
+  "rel": "willa-cather/o-pioneers",
+  "review": true,
+  "tag": "willa-cather-o-pioneers-v1"
  }
 }
