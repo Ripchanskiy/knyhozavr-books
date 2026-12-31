@@ -1,7 +1,48 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T21:38:26+00:00",
+ "generated_at": "2026-12-31T22:00:06+00:00",
  "books": [
+  {
+   "id": "yung-wing-my-life-in-china-and-america",
+   "version": 1,
+   "tag": "yung-wing-my-life-in-china-and-america-v1",
+   "fingerprint": "50ec066b7e50a8b0",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/yung-wing-my-life-in-china-and-america-v1",
+   "date": "2026-12-31T22:00:05Z",
+   "title": "Моє життя в Китаї та Америці",
+   "author": "Юн Винг",
+   "original": "Yung Wing. My Life in China and America",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [],
+   "source": "https://standardebooks.org/ebooks/yung-wing/my-life-in-china-and-america",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/yung-wing-my-life-in-china-and-america-v1/yung-wing-my-life-in-china-and-america.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "yung-wing-my-life-in-china-and-america.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/yung-wing-my-life-in-china-and-america-v1/yung-wing-my-life-in-china-and-america.uk.epub",
+     "size": 708470
+    },
+    {
+     "ext": "md",
+     "name": "yung-wing-my-life-in-china-and-america.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/yung-wing-my-life-in-china-and-america-v1/yung-wing-my-life-in-china-and-america.uk.md",
+     "size": 547382
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Народившись у родині скромного походження поблизу Макао, Юнг Вінг здобув освіту в англомовній місіонерській школі. Підлітком йому випала нагода навчатися в школі-інтернаті в Массачусетсі. Згодом він вступив до Єльського університету та закінчив його 1854 року, ставши першим китайцем, який закінчив американський університет, а також натуралізованим громадянином Сполучених Штатів.",
+    "У своїх мемуарах «Моє життя в Китаї та Америці» Юнг Вінг розповідає про свій життєвий шлях, починаючи з дитинства і закінчуючи державною службою в китайському уряді. Він дає свідчення з перших рук про такі важливі історичні події, як повстання тайпінів, зусилля династії Цін з модернізації та палацовий переворот імператриці Цисі. Мемуари Юнга Вінга, які досліджують складнощі, пов’язані з міжкультурною та міжнародною ідентичністю, є одним із перших прикладів китайсько-американської літератури."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "william-wycherley-the-country-wife",
    "version": 1,
@@ -43271,49 +43312,6 @@
    "description_lang": "uk"
   },
   {
-   "id": "c-kay-scott-blind-mice",
-   "version": 1,
-   "tag": "c-kay-scott-blind-mice-v1",
-   "fingerprint": "7bcf224731b1d2d0",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/c-kay-scott-blind-mice-v1",
-   "date": "2026-12-10T20:30:15Z",
-   "title": "Сліпі миші",
-   "author": "К. Кей Скотт",
-   "original": "C. Kay Scott. Blind Mice",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Художня проза"
-   ],
-   "source": "https://standardebooks.org/ebooks/c-kay-scott/blind-mice",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-kay-scott-blind-mice-v1/c-kay-scott-blind-mice.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "c-kay-scott-blind-mice.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-kay-scott-blind-mice-v1/c-kay-scott-blind-mice.uk.epub",
-     "size": 860063
-    },
-    {
-     "ext": "md",
-     "name": "c-kay-scott-blind-mice.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-kay-scott-blind-mice-v1/c-kay-scott-blind-mice.uk.md",
-     "size": 964750
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Ідеалістичний молодий архітектор Джон Вінтер та його дружина Люсі опиняються у скрутному становищі, коли до них у гості на тривалий час приїжджає мати Люсі, Ненні, яку вигнала з дому її кузина через несхвалення її стосунків із директором місцевої академії. Люсі мусить захистити себе, свою дружбу та шлюб від маніпуляцій матері. Протиставлення життя Люсі та Ненні розкриває теми класової нерівності та наполегливості.",
-    "«Сліпі миші» — дебютний роман Кей Скотт."
-   ],
-   "description_lang": "uk"
-  },
-  {
    "id": "carolyn-keene-the-bungalow-mystery",
    "version": 1,
    "tag": "carolyn-keene-the-bungalow-mystery-v1",
@@ -43530,92 +43528,6 @@
    "description": [
     "Альберт Браун був приречений служити у британському флоті, його доля була визначена незвичайним народженням і вихованням. Під час операцій у Тихому океані під час Першої світової війни його корабель було потоплено, але він вижив і потрапив на борт німецького крейсера, який їх потопив. Той теж зазнав пошкоджень і попрямував до Галапагоських островів для ремонту. У цьому малоймовірному та ворожому середовищі Браун, сам-один, протистоїть німецькому кораблю та його екіпажу, намагаючись затримати його просування, поки британські військово-морські підкріплення не прибудуть у цей регіон.",
     "Сесіл Скотт Форестер здобув славу завдяки серії про Гораціо Горнблауера, але «Браун на «Резолюшені» належить до перших його творів морської прози. У ньому він поєднує суворі соціальні теми своїх ранніх робіт із ретельними описами морських пригод."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "c-h-spurgeon-the-art-of-illustration",
-   "version": 1,
-   "tag": "c-h-spurgeon-the-art-of-illustration-v1",
-   "fingerprint": "7da439cbb73b85ee",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/c-h-spurgeon-the-art-of-illustration-v1",
-   "date": "2026-12-10T16:16:44Z",
-   "title": "Мистецтво ілюстрації",
-   "author": "Ч. Г. Сперджен",
-   "original": "C. H. Spurgeon. The Art of Illustration",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Нон-фікшн"
-   ],
-   "source": "https://standardebooks.org/ebooks/c-h-spurgeon/the-art-of-illustration",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-h-spurgeon-the-art-of-illustration-v1/c-h-spurgeon-the-art-of-illustration.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "c-h-spurgeon-the-art-of-illustration.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-h-spurgeon-the-art-of-illustration-v1/c-h-spurgeon-the-art-of-illustration.uk.epub",
-     "size": 649459
-    },
-    {
-     "ext": "md",
-     "name": "c-h-spurgeon-the-art-of-illustration.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-h-spurgeon-the-art-of-illustration-v1/c-h-spurgeon-the-art-of-illustration.uk.md",
-     "size": 432727
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Хоч Чарльз Гаддон Сперджен найбільше знаний як «князь проповідників», він також був засновником і викладачем Пасторського коледжу в Лондоні, який згодом, на його честь, перейменували в «Коледж Сперджена». «Мистецтво ілюстрації» — це серія лекцій, опублікована посмертно, які Сперджен читав наприкінці свого життя студентам коледжу на тему вдосконалення проповідей за допомогою метафор, анекдотів та інших ілюстрацій, щоб зміцнити розуміння та запам’ятовування проповіді слухачами. Разом лекції становлять повний посібник із використання ілюстрацій у проповідях, від вступу про те, як ілюстрації надають цінність, до демонстрації того, як знаходити або створювати ілюстрації не лише з буденних, повсякденних історій, а й з природничих наук. Будучи водночас науковцем, ненаситним читачем і одним з найбільш широко публікованих баптистських проповідників в історії, Сперджен привносить унікальне поєднання досвіду в тему ілюстрації в публічних виступах."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "c-e-montague-disenchantment",
-   "version": 1,
-   "tag": "c-e-montague-disenchantment-v1",
-   "fingerprint": "f3e1f41391e86b14",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/c-e-montague-disenchantment-v1",
-   "date": "2026-12-10T15:55:21Z",
-   "title": "Розчарування",
-   "author": "К. Е. Монтеґ’ю",
-   "original": "C. E. Montague. Disenchantment",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Нон-фікшн"
-   ],
-   "source": "https://standardebooks.org/ebooks/c-e-montague/disenchantment",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-e-montague-disenchantment-v1/c-e-montague-disenchantment.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "c-e-montague-disenchantment.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-e-montague-disenchantment-v1/c-e-montague-disenchantment.uk.epub",
-     "size": 543620
-    },
-    {
-     "ext": "md",
-     "name": "c-e-montague-disenchantment.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-e-montague-disenchantment-v1/c-e-montague-disenchantment.uk.md",
-     "size": 604385
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "К. Е. Монтегю було 47 років, коли почалася Перша світова війна. Будучи значно старшим за граничний вік для добровольців, він, проте, пофарбував своє сиве волосся в чорний колір і був прийнятий до армії в 1914 році. «Розчарування», написане в 1922 році, є його спробою детально проаналізувати вплив війни на британську психіку.",
-    "Він простежує еволюцію солдата протягом війни, починаючи з зарозумілих і некомпетентних офіцерів, яким було надано повну свободу керувати новобранцями в безглуздих, застарілих тренуваннях, що залишили їх абсолютно непідготовленими до сучасної війни. Від офіцерів він переходить до кровожерливої преси, яка відмовилася від своєї відданості правді та об’єктивності, і до релігійних діячів, для яких війна раптом була повністю виправдана конкретними уривками зі Старого Заповіту. Наприкінці війни бажання помсти, особливо серед тих, хто не брав участі в бойових діях, було передбачуваним наслідком років лицемірства та брехні. Він визнає, що навіть до війни певні вади терпіли, якщо в помірних кількостях; але війна зруйнувала всі ці межі, залишивши спустошене суспільство, яке намагається знайти сенс.",
-    "До війни Монтегю був письменником за професією. Завдяки своєму відносно поважному віку він мав уявлення про британське суспільство до війни, недоступні молодшим новобранцям, і зміг поглянути на всю ситуацію більш відсторонено. Жахи окопної війни, звісно, згадуються — їх було б неможливо повністю проігнорувати, — але основна увага зосереджена на ширшій картині того, як війна змінила ставлення як солдатів, так і цивільних. Це, у поєднанні з його відточеними письменницькими навичками, створює унікальний портрет війни та проникливий аналіз суспільних змін, які вона спричинила. Після публікації книга отримала позитивні відгуки та схвалення багатьох, зокрема Г. Дж. Веллса та Джорджа Бернарда Шоу."
    ],
    "description_lang": "uk"
   }
