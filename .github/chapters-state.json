@@ -8909,6 +8909,15 @@
   "review": true,
   "tag": "tom-taylor-our-american-cousin-v1"
  },
+ "ulysses-s-grant-personal-memoirs-of-ulysses-s-gr": {
+  "bytes": 7059455,
+  "chapters": 75,
+  "date": "2026-12-31",
+  "fingerprint": "8f957b1b44acd4d9",
+  "rel": "ulysses-s-grant/personal-memoirs-of-ulysses-s-grant",
+  "review": true,
+  "tag": "ulysses-s-grant-personal-memoirs-of-ulysses-s-gr-v1"
+ },
  "upton-sinclair-king-coal": {
   "bytes": 6086111,
   "chapters": 121,
