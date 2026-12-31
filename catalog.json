@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T01:48:39+00:00",
+ "generated_at": "2026-12-31T02:05:10+00:00",
  "books": [
+  {
+   "id": "virginia-woolf-jacobs-room",
+   "version": 1,
+   "tag": "virginia-woolf-jacobs-room-v1",
+   "fingerprint": "69cfea7810c8d29c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/virginia-woolf-jacobs-room-v1",
+   "date": "2026-12-31T02:05:09Z",
+   "title": "Кімната Якова",
+   "author": "Вірджинія Вулф",
+   "original": "Virginia Woolf. Jacob’s Room",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/virginia-woolf/jacobs-room",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/virginia-woolf-jacobs-room-v1/virginia-woolf-jacobs-room.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "virginia-woolf-jacobs-room.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/virginia-woolf-jacobs-room-v1/virginia-woolf-jacobs-room.uk.epub",
+     "size": 558817
+    },
+    {
+     "ext": "md",
+     "name": "virginia-woolf-jacobs-room.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/virginia-woolf-jacobs-room-v1/virginia-woolf-jacobs-room.uk.md",
+     "size": 553825
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У своєму третьому романі Вірджинія Вулф відходить від традиційного оповідання й досліджує розповідь через дисонансні сцени та враження. Історія життя Якова Фландерса розказана з погляду людей, які його знали.",
+    "У «Кімнаті Якова» ми бачимо, як Яків дорослішає від юного хлопчика до палкого студента класичної культури, а світ навколо нього наближається до неминучої війни. Якова описують уривками жінки, які його оточують, — його мати та його кохані."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "upton-sinclair-the-jungle",
    "version": 1,
@@ -43361,97 +43404,6 @@
    "description_lang": "uk"
   },
   {
-   "id": "anthony-trollope-the-dukes-children",
-   "version": 1,
-   "tag": "anthony-trollope-the-dukes-children-v1",
-   "fingerprint": "ec33064be7d8e22c",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-the-dukes-children-v1",
-   "date": "2026-12-09T13:00:00Z",
-   "title": "Діти герцога",
-   "author": "Ентоні Троллоп",
-   "original": "Anthony Trollope. The Duke’s Children",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Художня проза"
-   ],
-   "source": "https://standardebooks.org/ebooks/anthony-trollope/the-dukes-children",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-dukes-children-v1/anthony-trollope-the-dukes-children.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "anthony-trollope-the-dukes-children.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-dukes-children-v1/anthony-trollope-the-dukes-children.uk.epub",
-     "size": 1092203
-    },
-    {
-     "ext": "md",
-     "name": "anthony-trollope-the-dukes-children.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-dukes-children-v1/anthony-trollope-the-dukes-children.uk.md",
-     "size": 1998434
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Майже від першої появи Плантагенета Паллісера в романах Ентоні Троллопа, його супроводжувала його жвава дружина, леді Гленкора. Коли починається останній том серії про Паллісерів, вона жорстоко відібрана в нього смертельною хворобою, саме в той момент, коли їхні троє дітей прокладають собі шлях у світі — і знаходять собі подружжя. Але молодше покоління, здається, не поділяє цінностей герцога. Особливо його глибоко турбують кохання як його старшого сина, так і єдиної доньки, що призводить до конфлікту між його інтелектуальними переконаннями та емоційними прихильностями.",
-    "Як і у випадку з Файнесом Фіном, до списку вражаючих жінок Троллопа додаються три помітні жіночі персонажі: леді Мейбл Ґрекс, американка Ізабель Бонкассен і наймолодша з дітей герцога, леді Мері. Остання, зокрема, слугує контрастом до розчарувань леді Лаури Стендіш, побачених у попередніх романах, і знову досліджує те, що могло б бути, якби вибір був іншим.",
-    "В інших аспектах «Діти герцога» також збирає теми з попередніх романів про Паллісерів: прощення, вірність, дорослішання молоді, обмеження природи, порушення долі. Важливо й те, що вона показує складнощі політичних зобов’язань з точки зору молодшого покоління, яке вступає в доросле життя. Все це, здається, було зроблено навмисно. Рукопис роману показує, що Троллоп зробив скорочення — дуже рідкісне явище в його творчості — приблизно на 65 000 слів на прохання видавця. Вони часто більш відкрито розвивають ретроспективні посилання на попередні романи. Вчені згодом відновили ці скорочення та опублікували повне видання, але це видання Standard Ebooks відповідає оригінальному.",
-    "Завершуючи серію, Троллоп нарешті висловлює власний гіркий досвід парламентських виборів: «Парламентське оббивання порогів — не приємне заняття. Мабуть, нічого більш неприємного, більш брудного, більш відразливого для почуттів, більш суперечливого людській гідності, не можна й уявити». Цей опис часто пов’язують із власним досвідом Троллопа під час кампанії в Беверлі, де він балотувався як кандидат від лібералів у Східному Йоркширі. Незважаючи на огиду Троллопа до цього процесу та розчарування результатом, «Діти герцога» закінчуються поверненням герцога Омніума до влади та оптимістичним поглядом на політичну кар’єру наступного покоління."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "anthony-trollope-the-eustace-diamonds",
-   "version": 1,
-   "tag": "anthony-trollope-the-eustace-diamonds-v1",
-   "fingerprint": "3b84dab72d0b96e2",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-the-eustace-diamonds-v1",
-   "date": "2026-12-09T12:31:10Z",
-   "title": "Діаманти Юстаса",
-   "author": "Ентоні Троллоп",
-   "original": "Anthony Trollope. The Eustace Diamonds",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Сатира"
-   ],
-   "source": "https://standardebooks.org/ebooks/anthony-trollope/the-eustace-diamonds",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-eustace-diamonds-v1/anthony-trollope-the-eustace-diamonds.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "anthony-trollope-the-eustace-diamonds.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-eustace-diamonds-v1/anthony-trollope-the-eustace-diamonds.uk.epub",
-     "size": 1183384
-    },
-    {
-     "ext": "md",
-     "name": "anthony-trollope-the-eustace-diamonds.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-eustace-diamonds-v1/anthony-trollope-the-eustace-diamonds.uk.md",
-     "size": 2450265
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Леді Юстес, більш відома як Ліззі, дуже вродлива, дуже розумна і дуже багата. При ближчому розгляді виявляється, що вона також є «бридкою, низькою, підступною, нечесною, негідною маленькою мерзотницею». Її розрахований шлюб із заможним, але хворобливим молодим баронетом приніс їй багатство, якого вона прагнула, зокрема розкішне діамантове намисто, яке вона носила в дні перед смертю чоловіка. Після його смерті адвокат маєтку сповнений рішучості повернути його як родинну реліквію. Молода вдова так само сповнена рішучості залишити його собі.",
-    "Але так само, як Ліззі прагнула безтурботного життя, одружившись із багатим чоловіком, так і є ті, хто вбачає в леді Юстес свою можливість набути багатства разом із прекрасною вдовою. Враховуючи невпинні, навіть жорстокі, юридичні сили, з якими вона стикається щодо діамантів, Ліззі також усвідомлює вигоду, яку вона отримала б, маючи чоловіка, який би її підтримував. Але кого ж обрати? Нудного лорда Фоуна, який принесе титул? Свого кузена і довірену особу, Френка Ґрейстока, члена парламенту, але обтяженого боргами? Чи галантного, але сумнівного лорда Джорджа де Брюса Каррутерса? Чи, можливо, нікого з них!",
-    "Життя Ліззі, сповнене брехні та розрахунків, знаходить відголоски та відображення в сюжетних лініях роману. Вона потрапляє в сумнівне та підступне товариство, до якого входять відчайдушно невідповідна пара, яку штовхають до потенційно катастрофічного шлюбу. Тим часом любовне життя її подруги дитинства, непримітної, бідної та чистої Люсі Морріс, здається повною протилежністю власному життю Ліззі.",
-    "Ентоні Троллоп відчував справжню амбівалентність щодо зростаючого інтересу до детективних романів, чия популярність стрімко зростала, коли він сідав писати «Діаманти леді Юстес». Щойно було опубліковано «Місячний камінь» Вілкі Коллінза, який мав величезний успіх і започаткував жанр детективного роману. Троллоп не хотів мати з цим нічого спільного і не приховував від читачів жодних таємниць. Той факт, що «Діаманти леді Юстес» зберігають відчуття драми та інтриги, незважаючи на відверту розповідь Троллопа, є свідченням його майстерності як оповідача.",
-    "Також є ознаки того, що Троллоп планує подальший розвиток своєї серії про Паллісерів, третім романом якої є «Діаманти леді Юстес». Політичне життя не відсутнє, але воно цілком підпорядковане подіям, що вирують навколо Ліззі та її супутників. Наприкінці роману Троллоп підморгує своїм читачам, повідомляючи нам, що ми ще не бачили Ліззі Юстес востаннє."
-   ],
-   "description_lang": "uk"
-  },
-  {
    "id": "aristophanes-the-birds-the-athenian-society",
    "version": 1,
    "tag": "aristophanes-the-birds-the-athenian-society-v1",
@@ -43535,96 +43487,6 @@
    "description": [
     "«День за днем», написана преподобним Арчібальдом Александром у 1916 році, — це християнський збірник духовних роздумів, створений на тлі Першої світової війни. Ця збірка щоденних медитацій, написана пастором, заглиблюється в теми віри, моралі та духовного самоаналізу. Книга, присвячена адміралу Великого флоту Великої Британії, відображає воєнний контекст її створення.",
     "Зосереджуючись на вічних духовних істинах і викликах Першої світової війни, книга порушує моральні дилеми, з якими стикалися люди в цей період. «День за днем» також є історичним документом, що дає читачам змогу зазирнути в моральну та духовну атмосферу епохи Першої світової війни, пропонуючи розраду та можливість для роздумів серед буремних часів."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "apollonius-of-rhodes-the-argonautica-arthur-s-wa",
-   "version": 1,
-   "tag": "apollonius-of-rhodes-the-argonautica-arthur-s-wa-v1",
-   "fingerprint": "9402f14efecce71f",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/apollonius-of-rhodes-the-argonautica-arthur-s-wa-v1",
-   "date": "2026-12-09T10:16:01Z",
-   "title": "Аргонавтика",
-   "author": "Аполлоній Родоський",
-   "original": "Apollonius of Rhodes. The Argonautica",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Поезія"
-   ],
-   "source": "https://standardebooks.org/ebooks/apollonius-of-rhodes/the-argonautica/arthur-s-way",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/apollonius-of-rhodes-the-argonautica-arthur-s-wa-v1/apollonius-of-rhodes-the-argonautica-arthur-s-wa.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "apollonius-of-rhodes-the-argonautica-arthur-s-wa.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/apollonius-of-rhodes-the-argonautica-arthur-s-wa-v1/apollonius-of-rhodes-the-argonautica-arthur-s-wa.uk.epub",
-     "size": 767514
-    },
-    {
-     "ext": "md",
-     "name": "apollonius-of-rhodes-the-argonautica-arthur-s-wa.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/apollonius-of-rhodes-the-argonautica-arthur-s-wa-v1/apollonius-of-rhodes-the-argonautica-arthur-s-wa.uk.md",
-     "size": 646406
-    }
-   ],
-   "versions": 1,
-   "verse": true,
-   "review": true,
-   "description": [
-    "«Аргонавтика» — епічна міфічна поема Аполлонія Родоського. Міф розповідає про те, як Ясон і його команда аргонавтів пливуть до Колхіди, на край світу, щоб здобути Золоте руно. Вони стикаються з багатьма небезпеками та просять грецьких богів допомогти їм на цьому шляху. Ці боги змушують Медею, дочку царя Колхіди, закохатися в Ясона, щоб вона була зобов’язана допомогти йому здобути руно. Подорож веде команду через Геллеспонт до Чорного моря, а потім знову назустріч подальшим пригодам у Середземномор’ї. Хоча персонажі вже були відомі давній публіці, це перша відома праця, яка розповідає цю конкретну історію в повному обсязі.",
-    "Це видання перекладено англійським віршем з давньогрецької Артуром С. Веєм. У своєму епілозі Вей зазначає, що ця поема, написана в третьому столітті до нашої ери, є єдиним великим епосом між Гомером і Вергілієм. Коли Аполлоній писав цю історію, літературна еліта Александрії вважала, що епоха епічної поезії минула, і писати можна було лише короткі, ретельно відшліфовані твори, — безумовно, не варто було намагатися покращити чи розширити Гомера. Проте ця праця стала добре відомою в античному світі та надихнула пізніших латинських авторів."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "anthony-trollope-the-claverings",
-   "version": 1,
-   "tag": "anthony-trollope-the-claverings-v1",
-   "fingerprint": "8cc337719a464930",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-the-claverings-v1",
-   "date": "2026-12-09T08:15:52Z",
-   "title": "Клаверінги",
-   "author": "Ентоні Троллоп",
-   "original": "Anthony Trollope. The Claverings",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Любовний роман"
-   ],
-   "source": "https://standardebooks.org/ebooks/anthony-trollope/the-claverings",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-claverings-v1/anthony-trollope-the-claverings.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "anthony-trollope-the-claverings.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-claverings-v1/anthony-trollope-the-claverings.uk.epub",
-     "size": 1123609
-    },
-    {
-     "ext": "md",
-     "name": "anthony-trollope-the-claverings.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-claverings-v1/anthony-trollope-the-claverings.uk.md",
-     "size": 1830112
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Гаррі Клеверінг — здібний, амбітний і привабливий молодий чоловік, син сільського вікарія та кузен баронета. Його кохання до вродливої невістки баронета спочатку зустрічає взаємність, але потім зазнає відмови, оскільки її власні амбіції схиляють її до шлюбу з багатим, але особисто неприємним графом. Гаррі зализує рани й намагається зробити власну кар’єру, навчаючись на інженера-будівельника.",
-    "Перебуваючи в домі своїх нових покровителів, він зустрічає доньку керівника своєї фірми, між ними спалахує нове кохання, і вони заручаються. Але граф помирає, і вдова, перше кохання Гаррі, тепер вільна — і також багата. Не знаючи про його нову прихильність, вона звертається по допомогу до Гаррі, розмірковуючи, чи можна відродити іскру між ними. Тепер з’ясовується, що Гаррі також «легковажний, марнославний, легко піддається впливу і майже так само легко схиляється до зла, як і до добра».",
-    "Як і в романі Троллопа «Фінеас Фінн», «Клеверінги» містять сильних і повноцінних жіночих персонажів. Леді Джулія Онгар — найяскравіший приклад тут, здавалося б, меркантильна фатальна жінка, чиї суперечливі вибори, надії та духовні вагання настільки гостро зображені, що не дозволяють їй бути просто стереотипною хижачкою.",
-    "Написаний між останніми двома книгами про Барчестер, «Клеверінги» є одним із небагатьох інших творів Троллопа, дія яких відбувається в Барсетширі. Місце дії тут залишається тонким штрихом: священник, батько Гаррі, роздратований єпископом Прауді, сумнозвісним прелатом пізніших романів про Барчестер.",
-    "Дослідник творчості Троллопа Майкл Седлер об’єднав «Клеверінгів», разом із «Доктором Торном» і «Сером Гаррі Готспуром з Гамблтуейта», як «три бездоганні книги» Троллопа. Про самі «Клеверінги» він зауважив, що вони «задумані так само впевнено, як і будь-яка інша книга [Троллопа]», відзначені «якостями безпомилкової тонкості», особливо в численних і різноманітних гострих соціальних спостереженнях, які вона містить, — від найінтимніших і найінтенсивніших приватних драм до більш незручних і навіть кумедних публічних зустрічей. Як і багато інших книг Троллопа, «Клеверінги» «не тільки читабельні, а й незмінно перечитувані»."
    ],
    "description_lang": "uk"
   }
