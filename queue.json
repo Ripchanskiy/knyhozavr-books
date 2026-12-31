@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "willa-cather-one-of-ours",
-   "title": "One of Ours",
-   "author": "Willa Cather",
-   "percent": 99
-  },
-  {
    "id": "willa-cather-the-song-of-the-lark",
    "title": "The Song of the Lark",
    "author": "Willa Cather",
-   "percent": 59
+   "percent": 61
   },
   {
    "id": "william-congreve-the-way-of-the-world",
    "title": "The Way of the World",
    "author": "William Congreve",
-   "percent": 48
+   "percent": 52
   },
   {
    "id": "william-dean-howells-a-hazard-of-new-fortunes",
    "title": "A Hazard of New Fortunes",
    "author": "William Dean Howells",
+   "percent": 2
+  },
+  {
+   "id": "william-dean-howells-indian-summer",
+   "title": "Indian Summer",
+   "author": "William Dean Howells",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "william-dean-howells-indian-summer",
-   "title": "Indian Summer",
-   "author": "William Dean Howells"
-  },
   {
    "id": "william-dean-howells-the-rise-of-silas-lapham",
    "title": "The Rise of Silas Lapham",
@@ -177,8 +172,13 @@
    "id": "zitkala-sa-old-indian-legends",
    "title": "Old Indian Legends",
    "author": "Zitkála-Šá"
+  },
+  {
+   "id": "zofia-nalkowska-women-michael-henry-dziewicki",
+   "title": "Women",
+   "author": "Zofia Nałkowska"
   }
  ],
- "waiting": 31,
- "generated_at": "2026-12-31T12:20:16+00:00"
+ "waiting": 30,
+ "generated_at": "2026-12-31T12:22:31+00:00"
 }
