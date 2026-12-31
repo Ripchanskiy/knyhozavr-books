@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "william-dean-howells-the-rise-of-silas-lapham",
-   "title": "The Rise of Silas Lapham",
-   "author": "William Dean Howells",
-   "percent": 83
-  },
-  {
    "id": "william-faulkner-soldiers-pay",
    "title": "Soldiers’ Pay",
    "author": "William Faulkner",
-   "percent": 29
+   "percent": 48
   },
   {
    "id": "william-gerhardie-futility",
    "title": "Futility",
    "author": "William Gerhardie",
-   "percent": 41
+   "percent": 77
   },
   {
    "id": "william-hazlitt-table-talk",
    "title": "Table-Talk",
    "author": "William Hazlitt",
+   "percent": 38
+  },
+  {
+   "id": "william-hope-hodgson-the-house-on-the-borderland",
+   "title": "The House on the Borderland",
+   "author": "William Hope Hodgson",
    "percent": 2
   }
  ],
  "next": [
-  {
-   "id": "william-hope-hodgson-the-house-on-the-borderland",
-   "title": "The House on the Borderland",
-   "author": "William Hope Hodgson"
-  },
   {
    "id": "william-james-a-pluralistic-universe",
    "title": "A Pluralistic Universe",
@@ -154,6 +149,6 @@
    "author": "Zofia Nałkowska"
   }
  ],
- "waiting": 25,
- "generated_at": "2026-12-31T15:08:59+00:00"
+ "waiting": 24,
+ "generated_at": "2026-12-31T15:39:00+00:00"
 }
