@@ -8935,5 +8935,14 @@
   "rel": "upton-sinclair/oil",
   "review": true,
   "tag": "upton-sinclair-oil-v1"
+ },
+ "upton-sinclair-the-jungle": {
+  "bytes": 3326832,
+  "chapters": 32,
+  "date": "2026-12-31",
+  "fingerprint": "24cf005fde7086e5",
+  "rel": "upton-sinclair/the-jungle",
+  "review": true,
+  "tag": "upton-sinclair-the-jungle-v1"
  }
 }
