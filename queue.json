@@ -6,33 +6,28 @@
    "id": "william-faulkner-soldiers-pay",
    "title": "Soldiers’ Pay",
    "author": "William Faulkner",
-   "percent": 75
-  },
-  {
-   "id": "william-hazlitt-table-talk",
-   "title": "Table-Talk",
-   "author": "William Hazlitt",
-   "percent": 92
+   "percent": 79
   },
   {
    "id": "william-james-a-pluralistic-universe",
    "title": "A Pluralistic Universe",
    "author": "William James",
-   "percent": 60
+   "percent": 75
   },
   {
    "id": "william-james-pragmatism",
    "title": "Pragmatism",
    "author": "William James",
-   "percent": 4
-  }
- ],
- "next": [
+   "percent": 24
+  },
   {
    "id": "william-makepeace-thackeray-the-history-of-henry",
    "title": "The History of Henry Esmond",
-   "author": "William Makepeace Thackeray"
-  },
+   "author": "William Makepeace Thackeray",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "william-makepeace-thackeray-the-luck-of-barry-ly",
    "title": "The Luck of Barry Lyndon",
@@ -139,6 +134,6 @@
    "author": "Zofia Nałkowska"
   }
  ],
- "waiting": 22,
- "generated_at": "2026-12-31T16:22:02+00:00"
+ "waiting": 21,
+ "generated_at": "2026-12-31T16:28:03+00:00"
 }
