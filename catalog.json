@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T04:26:35+00:00",
+ "generated_at": "2026-12-31T05:14:17+00:00",
  "books": [
+  {
+   "id": "w-e-b-du-bois-the-quest-of-the-silver-fleece",
+   "version": 1,
+   "tag": "w-e-b-du-bois-the-quest-of-the-silver-fleece-v1",
+   "fingerprint": "692fd147ad7d0f34",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/w-e-b-du-bois-the-quest-of-the-silver-fleece-v1",
+   "date": "2026-12-31T05:14:17Z",
+   "title": "У пошуках срібного руна",
+   "author": "В. Е. Б. Дюбуа",
+   "original": "W. E. B. Du Bois. The Quest of the Silver Fleece",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/w-e-b-du-bois/the-quest-of-the-silver-fleece",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/w-e-b-du-bois-the-quest-of-the-silver-fleece-v1/w-e-b-du-bois-the-quest-of-the-silver-fleece.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "w-e-b-du-bois-the-quest-of-the-silver-fleece.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/w-e-b-du-bois-the-quest-of-the-silver-fleece-v1/w-e-b-du-bois-the-quest-of-the-silver-fleece.uk.epub",
+     "size": 1068300
+    },
+    {
+     "ext": "md",
+     "name": "w-e-b-du-bois-the-quest-of-the-silver-fleece.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/w-e-b-du-bois-the-quest-of-the-silver-fleece-v1/w-e-b-du-bois-the-quest-of-the-silver-fleece.uk.md",
+     "size": 1117816
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У післяреконструкційній Алабамі, серед «сріблястого руна» бавовняних полів, школа для чорношкірих дітей приваблює учнів, охочих до знань (але часто неспроможних сплатити за навчання), — і викликає ворожість плантаторів, які прагнуть зберегти свій статус і владу. Серед учнів — Блес Олвін, амбітний і розумний хлопчик з Джорджії, та Зора, незалежна й загадкова чорношкіра дівчина з прилеглого болота. Історія розповідає про зусилля Блеса та Зори допомогти іншим представникам робітничого класу, надаючи їм освітні та економічні можливості, які тримають їх у бідності: Блес — працюючи в політичній системі, а Зора — створюючи колектив, який намагається обійти цю систему.",
+    "«Пошуки срібного руна», перший роман В. Е. Б. Дюбуа, у літературній формі відтворює багато тем і ідей з його раннього соціологічного шедевра «Душі чорношкірих людей». Показово, що Дюбуа там передбачає цю книгу, кажучи: «безсумнівно, можна скласти досить вдалу й не надуману аналогію між чаклунством і драконячими зубами, кров’ю та озброєними людьми, між давніми та сучасними пошуками золотого руна» — між нескінченною низкою випробувань, які долає Ясон, і нескінченною низкою економічних перешкод, які чорношкірі орендарі повинні подолати, щоб досягти економічної безпеки та соціальної рівності. «Пошуки срібного руна» таким чином яскраво зображують взаємопов’язані освітні, соціально-економічні та політичні бар’єри на глибокому Півдні в післяреконструкційну епоху, а також «Завісу», що розділяє раси, і зрештою пропонує переконливе бачення важливості громади та освіти для подолання «негритянської проблеми»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "w-h-davies-the-autobiography-of-a-super-tramp",
    "version": 1,
@@ -43442,50 +43485,6 @@
    "description": [
     "Двоє ледарів у Лондоні тиняються вулицями, коли підбирають монету, яку впустив чоловік, що втікає. Вони постійно зустрічають трьох осіб, щоразу в іншому вигляді, які розповідають жахливі історії. Здається, вони шукають чоловіка в окулярах, який шкодує, що працював із ними, і втік із цінною монетою…",
     "Цей роман є класикою готичного жаху і має форму епізодичного роману, де кожен розділ містить історію, розказану одним із трьох самозванців. Він містить «Роман про чорну печатку» та «Роман про білий порошок» — популярні історії, які широко публікувалися в антологіях."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "arthur-b-reeve-craig-kennedy-stories",
-   "version": 1,
-   "tag": "arthur-b-reeve-craig-kennedy-stories-v1",
-   "fingerprint": "d872ac10327800cf",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arthur-b-reeve-craig-kennedy-stories-v1",
-   "date": "2026-12-09T14:49:12Z",
-   "title": "Оповідання про Крейга Кеннеді",
-   "author": "Артур Б. Рів",
-   "original": "Arthur B. Reeve. Craig Kennedy Stories",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Детектив"
-   ],
-   "source": "https://standardebooks.org/ebooks/arthur-b-reeve/craig-kennedy-stories",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-b-reeve-craig-kennedy-stories-v1/arthur-b-reeve-craig-kennedy-stories.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "arthur-b-reeve-craig-kennedy-stories.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-b-reeve-craig-kennedy-stories-v1/arthur-b-reeve-craig-kennedy-stories.uk.epub",
-     "size": 578286
-    },
-    {
-     "ext": "md",
-     "name": "arthur-b-reeve-craig-kennedy-stories.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-b-reeve-craig-kennedy-stories-v1/arthur-b-reeve-craig-kennedy-stories.uk.md",
-     "size": 864625
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Крейґ Кеннеді — не просто надзвичайно розумний хімік і науковець, він ще й приватний детектив, який використовує свою підготовку та лабораторію, повну передових пристроїв, щоб розкривати злочини.",
-    "Як і його попередник, Шерлок Холмс, історії Кеннеді розповідає його вірний помічник — репортер газети Волтер Джеймсон. Разом вони подорожують Нью-Йорком і світом, щоб за допомогою сили науки й технологій розкривати справи, які ставлять у глухий кут місцеву поліцію.",
-    "Кеннеді був дуже популярним персонажем, який з’являвся більш ніж у 150 оповіданнях, опублікованих між 1910 і 1935 роками, багато з яких згодом були перероблені на романи або тематичні збірки."
    ],
    "description_lang": "uk"
   }
