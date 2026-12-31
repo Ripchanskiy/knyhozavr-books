@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T23:08:37+00:00",
+ "generated_at": "2026-12-31T23:09:44+00:00",
  "books": [
+  {
+   "id": "william-faulkner-soldiers-pay",
+   "version": 1,
+   "tag": "william-faulkner-soldiers-pay-v1",
+   "fingerprint": "6c061e37ad32f42a",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/william-faulkner-soldiers-pay-v1",
+   "date": "2026-12-31T23:09:43Z",
+   "title": "Плата солдатам",
+   "author": "Вільям Фолкнер",
+   "original": "William Faulkner. Soldiers’ Pay",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/william-faulkner/soldiers-pay",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-faulkner-soldiers-pay-v1/william-faulkner-soldiers-pay.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "william-faulkner-soldiers-pay.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-faulkner-soldiers-pay-v1/william-faulkner-soldiers-pay.uk.epub",
+     "size": 758539
+    },
+    {
+     "ext": "md",
+     "name": "william-faulkner-soldiers-pay.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-faulkner-soldiers-pay-v1/william-faulkner-soldiers-pay.uk.md",
+     "size": 905599
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Оплата солдатам» — перший опублікований роман Вільяма Фолкнера. Він починається з подорожі потягом, під час якої двоє американських солдатів, Джо Ґілліґан і Джуліан Лоу, повертаються з Першої світової війни. Вони зустрічають понівеченого, млявого та замкнутого в собі льотчика-винищувача Дональда Магона, якого його родина вважала загиблим. Роман продовжує зосереджуватися на Магоні та його повільному занепаді, а також на різних романтичних ускладненнях, що виникають після його повернення додому.",
+    "Натхнення для цього роману Фолкнер черпав з власного досвіду Першої світової війни. Навесні 1918 року він переїхав зі свого рідного міста Оксфорда, штат Міссісіпі, до Єля і працював бухгалтером, поки не зустрів канадського пілота Королівських військово-повітряних сил, який заохотив його вступити до ВПС. Потім він поїхав до Торонто, прикидався британцем (навіть вдавав британський акцент і підробляв листи від британських офіцерів та вигаданого пастора), і вступив до ВПС, сподіваючись стати героєм. Але війна закінчилася, перш ніж він зміг завершити навчання на пілота, і, як Джуліан Лоу, він ніколи не бачив справжніх бойових дій. Повернувшись до Міссісіпі, він почав вигадувати різні героїчні історії про свій час у військово-повітряних силах (як-от ледь не загинув в авіакатастрофі зі зламаними ногами та металевими пластинами під шкірою) і гордо ходив по Оксфорду у своїй формі.",
+    "Фолкнера заохотив написати «Оплату солдатам» його близький друг і колега-письменник Шервуд Андерсон, з яким Фолкнер познайомився в Новому Орлеані. Андерсон писав у своїх мемуарах, що він «особисто пішов до Гораса Ліверайте» — «Оплату солдатам» спочатку видало видавництво Boni & Liveright, — «щоб заступитися за цю книгу».",
+    "Хоча на час публікації роман не мав комерційного успіху, подальша слава Фолкнера забезпечила йому довготривалий успіх."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "tom-godwin-the-survivors",
    "version": 1,
