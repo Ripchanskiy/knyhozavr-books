@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T15:08:37+00:00",
+ "generated_at": "2026-12-31T15:38:40+00:00",
  "books": [
+  {
+   "id": "william-dean-howells-the-rise-of-silas-lapham",
+   "version": 1,
+   "tag": "william-dean-howells-the-rise-of-silas-lapham-v1",
+   "fingerprint": "7aeeb0134a5ab7b5",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/william-dean-howells-the-rise-of-silas-lapham-v1",
+   "date": "2026-12-31T15:38:40Z",
+   "title": "Злет Сайласа Лепема",
+   "author": "Вільям Дін Говеллс",
+   "original": "William Dean Howells. The Rise of Silas Lapham",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/william-dean-howells/the-rise-of-silas-lapham",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-dean-howells-the-rise-of-silas-lapham-v1/william-dean-howells-the-rise-of-silas-lapham.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "william-dean-howells-the-rise-of-silas-lapham.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-dean-howells-the-rise-of-silas-lapham-v1/william-dean-howells-the-rise-of-silas-lapham.uk.epub",
+     "size": 920206
+    },
+    {
+     "ext": "md",
+     "name": "william-dean-howells-the-rise-of-silas-lapham.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-dean-howells-the-rise-of-silas-lapham-v1/william-dean-howells-the-rise-of-silas-lapham.uk.md",
+     "size": 1201138
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Довговічна фарба Сайласа Лепема, виготовлена з мінералів, знайдених на фермі його родини у Вермонті, допомогла йому стати мільйонером, як і наполеглива праця, амбіції та діловий хист. Тепер, коли він досяг пізнього середнього віку, він має успіх. Газета пише про нього в серії «Солідні люди Бостона», його родина влітку їздить на морські курорти, син аристократичного роду Кові приєднався до його фірми, його доньки пробилися у вище товариство 1880-х років, і він навіть будує розкішний будинок у новомодному Бек-Беї.",
+    "Але все це надто добре, щоб тривати. Незабаром Лепемам доведеться мати справу з давно тліючими спокусами, що виникли через безжальне рішення, прийняте, коли його компанія тільки-но починала розвиватися. Чи зможуть вони уникнути падіння?",
+    "У 1885 році, коли було опубліковано «Злет Сайласа Лепема», Вільям Дін Говеллс перебував у розквіті власної кар’єри. Цей роман залишається його найвідомішим твором, що зберіг свою популярність значною мірою завдяки зображенню людини, яка сама себе зробила, та проблем, що приходять із успіхом і конкуренцією."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "william-dean-howells-a-hazard-of-new-fortunes",
    "version": 1,
@@ -42120,50 +42164,6 @@
     "Зацікавленість Ентоні Троллопа церковними справами найвідоміше пов’язана з його «Хроніками Барсетширу». Хоча церковне середовище в тих книгах є помітним, проблеми, що виникають, здебільшого мають соціальний характер, тоді як у «Вікарії з Буллгемптона» конфлікти та суперечки є більш відверто моральними й теологічними. Як слід оцінювати моральний статус дітей мірошника, що збилися з пуття? Чи правильно чинити тиск на молоду жінку, щоб вона вийшла заміж проти своєї волі та кращого судження? Чи справді «широкі церковні» погляди вікарія схиляють його до пошуку миру з місцевим дисидентським священником, чи радше його ворожнеча з місцевим маркізом, який подарував їм нову каплицю?",
     "Незвично, але Троллоп надає передмову до цього роману, вважаючи, що його трактування сюжетної лінії «занепалої жінки» — навколо Керрі Бреттл, дочки цілком «язичницького», але доброчесного мірошника — може бути розкритиковане за надмірну симпатію. З цієї причини роман став асоціюватися з цим тропом, хоча Троллоп визнає у своїй автобіографії, що Керрі насправді була відносно другорядною героїнею.",
     "Як любить повторювати Френк Фенвік, проте, «нелегко виправити криві речі». Та він, здається, не може втриматися від того, щоб знову й знову це робити. Через різноманітні сюжетні лінії Троллоп вплітає свою характерну психологічну проникливість, порушуючи теми вірності та лицемірства, постійності в коханні, прощення та його відсутності. Як зауважив Майкл Седлер, «Вікарій з Буллгемптона» «має незаперечне право на тривалу славу» і показує, що Троллоп, «який у багатьох відношеннях є агресивно продуктом своєї епохи, все ж може, у психологічних судженнях, передбачити стандарти іншого, пізнішого періоду»."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "anthony-trollope-the-small-house-at-allington",
-   "version": 1,
-   "tag": "anthony-trollope-the-small-house-at-allington-v1",
-   "fingerprint": "f3ec0dac2e29508e",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-the-small-house-at-allington-v1",
-   "date": "2026-12-11T02:36:48Z",
-   "title": "Маленький будинок в Олінгтоні",
-   "author": "Ентоні Троллоп",
-   "original": "Anthony Trollope. The Small House at Allington",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Художня проза"
-   ],
-   "source": "https://standardebooks.org/ebooks/anthony-trollope/the-small-house-at-allington",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-small-house-at-allington-v1/anthony-trollope-the-small-house-at-allington.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "anthony-trollope-the-small-house-at-allington.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-small-house-at-allington-v1/anthony-trollope-the-small-house-at-allington.uk.epub",
-     "size": 1156368
-    },
-    {
-     "ext": "md",
-     "name": "anthony-trollope-the-small-house-at-allington.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-the-small-house-at-allington-v1/anthony-trollope-the-small-house-at-allington.uk.md",
-     "size": 2266646
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Маленький будинок в Олінгтоні вперше друкувався частинами в журналі «Корнгіл» з липня по грудень 1862 року. Це п’ята книга в серії Троллопа «Хроніки Барсетширу», дія якої здебільшого відбувається в цій вигаданій англійській місцевості. У ній з’являються деякі персонажі з попередніх книг, хоча й у дуже незначних ролях. Її також можна вважати першою з серії Троллопа про Паллізерів, оскільки вона знайомить читача з Плантагенетом Паллізером як спадкоємцем герцога Омініума.",
-    "Проте основна історія розповідає про мешканців Маленького будинку в маєтку Олінгтон. Маленький будинок колись був удовиною садибою маєтку (житлом, де могла мешкати вдова сквайра, подалі від Великого будинку). Тепер там живе Мері Дейл, вдова брата сквайра, та її дві доньки, Ізабелла (Белл) і Ліліан (Лілі). Головна увага роману зосереджена на Лілі Дейл, до якої залицяється Адольфус Кросбі, друг племінника сквайра. За кілька тижнів Лілі глибоко закохується в Кросбі, який швидко робить їй пропозицію і отримує згоду. Однак через кілька тижнів, відвідуючи замок Курсі, Кросбі вирішує, що союз із донькою графа Александріною був би набагато вигіднішим із соціальної та фінансової точки зору. Не поговоривши з Лілі, він раптово змінює свої плани та просить Александріну вийти за нього заміж. Цей зрадницький вчинок стає для Лілі та її родини нищівним ударом.",
-    "Цей роман, як і інші книги серії «Хроніки Барсетширу», у 1990-х роках було екранізовано у вигляді радіовистави для Радіо 4 у Великій Британії. Британський прем’єр-міністр Джон Мейджор у 1990-х роках заявив, що «Маленький будинок в Олінгтоні» — його улюблена книга."
    ],
    "description_lang": "uk"
   },
