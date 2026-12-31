@@ -80,15 +80,6 @@
   "review": true,
   "tag": "apsley-cherry-garrard-the-worst-journey-in-the-w-v1"
  },
- "aristophanes-the-birds-the-athenian-society": {
-  "bytes": 459386,
-  "chapters": 3,
-  "date": "2026-12-09",
-  "fingerprint": "4b7bdc8727969069",
-  "rel": "aristophanes/the-birds",
-  "review": true,
-  "tag": "aristophanes-the-birds-the-athenian-society-v1"
- },
  "arnold-bennett-anna-of-the-five-towns": {
   "bytes": 1740763,
   "chapters": 15,
@@ -8908,6 +8899,15 @@
   "rel": "virginia-woolf/jacobs-room",
   "review": true,
   "tag": "virginia-woolf-jacobs-room-v1"
+ },
+ "virginia-woolf-night-and-day": {
+  "bytes": 3842241,
+  "chapters": 34,
+  "date": "2026-12-31",
+  "fingerprint": "d4253a40d218c8d0",
+  "rel": "virginia-woolf/night-and-day",
+  "review": true,
+  "tag": "virginia-woolf-night-and-day-v1"
  },
  "virginia-woolf-the-voyage-out": {
   "bytes": 3114829,
