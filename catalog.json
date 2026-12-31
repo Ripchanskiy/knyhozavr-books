@@ -1,7 +1,53 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T01:02:21+00:00",
+ "generated_at": "2026-12-31T01:12:09+00:00",
  "books": [
+  {
+   "id": "ulysses-s-grant-personal-memoirs-of-ulysses-s-gr",
+   "version": 1,
+   "tag": "ulysses-s-grant-personal-memoirs-of-ulysses-s-gr-v1",
+   "fingerprint": "8f957b1b44acd4d9",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/ulysses-s-grant-personal-memoirs-of-ulysses-s-gr-v1",
+   "date": "2026-12-31T01:12:08Z",
+   "title": "Особисті мемуари Улісса С. Ґранта",
+   "author": "Улісс С. Ґрант",
+   "original": "Ulysses S. Grant. Personal Memoirs of Ulysses S. Grant",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/ulysses-s-grant/personal-memoirs-of-ulysses-s-grant",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ulysses-s-grant-personal-memoirs-of-ulysses-s-gr-v1/ulysses-s-grant-personal-memoirs-of-ulysses-s-gr.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "ulysses-s-grant-personal-memoirs-of-ulysses-s-gr.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ulysses-s-grant-personal-memoirs-of-ulysses-s-gr-v1/ulysses-s-grant-personal-memoirs-of-ulysses-s-gr.uk.epub",
+     "size": 30888039
+    },
+    {
+     "ext": "md",
+     "name": "ulysses-s-grant-personal-memoirs-of-ulysses-s-gr.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/ulysses-s-grant-personal-memoirs-of-ulysses-s-gr-v1/ulysses-s-grant-personal-memoirs-of-ulysses-s-gr.uk.md",
+     "size": 2751822
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Особисті мемуари Улісса Сімпсона Ґранта – американська класика. У них Ґрант, найздібніший генерал Громадянської війни, розповідає історію свого життя та досвіду, охоплюючи своє народження, ранню юність, військову підготовку у Вест-Пойнті, його участь як лейтенанта в Мексиканській війні 1847–48 років, і, звісно, його роль у Громадянській війні 1861–65 років, під час якої він піднявся до посади головнокомандувача північних сил. Після Мексиканської війни Ґрант залишив військову службу і став, по суті, невдалим крамарем. Знову вступивши до війська на початку Громадянської війни, він досяг своєї найвищої посади виключно завдяки власним заслугам, проявивши себе як вправний стратег і майстер логістики.",
+    "Чим вирізняються «Особисті мемуари» Ґранта і роблять їх очевидним кандидатом на те, щоб вважатися частиною американської літератури, так це висока якість і захопливість письма, до якого Ґрант, безсумнівно, мав хист. Хоча він надзвичайно детально описує військові пересування та перипетії Громадянської війни, книга сповнена цікавинок і в деяких місцях настільки захоплива, як і роман.",
+    "Звісно, Ґрант розповідає лише свою частину історії та з перспективи зрештою переможних сил; але його людяність проявляється у повазі, яку він виявляє до тих, хто був по інший бік, і у визнанні їхніх страждань, незважаючи на його чітке засудження їхньої справи – збереження рабства. Він щедро віддає належне іншим на своєму боці, а там, де потрібне осудження, пом’якшує його розумінням характеру, походження та обставин цієї людини.",
+    "Після війни Ґрант обіймав посаду президента Сполучених Штатів протягом двох термінів, з 1869 по 1877 рік, але цей період не відображено в його мемуарах. Він почав писати книгу після виходу на пенсію і завершив її лише після тяжкої хвороби, незадовго до смерті від раку горла. Перше видання у двох томах було опубліковане Марком Твеном у 1885 році.",
+    "Це видання Standard Ebooks містить 43 карти, відтворені з видання «Мемуарів» 1895 року."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "upton-sinclair-king-coal",
    "version": 1,
