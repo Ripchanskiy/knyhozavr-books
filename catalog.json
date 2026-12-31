@@ -1,7 +1,134 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T22:06:25+00:00",
+ "generated_at": "2026-12-31T22:42:36+00:00",
  "books": [
+  {
+   "id": "zitkala-sa-old-indian-legends",
+   "version": 1,
+   "tag": "zitkala-sa-old-indian-legends-v1",
+   "fingerprint": "e7136a0c49c2c67f",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/zitkala-sa-old-indian-legends-v1",
+   "date": "2026-12-31T22:42:35Z",
+   "title": "Стародавні індіанські легенди",
+   "author": "Зіткала-Ша",
+   "original": "Zitkála-Šá. Old Indian Legends",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [],
+   "source": "https://standardebooks.org/ebooks/zitkala-sa/old-indian-legends",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/zitkala-sa-old-indian-legends-v1/zitkala-sa-old-indian-legends.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "zitkala-sa-old-indian-legends.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/zitkala-sa-old-indian-legends-v1/zitkala-sa-old-indian-legends.uk.epub",
+     "size": 440376
+    },
+    {
+     "ext": "md",
+     "name": "zitkala-sa-old-indian-legends.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/zitkala-sa-old-indian-legends-v1/zitkala-sa-old-indian-legends.uk.md",
+     "size": 183327
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Легенди давніх індіанців — це збірка дакотських легенд, переказаних у XIX — на початку XX століття дакотською авторкою Зіткалою-Ша. Збірку було укладено 1901 року, коли Зіткала-Ша повернулася до місця свого народження в резервації Янктон, щоб доглядати за матір’ю, після кількох років, проведених в асиміляційній системі шкіл-інтернатів для індіанців, спочатку як учениця, а потім як викладачка. Доглядаючи за матір’ю, вона зібрала традиційні оповіді від дакотських оповідачів, які були переказані англійською мовою для «Легенд давніх індіанців». Оповіді обертаються навколо різних духів і героїв дакотської міфології, особливо Іктомі, мінливого павука-трикстера."
+   ],
+   "description_lang": "uk"
+  },
+  {
+   "id": "zitkala-sa-american-indian-stories",
+   "version": 1,
+   "tag": "zitkala-sa-american-indian-stories-v1",
+   "fingerprint": "4190c539a884ec68",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/zitkala-sa-american-indian-stories-v1",
+   "date": "2026-12-31T22:37:22Z",
+   "title": "Американські індіанські історії",
+   "author": "Зіткала-Ша",
+   "original": "Zitkála-Šá. American Indian Stories",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/zitkala-sa/american-indian-stories",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/zitkala-sa-american-indian-stories-v1/zitkala-sa-american-indian-stories.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "zitkala-sa-american-indian-stories.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/zitkala-sa-american-indian-stories-v1/zitkala-sa-american-indian-stories.uk.epub",
+     "size": 470102
+    },
+    {
+     "ext": "md",
+     "name": "zitkala-sa-american-indian-stories.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/zitkala-sa-american-indian-stories-v1/zitkala-sa-american-indian-stories.uk.md",
+     "size": 316432
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Американські індіанські історії» – друга збірка оповідань авторки дакота Зіткали-Ша. На відміну від її попередньої збірки «Стародавні індіанські легенди», яка є збіркою традиційних легенд дакота, «Американські індіанські історії» – це збірка оповідань про сучасне життя дакота. Багато з них зосереджені на взаємодії та конфліктах між суспільством дакота і поселенців, особливо на викликах, які становить асиміляційна система шкіл-інтернатів для індіанців. Перші кілька оповідань (до «Чому я язичниця») мають автобіографічний характер, спираючись на власний досвід Зіткали-Ша як учениці, а потім і вчительки в школах-інтернатах. Її оповідання «М’якосердий сіу» про втрату культурної та релігійної ідентичності чоловіком сіу навіть було назване «сміттям» її роботодавцем у Карлайльській школі, Річардом Генрі Праттом (автором сумнозвісного гасла «вбий індіанця, врятуй людину»)."
+   ],
+   "description_lang": "uk"
+  },
+  {
+   "id": "xavier-de-maistre-short-fiction-various-translat",
+   "version": 1,
+   "tag": "xavier-de-maistre-short-fiction-various-translat-v1",
+   "fingerprint": "607d4ace4156d54c",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/xavier-de-maistre-short-fiction-various-translat-v1",
+   "date": "2026-12-31T22:18:47Z",
+   "title": "Коротка проза",
+   "author": "Ксав’є де Местр",
+   "original": "Xavier de Maistre. Short Fiction",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/xavier-de-maistre/short-fiction/various-translators",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/xavier-de-maistre-short-fiction-various-translat-v1/xavier-de-maistre-short-fiction-various-translat.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "xavier-de-maistre-short-fiction-various-translat.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/xavier-de-maistre-short-fiction-various-translat-v1/xavier-de-maistre-short-fiction-various-translat.uk.epub",
+     "size": 689644
+    },
+    {
+     "ext": "md",
+     "name": "xavier-de-maistre-short-fiction-various-translat.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/xavier-de-maistre-short-fiction-various-translat-v1/xavier-de-maistre-short-fiction-various-translat.uk.md",
+     "size": 682675
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Ксав’є де Местр жив переважно як військовий, воюючи у Франції та Росії на зламі 19-го століття. У 1790 році дуель, у якій він брав участь, призвела до його арешту в Турині; під час ув’язнення в крихітній кімнаті він написав свій найвідоміший твір «Подорож навколо моєї кімнати».",
+    "«Подорож» — це коротка історія, написана як пародія на популярні на той час розлогі описи подорожей. Він подає свої шість тижнів ув’язнення як довгу подорож невідомою країною своєї кімнати, відвідуючи меблі, картини на стіні і навіть вирушаючи на північний бік. Сам де Местр не дуже високо цінував цей твір, але після того, як його брат опублікував його в 1794 році, він швидко став успішним, згодом зажадавши продовження («Нічна подорож навколо моєї кімнати»), і викликавши алюзії у творах таких письменників, як Д. Г. Лоуренс, Вілкі Коллінз, Вільям Сомерсет Моем і Хорхе Луїс Борхес.",
+    "Решта його літературного доробку є скромною і складається виключно з коротких творів. «Каліка з міста Аоста» — це філософський діалог про боротьбу прокаженого, чиї дні, здається, сповнені нескінченного смутку; «В’язні Кавказу» — це вигадана розповідь про полоненого генерала та його вірного слугу, розгорнута на тлі багатого антуражу козацьких угруповань на Кавказі імперської Росії, що нагадує «Хаджи-Мурата» Толстого; а «Молодий сибіряк» — це правдива історія Прасков’ї Лопулової, бідної російської дівчини, яка вирушає в подорож, щоб отримати імператорське помилування для свого засланого батька.",
+    "Де Местр ніколи не прагнув літературної кар’єри, але його ретельно продуманий доробок зробив його знаменитим на всьому континенті."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "winston-churchill-savrola",
    "version": 1,
@@ -43485,49 +43612,6 @@
     "Коли Гардінг раптово помирає в 1923 році під час поїздки до Сан-Франциско, Кулідж, який відвідував родинний дім, опиняється присягнутим на посаду президента своїм батьком, при світлі лампи скромного сільського будинку. Його перший скорочений термін закінчується тим, що він стає популярним президентом, і, здобувши перемогу на виборах 1924 року, зрештою відмовляється балотуватися на другий повний термін, заявляючи, що «Якщо я візьму ще один термін, я буду в Білому домі до 1933 року… Десять років у Вашингтоні — це довше, ніж будь-хто інший мав,— занадто довго!»",
     "Ті, хто починає читати цю автобіографію, можуть очікувати, що вона зосередиться на часі, який Кулідж провів як найвпливовіша людина у світі, але сам Кулідж приділяє небагато слів обговоренню подій, що відбувалися під час його президентства, віддаючи перевагу розповідям про своє виховання та широкі погляди на уряд і характер. Проте він розповідає, як виглядає день із життя президента, — і, як можна було очікувати, звичайний день надзвичайно завантажений і ретельно розпланований.",
     "Попри свою стислість, автобіографія Куліджа розкриває образ вдумливого, розважливого чоловіка, який щиро дбав про своїх співвітчизників і вважав скромність та наполегливу працю двома найважливішими рисами, якими може володіти лідер."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "c-s-forester-payment-deferred",
-   "version": 1,
-   "tag": "c-s-forester-payment-deferred-v1",
-   "fingerprint": "1904cefcb9ac738d",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/c-s-forester-payment-deferred-v1",
-   "date": "2026-12-10T18:10:55Z",
-   "title": "Відтермінована оплата",
-   "author": "К. С. Форестер",
-   "original": "C. S. Forester. Payment Deferred",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Детектив"
-   ],
-   "source": "https://standardebooks.org/ebooks/c-s-forester/payment-deferred",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-s-forester-payment-deferred-v1/c-s-forester-payment-deferred.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "c-s-forester-payment-deferred.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-s-forester-payment-deferred-v1/c-s-forester-payment-deferred.uk.epub",
-     "size": 772628
-    },
-    {
-     "ext": "md",
-     "name": "c-s-forester-payment-deferred.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/c-s-forester-payment-deferred-v1/c-s-forester-payment-deferred.uk.md",
-     "size": 567802
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Вільям Марбл — марнотратний банкір, який живе в передмісті Лондона з дружиною та дітьми. Він ледь зводить кінці з кінцями, адже його дружина бездумно витрачає гроші, він дедалі більше захоплюється віскі, а незабаром треба буде платити за оренду. Але одного вечора до них завітав гість: Джеймс Медленд, племінник Вільяма з Австралії, приїхав повідомити про смерть у родині. Медленд дуже багатий і самотній тут, на іншому кінці світу, — і Марбл, відчайдушно потребуючи грошей, швидко вирішує, що мусить зробити неймовірне, аби покласти руку на товстий гаманець Медленда.",
-    "«Відстрочена оплата» — незвичний детективний роман у тому сенсі, що вбивство відбувається на самому початку, і немає жодної таємниці щодо того, хто його скоїв і чому. Натомість, наслідуючи «Серце-викривач», роман зосереджується на стані душі винного злочинця. Дедалі витонченіші спроби Марбла приховати свій злочин як від родини, так і від правоохоронних органів стають дослідженням того, якої шкоди може завдати провина людській психіці. Незабаром Марбл стає багатим понад необхідність, але його зацикленість на грошових проблемах швидко змінюється всепоглинаючою одержимістю значно, значно темнішою проблемою."
    ],
    "description_lang": "uk"
   }
