@@ -6,33 +6,28 @@
    "id": "wilkie-collins-man-and-wife",
    "title": "Man and Wife",
    "author": "Wilkie Collins",
-   "percent": 85
-  },
-  {
-   "id": "wilkie-collins-the-law-and-the-lady",
-   "title": "The Law and the Lady",
-   "author": "Wilkie Collins",
-   "percent": 97
+   "percent": 87
   },
   {
    "id": "willa-cather-my-antonia",
    "title": "My Ántonia",
    "author": "Willa Cather",
-   "percent": 6
+   "percent": 16
   },
   {
    "id": "willa-cather-o-pioneers",
    "title": "O Pioneers!",
    "author": "Willa Cather",
+   "percent": 13
+  },
+  {
+   "id": "willa-cather-one-of-ours",
+   "title": "One of Ours",
+   "author": "Willa Cather",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "willa-cather-one-of-ours",
-   "title": "One of Ours",
-   "author": "Willa Cather"
-  },
   {
    "id": "willa-cather-the-professors-house",
    "title": "The Professor’s House",
@@ -177,8 +172,13 @@
    "id": "winston-churchill-savrola",
    "title": "Savrola",
    "author": "Winston Churchill"
+  },
+  {
+   "id": "woodrow-wilson-the-new-freedom",
+   "title": "The New Freedom",
+   "author": "Woodrow Wilson"
   }
  ],
- "waiting": 38,
- "generated_at": "2026-12-31T10:23:02+00:00"
+ "waiting": 37,
+ "generated_at": "2026-12-31T10:28:50+00:00"
 }
