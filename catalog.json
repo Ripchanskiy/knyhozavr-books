@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T23:04:37+00:00",
+ "generated_at": "2026-12-31T23:08:37+00:00",
  "books": [
+  {
+   "id": "tom-godwin-the-survivors",
+   "version": 1,
+   "tag": "tom-godwin-the-survivors-v1",
+   "fingerprint": "02bad7e8d1fe21d3",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/tom-godwin-the-survivors-v1",
+   "date": "2026-12-31T23:08:36Z",
+   "title": "Ті, що вижили",
+   "author": "Том Ґодвін",
+   "original": "Tom Godwin. The Survivors",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Наукова фантастика"
+   ],
+   "source": "https://standardebooks.org/ebooks/tom-godwin/the-survivors",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/tom-godwin-the-survivors-v1/tom-godwin-the-survivors.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "tom-godwin-the-survivors.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/tom-godwin-the-survivors-v1/tom-godwin-the-survivors.uk.epub",
+     "size": 490675
+    },
+    {
+     "ext": "md",
+     "name": "tom-godwin-the-survivors.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/tom-godwin-the-survivors-v1/tom-godwin-the-survivors.uk.md",
+     "size": 523822
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Корабель «Сузір’я», що віз колоністів на планету Афіна, раптово зазнає нападу і захоплення гернами — інопланетною расою, яка щойно оголосила війну людству. Герни відвозять колоністів на Раґнарок — планету в подвійній зоряній системі, яку раніше визнали непридатною для життя через високу гравітацію, екстремальні сезонні цикли та небезпечну місцеву фауну. Герни залишають своїх заручників напризволяще, сподіваючись, що ті загинуть у суворих умовах планети. Тим часом люди прагнуть вижити попри все, сподіваючись колись помститися.",
+    "У 1957 році Том Ґодвін написав новелу «Занадто рано помирати», яку пізніше розширив до роману, що вийшов друком у 1958 році у видавництві Gnome Press під назвою «Ті, що вижили». У 1960 році його було перевидано видавництвом Pyramid Books під назвою «Космічна в’язниця»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "zitkala-sa-old-indian-legends",
    "version": 1,
