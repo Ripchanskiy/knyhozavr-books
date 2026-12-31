@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "w-e-b-du-bois-the-quest-of-the-silver-fleece",
-   "title": "The Quest of the Silver Fleece",
-   "author": "W. E. B. Du Bois",
-   "percent": 75
-  },
-  {
    "id": "w-h-hudson-the-purple-land",
    "title": "The Purple Land",
    "author": "W. H. Hudson",
-   "percent": 25
+   "percent": 85
   },
   {
    "id": "w-n-p-barbellion-the-journal-of-a-disappointed-m",
    "title": "The Journal of a Disappointed Man",
    "author": "W. N. P. Barbellion",
-   "percent": 15
+   "percent": 55
   },
   {
    "id": "w-r-burnett-little-caesar",
    "title": "Little Caesar",
    "author": "W. R. Burnett",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 36
+  },
   {
    "id": "washington-irving-the-sketchbook-of-geoffrey-cra",
    "title": "The Sketchbook of Geoffrey Crayon, Gent.",
-   "author": "Washington Irving"
-  },
+   "author": "Washington Irving",
+   "percent": 2
+  }
+ ],
+ "next": [
   {
    "id": "wilkie-collins-basil",
    "title": "Basil",
@@ -177,8 +172,13 @@
    "id": "william-morris-news-from-nowhere",
    "title": "News from Nowhere",
    "author": "William Morris"
+  },
+  {
+   "id": "william-morris-the-house-of-the-wolfings",
+   "title": "The House of the Wolfings",
+   "author": "William Morris"
   }
  ],
- "waiting": 49,
- "generated_at": "2026-12-31T04:26:53+00:00"
+ "waiting": 48,
+ "generated_at": "2026-12-31T05:14:41+00:00"
 }
