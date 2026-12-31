@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T10:22:43+00:00",
+ "generated_at": "2026-12-31T10:28:28+00:00",
  "books": [
+  {
+   "id": "wilkie-collins-the-law-and-the-lady",
+   "version": 1,
+   "tag": "wilkie-collins-the-law-and-the-lady-v1",
+   "fingerprint": "c03f83ee5b5bd858",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/wilkie-collins-the-law-and-the-lady-v1",
+   "date": "2026-12-31T10:28:28Z",
+   "title": "Закон і леді",
+   "author": "Вілкі Коллінз",
+   "original": "Wilkie Collins. The Law and the Lady",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Детектив"
+   ],
+   "source": "https://standardebooks.org/ebooks/wilkie-collins/the-law-and-the-lady",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/wilkie-collins-the-law-and-the-lady-v1/wilkie-collins-the-law-and-the-lady.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "wilkie-collins-the-law-and-the-lady.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/wilkie-collins-the-law-and-the-lady-v1/wilkie-collins-the-law-and-the-lady.uk.epub",
+     "size": 1060620
+    },
+    {
+     "ext": "md",
+     "name": "wilkie-collins-the-law-and-the-lady.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/wilkie-collins-the-law-and-the-lady-v1/wilkie-collins-the-law-and-the-lady.uk.md",
+     "size": 1321043
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "«Закон і леді» Вілкі Коллінза було опубліковано 1875 року. Як і в багатьох романах Коллінза, у ньому йдеться про теми, які вікторіанське суспільство вважало сенсаційними або скандальними, і в центрі сюжету — вольова, розумна жінка, яка не бажає бути зв’язаною загальноприйнятими суспільними поглядами. У творі також із певною співчутливістю розглядається тема інвалідності, адже одним із головних героїв є чоловік, народжений без ніг.",
+    "Роман, розказаний від першої особи молодою жінкою на ім’я Валерія Брінтон, починається з її весілля з дещо старшим чоловіком, Юстейсом Вудвіллем. Після медового місяця вона випадково дізнається, що він одружився з нею під чужим ім’ям. Коли вона починає з’ясовувати це питання, Юстейс покидає її, благаючи не йти за ним і не вимагати подробиць. Очевидно, в його минулому є якась темна таємниця, і, ігноруючи його благання, Валерія наполегливо шукає правду."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "willa-cather-death-comes-for-the-archbishop",
    "version": 1,
@@ -43444,93 +43487,6 @@
     "У розпал Французької революції П’єр, молодий запальний хлопець, переконує юрбу повстати проти місцевого герцога. Натрапивши на карету дочки герцога під час їхнього походу, П’єр нападає на неї, його переїжджає карета, і він зникає. Прагнучи покарати когось за повстання, герцог наказує повісити батька П’єра.",
     "Через багато років П’єр змінив ім’я, нажив багатство і втерся в довіру до герцога (який його не впізнає). П’єр має намір помститися за смерть батька і герцогу, і його дочці, і заручився допомогою Шовелена, непримиренного ворога Багряного Пімпернела. Пімпернелу доведеться нелегко, якщо він хоче зірвати плани П’єра.",
     "Хоча ця шоста опублікована книга серії вийшла друком через кілька років після «Ельдорадо», за часовою лінією вона передує йому."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "barbara-newhall-follett-the-house-without-window",
-   "version": 1,
-   "tag": "barbara-newhall-follett-the-house-without-window-v1",
-   "fingerprint": "4223f1c3a86b199b",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/barbara-newhall-follett-the-house-without-window-v1",
-   "date": "2026-12-09T18:04:32Z",
-   "title": "Дім без вікон",
-   "author": "Барбара Ньюхолл Фоллетт",
-   "original": "Barbara Newhall Follett. The House Without Windows",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Дитяча література"
-   ],
-   "source": "https://standardebooks.org/ebooks/barbara-newhall-follett/the-house-without-windows",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/barbara-newhall-follett-the-house-without-window-v1/barbara-newhall-follett-the-house-without-window.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "barbara-newhall-follett-the-house-without-window.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/barbara-newhall-follett-the-house-without-window-v1/barbara-newhall-follett-the-house-without-window.uk.epub",
-     "size": 787645
-    },
-    {
-     "ext": "md",
-     "name": "barbara-newhall-follett-the-house-without-window.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/barbara-newhall-follett-the-house-without-window-v1/barbara-newhall-follett-the-house-without-window.uk.md",
-     "size": 338919
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Молода дівчинка на ім’я Іперсіп живе з батьками в котеджі, але почувається в пастці в його межах, тому вона покидає дім, щоб жити вільнішим життям у дикій природі.",
-    "Покинувши дім батьків, вона влаштовує собі життя на природі, відкидаючи як суспільство дорослих, так і блага цивілізації. Спочатку вона щаслива жити на лузі поблизу дому своєї родини, але з часом її вабить пошук нових природних середовищ для життя. Тим часом її батьки намагаються знайти доньку та повернути її додому.",
-    "Фолетт почала писати цей роман у 1923 році, коли їй було 8 років, але перший рукопис згорів у пожежі, що спонукало її переписати всю роботу. Зрештою його було опубліковано з великим успіхом у критиків у 1927 році, коли їй було лише 12 років."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "banjo-paterson-an-outback-marriage",
-   "version": 1,
-   "tag": "banjo-paterson-an-outback-marriage-v1",
-   "fingerprint": "b42861403727770f",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/banjo-paterson-an-outback-marriage-v1",
-   "date": "2026-12-09T18:03:12Z",
-   "title": "Шлюб в австралійській глибинці",
-   "author": "Банжо Патерсон",
-   "original": "Banjo Paterson. An Outback Marriage",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Художня проза"
-   ],
-   "source": "https://standardebooks.org/ebooks/banjo-paterson/an-outback-marriage",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/banjo-paterson-an-outback-marriage-v1/banjo-paterson-an-outback-marriage.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "banjo-paterson-an-outback-marriage.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/banjo-paterson-an-outback-marriage-v1/banjo-paterson-an-outback-marriage.uk.epub",
-     "size": 749747
-    },
-    {
-     "ext": "md",
-     "name": "banjo-paterson-an-outback-marriage.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/banjo-paterson-an-outback-marriage-v1/banjo-paterson-an-outback-marriage.uk.md",
-     "size": 637887
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Заможна англійська донька австралійського скотаря відправляється на станцію Кюріонг, щоб навчитися премудростям життя. Водночас у віддалених куточках регіональної Нової Південної Уельсу тривають пошуки зниклого сина багатого дядька. Ці історії переплітаються, щоб у гумористичній формі розповісти про цінності сім’ї, шлюбу та наполегливої праці на тлі мальовничих краєвидів австралійської глибинки.",
-    "Це був перший роман Банджо Патерсона після низки широко відомих віршів, написаних наприкінці 1800-х років."
    ],
    "description_lang": "uk"
   }
