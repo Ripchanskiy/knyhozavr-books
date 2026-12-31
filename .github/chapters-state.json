@@ -8917,5 +8917,14 @@
   "rel": "william-hope-hodgson/the-house-on-the-borderland",
   "review": true,
   "tag": "william-hope-hodgson-the-house-on-the-borderland-v1"
+ },
+ "william-james-a-pluralistic-universe": {
+  "bytes": 1622767,
+  "chapters": 12,
+  "date": "2026-12-31",
+  "fingerprint": "34c888e02177c520",
+  "rel": "william-james/a-pluralistic-universe",
+  "review": true,
+  "tag": "william-james-a-pluralistic-universe-v1"
  }
 }
