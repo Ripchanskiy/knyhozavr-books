@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T20:54:17+00:00",
+ "generated_at": "2026-12-31T20:56:04+00:00",
  "books": [
+  {
+   "id": "william-wollaston-the-religion-of-nature-delinea",
+   "version": 1,
+   "tag": "william-wollaston-the-religion-of-nature-delinea-v1",
+   "fingerprint": "3353fcc71b2b5c13",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/william-wollaston-the-religion-of-nature-delinea-v1",
+   "date": "2026-12-31T20:56:03Z",
+   "title": "Релігія природи в нарисах",
+   "author": "Вільям Вулластон",
+   "original": "William Wollaston. The Religion of Nature Delineated",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Філософія",
+    "Релігія"
+   ],
+   "source": "https://standardebooks.org/ebooks/william-wollaston/the-religion-of-nature-delineated",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-wollaston-the-religion-of-nature-delinea-v1/william-wollaston-the-religion-of-nature-delinea.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "william-wollaston-the-religion-of-nature-delinea.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-wollaston-the-religion-of-nature-delinea-v1/william-wollaston-the-religion-of-nature-delinea.uk.epub",
+     "size": 809248
+    },
+    {
+     "ext": "md",
+     "name": "william-wollaston-the-religion-of-nature-delinea.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-wollaston-the-religion-of-nature-delinea-v1/william-wollaston-the-religion-of-nature-delinea.uk.md",
+     "size": 1204889
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Волластон намагається визначити, яких правил поведінки (тобто якої релігії) може дотримуватися сумлінний і проникливий спостерігач, виходячи виключно з міркувань про факти навколишнього світу, без допомоги божественного одкровення. Він робить висновок, що істина, розум і моральність збігаються, і що ключ до людського щастя та етичної поведінки полягає в наступному: «нехай жодним своїм вчинком ми не заперечуємо нічого з того, що є правдою; тобто: нехай ми діємо згідно з розумом».",
+    "Ця книга мала велике значення для інтелектуальних засад Американської революції (наприклад, фраза «прагнення до щастя» походить саме звідси). Вона також передбачає теорію категоричного імперативу Канта та сучасний лібертаріанський принцип неагресії.",
+    "Це видання покращує попередні, вперше надаючи переклади та джерела для понад 650 приміток, які в оригіналі Волластона криптографічно приписуються грецькій, єврейській та латинській мовам."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "william-morris-the-well-at-the-worlds-end",
    "version": 1,
