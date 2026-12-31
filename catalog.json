@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T13:09:27+00:00",
+ "generated_at": "2026-12-31T14:22:08+00:00",
  "books": [
+  {
+   "id": "william-f-cody-the-life-of-buffalo-bill",
+   "version": 1,
+   "tag": "william-f-cody-the-life-of-buffalo-bill-v1",
+   "fingerprint": "9f1166255c382e86",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/william-f-cody-the-life-of-buffalo-bill-v1",
+   "date": "2026-12-31T14:22:08Z",
+   "title": "Життя Баффало Білла",
+   "author": "Вільям Ф. Коді",
+   "original": "William F. Cody. The Life of Buffalo Bill",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Біографія"
+   ],
+   "source": "https://standardebooks.org/ebooks/william-f-cody/the-life-of-buffalo-bill",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-f-cody-the-life-of-buffalo-bill-v1/william-f-cody-the-life-of-buffalo-bill.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "william-f-cody-the-life-of-buffalo-bill.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-f-cody-the-life-of-buffalo-bill-v1/william-f-cody-the-life-of-buffalo-bill.uk.epub",
+     "size": 774466
+    },
+    {
+     "ext": "md",
+     "name": "william-f-cody-the-life-of-buffalo-bill.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-f-cody-the-life-of-buffalo-bill-v1/william-f-cody-the-life-of-buffalo-bill.uk.md",
+     "size": 914167
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Популярна історія Вільяма Фредеріка «Баффало Білла» Коді радше міф, ніж реальність, проте незаперечним є те, що він був центральною фігурою американського Дикого Заходу. Наїзник Поштової служби, візник диліжансу, мисливець, солдат, стрілець по бізонах, розвідник, шоумен — його резюме читається як квінтесенція всього, що складає міфологію Дикого Заходу, і все це задокументовано в його оригінальній автобіографії 1879 року.",
+    "Хоча «Життя Баффало Білла» сповнене драматичних прийомів, характерних для дешевих романів та сценічних мелодрам, що були такими популярними в той час, у ньому Коді представляє свою версію життя: від дитинства, проведеного в нововідкритій території Канзасу, до раннього життя як першопрохідця. Написана, коли Коді було лише тридцять три роки, одразу після початку його кар’єри шоумена і за кілька років до створення його всесвітньо відомого шоу «Дикий Захід Баффало Білла», ця книга, що спочатку мала назву «Життя шановного Вільяма Ф. Коді, відомого як Баффало Білл, знаменитого мисливця, розвідника та провідника: Автобіографія», є, мабуть, більш точним описом як його життя, так і американського Заходу, ніж пізніша автобіографія 1917 року «Великий Захід, що був»: «Життєва історія Баффало Білла», написана Джеймсом Монтегю і видана після його смерті. Хоча вона містить багато тверджень, які сьогодні ставляться під сумнів, «Життя Баффало Білла» розкриває багато про як історичного Вільяма Ф. Коді, так і Баффало Білла американської легенди, і дає уявлення про історію американського Заходу."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "willa-cather-the-song-of-the-lark",
    "version": 1,
@@ -43267,51 +43310,6 @@
     "Четверо дітей Вокерів — Джон, Сюзан, Тітті та Роджер — проводять літо з матір’ю в Озерному краї, поки їхній батько служить на флоті. Отримавши дозвіл користуватися човном-дінґі, що належить їхньому помешканню, «Ластівкою», вони також благають дозволу самостійно розбити табір на сусідньому острові.",
     "З дозволу їхньої розуміючої (і довірливої) матері їхні пригоди починаються. По-перше, вони не перші, хто розбив табір на острові. Незабаром вони зустрічають попередніх мешканців: капітана Ненсі та її сестру Пеґґі, які плавають на «Амазонці». Хоча спочатку між ними оголошено війну, вони незабаром стають союзниками проти спільного ворога — дядька Амазонок, капітана Флінта.",
     "«Ластівки та Амазонки» стали першим із серії з дюжини романів, відомих загалом під цією назвою. Хоча мода на таку дитячу літературу минула, роман Ренсома набув статусу класичного. Його неодноразово екранізували для телебачення, кіно та радіо, а в 2003 році він посів 57-ме місце в «Великому читанні» BBC, пошуку «найулюбленішого роману нації». Як зауважила Кейт Гаас у своєму есе для Washington Post, «оспівування дружби, уяви, чесної гри та досліджень» допомагає пояснити його незмінну привабливість."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "anthony-trollope-doctor-thorne",
-   "version": 1,
-   "tag": "anthony-trollope-doctor-thorne-v1",
-   "fingerprint": "fa8df9655aff8d46",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/anthony-trollope-doctor-thorne-v1",
-   "date": "2026-12-10T04:52:10Z",
-   "title": "Доктор Торн",
-   "author": "Ентоні Троллоп",
-   "original": "Anthony Trollope. Doctor Thorne",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Любовний роман"
-   ],
-   "source": "https://standardebooks.org/ebooks/anthony-trollope/doctor-thorne",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-doctor-thorne-v1/anthony-trollope-doctor-thorne.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "anthony-trollope-doctor-thorne.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-doctor-thorne-v1/anthony-trollope-doctor-thorne.uk.epub",
-     "size": 891255
-    },
-    {
-     "ext": "md",
-     "name": "anthony-trollope-doctor-thorne.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/anthony-trollope-doctor-thorne-v1/anthony-trollope-doctor-thorne.uk.md",
-     "size": 1978090
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Доктор Торн — третя книжка з циклу «Хроніки Барсетширу» Троллопа, дія якого відбувається у вигаданому графстві Барсетшир, десь на заході Англії. На відміну від двох попередніх романів циклу, дія «Доктора Торна» розгортається не в кафедральному місті Барчестері, а в маленькому селі Ґрешемсбері та маєтку місцевого сквайра, Ґрешемсбері-парку.",
-    "Доктор Торн — лікар середнього віку, який практикує в Ґрешемсбері, друг місцевого сквайра містера Ґрешема, що по вуха в боргах через невдалі спроби здобути місце в парламенті. Доктор Торн не лише дає медичні поради родині Ґрешемів, а й допомагає містерові Ґрешему отримувати фінансові позики від місцевого підприємця-вискочки сера Річарда Скретчерда. Коли син містера Ґрешема, Френк, досягає повноліття, йому наполегливо радять «одружитися з грошима», щоб подолати борги маєтку.",
-    "«Доктор Торн» вважається одним із найкращих творів Троллопа, і відомий критик Майкл Седлер у 1927 році писав про «сенсаційну досконалість» цього роману.",
-    "У березні 2016 року телеканал ITV показав екранізацію роману, сценарій до якої написав Джуліан Феллоуз, автор «Госфорд-парку» та «Абатства Даунтон»."
    ],
    "description_lang": "uk"
   },
