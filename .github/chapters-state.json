@@ -35,15 +35,6 @@
   "review": true,
   "tag": "apsley-cherry-garrard-the-worst-journey-in-the-w-v1"
  },
- "booth-tarkington-alice-adams": {
-  "bytes": 2233329,
-  "chapters": 25,
-  "date": "2026-12-10",
-  "fingerprint": "c89fc1442b13dc8d",
-  "rel": "booth-tarkington/alice-adams",
-  "review": true,
-  "tag": "booth-tarkington-alice-adams-v1"
- },
  "booth-tarkington-national-avenue": {
   "bytes": 2651371,
   "chapters": 31,
@@ -8917,5 +8908,14 @@
   "rel": "william-morris/the-wood-beyond-the-world",
   "review": true,
   "tag": "william-morris-the-wood-beyond-the-world-v1"
+ },
+ "william-wells-brown-clotel": {
+  "bytes": 2159164,
+  "chapters": 31,
+  "date": "2026-12-31",
+  "fingerprint": "9dd77ebe79fc90a6",
+  "rel": "william-wells-brown/clotel",
+  "review": true,
+  "tag": "william-wells-brown-clotel-v1"
  }
 }
