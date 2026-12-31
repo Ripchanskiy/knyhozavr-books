@@ -3,36 +3,31 @@
  "every": 60,
  "running": [
   {
-   "id": "william-wollaston-the-religion-of-nature-delinea",
-   "title": "The Religion of Nature Delineated",
-   "author": "William Wollaston",
-   "percent": 99
-  },
-  {
    "id": "william-wycherley-the-country-wife",
    "title": "The Country Wife",
    "author": "William Wycherley",
-   "percent": 56
+   "percent": 58
   },
   {
    "id": "winnifred-eaton-reeve-his-royal-nibs",
    "title": "His Royal Nibs",
    "author": "Winnifred Eaton Reeve",
-   "percent": 52
+   "percent": 55
   },
   {
    "id": "winston-churchill-savrola",
    "title": "Savrola",
    "author": "Winston Churchill",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 4
+  },
   {
    "id": "woodrow-wilson-the-new-freedom",
    "title": "The New Freedom",
-   "author": "Woodrow Wilson"
-  },
+   "author": "Woodrow Wilson",
+   "percent": 4
+  }
+ ],
+ "next": [
   {
    "id": "xavier-de-maistre-short-fiction-various-translat",
    "title": "Short Fiction",
@@ -69,6 +64,6 @@
    "author": "Zofia Nałkowska"
   }
  ],
- "waiting": 8,
- "generated_at": "2026-12-31T20:54:41+00:00"
+ "waiting": 7,
+ "generated_at": "2026-12-31T20:56:26+00:00"
 }
