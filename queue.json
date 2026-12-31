@@ -6,25 +6,25 @@
    "id": "virginia-woolf-night-and-day",
    "title": "Night and Day",
    "author": "Virginia Woolf",
-   "percent": 38
+   "percent": 75
   },
   {
    "id": "virginia-woolf-the-voyage-out",
    "title": "The Voyage Out",
    "author": "Virginia Woolf",
-   "percent": 41
+   "percent": 83
   },
   {
    "id": "w-e-b-du-bois-dark-princess",
    "title": "Dark Princess",
    "author": "W. E. B. Du Bois",
-   "percent": 12
+   "percent": 57
   },
   {
    "id": "w-e-b-du-bois-the-quest-of-the-silver-fleece",
    "title": "The Quest of the Silver Fleece",
    "author": "W. E. B. Du Bois",
-   "percent": 0
+   "percent": 33
   }
  ],
  "next": [
@@ -180,5 +180,5 @@
   }
  ],
  "waiting": 54,
- "generated_at": "2026-12-31T02:05:32+00:00"
+ "generated_at": "2026-12-31T03:07:10+00:00"
 }
