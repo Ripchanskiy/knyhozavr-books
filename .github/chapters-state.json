@@ -80,15 +80,6 @@
   "review": true,
   "tag": "apsley-cherry-garrard-the-worst-journey-in-the-w-v1"
  },
- "archibald-alexander-a-day-at-a-time": {
-  "bytes": 1581790,
-  "chapters": 30,
-  "date": "2026-12-09",
-  "fingerprint": "ed7079128ebd93e6",
-  "rel": "archibald-alexander/a-day-at-a-time",
-  "review": true,
-  "tag": "archibald-alexander-a-day-at-a-time-v1"
- },
  "aristophanes-the-birds-the-athenian-society": {
   "bytes": 459386,
   "chapters": 3,
@@ -8917,5 +8908,14 @@
   "rel": "virginia-woolf/jacobs-room",
   "review": true,
   "tag": "virginia-woolf-jacobs-room-v1"
+ },
+ "virginia-woolf-the-voyage-out": {
+  "bytes": 3114829,
+  "chapters": 27,
+  "date": "2026-12-31",
+  "fingerprint": "413b9dd5ce980345",
+  "rel": "virginia-woolf/the-voyage-out",
+  "review": true,
+  "tag": "virginia-woolf-the-voyage-out-v1"
  }
 }
