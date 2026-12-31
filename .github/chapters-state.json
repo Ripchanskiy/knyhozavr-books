@@ -35,15 +35,6 @@
   "review": true,
   "tag": "apsley-cherry-garrard-the-worst-journey-in-the-w-v1"
  },
- "arnold-bennett-the-old-wives-tale": {
-  "bytes": 4510118,
-  "chapters": 28,
-  "date": "2026-12-10",
-  "fingerprint": "b6e579dd237eb2af",
-  "rel": "arnold-bennett/the-old-wives-tale",
-  "review": true,
-  "tag": "arnold-bennett-the-old-wives-tale-v1"
- },
  "arthur-ransome-swallows-and-amazons": {
   "bytes": 2659529,
   "chapters": 31,
@@ -8917,5 +8908,14 @@
   "rel": "william-f-cody/the-life-of-buffalo-bill",
   "review": true,
   "tag": "william-f-cody-the-life-of-buffalo-bill-v1"
+ },
+ "william-gerhardie-futility": {
+  "bytes": 2110209,
+  "chapters": 34,
+  "date": "2026-12-31",
+  "fingerprint": "97bc6fbef64c2109",
+  "rel": "william-gerhardie/futility",
+  "review": true,
+  "tag": "william-gerhardie-futility-v1"
  }
 }
