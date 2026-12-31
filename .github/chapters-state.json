@@ -80,15 +80,6 @@
   "review": true,
   "tag": "apsley-cherry-garrard-the-worst-journey-in-the-w-v1"
  },
- "arnold-bennett-anna-of-the-five-towns": {
-  "bytes": 1740763,
-  "chapters": 15,
-  "date": "2026-12-09",
-  "fingerprint": "ec9e625f048a2fa7",
-  "rel": "arnold-bennett/anna-of-the-five-towns",
-  "review": true,
-  "tag": "arnold-bennett-anna-of-the-five-towns-v1"
- },
  "arnold-bennett-riceyman-steps": {
   "bytes": 3191583,
   "chapters": 49,
@@ -8917,5 +8908,14 @@
   "rel": "virginia-woolf/the-voyage-out",
   "review": true,
   "tag": "virginia-woolf-the-voyage-out-v1"
+ },
+ "w-e-b-du-bois-dark-princess": {
+  "bytes": 2112661,
+  "chapters": 5,
+  "date": "2026-12-31",
+  "fingerprint": "3e1424005466891f",
+  "rel": "w-e-b-du-bois/dark-princess",
+  "review": true,
+  "tag": "w-e-b-du-bois-dark-princess-v1"
  }
 }
