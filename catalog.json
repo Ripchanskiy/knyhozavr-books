@@ -1,7 +1,95 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T16:51:09+00:00",
+ "generated_at": "2026-12-31T17:57:32+00:00",
  "books": [
+  {
+   "id": "william-morris-news-from-nowhere",
+   "version": 1,
+   "tag": "william-morris-news-from-nowhere-v1",
+   "fingerprint": "26974a6b6a3bc684",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/william-morris-news-from-nowhere-v1",
+   "date": "2026-12-31T17:57:32Z",
+   "title": "Новини нізвідки",
+   "author": "Вільям Морріс",
+   "original": "William Morris. News from Nowhere",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/william-morris/news-from-nowhere",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-morris-news-from-nowhere-v1/william-morris-news-from-nowhere.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "william-morris-news-from-nowhere.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-morris-news-from-nowhere-v1/william-morris-news-from-nowhere.uk.epub",
+     "size": 971763
+    },
+    {
+     "ext": "md",
+     "name": "william-morris-news-from-nowhere.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-morris-news-from-nowhere-v1/william-morris-news-from-nowhere.uk.md",
+     "size": 718070
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Вільям Ґест прокидається і опиняється в майбутньому, в утопічному суспільстві. Це ідилічне суспільство функціонує попри відсутність приватної власності, шлюбу, в’язниць, судів, шкіл і центрального уряду. Люди щасливі, здорові та працьовиті. Подорожуючи цією відродженою Англією, він дізнається, як працює це суспільство і як воно виникло.",
+    "Утопічний роман Едварда Белламі «Погляд назад» 1888 року описує зовсім інше майбутнє утопічне суспільство, де машини зменшили потребу в роботі, а сильна державна політика перерозподілу усунула нерівність. Морріс, рецензуючи цю книгу, не погодився з її висновками, і «Новини з нізвідки» представляє його конкуруюче утопічне бачення. У ідеальному суспільстві Морріса робота — це не те, що має бути усунене машинами, а скоріше спосіб виразити творчість і зблизитися як з природою, так і з іншими людьми. Робота виконується не через примус, а через щиру вдячність. Морріс наголошує на необхідності змінити не лише матеріальні аспекти капіталізму, а й те, як суспільство дивиться на працю, навколишнє середовище та мету життя.",
+    "«Новини з нізвідки» вважається знаковим романом в анархізмі та вплинув на багатьох соціалістів початку двадцятого століття. Перше видання публікувалося частинами в газеті «Commonweal» у 1890 році, а потім вийшло окремою книгою, з деякими редакційними змінами, у 1891 році. У 1892 році Морріс видав остаточне видання як одну з перших книг, надрукованих його незабаром легендарним видавництвом «Kelmscott Press». Воно було надруковане вручну в його власному будинку, а він сам його оформив і набрав, використовуючи шрифт, який він розробив."
+   ],
+   "description_lang": "uk"
+  },
+  {
+   "id": "william-makepeace-thackeray-the-luck-of-barry-ly",
+   "version": 1,
+   "tag": "william-makepeace-thackeray-the-luck-of-barry-ly-v1",
+   "fingerprint": "25e1016a0a1cfde5",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/william-makepeace-thackeray-the-luck-of-barry-ly-v1",
+   "date": "2026-12-31T17:54:56Z",
+   "title": "Удача Баррі Ліндона",
+   "author": "Вільям Мейкпіс Теккерей",
+   "original": "William Makepeace Thackeray. The Luck of Barry Lyndon",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Гумор",
+    "Сатира"
+   ],
+   "source": "https://standardebooks.org/ebooks/william-makepeace-thackeray/the-luck-of-barry-lyndon",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-makepeace-thackeray-the-luck-of-barry-ly-v1/william-makepeace-thackeray-the-luck-of-barry-ly.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "william-makepeace-thackeray-the-luck-of-barry-ly.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-makepeace-thackeray-the-luck-of-barry-ly-v1/william-makepeace-thackeray-the-luck-of-barry-ly.uk.epub",
+     "size": 910721
+    },
+    {
+     "ext": "md",
+     "name": "william-makepeace-thackeray-the-luck-of-barry-ly.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/william-makepeace-thackeray-the-luck-of-barry-ly-v1/william-makepeace-thackeray-the-luck-of-barry-ly.uk.md",
+     "size": 1195006
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Уперше «Удача Баррі Ліндона» була опублікована як серія в журналі «Фрейзер», а згодом вийшла окремим виданням під назвою «Спогади Баррі Ліндона, есквайра» — назва, яка не подобалася Теккерею, але була обрана його видавцем. Теккерею було дуже важко писати цей роман, і він часто розчаровувався, намагаючись виплутати Баррі з чергової халепи. Зрештою він залишився незадоволений своєю роботою і вважав цей роман одним зі своїх найгірших.",
+    "Попри нехтування Теккерея, «Баррі Ліндон» — це блискуча сатира, сповнена справді кумедних моментів. Баррі — взірець ненадійного оповідача, і завдяки своїм зухвалим вихвалянням та неймовірним історіям він стає не лише об’єктом сатири, а й її рушійною силою. На щастя, сучасні критики оцінюють «Баррі Ліндона» набагато прихильніше, ніж сучасники Теккерея, і навіть сам Теккерей: сьогодні деякі критики вважають його одним із найкращих творів письменника."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "william-james-pragmatism",
    "version": 1,
@@ -43393,182 +43481,6 @@
    "review": true,
    "description": [
     "У праці «Шляхи до свободи», написаній наприкінці Першої світової війни 1918 року, британський філософ Бертран Рассел порівнює та протиставляє три тенденції соціалістичної думки: марксизм (який Рассел називає «державним соціалізмом» або просто «соціалізмом»), анархізм і синдикалізм. Після історичного нарису кожної ідеології Рассел розглядає, чи ідеальні суспільства, запропоновані цими ідеологіями, були б практичними в реальності, і як такі питання, як заробітна плата, злочинність, міжнародні відносини, мистецтво та наука, вирішувалися б у цих суспільствах. Він доходить висновку, що найкращим практичним суспільством є форма гільдійського соціалізму, яка включає деякі пропозиції анархізму, наприклад, загальне забезпечення базових потреб."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "baroness-orczy-el-dorado",
-   "version": 1,
-   "tag": "baroness-orczy-el-dorado-v1",
-   "fingerprint": "bb2f3ac8d1913dd7",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/baroness-orczy-el-dorado-v1",
-   "date": "2026-12-10T04:34:20Z",
-   "title": "Ельдорадо",
-   "author": "Баронеса Орці",
-   "original": "Baroness Orczy. El Dorado",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Пригоди",
-    "Історичний роман"
-   ],
-   "source": "https://standardebooks.org/ebooks/baroness-orczy/el-dorado",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-el-dorado-v1/baroness-orczy-el-dorado.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "baroness-orczy-el-dorado.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-el-dorado-v1/baroness-orczy-el-dorado.uk.epub",
-     "size": 928366
-    },
-    {
-     "ext": "md",
-     "name": "baroness-orczy-el-dorado.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-el-dorado-v1/baroness-orczy-el-dorado.uk.md",
-     "size": 1153433
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "У четвертій пригоді Червоної Пімпернелі він та його ліга прагнуть визволити осиротілого дофіна Франції з рук його викрадачів. Але хтось інший має той самий задум, хоча й з дуже інших, егоїстичних, міркувань. Окрім того, що він намагається перехитрити свого суперника, Пімпернель також мусить мати справу з членом свого найближчого кола, чиє кохання змусило його не послухатися наказів і поставити під загрозу весь план. Виконання своєї місії, водночас знову вислизаючи з лабет свого заклятого ворога Шовелена, доведе Пімпернеля до межі."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "baroness-orczy-the-triumph-of-the-scarlet-pimper",
-   "version": 1,
-   "tag": "baroness-orczy-the-triumph-of-the-scarlet-pimper-v1",
-   "fingerprint": "ea163b61218d014c",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/baroness-orczy-the-triumph-of-the-scarlet-pimper-v1",
-   "date": "2026-12-10T01:59:13Z",
-   "title": "Тріумф Багряного Пімпернела",
-   "author": "Баронеса Орці",
-   "original": "Baroness Orczy. The Triumph of the Scarlet Pimpernel",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Пригоди",
-    "Історичний роман"
-   ],
-   "source": "https://standardebooks.org/ebooks/baroness-orczy/the-triumph-of-the-scarlet-pimpernel",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-triumph-of-the-scarlet-pimper-v1/baroness-orczy-the-triumph-of-the-scarlet-pimper.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "baroness-orczy-the-triumph-of-the-scarlet-pimper.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-triumph-of-the-scarlet-pimper-v1/baroness-orczy-the-triumph-of-the-scarlet-pimper.uk.epub",
-     "size": 738339
-    },
-    {
-     "ext": "md",
-     "name": "baroness-orczy-the-triumph-of-the-scarlet-pimper.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-triumph-of-the-scarlet-pimper-v1/baroness-orczy-the-triumph-of-the-scarlet-pimper.uk.md",
-     "size": 881820
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "На одній із «Братніх вечерь» Робесп’єра молодий чоловік виступає з осудом Робесп’єра, але його рятує астматичний волоцюга. Молодик тікає до дому своєї подруги Терезії Кабаррюс, яка заручена з одним із найвпливовіших людей в уряді, і яка також є об’єктом бажань самого Робесп’єра. Коли молодий чоловік зникає з її дому, нібито через дії Червоної гвоздики, всюдисущий Шовелен залучає її до допомоги в спробах захопити невловимого Гвоздику. Події призводять до викрадення дружини Гвоздики, і знову Гвоздиці доводиться застосувати всю свою кмітливість, щоб уникнути лабет Шовелена, врятувавши і своє життя, і дружину.",
-    "Як і протягом усієї серії, баронеса Орці вплітає Червону гвоздику в канву історії Революції. У цій книзі саме взаємодія Гвоздики з провідними діячами того часу зрештою призводить до падіння Робесп’єра."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "baroness-orczy-the-scarlet-pimpernel",
-   "version": 1,
-   "tag": "baroness-orczy-the-scarlet-pimpernel-v1",
-   "fingerprint": "cf0ee0f9586fe322",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/baroness-orczy-the-scarlet-pimpernel-v1",
-   "date": "2026-12-10T00:54:04Z",
-   "title": "Багряний Пімпернель",
-   "author": "Баронеса Орці",
-   "original": "Baroness Orczy. The Scarlet Pimpernel",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Пригоди",
-    "Історичний роман"
-   ],
-   "source": "https://standardebooks.org/ebooks/baroness-orczy/the-scarlet-pimpernel",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-scarlet-pimpernel-v1/baroness-orczy-the-scarlet-pimpernel.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "baroness-orczy-the-scarlet-pimpernel.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-scarlet-pimpernel-v1/baroness-orczy-the-scarlet-pimpernel.uk.epub",
-     "size": 715296
-    },
-    {
-     "ext": "md",
-     "name": "baroness-orczy-the-scarlet-pimpernel.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-scarlet-pimpernel-v1/baroness-orczy-the-scarlet-pimpernel.uk.md",
-     "size": 826756
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "На піку терору Французької революції, загадковий сміливець рятує французьких аристократів від страти та вивозить їх із Франції. Цей таємничий майстер втеч відомий французькій владі лише за малюнками квітки, багряника, які він залишає як свою візитівку.",
-    "Марґеріт Сен-Жюст уникла найгірших проявів революційного лихоліття. Її нещодавній шлюб з англійським баронетом сером Персі Блейкені вивіз її з хаосу Франції до Англії, де її швидко визнали наймоднішою та найрозумнішою дамою Лондона. Але навіть в Англії вона не може уникнути наслідків Революції, і незабаром її змушують шантажем взяти участь у змові, щоб викрити та захопити невловимого Багряника.",
-    "У «Багрянику» баронеса Орці представила світові талановитого, відважного героя, який ховається за нудною та безпорадною таємною особою. За ним пішли незліченні наслідувачі, аж поки «таємна особа» не стала звичним елементом пригодницьких історій.",
-    "Окрім роману, Орці разом зі своїм чоловіком написала п’єсу з тією ж назвою, яка побила театральні рекорди та мала кілька поновлень. І п’єса, і роман отримали чимало схвальних відгуків як критиків, так і читачів, і Орці продовжила писати кілька продовжень про загадкового Багряника та його товаришів."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "baroness-orczy-the-old-man-in-the-corner",
-   "version": 1,
-   "tag": "baroness-orczy-the-old-man-in-the-corner-v1",
-   "fingerprint": "8bbabc1b7f0ac053",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/baroness-orczy-the-old-man-in-the-corner-v1",
-   "date": "2026-12-10T00:07:26Z",
-   "title": "Старий у кутку",
-   "author": "Баронеса Орці",
-   "original": "Baroness Orczy. The Old Man in the Corner",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Детектив"
-   ],
-   "source": "https://standardebooks.org/ebooks/baroness-orczy/the-old-man-in-the-corner",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-old-man-in-the-corner-v1/baroness-orczy-the-old-man-in-the-corner.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "baroness-orczy-the-old-man-in-the-corner.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-old-man-in-the-corner-v1/baroness-orczy-the-old-man-in-the-corner.uk.epub",
-     "size": 1256118
-    },
-    {
-     "ext": "md",
-     "name": "baroness-orczy-the-old-man-in-the-corner.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/baroness-orczy-the-old-man-in-the-corner-v1/baroness-orczy-the-old-man-in-the-corner.uk.md",
-     "size": 682791
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Поллі Бертон, журналістка, сидить за одним столом зі старим чоловіком за чаєм. Він цікавиться гучними місцевими злочинами, які спантеличили поліцію. Упродовж її візиту старий пояснює свої методи розслідування злочинів, що ґрунтуються переважно на читанні газетних повідомлень, відвідуванні місць злочину, спостереженні в залі суду та логічних висновках. Він часто стає на бік злочинців і відмовляється повідомляти про свої висновки поліції, що спонукає читача розмірковувати про його минуле.",
-    "Роман було видано в США під назвою «Чоловік у кутку» і він базується на оповіданнях, які раніше публікувалися в журналах."
    ],
    "description_lang": "uk"
   }
