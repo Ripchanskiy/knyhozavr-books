@@ -116,24 +116,6 @@
   "review": true,
   "tag": "baroness-orczy-el-dorado-v1"
  },
- "baroness-orczy-the-laughing-cavalier": {
-  "bytes": 3620886,
-  "chapters": 47,
-  "date": "2026-12-10",
-  "fingerprint": "214a5a1eaaae4b6a",
-  "rel": "baroness-orczy/the-laughing-cavalier",
-  "review": true,
-  "tag": "baroness-orczy-the-laughing-cavalier-v1"
- },
- "baroness-orczy-the-league-of-the-scarlet-pimpern": {
-  "bytes": 1579180,
-  "chapters": 11,
-  "date": "2026-12-09",
-  "fingerprint": "57d717baf3d5e462",
-  "rel": "baroness-orczy/the-league-of-the-scarlet-pimpernel",
-  "review": true,
-  "tag": "baroness-orczy-the-league-of-the-scarlet-pimpern-v1"
- },
  "baroness-orczy-the-old-man-in-the-corner": {
   "bytes": 2344426,
   "chapters": 36,
@@ -8917,6 +8899,15 @@
   "rel": "william-beckford/vathek",
   "review": true,
   "tag": "william-beckford-vathek-samuel-henley-v1"
+ },
+ "william-congreve-the-way-of-the-world": {
+  "bytes": 921078,
+  "chapters": 11,
+  "date": "2026-12-31",
+  "fingerprint": "2c5df28831793d46",
+  "rel": "william-congreve/the-way-of-the-world",
+  "review": true,
+  "tag": "william-congreve-the-way-of-the-world-v1"
  },
  "william-craft-ellen-craft-running-a-thousand-mil": {
   "bytes": 527752,
