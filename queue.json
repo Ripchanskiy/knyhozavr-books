@@ -6,33 +6,28 @@
    "id": "william-faulkner-soldiers-pay",
    "title": "Soldiers’ Pay",
    "author": "William Faulkner",
-   "percent": 48
-  },
-  {
-   "id": "william-gerhardie-futility",
-   "title": "Futility",
-   "author": "William Gerhardie",
-   "percent": 77
+   "percent": 60
   },
   {
    "id": "william-hazlitt-table-talk",
    "title": "Table-Talk",
    "author": "William Hazlitt",
-   "percent": 38
+   "percent": 61
   },
   {
    "id": "william-hope-hodgson-the-house-on-the-borderland",
    "title": "The House on the Borderland",
    "author": "William Hope Hodgson",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 48
+  },
   {
    "id": "william-james-a-pluralistic-universe",
    "title": "A Pluralistic Universe",
-   "author": "William James"
-  },
+   "author": "William James",
+   "percent": 3
+  }
+ ],
+ "next": [
   {
    "id": "william-james-pragmatism",
    "title": "Pragmatism",
@@ -149,6 +144,6 @@
    "author": "Zofia Nałkowska"
   }
  ],
- "waiting": 24,
- "generated_at": "2026-12-31T15:39:00+00:00"
+ "waiting": 23,
+ "generated_at": "2026-12-31T15:58:39+00:00"
 }
