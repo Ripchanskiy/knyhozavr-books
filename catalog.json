@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T02:05:10+00:00",
+ "generated_at": "2026-12-31T03:32:08+00:00",
  "books": [
+  {
+   "id": "virginia-woolf-the-voyage-out",
+   "version": 1,
+   "tag": "virginia-woolf-the-voyage-out-v1",
+   "fingerprint": "413b9dd5ce980345",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/virginia-woolf-the-voyage-out-v1",
+   "date": "2026-12-31T03:32:07Z",
+   "title": "Подорож назовні",
+   "author": "Вірджинія Вулф",
+   "original": "Virginia Woolf. The Voyage Out",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Любовний роман",
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/virginia-woolf/the-voyage-out",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/virginia-woolf-the-voyage-out-v1/virginia-woolf-the-voyage-out.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "virginia-woolf-the-voyage-out.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/virginia-woolf-the-voyage-out-v1/virginia-woolf-the-voyage-out.uk.epub",
+     "size": 786655
+    },
+    {
+     "ext": "md",
+     "name": "virginia-woolf-the-voyage-out.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/virginia-woolf-the-voyage-out-v1/virginia-woolf-the-voyage-out.uk.md",
+     "size": 1312929
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Міс Рейчел Вінрейс, двадцятичотирьох років, яка раніше цікавилася лише музикою, вирушає у подорож як буквальну, так і метафоричну. Океанський круїз із батьком залишає її на літо у віллі тітки в неназваній південноамериканській країні, де вона знайомиться з англійцями, що мешкають у місцевому готелі. З плином сезону вона починає вплутуватися в їхнє життя та пристрасті, і через ці нові знайомства та дружби зростає й відкриття її власної сутності.",
+    "«Подорож назовні» — перший роман Вірджинії Вулф, який став для неї справою любові, адже на його завершення пішло п’ять років. Попри те, що перед публікацією в 1915 році деякі більш політично забарвлені теми потребували значного редагування, він все одно спантеличив деяких сучасних критиків і навіть викликав звинувачення в «безрозсудній жіночності». Однак час виявився прихильнішим, і книга продемонструвала ключові риси майбутнього стилю Вулф. У ній навіть уперше з’являється Клариса Деловей, головна героїня пізнішого та більш відомого роману Вулф «Місіс Деловей»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "virginia-woolf-jacobs-room",
    "version": 1,
@@ -43446,47 +43490,6 @@
     "Двоє афінян, ведені круком і сойкою, яких їм продали як провідників, пройшли довгий шлях від своєї батьківщини, бо їм набридли її постійні судові процеси. Знайшовши шляхетного Епопса, балакучого одуда, вони вигадують план приєднатися до птахів у будівництві нового міста в хмарах, де суспільство буде кращим. Однак місто, що пливе в небі, перешкоджає диму жертовних вогнищ на землі досягати богів на небесах, і накликає їхній гнів.",
     "«Птахи», написані 414 року до н. е., містять більшість звичних тропів Арістофана: сатиру на відомих діячів Афін, каламбури та гру слів, а також неймовірний сценарій. Її й досі регулярно ставлять, але, мабуть, найбільший вплив у сучасні часи вона мала завдяки внеску в англійську мову фрази «cloud cuckoo land» — прямого перекладу назви, яку птахи дають своєму плавучому місту.",
     "Це видання «Птахів» ґрунтується на перекладі без зазначення імені перекладача та численних примітках, уперше опублікованих Афінським товариством у 1912 році."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "archibald-alexander-a-day-at-a-time",
-   "version": 1,
-   "tag": "archibald-alexander-a-day-at-a-time-v1",
-   "fingerprint": "ed7079128ebd93e6",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/archibald-alexander-a-day-at-a-time-v1",
-   "date": "2026-12-09T10:42:57Z",
-   "title": "День за днем",
-   "author": "Арчібальд Александер",
-   "original": "Archibald Alexander. A Day at a Time",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [],
-   "source": "https://standardebooks.org/ebooks/archibald-alexander/a-day-at-a-time",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/archibald-alexander-a-day-at-a-time-v1/archibald-alexander-a-day-at-a-time.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "archibald-alexander-a-day-at-a-time.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/archibald-alexander-a-day-at-a-time-v1/archibald-alexander-a-day-at-a-time.uk.epub",
-     "size": 562903
-    },
-    {
-     "ext": "md",
-     "name": "archibald-alexander-a-day-at-a-time.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/archibald-alexander-a-day-at-a-time-v1/archibald-alexander-a-day-at-a-time.uk.md",
-     "size": 365289
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "«День за днем», написана преподобним Арчібальдом Александром у 1916 році, — це християнський збірник духовних роздумів, створений на тлі Першої світової війни. Ця збірка щоденних медитацій, написана пастором, заглиблюється в теми віри, моралі та духовного самоаналізу. Книга, присвячена адміралу Великого флоту Великої Британії, відображає воєнний контекст її створення.",
-    "Зосереджуючись на вічних духовних істинах і викликах Першої світової війни, книга порушує моральні дилеми, з якими стикалися люди в цей період. «День за днем» також є історичним документом, що дає читачам змогу зазирнути в моральну та духовну атмосферу епохи Першої світової війни, пропонуючи розраду та можливість для роздумів серед буремних часів."
    ],
    "description_lang": "uk"
   }
