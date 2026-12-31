@@ -6,33 +6,28 @@
    "id": "ulysses-s-grant-personal-memoirs-of-ulysses-s-gr",
    "title": "Personal Memoirs of Ulysses S. Grant",
    "author": "Ulysses S. Grant",
-   "percent": 94
-  },
-  {
-   "id": "upton-sinclair-king-coal",
-   "title": "King Coal",
-   "author": "Upton Sinclair",
-   "percent": 99
+   "percent": 95
   },
   {
    "id": "upton-sinclair-the-jungle",
    "title": "The Jungle",
    "author": "Upton Sinclair",
-   "percent": 51
+   "percent": 53
   },
   {
    "id": "virginia-woolf-jacobs-room",
    "title": "Jacob’s Room",
    "author": "Virginia Woolf",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 5
+  },
   {
    "id": "virginia-woolf-night-and-day",
    "title": "Night and Day",
-   "author": "Virginia Woolf"
-  },
+   "author": "Virginia Woolf",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "virginia-woolf-the-voyage-out",
    "title": "The Voyage Out",
@@ -177,8 +172,13 @@
    "id": "william-f-cody-the-life-of-buffalo-bill",
    "title": "The Life of Buffalo Bill",
    "author": "William F. Cody"
+  },
+  {
+   "id": "william-faulkner-soldiers-pay",
+   "title": "Soldiers’ Pay",
+   "author": "William Faulkner"
   }
  ],
- "waiting": 58,
- "generated_at": "2026-12-31T01:00:39+00:00"
+ "waiting": 57,
+ "generated_at": "2026-12-31T01:02:42+00:00"
 }
