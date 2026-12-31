@@ -89,15 +89,6 @@
   "review": true,
   "tag": "arnold-bennett-the-old-wives-tale-v1"
  },
- "arthur-quiller-couch-on-the-art-of-reading": {
-  "bytes": 1492299,
-  "chapters": 14,
-  "date": "2026-12-09",
-  "fingerprint": "713e02a8bacf7e5a",
-  "rel": "arthur-quiller-couch/on-the-art-of-reading",
-  "review": true,
-  "tag": "arthur-quiller-couch-on-the-art-of-reading-v1"
- },
  "arthur-quiller-couch-on-the-art-of-writing": {
   "bytes": 1512381,
   "chapters": 14,
@@ -8917,5 +8908,14 @@
   "rel": "w-h-hudson/the-purple-land",
   "review": true,
   "tag": "w-h-hudson-the-purple-land-v1"
+ },
+ "w-n-p-barbellion-the-journal-of-a-disappointed-m": {
+  "bytes": 1823038,
+  "chapters": 6,
+  "date": "2026-12-31",
+  "fingerprint": "fd23fd43741f1292",
+  "rel": "w-n-p-barbellion/the-journal-of-a-disappointed-man",
+  "review": true,
+  "tag": "w-n-p-barbellion-the-journal-of-a-disappointed-m-v1"
  }
 }
