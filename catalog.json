@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T09:32:55+00:00",
+ "generated_at": "2026-12-31T10:19:46+00:00",
  "books": [
+  {
+   "id": "wilkie-collins-no-name",
+   "version": 1,
+   "tag": "wilkie-collins-no-name-v1",
+   "fingerprint": "eea30350c483d5ab",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/wilkie-collins-no-name-v1",
+   "date": "2026-12-31T10:19:45Z",
+   "title": "Без імені",
+   "author": "Вілкі Коллінз",
+   "original": "Wilkie Collins. No Name",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/wilkie-collins/no-name",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/wilkie-collins-no-name-v1/wilkie-collins-no-name.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "wilkie-collins-no-name.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/wilkie-collins-no-name-v1/wilkie-collins-no-name.uk.epub",
+     "size": 1156178
+    },
+    {
+     "ext": "md",
+     "name": "wilkie-collins-no-name.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/wilkie-collins-no-name-v1/wilkie-collins-no-name.uk.md",
+     "size": 2523344
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Дія роману «Без імені» відбувається в Англії 1840-х років. У центрі сюжету — доля двох сестер, Магдалени Ванстоун та її старшої сестри Нори. Їхнє затишне життя у вищому середньому класі шокує несподівана звістка: після раптової смерті батьків вони дізнаються, що їх позбавлено спадку, і вони залишилися без імені та статків. Рішуча Магдалена клянеться повернути їхню спадщину, будь-якими засобами. Її дедалі більший відчай робить її вразливою до хитрого шахрая, капітана Врегга, який обіцяє допомогти їй в обмін на частину прибутку.",
+    "Роман «Без імені», як і багато інших творів Вілкі Коллінза, публікувався частинами. У свій час вони мали величезний успіх, і довгі черги вишиковувалися в очікуванні виходу кожного нового епізоду. Хоча він і не такий відомий, як «Жінка в білому» та «Місячний камінь», «Без імені» не поступається їм захопливим сюжетом і сильними жіночими персонажами (що було рідкістю у вікторіанську епоху). Наставник Коллінза, Чарльз Дікенс, вважав його значно кращим за «Жінку в білому»."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "will-james-smoky-the-cowhorse",
    "version": 1,
@@ -43444,51 +43487,6 @@
    "description": [
     "Заможна англійська донька австралійського скотаря відправляється на станцію Кюріонг, щоб навчитися премудростям життя. Водночас у віддалених куточках регіональної Нової Південної Уельсу тривають пошуки зниклого сина багатого дядька. Ці історії переплітаються, щоб у гумористичній формі розповісти про цінності сім’ї, шлюбу та наполегливої праці на тлі мальовничих краєвидів австралійської глибинки.",
     "Це був перший роман Банджо Патерсона після низки широко відомих віршів, написаних наприкінці 1800-х років."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "auguste-comte-a-general-view-of-positivism-j-h-b",
-   "version": 1,
-   "tag": "auguste-comte-a-general-view-of-positivism-j-h-b-v1",
-   "fingerprint": "e390e7e69df2514e",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/auguste-comte-a-general-view-of-positivism-j-h-b-v1",
-   "date": "2026-12-09T17:36:42Z",
-   "title": "Загальний огляд позитивізму",
-   "author": "Оґюст Конт",
-   "original": "Auguste Comte. A General View of Positivism",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Філософія"
-   ],
-   "source": "https://standardebooks.org/ebooks/auguste-comte/a-general-view-of-positivism/j-h-bridges",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/auguste-comte-a-general-view-of-positivism-j-h-b-v1/auguste-comte-a-general-view-of-positivism-j-h-b.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "auguste-comte-a-general-view-of-positivism-j-h-b.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/auguste-comte-a-general-view-of-positivism-j-h-b-v1/auguste-comte-a-general-view-of-positivism-j-h-b.uk.epub",
-     "size": 815933
-    },
-    {
-     "ext": "md",
-     "name": "auguste-comte-a-general-view-of-positivism-j-h-b.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/auguste-comte-a-general-view-of-positivism-j-h-b-v1/auguste-comte-a-general-view-of-positivism-j-h-b.uk.md",
-     "size": 1363964
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Огюст Конт, якого дехто вважає першим «філософом науки», був, мабуть, найбільш відомий як засновник теорії позитивізму: системи мислення та способу життя, покликаної породжувати єдність усього людства, підкріплену любов’ю, наукою та інтелектом.",
-    "Сам позитивізм є поєднанням філософії та способу життя. Тут Конт викладає різні засади цієї філософії, описуючи те, що він вважає шістьма основними характеристиками системи. Конт вдається до дивовижних деталей, доходячи до опису дрібниць, як-от те, як слід навчати дітей, структура єдиного глобального комітету націй, нові прапори, календарі, роль мистецтва тощо. Він завершує книгу тим, що називає «Релігією Людства» — світською релігією, покликаною замінити традиційні релігії, якими люди того часу дедалі більше розчаровувалися.",
-    "Книга і теорія є цілком продуктами свого часу. Конт народився наприкінці Французької революції та жив у Парижі в той час, коли республіканські ідеї, повага до науки, революційний і прогресивний дух створили сприятливий ґрунт для змін. Він розглядав позитивізм як єдине вирішення більшості проблем того часу, зокрема комунізму, становища робітничого класу, відходу від традиційної релігії та постійних війн і чвар, які переслідували людство.",
-    "Теорії Конта здобули величезну кількість прихильників: ви, можливо, навіть упізнаєте позитивістський девіз «Порядок і прогрес», викарбуваний на національному прапорі Бразилії. Хоча позитивізм і його виконавчий орган, Церква Людства, сьогодні, здається, виживають у значній кількості лише в Бразилії — і навіть там у значно занепалому стані — його теорії мали величезний вплив на виникнення багатьох «етичних товариств» і світських церковних рухів у всьому світі."
    ],
    "description_lang": "uk"
   }
