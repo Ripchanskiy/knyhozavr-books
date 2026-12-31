@@ -89,15 +89,6 @@
   "review": true,
   "tag": "arnold-bennett-the-old-wives-tale-v1"
  },
- "arthur-b-reeve-craig-kennedy-stories": {
-  "bytes": 1884805,
-  "chapters": 13,
-  "date": "2026-12-09",
-  "fingerprint": "d872ac10327800cf",
-  "rel": "arthur-b-reeve/craig-kennedy-stories",
-  "review": true,
-  "tag": "arthur-b-reeve-craig-kennedy-stories-v1"
- },
  "arthur-machen-the-three-impostors": {
   "bytes": 1186189,
   "chapters": 9,
@@ -8899,6 +8890,15 @@
   "rel": "w-e-b-du-bois/dark-princess",
   "review": true,
   "tag": "w-e-b-du-bois-dark-princess-v1"
+ },
+ "w-e-b-du-bois-the-quest-of-the-silver-fleece": {
+  "bytes": 3246388,
+  "chapters": 39,
+  "date": "2026-12-31",
+  "fingerprint": "692fd147ad7d0f34",
+  "rel": "w-e-b-du-bois/the-quest-of-the-silver-fleece",
+  "review": true,
+  "tag": "w-e-b-du-bois-the-quest-of-the-silver-fleece-v1"
  },
  "w-e-b-du-bois-the-souls-of-black-folk": {
   "bytes": 1674485,
