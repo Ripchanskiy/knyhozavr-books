@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T06:07:07+00:00",
+ "generated_at": "2026-12-31T06:24:40+00:00",
  "books": [
+  {
+   "id": "washington-irving-the-sketchbook-of-geoffrey-cra",
+   "version": 1,
+   "tag": "washington-irving-the-sketchbook-of-geoffrey-cra-v1",
+   "fingerprint": "2a1dde695d67b075",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/washington-irving-the-sketchbook-of-geoffrey-cra-v1",
+   "date": "2026-12-31T06:24:40Z",
+   "title": "Замальовки Джеффрі Крейона, джентльмена",
+   "author": "Вашингтон Ірвінг",
+   "original": "Washington Irving. The Sketchbook of Geoffrey Crayon, Gent.",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Фентезі",
+    "Подорожі"
+   ],
+   "source": "https://standardebooks.org/ebooks/washington-irving/the-sketchbook-of-geoffrey-crayon-gent",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/washington-irving-the-sketchbook-of-geoffrey-cra-v1/washington-irving-the-sketchbook-of-geoffrey-cra.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "washington-irving-the-sketchbook-of-geoffrey-cra.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/washington-irving-the-sketchbook-of-geoffrey-cra-v1/washington-irving-the-sketchbook-of-geoffrey-cra.uk.epub",
+     "size": 961798
+    },
+    {
+     "ext": "md",
+     "name": "washington-irving-the-sketchbook-of-geoffrey-cra.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/washington-irving-the-sketchbook-of-geoffrey-cra-v1/washington-irving-the-sketchbook-of-geoffrey-cra.uk.md",
+     "size": 1236871
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Спочатку опублікований протягом 1819 та 1820 років, «Нарисник» — це збірка з 34 есе та оповідань, зібраних і впорядкованих згідно з переглянутим виданням Автора, опублікованим у 1848 році. «Нарисник» — це перша публікація, в якій Ірвінг використовує свій псевдонім Джеффрі Крейон, який він перенесе й у пізніші твори.",
+    "Оповідання різняться за характером, від комічної «Мізерність літератури» до моторошної та начебто надприродної «Легенди про Сонну Лощину», але особистість їхнього оповідача, Джеффрі Крейона, поєднує ці історії та приваблює їхніх читачів. Деякі історії написані на американські теми, що зумовило потребу в окремих американському та англійському виданнях, а інші складаються з англійського життя та пейзажів, написаних з перспективи життя в Англії протягом певного часу.",
+    "Дві з історій, «Легенда про Сонну Лощину» та «Ріп Ван Вінкль», є найвідомішими творами Ірвінга, і представлені як посмертні писання вигаданого голландського історика Дідріха Кнікербокера. З цих історій походять культові персонажі Ріп Ван Вінкль, Ікабод Крейн та Вершник без голови."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "w-n-p-barbellion-the-journal-of-a-disappointed-m",
    "version": 1,
@@ -43441,51 +43486,6 @@
    "description": [
     "Джек Марвел — студент в Оксфорді наприкінці 1642 року, коли напруга між роялістами та парламентаріями зростає. Йому випадково стає свідком таємної зустрічі, і те, що він підслуховує, невдовзі повідомляє Ентоні Кілліґрю, оскільки це стосується замаху на його життя. Виявляється, Кілліґрю везе листа для короля. Але Кілліґрю гине, і Джек бере на себе його місію, доставивши листа замість друга. Його дорога до Корнуолу сповнена небезпек, і, незважаючи на те, що він зустрічає сестру Кілліґрю — прекрасну Делію, — доручення Джека постійно під загрозою.",
     "У цій драматичній розповіді від першої особи відчувається відтінок пікарески, адже Марвел ніколи не буває далеко від небезпеки і ледь-ледь виплутується з багатьох халеп. Це був помітний елемент популярної історичної прози кінця ХІХ століття. Артур Квіллер-Куч свідомо продовжував традицію, що пролягала від сера Вальтера Скотта до Роберта Льюїса Стівенсона. У випадку «Чудового шпори» це привносить не лише історичну достовірність, а й сцени драматичної та романтичної напруги, що розігруються на мальовничо відтвореному краєвиді."
-   ],
-   "description_lang": "uk"
-  },
-  {
-   "id": "arthur-quiller-couch-on-the-art-of-writing",
-   "version": 1,
-   "tag": "arthur-quiller-couch-on-the-art-of-writing-v1",
-   "fingerprint": "884d4d56ac461f1e",
-   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/arthur-quiller-couch-on-the-art-of-writing-v1",
-   "date": "2026-12-09T15:38:43Z",
-   "title": "Про мистецтво писати",
-   "author": "Артур Квіллер-Кауч",
-   "original": "Arthur Quiller-Couch. On the Art of Writing",
-   "models": "MamayLM 27B",
-   "reviewed": 0,
-   "complete": false,
-   "reviewers": [],
-   "thanks": "",
-   "categories": [
-    "Нон-фікшн"
-   ],
-   "source": "https://standardebooks.org/ebooks/arthur-quiller-couch/on-the-art-of-writing",
-   "notes": "",
-   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-quiller-couch-on-the-art-of-writing-v1/arthur-quiller-couch-on-the-art-of-writing.uk.cover.jpg",
-   "files": [
-    {
-     "ext": "epub",
-     "name": "arthur-quiller-couch-on-the-art-of-writing.uk.epub",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-quiller-couch-on-the-art-of-writing-v1/arthur-quiller-couch-on-the-art-of-writing.uk.epub",
-     "size": 845367
-    },
-    {
-     "ext": "md",
-     "name": "arthur-quiller-couch-on-the-art-of-writing.uk.md",
-     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/arthur-quiller-couch-on-the-art-of-writing-v1/arthur-quiller-couch-on-the-art-of-writing.uk.md",
-     "size": 645554
-    }
-   ],
-   "versions": 1,
-   "review": true,
-   "description": [
-    "Артур Квіллер-Кауч зробив блискучу кар’єру письменника та літературного критика, перш ніж його було призначено професором англійської літератури імені короля Едуарда VII в Кембриджі. Невдовзі після цього він прочитав серію лекцій з історії та витонченого складання англійської прози.",
-    "Його основна порада полягає в тому, що ефективний письменник пише точно, виразно, переконливо та доречно. Він благає письменників уникати жаргону, а заразом кидає ту знамениту фразу, яку сучасні письменники так люблять цитувати: «Вбийте своїх улюбленців».",
-    "Хоча ці лекції нібито зосереджені на майстерності письма, вони охоплюють значно більше, ніж просто це; адже Квіллер-Кауч наполягає на тому, що великі письменники повинні спочатку читати гігантів англійської літератури, він приділяє чимало часу висвітленню історії англійської прози та літератури, сягаючи аж до греків і «Беовульфа», перш ніж скористатися нагодою, щоб розкритикувати спосіб викладання англійської мови в школах та університетах.",
-    "«Мистецтво письма» — це скоріше огляд деяких найкращих — і деяких найгірших — зразків англійської прози, ніж навчальний посібник, і його досі часто цитують."
    ],
    "description_lang": "uk"
   }
