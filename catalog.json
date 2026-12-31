@@ -1,7 +1,51 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T23:09:44+00:00",
+ "generated_at": "2026-12-31T23:26:17+00:00",
  "books": [
+  {
+   "id": "zane-grey-betty-zane",
+   "version": 1,
+   "tag": "zane-grey-betty-zane-v1",
+   "fingerprint": "aeef2884b9cb8f56",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/zane-grey-betty-zane-v1",
+   "date": "2026-12-31T23:26:17Z",
+   "title": "Бетті Зейн",
+   "author": "Зейн Ґрей",
+   "original": "Zane Grey. Betty Zane",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Історичний роман"
+   ],
+   "source": "https://standardebooks.org/ebooks/zane-grey/betty-zane",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/zane-grey-betty-zane-v1/zane-grey-betty-zane.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "zane-grey-betty-zane.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/zane-grey-betty-zane-v1/zane-grey-betty-zane.uk.epub",
+     "size": 681764
+    },
+    {
+     "ext": "md",
+     "name": "zane-grey-betty-zane.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/zane-grey-betty-zane-v1/zane-grey-betty-zane.uk.md",
+     "size": 958428
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Бетті Зейн, опублікований у 1903 році, був першим романом Зейна Ґрея. У ньому розповідається романтизована історія його прапрабабусі, яка здійснила дивовижний прорив під вогнем, щоб урятувати прикордонний форт від нападу індіанців.",
+    "Форт Генрі стояв на місці сучасного Вілінґа, Західна Вірджинія. Один із серії укріплень, збудованих для захисту поселенців на кордоні, ним командував полковник Ебенізер Зейн, і він був центром невеликої громади, де жили брати полковника та його сестра Бетті. Форт витримав дві облоги корінних американців, спочатку в 1777 році, а потім знову в 1782 році. Під час облоги 1782 року до племен, що атакували, приєдналися британські солдати; і саме ця облога та події, що їй передували, описані в «Бетті Зейн».",
+    "Ґрей стверджував, що факти у своїй розповіді взяв із особистого щоденника свого прадіда Ебенізера Зейна, який зберігався в його родині, але читачам неможливо розрізнити історичні факти, ймовірний зміст щоденника та власну уяву Ґрея. Безперечно, деякі аспекти оповіді, як-от романтичні стосунки Бетті, повністю вигадані. Але так само безперечно, що інші важливі аспекти оповіді, зокрема героїзм Бетті під час облоги, взяті безпосередньо зі сторінок історії."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "william-faulkner-soldiers-pay",
    "version": 1,
