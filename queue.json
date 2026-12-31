@@ -6,33 +6,28 @@
    "id": "winston-churchill-savrola",
    "title": "Savrola",
    "author": "Winston Churchill",
-   "percent": 59
+   "percent": 92
   },
   {
    "id": "xavier-de-maistre-short-fiction-various-translat",
    "title": "Short Fiction",
    "author": "Xavier de Maistre",
-   "percent": 23
-  },
-  {
-   "id": "yung-wing-my-life-in-china-and-america",
-   "title": "My Life in China and America",
-   "author": "Yung Wing",
-   "percent": 30
+   "percent": 71
   },
   {
    "id": "zane-grey-betty-zane",
    "title": "Betty Zane",
    "author": "Zane Grey",
+   "percent": 21
+  },
+  {
+   "id": "zane-grey-riders-of-the-purple-sage",
+   "title": "Riders of the Purple Sage",
+   "author": "Zane Grey",
    "percent": 1
   }
  ],
  "next": [
-  {
-   "id": "zane-grey-riders-of-the-purple-sage",
-   "title": "Riders of the Purple Sage",
-   "author": "Zane Grey"
-  },
   {
    "id": "zitkala-sa-american-indian-stories",
    "title": "American Indian Stories",
@@ -49,6 +44,6 @@
    "author": "Zofia Nałkowska"
   }
  ],
- "waiting": 4,
- "generated_at": "2026-12-31T21:38:50+00:00"
+ "waiting": 3,
+ "generated_at": "2026-12-31T22:00:27+00:00"
 }
