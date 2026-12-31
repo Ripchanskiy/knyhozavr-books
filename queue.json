@@ -6,33 +6,28 @@
    "id": "willa-cather-one-of-ours",
    "title": "One of Ours",
    "author": "Willa Cather",
-   "percent": 72
-  },
-  {
-   "id": "willa-cather-the-professors-house",
-   "title": "The Professor’s House",
-   "author": "Willa Cather",
-   "percent": 79
+   "percent": 82
   },
   {
    "id": "willa-cather-the-song-of-the-lark",
    "title": "The Song of the Lark",
    "author": "Willa Cather",
-   "percent": 33
+   "percent": 43
   },
   {
    "id": "william-congreve-the-way-of-the-world",
    "title": "The Way of the World",
    "author": "William Congreve",
-   "percent": 1
-  }
- ],
- "next": [
+   "percent": 18
+  },
   {
    "id": "william-craft-ellen-craft-running-a-thousand-mil",
    "title": "Running a Thousand Miles for Freedom",
-   "author": "William Craft, Ellen Craft"
-  },
+   "author": "William Craft, Ellen Craft",
+   "percent": 4
+  }
+ ],
+ "next": [
   {
    "id": "william-dean-howells-a-hazard-of-new-fortunes",
    "title": "A Hazard of New Fortunes",
@@ -177,8 +172,13 @@
    "id": "zane-grey-riders-of-the-purple-sage",
    "title": "Riders of the Purple Sage",
    "author": "Zane Grey"
+  },
+  {
+   "id": "zitkala-sa-american-indian-stories",
+   "title": "American Indian Stories",
+   "author": "Zitkála-Šá"
   }
  ],
- "waiting": 33,
- "generated_at": "2026-12-31T11:49:43+00:00"
+ "waiting": 32,
+ "generated_at": "2026-12-31T12:01:11+00:00"
 }
