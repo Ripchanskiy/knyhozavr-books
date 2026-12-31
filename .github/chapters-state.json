@@ -35,24 +35,6 @@
   "review": true,
   "tag": "apsley-cherry-garrard-the-worst-journey-in-the-w-v1"
  },
- "black-hawk-the-autobiography-of-ma-ka-tai-me-she": {
-  "bytes": 1471664,
-  "chapters": 14,
-  "date": "2026-12-10",
-  "fingerprint": "0af648c25d9f9758",
-  "rel": "black-hawk/the-autobiography-of-ma-ka-tai-me-she-kia-kiak-or-black-hawk",
-  "review": true,
-  "tag": "black-hawk-the-autobiography-of-ma-ka-tai-me-she-v1"
- },
- "booker-t-washington-up-from-slavery": {
-  "bytes": 1784920,
-  "chapters": 19,
-  "date": "2026-12-10",
-  "fingerprint": "de6d7999722dd764",
-  "rel": "booker-t-washington/up-from-slavery",
-  "review": true,
-  "tag": "booker-t-washington-up-from-slavery-v1"
- },
  "booth-tarkington-alice-adams": {
   "bytes": 2233329,
   "chapters": 25,
@@ -8899,6 +8881,15 @@
   "rel": "william-morris/the-house-of-the-wolfings",
   "review": true,
   "tag": "william-morris-the-house-of-the-wolfings-v1"
+ },
+ "william-morris-the-roots-of-the-mountains": {
+  "bytes": 4341015,
+  "chapters": 60,
+  "date": "2026-12-31",
+  "fingerprint": "bb523aacd5ae9f54",
+  "rel": "william-morris/the-roots-of-the-mountains",
+  "review": true,
+  "tag": "william-morris-the-roots-of-the-mountains-v1"
  },
  "william-morris-the-sundering-flood": {
   "bytes": 3716669,
