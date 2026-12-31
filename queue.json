@@ -6,33 +6,28 @@
    "id": "wilkie-collins-man-and-wife",
    "title": "Man and Wife",
    "author": "Wilkie Collins",
-   "percent": 84
+   "percent": 85
   },
   {
    "id": "wilkie-collins-the-law-and-the-lady",
    "title": "The Law and the Lady",
    "author": "Wilkie Collins",
-   "percent": 95
-  },
-  {
-   "id": "willa-cather-death-comes-for-the-archbishop",
-   "title": "Death Comes for the Archbishop",
-   "author": "Willa Cather",
-   "percent": 95
+   "percent": 97
   },
   {
    "id": "willa-cather-my-antonia",
    "title": "My Ántonia",
    "author": "Willa Cather",
-   "percent": 2
-  }
- ],
- "next": [
+   "percent": 6
+  },
   {
    "id": "willa-cather-o-pioneers",
    "title": "O Pioneers!",
-   "author": "Willa Cather"
-  },
+   "author": "Willa Cather",
+   "percent": 1
+  }
+ ],
+ "next": [
   {
    "id": "willa-cather-one-of-ours",
    "title": "One of Ours",
@@ -177,8 +172,13 @@
    "id": "winnifred-eaton-reeve-his-royal-nibs",
    "title": "His Royal Nibs",
    "author": "Winnifred Eaton Reeve"
+  },
+  {
+   "id": "winston-churchill-savrola",
+   "title": "Savrola",
+   "author": "Winston Churchill"
   }
  ],
- "waiting": 39,
- "generated_at": "2026-12-31T10:20:07+00:00"
+ "waiting": 38,
+ "generated_at": "2026-12-31T10:23:02+00:00"
 }
