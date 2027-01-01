@@ -1,7 +1,52 @@
 {
  "format": 1,
- "generated_at": "2026-12-31T23:26:17+00:00",
+ "generated_at": "2027-01-01T00:03:23+00:00",
  "books": [
+  {
+   "id": "zane-grey-riders-of-the-purple-sage",
+   "version": 1,
+   "tag": "zane-grey-riders-of-the-purple-sage-v1",
+   "fingerprint": "3e043d604022f3df",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/zane-grey-riders-of-the-purple-sage-v1",
+   "date": "2027-01-01T00:03:22Z",
+   "title": "Вершники пурпурової саги",
+   "author": "Зейн Ґрей",
+   "original": "Zane Grey. Riders of the Purple Sage",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/zane-grey/riders-of-the-purple-sage",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/zane-grey-riders-of-the-purple-sage-v1/zane-grey-riders-of-the-purple-sage.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "zane-grey-riders-of-the-purple-sage.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/zane-grey-riders-of-the-purple-sage-v1/zane-grey-riders-of-the-purple-sage.uk.epub",
+     "size": 925014
+    },
+    {
+     "ext": "md",
+     "name": "zane-grey-riders-of-the-purple-sage.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/zane-grey-riders-of-the-purple-sage-v1/zane-grey-riders-of-the-purple-sage.uk.md",
+     "size": 1038347
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "У невеликій громаді мормонів на півдні штату Юта молода незаміжня мормонка Джейн Візерстін стикається зі зростаючим тиском, щоб вийти заміж за місцевого старійшину своєї церкви. Старійшина Талл, полігаміст, вже має двох дружин і прагне одружитися з Джейн не лише через її красу, а й щоб отримати контроль над ранчо, яке їй залишив покійний батько.",
+    "Опір Джейн шлюбу лише посилює зростаюче невдоволення «язичниками» (немормонами) в окрузі. Берн Вентерс, один із наймитів на ранчо Джейн Візерстін і її потенційний залицяльник, стає об’єктом цього невдоволення і ледь не гине від рук старійшини Талла та його людей, перш ніж процедуру перериває таємничий вершник. Вершник, чоловік на ім’я Лассітер, — стрілець, відомий своїми пригодами в інших мормонських поселеннях далі на північ.",
+    "Втручання Лассітера на захист Вентерса запускає ланцюг погроз, насильства, крадіжок і вбивств, коли Джейн Візерстін бореться за збереження і свого ранчо, і своєї незалежності.",
+    "Вперше опублікований у 1912 році, «Вершники пурпурової саги» вважається таким, що відіграв помітну роль у формуванні жанру вестерну. Це була книга, яка найбільше продавалася у Зана Ґрея, і вона залишається популярною донині."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "zane-grey-betty-zane",
    "version": 1,
