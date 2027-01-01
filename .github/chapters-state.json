@@ -10483,5 +10483,14 @@
   "rel": "zitkala-sa/old-indian-legends",
   "review": true,
   "tag": "zitkala-sa-old-indian-legends-v1"
+ },
+ "zofia-nalkowska-women-michael-henry-dziewicki": {
+  "bytes": 1090596,
+  "chapters": 3,
+  "date": "2027-01-01",
+  "fingerprint": "a14c6f46b7c9e2ce",
+  "rel": "zofia-nalkowska/women",
+  "review": true,
+  "tag": "zofia-nalkowska-women-michael-henry-dziewicki-v1"
  }
 }
