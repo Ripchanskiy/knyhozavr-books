@@ -10457,6 +10457,15 @@
   "review": true,
   "tag": "zane-grey-betty-zane-v1"
  },
+ "zane-grey-riders-of-the-purple-sage": {
+  "bytes": 2512700,
+  "chapters": 23,
+  "date": "2027-01-01",
+  "fingerprint": "3e043d604022f3df",
+  "rel": "zane-grey/riders-of-the-purple-sage",
+  "review": true,
+  "tag": "zane-grey-riders-of-the-purple-sage-v1"
+ },
  "zitkala-sa-american-indian-stories": {
   "bytes": 890072,
   "chapters": 11,
