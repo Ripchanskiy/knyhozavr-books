@@ -1,7 +1,50 @@
 {
  "format": 1,
- "generated_at": "2027-01-01T00:03:23+00:00",
+ "generated_at": "2027-01-01T00:05:25+00:00",
  "books": [
+  {
+   "id": "zofia-nalkowska-women-michael-henry-dziewicki",
+   "version": 1,
+   "tag": "zofia-nalkowska-women-michael-henry-dziewicki-v1",
+   "fingerprint": "a14c6f46b7c9e2ce",
+   "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/tag/zofia-nalkowska-women-michael-henry-dziewicki-v1",
+   "date": "2027-01-01T00:05:25Z",
+   "title": "Жінки",
+   "author": "Зофія Налковська",
+   "original": "Zofia Nałkowska. Women",
+   "models": "MamayLM 27B",
+   "reviewed": 0,
+   "complete": false,
+   "reviewers": [],
+   "thanks": "",
+   "categories": [
+    "Художня проза"
+   ],
+   "source": "https://standardebooks.org/ebooks/zofia-nalkowska/women/michael-henry-dziewicki",
+   "notes": "",
+   "cover": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/zofia-nalkowska-women-michael-henry-dziewicki-v1/zofia-nalkowska-women-michael-henry-dziewicki.uk.cover.jpg",
+   "files": [
+    {
+     "ext": "epub",
+     "name": "zofia-nalkowska-women-michael-henry-dziewicki.uk.epub",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/zofia-nalkowska-women-michael-henry-dziewicki-v1/zofia-nalkowska-women-michael-henry-dziewicki.uk.epub",
+     "size": 574552
+    },
+    {
+     "ext": "md",
+     "name": "zofia-nalkowska-women-michael-henry-dziewicki.uk.md",
+     "url": "https://github.com/Ripchanskiy/knyhozavr-books/releases/download/zofia-nalkowska-women-michael-henry-dziewicki-v1/zofia-nalkowska-women-michael-henry-dziewicki.uk.md",
+     "size": 577162
+    }
+   ],
+   "versions": 1,
+   "review": true,
+   "description": [
+    "Янка вийшла зі своїх «льодовитих рівнин», зі своїх розумових сфер чистої думки, щоб погрітися в яскравому сонячному світлі життя. Літо, проведене з подругою, познайомило її з закоханим залицяльником, але її серце належить іншому, чиї інтелектуальні чари ваблять її більше. Тим часом Янці та її ширшому колу знайомих дедалі очевиднішою стає різниця в тому, як польське суспільство приймає дії чоловіків і жінок.",
+    "«Жінки» — перший роман Зофії Налковської. Перша частина була опублікована в журналі «Правда» 1904 року; решта дві частини вийшли друком 1906 року, завершивши книгу якраз посеред модерністського руху «Молода Польща». Цей переклад був опублікований 1920 року."
+   ],
+   "description_lang": "uk"
+  },
   {
    "id": "zane-grey-riders-of-the-purple-sage",
    "version": 1,
